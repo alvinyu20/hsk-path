@@ -1677,8 +1677,8 @@
    ],
    "sentences": {
     "5": {
-     "zh": "古代的人和如今的人生活很不一样。",
-     "en": "People in ancient times lived very differently from people nowadays."
+     "zh": "古代人的生活和如今的很不一样。",
+     "en": "Life in ancient times was very different from life nowadays."
     }
    }
   },
@@ -1799,7 +1799,7 @@
    "sentences": {
     "4": {
      "zh": "这个汤有点儿咸，不过味道很香。",
-     "en": "This soup is a bit salty, but it smells delicious."
+     "en": "This soup is a bit salty, but it tastes really good."
     }
    }
   },
@@ -4420,8 +4420,8 @@
    ],
    "sentences": {
     "5": {
-     "zh": "他的对手很强，但是他最后还是争取到了冠军。",
-     "en": "His opponent was strong, but in the end he still won the championship."
+     "zh": "他的对手很强，但是他一直努力争取，最后拿到了冠军。",
+     "en": "His opponent was strong, but he kept fighting for it and in the end won the championship."
     }
    }
   },

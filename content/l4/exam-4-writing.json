@@ -238,8 +238,7 @@
     "复杂",
     "得多"
    ],
-   "en": "This problem is much more complicated than that one.",
-   "pending": true
+   "en": "This problem is much more complicated than that one."
   },
   {
    "words": [
@@ -250,8 +249,7 @@
     "拿",
     "出来"
    ],
-   "en": "Please take out your passport.",
-   "pending": true
+   "en": "Please take out your passport."
   },
   {
    "words": [
@@ -262,8 +260,7 @@
     "很",
     "满意"
    ],
-   "en": "I am very satisfied with the environment here.",
-   "pending": true
+   "en": "I am very satisfied with the environment here."
   },
   {
    "words": [
@@ -274,8 +271,7 @@
     "国外",
     "学习了"
    ],
-   "en": "He was sent abroad by the company to study.",
-   "pending": true
+   "en": "He was sent abroad by the company to study."
   },
   {
    "words": [
@@ -287,7 +283,16 @@
     "三遍"
    ],
    "en": "I have already read this novel three times.",
-   "pending": true
+   "alts": [
+    [
+     "我",
+     "已经",
+     "看了",
+     "这本",
+     "小说",
+     "三遍"
+    ]
+   ]
   },
   {
    "words": [
@@ -297,8 +302,7 @@
     "我们的",
     "环境"
    ],
-   "en": "We should protect our environment.",
-   "pending": true
+   "en": "We should protect our environment."
   },
   {
    "words": [
@@ -309,8 +313,7 @@
     "也",
     "没喝"
    ],
-   "en": "He did not drink even a mouthful of water.",
-   "pending": true
+   "en": "He did not drink even a mouthful of water."
   },
   {
    "words": [
@@ -321,7 +324,15 @@
     "工作"
    ],
    "en": "He has finally found a job.",
-   "pending": true
+   "alts": [
+    [
+     "他",
+     "终于",
+     "找到",
+     "工作",
+     "了"
+    ]
+   ]
   },
   {
    "words": [
@@ -333,7 +344,16 @@
     "了"
    ],
    "en": "I left my keys in the office.",
-   "pending": true
+   "alts": [
+    [
+     "我",
+     "把",
+     "钥匙",
+     "忘在",
+     "了",
+     "办公室"
+    ]
+   ]
   },
   {
    "words": [
@@ -343,8 +363,7 @@
     "越来越",
     "好吃了"
    ],
-   "en": "This restaurant's food is getting better and better.",
-   "pending": true
+   "en": "This restaurant's food is getting better and better."
   },
   {
    "words": [
@@ -357,8 +376,7 @@
     "一样",
     "好"
    ],
-   "en": "He speaks Chinese as well as a Chinese person.",
-   "pending": true
+   "en": "He speaks Chinese as well as a Chinese person."
   },
   {
    "words": [
@@ -370,8 +388,7 @@
     "人",
     "参加"
    ],
-   "en": "Twenty people altogether are taking part in this competition.",
-   "pending": true
+   "en": "Twenty people altogether are taking part in this competition."
   },
   {
    "words": [
@@ -379,10 +396,18 @@
     "大家",
     "把",
     "手机",
-    "关上"
+    "关掉"
    ],
    "en": "Please, everyone, switch off your phones.",
-   "pending": true
+   "alts": [
+    [
+     "大家",
+     "请",
+     "把",
+     "手机",
+     "关掉"
+    ]
+   ]
   },
   {
    "words": [
@@ -393,8 +418,7 @@
     "很",
     "感动"
    ],
-   "en": "This matter moved me deeply.",
-   "pending": true
+   "en": "This matter moved me deeply."
   },
   {
    "words": [
@@ -405,8 +429,7 @@
     "跑步",
     "半个小时"
    ],
-   "en": "He keeps up running for half an hour every day.",
-   "pending": true
+   "en": "He keeps up running for half an hour every day."
   },
   {
    "words": [
@@ -418,7 +441,16 @@
     "生活"
    ],
    "en": "I have already got used to life here.",
-   "pending": true
+   "alts": [
+    [
+     "我",
+     "已经",
+     "习惯",
+     "这里的",
+     "生活",
+     "了"
+    ]
+   ]
   },
   {
    "words": [
@@ -430,7 +462,16 @@
     "考试"
    ],
    "en": "He did not take the exam because he was ill.",
-   "pending": true
+   "alts": [
+    [
+     "因为",
+     "他",
+     "生病",
+     "没有",
+     "参加",
+     "考试"
+    ]
+   ]
   },
   {
    "words": [
@@ -441,8 +482,7 @@
     "大",
     "一点儿"
    ],
-   "en": "This room is a little bigger than that one.",
-   "pending": true
+   "en": "This room is a little bigger than that one."
   },
   {
    "words": [
@@ -454,7 +494,24 @@
     "旅游"
    ],
    "en": "I plan to travel abroad next month.",
-   "pending": true
+   "alts": [
+    [
+     "我",
+     "下个月",
+     "打算",
+     "去",
+     "国外",
+     "旅游"
+    ],
+    [
+     "下个月",
+     "我",
+     "打算",
+     "去",
+     "国外",
+     "旅游"
+    ]
+   ]
   },
   {
    "words": [
@@ -465,8 +522,7 @@
     "一本",
     "书"
    ],
-   "en": "He borrowed a book from me.",
-   "pending": true
+   "en": "He borrowed a book from me."
   }
  ],
  "W2": [
@@ -523,62 +579,52 @@
   {
    "zh": "这次考试的成___出来了吗？",
    "ans": "绩",
-   "en": "Have the results of this exam come out?",
-   "pending": true
+   "en": "Have the results of this exam come out?"
   },
   {
    "zh": "我们明天八点在公司门口见___。",
    "ans": "面",
-   "en": "We will meet at the company entrance at eight tomorrow.",
-   "pending": true
+   "en": "We will meet at the company entrance at eight tomorrow."
   },
   {
    "zh": "你别着___，慢慢说。",
    "ans": "急",
-   "en": "Do not worry; take your time.",
-   "pending": true
+   "en": "Do not worry; take your time."
   },
   {
-   "zh": "他的工作经___很丰富。",
+   "zh": "他做这个工作已经十年了，很有经___。",
    "ans": "验",
-   "en": "His work experience is very rich.",
-   "pending": true
+   "en": "He has done this job for ten years and has a lot of experience."
   },
   {
    "zh": "这个地方的风___非常美。",
    "ans": "景",
-   "en": "The scenery here is extremely beautiful.",
-   "pending": true
+   "en": "The scenery here is extremely beautiful."
   },
   {
-   "zh": "请你把这些材料复___三份。",
-   "ans": "印",
-   "en": "Please photocopy three copies of these materials.",
-   "pending": true
+   "zh": "这个周末我们去公园散___吧。",
+   "ans": "步",
+   "en": "Let's go for a walk in the park this weekend."
   },
   {
-   "zh": "我的电脑出了问题，需要修___。",
+   "zh": "我的电脑正在修___。",
    "ans": "理",
-   "en": "My computer has a problem and needs repairing.",
-   "pending": true
+   "en": "My computer is being repaired."
   },
   {
-   "zh": "他每天都按___吃药。",
+   "zh": "医生让他每天八点吃药，他都很按___。",
    "ans": "时",
-   "en": "He takes his medicine on time every day.",
-   "pending": true
+   "en": "The doctor told him to take his medicine at eight every day, and he is always on time."
   },
   {
    "zh": "为了保护环___，我们应该少开车。",
    "ans": "境",
-   "en": "To protect the environment, we should drive less.",
-   "pending": true
+   "en": "To protect the environment, we should drive less."
   },
   {
    "zh": "她对这个结果很失___。",
    "ans": "望",
-   "en": "She is very disappointed with this result.",
-   "pending": true
+   "en": "She is very disappointed with this result."
   }
  ]
 }

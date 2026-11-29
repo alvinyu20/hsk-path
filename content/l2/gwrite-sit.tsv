@@ -1,6 +1,5 @@
-# pending
 # situations for Write it (GR3): point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English (shown instead of the direct translation)
-# the first line "# pending" keeps them off the site until their DeepSeek/Qwen review is applied; delete it then and rebuild
+# reviewed by DeepSeek on 29 Nov 2026 (fixes applied). New situations for HSK 4–5 go in their own file with a first line "# pending" until reviewed
 g2-1	姐姐比我高。	A friend asks who is taller, you or your older sister. Say she is taller than you.
 g2-1	今天比昨天冷。	You step outside and it feels colder than yesterday. Say so.
 g2-1	妈妈比爸爸忙。	Someone asks who is busier at home, Mom or Dad. Say Mom is busier.
@@ -52,7 +51,7 @@ g2-16	你别说了，我很忙。	Your friend keeps chatting while you work. Tel
 g2-16	别喝咖啡了。	It's late at night and your friend wants another coffee. Tell them to stop drinking coffee.
 g2-17	因为下雨，所以我不去。	A friend invites you to the park, but it's raining. Tell them you won't go, and why.
 g2-17	因为我生病了，所以不去学校。	You call your teacher in the morning. Tell her you're not coming to school because you're ill.
-g2-17	因为很热，所以我喝水。	Your friend asks why you keep drinking water. Say it's because it's hot.
+g2-17	因为很热，所以我喝水。	Your friend asks why you are drinking water. Say it's because it's hot.
 g2-18	虽然很远，但是我走路去。	A friend is surprised you walk to work. Say that although it's far, you walk.
 g2-18	虽然很冷，但是我很高兴。	You're at the snowy park with friends and someone asks if you're OK. Say it's cold but you're happy.
 g2-18	虽然很晚，但是他还在工作。	It's midnight and your mom asks about your dad. Say that although it's late, he's still working.
@@ -76,7 +75,7 @@ g2-24	我有时喝咖啡。	A colleague asks if you drink coffee. Say you do som
 g2-24	她经常去医院。	A friend asks why your grandma isn't home much. Say she often goes to the hospital.
 g2-25	请再说一次。	Your teacher said something you didn't catch. Ask her to say it once more.
 g2-25	我去过两次中国。	A new friend asks if you've been to China. Say you've been twice.
-g2-25	请再来一次。	Your guest is leaving after a fun evening. Ask them to come again.
+g2-25	请再来一次。	Your friend did a magic trick and you want to see it again. Ask them to do it once more.
 g2-26	我看完这本书了。	Your friend wants her book back. Tell her you've finished reading it.
 g2-26	我没听懂。	The teacher asks if you understood the question. Say you didn't understand.
 g2-26	你吃完了吗？	The waiter wants to take your friend's plate. Ask your friend if they've finished eating.

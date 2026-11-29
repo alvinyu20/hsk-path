@@ -16,10 +16,10 @@
   {"words": ["这", "条", "路", "比", "那", "条", "路", "长"], "en": "This road is longer than that road."},
   {"words": ["雨", "越", "下", "越", "大", "了"], "en": "The rain is getting heavier and heavier."},
   {"words": ["我", "没", "听懂", "他", "说", "的", "话"], "alts": [["他", "说", "的", "话", "我", "没", "听懂"]], "en": "I did not understand what he said."},
-  {"words": ["我", "已经", "把", "作业", "写完了"], "alts": [["我", "把", "作业", "已经", "写完了"]], "en": "I have already finished my homework.", "pending": true},
-  {"words": ["他的", "汉语", "说得", "越来越", "好了"], "en": "His spoken Chinese is getting better and better.", "pending": true},
-  {"words": ["这个", "菜", "又便宜", "又好吃"], "alts": [["这个", "菜", "又好吃", "又便宜"]], "en": "This dish is both cheap and tasty.", "pending": true},
-  {"words": ["明天", "我", "要", "去", "机场", "接朋友"], "alts": [["我", "明天", "要", "去", "机场", "接朋友"]], "en": "Tomorrow I am going to the airport to meet a friend.", "pending": true}
+  {"words": ["我", "已经", "把", "作业", "写完了"], "en": "I have already finished my homework."},
+  {"words": ["他的", "汉语", "说得", "越来越", "好了"], "en": "His spoken Chinese is getting better and better."},
+  {"words": ["这个", "菜", "又便宜", "又好吃"], "alts": [["这个", "菜", "又好吃", "又便宜"]], "en": "This dish is both cheap and tasty."},
+  {"words": ["明天", "我", "要", "去", "机场", "接朋友"], "alts": [["我", "明天", "要", "去", "机场", "接朋友"]], "en": "Tomorrow I am going to the airport to meet a friend."}
  ],
  "W2": [
   {"zh": "我每天___自行车上班。", "ans": "骑", "en": "I ride a bike to work every day."},
@@ -38,9 +38,9 @@
   {"zh": "她唱歌唱得很___听。", "ans": "好", "en": "She sings very beautifully."},
   {"zh": "我在这个学___学习汉语。", "ans": "校", "en": "I study Chinese at this school."},
   {"zh": "外面在下___，你带伞了吗？", "ans": "雨", "en": "It is raining outside. Did you bring an umbrella?"},
-  {"zh": "我们明天上午九点在学校门___见面。", "ans": "口", "en": "We will meet at the school gate at nine tomorrow morning.", "pending": true},
-  {"zh": "他每天晚上都给女朋友打电___。", "ans": "话", "en": "He phones his girlfriend every evening.", "pending": true},
-  {"zh": "我最喜欢的运___是游泳。", "ans": "动", "en": "My favourite sport is swimming.", "pending": true},
-  {"zh": "今天是星期___，明天不上班。", "ans": "六", "en": "Today is Saturday, and there is no work tomorrow.", "pending": true}
+  {"zh": "我们明天上午九点在学校门___见面。", "ans": "口", "en": "We will meet at the school gate at nine tomorrow morning."},
+  {"zh": "他每天晚上都给女朋友打电___。", "ans": "话", "en": "He phones his girlfriend every evening."},
+  {"zh": "我最喜欢的运___是游泳。", "ans": "动", "en": "My favourite sport is swimming."},
+  {"zh": "今天是星期___，明天不上班。", "ans": "六", "en": "Today is Saturday, and there is no work tomorrow."}
  ]
 }

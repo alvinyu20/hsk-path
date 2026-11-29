@@ -3157,9 +3157,9 @@ window.HSK5_EXAM = {
     }
    ],
    "q": {
-    "zh": "女的为什么建议办年卡？",
-    "py": "Nǚ de wèishénme jiànyì bàn nián kǎ?",
-    "en": "Why does the woman suggest the yearly card?"
+    "zh": "女的觉得年卡怎么样？",
+    "py": "Nǚ de juéde nián kǎ zěnmeyàng?",
+    "en": "What does the woman think of the yearly card?"
    },
    "opts": [
     {
@@ -6446,7 +6446,8 @@ window.HSK5_EXAM = {
    ],
    "zh": "他终于通过了这次考试",
    "alts": [
-    "这次考试他终于通过了"
+    "这次考试他终于通过了",
+    "他这次考试终于通过了"
    ],
    "py": "Tā zhōngyú tōngguò le zhè cì kǎoshì",
    "en": "He finally passed this exam."

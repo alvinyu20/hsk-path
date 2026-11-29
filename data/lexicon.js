@@ -234,6 +234,5 @@ window.SHANLU_LEXICON = {
 "高层": "gāocéng",
 "中心": "zhōngxīn",
 "一大早": "yīdàzǎo",
-"毛笔": "máobǐ",
 "海鲜": "hǎixiān"
 };

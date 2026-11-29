@@ -220,8 +220,7 @@
      "en": "There is a lot of traffic; I reckon he will arrive half an hour late.",
      "ans": 4
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "opts": [
@@ -258,8 +257,7 @@
      "en": "What is the reason you are not coming to the meeting?",
      "ans": 4
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "opts": [
@@ -296,8 +294,7 @@
      "en": "I do not really understand this word. Can you explain it to me?",
      "ans": 4
     }
-   ],
-   "pending": true
+   ]
   }
  ],
  "R2": [
@@ -467,17 +464,15 @@
     "可是我要的那本已经卖完了，",
     "所以我只好在网上买了。"
    ],
-   "en": "Yesterday I went to the bookshop to buy a book, but the one I wanted had sold out, so I had to buy it online.",
-   "pending": true
+   "en": "Yesterday I went to the bookshop to buy a book, but the one I wanted had sold out, so I had to buy it online."
   },
   {
    "words": [
     "小高从小就喜欢画画，",
     "大学的时候他学的也是这个，",
-    "现在他已经是一名有名的画家了。"
+    "现在他已经是一位有名的画家了。"
    ],
-   "en": "Xiao Gao has loved painting since he was small; he also studied it at university, and now he is a famous painter.",
-   "pending": true
+   "en": "Xiao Gao has loved painting since he was small; he also studied it at university, and now he is a famous painter."
   },
   {
    "words": [
@@ -485,8 +480,7 @@
     "但是因为他准备得很好，",
     "所以考得还不错。"
    ],
-   "en": "Although this exam was hard, he had prepared well, so he did quite well.",
-   "pending": true
+   "en": "Although this exam was hard, he had prepared well, so he did quite well."
   },
   {
    "words": [
@@ -494,8 +488,7 @@
     "其实只要每天坚持半个小时，",
     "身体就会越来越好。"
    ],
-   "en": "Many people think exercise is tiring, but in fact if you keep it up for half an hour a day, your health will keep getting better.",
-   "pending": true
+   "en": "Many people think exercise is tiring, but in fact if you keep it up for half an hour a day, your health will keep getting better."
   },
   {
    "words": [
@@ -503,8 +496,7 @@
     "然后去饭馆吃晚饭，",
     "最后再去看电影。"
    ],
-   "en": "We will go to the supermarket to buy some things first, then have dinner at a restaurant, and finally go to a film.",
-   "pending": true
+   "en": "We will go to the supermarket to buy some things first, then have dinner at a restaurant, and finally go to a film."
   },
   {
    "words": [
@@ -512,17 +504,15 @@
     "连电脑都不太会用，",
     "现在他已经能教别人了。"
    ],
-   "en": "When he first came to the company he could hardly even use a computer; now he can already teach others.",
-   "pending": true
+   "en": "When he first came to the company he could hardly even use a computer; now he can already teach others."
   },
   {
    "words": [
+    "张老师最近生病了，",
     "如果你明天有时间的话，",
-    "我们一起去看看张老师吧，",
-    "听说他最近生病了。"
+    "我们一起去看看他吧。"
    ],
-   "en": "If you have time tomorrow, let us go and see Teacher Zhang together; I hear he has been ill recently.",
-   "pending": true
+   "en": "Teacher Zhang has been ill recently; if you have time tomorrow, let us go and see him together."
   },
   {
    "words": [
@@ -530,8 +520,7 @@
     "他每个星期都给家里打电话，",
     "告诉他们自己的情况。"
    ],
-   "en": "To put his parents' minds at ease, he phones home every week to tell them how he is doing.",
-   "pending": true
+   "en": "To put his parents' minds at ease, he phones home every week to tell them how he is doing."
   },
   {
    "words": [
@@ -539,8 +528,7 @@
     "交通也很方便，",
     "就是价格有点儿高。"
    ],
-   "en": "The surroundings of this flat are very nice and transport is convenient too; it is just that the price is a bit high.",
-   "pending": true
+   "en": "The surroundings of this flat are very nice and transport is convenient too; it is just that the price is a bit high."
   },
   {
    "words": [
@@ -548,8 +536,7 @@
     "可是因为天气不好，",
     "一直到十二点才起飞。"
    ],
-   "en": "The plane should have taken off at ten, but because of the bad weather it did not take off until twelve.",
-   "pending": true
+   "en": "The plane should have taken off at ten, but because of the bad weather it did not take off until twelve."
   },
   {
    "words": [
@@ -557,8 +544,7 @@
     "觉得汉字特别难，",
     "后来慢慢地就习惯了。"
    ],
-   "en": "When I first started learning Chinese I found characters especially hard, but later I slowly got used to them.",
-   "pending": true
+   "en": "When I first started learning Chinese I found characters especially hard, but later I slowly got used to them."
   },
   {
    "words": [
@@ -566,8 +552,7 @@
     "而且还会说好几种外语，",
     "所以公司让他负责国外的工作。"
    ],
-   "en": "He can speak not only Chinese but several foreign languages too, so the company put him in charge of the overseas work.",
-   "pending": true
+   "en": "He can speak not only Chinese but several foreign languages too, so the company put him in charge of the overseas work."
   },
   {
    "words": [
@@ -575,8 +560,7 @@
     "我先喝一杯水，",
     "然后去楼下跑步。"
    ],
-   "en": "After getting up in the morning, I first drink a glass of water and then go running downstairs.",
-   "pending": true
+   "en": "After getting up in the morning, I first drink a glass of water and then go running downstairs."
   },
   {
    "words": [
@@ -584,8 +568,7 @@
     "但是菜做得非常好吃，",
     "所以每天都有很多客人。"
    ],
-   "en": "Although this restaurant is not very big, the food is extremely good, so it has many customers every day.",
-   "pending": true
+   "en": "Although this restaurant is not very big, the food is extremely good, so it has many customers every day."
   },
   {
    "words": [
@@ -593,8 +576,7 @@
     "突然下起了大雨，",
     "我没带伞，只好跑回家。"
    ],
-   "en": "Yesterday evening on my way home it suddenly started pouring with rain; I had no umbrella, so I had to run home.",
-   "pending": true
+   "en": "Yesterday evening on my way home it suddenly started pouring with rain; I had no umbrella, so I had to run home."
   },
   {
    "words": [
@@ -602,8 +584,7 @@
     "语言也很简单，",
     "很适合刚开始学汉语的人看。"
    ],
-   "en": "The content of this book is very interesting and the language is simple, so it is very suitable for people just starting to learn Chinese.",
-   "pending": true
+   "en": "The content of this book is very interesting and the language is simple, so it is very suitable for people just starting to learn Chinese."
   },
   {
    "words": [
@@ -611,8 +592,7 @@
     "经常工作到晚上十点，",
     "连吃饭的时间都没有。"
    ],
-   "en": "He is very busy every day and often works until ten at night; he does not even have time to eat.",
-   "pending": true
+   "en": "He is very busy every day and often works until ten at night; he does not even have time to eat."
   },
   {
    "words": [
@@ -620,8 +600,7 @@
     "可是突然有一个会要开，",
     "只好明天再去了。"
    ],
-   "en": "I had originally wanted to go to the bank today, but a meeting suddenly came up, so I will have to go tomorrow.",
-   "pending": true
+   "en": "I had originally wanted to go to the bank today, but a meeting suddenly came up, so I will have to go tomorrow."
   },
   {
    "words": [
@@ -629,8 +608,7 @@
     "就去公园里踢足球，",
     "一直玩到晚上才回家。"
    ],
-   "en": "As soon as the holidays started, the children went to play football in the park, and played until evening before going home.",
-   "pending": true
+   "en": "As soon as the holidays started, the children went to play football in the park, and played until evening before going home."
   },
   {
    "words": [
@@ -638,8 +616,7 @@
     "最后还是决定",
     "去国外留学。"
    ],
-   "en": "I have thought about this for a long time, and in the end I decided to go and study abroad.",
-   "pending": true
+   "en": "I have thought about this for a long time, and in the end I decided to go and study abroad."
   }
  ],
  "R3": [
@@ -1215,8 +1192,7 @@
     "多看手机",
     "早点儿起床",
     "少吃东西"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我的老家在南方的一个小城市，那里一年四季都很暖和，很少下雪。我第一次看到雪是在大学的时候。",
@@ -1230,8 +1206,7 @@
     "小时候",
     "工作以后",
     "去年冬天"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "现在很多年轻人不愿意做饭，他们觉得做饭太麻烦，而且浪费时间。所以，他们常常在外面吃，或者在网上叫外卖。",
@@ -1245,8 +1220,7 @@
     "不会做饭",
     "没有厨房",
     "外面的饭便宜"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我们公司每年都会带大家去旅游一次。今年我们去了海边，大家一起游泳、吃海鲜，玩得非常开心。",
@@ -1260,8 +1234,7 @@
     "山上",
     "国外",
     "一个小城市"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "小马是一个很细心的人，每次出门前，他都会检查一下有没有带钥匙、手机和钱包。所以他从来没有丢过东西。",
@@ -1275,8 +1248,7 @@
     "经常丢东西",
     "不喜欢出门",
     "钱包丢了"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这家商店的东西质量很好，价格也不贵，而且服务员的态度特别好，所以我经常来这里买东西。",
@@ -1288,10 +1260,9 @@
    "opts": [
     "质量好、服务好",
     "离家近",
-    "东西很便宜",
+    "东西很贵",
     "有很多活动"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "学习外语的时候，很多人害怕说错，所以不敢开口说。其实，说错了没关系，重要的是要敢说，在练习中慢慢进步。",
@@ -1305,8 +1276,7 @@
     "学外语很难",
     "不要说错",
     "要多看书"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我奶奶今年八十岁了，身体还很好。她每天早上六点起床，先在公园里跑步，然后去市场买菜。",
@@ -1320,8 +1290,7 @@
     "去市场买菜",
     "做早饭",
     "看报纸"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "上周我买了一台新电脑，用了两天就发现有问题。我给商店打电话，他们马上给我换了一台新的。",
@@ -1335,8 +1304,7 @@
     "把钱还给了他",
     "帮他修好了",
     "没有理他"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这个城市的交通越来越方便了。以前从这里到机场要两个小时，现在有了地铁，四十分钟就能到。",
@@ -1350,8 +1318,7 @@
     "两个小时",
     "一个小时",
     "二十分钟"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我和我的同学性格很不一样。她喜欢热闹，周末常常和朋友出去玩；我比较安静，喜欢一个人在家看书。",
@@ -1365,8 +1332,7 @@
     "和朋友出去玩",
     "去运动",
     "去购物"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "很多父母都希望孩子能多学一些东西，所以周末让孩子去上很多课。但是，孩子们也需要时间休息和玩。",
@@ -1380,8 +1346,7 @@
     "孩子应该多上课",
     "父母不关心孩子",
     "周末应该学习"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "昨天晚上我本来想早一点儿睡，可是楼上的邻居一直在唱歌，声音很大，我到十二点多才睡着。",
@@ -1395,8 +1360,7 @@
     "工作太多",
     "看电视看得太晚",
     "身体不舒服"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我们学校的留学生来自二十多个国家。每年秋天，学校都会举行一个国际文化节，大家可以介绍自己国家的文化和美食。",
@@ -1410,8 +1374,7 @@
     "每年春天",
     "每个月",
     "每年夏天"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我以前很少运动，所以经常感冒。去年开始，我每天坚持游泳，现在身体好多了，一年都没感冒过。",
@@ -1425,8 +1388,7 @@
     "经常感冒",
     "不太好",
     "和以前一样"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这次我们去旅行，一共花了五千块钱，其中机票三千，住宾馆一千五百，剩下的都是吃饭的钱。",
@@ -1440,8 +1402,7 @@
     "一千五百块",
     "三千块",
     "五千块"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我的同事小高工作非常认真，每件事情都做得很好。经理很喜欢他，打算下个月让他当部门经理。",
@@ -1455,8 +1416,7 @@
     "去国外工作",
     "换一个部门",
     "休息一个月"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这个公园里有很多高大的树，夏天的时候很凉快。周末很多家长带着孩子来这里，在树下休息、玩游戏。",
@@ -1470,8 +1430,7 @@
     "有一条河",
     "人很少",
     "常常下雨"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我的手机突然打不开了，我把它拿到店里修。师傅说要等三天才能修好，所以这几天我只能用妈妈的旧手机。",
@@ -1485,8 +1444,7 @@
     "自己的新手机",
     "朋友的",
     "师傅的"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "张老师上课很有意思，他常常给我们讲一些小故事，让我们在笑声中学到知识。同学们都很喜欢上他的课。",
@@ -1500,8 +1458,7 @@
     "作业很少",
     "考试很简单",
     "老师很年轻"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我家楼下新开了一家面包店，每天早上都能闻到很香的味道。我常常在上班的路上买一个面包当早饭。",
@@ -1515,8 +1472,7 @@
     "蛋糕",
     "牛奶",
     "咖啡"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "现在越来越多的人选择骑自行车上班。骑车不但可以锻炼身体，而且不会堵车，还能保护环境。",
@@ -1530,8 +1486,7 @@
     "锻炼身体",
     "不会堵车",
     "保护环境"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我小时候特别怕狗，因为邻居家的狗总是对我叫。后来我自己养了一只小狗，才慢慢地不怕了。",
@@ -1545,8 +1500,7 @@
     "狗被送走了",
     "长大了",
     "搬家了"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这家饭馆的菜很有特点，每个菜都是用当地的方法做的。来这个城市旅游的人，一般都会来这里尝一尝。",
@@ -1560,8 +1514,7 @@
     "价格很便宜",
     "菜很少",
     "做得很快"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我每天坐地铁上班，大概要四十分钟。在地铁上，我一般听中文广播，这样既不浪费时间，又能练习听力。",
@@ -1575,8 +1528,7 @@
     "看书",
     "睡觉",
     "玩游戏"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "明天上午九点学校要开运动会，请同学们八点半以前到学校，穿运动鞋，不要迟到。",
@@ -1589,9 +1541,8 @@
     "八点半以前",
     "九点",
     "九点以后",
-    "八点"
-   ],
-   "pending": true
+    "九点半"
+   ]
   },
   {
    "zh": "我丈夫做饭做得很好，特别是鱼，做得比饭馆里的还好吃。每次有朋友来我家，他都会做一条鱼。",
@@ -1605,8 +1556,7 @@
     "饺子",
     "面条",
     "鸡蛋"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这台电视是我五年前买的，现在还能用，但是声音有时候会突然没有了。我打算周末去买一台新的。",
@@ -1620,8 +1570,7 @@
     "打不开",
     "颜色不好",
     "太小了"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我的朋友是一名记者，她的工作需要经常去不同的地方。虽然很辛苦，但是她觉得能看到很多不一样的风景，很有意思。",
@@ -1635,8 +1584,7 @@
     "很轻松",
     "很无聊",
     "工资很高"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "为了准备这次比赛，他们已经练习了三个月。虽然最后没有得第一名，但是他们说已经很满意了。",
@@ -1650,8 +1598,7 @@
     "很失望",
     "很生气",
     "很担心"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我们公司离家很远，所以我中午不回家吃饭，一般在公司附近的小饭馆吃。那里的菜便宜，也很干净。",
@@ -1665,8 +1612,7 @@
     "家里",
     "公司里",
     "学校"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这次考试的题不难，但是我太紧张了，有几个简单的题都做错了。下次我一定要放松一点儿。",
@@ -1680,8 +1626,7 @@
     "题太难了",
     "没有准备",
     "时间不够"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "秋天是这个城市最美的季节，山上的树都变成了红色和黄色。每到这个时候，很多人都来这里爬山、拍照。",
@@ -1695,8 +1640,7 @@
     "游泳",
     "看比赛",
     "买东西"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我的邻居是一对年轻的夫妻，他们有一个两岁的儿子。每天晚上，我都能听到孩子的笑声。",
@@ -1710,8 +1654,7 @@
     "一岁",
     "三岁",
     "五岁"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我上大学的时候学的是经济，可是毕业以后我发现自己对这个专业没有兴趣，所以就去学了做菜，现在开了一家饭馆。",
@@ -1725,8 +1668,7 @@
     "做经济工作",
     "当老师",
     "当记者"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "这个超市晚上十点关门，但是九点以后，面包和水果都会打折，所以很多人喜欢这个时候来买。",
@@ -1740,8 +1682,7 @@
     "人比较少",
     "超市刚开门",
     "下班比较晚"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我不太喜欢冬天，因为白天很短，而且很冷，不想出门。我最喜欢夏天，晚上可以出去散步，还能吃西瓜。",
@@ -1755,8 +1696,7 @@
     "常常下雨",
     "没有假期",
     "要穿很多衣服"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "今天的会议主要讨论了明年的计划。大家提出了很多好的意见，经理说下周会把最后的计划发给大家。",
@@ -1770,8 +1710,7 @@
     "今年的工作",
     "新同事",
     "公司的活动"
-   ],
-   "pending": true
+   ]
   },
   {
    "zh": "我的朋友最近搬到了一个新的城市。她说那里的人很热情，生活也很方便，就是天气太干了，她还不太习惯。",
@@ -1785,8 +1724,7 @@
     "人不热情",
     "生活不方便",
     "东西太贵"
-   ],
-   "pending": true
+   ]
   }
  ]
 }

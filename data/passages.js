@@ -11566,7 +11566,7 @@ window.SHANLU_PASSAGES = {
      "s": "女",
      "zh": "听起来不错。不过辞职之前，最好先在周末去别人的店里打工，积累一点儿经验。",
      "py": "Tīng qǐlái búcuò. Búguò cízhí zhīqián, zuìhǎo xiān zài zhōumò qù biérén de diàn lǐ dǎgōng, jīlěi yìdiǎnr jīngyàn.",
-     "en": "Sounds good. But before you quit, you had better work weekends in someone else's café first and get some experience."
+     "en": "Sounds good. But before you quit, you had better work weekends in someone else's shop first and get some experience."
     }
    ],
    "qs": [
@@ -12512,9 +12512,9 @@ window.SHANLU_PASSAGES = {
     },
     {
      "s": "女",
-     "zh": "喝茶也要注意一些礼貌。给客人倒茶的时候，不能倒得太满，七分满就可以了。",
-     "py": "Hē chá yě yào zhùyì yìxiē lǐmào. Gěi kèrén dào chá de shíhou, bù néng dào de tài mǎn, qī fēn mǎn jiù kěyǐ le.",
-     "en": "There are also some manners to keep in mind when drinking tea. When you pour tea for a guest, don't fill the cup too full: seven tenths full is enough."
+     "zh": "喝茶也要注意礼貌。给客人倒茶的时候，不能倒得太满，七分满就可以了。",
+     "py": "Hē chá yě yào zhùyì lǐmào. Gěi kèrén dào chá de shíhou, bù néng dào de tài mǎn, qī fēn mǎn jiù kěyǐ le.",
+     "en": "There are also manners to keep in mind when drinking tea. When you pour tea for a guest, don't fill the cup too full: seven tenths full is enough."
     },
     {
      "s": "女",

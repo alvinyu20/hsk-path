@@ -570,7 +570,7 @@ window.HSK5_SPEAK = {
     {
      "zh": "太好了！你对哪种活动比较有兴趣？我们的活动包括照顾老人、教孩子学习，还有整理大家捐来的旧书。",
      "py": "Tài hǎo le! Nǐ duì nǎ zhǒng huódòng bǐjiào yǒu xìngqù? Wǒmen de huódòng bāokuò zhàogù lǎorén, jiāo háizi xuéxí, hái yǒu zhěnglǐ dàjiā juān lái de jiù shū.",
-     "en": "Great! Which kind of activity are you more interested in? We have looking after old people, teaching children, and sorting the old books people have donated."
+     "en": "Great! Which kind of activity are you more interested in? Our activities include looking after old people, teaching children, and sorting the old books people have donated."
     },
     {
      "zh": "那太合适了。你每个星期有多少时间？",

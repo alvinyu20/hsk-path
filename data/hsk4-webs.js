@@ -6878,7 +6878,7 @@ window.HSK4_WEBS = {
    "sentence": {
     "zh": "这个汤有点儿咸，不过味道很香。",
     "py": "Zhège tāng yǒudiǎnr xián, búguò wèidào hěn xiāng.",
-    "en": "This soup is a bit salty, but it smells delicious."
+    "en": "This soup is a bit salty, but it tastes really good."
    },
    "words": [
     "汤",

@@ -1,10 +1,9 @@
-# pending
 # situations for Write it (GR3): point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English (shown instead of the direct translation)
-# the first line "# pending" keeps them off the site until their DeepSeek/Qwen review is applied; delete it then and rebuild
+# reviewed by DeepSeek on 29 Nov 2026 (fixes applied). New situations for HSK 4–5 go in their own file with a first line "# pending" until reviewed
 g1-svo	我喝茶。	A friend offers you coffee or tea. Tell them what you drink.
 g1-svo	他喝牛奶。	The waiter asks what your friend drinks. Tell him: milk.
 g1-timeplace	我在家吃饭。	A classmate asks where you eat lunch. Tell them you eat at home.
-g1-timeplace	我们明天去学校。	Your little brother asks if there is school tomorrow. Tell him you are all going to school tomorrow.
+g1-timeplace	我们明天去学校。	Your little brother asks if there is school tomorrow. Tell him that the two of you go to school tomorrow.
 g1-timeplace	妈妈明天去超市。	Your sister wants to know when Mom is going shopping. Say Mom goes to the supermarket tomorrow.
 g1-shi	她是我的同学。	Your mom points at a girl and asks who she is. Tell her she is your classmate.
 g1-shi	我不是老师。	Someone at a party thinks you teach at the school. Tell them you are not a teacher.
@@ -38,7 +37,7 @@ g1-you	你有没有猫？	You love cats. Ask your new neighbour if they have one
 g1-pron	她是我妹妹。	Your teacher sees you with a younger girl. Tell her she is your younger sister.
 g1-pron	我们是同学。	Someone asks how you and your friend know each other. Say you are classmates.
 g1-pron	他们是我的朋友。	Your mom asks who the people at the door are. Tell her they are your friends.
-g1-de	这是爸爸的车。	A friend admires the car outside. Tell them it is Dad's car.
+g1-de	这是爸爸的车。	A friend admires the car you are standing next to. Tell them it is Dad's car.
 g1-de	那是我朋友的手机。	Someone picks up a phone and asks if it's yours. Tell them it is your friend's phone.
 g1-de	这不是我的。	A waiter brings you a bag left on a chair. Tell him it isn't yours.
 g1-measure	我想买一本书。	At a bookshop, the assistant asks what you want. Say you want to buy a book.
@@ -90,7 +89,7 @@ g1-ye	我也有一只猫。	A classmate shows you a photo of her cat. Tell her y
 g1-hai	你还要什么？	You are taking a friend's order at the counter and they've asked for tea. Ask what else they want.
 g1-hai	我还想喝水。	You've finished your glass of water and are still thirsty. Tell your host you'd like more water.
 g1-hai	他还在家。	A friend asks if your brother has left for school yet. Say he is still at home.
-g1-anota	你是不是学生？	A young person is sitting in the teachers' room. Ask whether they are a student, using the yes-no-yes pattern.
+g1-anota	你是不是学生？	A young person is waiting outside the classroom. Ask whether they are a student, using the yes-no-yes pattern.
 g1-anota	你要不要茶？	A guest has just arrived. Ask if they want tea, using the yes-no-yes pattern.
 g1-anota	你忙不忙？	You want to call a friend for a chat. Ask if they're busy, using the yes-no-yes pattern.
 g1-ba	我们回家吧。	It is late and the party is ending. Suggest to your friend that you go home.

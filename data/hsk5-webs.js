@@ -9480,9 +9480,9 @@ window.HSK5_WEBS = {
    "to": "review",
    "cta": "Review your words",
    "sentence": {
-    "zh": "古代的人和如今的人生活很不一样。",
-    "py": "Gǔdài de rén hé rújīn de rén shēnghuó hěn bù yíyàng.",
-    "en": "People in ancient times lived very differently from people nowadays."
+    "zh": "古代人的生活和如今的很不一样。",
+    "py": "Gǔdài rén de shēnghuó hé rújīn de hěn bù yíyàng.",
+    "en": "Life in ancient times was very different from life nowadays."
    },
    "words": [
     "最初",
@@ -10679,9 +10679,9 @@ window.HSK5_WEBS = {
    "to": "review",
    "cta": "Review your words",
    "sentence": {
-    "zh": "他的对手很强，但是他最后还是争取到了冠军。",
-    "py": "Tā de duìshǒu hěn qiáng, dànshì tā zuìhòu háishi zhēngqǔ dào le guànjūn.",
-    "en": "His opponent was strong, but in the end he still won the championship."
+    "zh": "他的对手很强，但是他一直努力争取，最后拿到了冠军。",
+    "py": "Tā de duìshǒu hěn qiáng, dànshì tā yìzhí nǔlì zhēngqǔ, zuìhòu ná dào le guànjūn.",
+    "en": "His opponent was strong, but he kept fighting for it and in the end won the championship."
    },
    "words": [
     "领先",

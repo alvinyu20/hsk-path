@@ -270,7 +270,7 @@
    "say": [
     {
      "s": "",
-     "zh": "因为天气不好，今天的飞机推迟了两个小时，我们只能在机场等着。",
+     "zh": "因为天气不好，今天的飞机晚点了两个小时，我们只能在机场等着。",
      "en": "Because the weather is not good, today's plane was delayed by two hours, so we can only wait at the airport."
     }
    ],
@@ -292,8 +292,7 @@
     "他周末去爬山了。",
     "He went hiking at the weekend."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -307,8 +306,7 @@
     "这家饭馆中午人很多。",
     "This restaurant is busy at noon."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -322,8 +320,7 @@
     "他现在不画画了。",
     "He does not paint any more."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -337,8 +334,7 @@
     "这次考试很简单。",
     "This exam was easy."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -352,8 +348,7 @@
     "他们周末常常带孩子去运动。",
     "They often take the child to exercise at weekends."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -367,8 +362,7 @@
     "他的手机找回来了。",
     "He got his phone back."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -382,8 +376,7 @@
     "小高工作很努力。",
     "Xiao Gao works hard."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -397,8 +390,7 @@
     "这个房子交通不方便。",
     "Transport is not convenient for this flat."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -412,8 +404,7 @@
     "会议今天下午开。",
     "The meeting is today, in the afternoon."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -427,8 +418,7 @@
     "他女儿想养狗。",
     "His daughter wants to keep a dog."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -442,8 +432,7 @@
     "他只看过一遍这本小说。",
     "He has only read this novel once."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -457,8 +446,7 @@
     "他们公司的人大多很年轻。",
     "Most of the people at their company are young."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -472,8 +460,7 @@
     "他有睡前读书的习惯。",
     "He has a habit of reading before bed."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -487,8 +474,7 @@
     "比赛按时开始了。",
     "The match started on time."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -502,8 +488,7 @@
     "他刚来这个城市。",
     "He has just come to this city."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
@@ -517,8 +502,7 @@
     "他妈妈会包饺子。",
     "His mom can make dumplings."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -532,14 +516,13 @@
     "他们今天就做了决定。",
     "They made a decision today."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   },
   {
    "say": [
     {
      "s": "",
-     "zh": "飞机就要起飞了，请大家关上手机，坐好。",
+     "zh": "飞机就要起飞了，请大家关掉手机，坐好。",
      "en": "The plane is about to take off. Please switch off your phones and sit properly."
     }
    ],
@@ -547,8 +530,7 @@
     "飞机马上就要起飞了。",
     "The plane is about to take off."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -562,8 +544,7 @@
     "说话人认为学外语不要怕说错。",
     "The speaker thinks you should not be afraid of mistakes when learning a language."
    ],
-   "ok": 1,
-   "pending": true
+   "ok": 1
   },
   {
    "say": [
@@ -577,8 +558,7 @@
     "他买了那件衣服。",
     "He bought that top."
    ],
-   "ok": 0,
-   "pending": true
+   "ok": 0
   }
  ],
  "L2": [
@@ -1324,8 +1304,7 @@
     "身体不好",
     "睡得太晚",
     "要搬家"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1349,8 +1328,7 @@
     "太大了",
     "颜色不好",
     "样子不好"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1374,8 +1352,7 @@
     "机场",
     "饭馆",
     "图书馆"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1399,8 +1376,7 @@
     "电梯坏了",
     "人太多了",
     "他害怕电梯"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1424,8 +1400,7 @@
     "去旅游",
     "参加考试",
     "去医院"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1449,8 +1424,7 @@
     "去买票",
     "在家休息",
     "去上班"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1474,8 +1448,7 @@
     "工作",
     "旅游",
     "教书"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1499,8 +1472,7 @@
     "洗衣服",
     "买衣服",
     "打扫房间"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1524,8 +1496,7 @@
     "看足球比赛",
     "踢足球",
     "去书店"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1549,8 +1520,7 @@
     "机场",
     "医院",
     "公园"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1574,8 +1544,7 @@
     "旧的丢了",
     "送给朋友",
     "老师让她买的"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1599,8 +1568,7 @@
     "回家做饭",
     "去超市",
     "看电视"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1624,8 +1592,7 @@
     "风景不美",
     "天气不好",
     "吃得不好"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1649,8 +1616,7 @@
     "还在发烧",
     "要去医院",
     "刚感冒"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1674,8 +1640,7 @@
     "地铁便宜",
     "打车太贵",
     "她不舒服"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1699,8 +1664,7 @@
     "题太难了",
     "没学过",
     "没有时间"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1724,8 +1688,7 @@
     "离家更远",
     "工作很累",
     "同事不友好"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1749,8 +1712,7 @@
     "空调坏了",
     "要出门",
     "声音太大"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1774,8 +1736,7 @@
     "她妈妈",
     "她朋友",
     "她丈夫"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1799,8 +1760,7 @@
     "八点",
     "十点",
     "八点半"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1824,8 +1784,7 @@
     "妈妈教的",
     "看书学的",
     "饭馆的师傅教的"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1849,8 +1808,7 @@
     "找到了工作",
     "考试通过了",
     "要去旅游"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1874,8 +1832,7 @@
     "会下雨",
     "会变热",
     "和今天一样"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1899,8 +1856,7 @@
     "钱包丢了",
     "生病了",
     "迟到了"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1924,8 +1880,7 @@
     "内容很好",
     "太长了",
     "很无聊"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1949,8 +1904,7 @@
     "陪她购物",
     "和她吃饭",
     "帮她打扫"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1974,8 +1928,7 @@
     "请了老师",
     "换了老师",
     "考试很简单"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -1999,8 +1952,7 @@
     "太辣了",
     "太凉了",
     "太少了"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -2024,8 +1976,7 @@
     "在等朋友",
     "在开会",
     "外面下雨"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -2049,8 +2000,7 @@
     "房子大",
     "价格便宜",
     "环境好"
-   ],
-   "pending": true
+   ]
   }
  ],
  "L3": [
@@ -2768,7 +2718,7 @@
     {
      "s": "男",
      "zh": "三千五百块，水电费也在里面。",
-     "en": "It is 3,500 yuan, with water and electricity in it too."
+     "en": "It is 3,500 yuan a month, including water and electricity."
     },
     {
      "s": "女",
@@ -3146,8 +3096,7 @@
     "一个晚上",
     "三个晚上",
     "一个星期"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3181,8 +3130,7 @@
     "钥匙丢了",
     "考试没考好",
     "身体不舒服"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3216,8 +3164,7 @@
     "火车站附近",
     "公司对面",
     "机场里面"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3251,8 +3198,7 @@
     "衣服和鞋",
     "肉和鸡蛋",
     "饮料和面包"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3286,8 +3232,7 @@
     "今天",
     "明天",
     "下个月"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3321,8 +3266,7 @@
     "办公室",
     "家里",
     "教室"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3356,8 +3300,7 @@
     "坐火车",
     "坐公交车",
     "骑自行车"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3391,8 +3334,7 @@
     "咖啡很好喝",
     "人太多",
     "价格太贵"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3426,8 +3368,7 @@
     "请妈妈帮忙",
     "明天问老师",
     "先去玩儿"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3461,8 +3402,7 @@
     "医院",
     "银行",
     "超市"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3493,11 +3433,10 @@
    },
    "opts": [
     "学开车",
-    "准备考研",
+    "准备考试",
     "找工作",
     "学游泳"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3531,8 +3470,7 @@
     "会议室坏了",
     "五楼更安静",
     "时间改了"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3566,8 +3504,7 @@
     "要送朋友",
     "家里没有了",
     "妈妈让他买"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3601,8 +3538,7 @@
     "开车",
     "打车",
     "走路"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3636,8 +3572,7 @@
     "打不了电话",
     "太慢了",
     "声音太小"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3671,8 +3606,7 @@
     "工资低",
     "同事不好",
     "离家远"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3706,8 +3640,7 @@
     "八点",
     "七点",
     "九点"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3741,8 +3674,7 @@
     "奶奶过生日",
     "奶奶搬家了",
     "奶奶让她去"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3776,8 +3708,7 @@
     "请了老师",
     "看了很多书",
     "上了汉字课"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3811,8 +3742,7 @@
     "回家休息",
     "去吃饭",
     "去看电影"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3831,8 +3761,7 @@
     "跑步",
     "听音乐",
     "写日记"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3851,8 +3780,7 @@
     "可以不吃",
     "要吃得少",
     "应该在公司吃"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3871,8 +3799,7 @@
     "晚上十点",
     "晚上八点",
     "中午十二点"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3891,8 +3818,7 @@
     "得了第一名",
     "认识了新朋友",
     "拿到了奖金"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3911,8 +3837,7 @@
     "工资很高",
     "工作很轻松",
     "离家很近"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3931,8 +3856,7 @@
     "超市新开门",
     "有免费的东西",
     "周末不开门"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3951,8 +3875,7 @@
     "去城市玩儿",
     "在家看书",
     "帮父母工作"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -3971,15 +3894,14 @@
     "价格太贵",
     "不太方便",
     "送得太慢"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
     {
      "s": "",
-     "zh": "我的邻居以前是一位老师，今年七十多岁了。他每天早上都在楼下的小公园里教孩子们写毛笔字，大家都很喜欢他。",
-     "en": "My neighbour used to be a teacher, and he is over 70 this year. Every morning he teaches children brush calligraphy in the little park downstairs, and everyone likes him."
+     "zh": "我的邻居以前是一位老师，今年七十多岁了。他每天早上都在楼下的小公园里教孩子们写汉字，大家都很喜欢他。",
+     "en": "My neighbour used to be a teacher, and he is over 70 this year. Every morning he teaches children to write Chinese characters in the little park downstairs, and everyone likes him."
     }
    ],
    "q": {
@@ -3991,28 +3913,26 @@
     "去公园跑步",
     "去学校上课",
     "在家看报纸"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
     {
      "s": "",
-     "zh": "为了保护环境，我们公司从这个月开始不再提供一次性的杯子，请大家自己带杯子来上班。",
-     "en": "To protect the environment, from this month our company no longer provides disposable cups. Please bring your own cup to work."
+     "zh": "为了保护环境，我们公司从这个月开始不再提供纸杯，请大家自己带杯子来上班。",
+     "en": "To protect the environment, from this month our company no longer provides paper cups. Please bring your own cup to work."
     }
    ],
    "q": {
-    "zh": "公司为什么不提供一次性杯子了？",
-    "en": "Why does the company no longer provide disposable cups?"
+    "zh": "公司为什么不提供纸杯了？",
+    "en": "Why does the company no longer provide paper cups?"
    },
    "opts": [
     "为了保护环境",
     "杯子太贵了",
     "大家不喜欢",
     "杯子用完了"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4031,8 +3951,7 @@
     "多看书",
     "上语言课",
     "多看电影"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4051,8 +3970,7 @@
     "半个小时",
     "两个小时",
     "十分钟"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4071,8 +3989,7 @@
     "个子很高",
     "不喜欢运动",
     "每天很早回家"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4091,8 +4008,7 @@
     "夏天",
     "冬天",
     "什么时候都一样"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4111,8 +4027,7 @@
     "没有车了",
     "地铁更便宜",
     "想锻炼身体"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4131,8 +4046,7 @@
     "跳舞",
     "讲故事",
     "表演京剧"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4151,8 +4065,7 @@
     "做得快",
     "用好的油",
     "菜的价格"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4171,8 +4084,7 @@
     "那时工作少",
     "机票便宜",
     "公司要求的"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4191,8 +4103,7 @@
     "一句也不会说",
     "只会写汉字",
     "只会用手指"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4211,8 +4122,7 @@
     "不喝水",
     "工作太累",
     "吃得太少"
-   ],
-   "pending": true
+   ]
   },
   {
    "say": [
@@ -4231,8 +4141,7 @@
     "很安静",
     "不开门",
     "人很少"
-   ],
-   "pending": true
+   ]
   }
  ]
 }

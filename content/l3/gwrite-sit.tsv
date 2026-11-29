@@ -1,6 +1,5 @@
-# pending
 # situations for Write it (GR3): point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English (shown instead of the direct translation)
-# the first line "# pending" keeps them off the site until their DeepSeek/Qwen review is applied; delete it then and rebuild
+# reviewed by DeepSeek on 29 Nov 2026 (fixes applied). New situations for HSK 4–5 go in their own file with a first line "# pending" until reviewed
 g3-1	请把书放在桌子上。	Your friend is holding your book and looking for somewhere to put it. Ask them to put it on the table.
 g3-1	我把门关上了。	Your mom calls and asks if you closed the door when you left. Say you closed it.
 g3-1	请把门打开。	Your hands are full of shopping bags. Ask your roommate to open the door.
@@ -26,7 +25,7 @@ g3-7	只有每天学习，我才能学好。	Your mom asks why you study every s
 g3-8	除了他，大家都来了。	The teacher asks if the whole class is here. Say everyone came except him.
 g3-8	除了米饭，我还要鱼。	You've ordered rice and the waiter asks if there's anything else. Say besides rice you want fish too.
 g3-8	除了茶，我什么都不喝。	Your host offers juice, coffee and beer. Say you drink nothing except tea.
-g3-9	为了学汉语，他去中国。	A friend asks why your cousin is moving to China. Say it's in order to learn Chinese.
+g3-9	为了学汉语，他去中国。	A friend asks why your cousin is going to China. Say it's in order to learn Chinese.
 g3-9	为了不迟到，我起得很早。	Your roommate is surprised you got up at five. Say you got up early so as not to be late.
 g3-9	为了买手机，他每天工作。	Someone asks why your teenage brother works every day. Say it's to buy a phone.
 g3-10	他为我们做了饭。	Your mom asks who cooked dinner. Say Dad cooked a meal for you all.
@@ -38,7 +37,7 @@ g3-11	我想看关于动物的电影。	Your friend asks what kind of film you w
 g3-12	根据地图，银行在前面。	You and a friend are lost. Check the map and tell them the bank is ahead.
 g3-12	根据老师说的，考试在星期五。	A classmate missed class and asks when the test is. Say it's on Friday, according to the teacher.
 g3-12	根据地图，商店在左边。	Your friend asks which way the shop is. Look at the map and say it's on the left.
-g3-13	我想喝茶或者咖啡。	Your host asks what you'd like to drink. Say tea or coffee, either is fine.
+g3-13	我想喝茶或者咖啡。	Your host asks what you'd like to drink. Say tea or coffee.
 g3-13	你想坐火车还是坐飞机？	You're planning a trip with a friend. Ask if they want to go by train or by plane.
 g3-13	我星期一或者星期二去。	Your friend asks when you're going to the bank. Say Monday or Tuesday.
 g3-14	先洗手，再吃饭。	Your little brother grabs food with dirty hands. Tell him to wash his hands first, then eat.
@@ -48,7 +47,7 @@ g3-15	他一边吃饭一边看电视。	Your mom asks what your brother is doing
 g3-15	我一边做作业，一边听音乐。	Your dad asks how you can study with headphones on. Say you listen to music while doing homework.
 g3-15	她一边走路，一边打电话。	Your friend asks where your sister is. Say she's outside talking on the phone while walking.
 g3-16	她又高又漂亮。	Your friend asks what your new classmate looks like. Say she's both tall and pretty.
-g3-16	这个菜又便宜又好吃。	Your friend asks why you like this restaurant's noodles. Say they're both cheap and tasty.
+g3-16	这个菜又便宜又好吃。	Your friend asks why you like this restaurant's dishes. Say they're both cheap and tasty.
 g3-16	房间又大又干净。	Your mom asks about your new hotel room. Say it's both big and clean.
 g3-17	他今天又迟到了。	Your boss asks where your colleague is. He was late yesterday too. Say he's late again today.
 g3-17	请再说一遍。	Your teacher reads a sentence you didn't catch. Ask her to say it once more.
@@ -95,7 +94,7 @@ g3-30	这本书很容易看懂。	A classmate asks if the book you're reading is
 g3-31	我听不懂。	A stranger speaks to you very fast in a dialect. Tell them you can't understand.
 g3-31	你看得清楚吗？	You're showing a photo on your phone to your grandma. Ask if she can see it clearly.
 g3-31	我看不清楚。	The words on the board are very small. Tell the teacher you can't see clearly.
-g3-32	他跑进来了。	Your mom asks what happened when your little brother heard the ice cream van. Say he ran in.
+g3-32	他跑进来了。	You are inside. Your little brother was playing outside and heard the ice cream van. Tell your mom he ran in.
 g3-32	请说下去。	Your friend stops in the middle of an interesting story. Ask them to keep talking.
 g3-32	他回来了。	Your mom asks if your dad is back from work. Say he's come back.
 g3-33	孩子们向老师跑去了。	Your friend asks what the children did when the teacher arrived. Say they ran toward the teacher.
