@@ -52,6 +52,7 @@ const startState = () => {
   await page.click('.scr-quiz .btn.pri.big');
   await page.waitForSelector('.fb.bad');
   check(/needs 把/.test(await page.textContent('.fb')), 'a sentence without 把 is marked wrong at once, naming the pattern');
+  check(/我很好/.test(await page.textContent('.fb-mine')), 'the wrong answer shows what you wrote (Yours)');
 
   // the model answer: right straight away
   check(await openWrite(), 'another Write it');

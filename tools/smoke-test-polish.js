@@ -35,8 +35,13 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.evaluate(() => window.shanlu.go('greview')); await page.waitForTimeout(300);
   const lab = await page.evaluate(() => ({ scr: window.shanlu.state.screen, h: (document.querySelector('.res-h') || {}).textContent, btn: [...document.querySelectorAll('.res-act .btn')].map(b => b.textContent.trim()) }));
   check(lab.scr === 'greview' && /all caught up/.test(lab.h) && lab.btn.some(b => /Practise points anyway/.test(b)) && lab.btn.some(b => /grammar points/.test(b)), 'with nothing due, Grammar review shows the all-caught-up page, not a lobby (' + JSON.stringify(lab) + ')');
-  await page.evaluate(() => window.shanlu.startGrammarReview(true)); await page.waitForTimeout(300);
-  check(/No tones needed/.test(await page.locator('.tone-note').innerText()), 'Grammar review says tones are not needed');
+  // the note shows only on questions where you type pinyin (not on Build it or choice cards)
+  const typedAt = await page.evaluate(() => { const a = window.shanlu; for (let i = 0; i < 40; i++) { a.startGrammarReview(true); const k = a.quizQs.findIndex(q => q.type === 'type' || q.type === 'cloze'); if (k >= 0) { a.setState({ qi:k }); return k; } } return -1; });
+  await page.waitForTimeout(300);
+  check(typedAt >= 0 && /No tones needed/.test(await page.locator('.tone-note').innerText()), 'Grammar review says tones are not needed on a typed question');
+  const noteOnOther = await page.evaluate(() => { const a = window.shanlu; const k = a.quizQs.findIndex(q => q.type !== 'type' && q.type !== 'cloze' && q.type !== 'write'); if (k < 0) return null; a.setState({ qi:k }); return true; });
+  await page.waitForTimeout(200);
+  if (noteOnOther) check(!(await page.isVisible('.tone-note')), 'no tone note on a question without typing');
   const fit = await page.evaluate(() => ({ doc: document.documentElement.scrollHeight, vh: innerHeight, am: document.querySelector('.app').classList.contains('am') }));
   check(fit.am && fit.doc <= fit.vh + 1, 'the Grammar review session fits the phone screen without page scrolling (' + fit.doc + ' of ' + fit.vh + ')');
   // lantern progress like the word Review

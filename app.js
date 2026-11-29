@@ -3019,16 +3019,21 @@
         nbTrG:trG, nbHasTrG:trG.length > 0, nbPracG:this.practiseTrickyGrammar,
       };
     };
+    // what the learner answered on a checked question (tiles joined with `sep`), for the "Yours:" line and the Ask / mistakes context
+    quizYours = (q0, sep) => {
+      const S = this.state; if (!q0) return '';
+      const lab = (id) => { const o = (q0.options || []).find(x => x.id === id); return o ? String(o.label) : ''; };
+      if (q0.type === 'mc' || q0.type === 'listen') return lab(S.qchoice);
+      if (q0.type === 'order') return (S.qpicked || []).map(i => q0.tiles[i]).join(sep);
+      if (q0.type === 'spot') return q0.tokens && q0.tokens[S.qchoice] != null ? 'tapped “' + q0.tokens[S.qchoice] + '”' : '';
+      return S.qtyped || '';
+    };
     askMistakeCtx = () => {
       const S = this.state;
       if ((S.screen === 'review' || S.screen === 'quiz') && S.qchecked && !S.qcorrect && this.quizQs.length) {
         const q0 = this.quizQs[Math.min(S.qi, this.quizQs.length - 1)];
         const lab = (id) => { const o = (q0.options || []).find(x => x.id === id); return o ? String(o.label) : ''; };
-        let yours = '';
-        if (q0.type === 'mc' || q0.type === 'listen') yours = lab(S.qchoice);
-        else if (q0.type === 'order') yours = (S.qpicked || []).map(i => q0.tiles[i]).join(' ');
-        else if (q0.type === 'spot') yours = q0.tokens && q0.tokens[S.qchoice] != null ? 'tapped “' + q0.tokens[S.qchoice] + '”' : '';
-        else yours = S.qtyped || '';
+        const yours = this.quizYours(q0, ' ');
         const word = q0.rv ? itemOf(q0.rit).zh : ''; const b = word ? BANK[word] : null;
         const kind = S.screen === 'review' ? 'review' : isG(S.qmode) ? 'grammar' : 'test';
         const right = [q0.type === 'mc' || q0.type === 'listen' ? lab(q0.correct) : '', q0.reveal, q0.py].filter((x, i, a) => x && a.indexOf(x) === i).join(' / ');
@@ -7480,7 +7485,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         rPct:(S.rtotal ? Math.round(S.rdone / S.rtotal * 100) : 0) + '%',
         lants:(() => { const lit = S.rtotal ? Math.floor(S.rdone / S.rtotal * 10) : 0; return Array.from({ length:10 }, (_, i) => ({ cls:i < lit ? 'lit' : (i === lit ? 'now' : '') })); })(),
         rmissList:(S.rmiss || []).map(zh => ({ zh })), hasRmiss:(S.rmiss || []).length > 0,
-        toneNote:tonesOptional() ? 'Tones are optional for you in typed pinyin.' : 'Tones count in typed pinyin: nǐ or ni3.', toneNoteCls:tonesOptional() ? 'opt' : '', qToneShow:S.qmode === 'greview',
+        toneNote:tonesOptional() ? 'Tones are optional for you in typed pinyin.' : 'Tones count in typed pinyin: nǐ or ni3.', toneNoteCls:tonesOptional() ? 'opt' : '', qToneShow:S.qmode === 'greview' && isTyped,   // only where you type pinyin
         rrunShow:(S.rrun || 0) >= 3, rrunText:(S.rrun || 0) + ' right in a row',
         emptyNew:!S.rcomplete && S.rq.length === 0 && startedCount === 0 && lrnCount === 0,
         hasCalib:!!calText, calText,
@@ -7536,6 +7541,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         onType:(e) => { if (!this.state.qchecked && !this.state.qself) this.setState({ qtyped:e.target.value }); },
         onEnter:(e) => { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229 && !e.repeat && !this.state.qself) this.primary(); },
         playQ:() => this.sayAi(q0.audio || '', 'q'), listenCls:pc('q'),
+        // a wrong answer keeps what you put in view next to the right one (on phones the card above can be scrolled out of sight)
+        fbMine:S.qchecked && !S.qcorrect ? this.quizYours(q0, q0.type === 'order' && /[\u3400-\u9fff]/.test((q0.tiles || []).join('')) ? '' : ' ') : '', hasFbMine:!!(S.qchecked && !S.qcorrect && this.quizYours(q0, '')),
         showCheck:!S.qchecked && !S.qself, checkLabel:S.qbusy ? 'Checking…' : (q0.type === 'write' && !aiReadyNow() && !String(S.qtyped || '').trim()) ? 'Show the answer' : 'Check',
         // Write it (GR3): Say it, check yourself (no AI, or the AI could not be reached), the situation's plain meaning after the answer
         wrIs:q0.type === 'write', wrMicShow:q0.type === 'write' && !S.qchecked && !S.qself && this.hasMicNow(), wrMic:this.wrMic, wrMicCls:S.wrListen ? 'on' : '', wrMicLabel:S.wrListen ? 'Listening… tap to stop' : (S.asrBusy && q0.type === 'write') ? 'Working it out…' : 'Say it',
