@@ -429,3 +429,9 @@ Each claim was checked before anything changed; replacements were level-checked 
 - First full run of `check-all.sh` with the dataset in a while (it is not in CI). Found and fixed: HSK 5 words in HSK 4 options (玩具 → 花, 年纪 → 年龄 in two reading items; 博物馆 → 图书馆 in the p4-rain-plan question); words whose pinyin was spaced now written solid (`lexicon-words.tsv`: 大人们, 平平安安, 场边, 剧场, 用心, 票价, 一点点, 生活费, 发票, 开头, 音乐会); split on purpose (`lexicon-split.tsv`): 一方面 (yì fāngmiàn), 大笔 (一大笔钱), 天地 (一天一天地), 日夜 (only in a deliberately wrong option); waived: word notes that point ahead to a higher-level word (差点儿, 极其, 剧场, 不然, 要不然, 居然).
 - Pinyin engine: quotes now stick to their words and quoted speech starts with a capital (shuō: "Xièxie." instead of shuō: " xièxie. "). This changed 14 live items, mostly HSK 5 reading texts.
 - The 37 "meaning" warnings per level at HSK 4 and 5 are all in listening passages and were read one by one: dropped subjects, 了/要 without an English match, embedded questions with 吗. None needs a change.
+
+### 29 Nov 2026, DeepSeek review of the 14 new Tell them apart sets
+DeepSeek read `tellapart-new-2026-11-28.md` and raised 7 points; Alvin also listened to the audio short list from the 29 Nov audio check and found nothing wrong.
+- Applied: 这个汉语怎么说 is unnatural (DeepSeek's fix 这个用汉语怎么说 needs 用, HSK 3, so the card is now 你[怎么]知道的？); 最后 also accepted in 我找了很久，最后找到了我的手机; the 原来 explanation now gives its "originally" sense too (one card already accepted it); 我确实不想去 is also natural, so that card became 他说他不累，[其实]他很累 (确实 would mean agreeing with him); 如果 also accepted on the two remaining 万一…呢 cards.
+- Rejected: write 二月 as èr yuè. The site writes month names as one word everywhere (lexicon-words.tsv: 一月…十二月, èryuè), as dictionaries do for 正月 zhēngyuè; changing one card would make it inconsistent.
+- The 14 sets are live (no longer pending): HSK 1 6 sets, HSK 2 6, HSK 3 9, HSK 4 6, HSK 5 6.
