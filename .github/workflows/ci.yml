@@ -1,6 +1,7 @@
 # Checks for Shanlu. Fast ones first (a few seconds), then the browser ones.
-# The word/sentence content checks (tools/check-all.sh) need the HSK dataset, which lives outside this repository, so they are run by hand
-# (see CONTENT-CHECKS.md) and are not part of this workflow.
+# The word/sentence content checks (tools/check-all.sh without the browser part) run in the "content" job: it fetches the HSK dataset
+# (drkameleon/complete-hsk-vocabulary) at a fixed commit, rebuilds every data file and checks every sentence, then fails if the rebuilt
+# files differ from the ones committed (content edited without running the builders).
 name: checks
 
 on:
@@ -17,6 +18,9 @@ concurrency:
 
 permissions:
   contents: read
+
+env:
+  HSK_DATASET_REF: 7ac65bf1a6387d35f1ade478906172a19311c7f9   # the dataset commit the checks were last run against; move it on purpose, not by accident
 
 jobs:
   fast:
@@ -43,6 +47,34 @@ jobs:
         run: npm run test:unit
       - name: Worker tests (friends server, in a local Cloudflare simulator)
         run: npm run test:worker
+
+  content:
+    name: Content checks (levels, pinyin, meaning, every sentence)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      # the same versions the data files were built with: another jieba or pypinyin can cut or read a sentence differently
+      - run: pip install --quiet pypinyin==0.55.0 jieba==0.42.1
+      - name: Fetch the HSK dataset
+        run: |
+          git clone --quiet https://github.com/drkameleon/complete-hsk-vocabulary ../hsk-dataset
+          git -C ../hsk-dataset checkout --quiet ${{ env.HSK_DATASET_REF }}
+      - name: Rebuild the data and check every sentence
+        run: bash tools/check-all.sh ../hsk-dataset/complete.json --no-browser
+      - name: The committed data files match a fresh build
+        run: |
+          if ! git diff --quiet; then
+            git diff --stat | tail -20
+            echo "These files change when the builders run: run  bash tools/check-all.sh ../hsk-dataset/complete.json --no-browser  and commit them."
+            exit 1
+          fi
 
   browser:
     name: Browser tests (${{ matrix.name }})

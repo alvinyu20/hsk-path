@@ -40,30 +40,56 @@ def have(file):
     return only_remote() or os.path.exists(os.path.join(AUDIO, file))
 
 
-def fetch(limit=0):
+def in_shard(f, shard):
+    """shard = (k, n): this file belongs to part k of n (split by the file name, which is a hash, so the parts come out even)"""
+    if not shard:
+        return True
+    k, n = shard
+    return int(os.path.basename(f)[:6], 16) % n == k
+
+
+def parse_shard(s):
+    if not s:
+        return None
+    k, n = (int(x) for x in s.split('/'))
+    assert 0 <= k < n, s
+    return (k, n)
+
+
+def fetch(limit=0, shard=None):
     r = remote()
     if not r:
         print('audio/r2.json does not exist: the recordings are in audio/ already'); return 0
     idx = json.load(open(os.path.join(AUDIO, 'index.json'), encoding='utf-8'))
-    todo = sorted({f for f in idx.values() if not os.path.exists(os.path.join(AUDIO, f))})
+    todo = sorted({f for f in idx.values() if in_shard(f, shard) and not os.path.exists(os.path.join(AUDIO, f))})
     if limit:
         todo = todo[:limit]
-    bad = 0
-    for i, f in enumerate(todo):
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(f):
         try:
             with urllib.request.urlopen(r['base'] + 'audio/' + f, timeout=30) as resp:
                 data = resp.read()
             open(os.path.join(AUDIO, f), 'wb').write(data)
+            return 0
         except Exception as e:
-            bad += 1
             print('could not download', f, e)
-        if (i + 1) % 500 == 0:
-            print('%d of %d' % (i + 1, len(todo)))
+            return 1
+    bad = 0
+    with ThreadPoolExecutor(8) as ex:
+        for i, b in enumerate(ex.map(one, todo)):
+            bad += b
+            if (i + 1) % 1000 == 0:
+                print('%d of %d' % (i + 1, len(todo)), flush=True)
     print('downloaded %d recordings (%d failed)' % (len(todo) - bad, bad))
     return 1 if bad else 0
 
 
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'fetch':
-        sys.exit(fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 0))
+        # fetch [limit] [--shard k/n]
+        rest = sys.argv[2:]; shard = None
+        if '--shard' in rest:
+            i = rest.index('--shard'); shard = parse_shard(rest[i + 1]); del rest[i:i + 2]
+        sys.exit(fetch(int(rest[0]) if rest else 0, shard))
     print(__doc__)

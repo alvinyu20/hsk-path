@@ -67,22 +67,47 @@ class Asr:
         return (res[0].get('text', '') if res else '') or ''
 
 
-def items():
-    """-> [(key, text, file)] for every recording in audio/index.json (key starts with "m|" for the man's voice)"""
+def items(shard=None):
+    """-> [(key, text, file)] for every recording in audio/index.json (key starts with "m|" for the man's voice); shard (k, n) = only part k of n"""
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    from audiostore import in_shard
     idx = json.load(open(os.path.join(AUDIO, 'index.json'), encoding='utf-8'))
     out = []
     for k, f in idx.items():
         p = os.path.join(AUDIO, f)
-        if os.path.exists(p):
+        if in_shard(f, shard) and os.path.exists(p):
             out.append((k, k[2:] if k.startswith('m|') else k, p))
     return out
+
+
+def merge(files, out):
+    res = {'model': 'funasr paraformer-zh', 'when': time.strftime('%Y-%m-%d'), 'checked': 0, 'ok': 0, 'skipped': 0,
+           'remade': 0, 'remade_keys': [], 'homophone': {}, 'differs': {}, 'extra': {}, 'unsure': {}}
+    for f in files:
+        r = json.load(open(f, encoding='utf-8'))
+        for k in ('checked', 'ok', 'skipped'):
+            res[k] += r.get(k, 0)
+        for k in ('homophone', 'differs', 'extra', 'unsure'):
+            res[k].update(r.get(k, {}))
+    json.dump(res, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+    print('merged %d parts: checked %d: %d ok, %d same sounds, %d DIFFER, %d with extra sounds, %d unsure, %d skipped'
+          % (len(files), res['checked'], res['ok'], len(res['homophone']), len(res['differs']), len(res['extra']), len(res['unsure']), res['skipped']))
+    for k, h in list(res['differs'].items())[:80]:
+        print('  DIFFERS %s  heard: %s' % (k, h))
 
 
 def main(asr=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--shard', default='', help='k/n: check only part k of n (the workflow runs the parts side by side)')
+    ap.add_argument('--out', default=os.path.join(AUDIO, 'verify.json'))
+    ap.add_argument('--merge', nargs='+', help='join the result files of the parts into --out, then stop')
     a = ap.parse_args()
-    todo = items()
+    if a.merge:
+        return merge(a.merge, a.out)
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    from audiostore import parse_shard
+    todo = items(parse_shard(a.shard))
     if a.limit:
         todo = todo[:a.limit]
     asr = asr or Asr()
@@ -104,7 +129,7 @@ def main(asr=None):
             res[st][key] = heard
         if (n + 1) % 100 == 0:
             print('  %d / %d  (%.0f s)' % (n + 1, len(todo), time.time() - t0), flush=True)
-    json.dump(res, open(os.path.join(AUDIO, 'verify.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+    json.dump(res, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     print('checked %d: %d ok, %d same sounds, %d DIFFER, %d with extra sounds, %d unsure, %d skipped'
           % (res['checked'], res['ok'], len(res['homophone']), len(res['differs']), len(res['extra']), len(res['unsure']), res['skipped']))
     for k, h in list(res['differs'].items())[:60]:

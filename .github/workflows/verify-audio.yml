@@ -3,11 +3,12 @@ name: Audio verify
 # Listens to every recording with an open Chinese speech recogniser (FunASR paraformer-zh) and compares what it heard with the text we meant.
 # Needs no key and costs nothing. Writes audio/verify.json; review/audio-check.html then shows the flagged ones first ("Checker flagged first").
 # It cannot check tones and can be helped by sentence context, so "ok" is good news, not proof: see the top of tools/verify-audio.py.
+# The ~22,000 recordings are split into 6 parts checked side by side (one part takes about 30 minutes); a last job joins the results.
 on:
   workflow_dispatch:
     inputs:
       limit:
-        description: 'Check at most this many (0 = all; try 20 first to see it works)'
+        description: 'Check at most this many per part (0 = all; try 5 first to see it works)'
         default: '0'
 
 permissions:
@@ -19,7 +20,11 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,19 +36,38 @@ jobs:
         run: |
           pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet funasr modelscope pypinyin
-      - name: Download the recordings if they live in the R2 bucket (B4; does nothing while they are in audio/)
-        run: python3 tools/audiostore.py fetch
-      - name: Check the recordings
+      - name: Download this part's recordings from the R2 bucket (B4; does nothing while they are in audio/)
+        run: python3 tools/audiostore.py fetch --shard ${{ matrix.part }}/6
+      - name: Check this part's recordings
         env:
           LIMIT: ${{ inputs.limit }}
-        run: python3 tools/verify-audio.py --limit "$LIMIT"
-      - name: Save the result
-        if: always()
+        run: python3 tools/verify-audio.py --limit "$LIMIT" --shard ${{ matrix.part }}/6 --out verify-part-${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verify-part-${{ matrix.part }}
+          path: verify-part-${{ matrix.part }}.json
+          retention-days: 3
+
+  save:
+    needs: verify
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: verify-part-*
+          merge-multiple: true
+          path: parts
+      - name: Join the parts and save audio/verify.json
         run: |
+          ls parts
+          [ "$(ls parts/*.json 2>/dev/null | wc -l)" -eq 6 ] || { echo "a part is missing: audio/verify.json is left as it was"; exit 1; }
+          python3 tools/verify-audio.py --merge parts/*.json --out audio/verify.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add audio/verify.json
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Audio verify: speech-recogniser check of the recordings (made by the Audio verify workflow)"
-          git pull --rebase -q
-          git push
+          for try in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
