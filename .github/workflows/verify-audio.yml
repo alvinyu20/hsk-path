@@ -3,7 +3,9 @@ name: Audio verify
 # Listens to every recording with an open Chinese speech recogniser (FunASR paraformer-zh) and compares what it heard with the text we meant.
 # Needs no key and costs nothing. Writes audio/verify.json; review/audio-check.html then shows the flagged ones first ("Checker flagged first").
 # It cannot check tones and can be helped by sentence context, so "ok" is good news, not proof: see the top of tools/verify-audio.py.
-# The ~22,000 recordings are split into 6 parts checked side by side (one part takes about 30 minutes); a last job joins the results.
+# The ~22,000 recordings are split into 8 parts (by the first hex digit of the file name) checked side by side; a last job joins the results.
+# Recordings come from the R2 bucket through its S3 API (secrets R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, variable R2_BUCKET):
+# the public r2.dev address rate-limits a bulk download (429).
 on:
   workflow_dispatch:
     inputs:
@@ -24,7 +26,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5]
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,12 +40,21 @@ jobs:
           pip install --quiet funasr modelscope pypinyin
       - name: Download this part's recordings from the R2 bucket (B4; does nothing while they are in audio/)
         env:
-          LIMIT: ${{ inputs.limit }}
-        run: python3 tools/audiostore.py fetch "$LIMIT" --shard ${{ matrix.part }}/6
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          PART: ${{ matrix.part }}
+        run: |
+          [ -f audio/r2.json ] || { echo "the recordings are in audio/ already"; exit 0; }
+          inc=""; for d in $(seq 0 15); do [ $((d % 8)) -eq "$PART" ] && inc="$inc --include $(printf %x $d)*.mp3"; done
+          aws s3 sync "s3://$R2_BUCKET/audio/" audio/ --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" --exclude '*' $inc --only-show-errors
+          ls audio/*.mp3 | wc -l
       - name: Check this part's recordings
         env:
           LIMIT: ${{ inputs.limit }}
-        run: python3 tools/verify-audio.py --limit "$LIMIT" --shard ${{ matrix.part }}/6 --out verify-part-${{ matrix.part }}.json
+        run: python3 tools/verify-audio.py --limit "$LIMIT" --shard ${{ matrix.part }}/8 --out verify-part-${{ matrix.part }}.json
       - uses: actions/upload-artifact@v4
         with:
           name: verify-part-${{ matrix.part }}
@@ -64,7 +75,7 @@ jobs:
       - name: Join the parts and save audio/verify.json
         run: |
           ls parts
-          [ "$(ls parts/*.json 2>/dev/null | wc -l)" -eq 6 ] || { echo "a part is missing: audio/verify.json is left as it was"; exit 1; }
+          [ "$(ls parts/*.json 2>/dev/null | wc -l)" -eq 8 ] || { echo "a part is missing: audio/verify.json is left as it was"; exit 1; }
           python3 tools/verify-audio.py --merge parts/*.json --out audio/verify.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

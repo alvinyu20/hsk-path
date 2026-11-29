@@ -41,18 +41,19 @@ def have(file):
 
 
 def in_shard(f, shard):
-    """shard = (k, n): this file belongs to part k of n (split by the file name, which is a hash, so the parts come out even)"""
+    """shard = (k, n): this file belongs to part k of n. Split by the first hex digit of the file name (a hash), so a part is a set of
+    name patterns ('0*', '8*' for part 0 of 8) that `aws s3 sync --include` can fetch too; n = 2, 4, 8 or 16 gives even parts."""
     if not shard:
         return True
     k, n = shard
-    return int(os.path.basename(f)[:6], 16) % n == k
+    return int(os.path.basename(f)[0], 16) % n == k
 
 
 def parse_shard(s):
     if not s:
         return None
     k, n = (int(x) for x in s.split('/'))
-    assert 0 <= k < n, s
+    assert 0 <= k < n <= 16, s
     return (k, n)
 
 
@@ -78,7 +79,7 @@ def fetch(limit=0, shard=None):
             print('could not download', f, e)
             return 1
     bad = 0
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:   # the public r2.dev address rate-limits (429); the workflows use the S3 API instead
         for i, b in enumerate(ex.map(one, todo)):
             bad += b
             if (i + 1) % 1000 == 0:
