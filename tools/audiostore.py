@@ -68,7 +68,9 @@ def fetch(limit=0, shard=None):
 
     def one(f):
         try:
-            with urllib.request.urlopen(r['base'] + 'audio/' + f, timeout=30) as resp:
+            # the bucket's public address answers 403 to Python's default User-Agent, so say who we are
+            req = urllib.request.Request(r['base'] + 'audio/' + f, headers={'User-Agent': 'Mozilla/5.0 (Shanlu audio check)', 'Accept': 'audio/mpeg,*/*'})
+            with urllib.request.urlopen(req, timeout=30) as resp:
                 data = resp.read()
             open(os.path.join(AUDIO, f), 'wb').write(data)
             return 0
