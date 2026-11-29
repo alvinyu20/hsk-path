@@ -101,7 +101,6 @@ My top 3 were Word chain, Sentence snap and the daily puzzle. (The brainstorm al
 ### First visit (new friends)
 | # | Item | Effort |
 |---|---|---|
-| N3 | **Fewer screens before the first word** (about 11 taps today). Options: cut the six guide cards to 2–3 and turn the rest into one-line tips; show the Home Screen card on the 2nd visit only; ask for the name and study group after the first session. Alvin chose the current order on 13 Nov, so offer these as options. | S–M |
 | N7 | **A planned first week** through Today's plan rows. The sounds row is done; the rest isn't. No new Home sections. | S–M |
 | N9 | **QR code** of the personal link in Friends, for moving to a new device. | S–M |
 | N10 | **"Tomorrow" line and reminder opt-in:** the first session's result says what tomorrow holds, plus "remind me tomorrow?" (F1 is built now, so this is unblocked). | S |
@@ -111,7 +110,6 @@ My top 3 were Word chain, Sentence snap and the daily puzzle. (The brainstorm al
 ### Journey (a fun side game that brings him back daily; Chinese learning inside it is a low priority)
 | # | Item | Effort |
 |---|---|---|
-| J1 | **Travel all ready stops at once:** a quick montage, then a summary card. Today 30 ready stops means 30 trips. | S–M |
 | X6 | **Road events:** about 1 stop in 12 brings a small event (tea with a local +60 coins, a street snack, a rainy postcard, a festival). | M |
 | X7 | **"While you were studying" unpack:** coins earned since the last visit pour out when the Journey opens. | S–M |
 | X8 | **Region ranks** at 25 / 50 / 75 / 100% (游客 / 旅人 / 本地人 / 海南通). | S–M |
@@ -127,7 +125,6 @@ My top 3 were Word chain, Sentence snap and the daily puzzle. (The brainstorm al
 | J13 | **Friend meet-ups** when two friends are in the same region. | M |
 | J14 / F6 | **Festival stops and events** tied to real dates (check the 2027 Spring Festival date). | M each |
 | F3 | **"Order it" at dishes:** a 30-second mini-dialogue at Feast dishes. | M |
-| D3 | **Graded reading on postcards:** 3–5 sentences at the reader's level. Pilot with the 52 Hainan stops. | L |
 | J2 | **A small Chinese moment per stop.** Low priority. | S–M each |
 
 ### Speed and infrastructure
@@ -155,10 +152,10 @@ My top 3 were Word chain, Sentence snap and the daily puzzle. (The brainstorm al
 | F5 🟡 | **1.5× club on the friends board.** The achievements exist; the board comparison doesn't. | S |
 | F7 | **Weekly recap card.** | S–M |
 | F8 | **Combo meter in Review** (auto-graded cards only; risk: it rewards speed). | S |
-| F9 | **Listening radio:** hands-free, with lock-screen controls. | M |
 | G | **Wild ideas:** a comprehension meter, label your home, the AI chat steering to due words, a subtitle player, mountain seasons, an own domain. | M–L |
 
 ### Parked (only if Alvin brings them up)
+- Taken off the list by Alvin on 29 Nov: fewer first-visit screens (N3), travel all ready stops at once (J1), graded reading on postcards (D3), listening radio (F9). Don't re-propose.
 - The Fill it first-letter hint. Photos for the 387 dishes without one. An og:image share preview. An own domain.
 
 ### Done since the 26 Nov handoff
