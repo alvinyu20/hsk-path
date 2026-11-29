@@ -5620,14 +5620,17 @@
         out.pthSub = nDone + ' of ' + nTotal + ' stops done · ' + wStart + ' of ' + wTotal + ' words started';
         out.pthPct = (nTotal ? Math.round(nDone / nTotal * 100) : 0) + '%';
         out.pthAllDone = !nxt && nTotal > 0;
-        // the summit: the level exam is the last stop of the path. It opens when the path is nearly done (80%); passing it plants the flag and opens the next level
-        if (EXAMBANK && !ALL && lv === LV) {
-          const frac = nTotal ? nDone / nTotal : 0, passed = LVL.levelPassed(LV), open = passed || frac >= 0.8;
+        // the summit: the level exam is the last stop of every level's path, also in All levels and on another level's tab. It opens when that path
+        // is nearly done (80%; "Open it early" before that); passing it plants the flag and opens the next level. The exam runs on its own level, so
+        // a summit of another level switches to that level first (examAt)
+        const lvExam = window['HSK' + lv + '_EXAM'];
+        if (lvExam && LVL.unlocked(lv)) {
+          const frac = nTotal ? nDone / nTotal : 0, passed = LVL.levelPassed(lv), open = passed || frac >= 0.8, nm = 'HSK ' + lv;
           out.pthSummit = true;
           out.smt = {
-            cls:passed ? 'passed' : open ? 'open' : 'locked', passed, locked:!open, unlocked:open, title:LVN + ' level exam',
-            sub:passed ? LVN + ' is behind you.' + (LV < LVL.MAX_LEVEL ? ' HSK ' + (LV + 1) + ' is open.' : '') : open ? 'You are near the top. Pass listening and reading (' + LVL.PASS_PCT + '% in each) to plant the flag' + (LV < LVL.MAX_LEVEL ? ' and open HSK ' + (LV + 1) + '.' : '.') : 'The summit opens when the path is 80% done. You are at ' + Math.round(frac * 100) + '%.',
-            btn:passed ? 'Take it again' : 'See the exam', go:() => this.go('exam'), early:() => this.go('exam'), art:artUri('summit'), pct:Math.round(frac * 100) + '%', hint:open ? '' : 'Open it early'
+            cls:passed ? 'passed' : open ? 'open' : 'locked', passed, locked:!open, unlocked:open, title:nm + ' level exam',
+            sub:passed ? nm + ' is behind you.' + (lv < LVL.MAX_LEVEL ? ' HSK ' + (lv + 1) + ' is open.' : '') : open ? 'You are near the top. Pass listening and reading (' + LVL.PASS_PCT + '% in each) to plant the flag' + (lv < LVL.MAX_LEVEL ? ' and open HSK ' + (lv + 1) + '.' : '.') : 'The summit opens when the path is 80% done. You are at ' + Math.round(frac * 100) + '%.',
+            btn:passed ? 'Take it again' : 'See the exam', go:() => this.examAt(lv), early:() => this.examAt(lv), art:artUri('summit'), pct:Math.round(frac * 100) + '%', hint:open ? '' : 'Open it early'
           };
         }
         if (nxt) {
@@ -6337,6 +6340,12 @@
       if (LVL.softLock() === open) return;
       prefSet('softLock', open); this.persistNow();
       try { window.location.reload(); } catch (e) {}
+    };
+    // open level n's exam: right here when this page is on level n, otherwise switch to level n (the exam runs on its own level) and open it after the reload
+    examAt = (n) => {
+      if (!ALL && n === LV) { this.go('exam'); return; }
+      try { localStorage.setItem('shanlu-open', 'exam'); } catch (e) {}
+      this.switchLevel(n);
     };
     switchLevel = (n) => {
       if (n === LV) return;
@@ -7690,6 +7699,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
   app.settingsSeed();
   app.settingsApply();
   app.friendsBoot();
+  try { if (localStorage.getItem('shanlu-open') === 'exam') { localStorage.removeItem('shanlu-open'); if (EXAMBANK) app.go('exam'); } } catch (e) {}   // a path summit of another level switched here to take its exam
   if (location.hash === '#review') { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} app.go('review'); }   // opened from a reminder
   app.onbBoot();
   // a failed save raises the banner; the next successful save clears it
