@@ -6,6 +6,7 @@ are easy to mix up. Each card is a sentence with the gap in square brackets, e.g
   set:  id, title, opts (2 or 3), needs (lesson ids that must be passed first, from this level or below), means (one line per option:
         what it means, shown when it is picked by mistake), items
   item: zh (with exactly one [gap]), en, why, also (optional: other options that are just as right here)
+  pending: true on a set keeps it off the site until its AI review is applied (it is still checked; SHANLU_PENDING=1 builds it in)
 Checked: ids unique across levels, lesson ids exist, one gap per sentence and it is an option, `also` are options, and every word
 of the sentence is on the lists of its level or below (the same rule as tools/check-grammar-vocab.py).
 
@@ -182,6 +183,8 @@ def main():
                               'preQ': part_py(pre, True), 'postQ': part_py(post, False)})
             if len(items) < 6:
                 err(where + ': needs at least 6 cards (has %d)' % len(items))
+            if S.get('pending') and not os.environ.get('SHANLU_PENDING'):
+                continue   # new sets wait off the site (checked all the same) until their DeepSeek/Qwen review is applied; SHANLU_PENDING=1 builds them in
             sets.append({'id': sid, 'lv': n, 'title': S['title'], 'opts': opts, 'optPy': [eng.word_py(o).split(' / ')[0] for o in opts],
                          'means': [S['means'][o] for o in opts], 'needs': S['needs'],
                          'needT': [lids[x][1] if x in lids else x for x in S['needs']], 'needL': [lids[x][0] if x in lids else n for x in S['needs']], 'items': items})

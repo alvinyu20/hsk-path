@@ -7827,7 +7827,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "用心",
-       "py": "Yòng xīn"
+       "py": "Yòngxīn"
       },
       {
        "zh": "价格",
@@ -8815,8 +8815,8 @@ window.SHANLU_PASSAGES = {
        "py": "Mǎi piào"
       },
       {
-       "zh": "去博物馆",
-       "py": "Qù bó wù guǎn"
+       "zh": "去图书馆",
+       "py": "Qù túshūguǎn"
       },
       {
        "zh": "上班",
@@ -8844,7 +8844,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "我是三年前来中国留学的，刚来的时候，我只会说“你好”和“谢谢”。",
-     "py": "Wǒ shì sān nián qián lái Zhōngguó liúxué de, gāng lái de shíhou, wǒ zhǐ huì shuō \" nǐ hǎo \" hé \" xièxie \".",
+     "py": "Wǒ shì sān nián qián lái Zhōngguó liúxué de, gāng lái de shíhou, wǒ zhǐ huì shuō \"nǐ hǎo\" hé \"xièxie\".",
      "en": "I came to China to study three years ago. When I first arrived, I could only say \"hello\" and \"thank you\"."
     },
     {
@@ -10317,7 +10317,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "没关系，点“忘记密码”，它会给你的手机发一条短信，里面有几个数字，输入以后就能设置新密码。",
-     "py": "Méiguānxi, diǎn \" wàngjì mìmǎ \", tā huì gěi nǐ de shǒujī fā yì tiáo duǎnxìn, lǐmiàn yǒu jǐ ge shùzì, shūrù yǐhòu jiù néng shèzhì xīn mìmǎ.",
+     "py": "Méiguānxi, diǎn \"wàngjì mìmǎ\", tā huì gěi nǐ de shǒujī fā yì tiáo duǎnxìn, lǐmiàn yǒu jǐ ge shùzì, shūrù yǐhòu jiù néng shèzhì xīn mìmǎ.",
      "en": "No problem. Tap \"forgot password\", and it will send a text message to your phone with a few numbers in it. After you type them in, you can set a new password."
     },
     {
@@ -12621,7 +12621,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "一点点",
-       "py": "Yì diǎn diǎn"
+       "py": "Yìdiǎndiǎn"
       }
      ],
      "line": 5
@@ -12641,7 +12641,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "说“不用了”",
-       "py": "Shuō \" búyòng le \""
+       "py": "Shuō \"búyòng le\""
       },
       {
        "zh": "马上把茶喝完",
@@ -12684,7 +12684,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "学费是学校出的，生活费要靠自己。我打算到那边以后找份工作。",
-     "py": "Xuéfèi shì xuéxiào chū de, shēnghuó fèi yào kào zìjǐ. Wǒ dǎsuàn dào nàbiān yǐhòu zhǎo fèn gōngzuò.",
+     "py": "Xuéfèi shì xuéxiào chū de, shēnghuófèi yào kào zìjǐ. Wǒ dǎsuàn dào nàbiān yǐhòu zhǎo fèn gōngzuò.",
      "en": "The university pays the fees, but I have to cover my living costs myself. I plan to find a job when I get there."
     },
     {

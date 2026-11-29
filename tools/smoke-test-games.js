@@ -82,6 +82,23 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check((await xp()) - xp1 === Math.ceil((8 * 4 + 10) / 2) && /half/.test(await page.locator('.gm-cw').innerText()), 'the same round again today pays half: (32 + 10 perfect) / 2 = 21 (' + ((await xp()) - xp1) + ')' + tag);
     await tap(page.locator('.gm-card .gm-next', { hasText: 'Done' }));
     check(/Best 8 of 8 · played today/.test(await rowOf('都 or 也?').innerText()), 'back on the game page, the set shows its best' + tag);
+    // Your mix-ups: three misses in a set fill a round of their own; getting them right takes them off that set's list
+    await tap(rowOf('都 or 也?').locator('.gm-play'));
+    await page.waitForSelector('.gm-card'); await blur(); await playTo(8, 3);
+    await page.waitForSelector('.gm-score');
+    await tap(page.locator('.gm-card .gm-next', { hasText: 'Done' }));
+    const mixRow = rowOf('Your mix-ups');
+    check(await mixRow.count() === 1 && /3 cards you got wrong before/.test(await mixRow.innerText()), 'Your mix-ups offers the 3 missed cards (' + (await mixRow.innerText()).replace(/\s+/g, ' ') + ')' + tag);
+    await tap(mixRow.locator('.gm-play'));
+    await page.waitForSelector('.gm-card');
+    const mk = await page.evaluate(() => window.shanlu.state.gm.deck.map(c => c.key));
+    check(mk.length === 3 && mk.every(k => /^dou-ye#\d+$/.test(k)), 'the mix-ups round has those 3 cards' + tag);
+    check(/Your mix-ups: 都 or 也\?/.test(await page.locator('body').innerText()), 'each card says which set it is from' + tag);
+    await blur(); await playTo(3);
+    await page.waitForSelector('.gm-score');
+    check(((await pref('ta.dou-ye')).m || []).length === 0 && (await pref('ta.mix')).n === 1, 'getting them right takes them off the set\'s list' + tag);
+    await tap(page.locator('.gm-card .gm-next', { hasText: 'Done' }));
+    check(/Nothing to fix right now/.test(await rowOf('Your mix-ups').innerText()), 'then there is nothing left to fix' + tag);
     // Measure words: waits for its words, then a round of 10 with three choices; misses come back first
     await page.evaluate(() => window.shanlu.gmGame('mw'));
     await page.waitForSelector('.gm-head');
@@ -122,7 +139,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await page.locator('.gm-day').count() === 1, 'the hub shows Game of the day (' + (await page.locator('.gm-day').innerText()).replace(/\s+/g, ' ') + ')' + tag);
     await page.evaluate(() => window.shanlu.go('home')); await page.waitForTimeout(200);
     check(await page.locator('.mw', { hasText: 'Game of the day' }).count() === 1, 'Today offers a Game of the day (' + (await page.locator('.mw', { hasText: 'Game of the day' }).innerText()).replace(/\s+/g, ' ') + ')' + tag);
-    check(await page.evaluate(() => window.shanlu.achMetrics().taRounds === 2), 'the achievements count the rounds' + tag);
+    check(await page.evaluate(() => window.shanlu.achMetrics().taRounds === 4), 'the achievements count the rounds (3 of the set and 1 of mix-ups)' + tag);
     check(errors.length === 0, 'no page errors' + tag + ' ' + errors.join(' | '));
     await ctx.close();
   }

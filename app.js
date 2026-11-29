@@ -418,7 +418,7 @@
   // A card waits until the words of this view's level in it have been started; a set needs TA_MIN ready cards. A round is up to TA_ROUND cards,
   // the ones missed last time first. Saved with the person: 'ta.' + set id = { b: best right, t: cards in that round, n: rounds, m: missed cards, d: day }.
   const GAMES = window.SHANLU_GAMES || { tellapart:{}, mw:{ mws:[], cards:[] } };
-  const TA_ROUND = 8, TA_MIN = 5;
+  const TA_ROUND = 8, TA_MIN = 5, TA_MIX_MIN = 3;
   const TA_SETS = []; Object.keys(GAMES.tellapart || {}).forEach(n => (GAMES.tellapart[n] || []).forEach(s => TA_SETS.push(s)));
   const TA_BY = {}; TA_SETS.forEach(s => { TA_BY[s.id] = s; });
   const taRes = (id) => prefGet('ta.' + id, null);
@@ -4856,7 +4856,7 @@
       { let r125 = 0, r15 = 0;   // speed rungs, kept with the person (every level): 'cr.' + clip, 'psg.' + passage
         Object.keys(PERSON.prefs).forEach(k => { const r = k.indexOf('cr.') === 0 ? clipRung(k.slice(3)) : k.indexOf('psg.') === 0 ? psgRung(prefGet(k, null)) : 0; if (r >= 1.25) r125++; if (r >= 1.5) r15++; });
         m.rung125 = r125; m.rung15 = r15; }
-      { let rounds = 0, perfect = 0; TA_SETS.forEach(s => { const r = taRes(s.id); if (r && r.n) { rounds += r.n; if (r.t && r.b === r.t) perfect++; } }); m.taRounds = rounds; m.taPerfect = perfect; }
+      { let rounds = 0, perfect = 0; TA_SETS.forEach(s => { const r = taRes(s.id); if (r && r.n) { rounds += r.n; if (r.t && r.b === r.t) perfect++; } }); rounds += ((taRes('mix') || {}).n || 0); m.taRounds = rounds; m.taPerfect = perfect; }
       { let p = 0; for (let n = 1; n <= LVL.MAX_LEVEL; n++) { const r = mwRes(n); if (r && r.t && r.b === r.t) p++; } m.mwPerfect = p;
         m.qfSteps = NUMS ? NUMS.STEPS.filter(st => ((qfRes(st.id) || {}).b || 0) >= QF_PASS).length : 0; }
       m.clips = Math.max(clipsSaved, (S.clipBest || []).filter(x => x > 0).length); m.hubs = Math.max(hubsSaved, HUBS.filter(h => h.words.length && h.words.every(w => started(S.ws[w.zh]))).length);
@@ -5203,6 +5203,23 @@
     };
     // Quick-fire: you type what you heard (numbers.js reads the typed answer into the same form as the card's key)
     qfCard = (id) => { const c = NUMS.card(id, TOPL); return { key:c.key, step:id, pre:'', post:'', a:c.label, also:[], zh:c.zh, py:c.py, preQ:'', postQ:'', en:c.en, why:c.why, audio:true, typed:true, hint:c.hint, say:c.zh, opts:[] }; };
+    // "Your mix-ups": the cards you got wrong in any open set (res.m), plus a couple from sets tied to your tricky grammar points, in one round
+    taMixPool = (S) => {
+      const tl = {}; this.trickyGrammarIds().forEach(pid => { const p = gptReg()[pid]; if (p) tl[p.lesson] = 1; });
+      const out = [];
+      TA_SETS.filter(s => s.lv <= TOPL).forEach(s => {
+        const info = this.taInfo(S, s); if (!info.ready) return;
+        const m = ((taRes(s.id) || {}).m || []).filter(i => info.open.indexOf(i) >= 0);
+        m.forEach(i => out.push({ s, i, miss:true }));
+        if (s.needs.some(l => tl[l])) shuffle(info.open.filter(i => m.indexOf(i) < 0)).slice(0, 2).forEach(i => out.push({ s, i, miss:false }));
+      });
+      return out;
+    };
+    taMixOpen = () => {
+      const pool = this.taMixPool(this.state); if (pool.length < TA_MIX_MIN) return;
+      const deck = shuffle(pool.filter(x => x.miss)).concat(shuffle(pool.filter(x => !x.miss))).slice(0, TA_ROUND);
+      this.gmStart('ta', 'mix', shuffle(deck).map(x => Object.assign(this.taCard(x.s, x.i), { key:x.s.id + '#' + x.i, sid:x.s.id, set:x.s.title })));
+    };
     gmStart = (kind, id, deck) => {
       this.stopNative();
       this.setState({ gm:{ view:'play', kind, id, deck, qi:0, pick:-1, ans:[], py:false, t0:Date.now(), minRate:0, inp:'', err:'' } });
@@ -5276,7 +5293,13 @@
       const day = this.gmOfDay(S); let dayBonus = 0;
       if (day && day.key === pkey && !day.paid) { dayBonus = GM_DAY; prefSet('gmDay', Object.assign({}, prefGet('gmDay', {}), { paid:1 })); }
       gain += dayBonus;
-      if (g.kind === 'ta') prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, m:g.ans.filter(a => !a.ok).map(a => a.key), d:today }));
+      if (g.kind === 'ta' && g.id === 'mix') {
+        // the mix-ups round updates each set's list of cards to fix: right ones leave it, wrong ones stay
+        const by = {}; g.ans.forEach(a => { const [sid, i] = String(a.key).split('#'); (by[sid] = by[sid] || []).push({ i:+i, ok:a.ok }); });
+        Object.keys(by).forEach(sid => { const r = taRes(sid) || {}; let m = (r.m || []).slice();
+          by[sid].forEach(x => { m = m.filter(j => j !== x.i); if (!x.ok) m.push(x.i); }); prefSet('ta.' + sid, Object.assign({}, r, { m })); });
+        prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, d:today }));
+      } else if (g.kind === 'ta') prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, m:g.ans.filter(a => !a.ok).map(a => a.key), d:today }));
       else if (g.kind === 'mw') {
         const k = Object.assign({}, mwK()); g.ans.forEach(a => { k[a.key] = a.ok ? (k[a.key] || 0) + 1 : 0; });
         prefSet('mwk', k); prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, d:today }));
@@ -5289,7 +5312,7 @@
       this.setState({ gm:Object.assign({}, g, { view:'done', right, gain, coin:g.coin }), xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(1, Math.round((Date.now() - g.t0) / 60000)) });
     };
     taNext = () => this.gmNext();
-    gmAgain = () => { const g = this.state.gm; if (!g) return; if (g.kind === 'ta') this.taOpen(g.id); else if (g.kind === 'mw') this.mwOpen(g.id); else this.qfOpen(g.id); };
+    gmAgain = () => { const g = this.state.gm; if (!g) return; if (g.kind === 'ta' && g.id === 'mix') this.taMixOpen(); else if (g.kind === 'ta') this.taOpen(g.id); else if (g.kind === 'mw') this.mwOpen(g.id); else this.qfOpen(g.id); };
     taHub = () => { this.stopNative(); this.setState({ gm:{ view:'hub' } }); try { window.scrollTo(0, 0); } catch (e) {} };
     gmGame = (kind) => { this.stopNative(); this.setState({ gm:{ view:'game', game:kind, more:false } }); if (this.state.screen !== 'games') this.go('games'); else { try { window.scrollTo(0, 0); } catch (e) {} } };
     gmBackTo = () => { const g = this.state.gm; if (g && g.kind) this.gmGame(g.kind); else this.taHub(); };
@@ -5317,7 +5340,7 @@
       return { key:r.key, kind:r.kind, title:r.title, sub:r.sub, go:r.go, done:!!(r.res && r.res.d === today), paid:!!(memo && memo.d === today && memo.key === r.key && memo.paid) };
     };
     gamesVals = (S) => {
-      const out = { isGames:false, gmHub:false, gmPage:false, gmPlay:false, gmDone:false, gmTiles:[], gmRows:[], gmLocked:[], gmOpts:[], gmBreak:[], gmMissed:[], qfSpeeds:[], gmDots:[] };
+      const out = { isGames:false, gmMixShow:false, gmMixReady:false, gmHub:false, gmPage:false, gmPlay:false, gmDone:false, gmTiles:[], gmRows:[], gmLocked:[], gmOpts:[], gmBreak:[], gmMissed:[], qfSpeeds:[], gmDots:[] };
       if (S.screen !== 'games') return out;
       const g = S.gm || { view:'hub' };
       const today = ymd(new Date());
@@ -5355,7 +5378,7 @@
       };
       if ((g.view === 'play' || g.view === 'done') && g.deck && g.deck.length) {
         const G = GAME[g.kind]; const n = g.deck.length;
-        const what = g.kind === 'ta' ? (TA_BY[g.id] || {}).title : g.kind === 'mw' ? 'HSK ' + g.id : (NUMS.STEPS.find(x => x.id === g.id) || {}).title;
+        const what = g.kind === 'ta' ? (g.id === 'mix' ? 'Your mix-ups' + (g.view === 'play' && g.deck && g.deck[g.qi] && g.deck[g.qi].set ? ': ' + g.deck[g.qi].set : '') : (TA_BY[g.id] || {}).title) : g.kind === 'mw' ? 'HSK ' + g.id : (NUMS.STEPS.find(x => x.id === g.id) || {}).title;
         Object.assign(out, { isGames:true, gmCls:G.cls, gmGlyph:G.glyph, gmKick:G.name, gmWhat:what, gmBack:this.gmBackTo, gmBackText:G.name,
           gmDots:g.deck.map((c, i) => ({ cls:i < g.ans.length ? (g.ans[i].ok ? 'ok' : 'miss') : i === g.qi && g.view === 'play' ? 'now' : '' })) });
         if (g.view === 'play') {
@@ -5404,6 +5427,10 @@
       if (g.view === 'game' && GAME[g.game]) {
         const k = g.game, G = GAME[k], rows = rowsOf(k);
         const open = rows.filter(r => r.ready), locked = rows.filter(r => !r.ready);
+        // Tell them apart: "Your mix-ups" sits above the sets (not counted as one of them) once you have played a round
+        const mixN = k === 'ta' ? this.taMixPool(S).length : 0, mixRes = taRes('mix'), anyTa = k === 'ta' && (mixN > 0 || TA_SETS.some(s => { const r = taRes(s.id); return r && r.n; }));
+        Object.assign(out, { gmMixShow:anyTa, gmMixReady:mixN >= TA_MIX_MIN, gmMixGo:this.taMixOpen, gmMixBtn:mixRes && mixRes.n ? 'Again' : 'Play',
+          gmMixSub:mixN >= TA_MIX_MIN ? Math.min(mixN, TA_ROUND) + ' cards you got wrong before, from every set' : mixN ? mixN + ' of ' + TA_MIX_MIN + ' cards so far: the ones you get wrong in any set come back here' : 'Nothing to fix right now. Nice.' });
         Object.assign(out, { isGames:true, gmPage:true, gmCls:G.cls, gmGlyph:G.glyph, gmName:G.name, gmBlurb:G.blurb, gmCoinLine:coinLine(k), gmBack:this.taHub,
           gmRows:open, gmNoOpen:!open.length, gmProg:open.length + ' of ' + rows.length + ' open', gmProgW:Math.round(open.length / Math.max(1, rows.length) * 100) + '%',
           gmLocked:g.more ? locked : (k === 'qf' ? locked.slice(0, 1) : []), gmHasMore:locked.length > (k === 'qf' ? 1 : 0) && !g.more,

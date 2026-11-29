@@ -4315,3 +4315,4 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .nb-trg-l{display:flex;flex-direction:column;gap:10px;margin-top:10px}
 .nb-trg-i{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
 .nb-trg-i .formula{margin:0}
+.gm-row.gm-mix{border:1.5px dashed var(--amber);border-radius:14px;padding-left:12px;padding-right:12px}

@@ -4604,8 +4604,8 @@ window.HSK4_EXAM = {
      "py": "Diànnǎo"
     },
     {
-     "zh": "很多玩具",
-     "py": "Hěn duō wán jù"
+     "zh": "很多花",
+     "py": "Hěn duō huā"
     }
    ]
   },
@@ -4713,7 +4713,7 @@ window.HSK4_EXAM = {
     },
     {
      "zh": "票价太贵",
-     "py": "Piào jià tài guì"
+     "py": "Piàojià tài guì"
     },
     {
      "zh": "天气不好",
@@ -4740,8 +4740,8 @@ window.HSK4_EXAM = {
      "py": "Tā shuōhuà hěn kèqi"
     },
     {
-     "zh": "他年纪大",
-     "py": "Tā nián jì dà"
+     "zh": "他年龄大",
+     "py": "Tā niánlíng dà"
     },
     {
      "zh": "他工资高",

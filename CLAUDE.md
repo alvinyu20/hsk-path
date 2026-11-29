@@ -42,7 +42,7 @@ Template syntax: `<sc-if value>`, `<sc-for list as x>`, `{{holes}}`, `data-on-cl
   - `content/l5/exam-5-writing.json`: does not round-trip; edit it with text replacement only.
 
 ## Commands
-- Fresh sandbox: the builders need `pip install --break-system-packages pypinyin jieba`. `../hsk-dataset/complete.json` is optional (checks fall back to the official lists): to run one level's steps without it, run the commands of that level in `check-quick.sh` by hand with `--dataset /nonexistent`.
+- Fresh sandbox: the builders need `pip install --break-system-packages pypinyin jieba`. Get `../hsk-dataset/complete.json` with the clone below; the checks are weaker without it (on 28 Nov the first run with it in a while found problems that had slipped through).
 - After **any** site change: `node tools/build-site.js`. It stamps versions and `sw.js` and adds `lang="zh-Hans"` to `.zh` elements. CI runs `--check` and fails if this step was skipped.
 - Pick the smallest check that covers the change (`tools/check-quick.sh`, which prints only the last lines):
   - `sh tools/check-quick.sh ui` for app.js, index.html or styles.css
@@ -57,7 +57,8 @@ Template syntax: `<sc-if value>`, `<sc-for list as x>`, `{{holes}}`, `data-on-cl
 - New listening passages (E4) carry `"pending": true` in `content/listening-passages.json` until their DeepSeek/Qwen review is applied: `build-passages.py` checks them but leaves them out of the site. To check them and make the pack: `SHANLU_PENDING=1 python3 tools/build-passages.py`, run that level's `dump-sentences.js` + `check-content.py` lines from `check-quick.sh`, `python3 tools/make-passages-review.py 4 --pending`, then **build again without the variable**. After the review: delete `pending`, rebuild (the Path gains stops, so `smoke-test-path.js`/`smoke-test-l5.js` counts change) and record them (`audio.yml` scope `passages`, one level at a time).
 - Next unseen review round: `python3 tools/make-review-unseen.py <round>`.
 - Review packs for other additions: `python3 tools/make-review-parts.py` (colour cuts, look-alikes) and `python3 tools/make-review-additions.py <git ref before the additions>` (new exam items and speaking scenes).
-- After editing a `tellapart.json` or `measure-words.json`: `python3 -W ignore tools/build-games.py` (it also does the level check; `--check` in `check-quick.sh ui`).
+- After editing a `tellapart.json` or `measure-words.json`: `python3 -W ignore tools/build-games.py` (it also does the level check; `--check` in `check-quick.sh ui`). New Tell them apart sets carry `"pending": true` (checked, but off the site) until their DeepSeek review is applied: `SHANLU_PENDING=1 python3 -W ignore tools/build-games.py` checks them, `python3 tools/make-review-tellapart.py` writes the pack (and leaves `data/games.js` without them). After the review: delete `pending` and build. "Your mix-ups" (`taMixPool`/`taMixOpen`, id `mix`) replays missed cards from every open set and updates each set's `m` list.
+- The content checks need `../hsk-dataset/complete.json`: `git clone --depth 1 https://github.com/drkameleon/complete-hsk-vocabulary ../hsk-dataset` (GitHub is reachable from the sandbox). `check-all.sh` needs bash (`check-quick.sh` now calls it that way). CI does not run them, so run `check-quick.sh content` after any content change.
 
 ## Rules that are easy to get wrong
 - **Word levels come from the site's own lists** (`content/hsk*-official-*.txt|tsv`), not from DeepSeek or HSK 2.0 memory. Examples: 红 alone is HSK 5, 因为 HSK 2, 作业 HSK 3, 宾馆 HSK 3, 落 HSK 4, 包括 HSK 5, 居然 HSK 5.

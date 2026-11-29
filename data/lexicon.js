@@ -218,5 +218,16 @@ window.SHANLU_LEXICON = {
 "说不定": "shuōbudìng",
 "就是说": "jiùshìshuō",
 "玩笑": "wánxiào",
-"用不着": "yòngbuzháo"
+"用不着": "yòngbuzháo",
+"大人们": "dàrénmen",
+"平平安安": "píngpíng'ān'ān",
+"场边": "chǎngbiān",
+"剧场": "jùchǎng",
+"用心": "yòngxīn",
+"票价": "piàojià",
+"一点点": "yìdiǎndiǎn",
+"生活费": "shēnghuófèi",
+"发票": "fāpiào",
+"开头": "kāitóu",
+"音乐会": "yīnyuèhuì"
 };

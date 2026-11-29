@@ -3293,7 +3293,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "您带发票了吗？",
-     "py": "Nín dài fā piào le ma?",
+     "py": "Nín dài fāpiào le ma?",
      "en": "Did you bring the receipt?"
     },
     {
@@ -3372,7 +3372,7 @@ window.HSK5_EXAM = {
     },
     {
      "zh": "开头",
-     "py": "Kāi tóu"
+     "py": "Kāitóu"
     },
     {
      "zh": "题目",
@@ -3491,7 +3491,7 @@ window.HSK5_EXAM = {
     {
      "s": "女",
      "zh": "这个周末的音乐会，票买到了吗？",
-     "py": "Zhège zhōumò de yīnyuè huì, piào mǎi dào le ma?",
+     "py": "Zhège zhōumò de yīnyuèhuì, piào mǎi dào le ma?",
      "en": "Did you get tickets for the concert that will be on this weekend?"
     },
     {
@@ -3871,7 +3871,7 @@ window.HSK5_EXAM = {
   {
    "zh": "去年夏天，我和朋友去海边旅游。出发前，我们做了很详细的___，订好了酒店和车票。可是到了那里，天气突然变了，下了三天大雨，我们哪里也去不了。___这样，我们还是玩得很开心，每天在酒店里聊天、打牌。回家的时候，朋友说：“旅行最重要的不是去什么地方，___是和谁一起去。”我觉得他说得很___。___有机会，我们还会再一起去旅行。",
    "full": "去年夏天，我和朋友去海边旅游。出发前，我们做了很详细的计划，订好了酒店和车票。可是到了那里，天气突然变了，下了三天大雨，我们哪里也去不了。尽管这样，我们还是玩得很开心，每天在酒店里聊天、打牌。回家的时候，朋友说：“旅行最重要的不是去什么地方，而是和谁一起去。”我觉得他说得很对。只要有机会，我们还会再一起去旅行。",
-   "py": "Qùnián xiàtiān, wǒ hé péngyou qù hǎibiān lǚyóu. Chūfā qián, wǒmen zuò le hěn xiángxì de jìhuà, dìng hǎo le jiǔdiàn hé chēpiào. Kěshì dào le nàlǐ, tiānqì tūrán biàn le, xià le sān tiān dà yǔ, wǒmen nǎlǐ yě qù bù liǎo. Jǐnguǎn zhèyàng, wǒmen háishi wán de hěn kāixīn, měitiān zài jiǔdiàn lǐ liáo tiān, dǎ pái. Huí jiā de shíhou, péngyou shuō: \" lǚxíng zuì zhòngyào de bú shì qù shénme dìfang, ér shì hé shéi yìqǐ qù. \" wǒ juéde tā shuō de hěn duì. Zhǐyào yǒu jīhuì, wǒmen hái huì zài yìqǐ qù lǚxíng.",
+   "py": "Qùnián xiàtiān, wǒ hé péngyou qù hǎibiān lǚyóu. Chūfā qián, wǒmen zuò le hěn xiángxì de jìhuà, dìng hǎo le jiǔdiàn hé chēpiào. Kěshì dào le nàlǐ, tiānqì tūrán biàn le, xià le sān tiān dà yǔ, wǒmen nǎlǐ yě qù bù liǎo. Jǐnguǎn zhèyàng, wǒmen háishi wán de hěn kāixīn, měitiān zài jiǔdiàn lǐ liáo tiān, dǎ pái. Huí jiā de shíhou, péngyou shuō: \"Lǚxíng zuì zhòngyào de bú shì qù shénme dìfang, ér shì hé shéi yìqǐ qù.\" Wǒ juéde tā shuō de hěn duì. Zhǐyào yǒu jīhuì, wǒmen hái huì zài yìqǐ qù lǚxíng.",
    "en": "In the summer of last year, a friend and I went on a trip to the seaside. Before setting off, we made a very detailed plan and booked the hotel and the tickets. But when we got there, the weather suddenly changed and it rained heavily for three days, so we could not go anywhere. Even so, we still had a lot of fun, chatting and playing cards in the hotel every day. When we went home, my friend said, \"The most important thing about travelling is not where you go but who you go with.\" I think he is quite right. As long as we have the chance, we will go travelling together again.",
    "blanks": [
     [
@@ -4263,7 +4263,7 @@ window.HSK5_EXAM = {
   {
    "zh": "过年是中国最重要的传统节日。每到过年，___离家多远，人们总会想办法回到家人身边。除夕晚上，一家人坐在一起吃饭、聊天，非常热闹。大人们会给孩子们___，___他们在新的一年里平平安安。过年期间，人们还会互相___，说一些好听的话，比如“新年快乐”。这些习惯已经有很多年的历史，反映了中国人对___的重视。",
    "full": "过年是中国最重要的传统节日。每到过年，不管离家多远，人们总会想办法回到家人身边。除夕晚上，一家人坐在一起吃饭、聊天，非常热闹。大人们会给孩子们红包，希望他们在新的一年里平平安安。过年期间，人们还会互相问好，说一些好听的话，比如“新年快乐”。这些习惯已经有很多年的历史，反映了中国人对家庭的重视。",
-   "py": "Guònián shì Zhōngguó zuì zhòngyào de chuántǒng jiérì. Měi dào guònián, bùguǎn lí jiā duō yuǎn, rénmen zǒng huì xiǎng bànfǎ huí dào jiārén shēnbiān. Chúxī wǎnshang, yìjiārén zuò zài yìqǐ chī fàn, liáo tiān, fēicháng rènao. Dà rénmen huì gěi háizimen hóngbāo, xīwàng tāmen zài xīn de yì nián lǐ píng píng'ān ān. Guònián qījiān, rénmen hái huì hùxiāng wèn hǎo, shuō yìxiē hǎotīng dehuà, bǐrú \" xīnnián kuàilè \". Zhèxiē xíguàn yǐjīng yǒu hěn duō nián de lìshǐ, fǎnyìng le Zhōngguórén duì jiātíng de zhòngshì.",
+   "py": "Guònián shì Zhōngguó zuì zhòngyào de chuántǒng jiérì. Měi dào guònián, bùguǎn lí jiā duō yuǎn, rénmen zǒng huì xiǎng bànfǎ huí dào jiārén shēnbiān. Chúxī wǎnshang, yìjiārén zuò zài yìqǐ chī fàn, liáo tiān, fēicháng rènao. Dàrénmen huì gěi háizimen hóngbāo, xīwàng tāmen zài xīn de yì nián lǐ píngpíng'ān'ān. Guònián qījiān, rénmen hái huì hùxiāng wèn hǎo, shuō yìxiē hǎotīng dehuà, bǐrú \"xīnnián kuàilè\". Zhèxiē xíguàn yǐjīng yǒu hěn duō nián de lìshǐ, fǎnyìng le Zhōngguórén duì jiātíng de zhòngshì.",
    "en": "The Chinese New Year is the most important traditional festival in China. Every New Year, however far away from home they are, people always try to get back to their families. On New Year's Eve evening, the whole family sits together to eat and chat, and it is very lively. Adults give the children red envelopes, hoping that they will be safe and well in the new year. During the New Year period, people also greet each other and say some kind words, for example \"Happy New Year\". These customs have a history of many years and reflect how much Chinese people value family.",
    "blanks": [
     [
@@ -4459,7 +4459,7 @@ window.HSK5_EXAM = {
   {
    "zh": "我从小就喜欢踢足球，___个子不高，在学校的球队里总是坐在场边。教练对我说：“个子矮不是问题，___是你有没有努力的决心。”从那以后，我每天比别人多练习一个小时，一年后，我___有机会参加比赛了。这件事让我明白，努力比天分更___。无论遇到什么困难，只要不放弃，就一定会有___。",
    "full": "我从小就喜欢踢足球，可是个子不高，在学校的球队里总是坐在场边。教练对我说：“个子矮不是问题，关键是你有没有努力的决心。”从那以后，我每天比别人多练习一个小时，一年后，我终于有机会参加比赛了。这件事让我明白，努力比天分更重要。无论遇到什么困难，只要不放弃，就一定会有收获。",
-   "py": "Wǒ cóngxiǎo jiù xǐhuan tī zúqiú, kěshì gèzi bù gāo, zài xuéxiào de qiúduì lǐ zǒngshì zuò zàichǎng biān. Jiàoliàn duì wǒ shuō: \" gèzi ǎi bú shì wèntí, guānjiàn shì nǐ yǒu méiyǒu nǔlì de juéxīn. \" cóng nà yǐhòu, wǒ měitiān bǐ biérén duō liànxí yí ge xiǎoshí, yì nián hòu, wǒ zhōngyú yǒu jīhuì cānjiā bǐsài le. Zhè jiàn shì ràng wǒ míngbai, nǔlì bǐ tiānfèn gèng zhòngyào. Wúlùn yùdào shénme kùnnan, zhǐyào bú fàngqì, jiù yídìng huì yǒu shōuhuò.",
+   "py": "Wǒ cóngxiǎo jiù xǐhuan tī zúqiú, kěshì gèzi bù gāo, zài xuéxiào de qiúduì lǐ zǒngshì zuò zài chǎngbiān. Jiàoliàn duì wǒ shuō: \"Gèzi ǎi bú shì wèntí, guānjiàn shì nǐ yǒu méiyǒu nǔlì de juéxīn.\" Cóng nà yǐhòu, wǒ měitiān bǐ biérén duō liànxí yí ge xiǎoshí, yì nián hòu, wǒ zhōngyú yǒu jīhuì cānjiā bǐsài le. Zhè jiàn shì ràng wǒ míngbai, nǔlì bǐ tiānfèn gèng zhòngyào. Wúlùn yùdào shénme kùnnan, zhǐyào bú fàngqì, jiù yídìng huì yǒu shōuhuò.",
    "en": "I have loved playing football since I was a child, but I am not tall, and in the school team I always sat on the sideline. The coach said to me, \"Being short is not the problem; the key is whether you have the determination to work hard.\" From then on, I practised an hour more than the others every day, and a year later I finally had the chance to play in matches. This taught me that hard work is more important than talent. Whatever difficulties you meet, as long as you do not give up, you will certainly gain something.",
    "blanks": [
     [
@@ -5020,7 +5020,7 @@ window.HSK5_EXAM = {
  "R3": [
   {
    "zh": "第一次参加面试的时候，小高非常紧张。负责面试的人突然问他：“你最大的缺点是什么？”他想了想，诚实地回答：“我有时候做事太慢，不过我会认真做好每一件事。”最后，公司给了他这份工作。经理说，诚实比完美的回答更重要。",
-   "py": "Dì yī cì cānjiā miànshì de shíhou, xiǎo gāo fēicháng jǐnzhāng. Fùzé miànshì de rén tūrán wèn tā: \" nǐ zuì dà de quēdiǎn shì shénme? \" tā xiǎng le xiang, chéngshí de huídá: \" wǒ yǒu shíhou zuò shì tài màn, búguò wǒ huì rènzhēn zuò hǎo měi yí jiàn shì. \" zuìhòu, gōngsī gěi le tā zhè fèn gōngzuò. Jīnglǐ shuō, chéngshí bǐ wánměi de huídá gèng zhòngyào.",
+   "py": "Dì yī cì cānjiā miànshì de shíhou, xiǎo gāo fēicháng jǐnzhāng. Fùzé miànshì de rén tūrán wèn tā: \"Nǐ zuì dà de quēdiǎn shì shénme?\" Tā xiǎng le xiang, chéngshí de huídá: \"Wǒ yǒu shíhou zuò shì tài màn, búguò wǒ huì rènzhēn zuò hǎo měi yí jiàn shì.\" Zuìhòu, gōngsī gěi le tā zhè fèn gōngzuò. Jīnglǐ shuō, chéngshí bǐ wánměi de huídá gèng zhòngyào.",
    "en": "When Xiao Gao went to an interview for the first time, he was very nervous. The person doing the interview suddenly asked him, \"What is your biggest weakness?\" He thought for a moment and answered honestly, \"Sometimes I work too slowly, but I will do every task carefully.\" In the end, the company gave him the job. The manager said that honesty is more important than a perfect answer.",
    "q": {
     "zh": "公司为什么给了小高这份工作？",
@@ -5440,7 +5440,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "儿子今年七岁，上个周末，他第一次一个人去超市买牛奶。我们站在门口看着他，心里既担心又骄傲。十分钟以后，他拿着牛奶和找回的零钱，高兴地跑了回来。“妈妈，我是不是长大了？”他问。",
-   "py": "Érzi jīnnián qī suì, shàng ge zhōumò, tā dì yī cì yí ge rén qù chāoshì mǎi niúnǎi. Wǒmen zhàn zài ménkǒu kàn zhe tā, xīnlǐ jì dānxīn yòu jiāo'ào. Shí fēnzhōng yǐhòu, tā ná zhe niúnǎi hé zhǎo huí de língqián, gāoxìng de pǎo le huílái. \" māma, wǒ shì bú shì zhǎngdà le? \" tā wèn.",
+   "py": "Érzi jīnnián qī suì, shàng ge zhōumò, tā dì yī cì yí ge rén qù chāoshì mǎi niúnǎi. Wǒmen zhàn zài ménkǒu kàn zhe tā, xīnlǐ jì dānxīn yòu jiāo'ào. Shí fēnzhōng yǐhòu, tā ná zhe niúnǎi hé zhǎo huí de língqián, gāoxìng de pǎo le huílái. \"Māma, wǒ shì bú shì zhǎngdà le?\" Tā wèn.",
    "en": "My son is seven this year. Last weekend, he went to the supermarket alone for the first time to buy milk. We stood at the door watching him, feeling both worried and proud. Ten minutes later, he came running back happily with the milk and the change. \"Mum, have I grown up?\" he asked.",
    "q": {
     "zh": "孩子回来以后怎么样？",
@@ -5468,7 +5468,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "老师在我的作文本上写了几个字：“你的想法很特别，如果字再写得清楚一点就更好了。”我看了很高兴，因为老师先表扬了我，然后才提出建议。从那以后，我每次写字都很认真。",
-   "py": "Lǎoshī zài wǒ de zuòwén běn shàng xiě le jǐ ge zì: \" nǐ de xiǎngfǎ hěn tèbié, rúguǒ zì zài xiě de qīngchu yì diǎn jiù gèng hǎo le. \" wǒ kàn le hěn gāoxìng, yīnwèi lǎoshī xiān biǎoyáng le wǒ, ránhòu cái tíchū jiànyì. Cóng nà yǐhòu, wǒ měi cì xiě zì dōu hěn rènzhēn.",
+   "py": "Lǎoshī zài wǒ de zuòwén běn shàng xiě le jǐ ge zì: \"Nǐ de xiǎngfǎ hěn tèbié, rúguǒ zì zài xiě de qīngchu yì diǎn jiù gèng hǎo le.\" Wǒ kàn le hěn gāoxìng, yīnwèi lǎoshī xiān biǎoyáng le wǒ, ránhòu cái tíchū jiànyì. Cóng nà yǐhòu, wǒ měi cì xiě zì dōu hěn rènzhēn.",
    "en": "The teacher wrote a few words in my composition book: \"Your ideas are very special, and it would be even better if your handwriting were a bit clearer.\" I was happy to read it, because the teacher praised me first and only then made a suggestion. Since then, I have been very careful every time I write.",
    "q": {
     "zh": "作者为什么看了很高兴？",
@@ -5580,11 +5580,11 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "我以前从来不做饭，总觉得妈妈做饭很简单。直到我一个人在外地工作，才发现做一顿饭有多不容易：要买菜、洗菜、切菜，还要考虑做什么才好吃。现在，每次打电话回家，我都会先说一句“妈妈，您辛苦了”。",
-   "py": "Wǒ yǐqián cónglái bú zuòfàn, zǒng juéde māma zuòfàn hěn jiǎndān. Zhídào wǒ yí ge rén zài wàidì gōngzuò, cái fāxiàn zuò yí dùn fàn yǒu duō bù róngyì: yào mǎi cài, xǐ cài, qiē cài, hái yào kǎolǜ zuò shénme cái hǎochī. Xiànzài, měi cì dǎ diànhuà huí jiā, wǒ dōu huì xiān shuō yí jù \" māma, nín xīnkǔ le \".",
+   "py": "Wǒ yǐqián cónglái bú zuòfàn, zǒng juéde māma zuòfàn hěn jiǎndān. Zhídào wǒ yí ge rén zài wàidì gōngzuò, cái fāxiàn zuò yí dùn fàn yǒu duō bù róngyì: yào mǎi cài, xǐ cài, qiē cài, hái yào kǎolǜ zuò shénme cái hǎochī. Xiànzài, měi cì dǎ diànhuà huí jiā, wǒ dōu huì xiān shuō yí jù \"māma, nín xīnkǔ le\".",
    "en": "I never used to cook and always thought cooking was easy for Mum. Only when I worked alone in another city did I find out how hard it is to make a meal: you have to buy, wash and cut vegetables, and think about what to cook so that it tastes good. Now, every time I call home, I first say \"Mum, you have worked hard\".",
    "q": {
     "zh": "作者为什么对妈妈说“您辛苦了”？",
-    "py": "Zuòzhě wèishénme duì māma shuō \" nín xīnkǔ le \"?",
+    "py": "Zuòzhě wèishénme duì māma shuō \"nín xīnkǔ le\"?",
     "en": "Why does the author say \"you have worked hard\" to Mum?"
    },
    "opts": [
@@ -5972,7 +5972,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "我的邻居是一位退休的老师，他每个周末都免费给楼里的孩子们讲故事。孩子们都很喜欢他，叫他“周爷爷”。",
-   "py": "Wǒ de línjū shì yí wèi tuìxiū de lǎoshī, tā měi ge zhōumò dōu miǎnfèi gěi lóu lǐ de háizimen jiǎng gùshi. Háizimen dōu hěn xǐhuan tā, jiào tā \" zhōu yéye \".",
+   "py": "Wǒ de línjū shì yí wèi tuìxiū de lǎoshī, tā měi ge zhōumò dōu miǎnfèi gěi lóu lǐ de háizimen jiǎng gùshi. Háizimen dōu hěn xǐhuan tā, jiào tā \"zhōu yéye\".",
    "en": "My neighbour is a retired teacher. Every weekend he tells stories to the children in our building for free. The children all love him and call him \"Grandpa Zhou\".",
    "q": {
     "zh": "关于这位邻居，可以知道什么？",

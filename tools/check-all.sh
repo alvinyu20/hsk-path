@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/usr/bin/env bash
 # Runs every content check for a level, in order. Stop at the first failure.
 #
 #   sh tools/check-all.sh /path/to/complete.json            # checks + browser test

@@ -15,7 +15,7 @@ last() { _o=$(mktemp); if "$@" > "$_o" 2>&1; then tail -n 1 "$_o"; rm -f "$_o"; 
 MODE="${1:-ui}"
 DATASET="${2:-../hsk-dataset/complete.json}"
 case "$MODE" in
-  content) sh tools/check-all.sh "$DATASET" --no-browser ;;
+  content) bash tools/check-all.sh "$DATASET" --no-browser ;;
   ui)
     node tools/build-site.js --check
     last node tools/test-sync.js
@@ -138,6 +138,6 @@ case "$MODE" in
     node tools/dump-sentences.js 5 --plain > /tmp/shanlu-sentences-l5-plain.json
     python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l5-plain.json --level 5 --dataset "$DATASET" --plain
     NODE_PATH="$(npm root -g)" node tools/smoke-test-l5.js ;;
-  full) sh tools/check-all.sh "$DATASET" ;;
+  full) bash tools/check-all.sh "$DATASET" ;;
   *) echo "usage: check-quick.sh content|ui|l2|l3|l4|l5|full [dataset]"; exit 2 ;;
 esac

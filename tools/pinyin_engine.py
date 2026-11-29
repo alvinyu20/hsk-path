@@ -334,7 +334,11 @@ class Engine:
                 parts[i] = ('w', p[1], 'yí' if nxt_tone == 4 else 'yì')
         out = ''
         for p in parts:
-            if p[0] == 'p':
+            if p[0] == 'p' and p[1] == '“':
+                out += '"'                        # an opening quote sticks to the word after it: shuō: "Xièxie."
+            elif p[0] == 'p' and p[1] == '”':
+                out = out.rstrip() + '" '         # a closing quote sticks to the word (or full stop) before it
+            elif p[0] == 'p':
                 out += p[2] + ' '
             elif p[0] == 'd':
                 out = out.rstrip() + ' — '
@@ -343,7 +347,8 @@ class Engine:
         out = out.strip()
         for a in (' ,', ' .', ' ?', ' !', ' :', ' ;'):
             out = out.replace(a, a[1])
-        out = re.sub(r'(^|[.?!]\s+|—\s+)([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])', lambda m: m.group(1) + m.group(2).upper(), out)
+        # a capital starts each sentence, also one that starts after a closing quote (…kuàilè." Wǒ…) and quoted speech after a colon (shuō: "Nǐ…)
+        out = re.sub(r'(^"?|[.?!]"?\s+"?|—\s+|:\s+")([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])', lambda m: m.group(1) + m.group(2).upper(), out)
         words = [p[1] for p in parts if p[0] == 'w']
         # tokens for "put the words in order": split merged numbers/suffixes back into the original tokens
         return out, [t for t in toks if t not in P_MAP and t not in ('—', '——')]
