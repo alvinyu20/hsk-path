@@ -1,6 +1,6 @@
 # Notes for Claude: Shanlu (hsk-path)
 
-Read this file first in every session, then `HANDOFF.md` (what's open, what's decided, what to check). It replaces rediscovering the repo. Keep it short and correct: when something here turns out wrong or a new trap is found, fix this file in the same commit.
+Read this file first in every session, then `HANDOFF.md` (what's open, what's decided, what to check). It replaces rediscovering the repo. To add an HSK level (HSK 6 next), follow `ADDING-A-LEVEL.md`. Keep it short and correct: when something here turns out wrong or a new trap is found, fix this file in the same commit.
 
 ## What it is
 - A static HTML/JS HSK 1–5 study site (HSK 3.0 syllabus). It is served by GitHub Pages from `main`, so **a push to main deploys**. Repo `alvinyu20/hsk-path`.
@@ -11,7 +11,7 @@ Read this file first in every session, then `HANDOFF.md` (what's open, what's de
 | Thing | Files |
 |---|---|
 | App shell, all screens (template) | `index.html` (~3.2k lines) |
-| App logic, state `S`, handlers, `renderVals()` | `app.js` (~6k lines); use grep, don't read it whole |
+| App logic, state `S`, handlers, `renderVals()` | `app.js` (~7.7k lines); use grep, don't read it whole |
 | Styles | `styles.css` |
 | Template runtime (morphdom diff) | `runtime.js` |
 | Levels, lock, `MAX_LEVEL`, `PASS_PCT` | `level.js` |
