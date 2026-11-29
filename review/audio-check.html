@@ -31,10 +31,12 @@ button.on{background:#15222b;color:#fff;border-color:#15222b}
 const RISK = new Set('只过了得地还会好行长重数教种发角假号差干都为着'.split(''));
 const KEY = 'shanlu-audio-check';
 let marks = {}; try { marks = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+// where the recordings are: in the R2 bucket once audio/r2.json says "only" (B4), otherwise next to this page in ../audio/
+const AUDB = (() => { try { const x = new XMLHttpRequest(); x.open('GET', '../audio/r2.json', false); x.send(); const r = x.status === 200 ? JSON.parse(x.responseText) : null; return r && r.only && r.base ? r.base + 'audio/' : '../audio/'; } catch (e) { return '../audio/'; } })();
 // every recording, key -> file: audio/index.json (the site's own manifest only lists hashes now), plus any file named after its text
 const M = Object.assign((() => { try { const x = new XMLHttpRequest(); x.open('GET', '../audio/index.json', false); x.send(); return x.status === 200 ? JSON.parse(x.responseText) : {}; } catch (e) { return {}; } })(), window.SHANLU_AUDIO || {});
 const words = [];
-[1, 2, 3].forEach(n => (window['HSK' + n + '_WORDS'] || []).forEach(w => { if (M[w.zh]) words.push({ n, zh: w.zh, py: w.py, en: w.en, file: '../audio/' + (String(M[w.zh]).indexOf('.') >= 0 ? M[w.zh] : encodeURIComponent(w.zh) + '.' + M[w.zh]), risk: [...w.zh].some(c => RISK.has(c)) || w.py.indexOf('/') >= 0 }); }));
+[1, 2, 3].forEach(n => (window['HSK' + n + '_WORDS'] || []).forEach(w => { if (M[w.zh]) words.push({ n, zh: w.zh, py: w.py, en: w.en, file: AUDB + (String(M[w.zh]).indexOf('.') >= 0 ? M[w.zh] : encodeURIComponent(w.zh) + '.' + M[w.zh]), risk: [...w.zh].some(c => RISK.has(c)) || w.py.indexOf('/') >= 0 }); }));
 let VER = { differs: {}, extra: {}, unsure: {}, homophone: {} };
 const a = new Audio();
 const bust = (u) => u + (u.indexOf('?') < 0 ? '?r=' : '&r=') + Date.now();   // a re-made file keeps its name, so ask for a fresh copy every time
@@ -61,7 +63,7 @@ function render() {
   document.getElementById('count').textContent = words.length + ' recorded · ' + (!VER.checked && VER.when ? 'checker: no results yet · ' : '') + (VER.remade ? VER.remade + ' re-made since the check (run Audio verify again) · ' : '') + (VER.checked ? Object.keys(VER.differs).length + ' differ · ' + Object.keys(VER.extra).length + ' with extra sounds · ' + Object.keys(VER.unsure).length + ' unsure (' + VER.ok + ' of ' + VER.checked + ' heard exactly right) · ' : '') + ok + ' ✓ · ' + bad + ' ✗' + (l.length > 1000 ? ' · showing 1000' : '');
 }
 // Lines the checker flagged that are not in the word list (sentences, lab clips, exam lines; "m|" = the man's voice)
-function playKey(k) { a.onended = null; a.src = bust('../audio/' + (String(M[k]).indexOf('.') >= 0 ? M[k] : encodeURIComponent(k) + '.' + M[k])); a.play(); }
+function playKey(k) { a.onended = null; a.src = bust(AUDB + (String(M[k]).indexOf('.') >= 0 ? M[k] : encodeURIComponent(k) + '.' + M[k])); a.play(); }
 function renderRemade() {
   const keys = (VER.remade_keys || []).filter(k => M[k]), byZh = {}; words.forEach(w => { byZh[w.zh] = w; });
   const box = document.getElementById('rlist'); box.textContent = '';
@@ -85,7 +87,7 @@ function renderOthers() {
     r.innerHTML = '<button class="play" aria-label="Play">▶</button><div><span class="zh" style="font-size:18px"></span><small></small></div><div></div>';
     r.querySelector('.zh').textContent = k.replace(/^m\|/, '') + (k.indexOf('m|') === 0 ? '  (man)' : '');
     r.querySelector('small').textContent = '🔍 checker heard “' + String((VER.differs || {})[k] || (VER.extra || {})[k]).replace(/ /g, '') + '”';
-    r.querySelector('.play').onclick = () => { a.onended = null; a.src = bust('../audio/' + (String(M[k]).indexOf('.') >= 0 ? M[k] : encodeURIComponent(k) + '.' + M[k])); a.play(); };
+    r.querySelector('.play').onclick = () => { a.onended = null; a.src = bust(AUDB + (String(M[k]).indexOf('.') >= 0 ? M[k] : encodeURIComponent(k) + '.' + M[k])); a.play(); };
     box.appendChild(r);
   });
 }
