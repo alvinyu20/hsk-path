@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Review pack</title>
+<style>
+  body{font:16px/1.5 system-ui,-apple-system,sans-serif;margin:0;padding:16px;background:#faf8f3;color:#222}
+  .bar{position:sticky;top:0;background:#faf8f3;padding:8px 0 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  button{font:inherit;font-weight:600;padding:12px 20px;border-radius:12px;border:0;background:#b8372b;color:#fff}
+  button.alt{background:#fff;color:#222;border:1px solid #ccc}
+  #msg{color:#3b7a4a;font-weight:600}
+  pre{white-space:pre-wrap;word-break:break-word;font:14px/1.5 ui-monospace,Menlo,monospace;background:#fff;border:1px solid #e3ded3;border-radius:12px;padding:12px}
+  h1{font-size:18px;margin:0}
+</style>
+</head>
+<body>
+<!-- Shows an AI review pack from review/chinese-ai-new-items/ with a Copy button, so it can be pasted into DeepSeek from a phone.
+     Open review/pack.html?f=<file name>, for example ?f=tellapart-new-2026-11-28.md -->
+<div class="bar"><h1 id="t">Review pack</h1><button id="copy">Copy all</button><button class="alt" id="dl">Download</button><span id="msg"></span></div>
+<pre id="body">Loading…</pre>
+<script>
+const f = new URLSearchParams(location.search).get('f') || '';
+const ok = /^[\w.-]+\.md$/.test(f);
+const body = document.getElementById('body'), msg = document.getElementById('msg');
+let text = '';
+document.getElementById('t').textContent = ok ? f : 'Review pack';
+if (!ok) body.textContent = 'Add ?f=<file name> to the address, for example ?f=tellapart-new-2026-11-28.md';
+else fetch('chinese-ai-new-items/' + f, { cache: 'no-store' }).then(r => r.ok ? r.text() : Promise.reject(r.status))
+  .then(t => { text = t; body.textContent = t; msg.textContent = Math.round(t.length / 1000) + 'k characters'; })
+  .catch(e => { body.textContent = 'Could not load ' + f + ' (' + e + ')'; });
+document.getElementById('copy').onclick = async () => {
+  if (!text) return;
+  try { await navigator.clipboard.writeText(text); msg.textContent = 'Copied. Paste it into DeepSeek.'; }
+  catch (e) { const r = document.createRange(); r.selectNodeContents(body); const s = getSelection(); s.removeAllRanges(); s.addRange(r); msg.textContent = 'Selected: tap Copy in the menu.'; }
+};
+document.getElementById('dl').onclick = () => {
+  if (!text) return;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/markdown' })); a.download = f; a.click();
+};
+</script>
+</body>
+</html>
