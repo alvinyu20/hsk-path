@@ -228,6 +228,245 @@
     "满意"
    ],
    "en": "She is very satisfied with the result of this match."
+  },
+  {
+   "words": [
+    "这个",
+    "问题",
+    "比",
+    "那个",
+    "复杂",
+    "得多"
+   ],
+   "en": "This problem is much more complicated than that one.",
+   "pending": true
+  },
+  {
+   "words": [
+    "请",
+    "把",
+    "你的",
+    "护照",
+    "拿",
+    "出来"
+   ],
+   "en": "Please take out your passport.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我",
+    "对",
+    "这里的",
+    "环境",
+    "很",
+    "满意"
+   ],
+   "en": "I am very satisfied with the environment here.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "被",
+    "公司",
+    "送到",
+    "国外",
+    "学习了"
+   ],
+   "en": "He was sent abroad by the company to study.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这本",
+    "小说",
+    "我",
+    "已经",
+    "看了",
+    "三遍"
+   ],
+   "en": "I have already read this novel three times.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我们",
+    "应该",
+    "保护",
+    "我们的",
+    "环境"
+   ],
+   "en": "We should protect our environment.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "连",
+    "一口",
+    "水",
+    "也",
+    "没喝"
+   ],
+   "en": "He did not drink even a mouthful of water.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "终于",
+    "找到",
+    "了",
+    "工作"
+   ],
+   "en": "He has finally found a job.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我",
+    "把",
+    "钥匙",
+    "忘在",
+    "办公室",
+    "了"
+   ],
+   "en": "I left my keys in the office.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这家",
+    "饭馆的",
+    "菜",
+    "越来越",
+    "好吃了"
+   ],
+   "en": "This restaurant's food is getting better and better.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "的",
+    "汉语",
+    "说得",
+    "跟",
+    "中国人",
+    "一样",
+    "好"
+   ],
+   "en": "He speaks Chinese as well as a Chinese person.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这次",
+    "比赛",
+    "一共",
+    "有",
+    "二十个",
+    "人",
+    "参加"
+   ],
+   "en": "Twenty people altogether are taking part in this competition.",
+   "pending": true
+  },
+  {
+   "words": [
+    "请",
+    "大家",
+    "把",
+    "手机",
+    "关上"
+   ],
+   "en": "Please, everyone, switch off your phones.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这件",
+    "事情",
+    "让",
+    "我",
+    "很",
+    "感动"
+   ],
+   "en": "This matter moved me deeply.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "每天",
+    "都",
+    "坚持",
+    "跑步",
+    "半个小时"
+   ],
+   "en": "He keeps up running for half an hour every day.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我",
+    "已经",
+    "习惯",
+    "了",
+    "这里的",
+    "生活"
+   ],
+   "en": "I have already got used to life here.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "因为",
+    "生病",
+    "没有",
+    "参加",
+    "考试"
+   ],
+   "en": "He did not take the exam because he was ill.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这个",
+    "房间",
+    "比",
+    "那个",
+    "大",
+    "一点儿"
+   ],
+   "en": "This room is a little bigger than that one.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我",
+    "打算",
+    "下个月",
+    "去",
+    "国外",
+    "旅游"
+   ],
+   "en": "I plan to travel abroad next month.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "向",
+    "我",
+    "借了",
+    "一本",
+    "书"
+   ],
+   "en": "He borrowed a book from me.",
+   "pending": true
   }
  ],
  "W2": [
@@ -280,6 +519,66 @@
    "zh": "请你准___到，不要迟到。",
    "ans": "时",
    "en": "Please arrive on time and do not be late."
+  },
+  {
+   "zh": "这次考试的成___出来了吗？",
+   "ans": "绩",
+   "en": "Have the results of this exam come out?",
+   "pending": true
+  },
+  {
+   "zh": "我们明天八点在公司门口见___。",
+   "ans": "面",
+   "en": "We will meet at the company entrance at eight tomorrow.",
+   "pending": true
+  },
+  {
+   "zh": "你别着___，慢慢说。",
+   "ans": "急",
+   "en": "Do not worry; take your time.",
+   "pending": true
+  },
+  {
+   "zh": "他的工作经___很丰富。",
+   "ans": "验",
+   "en": "His work experience is very rich.",
+   "pending": true
+  },
+  {
+   "zh": "这个地方的风___非常美。",
+   "ans": "景",
+   "en": "The scenery here is extremely beautiful.",
+   "pending": true
+  },
+  {
+   "zh": "请你把这些材料复___三份。",
+   "ans": "印",
+   "en": "Please photocopy three copies of these materials.",
+   "pending": true
+  },
+  {
+   "zh": "我的电脑出了问题，需要修___。",
+   "ans": "理",
+   "en": "My computer has a problem and needs repairing.",
+   "pending": true
+  },
+  {
+   "zh": "他每天都按___吃药。",
+   "ans": "时",
+   "en": "He takes his medicine on time every day.",
+   "pending": true
+  },
+  {
+   "zh": "为了保护环___，我们应该少开车。",
+   "ans": "境",
+   "en": "To protect the environment, we should drive less.",
+   "pending": true
+  },
+  {
+   "zh": "她对这个结果很失___。",
+   "ans": "望",
+   "en": "She is very disappointed with this result.",
+   "pending": true
   }
  ]
 }

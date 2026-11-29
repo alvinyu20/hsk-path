@@ -1,5 +1,5 @@
 /* A "Write it" answer that is the model answer is right without asking the AI, whether it is in characters or in pinyin with no tones,
- * no spaces, capitals or punctuation. Anything else still goes to the AI.   node tools/test-write-local.js */
+ * no spaces, capitals or punctuation. Anything else goes to the AI (or, with no AI set up, to Check it yourself).   node tools/test-write-local.js */
 const path = require('path');
 const { chromium } = require('playwright');
 const root = path.join(__dirname, '..');
@@ -16,12 +16,12 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   await page.goto(url); await page.waitForTimeout(800);
   const run = (model, typed) => page.evaluate(async ([model, typed]) => {
     const a = window.shanlu; const q = { type:'write', big:'x', gtitle:'t', model, need:'', pt:'g1-svo', gdim:'w' };
-    a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:false, qbusy:false, qerr:'', qtyped:typed, qcorrect:false });
+    a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:false, qbusy:false, qerr:'', qtyped:typed, qcorrect:false, qself:false });
     await a.checkWrite(q);
-    const S = a.state; return { checked:S.qchecked, correct:S.qcorrect, err:S.qerr };
+    const S = a.state; return { checked:S.qchecked, correct:S.qcorrect, err:S.qerr, self:!!S.qself };
   }, [model, typed]);
   const cases = [
-    ['你有手机吗？', 'niyoumeiyoushouji', false],   // a different sentence (你有没有手机): goes to the AI, which is not set up here
+    ['你有手机吗？', 'niyoumeiyoushouji', false],   // a different sentence (你有没有手机): goes to the AI; none is set up here, so you check it yourself (GR3)
     ['你有手机吗？', 'Niyoushoujima', true],
     ['你有手机吗？', 'Nǐ yǒu shǒujī ma?', true],
     ['你有手机吗？', 'ni3 you3 shou3ji1 ma', true],
@@ -35,7 +35,7 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   for (const [m, t, ok] of cases) {
     const r = await run(m, t);
     if (ok) check(r.checked && r.correct, 'right without the AI: ' + t + ' for ' + m);
-    else check(!r.checked && /AI key/.test(r.err), 'not the model answer, goes to the AI: ' + t + ' for ' + m);
+    else check(!r.checked && r.self && !r.err, 'not the model answer, and no AI set up: check it yourself: ' + t + ' for ' + m);
   }
   // a run-on, toneless pinyin answer reaches the AI split into syllables, with the model answer's pinyin beside it (Qwen could not read babarangwomaiyao as one run)
   const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });

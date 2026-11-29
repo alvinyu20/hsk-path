@@ -1,0 +1,230 @@
+# pending
+# situations for Write it (GR3): point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English (shown instead of the direct translation)
+# the first line "# pending" keeps them off the site until their DeepSeek/Qwen review is applied; delete it then and rebuild
+g3-1	请把书放在桌子上。	Your friend is holding your book and looking for somewhere to put it. Ask them to put it on the table.
+g3-1	我把门关上了。	Your mom calls and asks if you closed the door when you left. Say you closed it.
+g3-1	请把门打开。	Your hands are full of shopping bags. Ask your roommate to open the door.
+g3-1	我把衣服洗干净了。	Your mom asks if you've done your laundry. Say you washed the clothes clean.
+g3-2	我的手机被哥哥拿走了。	Your friend asks why you didn't reply to her messages. Explain your older brother took your phone away.
+g3-2	杯子被孩子打坏了。	Your mom asks what happened to her favourite cup. Say the child broke it.
+g3-2	我的蛋糕被哥哥吃了。	You come back to the fridge and your cake is gone. Tell Mom your brother ate it.
+g3-3	如果明天下雨，我就不去。	A friend invites you to a picnic tomorrow. Say you won't go if it rains.
+g3-3	你累的话，就休息吧。	Your friend has been working for hours. Tell them to rest if they're tired.
+g3-3	如果你有时间，就给我打电话。	You're saying goodbye to a friend. Tell them to call you if they have time.
+g3-4	这个菜不但便宜，而且好吃。	A friend asks why you always order the same dish. Say it's not only cheap but also tasty.
+g3-4	她不但会唱歌，而且会跳舞。	You're telling a friend about a talented classmate. Say she can not only sing but also dance.
+g3-4	这个手机不但便宜，而且很好用。	A friend asks whether to buy the phone you have. Say it's not only cheap but also good to use.
+g3-5	我想去，可是没有时间。	A friend invites you on a trip this weekend. Say you'd like to go but have no time.
+g3-5	先吃饭，然后看电影。	You and a friend are planning the evening. Suggest eating first and then watching a film.
+g3-5	我喜欢，可是太贵了。	A shop assistant asks if you like the jacket. Say you like it, but it's too expensive.
+g3-6	只要你努力，就能学好。	Your younger sister says maths is too hard. Tell her that as long as she works hard she can learn it well.
+g3-6	只要天气好，我们就去。	Your kids ask if the beach trip is still on. Say you'll go as long as the weather is good.
+g3-6	只要你在，我就不怕。	Your friend is going with you to the dentist. Say you're not afraid as long as they're there.
+g3-7	只有你多练习，才能说好。	A classmate asks how to get better at speaking. Say only if they practise more can they speak well.
+g3-7	只有你来，我才去。	Your friend wants you to go to a party where you know nobody. Say you'll go only if they come.
+g3-7	只有每天学习，我才能学好。	Your mom asks why you study every single day. Say only by studying every day can you learn it.
+g3-8	除了他，大家都来了。	The teacher asks if the whole class is here. Say everyone came except him.
+g3-8	除了米饭，我还要鱼。	You've ordered rice and the waiter asks if there's anything else. Say besides rice you want fish too.
+g3-8	除了茶，我什么都不喝。	Your host offers juice, coffee and beer. Say you drink nothing except tea.
+g3-9	为了学汉语，他去中国。	A friend asks why your cousin is moving to China. Say it's in order to learn Chinese.
+g3-9	为了不迟到，我起得很早。	Your roommate is surprised you got up at five. Say you got up early so as not to be late.
+g3-9	为了买手机，他每天工作。	Someone asks why your teenage brother works every day. Say it's to buy a phone.
+g3-10	他为我们做了饭。	Your mom asks who cooked dinner. Say Dad cooked a meal for you all.
+g3-10	我为妈妈买了一个礼物。	A friend asks what's in your shopping bag. Say you bought a present for your mom.
+g3-10	他为我开了门。	Your friend asks how you got into the building without a key. Say the guard opened the door for you.
+g3-11	这是一本关于中国的书。	A friend asks what the book you're reading is. Say it's a book about China.
+g3-11	我有一个关于这个词的问题。	After class you go up to the teacher. Say you have a question about this word.
+g3-11	我想看关于动物的电影。	Your friend asks what kind of film you want to see tonight. Say a film about animals.
+g3-12	根据地图，银行在前面。	You and a friend are lost. Check the map and tell them the bank is ahead.
+g3-12	根据老师说的，考试在星期五。	A classmate missed class and asks when the test is. Say it's on Friday, according to the teacher.
+g3-12	根据地图，商店在左边。	Your friend asks which way the shop is. Look at the map and say it's on the left.
+g3-13	我想喝茶或者咖啡。	Your host asks what you'd like to drink. Say tea or coffee, either is fine.
+g3-13	你想坐火车还是坐飞机？	You're planning a trip with a friend. Ask if they want to go by train or by plane.
+g3-13	我星期一或者星期二去。	Your friend asks when you're going to the bank. Say Monday or Tuesday.
+g3-14	先洗手，再吃饭。	Your little brother grabs food with dirty hands. Tell him to wash his hands first, then eat.
+g3-14	我先洗澡，再睡觉。	Your roommate asks if you're going to bed. Say you'll shower first, then sleep.
+g3-14	先想一想，再说。	Your friend is about to answer an important question too quickly. Tell them to think first, then speak.
+g3-15	他一边吃饭一边看电视。	Your mom asks what your brother is doing at dinner. Say he's eating while watching TV.
+g3-15	我一边做作业，一边听音乐。	Your dad asks how you can study with headphones on. Say you listen to music while doing homework.
+g3-15	她一边走路，一边打电话。	Your friend asks where your sister is. Say she's outside talking on the phone while walking.
+g3-16	她又高又漂亮。	Your friend asks what your new classmate looks like. Say she's both tall and pretty.
+g3-16	这个菜又便宜又好吃。	Your friend asks why you like this restaurant's noodles. Say they're both cheap and tasty.
+g3-16	房间又大又干净。	Your mom asks about your new hotel room. Say it's both big and clean.
+g3-17	他今天又迟到了。	Your boss asks where your colleague is. He was late yesterday too. Say he's late again today.
+g3-17	请再说一遍。	Your teacher reads a sentence you didn't catch. Ask her to say it once more.
+g3-17	今天又下雪了。	It snowed yesterday, and this morning it's snowing again. Tell your friend.
+g3-18	雨越下越大。	Your friend wants to wait for the rain to stop. Tell them it's only getting heavier.
+g3-18	她越唱越高兴。	A friend asks how your sister enjoyed karaoke. Say the more she sang, the happier she got.
+g3-18	我越走越累。	You're on a long hike and your friend asks how you're doing. Say the more you walk, the more tired you get.
+g3-19	天越来越冷。	It's late autumn. Tell your friend the weather is getting colder and colder.
+g3-19	我的汉语越来越好。	Your teacher asks how your studying is going. Say your Chinese is getting better and better.
+g3-19	这个城市越来越大。	You return to your hometown after ten years. Say the city is getting bigger and bigger.
+g3-20	他十点才起床。	Your friend asks if your brother had breakfast with you at seven. Say he didn't get up until ten.
+g3-20	我十一点才到家。	Your mom asks why you didn't answer at ten last night. Say you didn't get home until eleven.
+g3-20	他八点才到学校。	The teacher asks why your classmate missed the start of class. Say he only got to school at eight.
+g3-21	我六点就起床了。	Your friend is surprised you're already at the gym. Say you got up as early as six.
+g3-21	我们七点就到了。	Your friend apologises for keeping you waiting. Say you were already there at seven.
+g3-21	他七点就在工作了。	A colleague asks if your boss starts late. Say he's already at work at seven.
+g3-22	我刚到家。	Your friend calls and asks if you can go out now. Say you've only just got home.
+g3-22	电影刚开始。	Your friend arrives at the cinema worried she missed a lot. Tell her the film has just started.
+g3-22	火车刚走。	You run to the platform with your friend and see the train pulling away. Say it has just left.
+g3-23	刚才谁给你打电话？	Your roommate just hung up looking happy. Ask who called them just now.
+g3-23	刚才你去哪儿了？	Your friend reappears after disappearing for ten minutes. Ask where they went just now.
+g3-23	刚才我给你打电话了。	Your friend didn't pick up. When you see them, say you called them just now.
+g3-24	我一直在这里等你。	Your friend finally shows up an hour late. Say you've been waiting here for them all along.
+g3-24	请一直往前走。	A tourist asks you the way to the station. It's straight on. Tell them to keep going straight ahead.
+g3-24	她一直在学汉语。	Someone asks if your sister still studies Chinese. Say she's been studying it all along.
+g3-25	他总是很忙。	Your friend asks why your brother never comes out with you. Say he's always busy.
+g3-25	她总是迟到。	Your colleague asks if your friend will be on time tonight. Say she's always late.
+g3-25	我弟弟总是玩游戏。	Your mom asks what your younger brother does all evening. Say he's always playing games.
+g3-26	我们常常一起吃饭。	Someone asks if you and your neighbour are close. Say you often eat together.
+g3-26	我平时七点起床。	A friend asks what time you usually get up. Say seven.
+g3-26	他一般十点睡觉。	Your friend wants to call your dad at night. Say he usually goes to bed at ten.
+g3-27	他的汉语挺好的。	A friend asks about your classmate's Chinese. Say it's quite good.
+g3-27	我累极了。	You come home after moving house all day. Tell your family you're extremely tired.
+g3-27	我饿极了。	You haven't eaten all day. Tell your friend you're extremely hungry.
+g3-28	他跟我一样高。	Your mom asks how tall your cousin is now. Say he's as tall as you.
+g3-28	我的包跟你的一样。	You notice your friend has the same bag as you. Tell them.
+g3-28	这两个词不同。	Your classmate thinks two words mean the same. Tell them these two words are different.
+g3-29	今天比昨天还冷。	Yesterday was cold, and today is worse. Tell your friend today is even colder.
+g3-29	我的手机比你的便宜。	Your friend asks if your phone cost more than theirs. Say yours was cheaper.
+g3-29	他跑得比我快多了。	Your coach asks why you didn't catch your teammate. Say he runs much faster than you.
+g3-30	汉语不难学。	A friend is afraid to start learning Chinese. Tell them Chinese isn't hard to learn.
+g3-30	冬天容易感冒。	Your little sister wants to go out without a coat in winter. Tell her it's easy to catch a cold in winter.
+g3-30	这本书很容易看懂。	A classmate asks if the book you're reading is hard. Say it's easy to understand.
+g3-31	我听不懂。	A stranger speaks to you very fast in a dialect. Tell them you can't understand.
+g3-31	你看得清楚吗？	You're showing a photo on your phone to your grandma. Ask if she can see it clearly.
+g3-31	我看不清楚。	The words on the board are very small. Tell the teacher you can't see clearly.
+g3-32	他跑进来了。	Your mom asks what happened when your little brother heard the ice cream van. Say he ran in.
+g3-32	请说下去。	Your friend stops in the middle of an interesting story. Ask them to keep talking.
+g3-32	他回来了。	Your mom asks if your dad is back from work. Say he's come back.
+g3-33	孩子们向老师跑去了。	Your friend asks what the children did when the teacher arrived. Say they ran toward the teacher.
+g3-33	请向左走。	A visitor at your office asks where the meeting room is. It's to the left. Tell them.
+g3-33	请向你的家人问好。	You're saying goodbye to a friend going home for the holidays. Ask them to say hello to their family for you.
+g3-34	我学了两年汉语。	A new friend asks how long you've studied Chinese. Say you studied it for two years.
+g3-34	他等了一个小时。	Your friend asks why your brother is in a bad mood. Say he waited for an hour.
+g3-34	她工作了三个小时。	Your dad asks how long your sister has been at her desk. Say she worked for three hours.
+g3-35	我们三年没见面了。	You bump into an old classmate. Say you haven't seen each other for three years.
+g3-35	我一天没吃饭了。	You arrive at a restaurant after a long day of travel. Tell your friend you haven't eaten for a whole day.
+g3-35	他一个月没给我打电话了。	A friend asks if your brother in another city calls much. Say he hasn't called you for a month.
+g3-36	八点以前我必须到。	Your friend asks when you need to be at the office tomorrow. Say you must be there before eight.
+g3-36	吃饭以后，我们去走走。	Your family is planning the evening. Suggest going for a walk after eating.
+g3-36	我回家以后，给你打电话。	Your friend wants to talk tonight. Say you'll call them after you get home.
+g3-37	他开始不喜欢，后来喜欢了。	A friend asks if your brother likes his new school. Say he didn't at first, but later he did.
+g3-37	最后我们到家了。	Your friend asks how your long trip in the snow ended. Say in the end you got home.
+g3-37	我先洗澡，然后睡觉。	Your roommate asks what you're doing next. Say you'll shower first and then go to bed.
+g3-38	我最近很忙。	An old friend asks why you haven't been in touch. Say you've been busy recently.
+g3-38	前天我去了商店。	A friend asks when you last went to the shop. Say you went the day before yesterday.
+g3-38	后天我去商店。	Your roommate asks when you'll do the shopping. Say the day after tomorrow.
+g3-38	我最近很累。	A friend says you look pale. Say you've been tired recently.
+g3-39	你应该多休息。	Your friend has a cold but keeps working late. Tell them they should rest more.
+g3-39	我该走了。	It's getting late at your friend's house. Say you should go now.
+g3-39	你应该给妈妈打电话。	Your friend hasn't called home in weeks. Tell them they should call their mom.
+g3-40	你必须八点来。	Your new assistant asks what time to come tomorrow. Say they must come at eight.
+g3-40	你不用急。	Your friend is rushing to finish your favour. Tell them they don't need to hurry.
+g3-40	你明天不用来。	Your part-time helper asks about tomorrow, but the shop is closed. Say they don't need to come.
+g3-41	你最好多穿一点儿。	Your friend is going out in a T-shirt and it's cold. Say they'd better wear a bit more.
+g3-41	我们最好现在就走。	The traffic is getting bad. Tell your friend you'd better leave now.
+g3-41	我们今天最好别出去。	There's a big storm outside. Say you'd better not go out today.
+g3-42	我只喝水。	Your host offers beer, juice and coffee. Say you only drink water.
+g3-42	我只有十块钱。	Your friend wants to borrow 50 yuan. Say you only have 10.
+g3-42	我们只能在这里等。	The bus is late and there are no taxis. Tell your friend you can only wait here.
+g3-43	他好像不在家。	You ring your friend's doorbell several times and nobody answers. Tell your other friend he seems not to be home.
+g3-43	这个菜看起来很好吃。	The waiter puts a dish in front of you. Say it looks delicious.
+g3-43	看起来要下雨了。	The sky is getting dark. Tell your friend it looks like it's going to rain.
+g3-44	现在大概九点了。	Your friend asks the time but you have no phone. Guess: it's probably nine now.
+g3-44	其实我不是老师。	Someone has been calling you "teacher" all evening. Tell them that actually you're not a teacher.
+g3-44	他当然能来。	Your friend asks if your brother can come to the party. Say of course he can.
+g3-45	火车终于来了。	You've waited an hour on the platform and now the train pulls in. Say it's finally here.
+g3-45	我终于做完了。	You've been working on a big project for weeks. Tell your friend you've finally finished.
+g3-45	我几乎忘了他的名字。	You meet an old classmate and his name only just comes back to you. Tell your friend you almost forgot it.
+g3-46	他突然笑了。	Your friend asks what happened in the quiet meeting. Say your boss suddenly laughed.
+g3-46	我马上就到。	Your friend calls asking where you are. You're just around the corner. Say you'll be there right away.
+g3-46	我一定去。	Your friend invites you to her wedding. Say you'll definitely go.
+g3-47	谁都知道。	Your friend thinks it's a secret that the teacher is leaving. Say everyone knows.
+g3-47	谁都可以来。	Someone asks who's allowed to come to the free concert. Say anyone can come.
+g3-47	我什么都没买。	Your roommate asks what you bought at the mall. Say you didn't buy anything.
+g3-48	你想吃什么就吃什么。	A guest is looking at your full fridge. Tell them to eat whatever they want.
+g3-48	你想去哪儿就去哪儿。	It's your friend's birthday and you're driving. Tell them you'll go wherever they want.
+g3-48	你想吃多少就吃多少。	Your friend asks how many dumplings they can have at your buffet. Say as many as they want.
+g3-49	这里一个人也没有。	You arrive at the park early on a cold morning. Say there's not a single person here.
+g3-49	我一块钱也没有。	Your friend wants you to pay for the drinks, but your wallet is empty. Say you don't have a single yuan.
+g3-49	她一口饭也没吃。	Your mom asks if your sick sister ate dinner. Say she didn't eat a single bite.
+g3-50	我等了一个半小时。	Your friend finally arrives and asks how long you waited. Say an hour and a half.
+g3-50	他半个小时以后到。	The host asks when your friend will arrive. Say in half an hour.
+g3-50	现在是六点半。	Someone asks you the time. It's half past six. Tell them.
+g3-51	这儿有两三个学生。	The teacher calls and asks how many students are in the room. Say there are two or three.
+g3-51	十八岁以上的人可以进去。	You work at a club door and a group asks who can go in. Say people over eighteen may go in.
+g3-51	十八岁以下的人不能进来。	You're at the door of a bar and a young teen tries to come in. Tell them people under 18 cannot come in.
+g3-52	我得走了。	You look at the time during a chat. Say you have to go.
+g3-52	孩子长大了。	You see your neighbour's kid after five years. Say the child has grown up.
+g3-52	我今天晚上得学习。	A friend invites you out tonight, but you have an exam tomorrow. Say you have to study this evening.
+g3-53	我们打篮球打了一个下午。	Your mom asks what you did after school. Say you played basketball all afternoon.
+g3-53	我等你等了很久。	Your friend finally arrives at the café. Tell them you waited for them for a long time.
+g3-53	她做饭做了一个小时。	A guest asks how long your mom spent on dinner. Say she spent an hour cooking.
+g3-54	开学已经两个星期了。	Your grandma asks if school has just started. Say it's been two weeks since school started.
+g3-54	他们结婚十年了。	A friend asks how long your parents' friends have been married. Say ten years.
+g3-54	他来中国一年了。	Someone asks how long your foreign friend has been in China. Say a year.
+g3-55	他一会儿进来，一会儿出去。	Your mom asks why your brother is so restless. Say he keeps coming in and going out.
+g3-55	天气一会儿冷，一会儿热。	A friend asks about the weather in your city this spring. Say it's cold one moment and hot the next.
+g3-55	他一会儿说行，一会儿说不行。	Your friend asks if your boss agreed to your plan. Say one moment he says yes, the next he says no.
+g3-56	我的汉语不比他差。	Your friend says your classmate's Chinese is better than yours. Say yours is no worse than his.
+g3-56	这个包不比那个贵。	Your friend wants the other bag because she thinks this one is pricier. Tell her this bag is no more expensive than that one.
+g3-56	这里的菜不比饭店的差。	Your guest compliments your home cooking. Say the food here is no worse than a restaurant's.
+g3-57	我比他早到十分钟。	Your boss asks who arrived first, you or your colleague. Say you arrived ten minutes earlier than him.
+g3-57	他比我多吃了一碗饭。	Your mom asks why your brother is so full. Say he ate one more bowl of rice than you.
+g3-57	他比我晚来了半个小时。	Your teacher asks when your friend came. Say he came half an hour later than you.
+g3-58	我好像在哪儿见过她。	A woman at the party looks familiar. Tell your friend you think you've seen her somewhere.
+g3-58	你想吃一点儿什么吗？	A friend visits you after work. Ask if they'd like something to eat.
+g3-58	我想给他买一点儿什么。	It's your teacher's last day. Tell your friend you want to buy him something.
+g3-59	我们班来了一个新同学。	Your mom asks what's new at school. Say a new classmate has joined your class.
+g3-59	树上飞走了三只鸟。	You're watching birds with a child. Three birds just flew off the tree. Tell them.
+g3-59	今天我家来了一个客人。	Your friend asks why you can't come out today. Say a guest came to your home.
+g3-60	你不是写完作业了吗？	Your son is still doing homework, though he told you he'd finished. Ask him, surprised.
+g3-60	今天不是你的生日吗？	Your friend is at work as usual, but you thought it was her birthday today. Ask, surprised.
+g3-60	他不是回家了吗？	You see your colleague at his desk, though you thought he'd left. Ask your boss, surprised.
+g3-61	这个问题其实是很简单的。	Your classmate is stuck on a question that looks hard. Tell them it really is simple.
+g3-61	他是会来的。	Your friend worries your brother won't show up. Reassure them that he will come.
+g3-61	学好汉语是不容易的。	A friend thinks they'll be fluent in a month. Tell them learning Chinese well really isn't easy.
+g3-62	急什么？	Your friend is rushing you, but the film starts in an hour. Ask what the hurry is.
+g3-62	哭什么啊？	A child is crying over a small spilled drink. Ask, kindly, what there is to cry about.
+g3-62	怕什么啊？	Your friend is nervous about a small dog. Ask what there is to be afraid of.
+g3-63	这些苹果个个都很大。	You're showing your mom the apples you bought. Say every one of them is big.
+g3-63	他的照片张张都很好看。	A friend asks about your photographer friend's pictures. Say every one is good-looking.
+g3-63	学生们个个都来了。	The principal asks if anyone missed the trip. Say every one of the students came.
+g3-64	请一个一个地进来。	Many students rush to the door of your office. Ask them to come in one at a time.
+g3-64	我的汉语一天一天地好起来了。	Your teacher asks how you're getting on. Say your Chinese is getting better day by day.
+g3-64	我们一点一点地做吧。	Your friend is overwhelmed by a huge task. Suggest you do it little by little.
+g3-65	这件衣服不大不小。	Your friend asks if the shirt fits. Say it's neither too big nor too small.
+g3-65	今天不冷不热。	Your friend asks if they need a coat today. Say it's neither cold nor hot.
+g3-65	他来得不早不晚。	Your boss asks if your colleague was on time for the meeting. Say he arrived neither early nor late.
+g3-66	他看上去很累。	Your friend asks how your dad seemed after his trip. Say he looks tired.
+g3-66	她看上去很年轻。	Your friend is surprised that your aunt is fifty. Say she looks young.
+g3-66	这些菜看上去都很好吃。	You walk into a buffet. Tell your friend all these dishes look delicious.
+g3-67	一般来说，早上锻炼比较好。	A friend asks when's the best time to exercise. Say, generally speaking, the morning is better.
+g3-67	一般来说，周末人比较多。	Your friend wants to visit the museum on Saturday. Say, generally speaking, there are more people at weekends.
+g3-67	一般来说，孩子都喜欢动物。	A friend wonders if their kids will enjoy the zoo. Say, generally speaking, children like animals.
+g3-68	不一会儿，他就来了。	You're telling a friend about waiting for your brother. You called him, and before long he arrived. Tell that part.
+g3-68	不一会儿，客人就到了。	You're telling a story about your party. You'd just finished cleaning, and before long the guests arrived. Tell that part.
+g3-68	不一会儿，菜就做好了。	Your friend asks how fast your mom cooks. Say that before long, the food was ready.
+g3-69	这个电影不怎么样。	Your friend asks if the film you saw last night was good. Say it wasn't great.
+g3-69	这家饭店的菜不怎么样。	A colleague wants to try the new restaurant you went to. Tell them the food isn't great.
+g3-69	我觉得这些照片不怎么样。	Your friend shows you their holiday photos and asks your honest opinion. Say you think they're not great.
+g3-70	从明天起，我每天早上跑步。	You've decided to get fit. Tell your friend that from tomorrow on, you'll run every morning.
+g3-70	从今天起，我不喝酒了。	Your friend offers you a beer. Tell them that from today on, you're not drinking any more.
+g3-70	从现在起，我要努力学习。	You failed a test. Tell your parents that from now on you'll study hard.
+g3-71	在学习上，老师给了我很多帮助。	Someone asks how your teacher helped you. Say she gave you a lot of help with your studies.
+g3-71	在工作上，他很认真。	A friend asks what your boss is like. Say that when it comes to work, he's very serious.
+g3-71	在这件事情上，我同意你。	You and your friend usually disagree, but not this time. Say that on this matter, you agree with them.
+g3-72	对我来说，这个机会非常重要。	Your friend asks why you're nervous about the interview. Say that for you, this chance is very important.
+g3-72	对孩子来说，这本书太难了。	A parent wants to buy a book for their eight-year-old. Say that for children, this book is too hard.
+g3-72	对我来说，健康最重要。	A friend asks why you quit your stressful job. Say that for you, health matters most.
+g3-73	我昨天买的那条裤子在哪儿？	You can't find your new trousers. Ask your roommate where the ones you bought yesterday are.
+g3-73	那个穿红色衣服的女孩儿是谁？	At a party, you notice a girl in red. Ask your friend who she is.
+g3-73	我很喜欢你送给我的那本书。	You meet the friend who gave you a book for your birthday. Tell them you really like it.
+g3-74	我找到我的手机了。	You've been searching for your phone, and now it's in your hand. Tell your friend.
+g3-74	请记住这个号码。	You give your new colleague the boss's number. Ask them to remember it.
+g3-74	我没买到票。	Your friend asks if you got tickets for the sold-out concert. Say you didn't manage to get one.
+g3-75	他考上大学了。	A neighbour asks how your son's exams went. Say he got into university.
+g3-75	我们终于吃上饭了。	You're telling a friend about a long day of travel. Say that in the evening you finally got to eat.
+g3-75	他爱上了一个中国女孩儿。	Your friend asks why your cousin is staying in China. Say he fell in love with a Chinese girl.

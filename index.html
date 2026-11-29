@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=481050e5a7 data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=f9adf791ad data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=41fdbf162f data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=ae6b55baf3 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=cadeceb7bf data/hsk2-listen.js?v=028c098051 data/hsk2-exam.js?v=343eb00a0e data/hsk3-words.js?v=485e257b3f data/hsk3-grammar.js?v=2f4e796d1a data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=ed7af49707 data/hsk3-listen.js?v=72b80b5541 data/hsk3-exam.js?v=887b6a91ac data/hsk4-words.js?v=9ebcc5a250 data/hsk4-grammar.js?v=8c535c3fc2 data/hsk4-webs.js?v=8ff64ecd02 data/hsk4-speak.js?v=deae152b68 data/hsk4-listen.js?v=5225ba2a99 data/hsk4-exam.js?v=44d6d033f3 data/hsk5-words.js?v=3a9ee6dc29 data/hsk5-grammar.js?v=cd8a3a9d5d data/hsk5-webs.js?v=c3a7725f04 data/hsk5-speak.js?v=73d5a24b6f data/hsk5-listen.js?v=f7beda13a4 data/hsk5-exam.js?v=49e83e5c58 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394">
-<meta name="shanlu-version" content="24e3415fd3">
+<meta name="shanlu-version" content="65edeb4875">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=1cffc09cb9">
+<link rel="stylesheet" href="styles.css?v=87aec4328b">
 </head>
 <body>
 <div id="app"></div>
@@ -3196,12 +3196,17 @@
         <div class="kick">{{q.kicker}}</div>
         <h2 class="q-prompt">{{q.prompt}}</h2>
 
-        <sc-if value="{{q.hasBig}}" hint-placeholder-val="{{ true }}"><div lang="zh-Hans" class="zh q-big {{q.bigCls}}">{{q.big}}</div></sc-if>
+        <sc-if value="{{q.hasBigZh}}" hint-placeholder-val="{{ true }}"><div lang="zh-Hans" class="zh q-big {{q.bigCls}}">{{q.big}}</div></sc-if>
+        <sc-if value="{{q.hasBigEn}}" hint-placeholder-val="{{ false }}"><div class="q-big-en">{{q.big}}</div></sc-if>
         <sc-if value="{{q.hasSub}}" hint-placeholder-val="{{ false }}"><div class="q-sub">{{q.sub}}</div></sc-if>
 
         <sc-if value="{{q.isTyped}}" hint-placeholder-val="{{ true }}">
           <input id="answer-input" class="inp {{inpCls}}" type="text" value="{{qtyped}}" placeholder="{{q.placeholder}}" autocomplete="off" aria-label="Your answer" data-on-input="{{onType}}" data-on-keydown="{{onEnter}}">
         </sc-if>
+        <sc-if value="{{wrMicShow}}" hint-placeholder-val="{{ false }}">
+          <div class="wr-tools"><button type="button" class="wr-mic {{wrMicCls}}" data-on-click="{{wrMic}}" aria-label="Say your sentence instead of typing it"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg><span>{{wrMicLabel}}</span></button></div>
+        </sc-if>
+        <sc-if value="{{wrSelfNote}}" hint-placeholder-val="{{ false }}"><p class="wr-note">Write it or say it, then check it yourself against a model answer.</p></sc-if>
 
         <sc-if value="{{q.isPyType}}" hint-placeholder-val="{{ false }}">
           <sc-if value="{{typShow}}" hint-placeholder-val="{{ false }}">
@@ -3258,7 +3263,17 @@
 
       <sc-if value="{{showCheck}}" hint-placeholder-val="{{ true }}">
         <sc-if value="{{hasQerr}}" hint-placeholder-val="{{ false }}"><div class="fb-x" role="alert" style="align-self:flex-end;max-width:520px">{{qerr}}</div></sc-if>
+        <sc-if value="{{wrSelfOffer}}" hint-placeholder-val="{{ false }}"><button type="button" class="linkbtn" style="align-self:flex-end" data-on-click="{{wrSelfGo}}">Check it myself instead</button></sc-if>
         <button class="btn pri big {{checkCls}}" style="align-self:flex-end" aria-disabled="{{checkAria}}" data-on-click="{{check}}">{{checkLabel}}</button>
+      </sc-if>
+      <sc-if value="{{qself}}" hint-placeholder-val="{{ false }}">
+        <div class="wr-self" role="region" aria-label="Check your sentence">
+          <div class="wr-self-h">Check it yourself</div>
+          <sc-if value="{{wrHasMine}}" hint-placeholder-val="{{ true }}"><div class="wr-row"><span class="wr-k">Yours</span><span lang="zh-Hans" class="zh wr-mine">{{wrMine}}</span></div></sc-if>
+          <div class="wr-row"><span class="wr-k">A model answer</span><div class="wr-model"><button type="button" class="nb-hear {{wrHearCls}}" data-on-click="{{wrHear}}" aria-label="Hear the model answer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><div><div lang="zh-Hans" class="zh">{{wrModel}}</div><div class="py">{{wrModelPy}}</div><div class="en">{{wrModelEn}}</div></div></div></div>
+          <p class="wr-q">Does yours say the same thing, with the pattern used the same way? Other wording is fine. {{wrNeed}}</p>
+          <div class="wr-act"><button type="button" class="btn" data-on-click="{{wrNo}}">Not quite</button><button type="button" class="btn pri" data-on-click="{{wrYes}}">Mine works</button></div>
+        </div>
       </sc-if>
       <sc-if value="{{qchecked}}" hint-placeholder-val="{{ false }}">
         <div class="fb {{fbCls}}">
@@ -3570,7 +3585,7 @@
 <script defer src="placement.js?v=8b6f2b8170"></script>
 <script defer src="data/levels-index.js?v=555110ba5a"></script>
 <script defer src="data/hsk1-erhua.js?v=161afeaf51"></script>
-<script defer src="data/lexicon.js?v=1d32b4a55a"></script>
+<script defer src="data/lexicon.js?v=9905d3df36"></script>
 <script defer src="data/char-glosses.js?v=3f467cfcff"></script>
 <script defer src="data/hsk2-preview.js?v=e386a66d12"></script>
 <script defer src="data/hsk3-preview.js?v=1839728984"></script>
@@ -3604,6 +3619,6 @@
 <script defer src="data/confusers.js?v=2d21e34783"></script>
 <script defer src="data/path.js?v=8ede33779e"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=fecacdcb03"></script>
+<script defer src="app.js?v=fc5a5d712f"></script>
 </body>
 </html>

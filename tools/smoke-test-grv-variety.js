@@ -26,10 +26,10 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
     // open the points of one lesson, ask for a review again and again and answer every question; each point keeps its own run of exercises
     const info = await page.evaluate((L) => { const a = window.shanlu; const G = window['HSK' + L + '_GRAMMAR']; const pt = G.points[0]; a.setState({ gres: { [pt.lesson]: 100 } }); return { lesson: pt.lesson, ids: G.points.filter(p => p.lesson === pt.lesson).map(p => [p.id, p.n]) }; }, L);
     const runs = {};
-    for (let i = 0; i < 24; i++) {
+    for (let i = 0; i < 40; i++) {   // Write it comes up too now (it works without an AI since GR3), so more rounds
       const got = await page.evaluate(() => { const a = window.shanlu; a.startGrammarReview(true); return (a.quizQs || []).map(q => ({ id: q.pt, pool: q.gpool, type: q.type })); });
       for (const q of got) {
-        if (q.type === 'write') continue;
+        if (q.type === 'write') { await page.evaluate((o) => window.shanlu.gptRecord(o.id, 'w', true, 'good'), q); continue; }
         (runs[q.id] = runs[q.id] || []).push(q.pool);
         await page.evaluate((o) => window.shanlu.gptRecord(o.id, 'r', true, 'good', o.pool), q);
       }

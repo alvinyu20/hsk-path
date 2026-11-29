@@ -212,6 +212,24 @@ def main():
                 die('gwrite.tsv line %d: the model answer %r does not satisfy its own needs %r' % (n_, f_[2], need))
             sent(f_[2], f_[1])          # the model answer must be made of words of this level
             WRITE.setdefault(f_[0], []).append(dict(en=f_[1], zh=f_[2], need=need))
+    # situations for Write it (GR3): content/gwrite-sit.tsv  =  point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English
+    # (shown instead of the direct translation: "Your friend asks ... Tell them ..."). A file whose first line is "# pending" waits off the site
+    # (checked all the same) until its DeepSeek/Qwen review is applied; SHANLU_PENDING=1 builds it in.
+    sp = os.path.join(levelcfg.CONTENT, 'gwrite-sit.tsv')
+    if os.path.exists(sp):
+        lines_ = open(sp, encoding='utf-8').read().split('\n')
+        use_ = not (lines_ and lines_[0].strip().lower() == '# pending') or os.environ.get('SHANLU_PENDING') == '1'
+        for n_, line in enumerate(lines_, 1):
+            if not line.strip() or line.startswith('#'):
+                continue
+            f_ = line.split('\t')
+            hit = [w_ for w_ in WRITE.get(f_[0], []) if len(f_) == 3 and w_['zh'] == f_[1]]
+            if len(f_) != 3 or not hit or not f_[2].strip():
+                die('gwrite-sit.tsv line %d: need "point<TAB>model answer<TAB>situation", matching a gwrite.tsv line of that point' % n_)
+            if re.search(r'[㐀-鿿]', f_[2]):
+                die('gwrite-sit.tsv line %d: the situation is English only' % n_)
+            if use_:
+                hit[0]['sit'] = f_[2].strip()
     points = []
     for p_ in pts_in:
         nq = sum(len(ix) for ix in p_['src'].values()) + sum(1 for q_ in more_in if q_['p'] == p_['id'])

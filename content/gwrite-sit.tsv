@@ -1,0 +1,128 @@
+# pending
+# situations for Write it (GR3): point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English (shown instead of the direct translation)
+# the first line "# pending" keeps them off the site until their DeepSeek/Qwen review is applied; delete it then and rebuild
+g1-svo	我喝茶。	A friend offers you coffee or tea. Tell them what you drink.
+g1-svo	他喝牛奶。	The waiter asks what your friend drinks. Tell him: milk.
+g1-timeplace	我在家吃饭。	A classmate asks where you eat lunch. Tell them you eat at home.
+g1-timeplace	我们明天去学校。	Your little brother asks if there is school tomorrow. Tell him you are all going to school tomorrow.
+g1-timeplace	妈妈明天去超市。	Your sister wants to know when Mom is going shopping. Say Mom goes to the supermarket tomorrow.
+g1-shi	她是我的同学。	Your mom points at a girl and asks who she is. Tell her she is your classmate.
+g1-shi	我不是老师。	Someone at a party thinks you teach at the school. Tell them you are not a teacher.
+g1-shi	我爸爸是医生。	A new friend asks what your dad does. Tell them he is a doctor.
+g1-shi	这不是我的杯子。	Someone hands you a cup, but it isn't yours. Tell them.
+g1-hen	我今天很忙。	A friend asks if you can chat today. Tell them you are very busy today.
+g1-hen	这个苹果真好吃！	You bite into an apple and it is great. Say so!
+g1-hen	这个菜很好吃。	The cook asks how the dish is. Tell her it is very tasty.
+g1-hen	这个手机太贵了。	A shop assistant shows you a phone. Tell her it is too expensive.
+g1-youdianr	我有点儿冷。	Your friend opens the window and you start to feel chilly. Tell them you are a bit cold.
+g1-youdianr	这个苹果有点儿贵。	At the market, an apple costs more than you hoped. Tell the seller it is a bit expensive.
+g1-youdianr	妈妈有点儿忙。	A friend wants to talk to your mom, but she has things to do. Say she is a bit busy.
+g1-ma	你喜欢茶吗？	You are about to make tea for a guest. Ask if they like tea.
+g1-ma	她是你的朋友吗？	A girl waves at your classmate. Ask your classmate if she is their friend.
+g1-ma	你喜欢猫吗？	You want to show a new friend photos of your cat. First ask if they like cats.
+g1-ma	你妈妈在家吗？	You call your friend's home. Ask if their mom is home.
+g1-qword	你叫什么名字？	You meet a new classmate. Ask their name.
+g1-qword	这个杯子多少钱？	You like a cup at a shop. Ask how much it is.
+g1-qword	你想买什么？	You are at the supermarket with a friend. Ask what they want to buy.
+g1-qword	你哥哥在哪儿？	You can't find your friend's older brother. Ask where he is.
+g1-qword	那个人是谁？	Someone you don't know is talking to your teacher. Ask your friend who that person is.
+g1-neg	我不喝茶。	Your host offers you tea, but you never drink it. Tell them.
+g1-neg	他今天没来。	The teacher asks why your deskmate's seat is empty. Say he did not come today.
+g1-neg	她没买书。	Mom asks if your sister bought a book at the shop. Say she didn't.
+g1-buyao	不要在这儿说话！	You're in the library and two kids are chatting. Tell them not to talk here.
+g1-buyao	不要在这儿吃饭。	Your little brother is eating on your bed. Tell him not to eat here.
+g1-buyao	不要给我打电话。	You will be in class all afternoon. Tell your friend not to call you.
+g1-you	你有手机吗？	You want a new friend's number. First ask if they have a phone.
+g1-you	我有两个姐姐。	A new friend asks about your family. Tell them you have two older sisters.
+g1-you	你有没有猫？	You love cats. Ask your new neighbour if they have one.
+g1-pron	她是我妹妹。	Your teacher sees you with a younger girl. Tell her she is your younger sister.
+g1-pron	我们是同学。	Someone asks how you and your friend know each other. Say you are classmates.
+g1-pron	他们是我的朋友。	Your mom asks who the people at the door are. Tell her they are your friends.
+g1-de	这是爸爸的车。	A friend admires the car outside. Tell them it is Dad's car.
+g1-de	那是我朋友的手机。	Someone picks up a phone and asks if it's yours. Tell them it is your friend's phone.
+g1-de	这不是我的。	A waiter brings you a bag left on a chair. Tell him it isn't yours.
+g1-measure	我想买一本书。	At a bookshop, the assistant asks what you want. Say you want to buy a book.
+g1-measure	我有一只猫。	A friend asks if you have pets. Tell them you have a cat.
+g1-measure	你有几只猫？	A friend says she has cats. Ask how many she has.
+g1-liang	我有两个哥哥。	A new classmate asks if you have brothers. Tell them you have two older brothers.
+g1-liang	我想买两个苹果。	At the fruit stall, tell the seller you want two apples.
+g1-liang	这里有两个人。	A waiter asks how many people are at your table. Say there are two people here.
+g1-money	这个杯子五块钱。	You're selling cups at a school fair. A customer asks the price. Tell them: five yuan.
+g1-money	这个十块钱。	At your market stall, someone points at an item. Tell them it is ten yuan.
+g1-money	茶八块钱。	A customer at your café asks how much the tea is. Tell them: eight yuan.
+g1-age	她今年二十岁。	A friend asks how old your older sister is. Say she is twenty this year.
+g1-age	我女儿五岁了。	A neighbour asks how old your daughter is now. Tell her: five.
+g1-age	你儿子几岁了？	You meet a colleague's little boy. Ask the colleague how old her son is now.
+g1-di	他是我的第一个老师。	You see an old man who taught you long ago. Tell your friend he was your first teacher.
+g1-di	我是第一个。	Your class is lining up and you are at the very front. Say you are first.
+g1-clock	我们八点上课。	A friend asks when your class starts. Tell them you have class at eight.
+g1-clock	现在两点。	Someone on the street asks you the time. It is two o'clock. Tell them.
+g1-clock	我们六点吃饭。	A guest asks when dinner is. Tell them you eat at six.
+g1-date	今天是十一月五号。	A classmate asks what the date is. It is November fifth. Tell them.
+g1-date	今天是星期二。	Your friend has lost track of the week. Tell them it is Tuesday today.
+g1-zai	我们在饭店吃饭。	Mom calls and asks where you and your friends are. Say you are eating at a restaurant.
+g1-zai	妈妈在家做饭。	A friend asks where your mom is. Say she is cooking at home.
+g1-zai	爸爸在医院。	The teacher asks where your dad is. Tell her he is at the hospital.
+g1-loc	手机在椅子上。	Your sister can't find your phone. Tell her it is on the chair.
+g1-loc	房间里有一只猫。	You open the door and see a cat in the room. Tell your mom.
+g1-loc	你的杯子在房间里。	Your friend asks where their cup is. Tell them it is in the room.
+g1-xiang	我想吃米饭。	Your mom asks what you'd like for dinner. Tell her you want to eat rice.
+g1-xiang	我不想去学校。	It is a cold Monday morning. Tell your mom you don't want to go to school.
+g1-xiang	我想睡觉。	It is late and you are tired. Tell your friend you want to sleep.
+g1-xiang	你想吃什么？	You are cooking for a friend. Ask what they want to eat.
+g1-yao	我要一杯水。	At a café the waiter asks what you'd like. Ask for a glass of water.
+g1-yao	我要两杯茶。	You and a friend sit down at a teahouse. Order two cups of tea.
+g1-yao	我要一个包子。	At a breakfast stall, order one bun.
+g1-hui	你会说汉语吗？	You meet someone at a party. Ask if they can speak Chinese.
+g1-hui	我不会唱歌。	Your friends want you to sing at karaoke. Tell them you can't sing.
+g1-neng	我今天不能去。	A friend invites you to the cinema today, but you have to work. Tell them you can't go today.
+g1-neng	你明天能来吗？	You need help moving tomorrow. Ask your friend if they can come tomorrow.
+g1-neng	我明天能去。	Your friend asks if you can make it to her party tomorrow. Tell her you can go tomorrow.
+g1-keyi	我可以在这儿看书吗？	You find a quiet café and want to stay and read. Ask the owner if you may read here.
+g1-keyi	你可以坐这儿。	A classmate is looking for a seat and the one next to you is free. Tell them they may sit here.
+g1-keyi	我可以问一个问题吗？	In class you don't understand something. Ask the teacher if you may ask a question.
+g1-dou	我们都很好。	Your grandma calls and asks how the family is. Tell her you are all fine.
+g1-dou	他们都是学生。	A friend asks about the people in your photo. Say they are all students.
+g1-dou	我们都有手机。	The teacher asks who has a phone, and everyone in your group does. Tell her.
+g1-ye	我也喜欢茶。	Your friend says, "I like tea." Say you like tea too.
+g1-ye	我妈妈也是老师。	Your friend says her mom is a teacher. Tell her your mom is a teacher too.
+g1-ye	我也有一只猫。	A classmate shows you a photo of her cat. Tell her you have a cat too.
+g1-hai	你还要什么？	You are taking a friend's order at the counter and they've asked for tea. Ask what else they want.
+g1-hai	我还想喝水。	You've finished your glass of water and are still thirsty. Tell your host you'd like more water.
+g1-hai	他还在家。	A friend asks if your brother has left for school yet. Say he is still at home.
+g1-anota	你是不是学生？	A young person is sitting in the teachers' room. Ask whether they are a student, using the yes-no-yes pattern.
+g1-anota	你要不要茶？	A guest has just arrived. Ask if they want tea, using the yes-no-yes pattern.
+g1-anota	你忙不忙？	You want to call a friend for a chat. Ask if they're busy, using the yes-no-yes pattern.
+g1-ba	我们回家吧。	It is late and the party is ending. Suggest to your friend that you go home.
+g1-ba	我们睡觉吧。	It is midnight. Suggest to your roommate that you both go to sleep.
+g1-ba	他是老师吧？	A man is carrying lots of books into the school. Ask your friend, guessing he is a teacher.
+g1-ne	我很忙，你呢？	Your friend asks if you are busy. Say you're very busy, and ask about them.
+g1-ne	我的书呢？	You come back to your desk and your book is gone. Ask where it is.
+g1-ne	我是学生，你呢？	A stranger asks what you do. Say you're a student, and ask what they do.
+g1-prog	姐姐在看书。	Mom asks what your older sister is doing. Say she is reading.
+g1-prog	爸爸在工作。	Your friend wants to talk to your dad. Say he is working right now.
+g1-prog	我们正在上课。	Your friend calls during class. Text back that you are having class right now.
+g1-le1	我吃了两个包子。	Mom asks what you had for breakfast. Tell her you ate two buns.
+g1-le1	他买了一个手机。	Your friend asks what your brother bought at the shop. Say he bought a phone.
+g1-le1	我买了两本书。	You come back from the bookshop. Tell your roommate you bought two books.
+g1-le2	孩子大了。	You see a friend's child after many years. Say the child has grown.
+g1-le2	天气冷了。	The leaves are falling and you need a coat now. Say it has got cold.
+g1-le2	我不想吃了。	Your host keeps putting food in your bowl, but you are full. Say you don't want to eat any more.
+g1-he	爸爸和妈妈在家。	A friend asks who is at home tonight. Say Dad and Mom are at home.
+g1-he	我喜欢茶和牛奶。	A new friend asks what you like to drink. Tell them: tea and milk.
+g1-dui	老师对我们很好。	Your parents ask what your new teacher is like. Say she is very good to you all.
+g1-dui	他对我很好。	Your friend asks about your new boss. Say he is good to you.
+g1-serial	我去学校学习汉语。	Your neighbour asks why you go to the school every evening. Say you go there to study Chinese.
+g1-serial	我回家睡觉。	Your friend asks what you'll do after the party. Say you're going home to sleep.
+g1-serial	爸爸去商店买茶。	Your sister asks where Dad went. Say he went to the shop to buy tea.
+g1-give	我给你一杯茶。	A guest sits down at your home. Tell them you'll give them a cup of tea.
+g1-give	我问老师一个问题。	A classmate asks why you are going to the teachers' room. Say you're asking the teacher a question.
+g1-give	爸爸给我钱。	A friend asks how you pay for lunch. Say Dad gives you money.
+g1-qing	请坐。	A visitor walks into your office. Ask them to sit down politely.
+g1-qing	请问，你叫什么名字？	You want to know a stranger's name. Ask them politely.
+g1-qing	喂，你妈妈在家吗？	You phone your friend's home. Answer the call properly and ask if their mom is home.
+g1-yixia	我想看一下。	In a shop you'd like to look at a phone for a moment. Tell the assistant.
+g1-yixia	我问一下妈妈。	A friend invites you to stay over. Say you'll quickly ask Mom.
+g1-yixia	请你听一下。	You want your friend to listen to a new song for a moment. Ask them.
+g1-yixie	桌子上有一些书。	Your roommate asks what's on the table. Say there are some books.
+g1-yixie	我想喝一点儿水。	After a long walk, tell your host you'd like to drink a little water.

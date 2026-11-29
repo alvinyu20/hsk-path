@@ -68,12 +68,12 @@ Alvin picks what comes next. **Don't start big items unprompted.** Ask which one
 ### Content gaps (from the 28 Nov audit)
 | # | Item | Effort |
 |---|---|---|
-| C1 | **More mock exams:** every part's bank is exactly twice one sitting at HSK 2–5, so only 2 fresh mocks per level. Grow HSK 3–5 to about 4 sittings (roughly 300 new items, then a DeepSeek pack). | L |
+| C1 🟡 | **More mock exams:** HSK 3 (+144) and HSK 4 (+183) are written to 4 sittings per part and wait as `pending` for their DeepSeek packs (`exam-additions-c1-HSK3/4-*.md`); after the review, delete `pending`, rebuild and record the listening audio. **Left: HSK 5** (about 190 items: L1 +40, L2 +50, R1 +4 passages, R2 +20, R3 +40, W1 +20, W2 +4). | M |
 | C2 | **Free writing in the mock exam?** The real HSK 4–5 may have a picture sentence and short essays (handwritten). Check the 2025–26 format first; the AI could grade. | M |
 | C3 | **More Tell them apart at HSK 4–5** (6 sets each against ~100 grammar points) and **more measure-word cards** (5 at HSK 2, 8 at HSK 5). | M |
 | C4 | **Listening clips and speaking scenes scale with the level:** 48 clips and 12 scenes at every level, though HSK 5 has five times HSK 1's words. | M–L |
 | C5 | **A native speaker spot-check** of a sample per level, if Alvin knows someone. Everything so far is AI-reviewed only. | — |
-| C6 | **Unseen review round 3:** 94 sentences no AI reviewer has seen (`python3 tools/make-review-unseen.py 3`). | S |
+| C6 🟡 | **Unseen review round 3:** the packs are made (`unseen3-HSK1..5`, 94 sentences); waiting for Alvin's DeepSeek replies. | S |
 | C7 | **HSK 6:** see `ADDING-A-LEVEL.md`. | L |
 
 ### Grammar ideas (discussed 27 Nov; Alvin said grammar is harder for him than vocab)
@@ -81,7 +81,7 @@ Alvin picks what comes next. **Don't start big items unprompted.** Ask which one
 |---|---|---|
 | GR1 | **One anchor sentence per grammar point in the daily word Review:** hear it and say it back, or rebuild it from tiles. Vocab sticks for Alvin, so grammar rides along. | M |
 | GR2 | **Spot it in the wild:** mark grammar points where they appear in passages, speaking scenes and examples; tap to see it in the lesson's colours; "seen in 6 places" on the lesson. | M |
-| GR3 | **Write it, improved** (it exists: English → Chinese, AI-checked, needed for Mastered): a check-yourself mode when no AI is set up, situation prompts instead of direct translations, and a "say it" option. | S–M |
+| GR3 🟡 | **Write it, improved:** check yourself (no AI), Say it and situation prompts are built (29 Nov). The 506 HSK 1–3 situations wait as `# pending` for their DeepSeek pack (`gwrite-sit-HSK*.md`). Left: situations for HSK 4–5. | S |
 
 Already built, don't re-propose: the grammar contrast game (it's Tell them apart) and Write it.
 

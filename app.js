@@ -714,7 +714,7 @@
       gres:{}, gpt:{}, glast:null, grvLv:0, grvOpen:false, grvAll:false, qbusy:false, qerr:'', sres:{}, nlimit:0, voiceId:'', speed:1, ascView:'trail', webCapOpen:false, gramPick:false, vtick:0, vall:false, glesson:0, ggopen:null, gq:'', sidx:0, sview:'pick', wq:'', lq:'', wshow:wPage(), clipBest:CLIPS.map(() => 0), misses:{}, testHistory:[],
       ws:blankWs(),
       rq:[], rtotal:0, rflip:false, rpy:false, rdone:0, rstep:0, rxp:0, rcomplete:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[],
-      pyView:'list', pyLs:0, pyAns:{}, pyGain:'', pyIni:'b', pyInfo:null, typOpen:false, typIn:'', qmode:'test', qi:0, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false,
+      pyView:'list', pyLs:0, pyAns:{}, pyGain:'', pyIni:'b', pyInfo:null, typOpen:false, typIn:'', qmode:'test', qi:0, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false, wrListen:false,
       gdone:false, grdone:false, tdone:false, ldone:false, spokeToday:false, webCredited:false,
       plv:0, pstop:'', pu:{}, pl:null, plNote:'', plAlt:'', acctEdit:false,
       sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false,
@@ -1175,15 +1175,16 @@
     const started = r.s > 0 || w.s > 0;
     const state = mastered ? 'mastered' : !started ? 'new' : rm >= 55 && wm > 0 ? 'strong' : rm >= 30 ? 'familiar' : 'learning';
     const rDue = r.s > 0 && dueIn(r, 0) <= 0, wDue = w.s > 0 && dueIn(w, 0) <= 0;
-    const due = rDue || (wDue && aiReadyNow());   // a writing memory only counts as due when you can write (an AI key is saved), so the count is always something a session can clear
+    const due = rDue || wDue;   // writing works with or without an AI (without one you check yourself against a model answer, GR3), so a writing memory always counts
     return { rm, wm, mastered, started, state, due, rDue, wDue, label:{ mastered:'Mastered', strong:'Strong', familiar:'Familiar', learning:'Learning', new:'New' }[state] };
   };
   const G_SYSTEM = [
     'You check one sentence written by a learner of Chinese (HSK 1 to 5). Reply with JSON only.',
     'You are given the English prompt, the grammar point being practised, and the learner\'s answer.',
     'The answer may be in Chinese characters or in pinyin. Pinyin is allowed to have no tones, no tone marks, no punctuation, no capital letters, and no spaces between syllables (niyoumeiyoushouji means ni you mei you shou ji). Work out the sentence the learner meant, and judge that sentence. Never fail an answer, and never mention tones, spacing, capitals or punctuation in the reason, because of how the pinyin is written. Without tones one run of pinyin can be read several ways: choose the reading that makes a natural sentence matching the English prompt (for example ba ba is 爸爸, rang is 让, he is 和, you duo yuan after a place is 有多远), and judge that. If it can be read as a correct sentence, it is correct.',
+    'Sometimes you get a situation instead of an English sentence. Then the answer only has to be a natural thing to say in that situation that carries its main point; it does not have to match the model answer word for word.',
     'The grammar point name may list several patterns (for example "请, 一下 and 喂"). The sentence only has to use the pattern that the English prompt calls for, not all of them.',
-    'Pass the answer only if all three are true: (1) the Chinese is grammatical and natural; (2) it uses the grammar point asked for; (3) it says what the English prompt says. Different natural wording, extra detail, or a different but correct word choice is fine. Ignore punctuation and spacing.',
+    'Pass the answer only if all three are true: (1) the Chinese is grammatical and natural; (2) it uses the grammar point asked for; (3) it says what the English prompt says (or, for a situation, fits it). Different natural wording, extra detail, or a different but correct word choice is fine. Ignore punctuation and spacing.',
     'Otherwise the verdict is "fix".',
     'Format: {"verdict":"pass" or "fix","better":"a corrected Chinese sentence, or the same sentence if it passes","reason":"one short sentence in English"}'
   ].join('\n');
@@ -1227,7 +1228,8 @@
       const wantWrite = canWrite && wr.length && e.r && e.r.s >= 1.5 && (info.wDue ? (info.rDue ? Math.random() < 0.5 : true) : info.rDue ? false : (e.w && e.w.s > 0 ? Math.random() < 0.25 : Math.random() < 0.6));
       if (wantWrite) {
         const w = wr[(e.wn || 0) % wr.length];
-        return { type:'write', kicker:'Write it · ' + pt.title, prompt:'Write this in Chinese (characters or pinyin)', big:w.en, bigCls:'en', placeholder:'Your own sentence', pt:id, gdim:'w', gtitle:pt.title, model:w.zh, need:w.need || '', reveal:w.zh, explain:'' };
+        // GR3: a situation ("Your friend asks why you're late. Tell them ...") when the prompt has one, so you say it from the meaning rather than translate word by word
+        return { type:'write', kicker:'Write it · ' + pt.title, prompt:w.sit ? 'What would you say? Write it in Chinese (characters or pinyin)' : 'Write this in Chinese (characters or pinyin)', big:w.sit || w.en, sit:w.sit || '', en:w.en, bigCls:'en', placeholder:'Your own sentence', pt:id, gdim:'w', gtitle:pt.title, model:w.zh, need:w.need || '', reveal:w.zh, explain:'' };
       }
       // every exercise of a point comes up once per round (e.sc: the ones shown in this round) before any comes again, and not one shown lately (e.sn: the last few it used); a new round starts when all have had a turn
       const np = pt.pool.length; const lastSeen = Array.isArray(e.sn) ? e.sn : []; const inRound = Array.isArray(e.sc) ? e.sc : [];
@@ -1264,7 +1266,7 @@
     const pyIn = !/[一-鿿]/.test(text);
     const split = pyIn ? pySplit(text) : '';
     const mpy = aiPinyin(segHsk(q.model));
-    const user = 'English prompt: ' + q.big + '\nGrammar point: ' + q.gtitle + '\nOne model answer (other natural answers are fine too): ' + q.model + (mpy ? ' (' + mpy + ')' : '') +
+    const user = (q.sit ? 'Situation: ' + q.sit + '\n(The model answer means: ' + q.en + ')' : 'English prompt: ' + q.big) + '\nGrammar point: ' + q.gtitle + '\nOne model answer (other natural answers are fine too): ' + q.model + (mpy ? ' (' + mpy + ')' : '') +
       (pyIn ? '\nLearner\'s answer, written in pinyin without tones: ' + text + '\nThe same split into syllables (a best guess; the split or a missing tone is never the learner\'s mistake): ' + split : '\nLearner\'s answer: ' + text);
     if (AICFG.key) {
       const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 30000);
@@ -2953,10 +2955,10 @@
       return Object.keys(ids).filter(zh => BANK[zh] && trickyW(zh));
     };
     practiseTrickyGrammar = () => {
-      const ids = this.trickyGrammarIds(); const list = gptSession(this.state, LVLS.slice(), Math.min(12, Math.max(ids.length, 1) * 2), aiReadyNow(), false, ids);
+      const ids = this.trickyGrammarIds(); const list = gptSession(this.state, LVLS.slice(), Math.min(12, Math.max(ids.length, 1) * 2), true, false, ids);
       if (!list.length) return;
       this.quizQs = list; this.rvKey = null;
-      this.setState({ screen:'quiz', qmode:'greview', glast:null, qi:0, qpicked:[], qtyped:'', qchoice:null, qfeed:'', qerr:'', qbusy:false, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false });
+      this.setState({ screen:'quiz', qmode:'greview', glast:null, qi:0, qpicked:[], qtyped:'', qchoice:null, qfeed:'', qerr:'', qbusy:false, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false });
       try { window.scrollTo(0, 0); } catch (e) {}
     };
     openLessonById = (id) => { if (LESSON_AT[id] === undefined) return; this.setState({ pstop:'', plNote:'', plAlt:'', ggopen:null, gq:'', glesson:LESSON_AT[id] }); this.go('grammar'); };
@@ -3493,12 +3495,14 @@
     };
     // recording for Alibaba's recogniser: stops by itself after a pause once you have spoken (or when you tap again)
     recStop = null;
-    aiRecord = async (auto) => {
-      if (this.state.aiListen) { if (this.recStop) this.recStop(true); return; }
+    aiRecord = async (auto, to) => {
+      const wr = to === 'wr';   // Write it's Say it button: the words go into the answer box, errors under it
+      const LK = wr ? 'wrListen' : 'aiListen', EK = wr ? 'qerr' : 'aiErr';
+      if (this.state[LK]) { if (this.recStop) this.recStop(true); return; }
       if (this.state.asrBusy || this.state.aiBusy) return;
       let stream;
       try { stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
-      catch (e) { this.setState({ aiErr:'The microphone is blocked. Allow microphone access for this site in the browser, or type instead.' }); return; }
+      catch (e) { this.setState({ [EK]:'The microphone is blocked. Allow microphone access for this site in the browser, or type instead.' }); return; }
       let actx = null, node = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
       try {
@@ -3518,14 +3522,15 @@
         const finish = async () => {
           const pcm = new Float32Array(total); let o = 0; parts.forEach(p => { pcm.set(p, o); o += p.length; });
           release(); this.recStop = null;
-          if (!heard && !manual) { this.setState({ aiListen:false, aiErr:auto ? '' : 'I did not hear anything. Check your microphone, then try again.' }); return; }
-          if (total < rate * 0.2) { this.setState({ aiListen:false, aiErr:'That was too short. Tap Speak and say a whole sentence.' }); return; }
-          this.setState({ aiListen:false, asrBusy:true });
+          if (!heard && !manual) { this.setState({ [LK]:false, [EK]:auto ? '' : 'I did not hear anything. Check your microphone, then try again.' }); return; }
+          if (total < rate * 0.2) { this.setState({ [LK]:false, [EK]:'That was too short. Tap Speak and say a whole sentence.' }); return; }
+          this.setState({ [LK]:false, asrBusy:true });
           try {
             const text = await aliTranscribe(wavBase64(to16k(pcm, rate), 16000));
-            this.setState({ aiInput:text, asrBusy:false, aiAlts:[], aiErr:text ? '' : 'I could not make out any words. Try again a little closer to the microphone.' });
-            this.aiAutoSend();
-          } catch (e) { this.setState({ asrBusy:false, aiErr:(e && e.message) || 'The recording could not be read.' }); }
+            const miss = text ? '' : 'I could not make out any words. Try again a little closer to the microphone.';
+            if (wr) { if (!this.state.qchecked) this.setState({ qtyped:((this.state.qtyped || '').trim() ? this.state.qtyped.trim() + ' ' : '') + text, asrBusy:false, qerr:miss }); else this.setState({ asrBusy:false }); }
+            else { this.setState({ aiInput:text, asrBusy:false, aiAlts:[], aiErr:miss }); this.aiAutoSend(); }
+          } catch (e) { this.setState({ asrBusy:false, [EK]:(e && e.message) || 'The recording could not be read.' }); }
         };
         const stop = (byHand) => { if (stopped) return; stopped = true; manual = !!byHand; clearInterval(timer); finish(); };
         const timer = setInterval(() => {
@@ -3535,8 +3540,8 @@
           if ((heard && now - lastVoice > 1500) || now - t0 > 30000 || (!heard && now - t0 > (auto ? 12000 : 8000))) stop(false);
         }, 100);
         this.recStop = stop;
-        this.setState({ aiListen:true, aiErr:'', aiAlts:[] });
-      } catch (e) { release(); this.setState({ aiListen:false, aiErr:'The microphone could not start. Type instead.' }); }
+        this.setState({ [LK]:true, [EK]:'', aiAlts:[] });
+      } catch (e) { release(); this.setState({ [LK]:false, [EK]:'The microphone could not start. Type instead.' }); }
     };
 
     goVoice = () => this.go('voice');
@@ -3759,13 +3764,14 @@
       const list = mode === 'grammar' ? prepGrammar(LESSONS[lessonIdx === undefined ? this.state.glesson : lessonIdx]) : buildTest(this.state);
       if (!list.length) return;
       this.quizQs = list;
-      this.rvKey = null; this.setState({ screen:'quiz', qmode:mode, qi:0, qpicked:[], qtyped:'', qchoice:null, qfeed:'', qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false });
+      this.rvKey = null; this.setState({ screen:'quiz', qmode:mode, qi:0, qpicked:[], qtyped:'', qchoice:null, qfeed:'', qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false });
       try { window.scrollTo(0, 0); } catch (e) {}
     };
     norm = (s) => (s || '').trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[0-9\s.,!?]/g, '');
     canCheck = () => {
       const S = this.state; const q = this.curQ();
       if (!q) return false;
+      if (q.type === 'write' && !aiReadyNow()) return !S.qself;   // check yourself: an empty box just shows the model answer (you said it in your head or out loud)
       if (q.type === 'type' || q.type === 'cloze' || q.type === 'write') return this.norm(S.qtyped).length > 0 || (q.type === 'write' && S.qtyped.trim().length > 0);
       if (q.type === 'order') return S.qpicked.length === q.tiles.length;
       return S.qchoice !== null;
@@ -3821,7 +3827,7 @@
         }
         this.setState(patch);
       } else {
-        this.setState({ qi:S.qi + 1, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qfeed:'', qerr:'', qbusy:false });
+        this.wrMicStop(); this.setState({ qi:S.qi + 1, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qfeed:'', qerr:'', qbusy:false, qself:false });
       }
     };
     primary = () => { if (this.state.qchecked) this.next(); else this.check(); };
@@ -4928,11 +4934,11 @@
     startGrammarReview = (force) => {
       const S = this.state;
       const levels = LVLS.slice();
-      let list = gptSession(S, levels, G_DUE_MAX, aiReadyNow(), true);   // only what is due, like the word review
-      if (!list.length && force) list = gptSession(S, levels, 8, aiReadyNow(), false);   // asked to practise anyway: a short set of the weakest points
+      let list = gptSession(S, levels, G_DUE_MAX, true, true);   // only what is due, like the word review
+      if (!list.length && force) list = gptSession(S, levels, 8, true, false);   // asked to practise anyway: a short set of the weakest points
       if (!list.length) { this.setState({ screen:'greview', qdone:false }); try { window.scrollTo(0, 0); } catch (e) {} return; }   // nothing due (or nothing unlocked yet): the all-caught-up page
       this.quizQs = list;
-      this.rvKey = null; this.setState({ screen:'quiz', qmode:'greview', glast:null, qi:0, qpicked:[], qtyped:'', qchoice:null, qfeed:'', qerr:'', qbusy:false, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false });
+      this.rvKey = null; this.setState({ screen:'quiz', qmode:'greview', glast:null, qi:0, qpicked:[], qtyped:'', qchoice:null, qfeed:'', qerr:'', qbusy:false, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false });
       try { window.scrollTo(0, 0); } catch (e) {}
     };
     // one answer about a point: its memory (recognise or write) moves on, with spaced repetition like a word
@@ -4955,21 +4961,53 @@
       const reg = gptReg()[pid]; const to = gptInfo(e)[key === 'w' ? 'wm' : 'rm'];
       this.setState({ gpt:Object.assign({}, S.gpt, { [pid]: e }), glast:{ title:reg ? reg.title : 'This point', dim:key === 'w' ? 'writing' : 'recognising', from, to } });
     };
-    // a sentence written from scratch: quick local checks, then the AI says whether it is right
+    // a sentence written from scratch: quick local checks, then the AI says whether it is right; with no AI set up you compare it with a model answer yourself (GR3)
     checkWrite = async (q) => {
-      const S = this.state; if (S.qchecked || S.qbusy) return;
-      const text = (S.qtyped || '').trim(); if (!text) return;
-      if (writeSame(q, text)) { this.writeDone(q, true, 'That is the model answer.', '', ''); return; }
-      const local = writeLocal(q, text);
+      const S = this.state; if (S.qchecked || S.qbusy || S.qself) return;
+      const text = (S.qtyped || '').trim();
+      if (!text && aiReadyNow()) return;
+      if (text && writeSame(q, text)) { this.writeDone(q, true, 'That is the model answer.', '', ''); return; }
+      const local = text ? writeLocal(q, text) : null;
       if (local) { this.writeDone(q, false, local, q.model, ''); return; }
+      if (!aiReadyNow()) { this.writeSelfStart(q); return; }
       this.setState({ qbusy:true, qerr:'' });
       try { const r = await gAiCheck(q, text); this.writeDone(q, r.verdict === 'pass', r.reason, r.verdict === 'pass' ? '' : (r.better || q.model), r.by === 'qwen' ? 'Checked by Qwen, which is a little less strict than Claude.' : ''); }
       catch (e) { this.setState({ qbusy:false, qerr:(e && e.message) || 'Could not check it.' }); }
     };
+    // check yourself: the model answer shows (with its pinyin and sound), and you say whether yours does the same job
+    writeSelfStart = (q0) => { const q = q0 && q0.type === 'write' ? q0 : this.curQ(); if (!q || q.type !== 'write' || this.state.qchecked) return; this.wrMicStop(); this.setState({ qself:true, qbusy:false, qerr:'' }); this.sayAi(q.model, 'wself'); };
+    writeSelf = (ok) => {
+      const q = this.curQ(); if (!q || !this.state.qself) return;
+      this.setState({ qself:false });
+      this.writeDone(q, ok, ok ? 'You checked it against the model answer and marked it right.' : 'You marked it as not quite there yet. Have another look at the model answer.', '', '');
+    };
+    // Say it (GR3): speak the sentence instead of typing; the words heard go into the box, where you can fix them before checking
+    wrMic = () => {
+      const S = this.state; if (S.qchecked || S.qbusy || S.qself) return;
+      this.ttsUnlock();
+      if (S.asrMode === 'alibaba') { this.aiRecord(false, 'wr'); return; }
+      const SR = window.webkitSpeechRecognition || window.SpeechRecognition; if (!SR) return;
+      if (S.wrListen) { this.wrMicStop(); return; }
+      try {
+        const r = new SR(); this.wrRecog = r; const before = (S.qtyped || '').trim();
+        r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
+        let silence = null; const cap = setTimeout(() => { try { r.stop(); } catch (e) {} }, 20000);
+        r.onresult = (e) => {
+          let t = ''; for (let i = 0; i < e.results.length; i++) if (e.results[i][0]) t += e.results[i][0].transcript;
+          if (!this.state.qchecked) this.setState({ qtyped:(before ? before + ' ' : '') + t });
+          clearTimeout(silence); silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, 1800);
+        };
+        r.onerror = (ev) => { const err = ev && ev.error; if (err !== 'no-speech' && err !== 'aborted') this.setState({ qerr:'The microphone did not work. Check the browser permission, or type instead.' }); };
+        r.onend = () => { clearTimeout(silence); clearTimeout(cap); this.wrRecog = null; this.setState({ wrListen:false }); };
+        this.setState({ wrListen:true, qerr:'' });
+        r.start();
+      } catch (e) { this.setState({ wrListen:false, qerr:'The microphone could not start. Type instead.' }); }
+    };
+    wrMicStop = () => { try { if (this.wrRecog) this.wrRecog.stop(); } catch (e) {} if (this.recStop && this.state.wrListen) this.recStop(true); };
     writeDone = (q, ok, reason, better, note) => {
       const S = this.state;
       q.reveal = ok ? q.model : (better || q.model);
-      q.explain = (ok ? 'A model answer: ' + q.model : (better && better !== q.model ? 'A model answer: ' + q.model : ''));
+      q.explain = (ok ? 'A model answer: ' + q.model : (better && better !== q.model ? 'A model answer: ' + q.model : '')) + (q.sit ? (ok || (better && better !== q.model) ? ' · ' : '') + 'It means: ' + q.en : '');
       const res = S.qres.slice(); res[S.qi] = ok;
       const gain = ok ? 12 : 0;
       this.setState({ qbusy:false, qerr:'', qchecked:true, qcorrect:ok, qfeed:(reason || '') + (note ? ' ' + note : ''), qscore:S.qscore + (ok ? 1 : 0), qres:res, qxp:S.qxp + gain, qgain:gain, xp:S.xp + gain, dayXp:S.dayXp + gain });
@@ -6841,9 +6879,9 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const isOrder = q0.type === 'order';
       const isSpot = q0.type === 'spot';
       const q = {
-        kicker:q0.kicker, prompt:q0.prompt, big:q0.big || '', hasBig:!!q0.big, bigCls:(q0.big || '').length > 3 ? 'sm' : '',
+        kicker:q0.kicker, prompt:q0.prompt, big:q0.big || '', hasBig:!!q0.big, hasBigZh:!!q0.big && q0.type !== 'write', hasBigEn:!!q0.big && q0.type === 'write', bigCls:(q0.big || '').length > 3 ? 'sm' : '',
         sub:q0.sub || '', hasSub:!!q0.sub, placeholder:q0.placeholder || '', bigZh:q0.bigCls !== 'en', bigEn:q0.bigCls === 'en',
-        isTyped, isPyType:q0.type === 'type' || q0.type === 'cloze', isListen, isChoice, isOrder, isSpot, reveal:q0.reveal, explain:q0.explain, revealPy:q0.py || '', hasRevealPy:!!q0.py,
+        isTyped:isTyped && !(S.qself && q0.type === 'write'), isPyType:q0.type === 'type' || q0.type === 'cloze', isListen, isChoice, isOrder, isSpot, reveal:q0.reveal, explain:q0.explain, revealPy:q0.py || '', hasRevealPy:!!q0.py,
         reportUrl:q0.type === 'write'
           // a sentence written by the learner: the report carries what was typed and what the checker said, so a wrong verdict can be looked into
           ? report('Grammar practice question ' + (S.qi + 1) + ' (Write it)', 'Write it: ' + q0.big + ' (' + q0.gtitle + ')', 'Model answer: ' + q0.model + '\nWhat I typed: ' + (S.qtyped || '') +
@@ -7073,7 +7111,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const lessonName = (lid) => { const l = LESSONS.find(x => x.id === lid); return l ? l.title : ''; };
       const grvStart = grvRowsAll.filter(r => r.open && r.info.started).length, grvDue = grvRowsAll.filter(r => r.open && (r.info.due || !r.info.started)).length, grvMastered = grvRowsAll.filter(r => r.open && r.info.mastered).length;
       const wordsDueN = S.rq.length > 0 && !S.rcomplete ? S.rq.length : 0, revBadgeN = wordsDueN + grvDue;   // the Review tab counts words and grammar points together
-      const grvCanWrite = aiReadyNow();
+      const grvCanWrite = true;   // Write it works without an AI too (check yourself, GR3)
       const GSTAGES = ['new', 'learning', 'familiar', 'strong', 'mastered'], GSTAGE_LABEL = { new:'New', learning:'Learning', familiar:'Familiar', strong:'Strong', mastered:'Mastered' };
       const gOpenRows = grvRowsAll.filter(r => r.open);
       const gStageN = {}; GSTAGES.forEach(k => { gStageN[k] = gOpenRows.filter(r => r.info.state === k).length; });
@@ -7464,7 +7502,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         // grammar
         grvLvChips, hasGrvChips:grvLvChips.length > 0, grvSub:grvOpenN + ' of ' + grvRowsAll.length + ' points open · ' + grvStart + ' started · ' + grvDue + ' due · ' + grvMastered + ' mastered',
         grvStartLabel:grvOpenN === 0 ? 'Pass a grammar lesson to unlock' : grvDue > 0 ? 'Review ' + grvDue + ' due' : 'Nothing due: practise anyway', grvStart:() => (grvOpenN === 0 ? this.go('grammar') : this.startGrammarReview()), grvGoReview:() => this.go('greview'), 
-        grvNote:grvOpenN === 0 ? 'Grammar points join this review once you pass their lesson (80% or more in the lesson practice), just as words join Review words once you have learned them.' : grvCanWrite ? 'It also asks you to write your own sentence. Claude checks it, and that is how a point becomes mastered.' : 'Add an AI key in Settings to unlock writing your own sentences. Without one you can still review, but no point can reach Mastered.',
+        grvNote:grvOpenN === 0 ? 'Grammar points join this review once you pass their lesson (80% or more in the lesson practice), just as words join Review words once you have learned them.' : aiReadyNow() ? 'It also asks you to write your own sentence. The AI checks it, and that is how a point becomes mastered.' : 'It also asks you to write your own sentence, and you check it against a model answer. That is how a point becomes mastered. (With an AI set up in Settings, the AI checks it instead.)',
         grvRows, gtGarden:GSTAGES.map(k => ({ key:k, label:GSTAGE_LABEL[k], n:gStageN[k], cls:S.gtf === k ? 'on' : '', fn:() => this.setState({ gtf:S.gtf === k ? 'all' : k, grvAll:false }) })),
         gtCount:gOpenRows.length + ' of ' + grvRowsAll.length + ' points open', gtNone:gShown.length === 0,
         gtThirstCls:grvDue > 0 ? '' : 'ok', gtThirstTitle:grvOpenN === 0 ? 'No points yet' : grvDue > 0 ? grvDue + (grvDue === 1 ? ' point is thirsty' : ' points are thirsty') : 'The garden is watered', gtThirstSub:grvOpenN === 0 ? 'A point joins this garden once you pass its lesson.' : grvDue > 0 ? 'A short review waters them before they fade.' : 'Nothing is due right now.',
@@ -7495,10 +7533,15 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         // quiz
         inQuestions:!S.qdone, qdone:S.qdone, q, segs, qLanShow:S.qmode === 'greview', qSegShow:S.qmode !== 'greview', qLants, qAnswered, qTotal:qs.length, opts, optsCls:S.qchecked ? 'locked' : '', pickedTiles, noPicked:S.qpicked.length === 0, bankTiles, spotTokens,
         qAnim:S.qi % 2 === 0 ? 'qa' : 'qb', qtyped:S.qtyped, inpCls:S.qchecked ? (S.qcorrect ? 'locked right' : 'locked wrong') : '',
-        onType:(e) => { if (!this.state.qchecked) this.setState({ qtyped:e.target.value }); },
-        onEnter:(e) => { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229 && !e.repeat) this.primary(); },
+        onType:(e) => { if (!this.state.qchecked && !this.state.qself) this.setState({ qtyped:e.target.value }); },
+        onEnter:(e) => { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229 && !e.repeat && !this.state.qself) this.primary(); },
         playQ:() => this.sayAi(q0.audio || '', 'q'), listenCls:pc('q'),
-        showCheck:!S.qchecked, checkLabel:S.qbusy ? 'Checking…' : 'Check', hasQerr:!!S.qerr, qerr:S.qerr || '', checkCls:(canCheck && !S.qbusy) ? '' : 'dis', checkAria:canCheck ? 'false' : 'true', check:this.check,
+        showCheck:!S.qchecked && !S.qself, checkLabel:S.qbusy ? 'Checking…' : (q0.type === 'write' && !aiReadyNow() && !String(S.qtyped || '').trim()) ? 'Show the answer' : 'Check',
+        // Write it (GR3): Say it, check yourself (no AI, or the AI could not be reached), the situation's plain meaning after the answer
+        wrIs:q0.type === 'write', wrMicShow:q0.type === 'write' && !S.qchecked && !S.qself && this.hasMicNow(), wrMic:this.wrMic, wrMicCls:S.wrListen ? 'on' : '', wrMicLabel:S.wrListen ? 'Listening… tap to stop' : (S.asrBusy && q0.type === 'write') ? 'Working it out…' : 'Say it',
+        wrSelfNote:q0.type === 'write' && !S.qchecked && !S.qself && !aiReadyNow(), wrSelfOffer:q0.type === 'write' && !!S.qerr && !S.qchecked && !S.qself && aiReadyNow() && !!String(S.qtyped || '').trim(), wrSelfGo:this.writeSelfStart,
+        qself:!!S.qself && q0.type === 'write', wrModel:q0.model || '', wrModelPy:q0.model ? aiPinyin(segHsk(q0.model)) : '', wrModelEn:q0.en || '', wrMine:String(S.qtyped || '').trim(), wrHasMine:!!String(S.qtyped || '').trim(),
+        wrHear:() => this.sayAi(q0.model || '', 'wself'), wrHearCls:pc('wself'), wrYes:() => this.writeSelf(true), wrNo:() => this.writeSelf(false), wrNeed:q0.need ? 'It should use ' + q0.need.split('|').map(alt => alt.split('+').join(' and ')).join(' or ') + '.' : '', hasQerr:!!S.qerr, qerr:S.qerr || '', checkCls:(canCheck && !S.qbusy) ? '' : 'dis', checkAria:canCheck ? 'false' : 'true', check:this.check,
         qchecked:S.qchecked, qcorrect:S.qcorrect, qwrong:!S.qcorrect, fbCls:S.qcorrect ? 'good' : 'bad',
         fbTitle:S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
         next:this.next, nextLabel:S.qi + 1 >= total ? 'See results' : 'Continue',

@@ -184,6 +184,120 @@
      "ans": 2
     }
    ]
+  },
+  {
+   "opts": [
+    "按时",
+    "重新",
+    "到底",
+    "尤其",
+    "估计",
+    "竟然"
+   ],
+   "items": [
+    {
+     "zh": "请大家___交作业，不要晚交。",
+     "en": "Please hand in your homework on time; do not hand it in late.",
+     "ans": 0
+    },
+    {
+     "zh": "这篇文章写得不好，我想___写一遍。",
+     "en": "This article is not well written; I want to write it again from the start.",
+     "ans": 1
+    },
+    {
+     "zh": "你___想不想去？快决定吧。",
+     "en": "Do you actually want to go or not? Decide quickly.",
+     "ans": 2
+    },
+    {
+     "zh": "我喜欢吃水果，___是苹果。",
+     "en": "I like eating fruit, especially apples.",
+     "ans": 3
+    },
+    {
+     "zh": "路上车很多，他___要晚半个小时到。",
+     "en": "There is a lot of traffic; I reckon he will arrive half an hour late.",
+     "ans": 4
+    }
+   ],
+   "pending": true
+  },
+  {
+   "opts": [
+    "温度",
+    "态度",
+    "速度",
+    "距离",
+    "原因",
+    "标准"
+   ],
+   "items": [
+    {
+     "zh": "这个服务员的___很好，总是笑着跟客人说话。",
+     "en": "This waiter has a very good attitude; he always smiles when he talks to customers.",
+     "ans": 1
+    },
+    {
+     "zh": "今天的___比昨天低多了。",
+     "en": "Today's temperature is much lower than yesterday's.",
+     "ans": 0
+    },
+    {
+     "zh": "他开车的___太快了，很危险。",
+     "en": "He drives too fast; it is very dangerous.",
+     "ans": 2
+    },
+    {
+     "zh": "我家和公司的___不远，走路就能到。",
+     "en": "The distance between my home and the office is not far; I can walk there.",
+     "ans": 3
+    },
+    {
+     "zh": "你不来参加会议，是什么___？",
+     "en": "What is the reason you are not coming to the meeting?",
+     "ans": 4
+    }
+   ],
+   "pending": true
+  },
+  {
+   "opts": [
+    "提醒",
+    "允许",
+    "安排",
+    "鼓励",
+    "解释",
+    "原谅"
+   ],
+   "items": [
+    {
+     "zh": "明天的会很重要，请你___我早一点儿起床。",
+     "en": "Tomorrow's meeting is important; so I ask you to remind me to get up a bit early.",
+     "ans": 0
+    },
+    {
+     "zh": "这里不___拍照。",
+     "en": "Taking photos is not allowed here.",
+     "ans": 1
+    },
+    {
+     "zh": "老师总是___我们多说汉语，不要怕说错。",
+     "en": "The teacher always encourages us to speak more Chinese and not be afraid of mistakes.",
+     "ans": 3
+    },
+    {
+     "zh": "经理已经把下个星期的工作___好了。",
+     "en": "The manager has already arranged next week's work.",
+     "ans": 2
+    },
+    {
+     "zh": "这个词的意思我不太懂，你能给我___一下吗？",
+     "en": "I do not really understand this word. Can you explain it to me?",
+     "ans": 4
+    }
+   ],
+   "pending": true
   }
  ],
  "R2": [
@@ -346,6 +460,186 @@
     "还把手机送了回来。"
    ],
    "en": "He left his phone in the taxi; later the driver called him and even brought the phone back."
+  },
+  {
+   "words": [
+    "我昨天去书店买书，",
+    "可是我要的那本已经卖完了，",
+    "所以我只好在网上买了。"
+   ],
+   "en": "Yesterday I went to the bookshop to buy a book, but the one I wanted had sold out, so I had to buy it online.",
+   "pending": true
+  },
+  {
+   "words": [
+    "小高从小就喜欢画画，",
+    "大学的时候他学的也是这个，",
+    "现在他已经是一名有名的画家了。"
+   ],
+   "en": "Xiao Gao has loved painting since he was small; he also studied it at university, and now he is a famous painter.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这次考试虽然很难，",
+    "但是因为他准备得很好，",
+    "所以考得还不错。"
+   ],
+   "en": "Although this exam was hard, he had prepared well, so he did quite well.",
+   "pending": true
+  },
+  {
+   "words": [
+    "很多人觉得运动很累，",
+    "其实只要每天坚持半个小时，",
+    "身体就会越来越好。"
+   ],
+   "en": "Many people think exercise is tiring, but in fact if you keep it up for half an hour a day, your health will keep getting better.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我们先去超市买点东西，",
+    "然后去饭馆吃晚饭，",
+    "最后再去看电影。"
+   ],
+   "en": "We will go to the supermarket to buy some things first, then have dinner at a restaurant, and finally go to a film.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他刚到公司的时候，",
+    "连电脑都不太会用，",
+    "现在他已经能教别人了。"
+   ],
+   "en": "When he first came to the company he could hardly even use a computer; now he can already teach others.",
+   "pending": true
+  },
+  {
+   "words": [
+    "如果你明天有时间的话，",
+    "我们一起去看看张老师吧，",
+    "听说他最近生病了。"
+   ],
+   "en": "If you have time tomorrow, let us go and see Teacher Zhang together; I hear he has been ill recently.",
+   "pending": true
+  },
+  {
+   "words": [
+    "为了让父母放心，",
+    "他每个星期都给家里打电话，",
+    "告诉他们自己的情况。"
+   ],
+   "en": "To put his parents' minds at ease, he phones home every week to tell them how he is doing.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这个房子的环境很好，",
+    "交通也很方便，",
+    "就是价格有点儿高。"
+   ],
+   "en": "The surroundings of this flat are very nice and transport is convenient too; it is just that the price is a bit high.",
+   "pending": true
+  },
+  {
+   "words": [
+    "飞机本来应该十点起飞，",
+    "可是因为天气不好，",
+    "一直到十二点才起飞。"
+   ],
+   "en": "The plane should have taken off at ten, but because of the bad weather it did not take off until twelve.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我刚开始学汉语的时候，",
+    "觉得汉字特别难，",
+    "后来慢慢地就习惯了。"
+   ],
+   "en": "When I first started learning Chinese I found characters especially hard, but later I slowly got used to them.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他不但会说汉语，",
+    "而且还会说好几种外语，",
+    "所以公司让他负责国外的工作。"
+   ],
+   "en": "He can speak not only Chinese but several foreign languages too, so the company put him in charge of the overseas work.",
+   "pending": true
+  },
+  {
+   "words": [
+    "早上起床以后，",
+    "我先喝一杯水，",
+    "然后去楼下跑步。"
+   ],
+   "en": "After getting up in the morning, I first drink a glass of water and then go running downstairs.",
+   "pending": true
+  },
+  {
+   "words": [
+    "虽然这家饭馆不太大，",
+    "但是菜做得非常好吃，",
+    "所以每天都有很多客人。"
+   ],
+   "en": "Although this restaurant is not very big, the food is extremely good, so it has many customers every day.",
+   "pending": true
+  },
+  {
+   "words": [
+    "昨天晚上我回家的时候，",
+    "突然下起了大雨，",
+    "我没带伞，只好跑回家。"
+   ],
+   "en": "Yesterday evening on my way home it suddenly started pouring with rain; I had no umbrella, so I had to run home.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这本书的内容很有意思，",
+    "语言也很简单，",
+    "很适合刚开始学汉语的人看。"
+   ],
+   "en": "The content of this book is very interesting and the language is simple, so it is very suitable for people just starting to learn Chinese.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他每天都很忙，",
+    "经常工作到晚上十点，",
+    "连吃饭的时间都没有。"
+   ],
+   "en": "He is very busy every day and often works until ten at night; he does not even have time to eat.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我本来想今天去银行，",
+    "可是突然有一个会要开，",
+    "只好明天再去了。"
+   ],
+   "en": "I had originally wanted to go to the bank today, but a meeting suddenly came up, so I will have to go tomorrow.",
+   "pending": true
+  },
+  {
+   "words": [
+    "孩子们一放假，",
+    "就去公园里踢足球，",
+    "一直玩到晚上才回家。"
+   ],
+   "en": "As soon as the holidays started, the children went to play football in the park, and played until evening before going home.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这件事情我已经考虑了很久，",
+    "最后还是决定",
+    "去国外留学。"
+   ],
+   "en": "I have thought about this for a long time, and in the end I decided to go and study abroad.",
+   "pending": true
   }
  ],
  "R3": [
@@ -908,6 +1202,591 @@
     "小高没有参加",
     "比赛很无聊"
    ]
+  },
+  {
+   "zh": "很多人喜欢在睡觉前看手机，其实这对眼睛和睡觉都不好。医生建议，睡前一个小时最好不要看手机。",
+   "en": "Many people like to look at their phones before sleeping, but in fact this is bad for both the eyes and sleep. Doctors suggest not looking at your phone for an hour before bed.",
+   "q": {
+    "zh": "医生建议怎么做？",
+    "en": "What do doctors suggest?"
+   },
+   "opts": [
+    "睡前一个小时不看手机",
+    "多看手机",
+    "早点儿起床",
+    "少吃东西"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我的老家在南方的一个小城市，那里一年四季都很暖和，很少下雪。我第一次看到雪是在大学的时候。",
+   "en": "My hometown is a small city in the south. It is warm there in all four seasons and rarely snows. The first time I saw snow was at university.",
+   "q": {
+    "zh": "说话人第一次看到雪是什么时候？",
+    "en": "When did the speaker first see snow?"
+   },
+   "opts": [
+    "上大学的时候",
+    "小时候",
+    "工作以后",
+    "去年冬天"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "现在很多年轻人不愿意做饭，他们觉得做饭太麻烦，而且浪费时间。所以，他们常常在外面吃，或者在网上叫外卖。",
+   "en": "Many young people today do not want to cook; they think it is too much trouble and a waste of time. So they often eat out or order takeaway online.",
+   "q": {
+    "zh": "年轻人为什么不愿意做饭？",
+    "en": "Why do young people not want to cook?"
+   },
+   "opts": [
+    "觉得麻烦",
+    "不会做饭",
+    "没有厨房",
+    "外面的饭便宜"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我们公司每年都会带大家去旅游一次。今年我们去了海边，大家一起游泳、吃海鲜，玩得非常开心。",
+   "en": "Our company takes everyone on a trip once a year. This year we went to the seaside, swam and ate seafood together, and had a great time.",
+   "q": {
+    "zh": "他们今年去哪儿旅游了？",
+    "en": "Where did they travel this year?"
+   },
+   "opts": [
+    "海边",
+    "山上",
+    "国外",
+    "一个小城市"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "小马是一个很细心的人，每次出门前，他都会检查一下有没有带钥匙、手机和钱包。所以他从来没有丢过东西。",
+   "en": "Xiao Ma is a very careful person. Every time before he goes out, he checks whether he has his keys, phone and wallet. So he has never lost anything.",
+   "q": {
+    "zh": "关于小马，可以知道什么？",
+    "en": "What can we tell about Xiao Ma?"
+   },
+   "opts": [
+    "做事很细心",
+    "经常丢东西",
+    "不喜欢出门",
+    "钱包丢了"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这家商店的东西质量很好，价格也不贵，而且服务员的态度特别好，所以我经常来这里买东西。",
+   "en": "The goods in this shop are good quality and not expensive, and the staff are especially friendly, so I often shop here.",
+   "q": {
+    "zh": "说话人为什么经常去这家商店？",
+    "en": "Why does the speaker often go to this shop?"
+   },
+   "opts": [
+    "质量好、服务好",
+    "离家近",
+    "东西很便宜",
+    "有很多活动"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "学习外语的时候，很多人害怕说错，所以不敢开口说。其实，说错了没关系，重要的是要敢说，在练习中慢慢进步。",
+   "en": "When learning a foreign language, many people are afraid of making mistakes and so do not dare to speak. In fact mistakes do not matter; what matters is daring to speak and slowly improving through practice.",
+   "q": {
+    "zh": "这一段主要是说什么？",
+    "en": "What is this passage mainly about?"
+   },
+   "opts": [
+    "学外语要敢说",
+    "学外语很难",
+    "不要说错",
+    "要多看书"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我奶奶今年八十岁了，身体还很好。她每天早上六点起床，先在公园里跑步，然后去市场买菜。",
+   "en": "My grandma is eighty this year and still very healthy. Every day she gets up at six in the morning, goes running in the park first, and then goes to the market to buy groceries.",
+   "q": {
+    "zh": "奶奶每天早上先做什么？",
+    "en": "What does Grandma do first every morning?"
+   },
+   "opts": [
+    "跑步",
+    "去市场买菜",
+    "做早饭",
+    "看报纸"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "上周我买了一台新电脑，用了两天就发现有问题。我给商店打电话，他们马上给我换了一台新的。",
+   "en": "Last week I bought a new computer and after two days found a problem with it. I phoned the shop and they replaced it with a new one right away.",
+   "q": {
+    "zh": "商店是怎么做的？",
+    "en": "What did the shop do?"
+   },
+   "opts": [
+    "给他换了一台新的",
+    "把钱还给了他",
+    "帮他修好了",
+    "没有理他"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这个城市的交通越来越方便了。以前从这里到机场要两个小时，现在有了地铁，四十分钟就能到。",
+   "en": "Transport in this city is getting more and more convenient. It used to take two hours to get from here to the airport; now, with the subway, it takes forty minutes.",
+   "q": {
+    "zh": "现在从这里到机场要多长时间？",
+    "en": "How long does it take from here to the airport now?"
+   },
+   "opts": [
+    "四十分钟",
+    "两个小时",
+    "一个小时",
+    "二十分钟"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我和我的同学性格很不一样。她喜欢热闹，周末常常和朋友出去玩；我比较安静，喜欢一个人在家看书。",
+   "en": "My classmate and I have very different personalities. She likes lively places and often goes out with friends at weekends; I am quieter and like to read at home alone.",
+   "q": {
+    "zh": "说话人周末喜欢做什么？",
+    "en": "What does the speaker like to do at weekends?"
+   },
+   "opts": [
+    "在家看书",
+    "和朋友出去玩",
+    "去运动",
+    "去购物"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "很多父母都希望孩子能多学一些东西，所以周末让孩子去上很多课。但是，孩子们也需要时间休息和玩。",
+   "en": "Many parents want their children to learn more, so they send them to lots of classes at weekends. But children also need time to rest and play.",
+   "q": {
+    "zh": "说话人的意思是什么？",
+    "en": "What does the speaker mean?"
+   },
+   "opts": [
+    "孩子也需要休息和玩",
+    "孩子应该多上课",
+    "父母不关心孩子",
+    "周末应该学习"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "昨天晚上我本来想早一点儿睡，可是楼上的邻居一直在唱歌，声音很大，我到十二点多才睡着。",
+   "en": "Last night I had meant to go to bed early, but the upstairs neighbour kept singing loudly, and I did not fall asleep until after twelve.",
+   "q": {
+    "zh": "说话人为什么睡得很晚？",
+    "en": "Why did the speaker go to sleep late?"
+   },
+   "opts": [
+    "邻居唱歌声音大",
+    "工作太多",
+    "看电视看得太晚",
+    "身体不舒服"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我们学校的留学生来自二十多个国家。每年秋天，学校都会举行一个国际文化节，大家可以介绍自己国家的文化和美食。",
+   "en": "The international students at our school come from over twenty countries. Every autumn the school holds an international culture festival where everyone can introduce their own country's culture and food.",
+   "q": {
+    "zh": "国际文化节什么时候举行？",
+    "en": "When is the international culture festival held?"
+   },
+   "opts": [
+    "每年秋天",
+    "每年春天",
+    "每个月",
+    "每年夏天"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我以前很少运动，所以经常感冒。去年开始，我每天坚持游泳，现在身体好多了，一年都没感冒过。",
+   "en": "I used to exercise very little, so I often caught colds. Since last year I have kept up swimming every day, and now my health is much better; I have not had a cold all year.",
+   "q": {
+    "zh": "说话人现在身体怎么样？",
+    "en": "How is the speaker's health now?"
+   },
+   "opts": [
+    "好多了",
+    "经常感冒",
+    "不太好",
+    "和以前一样"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这次我们去旅行，一共花了五千块钱，其中机票三千，住宾馆一千五百，剩下的都是吃饭的钱。",
+   "en": "We spent 5,000 yuan altogether on this trip: 3,000 on plane tickets, 1,500 on hotels, and the rest on food.",
+   "q": {
+    "zh": "吃饭一共花了多少钱？",
+    "en": "How much was spent on food altogether?"
+   },
+   "opts": [
+    "五百块",
+    "一千五百块",
+    "三千块",
+    "五千块"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我的同事小高工作非常认真，每件事情都做得很好。经理很喜欢他，打算下个月让他当部门经理。",
+   "en": "My colleague Xiao Gao works very conscientiously and does everything well. The manager likes him a lot and plans to make him department manager next month.",
+   "q": {
+    "zh": "经理打算让小高做什么？",
+    "en": "What does the manager plan for Xiao Gao?"
+   },
+   "opts": [
+    "当部门经理",
+    "去国外工作",
+    "换一个部门",
+    "休息一个月"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这个公园里有很多高大的树，夏天的时候很凉快。周末很多家长带着孩子来这里，在树下休息、玩游戏。",
+   "en": "There are many tall trees in this park, so it is cool in summer. At weekends many parents bring their children here to rest and play games under the trees.",
+   "q": {
+    "zh": "夏天公园为什么很凉快？",
+    "en": "Why is the park cool in summer?"
+   },
+   "opts": [
+    "有很多大树",
+    "有一条河",
+    "人很少",
+    "常常下雨"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我的手机突然打不开了，我把它拿到店里修。师傅说要等三天才能修好，所以这几天我只能用妈妈的旧手机。",
+   "en": "My phone suddenly would not turn on, so I took it to a shop to be repaired. The repairman said it would take three days, so for these few days I can only use my mom's old phone.",
+   "q": {
+    "zh": "这几天说话人用谁的手机？",
+    "en": "Whose phone is the speaker using these days?"
+   },
+   "opts": [
+    "妈妈的",
+    "自己的新手机",
+    "朋友的",
+    "师傅的"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "张老师上课很有意思，他常常给我们讲一些小故事，让我们在笑声中学到知识。同学们都很喜欢上他的课。",
+   "en": "Teacher Zhang's lessons are very interesting. He often tells us little stories, so we learn while laughing. All the students love his lessons.",
+   "q": {
+    "zh": "同学们为什么喜欢张老师的课？",
+    "en": "Why do the students like Teacher Zhang's lessons?"
+   },
+   "opts": [
+    "课很有意思",
+    "作业很少",
+    "考试很简单",
+    "老师很年轻"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我家楼下新开了一家面包店，每天早上都能闻到很香的味道。我常常在上班的路上买一个面包当早饭。",
+   "en": "A new bakery has opened downstairs from my home, and every morning you can smell the lovely aroma. I often buy a loaf on my way to work for breakfast.",
+   "q": {
+    "zh": "说话人常常在面包店买什么？",
+    "en": "What does the speaker often buy at the bakery?"
+   },
+   "opts": [
+    "早饭吃的面包",
+    "蛋糕",
+    "牛奶",
+    "咖啡"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "现在越来越多的人选择骑自行车上班。骑车不但可以锻炼身体，而且不会堵车，还能保护环境。",
+   "en": "More and more people now choose to cycle to work. Cycling not only gives you exercise, but also avoids traffic jams and protects the environment.",
+   "q": {
+    "zh": "下面哪个不是骑车上班的好处？",
+    "en": "Which of these is NOT a benefit of cycling to work?"
+   },
+   "opts": [
+    "速度很快",
+    "锻炼身体",
+    "不会堵车",
+    "保护环境"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我小时候特别怕狗，因为邻居家的狗总是对我叫。后来我自己养了一只小狗，才慢慢地不怕了。",
+   "en": "When I was small I was very afraid of dogs, because a neighbour's dog always barked at me. Later I got a puppy of my own, and only then did I slowly stop being afraid.",
+   "q": {
+    "zh": "说话人后来为什么不怕狗了？",
+    "en": "Why did the speaker later stop being afraid of dogs?"
+   },
+   "opts": [
+    "自己养了一只狗",
+    "狗被送走了",
+    "长大了",
+    "搬家了"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这家饭馆的菜很有特点，每个菜都是用当地的方法做的。来这个城市旅游的人，一般都会来这里尝一尝。",
+   "en": "The food at this restaurant is very distinctive; every dish is made the local way. People who visit this city usually come here to try it.",
+   "q": {
+    "zh": "这家饭馆的菜有什么特点？",
+    "en": "What is special about this restaurant's food?"
+   },
+   "opts": [
+    "用当地的方法做",
+    "价格很便宜",
+    "菜很少",
+    "做得很快"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我每天坐地铁上班，大概要四十分钟。在地铁上，我一般听中文广播，这样既不浪费时间，又能练习听力。",
+   "en": "I take the subway to work every day, which takes about forty minutes. On the subway I usually listen to Chinese radio; that way I do not waste time and I can practise listening.",
+   "q": {
+    "zh": "说话人在地铁上做什么？",
+    "en": "What does the speaker do on the subway?"
+   },
+   "opts": [
+    "听中文广播",
+    "看书",
+    "睡觉",
+    "玩游戏"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "明天上午九点学校要开运动会，请同学们八点半以前到学校，穿运动鞋，不要迟到。",
+   "en": "The school sports day starts at nine tomorrow morning. Students, please arrive at school before half past eight, wear trainers, and do not be late.",
+   "q": {
+    "zh": "同学们明天应该几点到学校？",
+    "en": "What time should the students arrive at school tomorrow?"
+   },
+   "opts": [
+    "八点半以前",
+    "九点",
+    "九点以后",
+    "八点"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我丈夫做饭做得很好，特别是鱼，做得比饭馆里的还好吃。每次有朋友来我家，他都会做一条鱼。",
+   "en": "My husband is a very good cook, especially fish: his is even better than a restaurant's. Every time friends come over, he makes a fish.",
+   "q": {
+    "zh": "丈夫什么菜做得最好？",
+    "en": "Which dish does the husband make best?"
+   },
+   "opts": [
+    "鱼",
+    "饺子",
+    "面条",
+    "鸡蛋"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这台电视是我五年前买的，现在还能用，但是声音有时候会突然没有了。我打算周末去买一台新的。",
+   "en": "I bought this TV five years ago. It still works, but sometimes there is suddenly no sound. I plan to buy a new one at the weekend.",
+   "q": {
+    "zh": "电视有什么问题？",
+    "en": "What is wrong with the TV?"
+   },
+   "opts": [
+    "有时候没有声音",
+    "打不开",
+    "颜色不好",
+    "太小了"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我的朋友是一名记者，她的工作需要经常去不同的地方。虽然很辛苦，但是她觉得能看到很多不一样的风景，很有意思。",
+   "en": "My friend is a journalist, and her work means she often goes to different places. Although it is tiring, she thinks seeing so many different sights is very interesting.",
+   "q": {
+    "zh": "朋友觉得自己的工作怎么样？",
+    "en": "What does the friend think of her job?"
+   },
+   "opts": [
+    "辛苦但有意思",
+    "很轻松",
+    "很无聊",
+    "工资很高"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "为了准备这次比赛，他们已经练习了三个月。虽然最后没有得第一名，但是他们说已经很满意了。",
+   "en": "To prepare for this competition they practised for three months. Although they did not win first place in the end, they said they were already very satisfied.",
+   "q": {
+    "zh": "他们对比赛结果怎么样？",
+    "en": "How do they feel about the result?"
+   },
+   "opts": [
+    "很满意",
+    "很失望",
+    "很生气",
+    "很担心"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我们公司离家很远，所以我中午不回家吃饭，一般在公司附近的小饭馆吃。那里的菜便宜，也很干净。",
+   "en": "Our company is far from home, so I do not go home for lunch; I usually eat at a little restaurant near the office. The food there is cheap and clean.",
+   "q": {
+    "zh": "说话人中午一般在哪儿吃饭？",
+    "en": "Where does the speaker usually eat lunch?"
+   },
+   "opts": [
+    "公司附近的饭馆",
+    "家里",
+    "公司里",
+    "学校"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这次考试的题不难，但是我太紧张了，有几个简单的题都做错了。下次我一定要放松一点儿。",
+   "en": "The questions in this exam were not hard, but I was too nervous and got a few easy ones wrong. Next time I must relax a bit.",
+   "q": {
+    "zh": "说话人为什么做错了题？",
+    "en": "Why did the speaker get questions wrong?"
+   },
+   "opts": [
+    "太紧张了",
+    "题太难了",
+    "没有准备",
+    "时间不够"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "秋天是这个城市最美的季节，山上的树都变成了红色和黄色。每到这个时候，很多人都来这里爬山、拍照。",
+   "en": "Autumn is the most beautiful season in this city: the trees on the mountains turn red and yellow. At this time of year many people come to hike and take photos.",
+   "q": {
+    "zh": "秋天人们来这里做什么？",
+    "en": "What do people come here to do in autumn?"
+   },
+   "opts": [
+    "爬山、拍照",
+    "游泳",
+    "看比赛",
+    "买东西"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我的邻居是一对年轻的夫妻，他们有一个两岁的儿子。每天晚上，我都能听到孩子的笑声。",
+   "en": "My neighbours are a young couple; they have a two-year-old son. Every evening I can hear the child laughing.",
+   "q": {
+    "zh": "邻居的孩子多大了？",
+    "en": "How old is the neighbours' child?"
+   },
+   "opts": [
+    "两岁",
+    "一岁",
+    "三岁",
+    "五岁"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我上大学的时候学的是经济，可是毕业以后我发现自己对这个专业没有兴趣，所以就去学了做菜，现在开了一家饭馆。",
+   "en": "At university I studied economics, but after graduating I found I was not interested in it, so I learned to cook, and now I run a restaurant.",
+   "q": {
+    "zh": "说话人现在做什么工作？",
+    "en": "What does the speaker do now?"
+   },
+   "opts": [
+    "开饭馆",
+    "做经济工作",
+    "当老师",
+    "当记者"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这个超市晚上十点关门，但是九点以后，面包和水果都会打折，所以很多人喜欢这个时候来买。",
+   "en": "This supermarket closes at ten at night, but after nine the bread and fruit are discounted, so many people like to shop at that time.",
+   "q": {
+    "zh": "为什么很多人九点以后去超市？",
+    "en": "Why do many people go to the supermarket after nine?"
+   },
+   "opts": [
+    "东西打折",
+    "人比较少",
+    "超市刚开门",
+    "下班比较晚"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我不太喜欢冬天，因为白天很短，而且很冷，不想出门。我最喜欢夏天，晚上可以出去散步，还能吃西瓜。",
+   "en": "I do not really like winter, because the days are short and it is cold, so I do not want to go out. I like summer best: I can go for walks in the evening and eat watermelon.",
+   "q": {
+    "zh": "说话人为什么不喜欢冬天？",
+    "en": "Why does the speaker not like winter?"
+   },
+   "opts": [
+    "白天短、很冷",
+    "常常下雨",
+    "没有假期",
+    "要穿很多衣服"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "今天的会议主要讨论了明年的计划。大家提出了很多好的意见，经理说下周会把最后的计划发给大家。",
+   "en": "Today's meeting mainly discussed next year's plan. Everyone put forward many good ideas, and the manager said he would send the final plan to everyone next week.",
+   "q": {
+    "zh": "会议主要讨论了什么？",
+    "en": "What did the meeting mainly discuss?"
+   },
+   "opts": [
+    "明年的计划",
+    "今年的工作",
+    "新同事",
+    "公司的活动"
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我的朋友最近搬到了一个新的城市。她说那里的人很热情，生活也很方便，就是天气太干了，她还不太习惯。",
+   "en": "My friend has recently moved to a new city. She says the people there are warm and life is convenient; only the weather is too dry, and she is not used to it yet.",
+   "q": {
+    "zh": "朋友对新城市哪里不太习惯？",
+    "en": "What is the friend not used to in the new city?"
+   },
+   "opts": [
+    "天气太干",
+    "人不热情",
+    "生活不方便",
+    "东西太贵"
+   ],
+   "pending": true
   }
  ]
 }

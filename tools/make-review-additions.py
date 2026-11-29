@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Review packs for exam items and speaking scenes added since a git commit, to paste into DeepSeek / Qwen.
 Writes review/chinese-ai-new-items/exam-additions.md and speaking-additions.md.
-Run:  python3 tools/make-review-additions.py <git ref of the commit before the additions>"""
+Run:  python3 tools/make-review-additions.py <git ref of the commit before the additions> [tag]
+With a tag the files are named exam-additions-<tag>-HSKn*.md / speaking-additions-<tag>.md, so earlier rounds' packs are kept.
+A pack with nothing in it is not written. Big exam packs are split into files of about 38 KB."""
 import glob, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'review', 'chinese-ai-new-items')
 REF = sys.argv[1] if len(sys.argv) > 1 else 'HEAD'
+TAG = (sys.argv[2] + '-') if len(sys.argv) > 2 else ''
 
 
 def old(path):
@@ -40,7 +43,7 @@ If there are no problems, answer "No problems found".
 
 ---
 """
-PART_NAME = {'L1': '听力', 'L2': '听力', 'L3': '听力', 'L4': '听力', 'R1': '阅读', 'R2': '阅读', 'R3': '阅读', 'W1': '书写'}
+PART_NAME = {'L1': '听力', 'L2': '听力', 'L3': '听力', 'L4': '听力', 'R1': '阅读', 'R2': '阅读', 'R3': '阅读', 'W1': '书写', 'W2': '书写'}
 
 
 def say(lines):
@@ -48,8 +51,19 @@ def say(lines):
 
 
 def exam_item(n, part, e):
+    if 'items' in e:   # a set: shared options (pictures, replies or words) and five items, each answered by one of them
+        opts = e['opts']; oen = e.get('oen', [])
+        olist = '\n'.join('   %s) %s%s' % ('ABCDEF'[k], o, ('  /  ' + oen[k]) if k < len(oen) else '') for k, o in enumerate(opts))
+        rows = []
+        for k, it in enumerate(e['items']):
+            body = say(it['say']).strip() if 'say' in it else '%s  /  %s' % (it['zh'], it['en'])
+            rows.append('   (%d) %s\n       ✓ %s) %s' % (k + 1, body, 'ABCDEF'[it['ans']], opts[it['ans']]))
+        kind = '图片（用表情符号表示）/ pictures (shown as emoji)' if part in ('L1',) and not oen and len(opts[0]) <= 3 else '选项 / options'
+        return '%d. [%s %s] %s（有一个不用 / one is not used）:\n%s\n%s' % (n, PART_NAME[part[0] + '1'], part, kind, olist, '\n'.join(rows))
     if 'st' in e:   # a passage and a statement: does it match?
         return '%d. [%s %s] %s\n   判断 / statement: %s  /  %s  → %s' % (n, PART_NAME[part[0] + '1'], part, say(e['say']).strip(), e['st'][0], e['st'][1], '✓ 对 (matches)' if e['ok'] else '✓ 错 (does not match)')
+    if isinstance(e.get('ans'), str):   # write the missing character
+        return '%d. [%s %s] 填一个字 / write the missing character: %s  →  ✓ %s  /  %s' % (n, PART_NAME.get(part, '书写'), part, e['zh'], e['ans'], e['en'])
     if 'words' in e:   # put pieces in order
         alts = ['/'.join(a) for a in e.get('alts', [])]
         return '%d. [%s %s] 正确顺序 / right order: %s  /  %s%s' % (n, PART_NAME[part[0] + '1'], part, ' | '.join(e['words']), e['en'], ('\n   也算对 / also accepted: ' + '; '.join(alts)) if alts else '')
@@ -71,9 +85,19 @@ def exam_pack():
         for part in sorted(items):
             for e in items[part]:
                 n += 1; lines.append(exam_item(n, part, e) + '\n')
-        p = os.path.join(OUT, 'exam-additions-HSK%s.md' % lv)
-        open(p, 'w', encoding='utf-8').write('\n'.join(lines))
-        parts.append('%s: %d' % (os.path.relpath(p, ROOT), n))
+        # files of about 38 KB, like the other packs (each with the instructions on top)
+        head, body, files, cur = lines[0], lines[1:], [], []
+        for x in body:
+            if cur and len((head + '\n'.join(cur + [x])).encode('utf-8')) > 38000:
+                files.append(cur); cur = []
+            cur.append(x)
+        files.append(cur)
+        for f0 in glob.glob(os.path.join(OUT, 'exam-additions-%sHSK%s*.md' % (TAG, lv))):
+            os.remove(f0)
+        for i, part in enumerate(files, 1):
+            p = os.path.join(OUT, 'exam-additions-%sHSK%s.md' % (TAG, lv) if len(files) == 1 else 'exam-additions-%sHSK%s-%d-of-%d.md' % (TAG, lv, i, len(files)))
+            open(p, 'w', encoding='utf-8').write('\n'.join([head] + part))
+            parts.append('%s: %d' % (os.path.relpath(p, ROOT), len(part)))
     return parts
 
 
@@ -114,7 +138,9 @@ def speak_pack():
                         n += 1; lines.append('%d. 你（B）：%s  /  %s' % (n, y['alt']['zh'], y['alt']['en']))
                     else:
                         n += 1; lines.append('%d. 你：%s  /  %s' % (n, y['zh'], y['en']))
-    p = os.path.join(OUT, 'speaking-additions.md')
+    if not n:
+        return []
+    p = os.path.join(OUT, 'speaking-additions%s.md' % (('-' + TAG.rstrip('-')) if TAG else ''))
     open(p, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     return ['%s: %d lines' % (os.path.relpath(p, ROOT), n)]
 

@@ -1,0 +1,157 @@
+# pending
+# situations for Write it (GR3): point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English (shown instead of the direct translation)
+# the first line "# pending" keeps them off the site until their DeepSeek/Qwen review is applied; delete it then and rebuild
+g2-1	姐姐比我高。	A friend asks who is taller, you or your older sister. Say she is taller than you.
+g2-1	今天比昨天冷。	You step outside and it feels colder than yesterday. Say so.
+g2-1	妈妈比爸爸忙。	Someone asks who is busier at home, Mom or Dad. Say Mom is busier.
+g2-1	这本书比那本新。	A friend is choosing between two books. Tell them this one is newer than that one.
+g2-2	他比我高多了。	A friend asks if you and your brother-in-law are about the same height. Say he is much taller than you.
+g2-2	姐姐比我大两岁。	A new friend asks how much older your sister is. Say she is two years older than you.
+g2-2	这个比那个便宜多了。	You're comparing two bags in a shop. Tell your friend this one is much cheaper than that one.
+g2-3	我没有他高。	Your friend thinks you're taller than your cousin. Say you are not as tall as him.
+g2-3	今天没有昨天冷。	Your mom wants you to wear a big coat again. Tell her today isn't as cold as yesterday.
+g2-3	这个房间没有那个大。	You're looking at two rooms to rent. Tell your friend this one isn't as big as that one.
+g2-4	我最喜欢这个手表。	The shop assistant shows you five watches. Point to one and say you like it best.
+g2-4	他是我们班最高的。	Your mom points to a tall boy in your class photo. Tell her he is the tallest in your class.
+g2-4	我最喜欢这本书。	A friend asks which book on your shelf is your favourite. Tell them it's this one.
+g2-5	今天怎么这么冷？	You open the door in the morning and the cold hits you. Ask why it's so cold today.
+g2-5	这个房间这么大！	You walk into your friend's new room and are surprised by its size. Say it's so big!
+g2-5	他没有那么大。	Your friend guesses that your boyfriend is forty. Say he isn't that old.
+g2-6	商店离我家不远。	A new neighbour asks if the shop is far from your place. Say it isn't far from your home.
+g2-6	我家离学校很近。	A classmate asks if you take the bus to school. Say your home is very close to the school.
+g2-6	机场离学校很远。	A new student wants to walk from the airport to the school. Tell them it's very far.
+g2-7	我从八点工作到五点。	A friend asks about your working hours. Tell them you work from eight to five.
+g2-7	我从星期一到星期五上班。	Someone asks which days you work. Say Monday to Friday.
+g2-7	从这儿到学校很远。	A tourist wants to walk to the school from where you're standing. Tell them it's far from here.
+g2-8	请往前走。	Someone asks you the way and the place is straight ahead. Tell them to go straight on.
+g2-8	请往左走。	A visitor at your school asks where the classroom is. It's to the left. Tell them.
+g2-8	往前走，再往右走。	A stranger asks the way to the bank. It's straight ahead, then right. Tell them.
+g2-9	妈妈六点到家了。	Your dad asks when Mom got home. Say she got home at six.
+g2-9	我们十点到商店。	Your friend asks when you'll get to the shop. Say you'll arrive at ten.
+g2-9	火车到火车站了。	You're waiting with your grandma and the train pulls in. Tell her it has arrived.
+g2-10	我住在医院旁边。	A new colleague asks where you live. Say you live next to the hospital.
+g2-10	我住在学校。	Your friend asks if you live with your parents. Say you live at school.
+g2-10	她站在门口。	Your mom is looking for your sister. Tell her she's standing at the door.
+g2-11	我吃过鱼。	A friend asks if you've ever eaten fish. Say you have.
+g2-11	他没去过外国。	Someone asks if your grandpa has travelled abroad. Say he has never been abroad.
+g2-11	她没吃过面条。	Your friend from abroad looks confused by her bowl of noodles. Explain to the waiter she has never eaten noodles.
+g2-12	门口站着一个男孩儿。	You look out of the window and see a boy at the door. Tell your mom.
+g2-12	她坐着看电视。	A friend asks what your sister is doing. Say she's sitting and watching TV.
+g2-12	电视开着。	You come home and nobody is in the living room, but the TV is on. Tell your mom.
+g2-13	车快要来了。	Your friend is still buying a drink at the bus stop. Tell them the bus is about to come.
+g2-13	快要下雨了。	Dark clouds are coming. Tell your friend it's about to rain.
+g2-13	我们就要吃饭了。	Your little brother wants a snack. Tell him you are about to eat.
+g2-14	她已经回家了。	Someone at the office asks for your colleague. Say she has already gone home.
+g2-14	电影已经开始了。	Your friend arrives late at the cinema. Tell them the film has already started.
+g2-14	我已经看过这本书了。	A friend wants to lend you a book you've read. Tell them you've already read it.
+g2-15	我们八点就到学校了。	Your mom thinks you were late for school. Tell her you got there at eight already.
+g2-15	他五点就起床了。	Your friend is surprised your dad is so tired. Explain he got up at five already.
+g2-15	他们十一点就吃午饭了。	A friend calls at noon to invite your family to lunch. Say they already had lunch at eleven.
+g2-16	别在这里打电话。	Someone is on the phone in the quiet library. Tell them not to make calls here.
+g2-16	你别说了，我很忙。	Your friend keeps chatting while you work. Tell them to stop talking because you're busy.
+g2-16	别喝咖啡了。	It's late at night and your friend wants another coffee. Tell them to stop drinking coffee.
+g2-17	因为下雨，所以我不去。	A friend invites you to the park, but it's raining. Tell them you won't go, and why.
+g2-17	因为我生病了，所以不去学校。	You call your teacher in the morning. Tell her you're not coming to school because you're ill.
+g2-17	因为很热，所以我喝水。	Your friend asks why you keep drinking water. Say it's because it's hot.
+g2-18	虽然很远，但是我走路去。	A friend is surprised you walk to work. Say that although it's far, you walk.
+g2-18	虽然很冷，但是我很高兴。	You're at the snowy park with friends and someone asks if you're OK. Say it's cold but you're happy.
+g2-18	虽然很晚，但是他还在工作。	It's midnight and your mom asks about your dad. Say that although it's late, he's still working.
+g2-19	你喜欢红色还是绿色？	You're buying your friend a cup. Ask if they like red or green.
+g2-19	你喝咖啡还是喝奶茶？	You're getting drinks for a colleague. Ask if they drink coffee or milk tea.
+g2-19	她是你姐姐还是你妹妹？	A girl in your friend's photo looks like her. Ask if she's her older or younger sister.
+g2-20	她写得很好。	The teacher asks what you think of your classmate's writing. Say she writes very well.
+g2-20	她跑得很慢。	Your coach asks about the new girl on the team. Say she runs very slowly.
+g2-20	他开车开得很快。	Your friend's dad offers you a ride. Warn your friend that he drives very fast.
+g2-21	妹妹高兴地笑了。	Tell a friend how your little sister reacted when she got her present: she smiled happily.
+g2-21	他慢慢地说。	Your friend asks how the teacher spoke so you could understand. Say he spoke slowly.
+g2-21	孩子们高兴地玩。	Your mom asks how the children are doing in the garden. Say they're playing happily.
+g2-22	爸爸让我去买药。	A friend asks why you're going to the pharmacy. Say Dad asked you to buy medicine.
+g2-22	老师让我们回家。	Your mom is surprised you're home early. Say the teacher let you go home.
+g2-22	医生让他多喝水。	Someone asks what the doctor said to your brother. Say the doctor told him to drink more water.
+g2-23	他每天都坐地铁。	A friend asks how your brother gets to work. Say he takes the subway every day.
+g2-23	每个人都喜欢这个电影。	A friend asks if the new film is any good. Say everyone likes it.
+g2-23	我每天都去学校。	A neighbour asks if you study at home. Say you go to school every day.
+g2-24	我经常在家看电影。	Someone asks what you do in the evenings. Say you often watch films at home.
+g2-24	我有时喝咖啡。	A colleague asks if you drink coffee. Say you do sometimes.
+g2-24	她经常去医院。	A friend asks why your grandma isn't home much. Say she often goes to the hospital.
+g2-25	请再说一次。	Your teacher said something you didn't catch. Ask her to say it once more.
+g2-25	我去过两次中国。	A new friend asks if you've been to China. Say you've been twice.
+g2-25	请再来一次。	Your guest is leaving after a fun evening. Ask them to come again.
+g2-26	我看完这本书了。	Your friend wants her book back. Tell her you've finished reading it.
+g2-26	我没听懂。	The teacher asks if you understood the question. Say you didn't understand.
+g2-26	你吃完了吗？	The waiter wants to take your friend's plate. Ask your friend if they've finished eating.
+g2-26	我写错了名字。	You hand in a form and notice a mistake. Tell the clerk you wrote the wrong name.
+g2-27	快进来吧。	Your friend is standing outside in the rain. Tell them to come in quickly.
+g2-27	请进来坐。	A neighbour knocks on your door. Invite them to come in and sit down.
+g2-27	妈妈出去了。	Someone calls asking for your mom. Say she has gone out.
+g2-28	我跟哥哥一起踢足球。	A classmate asks who you play football with. Say you play with your older brother.
+g2-28	明天我们一起去看电影吧。	You want to see a film with your friend tomorrow. Suggest it.
+g2-28	你想跟我一起看电视吗？	Your roommate looks bored. Ask if they want to watch TV with you.
+g2-29	我是打车来的。	Your host asks how you got to the party. Say you came by taxi.
+g2-29	你是什么时候到的？	You meet a friend who has just moved to your city. Ask when they arrived.
+g2-29	你是跟谁一起来的？	You see a friend at a party. Ask who they came with.
+g2-30	我什么都不想吃。	You feel ill and your mom asks what you'd like to eat. Say you don't want to eat anything.
+g2-30	我哪儿都不想去。	It's a rainy Sunday and your friend asks where you want to go. Say you don't want to go anywhere.
+g2-30	房间里什么都没有。	You open the door of your new flat and it's empty. Tell your friend there's nothing in the room.
+g2-31a	他可能在睡觉。	Your friend isn't answering the phone and it's very early. Say he might be sleeping.
+g2-31a	今天可能会下雨。	Your friend wants to go to the park. Look at the sky and say it might rain today.
+g2-31a	他明天可能不来。	Your teacher asks if your sick classmate will be back tomorrow. Say he might not come.
+g2-31b	我希望你喜欢这个手表。	You give your friend a watch for their birthday. Say you hope they like it.
+g2-31b	我希望明天不下雨。	You have a picnic planned for tomorrow. Say you hope it doesn't rain.
+g2-31b	我希望你能来。	You're inviting a friend to your birthday party. Say you hope they can come.
+g2-31c	我准备明天回家。	A classmate asks about your plans. Say you plan to go home tomorrow.
+g2-31c	他在准备考试。	Someone asks why your brother is always in his room. Say he's preparing for an exam.
+g2-31c	她准备出去。	Your dad asks why your sister is putting on her coat. Say she's getting ready to go out.
+g2-32	这位老师教汉语。	A friend asks what the new teacher teaches. Say this teacher teaches Chinese.
+g2-32	我认识那位老师。	Your classmate doesn't know the teacher at the door. Say you know that teacher.
+g2-32	我有一条黑色的裤子。	Your friend asks if you have black trousers for the party. Say you have a pair.
+g2-33	这个包两万块。	Your friend asks how much the designer bag costs. Say it's 20,000 yuan.
+g2-33	这里有二十多个学生。	Your mom asks how big your class is. Say there are more than twenty students here.
+g2-33	这个手机两千块。	A friend asks the price of your new phone. Say it was 2,000 yuan.
+g2-34	你家离学校有多远？	A classmate always arrives very early. Ask how far their home is from school.
+g2-34	他有多高？	Your friend says her brother plays basketball. Ask how tall he is.
+g2-34	你妹妹多大了？	Your friend mentions his little sister. Ask how old she is now.
+g2-35	吃饭的时候，别看手机。	Your little brother is on his phone at dinner. Tell him not to look at his phone while eating.
+g2-35	我小的时候，喜欢喝牛奶。	A friend sees you drinking milk. Tell them you liked drinking milk when you were small.
+g2-35	热的时候，我喝水。	A friend asks what you drink on hot days. Say when it's hot you drink water.
+g2-36	再想想吧。	Your friend wants to buy an expensive phone right now. Tell them to think it over again.
+g2-36	我想想。	A friend asks where you want to eat. Say, "Let me think."
+g2-36	你看看这个。	You find a funny photo and want your friend to look. Tell them to have a look at this.
+g2-37	他一下课就回家。	A friend asks if your brother hangs out after class. Say he goes home as soon as class is over.
+g2-37	我一到家就给你打电话。	Your friend wants to hear from you tonight. Promise to call as soon as you get home.
+g2-37	他一累就头疼。	Your friend asks why your dad takes medicine so often. Say he gets a headache whenever he's tired.
+g2-38	他还没起床呢。	Your brother's friend calls at nine. Say he hasn't got up yet.
+g2-38	电影还没开始呢。	Your friend rushes into the cinema thinking she's late. Tell her the film hasn't started yet.
+g2-38	我还没吃饭呢。	It's 8 p.m. and your friend asks if you've eaten. Say you haven't eaten yet.
+g2-39	都十二点了，快睡觉吧。	It's midnight and your little brother is still playing. Tell him it's already twelve and he should go to sleep.
+g2-39	你都二十岁了！	Your cousin, whom you remember as a baby, tells you she's twenty. React with surprise.
+g2-39	都这么晚了，我们回家吧。	The party is still going, but it's very late. Suggest to your friend that you go home.
+g2-40	妈妈叫我去买水果。	A friend asks why you're going to the market. Say Mom told you to buy fruit.
+g2-40	今天我请你吃饭。	It's your friend's birthday and you're at a restaurant. Tell them the meal is your treat today.
+g2-40	朋友请我去他家。	Your mom asks where you're going tonight. Say a friend invited you to his home.
+g2-41	爸爸送给我一个手机。	A classmate notices your new phone. Say Dad gave it to you.
+g2-41	这是我送给你的。	You hand a small present to your friend. Tell them it's from you to them.
+g2-41	拿给我吧。	Your friend is holding the bag you need. Ask them to hand it to you.
+g2-42	我家在五楼。	A friend is coming to visit your building. Tell them your home is on the fifth floor.
+g2-42	你的房间在几楼？	You're picking up a friend from their hotel. Ask which floor their room is on.
+g2-42	书店在三楼。	A shopper asks you where the bookshop is in the mall. Say it's on the third floor.
+g2-43	你能帮我一个忙吗？	You need help carrying a heavy box. Ask your neighbour if they can do you a favour.
+g2-43	我昨天睡了一个好觉。	Your colleague says you look fresh today. Say you slept well last night.
+g2-43	他打了一个小时的电话。	Your mom asks why your brother was so quiet. Say he was on the phone for an hour.
+g2-44	孩子们高高兴兴地回家了。	A parent asks how the school trip ended. Say the children went home happily.
+g2-44	我早早地起床了。	Your friend is surprised you're already at the station. Say you got up early.
+g2-45	这里多漂亮啊！	You reach the top of a mountain and see the view. Say how beautiful it is here!
+g2-45	今天多冷啊！	You come in from the street shivering. Say how cold it is today!
+g2-45	这个菜多好吃啊！	You try your friend's cooking and love it. Say how delicious this dish is!
+g2-46	你有他高吗？	Your friend's younger brother is standing next to their dad. Ask the brother if he's as tall as his dad yet.
+g2-46	弟弟有我高了。	Your grandma asks how big your little brother is now. Say he's as tall as you now.
+g2-46	你家有他家远吗？	Two classmates both complain about their long trip to school. Ask one if their home is as far as the other's.
+g2-47	她说得比我好。	Someone praises your Chinese. Say your classmate speaks better than you.
+g2-47	他跑得比我快。	A friend asks why you lost the race. Say he runs faster than you.
+g2-47	他来得比我早。	Your boss asks who opened the office this morning. Say your colleague came earlier than you.
+g2-48	她个子很高。	Your friend is looking for your sister in a crowd. Tell them she is tall.
+g2-48	我头疼。	The teacher asks why you look unwell. Say you have a headache.
+g2-48	他身体很好。	Someone asks how your grandpa is doing. Say he's very healthy.
+g2-49	我喜欢唱歌、跳舞什么的。	A new friend asks about your hobbies. Say you like singing, dancing and so on.
+g2-49	我买了面包、牛奶什么的。	Your roommate asks what you got at the supermarket. Say bread, milk and things like that.
+g2-49	我们吃了饺子、包子什么的。	Your friend asks what you ate at the restaurant. Say dumplings, buns and so on.

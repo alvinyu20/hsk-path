@@ -229,5 +229,11 @@ window.SHANLU_LEXICON = {
 "生活费": "shēnghuófèi",
 "发票": "fāpiào",
 "开头": "kāitóu",
-"音乐会": "yīnyuèhuì"
+"音乐会": "yīnyuèhuì",
+"帮手": "bāngshǒu",
+"高层": "gāocéng",
+"中心": "zhōngxīn",
+"一大早": "yīdàzǎo",
+"毛笔": "máobǐ",
+"海鲜": "hǎixiān"
 };
