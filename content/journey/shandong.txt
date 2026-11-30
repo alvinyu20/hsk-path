@@ -98,7 +98,7 @@ city: zaozhuang | 枣庄 | Zaozhuang | 34.81 | 117.32 | A coal city on the Grand
 D | 枣庄辣子鸡 | Zaozhuang spicy chicken | A spicy fried chicken dish. | |
 
 city: heze | 菏泽 | Heze | 35.23 | 115.48 | The city of peonies. |
-D | 菏泽牡丹 | Heze peonies | The main place that grows peonies in China. | |
+C(D) | 菏泽牡丹 | Heze peonies | The main place that grows peonies in China. | |
 D | 单县羊肉汤 | Shanxian lamb soup | A white milky lamb soup. | |
 
 city: laiwu | 莱芜 | Laiwu | 36.21 | 117.68 | A hilly city, now a district of Jinan. |

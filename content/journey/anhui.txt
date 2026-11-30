@@ -37,7 +37,7 @@ D | 九华黄精 | Jiuhua Huangjing | A herb grown in the mountains. | |
 
 city: wuhu | 芜湖 | Wuhu | 31.35 | 118.43 | A river port with a famous sculpture park. |
 D | 芜湖小笼包 | Wuhu small buns | Little buns. | |
-D | 芜湖铁画 | Wuhu iron painting | Pictures made of forged iron. | |
+C(D) | 芜湖铁画 | Wuhu iron painting | Pictures made of forged iron. | |
 
 city: anqing | 安庆 | Anqing | 30.54 | 117.06 | A river city, the cradle of Huangmei opera. |
 A | 振风塔 | Zhenfeng Pagoda | A tall Ming pagoda on the river. | | 30.51,117.05
@@ -79,7 +79,7 @@ D | 宣城板鸭 | Xuancheng cured duck | Cured duck. | |
 
 city: bozhou | 亳州 | Bozhou | 33.84 | 115.78 | A city of Chinese medicine and liquor. |
 D | 古井贡酒 | Gujing Gong liquor | A well-known baijiu. | |
-D | 亳州药材 | Bozhou herbs | A large herb trading market. | |
+C(D) | 亳州药材 | Bozhou herbs | A large herb trading market. | |
 
 city: chuzhou | 滁州 | Chuzhou | 32.30 | 118.32 | A hill city with an essay in its name. |
 A | 醉翁亭 | Old Drunkard's Pavilion | The pavilion in Ouyang Xiu's famous essay. | | 32.28,118.28

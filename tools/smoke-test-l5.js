@@ -178,7 +178,7 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
   // ---- listening lab and practice scripts
   await nav('Listening lab');
   check((await text()).includes('Dictation') && (await text()).includes('Shadowing') && (await text()).includes('Tone trainer'), 'the HSK 5 listening lab has dictation, shadowing and the tone trainer');
-  check(await page.evaluate(() => window.HSK5_LISTEN.clips.length === 48 && window.HSK5_LISTEN.clips.every(c => c.words.length >= 4 && c.notes.length >= 2)), 'there are 48 HSK 5 clips, each with words to dictate and two notes');
+  check(await page.evaluate(() => window.HSK5_LISTEN.clips.length === 72 && window.HSK5_LISTEN.clips.every(c => c.words.length >= 4 && c.notes.length >= 2)), 'there are 72 HSK 5 clips, each with words to dictate and two notes');
   await page.locator('button[aria-label="Play the clip"]').first().click();
   await page.waitForTimeout(400);
   check(await page.evaluate(() => window.__spoken.length > 0 && window.HSK5_LISTEN.clips.some(c => window.__spoken.some(x => x.text === c.zh))), 'a dictation clip is read aloud');
@@ -194,7 +194,7 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
   check(await page.evaluate(() => window.HSK5_LISTEN.pairs.length > 2000 && window.HSK5_LISTEN.pairs.some(p => p.zh === '老师' && p.t[0] === 3 && p.t[1] === 1) && window.HSK5_LISTEN.pairs.some(p => p.zh === '决定' && p.t[0] === 2 && p.t[1] === 4) && window.HSK5_LISTEN.pairs.some(p => p.zh === '成就' && p.t[0] === 2 && p.t[1] === 4)), 'the HSK 5 tone-pair list includes HSK 1, HSK 4 and HSK 5 two-syllable words');
   await nav('Speak');
   check((await page.locator('.subnav button', { hasText: 'Talk with AI' }).count()) === 1 && (await page.locator('.subnav button.on', { hasText: 'Speaking' }).count()) === 1, 'Speak has Speaking and Talk with AI in its strip at HSK 5');
-  check((await text()).includes('Return a faulty product') && (await text()).includes('Sign a work contract') && await page.evaluate(() => window.HSK5_SPEAK.scenarios.length === 12 && window.HSK5_SPEAK.scenarios.filter(s => !s.bad).length === 10 && window.HSK5_SPEAK.phrases.length === 8), 'the ten HSK 5 scripts (and two bad-day versions) and eight phrases are listed');
+  check((await text()).includes('Return a faulty product') && (await text()).includes('Sign a work contract') && await page.evaluate(() => window.HSK5_SPEAK.scenarios.length === 15 && window.HSK5_SPEAK.scenarios.filter(s => !s.bad).length === 13 && window.HSK5_SPEAK.phrases.length === 8), 'the thirteen HSK 5 scripts (and two bad-day versions) and eight phrases are listed');
   await page.locator('.spk-card').first().click();
   await page.locator('button', { hasText: 'I said it' }).first().click();
   check((await text()).includes('我可以帮您做什么'), 'an HSK 5 script plays: the first line of the first scenario shows after "I said it"');

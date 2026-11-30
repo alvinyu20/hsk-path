@@ -49,7 +49,7 @@ A | 涠洲岛 | Weizhou Island | A volcanic island with coral and cliffs. | | 21
 A | 红树林 | Mangrove forest | A mangrove reserve on the coast. | | 21.58,109.30
 D | 海鲜 | Beihai seafood | Fresh shrimp, crab and fish. | |
 D | 沙虫 | Sandworm | A prized sea worm, boiled or fried. | |
-D | 合浦珍珠 | Hepu pearls | Pearls farmed near Beihai for over 2,000 years. | |
+C(D) | 合浦珍珠 | Hepu pearls | Pearls farmed near Beihai for over 2,000 years. | |
 
 city: wuzhou | 梧州 | Wuzhou | 23.48 | 111.28 | A river city at the border with Guangdong. |
 D | 龟苓膏 | Turtle jelly | A black herbal jelly eaten sweetened. | |

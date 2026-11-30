@@ -3206,9 +3206,9 @@ window.HSK4_LISTEN = {
    ]
   },
   {
-   "zh": "这里禁止停车。",
-   "py": "Zhèlǐ jìnzhǐ tíngchē.",
-   "en": "Parking is forbidden here.",
+   "zh": "这里禁止停车，请把车停到对面。",
+   "py": "Zhèlǐ jìnzhǐ tíngchē, qǐng bǎ chē tíng dào duìmiàn.",
+   "en": "Parking is forbidden here; please park opposite.",
    "words": [
     {
      "zh": "这里",
@@ -3224,6 +3224,36 @@ window.HSK4_LISTEN = {
      "zh": "停车",
      "py": "tíngchē",
      "key": "tingche"
+    },
+    {
+     "zh": "请",
+     "py": "qǐng",
+     "key": "qing"
+    },
+    {
+     "zh": "把",
+     "py": "bǎ",
+     "key": "ba"
+    },
+    {
+     "zh": "车",
+     "py": "chē",
+     "key": "che"
+    },
+    {
+     "zh": "停",
+     "py": "tíng",
+     "key": "ting"
+    },
+    {
+     "zh": "到",
+     "py": "dào",
+     "key": "dao"
+    },
+    {
+     "zh": "对面",
+     "py": "duìmiàn",
+     "key": "duimian"
     }
    ],
    "notes": [

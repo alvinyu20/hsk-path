@@ -34,7 +34,7 @@ A | 平遥城墙 | Pingyao City Wall | A Ming wall you can walk on. | | 37.20,11
 A | 双林寺 | Shuanglin Temple | A temple of painted statues. | | 37.19,112.14
 A | 镇国寺 | Zhenguo Temple | A temple with a very old wooden hall. | | 37.25,112.19
 D | 平遥碗托 | Pingyao wantuo | A cold buckwheat jelly. | |
-D | 平遥推光漆器 | Pingyao pushed-light lacquer | A hand-polished lacquerware. | |
+C(D) | 平遥推光漆器 | Pingyao pushed-light lacquer | A hand-polished lacquerware. | |
 C | 票号 | Piaohao banks | Local banks of the Qing. | |
 
 city: jinzhong | 晋中 | Jinzhong | 37.69 | 112.75 | A home of great merchant mansions. |

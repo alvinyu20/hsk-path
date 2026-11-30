@@ -59,7 +59,7 @@ D | 平凉烧鸡 | Pingliang braised chicken | A spiced chicken. | |
 
 city: jiuquan | 酒泉 | Jiuquan | 39.74 | 98.50 | A desert city and the home of a space launch center. |
 A | 酒泉卫星发射中心 | Jiuquan Satellite Launch Center | China's first launch site, where its first crewed spaceflight began. | | 40.96,100.29
-D | 酒泉夜光杯 | Jiuquan luminous cups | Jade cups carved here. | |
+C(D) | 酒泉夜光杯 | Jiuquan luminous cups | Jade cups carved here. | |
 D | 酒泉烤羊肉 | Jiuquan roast lamb | Grilled lamb. | |
 
 city: wuwei | 武威 | Wuwei | 37.93 | 102.64 | A city of the Hexi corridor and the Flying Horse. |

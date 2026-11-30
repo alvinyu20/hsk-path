@@ -54,7 +54,7 @@ D | 南湖菱 | South Lake water chestnut | A sweet water plant from the lake. |
 city: huzhou | 湖州 | Huzhou | 30.89 | 120.09 | A lake city of silk, ink brushes and bamboo. |
 A | 莫干山 | Mogan Mountain | A bamboo-covered mountain with old villas. | | 30.60,119.88
 A | 南浔古镇 | Nanxun Ancient Town | A silk-trading town with grand merchant houses. | | 30.87,120.42
-D | 湖笔 | Huzhou brush | Writing brushes made in Huzhou for 700 years. | |
+C(D) | 湖笔 | Huzhou brush | Writing brushes made in Huzhou for 700 years. | |
 D | 太湖银鱼 | Taihu whitebait | Tiny silvery fish from Lake Tai. | |
 
 city: jinhua | 金华 | Jinhua | 29.08 | 119.65 | A city with a famous ham and the Yiwu market. |

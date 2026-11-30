@@ -43,7 +43,7 @@ city: zhangzhou | 漳州 | Zhangzhou | 24.51 | 117.65 | A city of flowers and fr
 A | 南靖土楼 | Nanjing Tulou | Round earth buildings of the Hakka people. | A UNESCO World Heritage Site. | 24.67,117.40
 A | 东山岛 | Dongshan Island | An island with beaches and bays. | | 23.65,117.45
 D | 漳州卤面 | Zhangzhou lu noodles | Noodles in a thick sauce. | |
-D | 水仙花 | Zhangzhou narcissus | A flower grown for New Year. | |
+C(D) | 水仙花 | Zhangzhou narcissus | A flower grown for New Year. | |
 D | 平和蜜柚 | Pinghe pomelo | A big sweet pomelo. | |
 
 city: putian | 莆田 | Putian | 25.45 | 119.01 | The birthplace of Mazu, the sea goddess. |

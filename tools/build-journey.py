@@ -142,11 +142,11 @@ def build():
                     if C.get('muni') and C['muni'] not in R.get('munis', {}): problems.append(where + ' unknown municipality ' + C['muni'])
                     if C['lat'] is None or C['lon'] is None: problems.append(where + ' city without coordinates')
                     R['cities'].append(C)
-                elif line[:1] in 'ADC' and line[1:2] in ' |':
+                elif line[:1] in 'ADC' and (line[1:2] in ' |' or re.match(r'[ADC]\([ADC]\)[ |]', line)):
                     f = fields(line[line.index('|') + 1:], 6)
-                    k = line[0]
+                    k = line[0] + (line[2] if line[1:2] == '(' else '')   # C(D): a Culture stop that was first filed as a Dish keeps the Dish id (saved visits and photos)
                     ll = [x for x in f[4].replace(' ', '').split(',') if x] if f[4] else []
-                    s = [k, f[0].replace('/', ''), f[5] or zh_py(f[0], k), f[1], f[2], f[3]]
+                    s = [k, f[0].replace('/', ''), f[5] or zh_py(f[0], k[0]), f[1], f[2], f[3]]
                     if len(ll) == 2: s += [float(ll[0]), float(ll[1])]
                     nt = NT.get(s[1]) if NT else None
                     if nt:

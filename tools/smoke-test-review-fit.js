@@ -35,12 +35,12 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.waitForSelector('.rev .fb');
     await page.waitForTimeout(300);
     const m = await page.evaluate(() => {
-      const nav = document.querySelector('.bnav, .tabbar, nav'); const top = nav ? nav.getBoundingClientRect().top : innerHeight;
+      const nav = document.querySelector('.bnav, .tabbar, nav'); if (document.querySelector('.rev .trk-row') && document.querySelector('.rev .trk-row').offsetParent) return { top: 0, fb: 1, rep: 1, trk: 1, row: 'the old Mark as tricky row still shows' }; const top = nav ? nav.getBoundingClientRect().top : innerHeight;
       const fb = document.querySelector('.rev .fb').getBoundingClientRect().bottom;
       const rep = document.querySelector('.rev .fb .report').getBoundingClientRect().bottom;
-      const trk = document.querySelector('.rev .trk-flag'); return { top: Math.round(top), fb: Math.round(fb), rep: Math.round(rep), trk: trk ? Math.round(trk.getBoundingClientRect().bottom) : 0 };
+      const trk = document.querySelector('.rev .fb .trk-in'); return { top: Math.round(top), fb: Math.round(fb), rep: Math.round(rep), trk: trk && trk.offsetParent ? Math.round(trk.getBoundingClientRect().bottom) : -1 };
     });
-    check(m.fb <= m.top && m.rep <= m.top && m.trk <= m.top, it + ': the answer box, Report a mistake and Mark as tricky are above the tab bar (' + JSON.stringify(m) + ')');
+    check(m.fb <= m.top && m.rep <= m.top && m.trk > 0 && m.trk <= m.top, it + ': the answer box, Report a mistake and Mark as tricky are above the tab bar (' + JSON.stringify(m) + ')');
     check(errors.length === 0, it + ': no page errors' + (errors.length ? ': ' + errors[0] : ''));
     await ctx.close();
   }

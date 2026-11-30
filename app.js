@@ -1149,13 +1149,13 @@
       options:opts.map(o => ({ id:o.id, label:o.label })), correct:opts.find(o => o.zh === e.zh).id };
   };
   const TYPE_HELP = 'Write the tones as marks or numbers: nǐ hǎo or ni3 hao3. Hanzi also works.';
-  const qTypePinyin = (zh, ex) => ({ type:'type', kicker:'Type it', prompt:'Type the pinyin for this word, with tones', big:zh, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:BANK[zh].py + ' · ' + BANK[zh].en, explain:TYPE_HELP + ' Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
+  const qTypePinyin = (zh, ex) => ({ type:'type', kicker:'Type it', prompt:'Type the pinyin for this word, with tones', big:zh, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:BANK[zh].py + ' · ' + BANK[zh].en, explain:(typSeen() ? '' : TYPE_HELP + ' ') + 'Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
   // A word whose English shares a meaning with another word (快乐 "happy" and 高兴 "happy, glad"): an English prompt alone cannot say which one is
   // wanted, so the card adds its example sentence with the word blanked (生日＿＿！ Happy birthday!), which tells them apart.
   const RIVAL = {};
   const hasRival = (zh) => { if (zh in RIVAL) return RIVAL[zh]; const en = BANK[zh] && BANK[zh].en; RIVAL[zh] = !!en && Object.keys(BANK).some(o => o !== zh && BANK[o] && BANK[o].en && sharedSense(BANK[o].en, en)); return RIVAL[zh]; };
   const cueOf = (zh, ex) => (ex && ex.zh && ex.zh.indexOf(zh) >= 0 && hasRival(zh) ? { cueZh:ex.zh.split(zh).join('＿＿'), cueEn:ex.en || '' } : {});
-  const qSayIt = (zh, ex) => Object.assign(cueOf(zh, ex), { type:'type', kicker:'Say it', prompt:'Say this out loud, then type its pinyin with tones', big:BANK[zh].en, bigCls:'en', sayEn:BANK[zh].en, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:zh + ' · ' + BANK[zh].py, explain:TYPE_HELP + ' Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
+  const qSayIt = (zh, ex) => Object.assign(cueOf(zh, ex), { type:'type', kicker:'Say it', prompt:'Say this out loud, then type its pinyin with tones', big:BANK[zh].en, bigCls:'en', sayEn:BANK[zh].en, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:zh + ' · ' + BANK[zh].py, explain:(typSeen() ? '' : TYPE_HELP + ' ') + 'Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
   const ORDER_IDS = 'abcd';
   const orderQ = (toks, base) => {
     let p;

@@ -51,8 +51,10 @@
     (data.regions || []).forEach((r) => {
       const R = { id:r.id, zh:r.zh, py:r.py, en:r.en, hue:r.hue != null ? r.hue : (META[r.id] ? META[r.id][2] : 200), muni:r.muni || '', munis:r.munis || {}, air:r.air, intro:r.intro || [], cities:[], stops:[] };
       const used = {};
-      const add = (c, kind, zh, py, en, note, fun, lat, lon, sp) => {
-        let id = r.id + '.' + slug(kind + ' ' + en); if (used[id]) { let k = 2; while (used[id + '-' + k]) k++; id += '-' + k; } used[id] = 1;
+      // kind is one letter, or two: the kind, then the letter its id was made with (CD: a Culture stop first filed as a Dish, so saves keep it)
+      const add = (c, kind2, zh, py, en, note, fun, lat, lon, sp) => {
+        const kind = kind2[0];
+        let id = r.id + '.' + slug((kind2[1] || kind) + ' ' + en); if (used[id]) { let k = 2; while (used[id + '-' + k]) k++; id += '-' + k; } used[id] = 1;
         const s = { id, rid:r.id, cid:c.id, kind:KINDS[kind], k:kind, zh, py, en, note:note || '', fun:fun || '', lat:lat == null ? null : lat, lon:lon == null ? null : lon, sp:!!sp };
         c.stops.push(s); R.stops.push(s); W.byStop[id] = s; return s;
       };
@@ -307,6 +309,7 @@
   const C_PEOPLE = /(族|人|疍家|晋商)$/;
   const C_PLAIN = setOf('澳门博彩');   // "I am very interested in..." would read oddly here
   function sayKind(s) {
+    if (D_PLACE[s.zh]) return 'near';   // a place to eat (茶餐厅, 小贩中心) is asked about as somewhere nearby, whatever its kind
     if (s.k === 'D') { if (D_PLACE[s.zh]) return 'near'; if (D_THING[s.zh]) return 'ask'; if (!DRINK_NOT[s.zh] && (DRINK_END.test(s.zh) || DRINK_ALSO[s.zh])) return 'drink'; if (BUY_END.test(s.zh) && !BUY_NOT[s.zh]) return 'buy'; return 'dish'; }
     if (s.k === 'A') return A_THING[s.zh] ? 'ask' : 'way';
     if (s.k === 'C') return 'ask';

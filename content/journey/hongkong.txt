@@ -19,7 +19,7 @@ D | 鸡蛋仔 | Egg waffle | Bubble-shaped waffles. | |
 D | 烧鹅 | Roast goose | Crisp roast goose. | |
 D | 云吞面 | Wonton noodles | Thin noodles with shrimp wontons. | |
 D | 蛋挞 | Egg tart | A flaky or short crust tart with custard. | |
-D | 茶餐厅 | Cha chaan teng | A Hong Kong-style café. | |
+C(D) | 茶餐厅 | Cha chaan teng | A Hong Kong-style café. | |
 D | 烧腊 | Siu mei | Roast meats. | |
 C | 粤剧 | Cantonese opera | A form of opera with song and martial arts. | |
 C | 港片 | Hong Kong cinema | A film tradition of kung fu and crime. | |

@@ -21,7 +21,7 @@ A | 景德镇御窑厂 | Jingdezhen Imperial Kiln | The site of the kilns that m
 A | 古窑民俗博览区 | Ancient Kiln Folk Museum | A park of old kilns and workshops. | | 29.30,117.20
 A | 陶溪川 | Taoxichuan | A former factory area now full of studios. | | 29.27,117.21
 A | 中国陶瓷博物馆 | China Ceramics Museum | A museum. | | 29.29,117.20
-D | 瓷器 | Jingdezhen porcelain | White porcelain with blue patterns, famous around the world. | |
+C(D) | 瓷器 | Jingdezhen porcelain | White porcelain with blue patterns, famous around the world. | |
 D | 景德镇冷粉 | Jingdezhen cold noodles | Cold rice noodles with a hot sauce. | |
 D | 鱼饼 | Fish cake | A pan-fried fish cake. | |
 C | 青花瓷 | Blue and white porcelain | Painted in cobalt blue under the glaze. | |
@@ -63,7 +63,7 @@ A | 青原山 | Qingyuan Mountain | A temple mountain. | | 27.05,115.07
 D | 井冈山红米饭 | Red rice and pumpkin soup | A simple Red Army meal. | |
 
 city: fuzhou-jx | 抚州 | Fuzhou | 27.95 | 116.36 | A city of Tang Xianzu, a great playwright. |
-D | 抚州建昌帮 | Jianchang pharmacy | A school of herbal medicine. | |
+C(D) | 抚州建昌帮 | Jianchang pharmacy | A school of herbal medicine. | |
 D | 南丰蜜桔 | Nanfeng mandarin | A tiny sweet mandarin. | |
 
 city: yingtan | 鹰潭 | Yingtan | 28.24 | 117.03 | The home of Taoist Celestial Masters. |

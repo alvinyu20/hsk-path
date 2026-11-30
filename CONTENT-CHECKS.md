@@ -475,3 +475,6 @@ Not changed:
 
 Everything else counted as approved, and all of it went live.
 
+### 30 Nov 2026, Journey: non-food stops filed as dishes
+Alvin found 玉树赛马节 (a horse festival) shown as a Dish. A sweep of all 737 D lines, plus the D_THING / D_PLACE lists in journey.js, found 25 that are not food: crafts (iron painting, jade cups, combs, calico, porcelain, jade, coal carving, agate, lacquer, embroidery, brushes, clay figures, fish-skin craft, pearls, butter sculptures), flowers (narcissus, peonies), animals (crane, reindeer, the protected Qinghai Lake carp), the horse festival, a herb market, a medicine-processing school, and two places to eat (茶餐厅, 小贩中心). All of them are now C(D) (culture, same id). Edible local products (ginseng, goji, fungus, salt, mineral water) stay dishes.
+

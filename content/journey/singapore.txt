@@ -26,7 +26,7 @@ D | 沙爹 | Satay | Grilled skewers with peanut sauce. | |
 D | 福建面 | Hokkien mee | Stir-fried noodles with prawns. | |
 D | 煎蚝 | Oyster omelet | A starchy omelet. | |
 D | 新加坡司令 | Singapore Sling | A pink cocktail from Raffles Hotel. | |
-D | 小贩中心 | Hawker center | Open-air food courts, listed on UNESCO's intangible heritage list. | |
+C(D) | 小贩中心 | Hawker center | Open-air food courts, listed on UNESCO's intangible heritage list. | |
 C | 多元文化 | Multiculturalism | The country has Chinese, Malay, Indian and other communities. | |
 C | 新加坡式英语 | Singlish | A local English mixed with Chinese, Malay and Tamil. | |
 C | 国庆 | National Day | A celebration with parades and fireworks every August. | |

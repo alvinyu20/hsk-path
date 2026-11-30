@@ -35,11 +35,11 @@ city: anshan | 鞍山 | Anshan | 41.11 | 122.99 | A steel city with a big jade B
 A | 玉佛苑 | Jade Buddha Garden | A garden with a large Buddha carved from jade. | | 41.00,123.10
 A | 千山 | Qianshan Mountain | A hill with temples. | | 41.05,123.12
 D | 海城馅饼 | Haicheng pies | Pan-fried filled pies. | |
-D | 岫岩玉 | Xiuyan jade | A green jade. | |
+C(D) | 岫岩玉 | Xiuyan jade | A green jade. | |
 
 city: fushun | 抚顺 | Fushun | 41.88 | 123.96 | A coal town and a Manchu homeland. |
 A | 雷锋纪念馆 | Lei Feng Memorial | A memorial to the soldier held up as a model. | | 41.88,123.96
-D | 抚顺煤精雕刻 | Fushun coal carving | A craft carved from coal. | |
+C(D) | 抚顺煤精雕刻 | Fushun coal carving | A craft carved from coal. | |
 
 city: dandong | 丹东 | Dandong | 40.12 | 124.35 | A border city beside North Korea. |
 A | 鸭绿江断桥 | Yalu River Broken Bridge | A bridge half destroyed in the war. | | 40.12,124.39
@@ -55,7 +55,7 @@ city: yingkou | 营口 | Yingkou | 40.67 | 122.24 | A port city on the Liao Rive
 D | 营口大饼 | Yingkou big cake | A savory flatbread. | |
 
 city: fuxin | 阜新 | Fuxin | 42.02 | 121.67 | A coal town with a jade culture. |
-D | 阜新玛瑙 | Fuxin agate | An agate carving craft. | |
+C(D) | 阜新玛瑙 | Fuxin agate | An agate carving craft. | |
 
 city: liaoyang | 辽阳 | Liaoyang | 41.27 | 123.24 | One of the oldest cities in the northeast. |
 A | 白塔 | Liaoyang White Pagoda | A white pagoda from the Liao. | | 41.27,123.24

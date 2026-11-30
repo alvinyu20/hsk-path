@@ -21,14 +21,14 @@ city: haibei | 海北 | Haibei | 36.96 | 100.90 | A prefecture with the great la
 A | 青海湖 | Qinghai Lake | China's largest lake, high on the plateau. | | 36.90,100.20
 A | 祁连山 | Qilian Mountains | A range with snow peaks. | | 38.18,100.25
 A | 卓尔山 | Zhuoer Mountain | A hill with a view of the valley. | | 38.20,100.25
-D | 青海湖裸鲤 | Qinghai Lake naked carp | A fish without scales that lives in the salt lake. | |
+C(D) | 青海湖裸鲤 | Qinghai Lake naked carp | A fish without scales that lives in the salt lake. | |
 D | 门源蜂蜜 | Menyuan honey | Honey from the flower fields. | |
 C | 环湖赛 | Qinghai Lake Cycling Race | A major cycling race. | |
 
 city: haidong | 海东 | Haidong | 36.50 | 102.10 | An eastern city of Tu and Hui culture. |
 A | 瞿昙寺 | Qutan Temple | A Ming-era temple with fine murals. | | 36.50,102.62
 A | 喇家遗址 | Lajia Site | A neolithic site with a disaster preserved, with a bowl of noodles 4,000 years old. | | 35.82,102.58
-D | 土族盘绣 | Tu coiled embroidery | A stitched craft of the Tu women. | |
+C(D) | 土族盘绣 | Tu coiled embroidery | A stitched craft of the Tu women. | |
 
 city: haixi | 海西 | Haixi | 37.37 | 97.37 | A prefecture of salt lakes and deserts. |
 A | 茶卡盐湖 | Chaka Salt Lake | A shallow lake that mirrors the sky, called the Sky Mirror. | | 36.79,99.08
@@ -39,11 +39,11 @@ D | 察尔汗盐 | Qarhan salt | Salt harvested from a vast salt lake. | |
 city: yushu | 玉树 | Yushu | 33.00 | 97.01 | The source region of three great rivers. |
 A | 结古寺 | Jyekundo Monastery | A monastery in the town. | | 33.00,97.01
 D | 虫草 | Caterpillar fungus | A prized fungus gathered in the high meadows. | |
-D | 玉树赛马节 | Yushu horse festival | A summer festival of horse racing. | |
+C(D) | 玉树赛马节 | Yushu horse festival | A summer festival of horse racing. | |
 
 city: huangnan | 黄南 | Huangnan | 35.52 | 102.02 | The home of Regong painting. |
 A | 隆务寺 | Rongwo Monastery | A large monastery with fine art. | | 35.52,102.01
-D | 黄南酥油花 | Butter flowers | Sculptures of butter. | |
+C(D) | 黄南酥油花 | Butter flowers | Sculptures of butter. | |
 
 city: guoluo | 果洛 | Golog | 34.47 | 100.24 | A high grassland prefecture. |
 A | 阿尼玛卿雪山 | Amne Machin | A sacred snow range. | | 34.70,99.40

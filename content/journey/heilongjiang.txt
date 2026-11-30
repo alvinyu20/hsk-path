@@ -25,7 +25,7 @@ C | 冰灯 | Ice lanterns | Lanterns carved from ice. | |
 city: qiqihar | 齐齐哈尔 | Qiqihar | 47.35 | 123.97 | A northern city with cranes and a wetland. |
 A | 扎龙湿地 | Zhalong Wetland | A famous wetland where red-crowned cranes breed. | | 47.20,124.25
 D | 齐齐哈尔烤肉 | Qiqihar barbecue | A famed meat barbecue. | |
-D | 扎龙鹤 | Zhalong crane | A bird symbol of the city. | |
+C(D) | 扎龙鹤 | Zhalong crane | A bird symbol of the city. | |
 
 city: mudanjiang | 牡丹江 | Mudanjiang | 44.55 | 129.63 | A lake and forest city, with a snow village. |
 A | 镜泊湖 | Jingpo Lake | A volcanic barrier lake with a waterfall. | | 43.90,128.90
@@ -37,7 +37,7 @@ D | 五常大米 | Wuchang rice | A prized rice. | |
 C | 朝鲜族风情 | Korean culture | Korean heritage in the area. | |
 
 city: jiamusi | 佳木斯 | Jiamusi | 46.80 | 130.32 | A city on the Songhua near the Russian border. |
-D | 鱼皮 | Fish skin crafts | A traditional craft by the Hezhe. | |
+C(D) | 鱼皮 | Fish skin crafts | A traditional craft by the Hezhe. | |
 D | 抚远大马哈鱼 | Fuyuan salmon | A river fish. | |
 
 city: daqing | 大庆 | Daqing | 46.59 | 125.10 | An oil city on the plains. |
@@ -53,7 +53,7 @@ city: mohe | 漠河 | Mohe | 52.97 | 122.54 | The northernmost town of China. |
 A | 北极村 | Arctic Village | The northernmost village in China, where the northern lights may appear. | | 53.48,122.35
 A | 北极光 | Northern lights | Auroras seen rarely from the town. | | 53.48,122.35
 D | 蓝莓 | Blueberry | Wild blueberries. | |
-D | 驯鹿 | Reindeer | The Ewenki raise reindeer in the Greater Khingan range. | |
+C(D) | 驯鹿 | Reindeer | The Ewenki raise reindeer in the Greater Khingan range. | |
 C | 鄂伦春族 | Oroqen people | A hunting people of the northeast. | |
 
 city: yichun-hlj | 伊春 | Yichun | 47.73 | 128.84 | A forest city, a source of timber for decades. |
