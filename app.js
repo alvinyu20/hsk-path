@@ -708,7 +708,7 @@
   function freshState() {
     return {
       screen:'home', lvMsg:window.SHANLU_LOCKED || 0, sys:'3.0', mins:20, theme:'light',   // light to start, whatever the device's setting; dark only when chosen
-      fr:null, frAt:0, frBusy:false, frErr:'', frMsg:'', frSort:'week', frName:'', syncBadMsg:'', frSyncing:false, frLinkIn:'', frLinkBusy:false, frLeaveAsk:false, frCopied:false,
+      fr:null, frAt:0, frBusy:false, frErr:'', frMsg:'', frSort:'week', frName:'', syncBadMsg:'', frSyncing:false, frLinkIn:'', frLinkBusy:false, frLeaveAsk:false, frCopied:false, frQr:'', frQrOpen:false, frQrErr:'',
       jyPing:0, avPick:false, aiPick:false, jyTrip:'', jyGo:null, jyM1:'front', jyM1Nudge:0, ask:null, remindTick:0, remindBusy:false, remindMsg:'', remindErr:false, nbTick:0, nbShow:20, nbShowGot:false, jyTab:'explore', jySvSel:null, jySvFilter:'all', jyPassAll:false, jyPsec:'reg', jyFoodRid:null, jyFoodPg:0, jyFoodOv:false, jyFoodPop:null, jyPg:null, jyFlip:null, jyReg:null, jyFilter:'all', jyOpen:null, jyRv:null, jySel:null, jyMoreN:40, onbV:0, pcs:null, pcNote:'', obCard:0, obLvl:'new', obName:'', obJoin:true, obGoal:0, obErr:'', obBusy:false, obBack:false,
       xp:0, xpDev:{}, dayXp:0, dayMin:0, mem0:null, minLog:{}, minDev:{}, dayAct:{}, lrn:{}, rlog:[], epoch:0, saveFail:false, saveInfo:'', swReady:false, storagePersisted:null, tipGone:0, qfeed:'', lrnNote:'', streak:0, lastActive:'', activity:{}, day:'',
       gres:{}, gpt:{}, glast:null, grvLv:0, grvOpen:false, grvAll:false, qbusy:false, qerr:'', sres:{}, nlimit:0, voiceId:'', speed:1, ascView:'trail', webCapOpen:false, gramPick:false, vtick:0, vall:false, glesson:0, ggopen:null, gq:'', sidx:0, sview:'pick', wq:'', lq:'', wshow:wPage(), clipBest:CLIPS.map(() => 0), misses:{}, testHistory:[],
@@ -2555,6 +2555,25 @@
       if (!id) return;
       const link = window.ShanluFriends.makeLink(location.href, id);
       try { await navigator.clipboard.writeText(link); this.setState({ frCopied:true }); setTimeout(() => this.setState({ frCopied:false }), 2500); } catch (e) { try { window.prompt('Copy your link', link); } catch (e2) {} }
+    };
+    // N9: the personal link as a QR code, so a new phone can sign in by pointing its camera at this screen. The QR library (vendor/qrcode-generator.js,
+    // MIT) is only loaded when the code is first asked for.
+    friendsQr = () => {
+      if (this.state.frQrOpen) { this.setState({ frQrOpen:false }); return; }
+      const id = FR && FR.identity();
+      if (!id) return;
+      const link = window.ShanluFriends.makeLink(location.href, id);
+      this.setState({ frQrOpen:true, frQrErr:'' });
+      const draw = () => {
+        try {
+          const q = window.qrcode(0, 'M'); q.addData(link); q.make();
+          const svg = q.createSvgTag({ cellSize:4, margin:4, scalable:true });
+          this.setState({ frQr:'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg) });
+        } catch (e) { this.setState({ frQr:'', frQrErr:'The QR code could not be made. Use "Copy my link" instead.' }); }
+      };
+      if (window.qrcode) { draw(); return; }
+      if (!window.ShanluData || !window.ShanluData.load) { this.setState({ frQrErr:'The QR code could not be loaded. Use "Copy my link" instead.' }); return; }
+      window.ShanluData.load(['vendor/qrcode-generator.js'], (ok) => { if (ok && window.qrcode) draw(); else this.setState({ frQrErr:'The QR code could not be loaded (are you offline?). Use "Copy my link" instead.' }); });
     };
     // a personal link (#me=...) signs this device in (invite links no longer exist: joining is open)
     friendsBoot = async () => {
@@ -6663,7 +6682,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         frSyncText:S.syncBadMsg ? 'Your progress could not sync: ' + S.syncBadMsg : (this.syncInfo && this.syncInfo.ok ? 'Progress last synced on this device ' + (Math.round((Date.now() - this.syncInfo.at) / 60000) < 1 ? 'just now' : Math.round((Date.now() - this.syncInfo.at) / 60000) + ' min ago') + '.' : 'Progress has not synced on this device yet in this session.'),
         frSyncBad:!!S.syncBadMsg, frSyncNow:this.friendsSyncNow, frSyncLabel:S.frSyncing ? 'Syncing…' : 'Sync now',
         frUpdated:S.fr ? (frAgo < 1 ? 'Updated just now' : 'Updated ' + frAgo + ' min ago') : '', frRefresh:() => this.friendsRefresh(true),
-        frLinkText:S.frCopied ? 'Copied' : 'Copy my link', frCopy:this.friendsCopyLink, frMyLink:frIdent ? window.ShanluFriends.makeLink(location.href, frIdent) : '',
+        frLinkText:S.frCopied ? 'Copied' : 'Copy my link', frCopy:this.friendsCopyLink, frQrLabel:S.frQrOpen ? 'Hide QR code' : 'Show QR code', frQrToggle:this.friendsQr, frQrShow:!!(S.frQrOpen && frIdent), frQrSrc:S.frQr, frQrHasImg:!!S.frQr, frQrErr:S.frQrErr, frQrHasErr:!!S.frQrErr, frMyLink:frIdent ? window.ShanluFriends.makeLink(location.href, frIdent) : '',
         frLeaveText:S.frLeaveAsk ? 'Tap again to leave' : 'Leave group', frLeave:this.friendsLeave, frTest:this.friendsTest, frTestLabel:S.frTesting ? 'Testing…' : 'Test connection',
         frOffText:'The friends board is not set up yet. Add the address of your friends server to config.js (see worker/README.md).'
       };

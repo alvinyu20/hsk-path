@@ -103,7 +103,7 @@ My top 3 were Word chain, Sentence snap and the daily puzzle. (The brainstorm al
 | # | Item | Effort |
 |---|---|---|
 | N7 | **A planned first week** through Today's plan rows. The sounds row is done; the rest isn't. No new Home sections. | S–M |
-| N9 | **QR code** of the personal link in Friends, for moving to a new device. | S–M |
+| N9 ✅ | **QR code** of the personal link in Friends, for moving to a new device. Done 30 Nov: "Show QR code" beside "Copy my link"; the library (`vendor/qrcode-generator.js`, MIT) loads only when asked; tested in `smoke-test-friends.js`. | S–M |
 | N10 | **"Tomorrow" line and reminder opt-in:** the first session's result says what tomorrow holds, plus "remind me tomorrow?" (F1 is built now, so this is unblocked). | S |
 | N11 | **First-week passport page:** 7 day boxes, souvenirs on day 3 and 7. Ask first: it's close to a "daily quest" he rejected for Home. | M |
 | N13 | **Onboarding step in friends stats**, to see where friends drop off. | S |

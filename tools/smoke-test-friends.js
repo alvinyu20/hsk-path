@@ -46,6 +46,17 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check((await text(A.page)).toLowerCase().includes('together this week') && await A.page.locator('.frow.me').count() === 1 && (await A.page.locator('header').innerText()).includes('Test crew'), 'joining shows the board with the group name and your own row');
   check(await A.page.evaluate(() => !!JSON.parse(localStorage.getItem('shanlu-friends')).key), 'the key is kept on the device');
 
+  // N9: "Show QR code" draws the personal link as a QR code (the library is loaded only then), and the code holds exactly that link
+  check(await A.page.evaluate(() => !window.qrcode), 'the QR library is not loaded until it is asked for');
+  await A.page.locator('button', { hasText: 'Show QR code' }).click();
+  await A.page.waitForSelector('.fr-qr img');
+  const qr = await A.page.evaluate(() => ({ src: document.querySelector('.fr-qr img').getAttribute('src'), link: window.ShanluFriends.makeLink(location.href, JSON.parse(localStorage.getItem('shanlu-friends'))) }));
+  const qrLib = require(path.join(root, 'vendor', 'qrcode-generator.js'));
+  const qq = qrLib(0, 'M'); qq.addData(qr.link); qq.make();
+  check(/#me=[0-9a-f]{16}\.[0-9a-f]{48}/.test(qr.link) && qr.src === 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(qq.createSvgTag({ cellSize: 4, margin: 4, scalable: true })), 'the QR code encodes the personal link and nothing else');
+  await A.page.locator('button', { hasText: 'Hide QR code' }).click();
+  check(await A.page.locator('.fr-qr').count() === 0, 'Hide QR code closes it');
+
   // numbers that are shared come from every saved progress
   const stats = await A.page.evaluate(() => {
     const d = (n) => { const x = new Date(); x.setDate(x.getDate() - n); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
