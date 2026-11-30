@@ -110,6 +110,11 @@ jobs:
       - run: npm ci
       - run: npm ci --prefix worker   # the friends test needs the worker's own packages (it is skipped without them)
       - run: npx playwright install --with-deps chromium
+      # smoke-test-fast-speech builds a copy of data/games.js with the pending sets in, which needs the pinyin engine
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install --quiet pypinyin==0.55.0 jieba==0.42.1
       - name: ${{ matrix.name }}
         run: ${{ matrix.run }}
       - name: Keep the screenshots of a failed run
