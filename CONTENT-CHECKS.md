@@ -455,3 +455,5 @@ DeepSeek read `exam-additions-real-HSK*.md` and raised 5 points, all taken:
 - HSK 2 (two items): 一个鱼 / 一个米饭 used the wrong measure words. These now use 一条鱼, with rice left without a measure word, because 碗 is above HSK 2.
 Nothing else was flagged, so all 180 went live.
 
+### 29 Nov 2026, DeepSeek review: unseen round 3, HSK 1 and HSK 3
+DeepSeek read both packs and raised nothing.
