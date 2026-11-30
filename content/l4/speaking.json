@@ -619,6 +619,128 @@
    ]
   },
   {
+   "id": "gym",
+   "glyph": "练",
+   "title": "Join a gym",
+   "sub": "Sports, 5 turns",
+   "scene": "coach",
+   "pending": true,
+   "goals": [
+    "Say you want a card and ask the price",
+    "Say why you are not sure about a whole year",
+    "Ask about a coach",
+    "Choose a time for the first lesson"
+   ],
+   "words": [
+    "锻炼",
+    "坚持",
+    "合适",
+    "免费",
+    "教练"
+   ],
+   "ai": [
+    {
+     "zh": "您好，欢迎！您是想来这里锻炼吗？",
+     "en": "Hello, welcome! Would you like to come and exercise here?"
+    },
+    {
+     "zh": "一个月三百块，一年的话只要两千五百。",
+     "en": "300 yuan a month, or only 2,500 for a year."
+    },
+    {
+     "zh": "您可以先办一个月试试，觉得合适再办一年的。",
+     "en": "You can take a month first to try it, and get the year if it suits you."
+    },
+    {
+     "zh": "有的，第一次课是免费的。您想什么时候开始？",
+     "en": "Yes. The first lesson is free. When would you like to start?"
+    },
+    {
+     "zh": "没问题，明天下午五点半，我们等您。",
+     "en": "No problem. Tomorrow at 5:30 in the afternoon, we will be waiting for you."
+    }
+   ],
+   "you": [
+    {
+     "zh": "对，我想办一张卡，请问一个月多少钱？",
+     "en": "Yes, I would like to get a card. How much is it a month, please?"
+    },
+    {
+     "zh": "一年的比较便宜，可是我不知道自己能不能坚持。",
+     "en": "The year is cheaper, but I do not know whether I can keep it up."
+    },
+    {
+     "zh": "好主意。这里有没有教练可以教我？",
+     "en": "Good idea. Is there a coach here who can teach me?"
+    },
+    {
+     "zh": "明天下午可以吗？我五点以后有空。",
+     "en": "Is tomorrow afternoon OK? I am free after 5."
+    }
+   ]
+  },
+  {
+   "id": "tour",
+   "glyph": "游",
+   "title": "Plan a tour at a travel agency",
+   "sub": "Travel, 5 turns",
+   "scene": "visa",
+   "pending": true,
+   "goals": [
+    "Say where and when you want to go",
+    "Say how many people and what hotel you want",
+    "Ask for something cheaper",
+    "Choose and ask about paying"
+   ],
+   "words": [
+    "旅游",
+    "要求",
+    "价格",
+    "一半",
+    "出发"
+   ],
+   "ai": [
+    {
+     "zh": "您好，请问您打算去哪儿旅游？",
+     "en": "Hello, where are you planning to travel to?"
+    },
+    {
+     "zh": "好的。您一共几个人？对宾馆有什么要求？",
+     "en": "Sure. How many of you are there in all? Any requirements for the hotel?"
+    },
+    {
+     "zh": "没问题。这个价格里有机票、宾馆和门票，每人八千块。",
+     "en": "No problem. This price covers plane tickets, hotel and entrance tickets: 8,000 yuan per person."
+    },
+    {
+     "zh": "如果您九月去，每人可以便宜一千五百。",
+     "en": "If you go in September, it is 1,500 cheaper per person."
+    },
+    {
+     "zh": "要先交一半，剩下的出发以前交就行。",
+     "en": "You pay half first, and the rest before you leave."
+    }
+   ],
+   "you": [
+    {
+     "zh": "我想十月去南方，大概玩一个星期。",
+     "en": "I want to go to the south in October, for about a week."
+    },
+    {
+     "zh": "我们一共四个人，宾馆最好离市中心近一点。",
+     "en": "There are 4 of us in all, and the hotel had better be close to the city centre."
+    },
+    {
+     "zh": "价格有点高，有没有便宜一点的？",
+     "en": "The price is a bit high. Is there anything cheaper?"
+    },
+    {
+     "zh": "那我们就九月去吧。需要先交钱吗？",
+     "en": "Then we will go in September. Do I need to pay first?"
+    }
+   ]
+  },
+  {
    "id": "parcel-bad",
    "glyph": "寄",
    "title": "Send a parcel: a bad day",

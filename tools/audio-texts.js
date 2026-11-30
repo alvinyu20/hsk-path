@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Lists every text the site reads aloud, with the voice it uses, as JSON: [{text, voice, group}].
  *   voice: "f" (the woman's voice) or "m" (the man's voice: exam lines spoken by 男)
- *   group: words | examples | lab | exams | extra | journey | passages
+ *   group: words | examples | lab | exams | extra | journey | passages | voices (the lab clips again in the man's voice and two more women: m, v2, v3)
  *   lv: the levels (1-5) whose data uses the text
  * Usage: node tools/audio-texts.js [--summary]       (tools/make-audio.py reads this)
  * The exam rules mirror app.js: a line spoken by 男 is the man's voice, 女 and lines with no speaker are the woman's. */
@@ -35,7 +35,7 @@ const add = (text, voice, group) => {
   const SPEAK = window[N + '_SPEAK'];
   if (SPEAK) (SPEAK.phrases || []).forEach((e) => add(e.zh, 'f', 'examples'));
   const LISTEN = window[N + '_LISTEN'];
-  if (LISTEN) (LISTEN.clips || []).forEach((c) => add(c.zh, 'f', 'lab'));
+  if (LISTEN) (LISTEN.clips || []).forEach((c) => { add(c.zh, 'f', 'lab'); ['m', 'v2', 'v3'].forEach((v) => add(c.zh, v, 'voices')); });   // D1: "Mix voices" in the listening lab
   if (SPEAK) (SPEAK.scenarios || []).forEach((s) => [].concat(s.ai || [], s.you || []).forEach((e) => { add(e.zh, 'f', 'extra'); if (e.alt) add(e.alt.zh, 'f', 'extra'); }));
   const G = window[N + '_GRAMMAR'];
   const walkG = (o) => { if (!o || typeof o !== 'object') return; if (Array.isArray(o.examples)) o.examples.forEach((e) => add(e.zh, 'f', 'extra')); Object.keys(o).forEach((k) => { if (o[k] && typeof o[k] === 'object') walkG(o[k]); }); };
@@ -55,6 +55,11 @@ const add = (text, voice, group) => {
     walk(EX[part], true);
   });
 });
+// Fast speech (Games, D1): the phrases and example sentences of the live sets (pending sets are not in data/games.js, so they wait for review)
+try {
+  require(path.join(__dirname, '..', 'data', 'games.js'));
+  ((window.SHANLU_GAMES || {}).fs || []).forEach((S) => { cur = S.lv; S.items.forEach((it) => { add(it.zh, 'f', 'extra'); it.ex.forEach((e) => add(e.zh, 'f', 'extra')); }); });
+} catch (err) { console.error('fast speech not added: ' + err.message); }
 // Listening passages (Path stops): every line, in the voice of its speaker (男 the man's voice, 女 the woman's)
 try {
   require(path.join(__dirname, '..', 'data', 'passages.js'));

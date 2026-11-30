@@ -383,6 +383,60 @@
     "眼睛 yǎnjing: the last syllable is light and short.",
     "很大 hěn dà: 很 only dips before the falling 大."
    ]
+  },
+  {
+   "zh": "我每天早上七点起床，七点半去跑步。",
+   "en": "I get up at 7 every morning and go running at 7:30.",
+   "notes": [
+    "起床 qǐchuáng: 起 only dips before the rising 床.",
+    "跑步 pǎobù: a dip, then a fall."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这件衣服太贵了，有没有便宜一点的？",
+   "en": "This piece of clothing is too expensive; do you have a cheaper one?",
+   "notes": [
+    "便宜 piányi: a rise, then a light 宜.",
+    "一点 yìdiǎn: 一 is said yì (falling) before the dipping 点."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "她生病了，今天不能来上课。",
+   "en": "She is ill and cannot come to class today.",
+   "notes": [
+    "生病 shēngbìng: high and flat, then a fall.",
+    "不能 bù néng: 不 stays falling before the rising 能."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "从我家到学校要走二十分钟。",
+   "en": "It takes 20 minutes to walk from my home to school.",
+   "notes": [
+    "学校 xuéxiào: a rise, then a fall.",
+    "二十 èrshí: a fall, then a rise."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "你喜欢喝咖啡还是喝茶？",
+   "en": "Do you like drinking coffee or tea?",
+   "notes": [
+    "咖啡 kāfēi: two high flat tones.",
+    "还是 háishi: in a question it means \"or\"; 是 is light."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "外面下雪了，我们别出去了。",
+   "en": "It has started snowing outside; let us not go out.",
+   "notes": [
+    "下雪 xià xuě: a fall, then a dip.",
+    "出去 chūqu: 去 often goes light after a verb of movement."
+   ],
+   "pending": true
   }
  ],
  "tones": [

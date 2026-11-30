@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=dadfbff58c data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=f9adf791ad data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=8bb0d0668a data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=cadeceb7bf data/hsk2-listen.js?v=028c098051 data/hsk2-exam.js?v=e68b40df12 data/hsk3-words.js?v=485e257b3f data/hsk3-grammar.js?v=679b813377 data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=ed7af49707 data/hsk3-listen.js?v=72b80b5541 data/hsk3-exam.js?v=97b056a5be data/hsk4-words.js?v=9ebcc5a250 data/hsk4-grammar.js?v=8c535c3fc2 data/hsk4-webs.js?v=3c971038a1 data/hsk4-speak.js?v=deae152b68 data/hsk4-listen.js?v=5225ba2a99 data/hsk4-exam.js?v=d4dc2cc7f0 data/hsk5-words.js?v=3a9ee6dc29 data/hsk5-grammar.js?v=cd8a3a9d5d data/hsk5-webs.js?v=daff14b0f4 data/hsk5-speak.js?v=f5ae9cadf1 data/hsk5-listen.js?v=f7beda13a4 data/hsk5-exam.js?v=4b371f3c16 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679">
-<meta name="shanlu-version" content="b9476da822">
+<meta name="shanlu-version" content="ec1a013036">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=5742624b78">
+<link rel="stylesheet" href="styles.css?v=49d67205ba">
 </head>
 <body>
 <div id="app"></div>
@@ -2071,6 +2071,18 @@
         </sc-if>
         <sc-if value="{{gmHasMore}}" hint-placeholder-val="{{ false }}"><button type="button" class="linkbtn gm-more" data-on-click="{{gmMore}}">{{gmMoreText}}</button></sc-if>
       </section>
+      <sc-if value="{{gmFsShow}}" hint-placeholder-val="{{ false }}">
+        <section class="card gm-fs">
+          <h3 class="h3">How they sound</h3>
+          <p class="muted gm-fsn">The recordings read clearly, so they shrink these less than people do. Fast plays the example at 1.5×; the note says what real speech does.</p>
+          <sc-for list="{{gmFsList}}" as="x" hint-placeholder-count="3">
+            <div class="gm-fsrow">
+              <div class="gm-fst"><p><b class="zh" lang="zh-Hans">{{x.zh}}</b> <span class="muted">{{x.py}} · {{x.en}}</span></p><p class="gm-fsnote">{{x.note}}</p><p class="muted"><span class="zh" lang="zh-Hans">{{x.ex}}</span> {{x.exEn}}</p></div>
+              <div class="gm-fsb"><button type="button" class="fc2 {{x.slowCls}}" data-on-click="{{x.slow}}">Slow</button><button type="button" class="fc2 {{x.fastCls}}" data-on-click="{{x.fast}}">Fast</button></div>
+            </div>
+          </sc-for>
+        </section>
+      </sc-if>
       <p class="muted gm-coin">{{gmCoinLine}}</p>
     </sc-if>
     <sc-if value="{{gmPlay}}" hint-placeholder-val="{{ false }}">
@@ -2148,6 +2160,8 @@
         <sc-if value="{{psgIntro}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn pri" disabled="{{psgAskOff}}" data-on-click="{{psgAsk}}">Answer the questions</button></sc-if>
       </div>
       <div class="psg-speed" role="group" aria-label="Playback speed"><span class="muted psg-spl">Speed</span><sc-for list="{{psgSpeeds}}" as="o" hint-placeholder-count="3"><button type="button" class="fc2 {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
+      <div class="psg-room" role="group" aria-label="Background noise"><span class="muted psg-spl">Room</span><sc-for list="{{nzOpts}}" as="o" hint-placeholder-count="4"><button type="button" class="fc2 {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
+      <sc-if value="{{nzOn}}" hint-placeholder-val="{{ false }}"><div class="psg-room nz-lv" role="group" aria-label="How loud the room is"><span class="muted psg-spl">Noise</span><sc-for list="{{nzLvOpts}}" as="o" hint-placeholder-count="3"><button type="button" class="fc2 {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div></sc-if>
       <sc-if value="{{psgRg.show}}" hint-placeholder-val="{{ true }}"><div class="rung-box {{psgRg.cls}}"><div class="rungs" role="list" aria-label="Speed rungs"><span class="muted rung-l">Speed rungs</span><sc-for list="{{psgRg.steps}}" as="r" hint-placeholder-count="4"><span role="listitem" class="rung {{r.cls}}">{{r.label}}<i aria-hidden="true">{{r.mark}}</i></span></sc-for></div><p class="rung-t">{{psgRg.text}}</p></div></sc-if>
       <sc-if value="{{psgIsQ}}" hint-placeholder-val="{{ false }}">
         <div class="psg-q">
@@ -2770,6 +2784,18 @@
               <sc-for list="{{rateOpts}}" as="r" hint-placeholder-count="5"><button class="lad {{r.cls}}" data-on-click="{{r.fn}}">{{r.label}}</button></sc-for>
             </div>
           </div>
+          <div class="nz-box">
+            <button type="button" class="linkbtn nz-tog" aria-expanded="{{nzOpenA}}" data-on-click="{{nzToggle}}">{{nzSum}}</button>
+            <sc-if value="{{nzOpen}}" hint-placeholder-val="{{ false }}"><div class="nz-body">
+            <div class="kick" style="margin-bottom:8px">Room</div>
+            <div class="nz-row" role="group" aria-label="Background noise"><sc-for list="{{nzOpts}}" as="o" hint-placeholder-count="4"><button class="lad {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
+            <sc-if value="{{nzOn}}" hint-placeholder-val="{{ false }}"><div class="nz-row nz-lv" role="group" aria-label="How loud the room is"><sc-for list="{{nzLvOpts}}" as="o" hint-placeholder-count="3"><button class="lad {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div></sc-if>
+            <p class="muted nz-hint">{{nzHint}}</p>
+            <div class="kick" style="margin:10px 0 8px">Voices</div>
+            <div class="nz-row" role="group" aria-label="Voices"><sc-for list="{{vmixOpts}}" as="o" hint-placeholder-count="2"><button class="lad {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
+            <p class="muted nz-hint">{{vmixNote}}</p>
+            </div></sc-if>
+          </div>
           <sc-if value="{{clipRg.show}}" hint-placeholder-val="{{ true }}"><div class="rung-box {{clipRg.cls}}"><div class="rungs" role="list" aria-label="Speed rungs for this clip"><span class="muted rung-l">Speed rungs</span><sc-for list="{{clipRg.steps}}" as="r" hint-placeholder-count="4"><span role="listitem" class="rung {{r.cls}}">{{r.label}}<i aria-hidden="true">{{r.mark}}</i></span></sc-for></div><p class="rung-t">{{clipRg.text}}</p></div></sc-if>
           <input id="dict-input" class="inp {{dInpCls}}" type="text" value="{{dtyped}}" placeholder="Type the pinyin (tones optional)" autocomplete="off" aria-label="What you heard" data-on-input="{{onDType}}" data-on-keydown="{{onDEnter}}">
           <sc-if value="{{showWords}}" hint-placeholder-val="{{ false }}">
@@ -2842,6 +2868,18 @@
             <div class="ladder" role="group" aria-label="Playback speed">
               <sc-for list="{{rateOpts}}" as="r" hint-placeholder-count="4"><button class="lad {{r.cls}}" data-on-click="{{r.fn}}">{{r.label}}</button></sc-for>
             </div>
+          </div>
+          <div class="nz-box">
+            <button type="button" class="linkbtn nz-tog" aria-expanded="{{nzOpenA}}" data-on-click="{{nzToggle}}">{{nzSum}}</button>
+            <sc-if value="{{nzOpen}}" hint-placeholder-val="{{ false }}"><div class="nz-body">
+            <div class="kick" style="margin-bottom:8px">Room</div>
+            <div class="nz-row" role="group" aria-label="Background noise"><sc-for list="{{nzOpts}}" as="o" hint-placeholder-count="4"><button class="lad {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
+            <sc-if value="{{nzOn}}" hint-placeholder-val="{{ false }}"><div class="nz-row nz-lv" role="group" aria-label="How loud the room is"><sc-for list="{{nzLvOpts}}" as="o" hint-placeholder-count="3"><button class="lad {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div></sc-if>
+            <p class="muted nz-hint">{{nzHint}}</p>
+            <div class="kick" style="margin:10px 0 8px">Voices</div>
+            <div class="nz-row" role="group" aria-label="Voices"><sc-for list="{{vmixOpts}}" as="o" hint-placeholder-count="2"><button class="lad {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
+            <p class="muted nz-hint">{{vmixNote}}</p>
+            </div></sc-if>
           </div>
           <input id="mean-input" class="inp {{mInpCls}}" type="text" value="{{mTyped}}" placeholder="Type what it means, in English." autocomplete="off" aria-label="What it means" data-on-input="{{onMType}}" data-on-keydown="{{onMEnter}}">
           <sc-if value="{{hasMErr}}" hint-placeholder-val="{{ false }}"><p class="m-err" role="alert">{{mErr}}</p></sc-if>
@@ -3604,7 +3642,8 @@
 <script defer src="secrets.js?v=abc49c1923"></script>
 <script defer src="sync.js?v=006b724620"></script>
 <script defer src="data/audio-manifest.js?v=4bbfc111d0"></script>
-<script defer src="audiolist.js?v=e9406e5d30"></script>
+<script defer src="audiolist.js?v=bba834ddb7"></script>
+<script defer src="noise.js?v=8dabf13048"></script>
 <script defer src="jyscene.js?v=2210f9fb22"></script>
 <script defer src="journey.js?v=f19fa94dd0"></script>
 <script defer src="stampart.js?v=94be30f98c"></script>
@@ -3624,10 +3663,10 @@
 <script defer src="data/art.js?v=1dd8dd9d7b"></script>
 <script defer src="data/passages.js?v=e87f16c679"></script>
 <script defer src="numbers.js?v=997b8744e4"></script>
-<script defer src="data/games.js?v=c6679e4e31"></script>
+<script defer src="data/games.js?v=d7423f0ae0"></script>
 <script defer src="data/confusers.js?v=2d21e34783"></script>
 <script defer src="data/path.js?v=8ede33779e"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=a883ca0319"></script>
+<script defer src="app.js?v=000631983c"></script>
 </body>
 </html>

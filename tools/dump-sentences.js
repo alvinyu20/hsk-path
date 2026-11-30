@@ -129,4 +129,9 @@ if (GRAM) {
 }
 // the write-your-own model answers (gwrite.tsv, shown after the learner writes their own): level and meaning (they have no pinyin)
 if (GRAM) (GRAM.points || []).forEach(p => (p.write || []).forEach((w, i) => add('write:' + p.id + ':' + (i + 1), w.zh, '', w.en)));
+// Fast speech (Games, D1): the example sentences of the sets at this level (data/games.js; SHANLU_PENDING=1 builds pending sets in)
+if (fs.existsSync(path.join(dir, 'games.js'))) {
+  require(path.join(dir, 'games.js'));
+  (((window.SHANLU_GAMES || {}).fs) || []).filter(S => String(S.lv) === String(level)).forEach(S => S.items.forEach(it => it.ex.forEach((e, i) => add('fast:' + S.id + ':' + it.zh + ':' + (i + 1), e.zh, e.py, e.en))));
+}
 process.stdout.write(JSON.stringify(out, null, 1));

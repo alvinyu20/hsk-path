@@ -693,6 +693,94 @@
    "also": [
     "把"
    ]
+  },
+  {
+   "lv": 2,
+   "zh": "那[位]先生",
+   "en": "that gentleman",
+   "pending": true
+  },
+  {
+   "lv": 2,
+   "zh": "两[间]房间",
+   "en": "two rooms",
+   "pending": true
+  },
+  {
+   "lv": 2,
+   "zh": "一[只]手",
+   "en": "one hand",
+   "pending": true
+  },
+  {
+   "lv": 2,
+   "zh": "一[杯]牛奶",
+   "en": "a glass of milk",
+   "pending": true
+  },
+  {
+   "lv": 2,
+   "zh": "一[家]饭馆",
+   "en": "a restaurant",
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[颗]糖",
+   "en": "a sweet",
+   "also": [
+    "块",
+    "个"
+   ],
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[根]筷子",
+   "en": "one chopstick",
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[扇]窗户",
+   "en": "a window",
+   "also": [
+    "个"
+   ],
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[套]衣服",
+   "en": "an outfit (a set of clothes)",
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[朵]云",
+   "en": "a cloud",
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[架]钢琴",
+   "en": "a piano",
+   "also": [
+    "台"
+   ],
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[颗]牙",
+   "en": "a tooth",
+   "pending": true
+  },
+  {
+   "lv": 5,
+   "zh": "一[套]书",
+   "en": "a set of books",
+   "pending": true
   }
  ]
 }

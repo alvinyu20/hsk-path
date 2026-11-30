@@ -65,5 +65,141 @@
  },
  {"id": "benlai-yuanlai", "title": "本来 or 原来?", "opts": ["本来", "原来"], "needs": ["jingran"], "means": {"本来": "本来 is 'originally (but then it changed)', or 'of course, by nature' in 本来就.", "原来": "原来 is 'so that's it!': you just found out the truth. It can also mean 'originally' (原来打算…), and 原来的 is 'the original one, the old one'."}, "items": [{"zh": "[原来]是你！我还以为是谁呢。", "en": "Oh, it's you! I wondered who it was.", "why": "You just found out: 原来."}, {"zh": "我说怎么这么冷，[原来]窗户开着。", "en": "No wonder it's so cold: the window is open.", "why": "Finding out the reason: 原来."}, {"zh": "小孩子[本来]就爱玩。", "en": "Children naturally love to play.", "why": "By nature, of course: 本来就."}, {"zh": "这件事[本来]就是你的错。", "en": "This was your fault in the first place.", "why": "Of course, from the start: 本来就."}, {"zh": "他搬家了，不住在[原来]的地方了。", "en": "He has moved; he doesn't live in the old place any more.", "why": "The original one: 原来的."}, {"zh": "我们[本来]打算今天出发，可是下雨了，只好明天走。", "en": "We had planned to leave today, but it rained, so we'll go tomorrow.", "why": "The plan before it changed: 本来. 原来 is also heard here.", "also": ["原来"]}, {"zh": "你[原来]是老师啊！", "en": "Oh, so you're a teacher!", "why": "You just found out: 原来…啊."}, {"zh": "这个问题[本来]就不难，你别担心。", "en": "This question isn't hard anyway, don't worry.", "why": "By nature, of course: 本来就."}]},
  {"id": "qishi-queshi", "title": "其实 or 确实?", "opts": ["其实", "确实"], "needs": ["guess"], "means": {"其实": "其实 is 'actually': the truth is different from what was said or how it seemed.", "确实": "确实 is 'really, indeed': it is true; you agree or confirm."}, "items": [{"zh": "他看起来很年轻，[其实]已经五十岁了。", "en": "He looks young, but actually he's already fifty.", "why": "Different from how it seems: 其实."}, {"zh": "你说得对，这个问题[确实]很难。", "en": "You're right, this question really is hard.", "why": "Agreeing, it is true: 确实."}, {"zh": "大家都以为他是中国人，[其实]他是在国外长大的。", "en": "Everyone thought he was Chinese, but actually he grew up abroad.", "why": "Different from what people thought: 其实."}, {"zh": "这家饭店的菜[确实]不错，我们下次再来。", "en": "The food here really is good; let's come again.", "why": "Confirming, it is true: 确实."}, {"zh": "他说他不累，[其实]他很累。", "en": "He says he isn't tired, but actually he is.", "why": "The truth is different from what he says: 其实. 确实 would mean you agree with him."}, {"zh": "他[确实]来过，我看见了。", "en": "He really did come; I saw him.", "why": "Confirming, it is true: 确实."}, {"zh": "别看他说得很简单，[其实]很难做到。", "en": "He makes it sound easy, but actually it's hard to do.", "why": "Different from how it sounds: 其实."}, {"zh": "你说这件衣服漂亮，它[确实]很漂亮。", "en": "You said this dress is pretty, and it really is.", "why": "Agreeing with someone: 确实."}]},
- {"id": "conglai-yizhi", "title": "从来 or 一直?", "opts": ["从来", "一直"], "needs": ["conglai"], "means": {"从来": "从来 is 'ever' about all of the past up to now, almost always with 不 or 没 (从来没去过, 从来不喝酒).", "一直": "一直 is 'all along, the whole time, keep on': something went on without stopping. 一直走 is 'go straight on'."}, "items": [{"zh": "雨[一直]下到晚上。", "en": "It rained all the way to the evening.", "why": "It went on without stopping: 一直."}, {"zh": "我[从来]没见过这么大的鱼。", "en": "I've never seen such a big fish.", "why": "Never, in all your life: 从来没."}, {"zh": "从这儿[一直]往前走，就到了。", "en": "Go straight on from here and you're there.", "why": "Straight on: 一直走."}, {"zh": "他[从来]不喝咖啡。", "en": "He never drinks coffee.", "why": "Never, as a habit: 从来不."}, {"zh": "我[一直]在等你的电话。", "en": "I've been waiting for your call the whole time.", "why": "The whole time: 一直."}, {"zh": "这件事我[从来]没听说过。", "en": "I've never heard of this.", "why": "Never, up to now: 从来没."}, {"zh": "他毕业以后[一直]住在这个城市。", "en": "He has lived in this city ever since he graduated.", "why": "All along since then: 一直."}, {"zh": "他身体很好，[从来]没生过病。", "en": "He's very healthy and has never been ill.", "why": "Never, up to now: 从来没…过."}]}
+ {"id": "conglai-yizhi", "title": "从来 or 一直?", "opts": ["从来", "一直"], "needs": ["conglai"], "means": {"从来": "从来 is 'ever' about all of the past up to now, almost always with 不 or 没 (从来没去过, 从来不喝酒).", "一直": "一直 is 'all along, the whole time, keep on': something went on without stopping. 一直走 is 'go straight on'."}, "items": [{"zh": "雨[一直]下到晚上。", "en": "It rained all the way to the evening.", "why": "It went on without stopping: 一直."}, {"zh": "我[从来]没见过这么大的鱼。", "en": "I've never seen such a big fish.", "why": "Never, in all your life: 从来没."}, {"zh": "从这儿[一直]往前走，就到了。", "en": "Go straight on from here and you're there.", "why": "Straight on: 一直走."}, {"zh": "他[从来]不喝咖啡。", "en": "He never drinks coffee.", "why": "Never, as a habit: 从来不."}, {"zh": "我[一直]在等你的电话。", "en": "I've been waiting for your call the whole time.", "why": "The whole time: 一直."}, {"zh": "这件事我[从来]没听说过。", "en": "I've never heard of this.", "why": "Never, up to now: 从来没."}, {"zh": "他毕业以后[一直]住在这个城市。", "en": "He has lived in this city ever since he graduated.", "why": "All along since then: 一直."}, {"zh": "他身体很好，[从来]没生过病。", "en": "He's very healthy and has never been ill.", "why": "Never, up to now: 从来没…过."}]},
+ {
+  "id": "reng-chongxin-jixu",
+  "title": "仍然, 重新 or 继续?",
+  "pending": true,
+  "opts": ["仍然", "重新", "继续"],
+  "needs": ["reng"],
+  "means": {
+   "仍然": "仍然 is 'still': things have not changed, even after something happened.",
+   "重新": "重新 is 'again from the start': doing it a new time, often to do it better.",
+   "继续": "继续 is 'go on, keep doing': carrying on with what you were doing."
+  },
+  "items": [
+   {"zh": "雨停了，可是天[仍然]很冷。", "en": "The rain has stopped, but it's still cold.", "why": "Nothing has changed: 仍然."},
+   {"zh": "这篇文章写得不好，你[重新]写一遍吧。", "en": "This essay isn't good; you should write it again from the start.", "why": "From the start: 重新."},
+   {"zh": "休息十分钟，然后我们[继续]上课。", "en": "Ten minutes' break, then we'll go on with the class.", "why": "Go on with it: 继续."},
+   {"zh": "过了这么多年，他[仍然]是老样子。", "en": "After all these years, he's still the same.", "why": "Unchanged: 仍然."},
+   {"zh": "电脑坏了，所有的东西都要[重新]做。", "en": "The computer broke, so everything has to be done again.", "why": "Again from the start: 重新."},
+   {"zh": "别停，[继续]说下去。", "en": "Don't stop, keep talking.", "why": "Carry on: 继续."},
+   {"zh": "我们说了很多次，他[仍然]不明白。", "en": "We've told him many times, and he still doesn't understand.", "why": "Still, even after that: 仍然."},
+   {"zh": "他换了工作，[重新]开始了新的生活。", "en": "He changed jobs and started a new life.", "why": "A fresh start: 重新."},
+   {"zh": "雨越下越大，可是他们还想[继续]往前走。", "en": "The rain is getting heavier, but they want to keep walking on.", "why": "Keep going: 继续."}
+  ]
+ },
+ {
+  "id": "budebu-laibuji",
+  "title": "不得不, 来不及 or 赶快?",
+  "pending": true,
+  "opts": ["不得不", "来不及", "赶快"],
+  "needs": ["budebu"],
+  "means": {
+   "不得不": "不得不 is 'have to, with no other choice': you do it because you must, often not happily.",
+   "来不及": "来不及 is 'there is no time left, too late to do it'.",
+   "赶快": "赶快 is 'hurry, quickly': do it now."
+  },
+  "items": [
+   {"zh": "车坏了，我[不得不]走路去上班。", "en": "The car broke down, so I had to walk to work.", "why": "No other choice: 不得不."},
+   {"zh": "电影七点开始，现在已经六点五十了，吃饭[来不及]了。", "en": "The film starts at seven and it's already 6:50; there's no time to eat.", "why": "Not enough time: 来不及."},
+   {"zh": "要下雨了，我们[赶快]回家吧！", "en": "It's going to rain. Let's hurry home!", "why": "Hurry: 赶快."},
+   {"zh": "他病了，[不得不]在家休息一个星期。", "en": "He's ill and has to stay at home for a week.", "why": "He must, with no choice: 不得不."},
+   {"zh": "快走吧，再不走就[来不及]了。", "en": "Let's go; if we don't go now, we'll be too late.", "why": "Too late: 来不及."},
+   {"zh": "你妈妈找你，[赶快]给她打个电话。", "en": "Your mom is looking for you. Call her quickly.", "why": "Do it now: 赶快."},
+   {"zh": "钱不够了，我们[不得不]换一个便宜点的宾馆。", "en": "We don't have enough money, so we have to change to a cheaper hotel.", "why": "Forced to: 不得不."},
+   {"zh": "早上起晚了，[来不及]吃早饭就出门了。", "en": "I got up late this morning and left without time for breakfast.", "why": "No time to: 来不及."},
+   {"zh": "外面太冷了，[赶快]进来吧！", "en": "It's freezing outside. Come in quickly!", "why": "Quickly: 赶快."}
+  ]
+ },
+ {
+  "id": "nandao-daodi",
+  "title": "难道 or 到底?",
+  "pending": true,
+  "opts": ["难道", "到底"],
+  "needs": ["nandao"],
+  "means": {
+   "难道": "难道…吗? asks about something you think cannot be true, to show surprise or disagreement. You already think you know the answer.",
+   "到底": "到底 presses for the real answer: 'just what, really'. It goes with a question word or A-not-A, not with 吗."
+  },
+  "items": [
+   {"zh": "你[难道]不知道明天考试吗？", "en": "Don't you know there's an exam tomorrow?", "why": "…吗, and you think they should know: 难道."},
+   {"zh": "你[到底]去不去？", "en": "Are you going or not?", "why": "A-not-A, wanting a real answer: 到底."},
+   {"zh": "[难道]你忘了我的生日吗？", "en": "Did you really forget my birthday?", "why": "Surprise, with 吗: 难道."},
+   {"zh": "这件事[到底]是谁做的？", "en": "Who actually did this?", "why": "A question word, wanting the truth: 到底."},
+   {"zh": "这么简单的问题，[难道]你也不会吗？", "en": "Such an easy question: can't you even do that?", "why": "Disbelief, with 吗: 难道."},
+   {"zh": "你[到底]想要什么？", "en": "What do you really want?", "why": "什么, pressing for the answer: 到底."},
+   {"zh": "他[难道]不是你的朋友吗？", "en": "Isn't he your friend?", "why": "You think he is, with 吗: 难道."},
+   {"zh": "我们[到底]应该怎么办？", "en": "What on earth should we do?", "why": "怎么, wanting a real answer: 到底."}
+  ]
+ },
+ {
+  "id": "zhishao-zuoyou-dayue",
+  "title": "至少, 左右 or 大约?",
+  "pending": true,
+  "opts": ["至少", "左右", "大约"],
+  "needs": ["zhishao"],
+  "means": {
+   "至少": "至少 is 'at least': not less than this, maybe more.",
+   "左右": "左右 is 'about, roughly', and it comes after the number: 三十岁左右.",
+   "大约": "大约 is 'about, roughly', and it comes before the number: 大约三十岁."
+  },
+  "items": [
+   {"zh": "从这儿到机场[至少]要一个小时，可能更久。", "en": "It takes at least an hour from here to the airport, maybe longer.", "why": "Not less than: 至少."},
+   {"zh": "他看起来三十岁[左右]。", "en": "He looks about thirty.", "why": "About, after the number: 左右."},
+   {"zh": "这本书[大约]有三百页。", "en": "This book has about 300 pages.", "why": "About, before the number: 大约."},
+   {"zh": "每天[至少]要喝八杯水。", "en": "You should drink at least eight glasses of water a day.", "why": "Not less than: 至少."},
+   {"zh": "我们下午三点[左右]到。", "en": "We'll arrive around three in the afternoon.", "why": "About, after the time: 左右."},
+   {"zh": "去那里[大约]需要两个小时。", "en": "Getting there takes about two hours.", "why": "About, before the number: 大约."},
+   {"zh": "你[至少]应该说一声谢谢。", "en": "You should at least say thank you.", "why": "At least: 至少."},
+   {"zh": "房间里有二十个人[左右]。", "en": "There are about twenty people in the room.", "why": "About, after the number: 左右."},
+   {"zh": "我[大约]十年没见过他了。", "en": "I haven't seen him for about ten years.", "why": "About, before the number: 大约."}
+  ]
+ },
+ {
+  "id": "yexu-kending-qianwan",
+  "title": "也许, 肯定 or 千万?",
+  "pending": true,
+  "opts": ["也许", "肯定", "千万"],
+  "needs": ["yexu"],
+  "means": {
+   "也许": "也许 is 'maybe, perhaps': you are not sure.",
+   "肯定": "肯定 is 'definitely, surely': you are sure.",
+   "千万": "千万 + 别 / 不要 / 要 is 'whatever you do': a strong warning or request."
+  },
+  "items": [
+   {"zh": "他还没来，[也许]是忘了。", "en": "He's not here yet; maybe he forgot.", "why": "Not sure: 也许."},
+   {"zh": "他每天都练习，这次比赛[肯定]没问题。", "en": "He practises every day, so the match will definitely be no problem.", "why": "Sure: 肯定."},
+   {"zh": "出门的时候[千万]别忘了带钥匙。", "en": "Whatever you do, don't forget your keys when you go out.", "why": "A warning with 别: 千万."},
+   {"zh": "明天[也许]会下雨，你带把伞吧。", "en": "It may rain tomorrow; you should take an umbrella.", "why": "Maybe: 也许."},
+   {"zh": "这么好的机会，他[肯定]会来的。", "en": "With such a good chance, he'll definitely come.", "why": "Sure: 肯定."},
+   {"zh": "这件事你[千万]不要告诉别人。", "en": "Whatever you do, don't tell anyone about this.", "why": "A warning with 不要: 千万."},
+   {"zh": "我也不太清楚，[也许]他已经回家了。", "en": "I'm not sure; maybe he's already gone home.", "why": "Not sure: 也许."},
+   {"zh": "你看他笑得这么开心，[肯定]是有好消息。", "en": "Look how happily he's smiling; he must have good news.", "why": "Sure from what you see: 肯定."},
+   {"zh": "开车的时候[千万]要小心。", "en": "Do be careful when you drive.", "why": "A strong request with 要: 千万."}
+  ]
+ },
+ {
+  "id": "duiyu-tongguo-suizhe",
+  "title": "对于, 通过 or 随着?",
+  "pending": true,
+  "opts": ["对于", "通过", "随着"],
+  "needs": ["duiyu"],
+  "means": {
+   "对于": "对于 + a topic is 'as for, regarding': what you say about it comes next.",
+   "通过": "通过 + a way or an event is 'through, by means of'.",
+   "随着": "随着 + a change is 'as … changes': something else changes along with it."
+  },
+  "items": [
+   {"zh": "[对于]这个问题，大家的看法不一样。", "en": "On this question, people have different views.", "why": "The topic: 对于."},
+   {"zh": "[通过]这次比赛，我认识了很多朋友。", "en": "Through this match, I made lots of friends.", "why": "By means of an event: 通过."},
+   {"zh": "[随着]天气变冷，来公园的人越来越少了。", "en": "As the weather gets colder, fewer and fewer people come to the park.", "why": "One change brings another: 随着."},
+   {"zh": "[对于]学生来说，最重要的是学习。", "en": "For students, the most important thing is studying.", "why": "对于…来说: 对于."},
+   {"zh": "他[通过]网上的介绍找到了这家饭馆。", "en": "He found this restaurant through a review online.", "why": "By means of: 通过."},
+   {"zh": "[随着]年龄越来越大，他的身体越来越差。", "en": "As he gets older, his health gets worse.", "why": "Along with a change: 随着."},
+   {"zh": "[对于]这件事，我没有什么意见。", "en": "I have no objections to this.", "why": "The topic: 对于."},
+   {"zh": "[通过]努力学习，她考上了大学。", "en": "Through hard study, she got into university.", "why": "By means of: 通过."},
+   {"zh": "[随着]生活越来越好，大家旅游的机会也多了。", "en": "As life gets better, people get more chances to travel.", "why": "Along with a change: 随着."}
+  ]
+ }
 ]

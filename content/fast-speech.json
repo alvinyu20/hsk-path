@@ -1,0 +1,42 @@
+[
+ {"id": "fs-zhege", "lv": 1, "title": "这个 · 那个 · 哪个", "pending": true, "items": [
+  {"zh": "这个", "en": "this one", "note": "Careful reading: zhè ge. Most people say zhèi ge, and at speed it runs together into one quick “jeige”, with a very light ge.",
+   "ex": [{"zh": "这个苹果很好吃。", "en": "This apple is very tasty."}, {"zh": "这个是我的。", "en": "This one is mine."}]},
+  {"zh": "那个", "en": "that one", "note": "Careful reading: nà ge. In speech it is usually nèi ge, run together into “neige”. On its own, 那个…… is also a filler while thinking, like “um”.",
+   "ex": [{"zh": "那个人是谁？", "en": "Who is that person?"}, {"zh": "我不喜欢那个。", "en": "I do not like that one."}]},
+  {"zh": "哪个", "en": "which one", "note": "Careful reading: nǎ ge. In speech it is usually něi ge, so it can sound almost like 那个: listen for the low, dipping tone and the question.",
+   "ex": [{"zh": "你要哪个？", "en": "Which one do you want?"}, {"zh": "哪个是你的？", "en": "Which one is yours?"}]}
+ ]},
+ {"id": "fs-shenme", "lv": 1, "title": "什么 · 怎么 · 怎么样", "pending": true, "items": [
+  {"zh": "什么", "en": "what", "note": "Careful reading: shén me. At speed the n almost disappears and me goes very light: “shéme”, sometimes just “shem”.",
+   "ex": [{"zh": "你叫什么名字？", "en": "What is your name?"}, {"zh": "你在做什么？", "en": "What are you doing?"}]},
+  {"zh": "怎么", "en": "how, why", "note": "Careful reading: zěn me. At speed the n goes and the two syllables nearly become one: “zěme”, often just “zem”.",
+   "ex": [{"zh": "你怎么去学校？", "en": "How do you go to school?"}, {"zh": "这个字怎么读？", "en": "How do you read this character?"}]},
+  {"zh": "怎么样", "en": "how is it", "note": "Careful reading: zěn me yàng. At speed the middle syllable nearly vanishes: “zěmyàng”. The clear yàng at the end is what to listen for.",
+   "ex": [{"zh": "今天天气怎么样？", "en": "What is the weather like today?"}, {"zh": "这本书怎么样？", "en": "What is this book like?"}]}
+ ]},
+ {"id": "fs-women", "lv": 1, "title": "我们 · 你们 · 他们", "pending": true, "items": [
+  {"zh": "我们", "en": "we, us", "note": "Careful reading: wǒ men. At speed men often shrinks to a hum: “wǒm”.",
+   "ex": [{"zh": "我们是同学。", "en": "We are classmates."}, {"zh": "我们去吃饭吧。", "en": "Let us go and eat."}]},
+  {"zh": "你们", "en": "you (more than one)", "note": "Careful reading: nǐ men. At speed: “nǐm”. The first sound is what tells it from 我们 and 他们.",
+   "ex": [{"zh": "你们好！", "en": "Hello, all of you!"}, {"zh": "你们几点吃饭？", "en": "What time do you eat?"}]},
+  {"zh": "他们", "en": "they, them", "note": "Careful reading: tā men. At speed: “tām”. The open, level tā is easy to hear even when men is swallowed.",
+   "ex": [{"zh": "他们在家。", "en": "They are at home."}, {"zh": "他们是我的朋友。", "en": "They are my friends."}]}
+ ]},
+ {"id": "fs-buzhidao", "lv": 3, "title": "不知道 · 不用 · 不是", "pending": true, "items": [
+  {"zh": "不知道", "en": "do not know", "note": "Careful reading: bù zhī dào. At speed 知 shrinks to a quick buzz or nearly disappears and 道 goes light: something like “bur-dao”.",
+   "ex": [{"zh": "我不知道他在哪里。", "en": "I do not know where he is."}, {"zh": "不知道，你问他吧。", "en": "I do not know; you ask him."}]},
+  {"zh": "不用", "en": "no need", "note": "Careful reading: bú yòng. At speed it can melt into one syllable, béng; Beijing speech even has a character for it, 甭.",
+   "ex": [{"zh": "不用了，我自己来。", "en": "No need, I will do it myself."}, {"zh": "你不用等我。", "en": "You do not need to wait for me."}]},
+  {"zh": "不是", "en": "is not", "note": "Careful reading: bú shì. At speed the vowel of 是 is often dropped, so it sounds like “bú-sh”.",
+   "ex": [{"zh": "他不是老师。", "en": "He is not a teacher."}, {"zh": "这不是我的。", "en": "This is not mine."}]}
+ ]},
+ {"id": "fs-meiyou", "lv": 2, "title": "没有 · 是不是 · 一下", "pending": true, "items": [
+  {"zh": "没有", "en": "have not, did not", "note": "Careful reading: méi yǒu. In speech 有 often goes light (méiyou), and at speed it can shrink to just méi.",
+   "ex": [{"zh": "我没有钱。", "en": "I have no money."}, {"zh": "他今天没有来。", "en": "He did not come today."}]},
+  {"zh": "是不是", "en": "is it or not", "note": "Careful reading: shì bu shì. 不 goes light and the three run together: “shìbushi”. Listen for the same syllable twice.",
+   "ex": [{"zh": "你是不是累了？", "en": "Are you tired?"}, {"zh": "这是不是你的书？", "en": "Is this your book?"}]},
+  {"zh": "一下", "en": "a moment, a bit", "note": "Careful reading: yí xià. After a verb it goes light and quick: 看一下 sounds close to “kàn yixia”, almost “kàn-xia”.",
+   "ex": [{"zh": "你看一下。", "en": "You have a look."}, {"zh": "请等一下！", "en": "Please wait a moment!"}]}
+ ]}
+]

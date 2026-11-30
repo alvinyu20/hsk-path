@@ -38,10 +38,10 @@
     while (lo <= hi) { var mid = (lo + hi) >> 1, s = ids.substr(mid * W, W); if (s === p) return true; if (s < p) lo = mid + 1; else hi = mid - 1; }
     return false;
   }
-  // the address of the recording of text (tag 'm': the man's voice), or null when there is none
+  // the address of the recording of text (tag 'm': the man's voice; 'v2', 'v3': the two other women of "Mix voices"), or null when there is none
   function file(text, tag) {
     if (!text) return null;
-    var key = (tag === 'm' ? 'm|' : '') + text, m = root.SHANLU_AUDIO, base = root.SHANLU_AUDIO_BASE || '';
+    var key = (tag === 'm' || tag === 'v2' || tag === 'v3' ? tag + '|' : '') + text, m = root.SHANLU_AUDIO, base = root.SHANLU_AUDIO_BASE || '';
     if (m && Object.prototype.hasOwnProperty.call(m, key)) return base + 'audio/' + (String(m[key]).indexOf('.') >= 0 ? m[key] : encodeURIComponent(text) + '.' + m[key]);
     var ids = root.SHANLU_AUDIO_IDS; if (!ids) return null;
     var h = cache.get(key); if (h === undefined) { h = sha1hex(key).slice(0, 14); cache.set(key, h); }

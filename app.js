@@ -409,6 +409,14 @@
   const rungPay = (kind, from, to) => RUNGS.filter(r => r > from && r <= to).reduce((a, r) => a + (RUNG_COIN[kind][r] || 0), 0);
   const rungNext = (best) => RUNGS.find(r => r > best) || 0;
   const PSG_SPEEDS = RUNGS;
+  // D1 background noise and mixed voices (person prefs, so every device keeps the same room): 'nz' = '' | 'cafe' | 'street' | 'metro',
+  // 'nzl' = 1 light | 2 busy | 3 loud, 'vmix' = true plays each listening lab clip in one of four voices.
+  const NZ_SCENES = [['', 'Quiet'], ['cafe', 'Café'], ['street', 'Street'], ['metro', 'Metro']];
+  const NZ_LEVELS = [[1, 'Light'], [2, 'Busy'], [3, 'Loud']];
+  const NZ_KEYS = { clip:1, psg:1, psgl:1 };   // what plays with the room under it: listening lab clips (Dictation, Meaning) and listening passages
+  const nzScene = () => { const v = String(prefGet('nz', '') || ''); return NZ_SCENES.some(x => x[0] === v) ? v : ''; };
+  const nzLevel = () => { const v = Number(prefGet('nzl', 1)); return v >= 1 && v <= 3 ? v : 1; };
+  const VOICE_TAGS = ['', 'm', 'v2', 'v3'];   // '' the usual woman; m the man; v2, v3 two more women (tools/make-audio.py)
   const psgSpeed = () => { const v = Number(prefGet('psgSpeed', 1)); return PSG_SPEEDS.indexOf(v) >= 0 ? v : 1; };
   const psgRung = (res) => (res ? Math.max(res.r || 0, res.f ? 1.25 : 0) : 0);   // f: the old fast-ear flag (all right at 1.25×)
   const clipRung = (zh) => Number(prefGet('cr.' + zh, 0)) || 0;
@@ -436,10 +444,17 @@
   // Coins for games, set to earn about what Review and grammar practice earn a minute (about 30 to 40) when played properly:
   // a right card pays GM_COIN (Quick-fire: more when heard faster), a round with every card right GM_PERFECT more. The same round again on the
   // same day pays half, so one easy round is not a coin farm, and Game of the day pays GM_DAY once a day on top.
-  const GM_COIN = { ta:4, mw:3, qf:3 }, GM_PERFECT = 10, GM_DAY = 15;
+  const GM_COIN = { ta:4, mw:3, qf:3, fs:3 }, GM_PERFECT = 10, GM_DAY = 15;
   const qfCoin = (rate) => (rate >= 1.5 ? 5 : rate >= 1.25 ? 4 : GM_COIN.qf);
   const qfRes = (id) => prefGet('qf.' + id, null);
   const qfSpeed = () => { const v = Number(prefGet('qfSpeed', 1)); return QF_SPEEDS.indexOf(v) >= 0 ? v : 1; };
+  // Fast speech (D1 natural reductions; content/fast-speech.json → build-games.py): hear an example sentence at speed and pick which phrase of the
+  // set was in it; the game page also lists every phrase with a note on how real speech squeezes it, and Slow / Fast buttons. Every set at or below
+  // the level is open. Saved with the person: 'fs.' + set id = { b, t, n, d, m } (m: the cards missed last time, which come first next time).
+  const FS_SETS = GAMES.fs || [], FS_BY = {}; FS_SETS.forEach(s => { FS_BY[s.id] = s; });
+  const FS_ROUND = 8, FS_SPEEDS = [1, 1.25, 1.5];
+  const fsRes = (id) => prefGet('fs.' + id, null);
+  const fsSpeed = () => { const v = Number(prefGet('fsSpeed', 1.25)); return FS_SPEEDS.indexOf(v) >= 0 ? v : 1.25; };
   // My words: Cards or List, remembered (person pref 'wview'); until chosen, phones start on the List (Cards fit about 6 words on a phone screen)
   const wViewDefault = () => { try { return window.matchMedia && window.matchMedia('(max-width: 600px)').matches ? 'list' : 'cards'; } catch (e) { return 'cards'; } };
   const wPage = () => (prefGet('wview', wViewDefault()) === 'list' ? 100 : 40);   // My words shows this many at a time (the compact list shows more)
@@ -2115,6 +2130,8 @@
     { id:'qfall', grp:'Sounds', icon:'🔢', title:'Numbers at speed', desc:'Every step of Quick-fire numbers is open: numbers, prices, times, dates and phone numbers.', hint:'Get 8 of 10 in each step of Quick-fire numbers (Games).', test:m => m.qfSteps >= 6, prog:m => [m.qfSteps, 6] },
     { id:'fast125', grp:'Sounds', icon:'🐇', title:'Quick ear', desc:'You cleared the 1.25× speed rung on a clip or a conversation.', hint:'Get every word of a Dictation clip, or every question of a listening passage, right after hearing it only at 1.25× or faster.', test:m => m.rung125 >= 1 },
     { id:'fast15', grp:'Sounds', icon:'⚡', title:'1.5× club', desc:'Every word or every answer right at one and a half times normal speed. Faster than most people talk.', hint:'Clear the 1.5× speed rung on a Dictation clip or a listening passage.', test:m => m.rung15 >= 1 },
+    { id:'noisy', grp:'Sounds', icon:'☕', title:'Noisy room', desc:'Every word or every answer right with a busy room under the clip.', hint:'In the listening lab or a listening passage, pick a room (Café, Street or Metro) at Busy or Loud, then get a whole Dictation clip or every question of a passage right.', test:m => m.nzwin >= 1 },
+    { id:'noisy10', grp:'Sounds', icon:'🚇', title:'Rush hour ear', desc:'Ten clips or conversations right in a busy room.', hint:'Get a Dictation clip or a listening passage all right with a Busy or Loud room under it, 10 times.', test:m => m.nzwin >= 10, prog:m => [m.nzwin, 10] },
     { id:'fast15x10', grp:'Sounds', icon:'🏎️', title:'1.5× regular', desc:'Ten clips or conversations cleared at 1.5×.', hint:'Clear the 1.5× speed rung 10 times (different clips or passages).', test:m => m.rung15 >= 10, prog:m => [m.rung15, 10] },
     { id:'clip10', grp:'Sounds', icon:'👂', title:'10 clips', desc:'Ten clips from the Listening lab.', hint:'Try 10 Listening lab clips.', test:m => m.clips >= 10, prog:m => [m.clips, 10] },
     { id:'hub1', grp:'Collecting', icon:'🌐', title:'Word family complete', desc:'Every word that shares one character, started.', hint:'Start every word in one Shared character family.', test:m => m.hubs >= 1 },
@@ -2670,9 +2687,46 @@
     // tag 'm' is the man's voice (exam lines spoken by 男)
     nativeFile = (text, tag) => (window.ShanluAudio ? window.ShanluAudio.file(text, tag) : null);
     stopNative = () => { this.ttsTok++; try { if (this.nativeAudio) { this.nativeAudio.pause(); this.nativeAudio = null; } } catch (e) {} try { if (this.ttsEl) this.ttsEl.pause(); } catch (e) {} };
+    // D1: the room (noise.js) plays while an <audio> element plays a clip or passage line whose key is in NZ_KEYS and a room is chosen.
+    // One set of listeners per element; the element's current key (a._nk) decides. Pauses between lines only fade it out after 0.7 s.
+    noiseTrack = (a, key) => {
+      if (!a) return;
+      a._nk = key;
+      if (a._nkOn) return; a._nkOn = 1;
+      a.addEventListener('playing', () => { if (NZ_KEYS[a._nk] && nzScene() && window.ShanluNoise) window.ShanluNoise.start(nzScene(), nzLevel(), this.noiseChatter()); });
+      ['pause', 'ended', 'error', 'emptied'].forEach(ev => a.addEventListener(ev, () => { if (window.ShanluNoise) window.ShanluNoise.stopSoon(); }));
+    };
+    // the café chatter: up to 6 other recordings of this level (lab clips and word examples), in any of the voices
+    noiseChatter = () => {
+      const pool = CLIPS.map(c => c.zh).concat(WORDS.slice(0, 400).map(w => w.ex && w.ex.zh).filter(Boolean));
+      const out = [];
+      for (let i = 0; i < 40 && out.length < 6 && pool.length; i++) {
+        const t = pool[Math.floor(Math.random() * pool.length)], f = this.nativeFile(t, VOICE_TAGS[Math.floor(Math.random() * VOICE_TAGS.length)]) || this.nativeFile(t);
+        if (f && out.indexOf(f) < 0) out.push(f);
+      }
+      return out;
+    };
+    noiseSet = (scene, level) => {
+      if (scene !== undefined) prefSet('nz', scene);
+      if (level !== undefined) prefSet('nzl', level);
+      if (window.ShanluNoise) { window.ShanluNoise.unlock(); if (!nzScene()) window.ShanluNoise.stop(); }
+      this.setState({ nzTick:(this.state.nzTick || 0) + 1 });
+    };
+    nzWin = () => { prefSet('nzwin', (Number(prefGet('nzwin', 0)) || 0) + 1); };   // all right with a busy or loud room under it (Noisy room achievements)
+    voiceMixSet = (on) => { prefSet('vmix', !!on); this.setState({ dvoice:on ? this.pickVoiceTag(CLIPS[this.state.dclip]) : '' }); };
+    // a voice for a clip when "Mix voices" is on: one of the four that has a recording of it (never the same twice in a row when it can help)
+    pickVoiceTag = (clip) => {
+      if (!clip || !prefGet('vmix', false)) return '';
+      const have = VOICE_TAGS.filter(t => (t ? this.nativeFile(clip.zh, t) : this.nativeFile(clip.zh)));
+      if (have.length < 2) return '';
+      const others = have.filter(t => t !== this.lastVoiceTag);
+      const t = others[Math.floor(Math.random() * others.length)];
+      this.lastVoiceTag = t; return t;
+    };
     // Mingming's voice: Qwen when an Alibaba key is saved (and it is switched on), otherwise the browser voice. Any failure falls back to the browser voice.
     ttsEl = null; ttsTok = 0; ttsOpen = false; ttsCache = {}; ttsWarned = false;
     ttsUnlock = () => {   // phones only allow sound that starts inside a tap: play a silent clip on the same <audio> element now, reuse it later
+      try { if (nzScene() && window.ShanluNoise) window.ShanluNoise.unlock(); } catch (e) {}
       try {
         if (ttsModeNow() !== 'qwen') return;
         if (!this.ttsEl) this.ttsEl = new Audio();
@@ -2681,8 +2735,8 @@
         const p = this.ttsEl.play(); if (p && p.catch) p.catch(() => { this.ttsOpen = false; });
       } catch (e) {}
     };
-    sayAi = async (text, key, rate, after) => {
-      if (this.nativeFile(text) || ttsModeNow() !== 'qwen') { this.say(text, key, rate, undefined, after); return; }   // a recording needs no key and costs nothing
+    sayAi = async (text, key, rate, after, tag) => {
+      if (this.nativeFile(text) || ttsModeNow() !== 'qwen') { this.say(text, key, rate, undefined, after, tag); return; }   // a recording needs no key and costs nothing
       this.stopNative(); try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
       const tok = ++this.ttsTok;
       this.setState({ playing:key, ttsBusy:true });
@@ -2696,7 +2750,7 @@
         else this.ttsCache[ck] = c;
         if (tok !== this.ttsTok) return;
         if (!this.ttsEl) this.ttsEl = new Audio();
-        const a = this.ttsEl;
+        const a = this.ttsEl; this.noiseTrack(a, key);
         a.onended = () => { if (tok !== this.ttsTok) return; if (this.state.playing === key) this.setState({ playing:null }); if (after) after(); };
         a.onerror = () => { if (tok === this.ttsTok) { this.ttsFail(new Error('the audio could not be played')); this.say(text, key, rate, undefined, after); } };
         a.preload = 'auto'; a.src = c.url; a.playbackRate = rate || this.state.speed || 1; try { a.preservesPitch = true; } catch (e) {}
@@ -2719,8 +2773,8 @@
       if (this.ttsWarned) return; this.ttsWarned = true;
       this.setState({ aiErr:'The Qwen voice did not work (' + ((e && e.message) || 'unknown problem').replace(/\.$/, '') + '), so this browser\'s voice is used for now. Settings has a Test connection button.' });
     };
-    say = (text, key, rate, voice, after) => {
-      const file = voice ? null : this.nativeFile(text);      // a chosen voice (the voice sample in Settings) is always the browser voice
+    say = (text, key, rate, voice, after, tag) => {
+      const file = voice ? null : ((tag && this.nativeFile(text, tag)) || this.nativeFile(text));      // a chosen voice (the voice sample in Settings) is always the browser voice
       if (!file) { this.sayTTS(text, key, rate, voice, after); return; }
       this.stopNative();
       try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
@@ -2731,6 +2785,7 @@
         a.playbackRate = rate || this.state.speed || 1;
         try { a.preservesPitch = true; } catch (e) {}
         this.nativeAudio = a;
+        this.noiseTrack(a, key);
         a.addEventListener('error', fallback);
         if (after) a.addEventListener('ended', () => { if (this.nativeAudio === a) after(); });
         const pr = a.play(); if (pr && pr.catch) pr.catch(fallback);
@@ -2831,7 +2886,7 @@
       const sleep = (ms) => new Promise(r => setTimeout(r, ms));
       try {
         if (!this.ttsEl) this.ttsEl = new Audio();
-        const a = this.ttsEl;
+        const a = this.ttsEl; this.noiseTrack(a, key);
         for (let i = 0; i < files.length; i++) {
           await new Promise((res, rej) => { a.onended = res; a.onerror = () => rej(new Error('the recording could not be played')); a.src = files[i]; a.playbackRate = this.ttsRate || this.state.speed || 1; try { a.preservesPitch = true; } catch (e) {} const pr = a.play(); if (pr && pr.catch) pr.catch(rej); });
           if (tok !== this.ttsTok) return;
@@ -2854,7 +2909,7 @@
       try {
         this.wakeAudio();
         if (!this.ttsEl) this.ttsEl = new Audio();
-        const a = this.ttsEl;
+        const a = this.ttsEl; this.noiseTrack(a, key);
         for (let i = 0; i < lines.length; i++) {
           const url = await this.ttsUrl(lines[i].text, voiceFor(lines[i]));
           if (tok !== this.ttsTok) return;
@@ -4899,7 +4954,7 @@
       m.meanings = Object.keys(S.mbest || {}).filter(z => S.mbest[z] >= 2).length;
       { let r125 = 0, r15 = 0;   // speed rungs, kept with the person (every level): 'cr.' + clip, 'psg.' + passage
         Object.keys(PERSON.prefs).forEach(k => { const r = k.indexOf('cr.') === 0 ? clipRung(k.slice(3)) : k.indexOf('psg.') === 0 ? psgRung(prefGet(k, null)) : 0; if (r >= 1.25) r125++; if (r >= 1.5) r15++; });
-        m.rung125 = r125; m.rung15 = r15; }
+        m.rung125 = r125; m.rung15 = r15; m.nzwin = Number(prefGet('nzwin', 0)) || 0; }
       { let rounds = 0, perfect = 0; TA_SETS.forEach(s => { const r = taRes(s.id); if (r && r.n) { rounds += r.n; if (r.t && r.b === r.t) perfect++; } }); rounds += ((taRes('mix') || {}).n || 0); m.taRounds = rounds; m.taPerfect = perfect; }
       { let p = 0; for (let n = 1; n <= LVL.MAX_LEVEL; n++) { const r = mwRes(n); if (r && r.t && r.b === r.t) p++; } m.mwPerfect = p;
         m.qfSteps = NUMS ? NUMS.STEPS.filter(st => ((qfRes(st.id) || {}).b || 0) >= QF_PASS).length : 0; }
@@ -5300,8 +5355,21 @@
       this.stopNative();
       this.setState({ gm:{ view:'play', kind, id, deck, qi:0, pick:-1, ans:[], py:false, t0:Date.now(), minRate:0, inp:'', err:'' } });
       if (this.state.screen !== 'games') this.go('games'); else { try { window.scrollTo(0, 0); } catch (e) {} }
-      if (kind === 'qf') { this.ttsUnlock(); this.gmHear(); }
+      if (kind === 'qf' || kind === 'fs') { this.ttsUnlock(); this.gmHear(); }
     };
+    fsCard = (set, i, j) => {
+      const it = set.items[i], e = it.ex[j];
+      return { key:i + '.' + j, audio:true, say:e.zh, zh:e.zh, py:e.py, en:e.en, a:it.zh, also:[], why:it.note,
+        opts:set.items.map(x => ({ zh:x.zh, py:x.py, mean:'You picked ' + x.zh + ' (' + x.en + '). ' + x.note })) };
+    };
+    fsOpen = (id) => {
+      const set = FS_BY[id]; if (!set || set.lv > TOPL) return;
+      const all = []; set.items.forEach((it, i) => it.ex.forEach((e, j) => all.push(i + '.' + j)));
+      const m = ((fsRes(id) || {}).m || []).filter(k => all.indexOf(k) >= 0);
+      const deck = shuffle(m).concat(shuffle(all.filter(k => m.indexOf(k) < 0))).slice(0, FS_ROUND);
+      this.gmStart('fs', id, shuffle(deck).map(k => { const [i, j] = k.split('.').map(Number); return this.fsCard(set, i, j); }));
+    };
+    fsSetSpeed = (r) => { if (FS_SPEEDS.indexOf(r) >= 0) { prefSet('fsSpeed', r); this.setState({}); } };
     taOpen = (id) => {
       const S = this.state; const set = TA_BY[id]; if (!set) return;
       const info = this.taInfo(S, set); if (!info.ready) return;
@@ -5349,7 +5417,7 @@
     gmHear = () => {
       const g = this.state.gm; const c = this.gmCur(); if (!c) return;
       this.ttsUnlock();
-      const r = c.audio ? qfSpeed() : (this.state.speed || 1);
+      const r = c.audio ? (g.kind === 'fs' ? fsSpeed() : qfSpeed()) : (this.state.speed || 1);
       this.sayAi(c.say || c.zh, 'gm', r);
       if (c.audio && g.pick < 0) this.setState({ gm:Object.assign({}, g, { minRate:g.minRate ? Math.min(g.minRate, r) : r }) });
     };
@@ -5358,11 +5426,11 @@
     gmNext = () => {
       const S = this.state; const g = S.gm; if (!g || g.view !== 'play' || g.pick < 0) return;
       this.stopNative();
-      if (g.qi + 1 < g.deck.length) { this.setState({ gm:Object.assign({}, g, { qi:g.qi + 1, pick:-1, inp:'', err:'' }) }); if (g.kind === 'qf') setTimeout(() => this.gmHear(), 0); return; }
+      if (g.qi + 1 < g.deck.length) { this.setState({ gm:Object.assign({}, g, { qi:g.qi + 1, pick:-1, inp:'', err:'' }) }); if (g.kind === 'qf' || g.kind === 'fs') setTimeout(() => this.gmHear(), 0); return; }
       const right = g.ans.filter(a => a.ok).length, n = g.deck.length, today = ymd(new Date()), all = right === n;
       const best = (prev) => (!prev.t || right / n > (prev.b || 0) / prev.t ? { b:right, t:n } : { b:prev.b, t:prev.t });
       const per = g.kind === 'qf' ? qfCoin(g.minRate || 1) : GM_COIN[g.kind];
-      const pkey = g.kind === 'ta' ? 'ta.' + g.id : g.kind === 'mw' ? 'mwg.' + g.id : 'qf.' + g.id;
+      const pkey = g.kind === 'ta' ? 'ta.' + g.id : g.kind === 'mw' ? 'mwg.' + g.id : g.kind === 'fs' ? 'fs.' + g.id : 'qf.' + g.id;
       const prev = prefGet(pkey, null) || {};
       const again = prev.d === today;   // the same round again today pays half
       let gain = right * per + (all ? GM_PERFECT : 0); if (again) gain = Math.ceil(gain / 2);
@@ -5375,7 +5443,7 @@
         Object.keys(by).forEach(sid => { const r = taRes(sid) || {}; let m = (r.m || []).slice();
           by[sid].forEach(x => { m = m.filter(j => j !== x.i); if (!x.ok) m.push(x.i); }); prefSet('ta.' + sid, Object.assign({}, r, { m })); });
         prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, d:today }));
-      } else if (g.kind === 'ta') prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, m:g.ans.filter(a => !a.ok).map(a => a.key), d:today }));
+      } else if (g.kind === 'ta' || g.kind === 'fs') prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, m:g.ans.filter(a => !a.ok).map(a => a.key), d:today }));
       else if (g.kind === 'mw') {
         const k = Object.assign({}, mwK()); g.ans.forEach(a => { k[a.key] = a.ok ? (k[a.key] || 0) + 1 : 0; });
         prefSet('mwk', k); prefSet(pkey, Object.assign(best(prev), { n:(prev.n || 0) + 1, d:today }));
@@ -5388,7 +5456,7 @@
       this.setState({ gm:Object.assign({}, g, { view:'done', right, gain, coin:g.coin }), xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(1, Math.round((Date.now() - g.t0) / 60000)) });
     };
     taNext = () => this.gmNext();
-    gmAgain = () => { const g = this.state.gm; if (!g) return; if (g.kind === 'ta' && g.id === 'mix') this.taMixOpen(); else if (g.kind === 'ta') this.taOpen(g.id); else if (g.kind === 'mw') this.mwOpen(g.id); else this.qfOpen(g.id); };
+    gmAgain = () => { const g = this.state.gm; if (!g) return; if (g.kind === 'ta' && g.id === 'mix') this.taMixOpen(); else if (g.kind === 'ta') this.taOpen(g.id); else if (g.kind === 'mw') this.mwOpen(g.id); else if (g.kind === 'fs') this.fsOpen(g.id); else this.qfOpen(g.id); };
     taHub = () => { this.stopNative(); this.setState({ gm:{ view:'hub' } }); try { window.scrollTo(0, 0); } catch (e) {} };
     gmGame = (kind) => { this.stopNative(); this.setState({ gm:{ view:'game', game:kind, more:false } }); if (this.state.screen !== 'games') this.go('games'); else { try { window.scrollTo(0, 0); } catch (e) {} } };
     gmBackTo = () => { const g = this.state.gm; if (g && g.kind) this.gmGame(g.kind); else this.taHub(); };
@@ -5398,6 +5466,7 @@
       TA_SETS.forEach(s => { if (s.lv <= TOPL && this.taInfo(S, s).ready) out.push({ key:'ta.' + s.id, kind:'ta', title:s.title, sub:s.title + ' · Tell them apart', res:taRes(s.id), go:() => this.taOpen(s.id) }); });
       for (let n = 1; n <= TOPL; n++) if (this.mwInfo(S, n).ready) out.push({ key:'mwg.' + n, kind:'mw', title:'HSK ' + n + ' measure words', sub:'Measure words · HSK ' + n, res:mwRes(n), go:() => this.mwOpen(n) });
       if (NUMS) NUMS.STEPS.forEach((st, i) => { if (this.qfInfo(i).ready) out.push({ key:'qf.' + st.id, kind:'qf', title:st.title, sub:'Quick-fire numbers · ' + st.title, res:qfRes(st.id), go:() => this.qfOpen(st.id) }); });
+      FS_SETS.forEach(s => { if (s.lv <= TOPL) out.push({ key:'fs.' + s.id, kind:'fs', title:s.title, sub:s.title + ' · Fast speech', res:fsRes(s.id), go:() => this.fsOpen(s.id) }); });
       return out;
     };
     // Game of the day on Today: a round that is open, preferring ones never played; the same one all day (picked by the date)
@@ -5416,13 +5485,14 @@
       return { key:r.key, kind:r.kind, title:r.title, sub:r.sub, go:r.go, done:!!(r.res && r.res.d === today), paid:!!(memo && memo.d === today && memo.key === r.key && memo.paid) };
     };
     gamesVals = (S) => {
-      const out = { isGames:false, gmMixShow:false, gmMixReady:false, gmHub:false, gmPage:false, gmPlay:false, gmDone:false, gmTiles:[], gmRows:[], gmLocked:[], gmOpts:[], gmBreak:[], gmMissed:[], qfSpeeds:[], gmDots:[] };
+      const out = { isGames:false, gmMixShow:false, gmMixReady:false, gmHub:false, gmPage:false, gmPlay:false, gmDone:false, gmTiles:[], gmRows:[], gmLocked:[], gmOpts:[], gmBreak:[], gmMissed:[], qfSpeeds:[], gmDots:[], gmFsShow:false, gmFsList:[] };
       if (S.screen !== 'games') return out;
       const g = S.gm || { view:'hub' };
       const today = ymd(new Date());
       const GAME = { ta:{ name:'Tell them apart', glyph:'辨', cls:'g-ta', blurb:'One sentence, one gap, two or three patterns that look alike. A wrong pick tells you what your choice would have meant.' },
         mw:{ name:'Measure words', glyph:'量', cls:'g-mw', blurb:'一本书, 一张桌子, 一双鞋: pick the measure word that goes with the thing. Pairs you miss come back sooner.' },
-        qf:{ name:'Quick-fire numbers', glyph:'数', cls:'g-qf', blurb:'Hear a number, price, time, date or phone number, and type it. Get 8 of 10 to open the next step.' } };
+        qf:{ name:'Quick-fire numbers', glyph:'数', cls:'g-qf', blurb:'Hear a number, price, time, date or phone number, and type it. Get 8 of 10 to open the next step.' },
+        fs:{ name:'Fast speech', glyph:'快', cls:'g-fs', blurb:'Everyday words shrink when people talk fast: 这个 becomes “jeige”, 我们 “wǒm”. Read how each one changes, then hear a sentence at speed and pick the word that was in it.' } };
       const coinLine = (k) => (k === 'qf' ? qfCoin(1) + ' coins a right answer (' + qfCoin(1.25) + ' at 1.25×, ' + qfCoin(1.5) + ' at 1.5×)' : GM_COIN[k] + ' coins a right card') + ', +' + GM_PERFECT + ' for a perfect round. Half again the same day.';
       // every round of a game, as rows: open ones (to play) and locked ones (with what opens them)
       const rowsOf = (k) => {
@@ -5443,6 +5513,10 @@
               sub:!info.ready ? info.open.length + ' of ' + MW_MIN + ' pairs ready: start more of its words'
                 : (resRow(res) ? resRow(res) + ' · ' : '') + info.open.length + ' pairs' + (strong ? ', ' + strong + ' known well' : '') });
           }
+        } else if (k === 'fs') {
+          FS_SETS.forEach(s => { const res = fsRes(s.id), ready = s.lv <= TOPL;
+            rows.push({ title:s.title, tag:'HSK ' + s.lv, ready, played:!!(res && res.n), go:() => this.fsOpen(s.id), btn:res && res.n ? 'Again' : 'Play',
+              sub:!ready ? 'Opens at HSK ' + s.lv : (resRow(res) || Math.min(FS_ROUND, s.items.reduce((a, it) => a + it.ex.length, 0)) + ' sentences') + (res && res.m && res.m.length ? ' · ' + res.m.length + ' to hear again' : '') }); });
         } else if (NUMS) {
           NUMS.STEPS.forEach((st, i) => {
             const info = this.qfInfo(i); const res = qfRes(st.id);
@@ -5454,7 +5528,7 @@
       };
       if ((g.view === 'play' || g.view === 'done') && g.deck && g.deck.length) {
         const G = GAME[g.kind]; const n = g.deck.length;
-        const what = g.kind === 'ta' ? (g.id === 'mix' ? 'Your mix-ups' + (g.view === 'play' && g.deck && g.deck[g.qi] && g.deck[g.qi].set ? ': ' + g.deck[g.qi].set : '') : (TA_BY[g.id] || {}).title) : g.kind === 'mw' ? 'HSK ' + g.id : (NUMS.STEPS.find(x => x.id === g.id) || {}).title;
+        const what = g.kind === 'ta' ? (g.id === 'mix' ? 'Your mix-ups' + (g.view === 'play' && g.deck && g.deck[g.qi] && g.deck[g.qi].set ? ': ' + g.deck[g.qi].set : '') : (TA_BY[g.id] || {}).title) : g.kind === 'mw' ? 'HSK ' + g.id : g.kind === 'fs' ? (FS_BY[g.id] || {}).title : (NUMS.STEPS.find(x => x.id === g.id) || {}).title;
         Object.assign(out, { isGames:true, gmCls:G.cls, gmGlyph:G.glyph, gmKick:G.name, gmWhat:what, gmBack:this.gmBackTo, gmBackText:G.name,
           gmDots:g.deck.map((c, i) => ({ cls:i < g.ans.length ? (g.ans[i].ok ? 'ok' : 'miss') : i === g.qi && g.view === 'play' ? 'now' : '' })) });
         if (g.view === 'play') {
@@ -5463,11 +5537,11 @@
           const ok = picked && (c.typed ? last.ok : (o.zh === c.a || c.also.indexOf(o.zh) >= 0)), also = ok && o && o.zh !== c.a;
           const ac = c.opts.find(x => x.zh === c.a) || {};
           Object.assign(out, { gmPlay:true, gmStep:(g.qi + 1) + ' / ' + n,
-            gmAudio:!!c.audio && !picked, gmText:!c.audio || picked, gmIsQf:g.kind === 'qf', gmTyped:!!c.typed, gmChoice:!c.typed,
+            gmAudio:!!c.audio && !picked, gmText:!c.audio || picked, gmTyped:!!c.typed, gmChoice:!c.typed,
             gmPre:c.audio ? c.zh : c.pre, gmPost:c.audio ? '' : c.post, gmGap:picked && !c.audio ? c.a : '', gmHasGap:!c.audio, gmGapCls:picked ? (ok ? 'ok' : 'miss') : '',
             gmPy:picked ? c.py : (c.preQ + ' ___ ' + c.postQ).trim(), gmShowPy:(!!g.py && !c.audio) || picked, gmPyBtn:g.py ? 'Hide pinyin' : 'Show pinyin',
             gmTogPy:() => this.setState({ gm:Object.assign({}, this.state.gm, { py:!this.state.gm.py }) }),
-            gmEn:c.audio ? (picked ? c.a : 'Listen, then type what you heard. Play it again as often as you like.') : c.en, gmPicked:picked, gmNotPicked:!picked, gmCanPy:!picked && !c.audio, gmOptN:c.opts.length,
+            gmEn:c.audio ? (g.kind === 'fs' ? (picked ? c.en : 'Listen (it plays fast), then pick the word that was in it. Play it again as often as you like.') : picked ? c.a : 'Listen, then type what you heard. Play it again as often as you like.') : c.en, gmPicked:picked, gmNotPicked:!picked, gmCanPy:!picked && !c.audio, gmOptN:c.opts.length,
             gmOpts:c.opts.map((x, k) => ({ zh:x.zh, py:x.py, hasPy:!!x.py, k:k + 1, pick:() => this.gmPick(k),
               cls:!picked ? '' : x.zh === c.a || c.also.indexOf(x.zh) >= 0 ? 'right' : k === g.pick ? 'wrong' : '' })),
             gmInp:g.inp || '', gmHint:c.hint || '', gmType:this.gmType, gmTypeKey:this.gmTypeKey, gmCheck:this.gmCheck, gmInpCls:picked ? (ok ? 'ok' : 'miss') : '',
@@ -5479,7 +5553,9 @@
             gmYours:picked && !ok && o && o.mean ? o.mean : '', gmHasYours:!!(picked && !ok && o && o.mean),
             gmHear:this.gmHear, gmHearCls:S.playing === 'gm' ? 'on' : '', gmNext:this.gmNext, gmNextText:g.qi + 1 < n ? 'Next' : 'See how you did',
             gmKeys:c.typed ? 'Enter checks, then Enter goes on. P plays it again.' : 'Keys: 1 to ' + c.opts.length + ' pick, Enter next, H hear it.',
-            qfSpeeds:g.kind === 'qf' ? QF_SPEEDS.map(r => ({ label:rungX(r), cls:r === qfSpeed() ? 'on' : '', pressed:r === qfSpeed() ? 'true' : 'false', fn:() => this.qfSetSpeed(r) })) : [] });
+            gmIsQf:g.kind === 'qf' || g.kind === 'fs',
+            qfSpeeds:g.kind === 'qf' ? QF_SPEEDS.map(r => ({ label:rungX(r), cls:r === qfSpeed() ? 'on' : '', pressed:r === qfSpeed() ? 'true' : 'false', fn:() => this.qfSetSpeed(r) }))
+              : g.kind === 'fs' ? FS_SPEEDS.map(r => ({ label:rungX(r), cls:r === fsSpeed() ? 'on' : '', pressed:r === fsSpeed() ? 'true' : 'false', fn:() => this.fsSetSpeed(r) })) : [] });
           return out;
         }
         // done: the score, the coins and what they were for, how each pattern went, and the misses
@@ -5494,8 +5570,8 @@
           gmCoins:'+' + g.gain, gmCoinWhy:parts.join(', ') + (cn.again ? ' (played again today: half)' : '') + (cn.dayBonus ? ' · Game of the day +' + cn.dayBonus : ''),
           gmBreak:brk.map(b => ({ zh:b.zh, t:b.r + '/' + b.t, cls:b.r === b.t ? 'ok' : 'miss' })), gmHasBreak:brk.length > 0, gmNoBreak:!brk.length,
           gmWatch:g.kind === 'qf' ? (g.right >= QF_PASS ? (g.right === n ? 'Every one right.' : 'Good ears.') + ' ' + (this.qfNextTitle(g.id) ? 'That opens ' + this.qfNextTitle(g.id) + '.' : 'Try it faster next time.') : 'Get ' + QF_PASS + ' of ' + n + ' to open the next step.')
-            : weak ? weak.zh + ' is the one to watch. ' + (g.kind === 'ta' ? 'The cards you missed come first next time.' : 'Pairs you miss come back sooner.') : 'Every one right. Nicely done.',
-          gmMissed:missed.map(c => ({ zh:c.zh, en:c.audio ? c.a + ' · ' + c.py + (c.typed ? ' (you typed ' + c.typed + ')' : '') : c.en, why:c.why || '' })), gmHasMissed:missed.length > 0,
+: weak ? weak.zh + ' is the one to watch. ' + (g.kind === 'ta' || g.kind === 'fs' ? 'The cards you missed come first next time.' : 'Pairs you miss come back sooner.') : 'Every one right. Nicely done.',
+          gmMissed:missed.map(c => ({ zh:c.zh, en:g.kind === 'fs' ? c.en + ' (' + c.a + ')' : c.audio ? c.a + ' · ' + c.py + (c.typed ? ' (you typed ' + c.typed + ')' : '') : c.en, why:c.why || '' })), gmHasMissed:missed.length > 0,
           gmAgain:this.gmAgain });
         return out;
       }
@@ -5511,6 +5587,9 @@
           gmRows:open, gmNoOpen:!open.length, gmProg:open.length + ' of ' + rows.length + ' open', gmProgW:Math.round(open.length / Math.max(1, rows.length) * 100) + '%',
           gmLocked:g.more ? locked : (k === 'qf' ? locked.slice(0, 1) : []), gmHasMore:locked.length > (k === 'qf' ? 1 : 0) && !g.more,
           gmMoreText:k === 'qf' ? '+ ' + (locked.length - 1) + ' more steps' : '+ ' + locked.length + ' locked ' + (k === 'ta' ? (locked.length === 1 ? 'set' : 'sets') : (locked.length === 1 ? 'round' : 'rounds')) + ': see what opens them',
+          gmFsShow:k === 'fs', gmFsList:k !== 'fs' ? [] : FS_SETS.filter(s => s.lv <= TOPL).reduce((a, s) => a.concat(s.items.map((it, i) => ({ zh:it.zh, py:it.py, en:it.en, note:it.note, ex:it.ex[0].zh, exEn:it.ex[0].en,
+            slowCls:S.playing === 'fsl.' + s.id + i ? 'on' : '', fastCls:S.playing === 'fsf.' + s.id + i ? 'on' : '',
+            slow:() => { this.ttsUnlock(); this.sayAi(it.ex[0].zh, 'fsl.' + s.id + i, 0.8); }, fast:() => { this.ttsUnlock(); this.sayAi(it.ex[0].zh, 'fsf.' + s.id + i, 1.5); } }))), []),
           gmMore:() => this.setState({ gm:Object.assign({}, this.state.gm, { more:true }) }), gmHasLocked:(g.more ? locked : (k === 'qf' ? locked.slice(0, 1) : [])).length > 0 });
         return out;
       }
@@ -5519,7 +5598,7 @@
       Object.assign(out, { isGames:true, gmHub:true,
         gmDayShow:!!day, gmDaySub:day ? day.sub : '', gmDayGo:day ? day.go : null, gmDayDone:!!(day && day.done), gmDayCls:day ? GAME[day.kind].cls : '', gmDayGlyph:day ? GAME[day.kind].glyph : '',
         gmDayBtn:day && day.done ? 'Play again' : 'Play', gmDayNote:day ? (day.paid ? 'Done today. Its +' + GM_DAY + ' is in.' : '+' + GM_DAY + ' coins on top today') : '',
-        gmTiles:['ta', 'mw', 'qf'].map(k => {
+        gmTiles:['ta', 'mw', 'qf'].concat(FS_SETS.length ? ['fs'] : []).map(k => {
           const rows = rowsOf(k); const open = rows.filter(r => r.ready).length, played = rows.filter(r => r.played).length;
           return { cls:GAME[k].cls, glyph:GAME[k].glyph, name:GAME[k].name, go:() => this.gmGame(k), w:Math.round(open / Math.max(1, rows.length) * 100) + '%',
             line:open + ' of ' + rows.length + ' open', sub:played ? played + ' played' : open ? 'Ready to play' : 'Opens as you learn' };
@@ -5543,7 +5622,8 @@
       this.ttsUnlock(); this.speakLines(this.psgLines(p), 'psg', r);
       // the slowest speed heard before the questions decides the fast-ear challenge
       const minRate = g.stage === 'intro' ? (g.minRate ? Math.min(g.minRate, r) : r) : g.minRate;
-      if (!g.played || minRate !== g.minRate) this.setState({ psg:Object.assign({}, g, { played:true, minRate }) });
+      const nz = g.stage === 'intro' && nzScene() ? Math.max(g.nz || 0, nzLevel()) : (g.nz || 0);   // D1: the loudest room it was heard in before the questions
+      if (!g.played || minRate !== g.minRate || nz !== (g.nz || 0)) this.setState({ psg:Object.assign({}, g, { played:true, minRate, nz }) });
     };
     psgSetSpeed = (r) => {
       if (PSG_SPEEDS.indexOf(r) < 0 || r === psgSpeed()) return;
@@ -5576,6 +5656,7 @@
       const gain = (prev ? right * PSG_AGAIN : right * PSG_COIN + (right === n ? PSG_BONUS : 0)) + rungGain;   // the first time pays most, so a passage is not a coin farm
       prefSet('psg.' + p.id, Object.assign({ b:Math.max(prev ? prev.b : 0, right), n:(prev ? prev.n : 0) + 1 }, now ? { r:now } : {}, now >= 1.25 ? { f:1 } : {}));
       if (right === n) SFX.play('ok');
+      if (right === n && (g.nz || 0) >= 2) this.nzWin();
       this.setState({ psg:Object.assign({}, g, { stage:'done', right, gain, first:!prev, rungUp:now > was ? now : 0, rungGain }), xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(2, Math.round((Date.now() - g.t0) / 60000)) });
     };
     psgAgain = () => { const g = this.state.psg; if (g) this.psgOpen(g.id); };
@@ -5998,15 +6079,16 @@
       } catch (e) { this.setState({ playing:null, shrec:'done' }); }
     };
     // a new random clip (see pickClip); `reset` clears the dictation box
-    newClip = (extra) => { const S = this.state; const i = pickClip(S.clipBest, S.drecent); this.shReset(); this.setState(Object.assign({ dclip:i, drecent:(S.drecent || []).concat([i]).slice(-8), dmin:0, drung:null }, extra || {})); };
+    newClip = (extra) => { const S = this.state; const i = pickClip(S.clipBest, S.drecent); this.shReset(); this.setState(Object.assign({ dclip:i, drecent:(S.drecent || []).concat([i]).slice(-8), dmin:0, dnz:0, drung:null, dvoice:this.pickVoiceTag(CLIPS[i]) }, extra || {})); };
     shadowNext = () => { this.newClip({ shround:0, shrec:'idle', shurl:'', shnote:'' }); };
 
     // ----- listening lab -----
     playClip = () => {
-      const S = this.state; this.ttsUnlock(); this.sayAi(CLIPS[S.dclip].zh, 'clip', S.drate);
+      const S = this.state; this.ttsUnlock(); this.sayAi(CLIPS[S.dclip].zh, 'clip', S.drate, undefined, S.dvoice || '');
       // the slowest speed heard before checking decides which speed rung a Dictation clip can clear
       const dmin = S.lmode === 'dict' && !S.dchecked ? (S.dmin ? Math.min(S.dmin, S.drate) : S.drate) : S.dmin;
-      this.setState({ dplays:S.dplays + 1, dmin });
+      const dnz = S.lmode === 'dict' && !S.dchecked && nzScene() ? Math.max(S.dnz || 0, nzLevel()) : (S.dnz || 0);   // D1: the loudest room it was heard in
+      this.setState({ dplays:S.dplays + 1, dmin, dnz });
     };
     checkDict = () => {
       const S = this.state;
@@ -6034,6 +6116,7 @@
       const rungGain = rungPay('clip', was, now);
       if (now > was) prefSet('cr.' + clip.zh, now);
       patch.drung = now > was ? { r:now, gain:rungGain } : null;
+      if (hits === clip.words.length && !S.dreveal && (S.dnz || 0) >= 2) this.nzWin();
       patch.xp = S.xp + hits + rungGain; patch.dayXp = S.dayXp + hits + rungGain;
       this.setState(patch);
     };
@@ -7200,6 +7283,17 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const missed = clip.words.filter((w, i) => S.dchecked && !S.dmarks[i]);
       const typedOk = S.dtyped.replace(/[^a-zA-Z]/g, '').length > 0;
       const rateOpts = [0.6].concat(RUNGS).map(r => ({ label:rungX(r), cls:S.drate === r ? 'on' : '', fn:() => this.setState({ drate:r }) }));
+      // D1: the room under the clip, and mixed voices (listening lab)
+      const nzS = nzScene(), nzL = nzLevel(), vmix = !!prefGet('vmix', false);
+      const nzVals = {
+        nzOpts:NZ_SCENES.map(x => ({ label:x[1], cls:x[0] === nzS ? 'on' : '', pressed:x[0] === nzS ? 'true' : 'false', fn:() => this.noiseSet(x[0]) })),
+        nzOpen:!!S.nzOpen, nzOpenA:S.nzOpen ? 'true' : 'false', nzToggle:() => this.setState({ nzOpen:!this.state.nzOpen }),
+        nzSum:(S.nzOpen ? '▾ ' : '▸ ') + 'Room and voices: ' + (nzS ? NZ_SCENES.find(x => x[0] === nzS)[1] + ' (' + NZ_LEVELS.find(x => x[0] === nzL)[1].toLowerCase() + ')' : 'quiet') + (vmix ? ', mixed voices' : ''),
+        nzOn:!!nzS, nzLvOpts:NZ_LEVELS.map(x => ({ label:x[1], cls:x[0] === nzL ? 'on' : '', pressed:x[0] === nzL ? 'true' : 'false', fn:() => this.noiseSet(undefined, x[0]) })),
+        nzHint:!nzS ? 'Real life is rarely quiet. Pick a room to hear the clip over chatter, traffic or a train.' : nzL >= 2 ? 'Busy or loud and all right counts for the Noisy room achievements.' : 'Light: easy to hear through. Busy or Loud counts for the Noisy room achievements.',
+        vmixOpts:[[false, 'One voice'], [true, 'Mix voices']].map(x => ({ label:x[1], cls:x[0] === vmix ? 'on' : '', pressed:x[0] === vmix ? 'true' : 'false', fn:() => this.voiceMixSet(x[0]) })),
+        vmixNote:vmix ? (S.dvoice ? 'This clip: ' + ({ m:'a man', v2:'a second woman', v3:'a third woman' })[S.dvoice] + '.' : 'This clip: the usual voice (no other recording of it yet).') : 'Mix voices plays each clip in one of four voices, so your ear does not get used to one speaker.',
+      };
       const toneOpts = TONES.map((t, i) => ({
         py:t.py, label:t.label,
         cls:S.tpick === null ? '' : (i === S.tidx ? 'right' : (i === S.tpick ? 'wrong' : '')),
@@ -7386,7 +7480,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         clipRg:S.lmode === 'dict' ? Object.assign(this.rungView('clip', clipRung(clip.zh), !S.dchecked, S.dreveal ? 0 : S.dmin || 0),
           S.dreveal && !S.dchecked && rungNext(clipRung(clip.zh)) ? { text:'You peeked, so this try does not count for a speed rung.', cls:'off' } : {}) : { show:false, steps:[] },
         dRungShow:!!(S.dchecked && S.drung), dRungText:S.drung ? 'New speed rung: ' + rungX(S.drung.r) + (S.drung.gain ? ' (+' + S.drung.gain + ' coins)' : '') + (S.drung.r >= 1.5 ? '. Welcome to the 1.5× club!' : '') : '',
-        rateOpts, playClip:this.playClip, clipPlayCls:pc('clip'),
+        rateOpts, ...nzVals, playClip:this.playClip, clipPlayCls:pc('clip'),
         dtyped:S.dtyped, dInpCls:S.dchecked ? 'locked' : '',
         onDType:(e) => { if (!this.state.dchecked) this.setState({ dtyped:e.target.value }); },
         onDEnter:(e) => { if (e.key === 'Enter') { if (this.state.dchecked) this.nextClip(); else this.checkDict(); } },

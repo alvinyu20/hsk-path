@@ -210,6 +210,189 @@
   },
   {"id": "lostphone", "glyph": "丢", "title": "Report a lost phone", "sub": "Subway office, 5 turns", "scene": "train", "goals": ["Say what you lost and where", "Say where you got off", "Describe the phone", "Thank them"], "words": ["丢", "记得", "颜色", "运气", "感谢", "小心"], "ai": [{"zh": "你好，我能帮你什么？", "en": "Hello, what can I help you with?"}, {"zh": "别着急。你是在哪一站下的车？", "en": "Do not worry. At which stop did you get off?"}, {"zh": "你的手机是什么颜色的？", "en": "What colour is your phone?"}, {"zh": "你运气不错，刚才有人送来一部黑色的手机，你看看是不是你的。", "en": "You are lucky: someone just brought in a black phone. Have a look whether it is yours.", "alt": {"zh": "你运气不错，刚才有人送来一部白色的手机，你看看是不是你的。", "en": "You are lucky: someone just brought in a white phone. Have a look whether it is yours."}}, {"zh": "不客气，以后要小心一点儿。", "en": "You are welcome. You need to be a bit more careful from now on."}], "you": [{"zh": "你好，我的手机好像丢在地铁上了。", "en": "Hello, I think I left my phone on the subway."}, {"zh": "我是在第三站下的车，大概二十分钟以前。", "en": "I got off at the third stop, about twenty minutes ago."}, {"zh": "黑色的，后面有一张照片。", "en": "Black, with a photo on the back.", "alt": {"zh": "白色的，已经有点儿旧了。", "en": "White, and already a bit old."}}, {"zh": "对，就是这个！太感谢了，请帮我谢谢那个人。", "en": "Yes, this is it! Thank you so much; please thank that person for me."}]},
   {"id": "extension", "glyph": "延", "title": "Ask for more time on your thesis", "sub": "University, 5 turns", "scene": "meeting", "goals": ["Say you want to talk about your thesis", "Say why it will be late", "Ask for more time", "Thank the professor"], "words": ["商量", "论文", "按时", "教授", "完成", "随时"], "ai": [{"zh": "请进。你有什么事？", "en": "Please come in. What do you need?"}, {"zh": "好的，你说吧。", "en": "Okay, you go ahead."}, {"zh": "我明白了。你需要多长时间？", "en": "I see. How much time do you need?"}, {"zh": "一个星期有点儿长，五天吧。", "en": "A week is a bit long; let's say five days.", "alt": {"zh": "三天没问题。不过这次以后，不能再晚了。", "en": "Three days is no problem. But after this time, it cannot be late again."}}, {"zh": "不客气，有问题随时来找我。", "en": "You are welcome. Come and find me any time you have a question."}], "you": [{"zh": "教授，您好。我想跟您商量一下论文的事。", "en": "Hello, Professor. I would like to discuss my thesis with you."}, {"zh": "我最近家里出了一些事，论文可能没办法按时交了。", "en": "Something happened in my family recently, so I may not be able to hand in my thesis on time."}, {"zh": "我想再要一个星期，可以吗？", "en": "I would like one more week; is that all right?", "alt": {"zh": "能不能多给我三天？", "en": "Could you give me three more days?"}}, {"zh": "好的，非常感谢您的理解，我一定按时完成。", "en": "Okay, thank you very much for understanding. I will certainly finish on time."}]},
+    {
+   "id": "results",
+   "glyph": "绩",
+   "title": "Talk about your exam results",
+   "sub": "Study, 5 turns",
+   "scene": "meeting",
+   "pending": true,
+   "goals": [
+    "Say how you feel about your result",
+    "Explain your problem with the writing part",
+    "Ask for book suggestions",
+    "Thank the teacher and promise to prepare"
+   ],
+   "words": [
+    "成绩",
+    "失望",
+    "足够",
+    "参考",
+    "推荐"
+   ],
+   "ai": [
+    {
+     "zh": "请坐。这次考试你觉得怎么样？",
+     "en": "Have a seat. How do you think this exam went?"
+    },
+    {
+     "zh": "你的阅读部分很好，主要是写作丢了不少分。",
+     "en": "Your reading part was good; you mainly lost a lot of points in writing."
+    },
+    {
+     "zh": "那你平时要多练习，先想好要写什么，再开始写。",
+     "en": "Then practise more, and decide what to write before you start."
+    },
+    {
+     "zh": "可以，我把书名发给你。另外，每个星期三下午我有空，有问题可以来找我。",
+     "en": "Sure, I will send you the titles. Also, I am free every Wednesday afternoon; if you have questions, you can come and find me."
+    },
+    {
+     "zh": "不用客气，我相信你下次一定能考好。",
+     "en": "Not at all. I am sure you can do well next time."
+    }
+   ],
+   "you": [
+    {
+     "zh": "成绩不太理想，我有点失望。",
+     "en": "My result was not ideal, and I am a bit disappointed."
+    },
+    {
+     "zh": "我也发现了，写作的时候我总是没有足够的时间。",
+     "en": "I noticed that too; when writing I never have enough time."
+    },
+    {
+     "zh": "您能推荐几本适合我的参考书吗？",
+     "en": "Could you recommend a few reference books that suit me?"
+    },
+    {
+     "zh": "太感谢您了，我一定会好好准备下次考试。",
+     "en": "Thank you so much. I will definitely prepare well for the next exam."
+    }
+   ]
+  },
+    {
+   "id": "chores",
+   "glyph": "家",
+   "title": "Share the chores with a flatmate",
+   "sub": "Home, 5 turns",
+   "scene": "repair",
+   "pending": true,
+   "goals": [
+    "Agree that the kitchen needs cleaning",
+    "Agree to take turns and say when you can start",
+    "Suggest buying something useful",
+    "Plan when to go shopping"
+   ],
+   "words": [
+    "打扫",
+    "卫生",
+    "另外",
+    "主意",
+    "一半"
+   ],
+   "ai": [
+    {
+     "zh": "你回来了！我们是不是该好好谈谈打扫卫生的事？",
+     "en": "You are back! Should we have a proper talk about the cleaning?"
+    },
+    {
+     "zh": "要不我们一人打扫一个星期？",
+     "en": "How about we each clean for one week at a time?"
+    },
+    {
+     "zh": "好的。还有，垃圾每天都要扔，要是放久了会有味道。",
+     "en": "OK. Also, the rubbish has to go out every day; if it sits too long, it smells."
+    },
+    {
+     "zh": "这个主意不错，我们一人出一半钱吧。",
+     "en": "Good idea; let us each pay half."
+    },
+    {
+     "zh": "就这么定了！我把今天说的写下来，贴在冰箱上。",
+     "en": "Deal! I will write down what we said today and stick it on the fridge."
+    }
+   ],
+   "you": [
+    {
+     "zh": "好啊，我也觉得最近厨房有点乱。",
+     "en": "Sure, I also feel the kitchen has been a bit messy lately."
+    },
+    {
+     "zh": "我同意。可是我下个星期要出差，这个星期我先来吧。",
+     "en": "I agree. But I am away on business next week, so I will take this week first."
+    },
+    {
+     "zh": "没问题。另外，我们可以买一个大一点的垃圾桶吗？",
+     "en": "No problem. Also, could we buy a bigger bin?"
+    },
+    {
+     "zh": "好，那周末我们一起去商场看看。",
+     "en": "OK, then let us go and look at the mall together at the weekend."
+    }
+   ]
+  },
+    {
+   "id": "bargain",
+   "glyph": "价",
+   "title": "Bargain at a market",
+   "sub": "Shopping, 5 turns",
+   "scene": "refund",
+   "pending": true,
+   "goals": [
+    "Ask the price",
+    "Say it is too expensive and why",
+    "Make an offer",
+    "Agree on a price for two"
+   ],
+   "words": [
+    "质量",
+    "一样",
+    "假",
+    "最低",
+    "一共"
+   ],
+   "ai": [
+    {
+     "zh": "来看看吧，这些都是我们自己做的，质量特别好。",
+     "en": "Come and have a look; we make all of these ourselves, and the quality is excellent."
+    },
+    {
+     "zh": "四百八十。你要是真喜欢，四百五十卖给你。",
+     "en": "480. If you really like it, I will sell it to you for 450."
+    },
+    {
+     "zh": "不可能，我们用的东西都是最好的，别的地方的是假的。",
+     "en": "That is not possible. We only use the best materials; the ones elsewhere are fakes."
+    },
+    {
+     "zh": "哎呀，你可真厉害。好吧，最低三百八十。",
+     "en": "Oh, you drive a hard bargain. Fine, 380 is my lowest price."
+    },
+    {
+     "zh": "行，算你便宜一点，两个一共七百二十。",
+     "en": "OK, a little cheaper for you: 720 for the two."
+    }
+   ],
+   "you": [
+    {
+     "zh": "这个包挺漂亮的，多少钱？",
+     "en": "This bag is really pretty. How much is it?"
+    },
+    {
+     "zh": "太贵了。我在别的地方看到一样的，才三百。",
+     "en": "Too expensive. I saw the same one somewhere else for only 300."
+    },
+    {
+     "zh": "三百五十，行的话我现在就买。",
+     "en": "350, and if that is OK, I will buy it right now."
+    },
+    {
+     "zh": "三百六十吧，我买两个。",
+     "en": "Make it 360, and I will buy two."
+    }
+   ]
+  },
   {"id": "bank-bad", "glyph": "银", "title": "Open a bank account: a bad day", "sub": "Money, 5 turns", "bad": "bank", "goals": ["Say you want to open an account", "Say you forgot your ID card", "Ask when they close", "Say you will come back"], "words": ["业务", "账户", "身份证", "护照", "下班", "办理"], "ai": [{"zh": "你好，请问你要办理什么业务？", "en": "Hello, what business would you like to do?"}, {"zh": "好的。请把你的身份证给我。", "en": "Okay. Please give me your ID card."}, {"zh": "不好意思，办这个业务必须用身份证。", "en": "Sorry, for this you must use your ID card."}, {"zh": "我们下午五点下班，周末也开门。", "en": "We close at five in the afternoon, and we are open at weekends too."}, {"zh": "好的。下次来之前，可以先打电话问清楚要带什么。", "en": "Okay. Before you come next time, you can phone first and ask exactly what you need to bring."}], "you": [{"zh": "你好，我想开一个新的银行账户。", "en": "Hello, I would like to open a new bank account."}, {"zh": "哎呀，我把身份证忘在家里了。用护照可以吗？", "en": "Oh dear, I left my ID card at home. Can I use my passport?"}, {"zh": "那我只能明天再来。你们几点下班？", "en": "Then I can only come back tomorrow. What time do you close?"}, {"zh": "好的，那我明天上午带身份证再来。", "en": "Okay, then I will come back tomorrow morning with my ID card."}]},
   {"id": "repair-bad", "glyph": "修", "title": "Report a problem in your flat: a bad day", "sub": "Housing, 5 turns", "bad": "repair", "goals": ["Say it has broken again", "Ask for it to be done today", "Ask whether it should be replaced", "Say you hope it is fixed for good"], "words": ["物业", "师傅", "安排", "麻烦", "彻底", "尽快"], "ai": [{"zh": "你好，这里是物业，请问有什么事？", "en": "Hello, this is the property office. What is the matter?"}, {"zh": "真不好意思。我们的师傅今天都很忙，最早明天下午才能去。", "en": "I am very sorry. Our repairmen are all busy today; the earliest they can come is tomorrow afternoon."}, {"zh": "我理解您的心情。我再问问，看看今天晚上能不能派人去。", "en": "I understand how you feel. I will ask again and see whether someone can be sent this evening."}, {"zh": "这个问题我需要问一下经理，明天给您回电话。", "en": "I need to ask the manager about that; I will call you back tomorrow."}, {"zh": "好的，我们一定尽快处理。", "en": "Okay, we will certainly deal with it as soon as possible."}], "you": [{"zh": "你好，我家的空调又坏了，这已经是这个月第二次了。", "en": "Hello, my air conditioner has broken down again; this is already the second time this month."}, {"zh": "明天下午？现在家里热得我受不了，能不能今天就安排？", "en": "Tomorrow afternoon? It is so hot at home now that I cannot bear it. Could you arrange it today?"}, {"zh": "好的，谢谢你。另外，这个空调是不是应该换新的了？", "en": "Okay, thank you. Also, should this air conditioner be replaced with a new one?"}, {"zh": "好，希望这次能彻底解决。", "en": "Okay, hope it can be fixed for good this time."}]}
  ],

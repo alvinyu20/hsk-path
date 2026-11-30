@@ -63,5 +63,137 @@
  },
  {"id": "jinliang-jinkuai", "title": "尽量 or 尽快?", "opts": ["尽量", "尽快"], "needs": ["jinliang"], "means": {"尽量": "尽量 is 'as much as possible, do your best to': it is about how much (尽量少吃).", "尽快": "尽快 is 'as soon as possible': it is about how soon (请尽快回来)."}, "items": [{"zh": "这件事很急，请你[尽快]做完。", "en": "This is urgent; please finish it as soon as you can.", "why": "How soon: 尽快."}, {"zh": "你身体不好，[尽量]少喝酒。", "en": "Your health isn't good; drink as little as you can.", "why": "How much: 尽量少."}, {"zh": "我会[尽量]帮你的。", "en": "I'll do my best to help you.", "why": "Do your best: 尽量."}, {"zh": "考试的时候[尽量]别紧张。", "en": "Try not to be nervous in the exam.", "why": "Do your best: 尽量别."}, {"zh": "他病得很重，要[尽快]去医院。", "en": "He's very ill and needs to get to a hospital as soon as possible.", "why": "How soon: 尽快."}, {"zh": "这次旅行我想[尽量]少花钱。", "en": "On this trip I want to spend as little money as possible.", "why": "How much: 尽量少."}, {"zh": "有消息的话，我会[尽快]告诉你。", "en": "If there's any news, I'll tell you as soon as I can.", "why": "How soon: 尽快."}, {"zh": "老师说话的时候，大家[尽量]不要说话。", "en": "When the teacher is talking, everyone try not to talk.", "why": "Do your best not to: 尽量不要."}]},
  {"id": "wanyi-ruguo", "title": "万一 or 如果?", "opts": ["万一", "如果"], "needs": ["jinliang"], "means": {"万一": "万一 is 'in case, if by bad luck': for something unlikely and usually unwanted.", "如果": "如果 is 'if': any condition, good or bad, likely or not."}, "items": [{"zh": "带上雨伞吧，[万一]下雨呢？", "en": "Take an umbrella, in case it rains.", "why": "In case of bad luck: 万一…呢. 如果 is also fine.", "also": ["如果"]}, {"zh": "[如果]明天天气好，我们就去爬山。", "en": "If the weather is good tomorrow, we'll go climbing.", "why": "A hoped-for condition: 如果. 万一 is only for bad luck."}, {"zh": "[如果]你有时间，欢迎来我家玩。", "en": "If you have time, you're welcome to visit.", "why": "A friendly condition: 如果."}, {"zh": "多带一点儿钱，[万一]不够怎么办？", "en": "Take more money: what if it's not enough?", "why": "Just in case of bad luck: 万一. 如果 is also fine.", "also": ["如果"]}, {"zh": "[如果]考上了大学，你想学什么？", "en": "If you get into university, what do you want to study?", "why": "A good outcome: 如果."}, {"zh": "记下他的电话，[万一]找不到路，可以给他打电话。", "en": "Write down his number; if you get lost, you can call him.", "why": "In case of bad luck: 万一. 如果 is also fine.", "also": ["如果"]}, {"zh": "[如果]我是你，我就不去了。", "en": "If I were you, I wouldn't go.", "why": "Imagining: 如果."}, {"zh": "你最好早一点儿出发，[万一]路上堵车呢？", "en": "You'd better leave early, in case there's traffic.", "why": "In case of bad luck: 万一…呢. 如果 is also fine.", "also": ["如果"]}]},
- {"id": "xiande-xianran", "title": "显得 or 显然?", "opts": ["显得", "显然"], "needs": [], "means": {"显得": "显得 + adjective: 'looks, comes across as' (显得很年轻). It describes how something seems.", "显然": "显然 is 'obviously, clearly': you can see it is true (显然他不知道). It says how sure you are."}, "items": [{"zh": "她穿上这件衣服，[显得]更年轻了。", "en": "She looks younger in this outfit.", "why": "How she looks + adjective: 显得."}, {"zh": "他一句话也不说，[显然]是生气了。", "en": "He isn't saying a word; he's obviously angry.", "why": "Clearly true: 显然."}, {"zh": "房间里放了很多花，[显得]很热闹。", "en": "With all the flowers, the room looks lively.", "why": "How it seems + adjective: 显得."}, {"zh": "[显然]，这个办法不行。", "en": "Clearly, this method won't work.", "why": "Obviously true: 显然."}, {"zh": "他今天[显得]有点儿累。", "en": "He seems a bit tired today.", "why": "How he seems + adjective: 显得."}, {"zh": "门开着，[显然]有人来过。", "en": "The door is open; someone has obviously been here.", "why": "Clearly true: 显然."}, {"zh": "和他比起来，我[显得]很矮。", "en": "Next to him, I look really short.", "why": "How you look + adjective: 显得."}, {"zh": "这个答案[显然]是错的。", "en": "This answer is obviously wrong.", "why": "Clearly true: 显然."}]}
+ {"id": "xiande-xianran", "title": "显得 or 显然?", "opts": ["显得", "显然"], "needs": [], "means": {"显得": "显得 + adjective: 'looks, comes across as' (显得很年轻). It describes how something seems.", "显然": "显然 is 'obviously, clearly': you can see it is true (显然他不知道). It says how sure you are."}, "items": [{"zh": "她穿上这件衣服，[显得]更年轻了。", "en": "She looks younger in this outfit.", "why": "How she looks + adjective: 显得."}, {"zh": "他一句话也不说，[显然]是生气了。", "en": "He isn't saying a word; he's obviously angry.", "why": "Clearly true: 显然."}, {"zh": "房间里放了很多花，[显得]很热闹。", "en": "With all the flowers, the room looks lively.", "why": "How it seems + adjective: 显得."}, {"zh": "[显然]，这个办法不行。", "en": "Clearly, this method won't work.", "why": "Obviously true: 显然."}, {"zh": "他今天[显得]有点儿累。", "en": "He seems a bit tired today.", "why": "How he seems + adjective: 显得."}, {"zh": "门开着，[显然]有人来过。", "en": "The door is open; someone has obviously been here.", "why": "Clearly true: 显然."}, {"zh": "和他比起来，我[显得]很矮。", "en": "Next to him, I look really short.", "why": "How you look + adjective: 显得."}, {"zh": "这个答案[显然]是错的。", "en": "This answer is obviously wrong.", "why": "Clearly true: 显然."}]},
+ {
+  "id": "jianjian-shizhong-lianxu",
+  "title": "渐渐, 始终 or 连续?",
+  "pending": true,
+  "opts": ["渐渐", "始终", "连续"],
+  "needs": ["jianjian"],
+  "means": {
+   "渐渐": "渐渐 is 'gradually, little by little': a slow change.",
+   "始终": "始终 is 'from start to finish, all along': no change at all.",
+   "连续": "连续 is 'in a row, one after another without a break', often with a number."
+  },
+  "items": [
+   {"zh": "天[渐渐]黑了。", "en": "It's gradually getting dark.", "why": "A slow change: 渐渐."},
+   {"zh": "开会的时候，他[始终]很安静。", "en": "During the meeting he stayed quiet from start to finish.", "why": "All the way through: 始终."},
+   {"zh": "他[连续]三天没来上班了。", "en": "He hasn't come to work for three days in a row.", "why": "In a row, with a number: 连续."},
+   {"zh": "来了半年，她[渐渐]习惯了这里的生活。", "en": "After half a year, she has gradually got used to life here.", "why": "Little by little: 渐渐."},
+   {"zh": "不管别人怎么说，他[始终]相信自己。", "en": "Whatever others say, he has always believed in himself.", "why": "All along, unchanged: 始终."},
+   {"zh": "这个城市已经[连续]下了一个星期的雨。", "en": "It has rained in this city for a week straight.", "why": "Without a break: 连续."},
+   {"zh": "夏天过去了，天气[渐渐]凉了。", "en": "Summer's over and it's slowly getting cool.", "why": "A slow change: 渐渐."},
+   {"zh": "这么多年来，他[始终]没有忘记她。", "en": "All these years, he has never forgotten her.", "why": "All along: 始终."},
+   {"zh": "我们队[连续]赢了五场比赛。", "en": "Our team has won five matches in a row.", "why": "In a row, with a number: 连续."}
+  ]
+ },
+ {
+  "id": "liji-jiangyao-shichang",
+  "title": "立刻, 将要 or 时常?",
+  "pending": true,
+  "opts": ["立刻", "将要", "时常"],
+  "needs": ["shichang"],
+  "means": {
+   "立刻": "立刻 is 'at once, right away': straight after something happens.",
+   "将要": "将要 is 'about to, going to' (a little formal).",
+   "时常": "时常 is 'often, from time to time'."
+  },
+  "items": [
+   {"zh": "听到这个消息，他[立刻]给妈妈打了电话。", "en": "When he heard the news, he phoned his mom right away.", "why": "Straight after: 立刻."},
+   {"zh": "火车[将要]到站，请大家准备下车。", "en": "The train is about to arrive; please get ready to get off.", "why": "About to: 将要."},
+   {"zh": "他[时常]想起小时候的事。", "en": "He often thinks back to his childhood.", "why": "Often: 时常."},
+   {"zh": "医生来了以后，[立刻]给他检查了一下。", "en": "When the doctor came, she examined him at once.", "why": "At once: 立刻."},
+   {"zh": "我们[将要]毕业了，大家都很舍不得。", "en": "We're about to graduate, and nobody wants to say goodbye.", "why": "Soon to happen: 将要."},
+   {"zh": "爷爷[时常]一个人去公园散步。", "en": "Grandpa often walks in the park on his own.", "why": "Often: 时常."},
+   {"zh": "看到老师进来，大家[立刻]安静了下来。", "en": "When they saw the teacher come in, everyone went quiet at once.", "why": "Right away: 立刻."},
+   {"zh": "新的图书馆[将要]在明年开放。", "en": "The new library is going to open next year.", "why": "Going to: 将要."},
+   {"zh": "我们是老同学，[时常]见面。", "en": "We're old classmates and see each other often.", "why": "Often: 时常."}
+  ]
+ },
+ {
+  "id": "yidan-yiner",
+  "title": "一旦 or 因而?",
+  "pending": true,
+  "opts": ["一旦", "因而"],
+  "needs": ["yidan"],
+  "means": {
+   "一旦": "一旦…就… is 'once (something happens), then …': about something that may happen.",
+   "因而": "因而 is 'so, as a result' (formal): the second part follows from the first."
+  },
+  "items": [
+   {"zh": "[一旦]做了决定，就不要再改了。", "en": "Once you've made a decision, don't change it again.", "why": "Once it happens, 就: 一旦."},
+   {"zh": "他每天坚持练习，[因而]进步很快。", "en": "He keeps practising every day, so he's improving fast.", "why": "As a result: 因而."},
+   {"zh": "这种病[一旦]发现得晚，就很难治好。", "en": "If this illness is found late, it's very hard to cure.", "why": "Once (if) it happens, 就: 一旦."},
+   {"zh": "这里交通方便，[因而]房子比较贵。", "en": "Transport here is convenient, so houses are fairly expensive.", "why": "As a result: 因而."},
+   {"zh": "习惯[一旦]养成，就很难改变。", "en": "Once a habit forms, it's hard to change.", "why": "Once, 就: 一旦."},
+   {"zh": "他没有认真准备，[因而]考试没通过。", "en": "He didn't prepare properly, so he failed the exam.", "why": "As a result: 因而."},
+   {"zh": "[一旦]有什么问题，请马上给我打电话。", "en": "If anything goes wrong, phone me straight away.", "why": "If ever it happens: 一旦."},
+   {"zh": "这个方法简单有效，[因而]很受欢迎。", "en": "This method is simple and effective, so it's very popular.", "why": "As a result: 因而."}
+  ]
+ },
+ {
+  "id": "bijing-buran",
+  "title": "毕竟 or 不然?",
+  "pending": true,
+  "opts": ["毕竟", "不然"],
+  "needs": ["fanerr"],
+  "means": {
+   "毕竟": "毕竟 is 'after all': it gives the key fact that explains or excuses something.",
+   "不然": "不然 is 'otherwise, or else': what happens if you don't do it."
+  },
+  "items": [
+   {"zh": "别怪他了，他[毕竟]还是个孩子。", "en": "Don't blame him; he's only a child, after all.", "why": "The key fact that excuses it: 毕竟."},
+   {"zh": "快走吧，[不然]就要迟到了。", "en": "Let's go now, or we'll be late.", "why": "Or else: 不然."},
+   {"zh": "他[毕竟]是第一次做，有错误很正常。", "en": "It's his first time, after all; mistakes are normal.", "why": "After all: 毕竟."},
+   {"zh": "多穿点衣服，[不然]会感冒的。", "en": "Wear more clothes, or you'll catch a cold.", "why": "Otherwise: 不然."},
+   {"zh": "这里[毕竟]不是自己家，说话小声一点吧。", "en": "This isn't our own home, after all; let's keep our voices down.", "why": "After all: 毕竟."},
+   {"zh": "你最好提前订票，[不然]可能买不到。", "en": "You'd better book ahead, otherwise you may not get tickets.", "why": "Otherwise: 不然."},
+   {"zh": "虽然输了，可他们[毕竟]已经尽力了。", "en": "They lost, but after all they did their best.", "why": "After all: 毕竟."},
+   {"zh": "我得把这些写下来，[不然]明天就忘了。", "en": "I need to write this down, or I'll forget it tomorrow.", "why": "Or else: 不然."}
+  ]
+ },
+ {
+  "id": "bici-ruci",
+  "title": "彼此 or 如此?",
+  "pending": true,
+  "opts": ["彼此", "如此"],
+  "needs": ["bici"],
+  "means": {
+   "彼此": "彼此 is 'each other, one another' (a little formal).",
+   "如此": "如此 is 'so, like this, to such a degree': a formal 这么 / 这样."
+  },
+  "items": [
+   {"zh": "我们认识很多年了，[彼此]都很了解。", "en": "We've known each other for many years and understand each other well.", "why": "Each other: 彼此."},
+   {"zh": "没想到这里的风景[如此]美丽。", "en": "I never thought the scenery here would be so beautiful.", "why": "So (formal 这么): 如此."},
+   {"zh": "同事之间应该[彼此]帮助。", "en": "Colleagues should help one another.", "why": "One another: 彼此."},
+   {"zh": "事情[如此]严重，我们必须马上解决。", "en": "The matter is so serious that we must deal with it at once.", "why": "So, to such a degree: 如此."},
+   {"zh": "他们第一次见面，[彼此]都有点紧张。", "en": "Meeting for the first time, they were both a little nervous.", "why": "Each of the two: 彼此."},
+   {"zh": "他每天都[如此]，从来没有变过。", "en": "He is like this every day and has never changed.", "why": "Like this: 如此."},
+   {"zh": "朋友之间，[彼此]信任很重要。", "en": "Between friends, trusting each other matters a lot.", "why": "Each other: 彼此."},
+   {"zh": "她的中文说得[如此]流利，我还以为她是中国人。", "en": "Her Chinese is so fluent that I thought she was Chinese.", "why": "So: 如此."}
+  ]
+ },
+ {
+  "id": "suihou-cihou-zaici",
+  "title": "随后, 此后 or 再次?",
+  "pending": true,
+  "opts": ["随后", "此后", "再次"],
+  "needs": ["suihou"],
+  "means": {
+   "随后": "随后 is 'right after that, soon afterwards': one event follows another.",
+   "此后": "此后 is 'from then on, ever since': a long time after a point.",
+   "再次": "再次 is 'once more, a second time' (a formal 又 / 再)."
+  },
+  "items": [
+   {"zh": "他先到了，他妻子[随后]也来了。", "en": "He arrived first, and his wife came soon after.", "why": "Soon afterwards: 随后."},
+   {"zh": "那年他去了国外，[此后]再也没有回来过。", "en": "That year he went abroad, and he has never come back since.", "why": "Ever since: 此后."},
+   {"zh": "请[再次]检查一下你的答案。", "en": "Please check your answers once more.", "why": "Once more: 再次."},
+   {"zh": "会议结束了，[随后]大家一起去吃饭。", "en": "The meeting ended, and right after that everyone went to eat.", "why": "Right after: 随后."},
+   {"zh": "他们大学毕业后分开了，[此后]很少联系。", "en": "They went separate ways after university and have rarely been in touch since.", "why": "From then on: 此后."},
+   {"zh": "感谢大家[再次]来到这里。", "en": "Thank you all for coming here again.", "why": "Again: 再次."},
+   {"zh": "她看了我一眼，[随后]就走了。", "en": "She glanced at me and then left.", "why": "Right after: 随后."},
+   {"zh": "我们只见过一次，[此后]就再也没见过面。", "en": "We met only once, and never saw each other again after that.", "why": "From then on: 此后."},
+   {"zh": "他去年没考上，今年[再次]参加了考试。", "en": "He didn't pass last year, and this year he took the exam again.", "why": "A second time: 再次."}
+  ]
+ }
 ]

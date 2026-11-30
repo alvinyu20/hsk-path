@@ -76,7 +76,7 @@ def items(shard=None):
     for k, f in idx.items():
         p = os.path.join(AUDIO, f)
         if in_shard(f, shard) and os.path.exists(p):
-            out.append((k, k[2:] if k.startswith('m|') else k, p))
+            out.append((k, re.sub(r'^(m|v2|v3)\|', '', k), p))
     return out
 
 

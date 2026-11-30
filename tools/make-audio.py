@@ -41,8 +41,11 @@ def load_say():
 
 
 
+VOICE_TAGS = ('m', 'v2', 'v3')   # the man, and two more women for the "Mix voices" listening lab (D1); 'f' (the usual woman) has no prefix
+
+
 def key_of(e):
-    return ('m|' if e['voice'] == 'm' else '') + e['text']
+    return (e['voice'] + '|' if e['voice'] in VOICE_TAGS else '') + e['text']
 
 
 def fname(k):
@@ -119,12 +122,17 @@ def main():
     ap.add_argument('--level', default='', help='only the texts that HSK level N (1-4) uses, e.g. --level 4 (a text shared with a lower level counts for both; empty = every level)')
     ap.add_argument('--voice-f', default='')
     ap.add_argument('--voice-m', default='')
+    ap.add_argument('--voice-v2', default='')
+    ap.add_argument('--voice-v3', default='')
     ap.add_argument('--redo', default='', help='comma-separated texts to make again')
     ap.add_argument('--dry-run', action='store_true', help='only count what would be made and what it would cost')
     a = ap.parse_args()
     a.voice_f = a.voice_f or 'longanhuan_v3.1'
     a.voice_m = a.voice_m or 'xunanchuan_v3.1'
-    scopes = CORE if a.scope == 'core' else ({'words', 'examples', 'lab', 'exams', 'extra', 'journey', 'passages'} if a.scope == 'all' else set(a.scope.split(',')))
+    # D1 "Mix voices": the other two Mandarin voices this model offers in the Singapore region (Model Studio voice list, Jul 2026)
+    a.voice_v2 = a.voice_v2 or 'longanlingxin_v3.1'
+    a.voice_v3 = a.voice_v3 or 'longanfengyue_v3.1'
+    scopes = CORE if a.scope == 'core' else ({'words', 'examples', 'lab', 'exams', 'extra', 'journey', 'passages', 'voices'} if a.scope == 'all' else set(a.scope.split(',')))
     texts = json.loads(subprocess.run(['node', os.path.join(ROOT, 'tools', 'audio-texts.js')], capture_output=True, check=True, cwd=ROOT).stdout)
     texts = [e for e in texts if e['group'] in scopes]
     if a.level.strip():
@@ -160,7 +168,7 @@ def main():
 
     def work(e):
         k = key_of(e)
-        voice = a.voice_m if e['voice'] == 'm' else a.voice_f
+        voice = {'m': a.voice_m, 'v2': a.voice_v2, 'v3': a.voice_v3}.get(e['voice'], a.voice_f)
         out = os.path.join(AUDIO, fname(k))
         try:
             wav = synth(say.get(e['text'], e['text']), voice, key)

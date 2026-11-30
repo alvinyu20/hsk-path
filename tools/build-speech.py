@@ -64,6 +64,7 @@ def main():
     ids = [s['id'] for s in sp['scenarios']]
     if len(set(ids)) != len(ids):
         die('two scenarios share an id')
+    PENDING_IN = os.environ.get('SHANLU_PENDING') == '1'   # C4: new scenarios and clips carry "pending": true until their review is applied
     for s in sp['scenarios']:
         if len(s['ai']) != len(s['you']) + 1:
             die('scenario %s: needs one more speaker line than your lines' % s['id'])
@@ -91,12 +92,16 @@ def main():
         for k in ('bad', 'scene'):   # scene: the id of the backdrop to borrow (data/speak-scenes.js) when the scenario has none of its own
             if s.get(k):
                 sc[k] = s[k]
+        if s.get('pending') and not PENDING_IN:
+            continue   # checked above, left off the site until reviewed
         scenarios.append(sc)
     phrases = [dict(zh=p['zh'], py=eng.sentence(p['zh'])[0], en=p['en']) for p in sp['phrases']]
 
     li = json.load(open(os.path.join(levelcfg.CONTENT, 'listening.json'), encoding='utf-8'))
     clips = []
     for c in li['clips']:
+        if c.get('pending') and not PENDING_IN:
+            continue
         py, toks = eng.sentence(c['zh'])
         def reading(t):
             # a word with several readings ("guo / guò") shows the one this sentence uses

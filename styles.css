@@ -3722,8 +3722,8 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .psg-play .btn[disabled]{opacity:.45;cursor:default;box-shadow:none}
 .psg-how .kbhint{display:none;text-align:left;font-size:inherit}
 @media (hover:hover) and (pointer:fine){.psg-how .kbhint{display:inline}}
-.psg-speed{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.psg-speed .fc2{min-height:36px;padding:0 12px;font-variant-numeric:tabular-nums}
+.psg-speed,.psg-room{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.psg-speed .fc2,.psg-room .fc2{min-height:36px;padding:0 12px;font-variant-numeric:tabular-nums}
 .psg-spl{font-size:14px;margin-right:2px}
 .rung-box{display:flex;flex-direction:column;gap:6px;padding:8px 12px;border-radius:12px;background:var(--bg)}
 .rung-box.on{background:var(--jade-soft)}
@@ -3863,9 +3863,11 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .g-ta{--ga:#B4462F;--gs:#F7E2DB;--gi:#fff}
 .g-mw{--ga:#1D6B58;--gs:#D7EBE3;--gi:#fff}
 .g-qf{--ga:#3556A6;--gs:#DFE6F7;--gi:#fff}
+.g-fs{--ga:#8A4A12;--gs:#F6E7D6;--gi:#fff}
 .app.t-dark .g-ta{--ga:#EE8B72;--gs:#3A221C;--gi:#1E0E09}
 .app.t-dark .g-mw{--ga:#5CC1A3;--gs:#17382F;--gi:#06201A}
 .app.t-dark .g-qf{--ga:#93ABEE;--gs:#1D2945;--gi:#0B1428}
+.app.t-dark .g-fs{--ga:#F0B27A;--gs:#3A2614;--gi:#1E1308}
 .gm{display:flex;flex-direction:column;gap:16px}
 .gm-bar{display:block;height:8px;border-radius:999px;background:color-mix(in srgb,var(--ga) 18%,transparent);overflow:hidden}
 .gm-bar i{display:block;height:100%;border-radius:inherit;background:var(--ga)}
@@ -4349,3 +4351,22 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .fr-qr{margin:14px 0 0;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .fr-qr img{width:220px;height:220px;background:#fff;padding:8px;border-radius:12px;image-rendering:pixelated;box-shadow:0 0 0 1px var(--line,#ddd)}
 .fr-qr p{margin:0;font-size:14.5px;max-width:46ch}
+/* D1: room (background noise) and voices in the listening lab */
+.nz-box{display:flex;flex-direction:column;align-items:flex-start}
+.nz-tog{font-size:15px}
+.nz-body{display:flex;flex-direction:column;margin-top:8px;align-self:stretch}
+.nz-row{display:flex;flex-wrap:wrap;gap:8px}
+.nz-box .nz-lv{margin-top:8px}
+@media (max-width:700px){.nz-row{gap:6px}.nz-row .lad{min-height:36px;min-width:0;padding:0 12px;font-size:15px}}
+.nz-hint{margin:6px 0 0;font-size:14px}
+.psg-room.nz-lv{margin-top:-4px}
+/* D1 Fast speech: the "how they sound" list on its game page */
+.gm-fs{margin-top:14px}
+.gm-fs .h3{margin:0 0 4px}
+.gm-fsn{margin:0 0 10px;font-size:14.5px}
+.gm-fsrow{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
+.gm-fst p{margin:0 0 4px}
+.gm-fst .zh{font-size:20px}
+.gm-fsnote{font-size:15px}
+.gm-fsb{display:flex;flex-direction:column;gap:6px;flex-shrink:0}
+.gm-fsb .fc2{min-height:36px;padding:0 14px}

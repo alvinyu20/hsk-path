@@ -383,6 +383,168 @@
     "好听 hǎotīng: 好 only dips before the high 听.",
     "唱歌 chàng gē: a fall, then a high tone."
    ]
+  },
+  {
+   "zh": "由于天气原因，航班推迟了两个小时。",
+   "en": "Because of the weather, the flight was delayed by 2 hours.",
+   "notes": [
+    "由于 yóuyú: two rising tones.",
+    "推迟 tuīchí: high and flat, then a rise."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这次考试的结果让大家都很吃惊。",
+   "en": "The results of this exam surprised everyone.",
+   "notes": [
+    "结果 jiéguǒ: a rise, then a dip.",
+    "吃惊 chījīng: two high flat tones."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "你可以帮我翻译一下这份材料吗？",
+   "en": "Can you translate this material for me?",
+   "notes": [
+    "翻译 fānyì: high and flat, then a fall.",
+    "材料 cáiliào: a rise, then a fall."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "他的性格很活泼，大家都喜欢他。",
+   "en": "He has a lively personality, and everyone likes him.",
+   "notes": [
+    "性格 xìnggé: a fall, then a rise.",
+    "活泼 huópō: a rise, then a high flat tone (often said huópo)."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我们应该节约用水。",
+   "en": "We should save water.",
+   "notes": [
+    "应该 yīnggāi: two high flat tones.",
+    "节约 jiéyuē: a rise, then a high flat tone."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "他打算明年去国外留学。",
+   "en": "He plans to study abroad next year.",
+   "notes": [
+    "打算 dǎsuan: 算 is light.",
+    "留学 liúxué: two rising tones."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这家公司的工资虽然不高，但是环境很好。",
+   "en": "The pay at this company is not high, but the environment is good.",
+   "notes": [
+    "工资 gōngzī: two high flat tones.",
+    "环境 huánjìng: a rise, then a fall."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "请把垃圾扔到垃圾桶里。",
+   "en": "Please throw the rubbish into the bin.",
+   "notes": [
+    "垃圾 lājī: two high flat tones.",
+    "扔 rēng: high and flat."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我们俩的看法完全不同。",
+   "en": "The two of us have completely different views.",
+   "notes": [
+    "完全 wánquán: two rising tones.",
+    "俩 liǎ: \"the two of\", a dip."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "看到这个消息，她激动得哭了。",
+   "en": "When she saw the news, she was so moved she cried.",
+   "notes": [
+    "消息 xiāoxi: 息 is light.",
+    "激动 jīdòng: high and flat, then a fall."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这里禁止停车。",
+   "en": "Parking is forbidden here.",
+   "notes": [
+    "禁止 jìnzhǐ: a fall, then a dip.",
+    "停车 tíngchē: a rise, then a high flat tone."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "他每天坚持锻炼身体。",
+   "en": "He keeps up his exercise every day.",
+   "notes": [
+    "坚持 jiānchí: high and flat, then a rise.",
+    "锻炼 duànliàn: two falling tones."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "我们提前十分钟到了机场。",
+   "en": "We arrived at the airport 10 minutes early.",
+   "notes": [
+    "提前 tíqián: two rising tones.",
+    "机场 jīchǎng: high and flat, then a dip."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这本小说的内容非常精彩。",
+   "en": "The story of this novel is wonderful.",
+   "notes": [
+    "内容 nèiróng: a fall, then a rise.",
+    "精彩 jīngcǎi: high and flat, then a dip."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "你好像误会我的意思了。",
+   "en": "You seem to have misunderstood what I meant.",
+   "notes": [
+    "误会 wùhuì: two falling tones.",
+    "意思 yìsi: 思 is light."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "她把房间收拾得很干净。",
+   "en": "She tidied the room and made it very clean.",
+   "notes": [
+    "收拾 shōushi: 拾 is light.",
+    "干净 gānjìng: high and flat, then a fall."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "如果你有任何问题，可以给我打电话。",
+   "en": "If you have any questions, you can phone me.",
+   "notes": [
+    "任何 rènhé: a fall, then a rise.",
+    "电话 diànhuà: two falling tones."
+   ],
+   "pending": true
+  },
+  {
+   "zh": "这个城市的交通越来越方便了。",
+   "en": "Transport in this city is getting more and more convenient.",
+   "notes": [
+    "交通 jiāotōng: two high flat tones.",
+    "方便 fāngbiàn: high and flat, then a fall."
+   ],
+   "pending": true
   }
  ],
  "tones": [
