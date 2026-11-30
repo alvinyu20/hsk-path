@@ -238,5 +238,6 @@ window.SHANLU_LEXICON = {
 "最后": "zuìhòu",
 "左右": "zuǒyòu",
 "老家": "lǎojiā",
-"蓝色": "lánsè"
+"蓝色": "lánsè",
+"国内": "guónèi"
 };
