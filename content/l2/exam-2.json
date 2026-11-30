@@ -955,6 +955,486 @@
     "每天跑",
     "不喜欢跑步"
    ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "电影几点开始？",
+     "en": "What time does the film start?"
+    },
+    {
+     "s": "女",
+     "zh": "七点半，现在七点，我们还有半个小时。",
+     "en": "At half past seven. It is seven now, so we have half an hour."
+    }
+   ],
+   "q": {
+    "zh": "电影几点开始？",
+    "en": "What time does the film start?"
+   },
+   "opts": [
+    "七点半",
+    "七点",
+    "八点"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "您好，您想吃什么？",
+     "en": "Hello, what would you like to eat?"
+    },
+    {
+     "s": "女",
+     "zh": "一个米饭，一个鱼。",
+     "en": "One rice and one fish."
+    }
+   ],
+   "q": {
+    "zh": "他们最可能在哪儿？",
+    "en": "Where are they most likely to be?"
+   },
+   "opts": [
+    "饭店",
+    "医院",
+    "机场"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你的手机是新的吗？",
+     "en": "Is your phone new?"
+    },
+    {
+     "s": "男",
+     "zh": "不是，我买了三年了。",
+     "en": "No, I bought it three years ago."
+    }
+   ],
+   "q": {
+    "zh": "男的手机怎么样？",
+    "en": "What is true of the man's phone?"
+   },
+   "opts": [
+    "不是新的",
+    "是新的",
+    "是今天买的"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "我们明天上午去还是下午去？",
+     "en": "Shall we go tomorrow morning or afternoon?"
+    },
+    {
+     "s": "女",
+     "zh": "上午我有课，下午吧。",
+     "en": "I have class in the morning. Let us go in the afternoon."
+    }
+   ],
+   "q": {
+    "zh": "他们什么时候去？",
+    "en": "When will they go?"
+   },
+   "opts": [
+    "明天下午",
+    "明天上午",
+    "今天下午"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你哥哥比你大几岁？",
+     "en": "How many years older than you is your older brother?"
+    },
+    {
+     "s": "男",
+     "zh": "他二十五，我二十二。",
+     "en": "He is twenty-five and I am twenty-two."
+    }
+   ],
+   "q": {
+    "zh": "哥哥比他大几岁？",
+    "en": "How many years older than him is his brother?"
+   },
+   "opts": [
+    "三岁",
+    "两岁",
+    "五岁"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "这件衣服多少钱？",
+     "en": "How much is this top?"
+    },
+    {
+     "s": "女",
+     "zh": "一件一百块，两件一百八十。",
+     "en": "One is 100 yuan; two are 180."
+    }
+   ],
+   "q": {
+    "zh": "买两件多少钱？",
+    "en": "How much do two cost?"
+   },
+   "opts": [
+    "一百八十块",
+    "两百块",
+    "一百块"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你怎么不吃了？",
+     "en": "Why have you stopped eating?"
+    },
+    {
+     "s": "男",
+     "zh": "我吃了很多了，吃不下了。",
+     "en": "I have eaten a lot. I cannot eat any more."
+    }
+   ],
+   "q": {
+    "zh": "男的是什么意思？",
+    "en": "What does the man mean?"
+   },
+   "opts": [
+    "他不想再吃了",
+    "他还想吃",
+    "他没吃饭"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "喂，你到了吗？",
+     "en": "Hello, are you there yet?"
+    },
+    {
+     "s": "女",
+     "zh": "快到了，我已经下车了，在你们学校前面。",
+     "en": "Almost. I have already got off, and I am in front of your school."
+    }
+   ],
+   "q": {
+    "zh": "女的是怎么来的？",
+    "en": "How did the woman come?"
+   },
+   "opts": [
+    "坐车来的",
+    "走路来的",
+    "开车来的"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "今天几号？",
+     "en": "What is the date today?"
+    },
+    {
+     "s": "男",
+     "zh": "今天八号，明天就是你的生日了。",
+     "en": "It is the eighth today. Tomorrow is your birthday."
+    }
+   ],
+   "q": {
+    "zh": "女的生日是几号？",
+    "en": "What is the date of the woman's birthday?"
+   },
+   "opts": [
+    "九号",
+    "八号",
+    "十号"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你要喝茶还是喝咖啡？",
+     "en": "Would you like tea or coffee?"
+    },
+    {
+     "s": "女",
+     "zh": "我晚上不喝咖啡，给我一杯茶吧。",
+     "en": "I do not drink coffee in the evening. Give me a cup of tea."
+    }
+   ],
+   "q": {
+    "zh": "女的想喝什么？",
+    "en": "What does the woman want to drink?"
+   },
+   "opts": [
+    "茶",
+    "咖啡",
+    "水"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你家有几个人？",
+     "en": "How many people are in your family?"
+    },
+    {
+     "s": "男",
+     "zh": "爸爸、妈妈、两个妹妹和我。",
+     "en": "Dad, Mom, two younger sisters and me."
+    }
+   ],
+   "q": {
+    "zh": "他家有几个人？",
+    "en": "How many people are in his family?"
+   },
+   "opts": [
+    "五个",
+    "四个",
+    "三个"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "医生，我孩子没事吧？",
+     "en": "Doctor, my child is OK, right?"
+    },
+    {
+     "s": "女",
+     "zh": "没什么大问题，回家多休息，多喝水。",
+     "en": "Nothing serious. Go home, rest a lot and drink plenty of water."
+    }
+   ],
+   "q": {
+    "zh": "孩子怎么样？",
+    "en": "How is the child?"
+   },
+   "opts": [
+    "问题不大",
+    "要去医院",
+    "不能回家"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你每天怎么去公司？",
+     "en": "How do you get to the office every day?"
+    },
+    {
+     "s": "男",
+     "zh": "我不开车了，现在坐地铁。",
+     "en": "I do not drive any more. Now I take the subway."
+    }
+   ],
+   "q": {
+    "zh": "男的现在怎么去公司？",
+    "en": "How does the man get to the office now?"
+   },
+   "opts": [
+    "坐地铁",
+    "开车",
+    "走路"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "这个房间怎么样？",
+     "en": "What do you think of this room?"
+    },
+    {
+     "s": "女",
+     "zh": "很大，也很漂亮，就是离车站有点儿远。",
+     "en": "It is big and pretty, but it is a bit far from the station."
+    }
+   ],
+   "q": {
+    "zh": "女的觉得房间怎么样？",
+    "en": "What does the woman think of the room?"
+   },
+   "opts": [
+    "离车站远",
+    "不漂亮",
+    "太小了"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "昨天晚上你怎么没来？",
+     "en": "Why did you not come last night?"
+    },
+    {
+     "s": "男",
+     "zh": "对不起，我生病了，在家睡了一天。",
+     "en": "Sorry, I was ill and slept at home all day."
+    }
+   ],
+   "q": {
+    "zh": "男的昨天为什么没来？",
+    "en": "Why did the man not come yesterday?"
+   },
+   "opts": [
+    "他生病了",
+    "他在工作",
+    "他忘了"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "看，下雨了，我们还去打球吗？",
+     "en": "Look, it is raining. Are we still going to play ball?"
+    },
+    {
+     "s": "女",
+     "zh": "别去了，在家看电视吧。",
+     "en": "Let us not go. Let us watch TV at home."
+    }
+   ],
+   "q": {
+    "zh": "他们可能做什么？",
+    "en": "What will they probably do?"
+   },
+   "opts": [
+    "在家看电视",
+    "去打球",
+    "去商店"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你的汉语说得真好，学了多长时间了？",
+     "en": "Your Chinese is really good. How long have you been learning?"
+    },
+    {
+     "s": "男",
+     "zh": "我在中国学了一年，在家学了两年。",
+     "en": "I studied for a year in China and two years at home."
+    }
+   ],
+   "q": {
+    "zh": "男的学了几年汉语？",
+    "en": "How many years has the man studied Chinese?"
+   },
+   "opts": [
+    "三年",
+    "两年",
+    "一年"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "现在几点了？",
+     "en": "What time is it now?"
+    },
+    {
+     "s": "女",
+     "zh": "七点五十五了，你快一点儿，八点上课。",
+     "en": "It is 7:55. You need to hurry up; class starts at eight."
+    }
+   ],
+   "q": {
+    "zh": "现在几点？",
+    "en": "What time is it now?"
+   },
+   "opts": [
+    "七点五十五",
+    "八点",
+    "七点五十"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你喜欢什么运动？",
+     "en": "What sport do you like?"
+    },
+    {
+     "s": "男",
+     "zh": "小时候喜欢踢足球，现在喜欢跑步。",
+     "en": "When I was small I liked football; now I like running."
+    }
+   ],
+   "q": {
+    "zh": "男的现在喜欢什么运动？",
+    "en": "What sport does the man like now?"
+   },
+   "opts": [
+    "跑步",
+    "踢足球",
+    "游泳"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "苹果多少钱一个？",
+     "en": "How much is one apple?"
+    },
+    {
+     "s": "女",
+     "zh": "两块钱一个，你买十个，给你十八块吧。",
+     "en": "Two yuan each. If you buy ten, give me 18 yuan."
+    }
+   ],
+   "q": {
+    "zh": "十个苹果多少钱？",
+    "en": "How much are ten apples?"
+   },
+   "opts": [
+    "十八块",
+    "二十块",
+    "两块"
+   ],
+   "pending": true
   }
  ],
  "L4": [
@@ -1287,6 +1767,346 @@
     "桌子下面",
     "书包里面"
    ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "我们几点走？",
+     "en": "What time are we leaving?"
+    },
+    {
+     "s": "男",
+     "zh": "八点吧。",
+     "en": "Eight, I think."
+    },
+    {
+     "s": "女",
+     "zh": "太早了，九点怎么样？",
+     "en": "That is too early. How about nine?"
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那我九点在门口等你。",
+     "en": "All right, I will wait for you at the door at nine."
+    }
+   ],
+   "q": {
+    "zh": "他们几点走？",
+    "en": "What time are they leaving?"
+   },
+   "opts": [
+    "九点",
+    "八点",
+    "十点"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你星期六做什么了？",
+     "en": "What did you do on Saturday?"
+    },
+    {
+     "s": "女",
+     "zh": "我本来想去看电影。",
+     "en": "I was going to see a film."
+    },
+    {
+     "s": "男",
+     "zh": "电影怎么样？",
+     "en": "How was the film?"
+    },
+    {
+     "s": "女",
+     "zh": "没去，朋友来我家了，我们一起做饭了。",
+     "en": "I did not go. A friend came over and we cooked together."
+    }
+   ],
+   "q": {
+    "zh": "女的星期六做什么了？",
+    "en": "What did the woman do on Saturday?"
+   },
+   "opts": [
+    "和朋友做饭",
+    "去看电影",
+    "去朋友家"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你好，我们要一个鱼，两个米饭。",
+     "en": "Hello, we would like a fish and two rice."
+    },
+    {
+     "s": "女",
+     "zh": "好的，喝什么？",
+     "en": "Sure. Anything to drink?"
+    },
+    {
+     "s": "男",
+     "zh": "两杯茶。",
+     "en": "Two cups of tea."
+    },
+    {
+     "s": "女",
+     "zh": "好，请等一下。",
+     "en": "OK, please wait a moment."
+    }
+   ],
+   "q": {
+    "zh": "他们最可能在哪儿？",
+    "en": "Where are they most likely to be?"
+   },
+   "opts": [
+    "饭店",
+    "商店",
+    "学校"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你明天几点的飞机？",
+     "en": "What time is your flight tomorrow?"
+    },
+    {
+     "s": "男",
+     "zh": "上午十点的。",
+     "en": "Ten in the morning."
+    },
+    {
+     "s": "女",
+     "zh": "要我送你去机场吗？",
+     "en": "Do you want me to take you to the airport?"
+    },
+    {
+     "s": "男",
+     "zh": "不了，我坐出租车去。",
+     "en": "No, I will take a taxi."
+    }
+   ],
+   "q": {
+    "zh": "女的想做什么？",
+    "en": "What does the woman want to do?"
+   },
+   "opts": [
+    "送男的去机场",
+    "坐飞机",
+    "坐出租车"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你找什么呢？",
+     "en": "What are you looking for?"
+    },
+    {
+     "s": "女",
+     "zh": "我的手机，不在桌子上了。",
+     "en": "My phone. It is not on the table any more."
+    },
+    {
+     "s": "男",
+     "zh": "是不是在你的包里？",
+     "en": "Is it in your bag?"
+    },
+    {
+     "s": "女",
+     "zh": "啊，对，在这儿。",
+     "en": "Oh, yes, here it is."
+    }
+   ],
+   "q": {
+    "zh": "手机在哪儿？",
+    "en": "Where is the phone?"
+   },
+   "opts": [
+    "包里",
+    "桌子上",
+    "床上"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你弟弟今年多大？",
+     "en": "How old is your younger brother this year?"
+    },
+    {
+     "s": "男",
+     "zh": "十八岁。",
+     "en": "Eighteen."
+    },
+    {
+     "s": "女",
+     "zh": "上大学了吗？",
+     "en": "Has he started university?"
+    },
+    {
+     "s": "男",
+     "zh": "还没有，明年上。",
+     "en": "Not yet. He starts next year."
+    }
+   ],
+   "q": {
+    "zh": "弟弟现在怎么样？",
+    "en": "What is true of the younger brother now?"
+   },
+   "opts": [
+    "还没上大学",
+    "已经上大学了",
+    "在工作"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "这件衣服你穿着有点儿小。",
+     "en": "This top is a bit small on you."
+    },
+    {
+     "s": "女",
+     "zh": "有大一点儿的吗？",
+     "en": "Is there a slightly bigger one?"
+    },
+    {
+     "s": "男",
+     "zh": "有，这件怎么样？",
+     "en": "Yes, how about this one?"
+    },
+    {
+     "s": "女",
+     "zh": "这件好，我就买这件。",
+     "en": "This one is good. I will buy it."
+    }
+   ],
+   "q": {
+    "zh": "女的最后买的衣服怎么样？",
+    "en": "What is the top the woman finally buys like?"
+   },
+   "opts": [
+    "比第一件大",
+    "比第一件小",
+    "没有买"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你怎么来晚了？",
+     "en": "Why are you late?"
+    },
+    {
+     "s": "男",
+     "zh": "路上车太多了。",
+     "en": "There was too much traffic."
+    },
+    {
+     "s": "女",
+     "zh": "下次早一点儿出门吧。",
+     "en": "Leave a bit earlier next time."
+    },
+    {
+     "s": "男",
+     "zh": "好，对不起。",
+     "en": "OK, sorry."
+    }
+   ],
+   "q": {
+    "zh": "男的为什么来晚了？",
+    "en": "Why was the man late?"
+   },
+   "opts": [
+    "路上车多",
+    "起床晚了",
+    "忘了时间"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你学汉语多长时间了？",
+     "en": "How long have you been learning Chinese?"
+    },
+    {
+     "s": "女",
+     "zh": "两年了。",
+     "en": "Two years."
+    },
+    {
+     "s": "男",
+     "zh": "你喜欢学汉语吗？",
+     "en": "Do you like learning Chinese?"
+    },
+    {
+     "s": "女",
+     "zh": "喜欢听和说，不喜欢写字。",
+     "en": "I like listening and speaking, but not writing characters."
+    }
+   ],
+   "q": {
+    "zh": "女的不喜欢什么？",
+    "en": "What does the woman not like?"
+   },
+   "opts": [
+    "写字",
+    "听",
+    "说"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你家离公司远吗？",
+     "en": "Is your home far from the office?"
+    },
+    {
+     "s": "男",
+     "zh": "不太远，坐地铁二十分钟。",
+     "en": "Not very. Twenty minutes by subway."
+    },
+    {
+     "s": "女",
+     "zh": "走路呢？",
+     "en": "And on foot?"
+    },
+    {
+     "s": "男",
+     "zh": "走路要一个小时。",
+     "en": "On foot it takes an hour."
+    }
+   ],
+   "q": {
+    "zh": "坐地铁要多长时间？",
+    "en": "How long does it take by subway?"
+   },
+   "opts": [
+    "二十分钟",
+    "一个小时",
+    "十分钟"
+   ],
+   "pending": true
   }
  ],
  "R1": [

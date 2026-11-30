@@ -1504,7 +1504,8 @@ window.HSK3_EXAM = {
      "zh": "在家休息",
      "py": "Zài jiā xiūxi"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1539,7 +1540,8 @@ window.HSK3_EXAM = {
      "zh": "二百一十块",
      "py": "Èr bǎi yì shí kuài"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1609,7 +1611,8 @@ window.HSK3_EXAM = {
      "zh": "长大以后",
      "py": "Zhǎngdà yǐhòu"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1644,7 +1647,8 @@ window.HSK3_EXAM = {
      "zh": "在椅子下面",
      "py": "Zài yǐzi xiàmiàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1679,7 +1683,8 @@ window.HSK3_EXAM = {
      "zh": "四楼",
      "py": "Sì lóu"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1784,7 +1789,8 @@ window.HSK3_EXAM = {
      "zh": "没看",
      "py": "Méi kàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1819,7 +1825,8 @@ window.HSK3_EXAM = {
      "zh": "他的朋友是中国人",
      "py": "Tā de péngyou shì Zhōngguórén"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1889,7 +1896,8 @@ window.HSK3_EXAM = {
      "zh": "十二月二十八号",
      "py": "Shí'èryuè èrshíbā hào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1924,7 +1932,8 @@ window.HSK3_EXAM = {
      "zh": "睡觉",
      "py": "Shuìjiào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1959,7 +1968,8 @@ window.HSK3_EXAM = {
      "zh": "医院对面",
      "py": "Yīyuàn duìmiàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1994,7 +2004,8 @@ window.HSK3_EXAM = {
      "zh": "生病了",
      "py": "Shēngbìng le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2029,7 +2040,8 @@ window.HSK3_EXAM = {
      "zh": "九点",
      "py": "Jiǔ diǎn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2239,7 +2251,8 @@ window.HSK3_EXAM = {
      "zh": "睡觉",
      "py": "Shuìjiào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2309,7 +2322,8 @@ window.HSK3_EXAM = {
      "zh": "很好用",
      "py": "Hěn hǎo yòng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2379,7 +2393,8 @@ window.HSK3_EXAM = {
      "zh": "下个月",
      "py": "Xià ge yuè"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2519,7 +2534,8 @@ window.HSK3_EXAM = {
      "zh": "一年",
      "py": "Yì nián"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2589,7 +2605,8 @@ window.HSK3_EXAM = {
      "zh": "超市旁边",
      "py": "Chāoshì pángbiān"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2624,7 +2641,8 @@ window.HSK3_EXAM = {
      "zh": "车坏了",
      "py": "Chē huài le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2764,7 +2782,8 @@ window.HSK3_EXAM = {
      "zh": "上汉语课",
      "py": "Shàng Hànyǔ kè"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2799,7 +2818,8 @@ window.HSK3_EXAM = {
      "zh": "不冷不热",
      "py": "Bù lěng bú rè"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2977,7 +2997,8 @@ window.HSK3_EXAM = {
      "zh": "休息一天",
      "py": "Xiūxi yì tiān"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3071,7 +3092,8 @@ window.HSK3_EXAM = {
      "zh": "一百八十块",
      "py": "Yì bǎi bāshí kuài"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3118,7 +3140,8 @@ window.HSK3_EXAM = {
      "zh": "经理",
      "py": "Jīnglǐ"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3165,7 +3188,8 @@ window.HSK3_EXAM = {
      "zh": "五课",
      "py": "Wǔ kè"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3353,7 +3377,8 @@ window.HSK3_EXAM = {
      "zh": "一年",
      "py": "Yì nián"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3447,7 +3472,8 @@ window.HSK3_EXAM = {
      "zh": "三个小时",
      "py": "Sān ge xiǎoshí"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3494,7 +3520,8 @@ window.HSK3_EXAM = {
      "zh": "老师",
      "py": "Lǎoshī"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3541,7 +3568,8 @@ window.HSK3_EXAM = {
      "zh": "看电影",
      "py": "Kàn diànyǐng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3588,7 +3616,8 @@ window.HSK3_EXAM = {
      "zh": "三碗",
      "py": "Sān wǎn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3729,7 +3758,8 @@ window.HSK3_EXAM = {
      "zh": "颜色不好看",
      "py": "Yánsè bù hǎokàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3870,7 +3900,8 @@ window.HSK3_EXAM = {
      "zh": "坐地铁来的",
      "py": "Zuò dìtiě lái de"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3964,7 +3995,8 @@ window.HSK3_EXAM = {
      "zh": "听汉语",
      "py": "Tīng Hànyǔ"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4105,7 +4137,8 @@ window.HSK3_EXAM = {
      "zh": "一个星期",
      "py": "Yí ge xīngqī"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4152,7 +4185,8 @@ window.HSK3_EXAM = {
      "zh": "走路太多",
      "py": "Zǒulù tài duō"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4199,7 +4233,8 @@ window.HSK3_EXAM = {
      "zh": "在公司",
      "py": "Zài gōngsī"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4246,7 +4281,8 @@ window.HSK3_EXAM = {
      "zh": "三百块",
      "py": "Sān bǎi kuài"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4387,7 +4423,8 @@ window.HSK3_EXAM = {
      "zh": "超市左边",
      "py": "Chāoshì zuǒbian"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4481,7 +4518,8 @@ window.HSK3_EXAM = {
      "zh": "他没要",
      "py": "Tā méi yào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4528,7 +4566,8 @@ window.HSK3_EXAM = {
      "zh": "晚上八点",
      "py": "Wǎnshang bā diǎn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4575,7 +4614,8 @@ window.HSK3_EXAM = {
      "zh": "不想学",
      "py": "Bù xiǎng xué"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4669,7 +4709,8 @@ window.HSK3_EXAM = {
      "zh": "三个星期",
      "py": "Sān ge xīngqī"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4716,7 +4757,8 @@ window.HSK3_EXAM = {
      "zh": "走路",
      "py": "Zǒulù"
     }
-   ]
+   ],
+   "ez": 1
   }
  ],
  "R1": [

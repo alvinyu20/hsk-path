@@ -74,9 +74,9 @@ def exam_item(n, part, e):
 
 def exam_pack():
     parts = []
-    for lv in '345':
+    for lv in '12345':
         items = {}
-        for f in sorted(glob.glob(os.path.join(ROOT, 'content', 'l' + lv, 'exam-*.json'))):
+        for f in sorted(glob.glob(os.path.join(ROOT, 'content', *(['exam-1*.json'] if lv == '1' else ['l' + lv, 'exam-*.json'])))):
             for k, v in added(os.path.relpath(f, ROOT)).items():
                 items.setdefault(k, []).extend(v)
         if not items:

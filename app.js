@@ -1807,6 +1807,20 @@
   };
   const drew = (part, items) => { items.forEach(e => EX_DRAWN.push(part + ':' + exItemId(e))); return items; };
   const pickF = (part, bank, n) => drew(part, shuffleArr(freshOrder(part, bank).slice(0, n)));
+  // listening questions: like pickF, but at most 40% of a sitting may be "easy" ones (ez: the answer is said word for word and no wrong option is heard;
+  // marked by tools/build-exam.py). Questions not yet had still come first; among them the realistic ones are taken before the easy ones
+  const EASY_MAX = 0.4;
+  const pickMix = (part, bank, n) => {
+    const seen = {}; (((prefGet('exseen', {}) || {})[LV + '.' + part]) || []).forEach(id => { seen[id] = 1; });
+    const ord = freshOrder(part, bank), cap = Math.floor(n * EASY_MAX), out = [];
+    let easy = 0;
+    [ord.filter(e => !seen[exItemId(e)]), ord.filter(e => seen[exItemId(e)])].forEach(tier => {
+      const skipped = [];
+      tier.forEach(e => { if (out.length >= n) return; if (e.ez && easy >= cap) { skipped.push(e); return; } out.push(e); if (e.ez) easy++; });
+      skipped.forEach(e => { if (out.length < n) out.push(e); });
+    });
+    return drew(part, shuffleArr(out));
+  };
   // n true/false items, half of each kind at least (the rest from whichever kind is fresher)
   const pickTFF = (part, bank, n) => {
     const half = Math.floor(n / 2), t = freshOrder(part, bank.filter(e => e.ok)), f = freshOrder(part, bank.filter(e => !e.ok));
@@ -1826,7 +1840,7 @@
     const add = (part, q) => { out.push(Object.assign({ part, id:part + '-' + out.length, sec:PART[part].sec }, q)); };
     const E = EXAMBANK;
     const sayRev = (lines, q) => ({ zh:lines.map(l => l.zh).join(' ') + (q ? ' ' + q.zh : ''), py:lines.map(l => l.py).join(' ') + (q ? ' ' + q.py : ''), en:lines.map(l => l.en).join(' ') + (q ? ' ' + q.en : '') });
-    const textQ = (part, bank, n) => pickF(part, bank, n).forEach(e => { const order = shuffleArr([0, 1, 2]); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
+    const textQ = (part, bank, n) => (part[0] === 'L' ? pickMix : pickF)(part, bank, n).forEach(e => { const order = shuffleArr([0, 1, 2]); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', ez:!!e.ez, audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
     if (sec === 'listening') {
       pickTFF('L1', E.L1, 10).forEach(e => add('L1', { kind:'tf', pic:e.pic, audio:[{ text:e.zh }], ans:e.ok ? 'T' : 'F', opts:[{ v:'T', label:'✓ It matches' }, { v:'F', label:'✗ It does not match' }], rev:{ zh:e.zh, py:e.py, en:e.en, pic:e.pic }, right:e.ok ? 'It matches' : 'It does not match' }));
       pickF('L2', E.L2, 2).forEach(st => shuffleArr(st.items).forEach(it => add('L2', { kind:'match', audio:audioOf(it.say), opts:st.opts.map((p, k) => ({ v:k, label:p, emoji:true })), ans:it.ans, rev:sayRev(it.say), right:st.opts[it.ans] })));
@@ -1853,7 +1867,7 @@
     const add = (part, q) => { out.push(Object.assign({ part, id:part + '-' + out.length, sec:PART[part].sec }, q)); };
     const E = EXAMBANK;
     const sayRev = (lines, q) => ({ zh:lines.map(l => l.zh).join(' ') + (q ? ' ' + q.zh : ''), py:lines.map(l => l.py).join(' ') + (q ? ' ' + q.py : ''), en:lines.map(l => l.en).join(' ') + (q ? ' ' + q.en : '') });
-    const textQ = (part, bank, n) => pickF(part, bank, n).forEach(e => { const order = shuffleArr([0, 1, 2]); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
+    const textQ = (part, bank, n) => (part[0] === 'L' ? pickMix : pickF)(part, bank, n).forEach(e => { const order = shuffleArr([0, 1, 2]); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', ez:!!e.ez, audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
     if (sec === 'listening') {
       pickF('L1', E.L1, 2).forEach(st => shuffleArr(st.items).forEach(it => add('L1', { kind:'match', audio:audioOf(it.say), opts:st.opts.map((p, k) => ({ v:k, label:p, emoji:true })), ans:it.ans, rev:sayRev(it.say), right:st.opts[it.ans] })));
       pickTFF('L2', E.L2, 10).forEach(e => add('L2', { kind:'tf', text:e.st.zh, audio:audioOf(e.say), ans:e.ok ? 'T' : 'F', opts:[{ v:'T', label:'✓ It matches' }, { v:'F', label:'✗ It does not match' }],
@@ -1878,7 +1892,7 @@
     const E = EXAMBANK;
     const sayRev = (lines, q) => ({ zh:lines.map(l => l.zh).join(' ') + (q ? ' ' + q.zh : ''), py:lines.map(l => l.py).join(' ') + (q ? ' ' + q.py : ''), en:lines.map(l => l.en).join(' ') + (q ? ' ' + q.en : '') });
     // a conversation, a question, four choices (the first one in the bank is the right one; the order is shuffled)
-    const textQ = (part, bank, n) => pickF(part, bank, n).forEach(e => { const order = shuffleArr(e.opts.map((o, k) => k)); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
+    const textQ = (part, bank, n) => (part[0] === 'L' ? pickMix : pickF)(part, bank, n).forEach(e => { const order = shuffleArr(e.opts.map((o, k) => k)); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', ez:!!e.ez, audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
     const tfOpts = [{ v:'T', label:'✓ It matches' }, { v:'F', label:'✗ It does not match' }];
     if (sec === 'listening') {
       pickTFF('L1', E.L1, 10).forEach(e => add('L1', { kind:'tf', text:e.st.zh, audio:audioOf(e.say), ans:e.ok ? 'T' : 'F', opts:tfOpts,
@@ -1903,7 +1917,7 @@
     const E = EXAMBANK;
     const sayRev = (lines, q) => ({ zh:lines.map(l => l.zh).join(' ') + (q ? ' ' + q.zh : ''), py:lines.map(l => l.py).join(' ') + (q ? ' ' + q.py : ''), en:lines.map(l => l.en).join(' ') + (q ? ' ' + q.en : '') });
     // a conversation, a question, four choices (the first one in the bank is the right one; the order is shuffled)
-    const textQ = (part, bank, n) => pickF(part, bank, n).forEach(e => { const order = shuffleArr(e.opts.map((o, k) => k)); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
+    const textQ = (part, bank, n) => (part[0] === 'L' ? pickMix : pickF)(part, bank, n).forEach(e => { const order = shuffleArr(e.opts.map((o, k) => k)); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add(part, { kind:'text', ez:!!e.ez, audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:sayRev(e.say, e.q), right:e.opts[0].zh }); });
     if (sec === 'listening') {
       textQ('L1', E.L1, 20);
       textQ('L2', E.L2, 25);
@@ -1940,7 +1954,7 @@
       pickF('L2', E.L2, 5).forEach(e => { const order = shuffleArr([0, 1, 2]); const opts = order.map((k, j) => ({ v:j, label:e.opts[k], emoji:true })); add('L2', { kind:'pic', audio:[{ text:e.zh }], opts, ans:order.indexOf(0), rev:{ zh:e.zh, py:e.py, en:e.en }, right:e.opts[0] }); });
       const s3 = pickF('L3', E.L3, 1)[0];
       shuffleArr(s3.items).forEach(it => add('L3', { kind:'match', audio:audioOf(it.say), opts:s3.opts.map((p, k) => ({ v:k, label:p, emoji:true })), ans:it.ans, rev:{ zh:it.say.map(l => l.zh).join(' '), py:it.say.map(l => l.py).join(' '), en:it.say.map(l => l.en).join(' ') }, right:s3.opts[it.ans] }));
-      pickF('L4', E.L4, 5).forEach(e => { const order = shuffleArr([0, 1, 2]); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add('L4', { kind:'text', audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:{ zh:e.say.map(l => l.zh).join(' ') + ' ' + e.q.zh, py:e.say.map(l => l.py).join(' ') + ' ' + e.q.py, en:e.say.map(l => l.en).join(' ') + ' ' + e.q.en }, right:e.opts[0].zh }); });
+      pickMix('L4', E.L4, 5).forEach(e => { const order = shuffleArr([0, 1, 2]); const opts = order.map((k, j) => ({ v:j, label:e.opts[k].zh })); add('L4', { kind:'text', ez:!!e.ez, audio:audioOf(e.say).concat([{ text:e.q.zh, pitch:1 }]), opts, ans:order.indexOf(0), rev:{ zh:e.say.map(l => l.zh).join(' ') + ' ' + e.q.zh, py:e.say.map(l => l.py).join(' ') + ' ' + e.q.py, en:e.say.map(l => l.en).join(' ') + ' ' + e.q.en }, right:e.opts[0].zh }); });
     } else {
       pickTFF('R1', E.R1, 5).forEach(e => add('R1', { kind:'tf', pic:e.pic, text:e.zh, ans:e.ok ? 'T' : 'F', opts:[{ v:'T', label:'✓ It matches' }, { v:'F', label:'✗ It does not match' }], rev:{ zh:e.zh, py:e.py, en:e.en, pic:e.pic }, right:e.ok ? 'It matches' : 'It does not match' }));
       const s2 = pickF('R2', E.R2, 1)[0];

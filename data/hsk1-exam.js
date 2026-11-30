@@ -722,7 +722,8 @@ window.HSK1_EXAM = {
      "zh": "九点",
      "py": "Jiǔ diǎn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -757,7 +758,8 @@ window.HSK1_EXAM = {
      "zh": "五口人",
      "py": "Wǔ kǒu rén"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -792,7 +794,8 @@ window.HSK1_EXAM = {
      "zh": "商店",
      "py": "Shāngdiàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -827,7 +830,8 @@ window.HSK1_EXAM = {
      "zh": "水",
      "py": "Shuǐ"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -862,7 +866,8 @@ window.HSK1_EXAM = {
      "zh": "十二号",
      "py": "Shí'èr hào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -897,7 +902,8 @@ window.HSK1_EXAM = {
      "zh": "坐飞机",
      "py": "Zuò fēijī"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -932,7 +938,8 @@ window.HSK1_EXAM = {
      "zh": "十五块",
      "py": "Shíwǔ kuài"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1002,7 +1009,8 @@ window.HSK1_EXAM = {
      "zh": "医院",
      "py": "Yīyuàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1072,7 +1080,8 @@ window.HSK1_EXAM = {
      "zh": "看电视",
      "py": "Kàn diànshì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1107,7 +1116,8 @@ window.HSK1_EXAM = {
      "zh": "三个",
      "py": "Sān ge"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1177,7 +1187,8 @@ window.HSK1_EXAM = {
      "zh": "在医院",
      "py": "Zài yīyuàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1212,7 +1223,8 @@ window.HSK1_EXAM = {
      "zh": "很冷",
      "py": "Hěn lěng"
     }
-   ]
+   ],
+   "ez": 1
   }
  ],
  "R2": [

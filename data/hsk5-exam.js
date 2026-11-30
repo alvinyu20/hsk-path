@@ -92,7 +92,8 @@ window.HSK5_EXAM = {
      "zh": "颜色不好",
      "py": "Yánsè bù hǎo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -326,7 +327,8 @@ window.HSK5_EXAM = {
      "zh": "在公司旁边",
      "py": "Zài gōngsī pángbiān"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -365,7 +367,8 @@ window.HSK5_EXAM = {
      "zh": "很骄傲",
      "py": "Hěn jiāo'ào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -443,7 +446,8 @@ window.HSK5_EXAM = {
      "zh": "晚上",
      "py": "Wǎnshang"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -482,7 +486,8 @@ window.HSK5_EXAM = {
      "zh": "走错了路",
      "py": "Zǒu cuò le lù"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -599,7 +604,8 @@ window.HSK5_EXAM = {
      "zh": "离家太远",
      "py": "Lí jiā tài yuǎn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -638,7 +644,8 @@ window.HSK5_EXAM = {
      "zh": "去看朋友",
      "py": "Qù kàn péngyou"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -677,7 +684,8 @@ window.HSK5_EXAM = {
      "zh": "太甜",
      "py": "Tài tián"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -794,7 +802,8 @@ window.HSK5_EXAM = {
      "zh": "太难懂",
      "py": "Tài nán dǒng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -989,7 +998,8 @@ window.HSK5_EXAM = {
      "zh": "别去旅行",
      "py": "Bié qù lǚxíng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1067,7 +1077,8 @@ window.HSK5_EXAM = {
      "zh": "搬家了",
      "py": "Bānjiā le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1106,7 +1117,8 @@ window.HSK5_EXAM = {
      "zh": "现金",
      "py": "Xiànjīn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1301,7 +1313,8 @@ window.HSK5_EXAM = {
      "zh": "很生气",
      "py": "Hěn shēngqì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1379,7 +1392,8 @@ window.HSK5_EXAM = {
      "zh": "太甜了",
      "py": "Tài tián le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1457,7 +1471,8 @@ window.HSK5_EXAM = {
      "zh": "不太合适",
      "py": "Bú tài héshì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1496,7 +1511,8 @@ window.HSK5_EXAM = {
      "zh": "明天上午",
      "py": "Míngtiān shàngwǔ"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1678,7 +1694,8 @@ window.HSK5_EXAM = {
      "zh": "飞机坏了",
      "py": "Fēijī huài le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1729,7 +1746,8 @@ window.HSK5_EXAM = {
      "zh": "先付三个月的",
      "py": "Xiān fù sān ge yuè de"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1831,7 +1849,8 @@ window.HSK5_EXAM = {
      "zh": "鞋坏了",
      "py": "Xié huài le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1915,7 +1934,8 @@ window.HSK5_EXAM = {
      "zh": "工作很努力",
      "py": "Gōngzuò hěn nǔlì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2167,7 +2187,8 @@ window.HSK5_EXAM = {
      "zh": "等打折再买",
      "py": "Děng dǎzhé zài mǎi"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2824,7 +2845,8 @@ window.HSK5_EXAM = {
      "zh": "离公司太远",
      "py": "Lí gōngsī tài yuǎn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2908,7 +2930,8 @@ window.HSK5_EXAM = {
      "zh": "一公里",
      "py": "Yì gōnglǐ"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2992,7 +3015,8 @@ window.HSK5_EXAM = {
      "zh": "地铁站",
      "py": "Dìtiězhàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3043,7 +3067,8 @@ window.HSK5_EXAM = {
      "zh": "时间要长",
      "py": "Shíjiān yào cháng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3127,7 +3152,8 @@ window.HSK5_EXAM = {
      "zh": "没有什么好处",
      "py": "Méiyǒu shénme hǎochù"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3382,7 +3408,8 @@ window.HSK5_EXAM = {
      "zh": "全部",
      "py": "Quánbù"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3484,7 +3511,8 @@ window.HSK5_EXAM = {
      "zh": "孩子太吵",
      "py": "Háizi tài chǎo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3535,7 +3563,8 @@ window.HSK5_EXAM = {
      "zh": "最旁边",
      "py": "Zuì pángbiān"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3667,7 +3696,8 @@ window.HSK5_EXAM = {
      "zh": "他不喜欢了",
      "py": "Tā bù xǐhuan le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [

@@ -851,7 +851,8 @@ window.HSK4_EXAM = {
      "zh": "没有钱",
      "py": "Méiyǒu qián"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -890,7 +891,8 @@ window.HSK4_EXAM = {
      "zh": "医院",
      "py": "Yīyuàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1085,7 +1087,8 @@ window.HSK4_EXAM = {
      "zh": "头发太乱",
      "py": "Tóufa tài luàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1163,7 +1166,8 @@ window.HSK4_EXAM = {
      "zh": "明天",
      "py": "Míngtiān"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1280,7 +1284,8 @@ window.HSK4_EXAM = {
      "zh": "写得太快",
      "py": "Xiě de tài kuài"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1358,7 +1363,8 @@ window.HSK4_EXAM = {
      "zh": "同事",
      "py": "Tóngshì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1475,7 +1481,8 @@ window.HSK4_EXAM = {
      "zh": "去买药",
      "py": "Qù mǎi yào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1553,7 +1560,8 @@ window.HSK4_EXAM = {
      "zh": "工作太累",
      "py": "Gōngzuò tài lèi"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2099,7 +2107,8 @@ window.HSK4_EXAM = {
      "zh": "教书",
      "py": "Jiāo shū"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2177,7 +2186,8 @@ window.HSK4_EXAM = {
      "zh": "去书店",
      "py": "Qù shūdiàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2216,7 +2226,8 @@ window.HSK4_EXAM = {
      "zh": "公园",
      "py": "Gōngyuán"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2333,7 +2344,8 @@ window.HSK4_EXAM = {
      "zh": "吃得不好",
      "py": "Chī de bù hǎo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2372,7 +2384,8 @@ window.HSK4_EXAM = {
      "zh": "刚感冒",
      "py": "Gāng gǎnmào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2684,7 +2697,8 @@ window.HSK4_EXAM = {
      "zh": "要去旅游",
      "py": "Yào qù lǚyóu"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2762,7 +2776,8 @@ window.HSK4_EXAM = {
      "zh": "迟到了",
      "py": "Chídào le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2918,7 +2933,8 @@ window.HSK4_EXAM = {
      "zh": "太少了",
      "py": "Tài shǎo le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -2996,7 +3012,8 @@ window.HSK4_EXAM = {
      "zh": "环境好",
      "py": "Huánjìng hǎo"
     }
-   ]
+   ],
+   "ez": 1
   }
  ],
  "L3": [
@@ -3151,7 +3168,8 @@ window.HSK4_EXAM = {
      "zh": "看电影",
      "py": "Kàn diànyǐng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3253,7 +3271,8 @@ window.HSK4_EXAM = {
      "zh": "不想走路",
      "py": "Bù xiǎng zǒulù"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3457,7 +3476,8 @@ window.HSK4_EXAM = {
      "zh": "付钱",
      "py": "Fù qián"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3508,7 +3528,8 @@ window.HSK4_EXAM = {
      "zh": "去出差了",
      "py": "Qù chūchāi le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3559,7 +3580,8 @@ window.HSK4_EXAM = {
      "zh": "房东不好",
      "py": "Fángdōng bù hǎo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3676,7 +3698,8 @@ window.HSK4_EXAM = {
      "zh": "做饭",
      "py": "Zuòfàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -3841,7 +3864,8 @@ window.HSK4_EXAM = {
      "zh": "晚上去",
      "py": "Wǎnshang qù"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4006,7 +4030,8 @@ window.HSK4_EXAM = {
      "zh": "想坐车",
      "py": "Xiǎng zuò chē"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4108,7 +4133,8 @@ window.HSK4_EXAM = {
      "zh": "要去旅游",
      "py": "Yào qù lǚyóu"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4261,7 +4287,8 @@ window.HSK4_EXAM = {
      "zh": "这个月二十号",
      "py": "Zhège yuè èrshí hào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4312,7 +4339,8 @@ window.HSK4_EXAM = {
      "zh": "星期五晚上",
      "py": "Xīngqīwǔ wǎnshang"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4363,7 +4391,8 @@ window.HSK4_EXAM = {
      "zh": "他生病了",
      "py": "Tā shēngbìng le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4414,7 +4443,8 @@ window.HSK4_EXAM = {
      "zh": "话很少",
      "py": "Huà hěn shǎo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4480,7 +4510,8 @@ window.HSK4_EXAM = {
      "zh": "很无聊",
      "py": "Hěn wúliáo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4513,7 +4544,8 @@ window.HSK4_EXAM = {
      "zh": "写作业",
      "py": "Xiě zuòyè"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4579,7 +4611,8 @@ window.HSK4_EXAM = {
      "zh": "时间不一定",
      "py": "Shíjiān bù yídìng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4612,7 +4645,8 @@ window.HSK4_EXAM = {
      "zh": "来得早",
      "py": "Lái de zǎo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4678,7 +4712,8 @@ window.HSK4_EXAM = {
      "zh": "骑自行车",
      "py": "Qí zìxíngchē"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4729,7 +4764,8 @@ window.HSK4_EXAM = {
      "zh": "一个星期",
      "py": "Yí ge xīngqī"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4831,7 +4867,8 @@ window.HSK4_EXAM = {
      "zh": "机场里面",
      "py": "Jīchǎng lǐmiàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4882,7 +4919,8 @@ window.HSK4_EXAM = {
      "zh": "饮料和面包",
      "py": "Yǐnliào hé miànbāo"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -4933,7 +4971,8 @@ window.HSK4_EXAM = {
      "zh": "下个月",
      "py": "Xià ge yuè"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5137,7 +5176,8 @@ window.HSK4_EXAM = {
      "zh": "先去玩儿",
      "py": "Xiān qù wán ér"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5188,7 +5228,8 @@ window.HSK4_EXAM = {
      "zh": "超市",
      "py": "Chāoshì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5239,7 +5280,8 @@ window.HSK4_EXAM = {
      "zh": "学游泳",
      "py": "Xué yóuyǒng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5392,7 +5434,8 @@ window.HSK4_EXAM = {
      "zh": "走路",
      "py": "Zǒulù"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5698,7 +5741,8 @@ window.HSK4_EXAM = {
      "zh": "去看电影",
      "py": "Qù kàn diànyǐng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5731,7 +5775,8 @@ window.HSK4_EXAM = {
      "zh": "写日记",
      "py": "Xiě rìjì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5863,7 +5908,8 @@ window.HSK4_EXAM = {
      "zh": "离家很近",
      "py": "Lí jiā hěn jìn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -5929,7 +5975,8 @@ window.HSK4_EXAM = {
      "zh": "帮父母工作",
      "py": "Bāng fùmǔ gōngzuò"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -6028,7 +6075,8 @@ window.HSK4_EXAM = {
      "zh": "杯子用完了",
      "py": "Bēizi yòng wán le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -6061,7 +6109,8 @@ window.HSK4_EXAM = {
      "zh": "多看电影",
      "py": "Duō kàn diànyǐng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -6094,7 +6143,8 @@ window.HSK4_EXAM = {
      "zh": "十分钟",
      "py": "Shí fēnzhōng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -6127,7 +6177,8 @@ window.HSK4_EXAM = {
      "zh": "每天很早回家",
      "py": "Měitiān hěn zǎo huí jiā"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -6259,7 +6310,8 @@ window.HSK4_EXAM = {
      "zh": "菜的价格",
      "py": "Cài de jiàgé"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -6292,7 +6344,8 @@ window.HSK4_EXAM = {
      "zh": "公司要求的",
      "py": "Gōngsī yāoqiú de"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [

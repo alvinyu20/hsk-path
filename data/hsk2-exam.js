@@ -733,7 +733,8 @@ window.HSK2_EXAM = {
      "zh": "商场",
      "py": "Shāngchǎng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -768,7 +769,8 @@ window.HSK2_EXAM = {
      "zh": "绿茶",
      "py": "Lǜchá"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -803,7 +805,8 @@ window.HSK2_EXAM = {
      "zh": "太忙",
      "py": "Tài máng"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -838,7 +841,8 @@ window.HSK2_EXAM = {
      "zh": "十五块",
      "py": "Shíwǔ kuài"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -873,7 +877,8 @@ window.HSK2_EXAM = {
      "zh": "打车",
      "py": "Dǎchē"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -908,7 +913,8 @@ window.HSK2_EXAM = {
      "zh": "踢足球",
      "py": "Tī zúqiú"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -943,7 +949,8 @@ window.HSK2_EXAM = {
      "zh": "七点十五分",
      "py": "Qī diǎn shíwǔ fēn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -978,7 +985,8 @@ window.HSK2_EXAM = {
      "zh": "十月十八号",
      "py": "Shíyuè shíbā hào"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1013,7 +1021,8 @@ window.HSK2_EXAM = {
      "zh": "在洗手间",
      "py": "Zài xǐshǒujiān"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1048,7 +1057,8 @@ window.HSK2_EXAM = {
      "zh": "一次",
      "py": "Yí cì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1118,7 +1128,8 @@ window.HSK2_EXAM = {
      "zh": "跑步",
      "py": "Pǎobù"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1223,7 +1234,8 @@ window.HSK2_EXAM = {
      "zh": "还不会",
      "py": "Hái bú huì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1258,7 +1270,8 @@ window.HSK2_EXAM = {
      "zh": "下雨了",
      "py": "Xiàyǔ le"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1447,7 +1460,8 @@ window.HSK2_EXAM = {
      "zh": "七点",
      "py": "Qī diǎn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1588,7 +1602,8 @@ window.HSK2_EXAM = {
      "zh": "酒店里面",
      "py": "Jiǔdiàn lǐmiàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1682,7 +1697,8 @@ window.HSK2_EXAM = {
      "zh": "吃饭",
      "py": "Chī fàn"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
@@ -1823,7 +1839,8 @@ window.HSK2_EXAM = {
      "zh": "二十岁",
      "py": "Èrshí suì"
     }
-   ]
+   ],
+   "ez": 1
   },
   {
    "say": [
