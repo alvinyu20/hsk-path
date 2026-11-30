@@ -446,3 +446,12 @@ DeepSeek read `exam-additions-c1-HSK3/4-*.md` (327 new mock-exam questions), `gw
 - **Unseen round 3, rejected:** 青年 → 年轻人 (the People topic sentence is there to show 青年, which is correct, if a little formal); 贵是它，便宜也是它 (it is the official 2025 syllabus pattern X是它，Y也是它, g5-92); 他比我跑得快 → 他跑得比我快 (both orders are correct, and this g2-47 card shows the second on purpose); passage question "What will his friend be in charge of?" kept (the passage is about a café they plan to open).
 - No replies came back for `unseen3-HSK1` and `unseen3-HSK3`.
 - All level, meaning, pinyin, tie and lexicon checks pass. The C1 items and the HSK 1–3 situations are live (no longer pending): every part of the HSK 3 and HSK 4 mock exams now holds 4 sittings.
+
+### 29 Nov 2026, DeepSeek review: realistic listening (180 items, HSK 1–5)
+DeepSeek read `exam-additions-real-HSK*.md` and raised 5 points, all taken:
+- HSK 4 "姐姐的孩子": the answer said 女儿 but the Chinese only says 孩子; the answer is now 姐姐家的孩子.
+- HSK 4 restaurant booking: the woman never accepted 七点半; the dialogue now has her agree.
+- HSK 5 flight announcement: 关好手机 is now 关掉手机.
+- HSK 2 (two items): 一个鱼 / 一个米饭 used the wrong measure words. These now use 一条鱼, with rice left without a measure word, because 碗 is above HSK 2.
+Nothing else was flagged, so all 180 went live.
+

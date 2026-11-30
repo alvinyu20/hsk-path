@@ -165,32 +165,76 @@ Sentences and dialogues:
 144. 很忙  /  
 145. 很高兴  /  
 146. 很冷  /  
-147. 她在看电视。  /  She is watching TV.
-148. 今天下雨了。  /  It is raining today.
-149. 我家有一只猫。  /  My family has a cat.
-150. 我们去医院。  /  We are going to the hospital.
-151. 她在唱歌。  /  She is singing.
-152. 爸爸开车去公司。  /  Dad drives to the company.
-153. 明天很冷。  /  It is going to be very cold tomorrow.
-154. 你叫什么名字？  /  What is your name?
-155. 我叫小明。  /  My name is Xiaoming.
-156. 五块钱。  /  Five yuan.
-157. 你是哪国人？  /  Which country are you from?
-158. 我是中国人。  /  I am Chinese.
-159. 你会说汉语吗？  /  Can you speak Chinese?
-160. 会，我会说一点汉语。  /  Yes, I can speak a little Chinese.
-161. 我很忙。  /  I am very busy.
-162. 我想吃面包。  /  I want to eat bread.
-163. 我有一只猫。  /  I have a cat.
-164. 请给我一杯水。  /  Please give me a glass of water.
-165. 我想买一件衣服。  /  I want to buy some clothes.
-166. 这本书很好看。  /  This book is very good.
-167. 这个手机三千块。  /  This mobile phone is 3000 yuan.
-168. 他在看电视。  /  He is watching TV.
-169. 请说汉语。  /  Please speak Chinese.
-170. 她在打电话。  /  She is making a phone call.
-171. 现在几点了？  /  What time is it now?
-172. 他是谁？  /  Who is he?
+147. 你几点吃饭？  /  What time do you eat?
+148. 我七点回家，八点吃饭。  /  I get home at seven and eat at eight.
+149. 他几点吃饭？  /  What time does he eat?
+150. 你喝茶吗？  /  Do you drink tea?
+151. 不喝，我喝水。  /  No, I drink water.
+152. 她喝什么？  /  What does she drink?
+153. 你哥哥多大？  /  How old is your older brother?
+154. 他二十岁，我十八岁。  /  He is twenty and I am eighteen.
+155. 哥哥多大？  /  How old is the older brother?
+156. 二十岁  /  
+157. 十八岁  /  
+158. 十岁  /  
+159. 今天星期几？  /  What day is it today?
+160. 今天星期三，明天星期四。  /  Today is Wednesday; tomorrow is Thursday.
+161. 星期三  /  
+162. 星期四  /  
+163. 星期五  /  
+164. 你是老师吗？  /  Are you a teacher?
+165. 不是，我是医生。  /  No, I am a doctor.
+166. 他是做什么的？  /  What does he do?
+167. 一个三块，两个五块。  /  Three yuan for one, five yuan for two.
+168. 两个多少钱？  /  How much are two?
+169. 三块  /  
+170. 六块  /  
+171. 爸爸、妈妈和我。  /  Dad, Mom and me.
+172. 他家有几口人？  /  How many people are in his family?
+173. 三口  /  
+174. 两口  /  
+175. 四口  /  
+176. 你明天去商店吗？  /  Are you going to the shop tomorrow?
+177. 不去，我在家看书。  /  No, I will read at home.
+178. 她明天做什么？  /  What will she do tomorrow?
+179. 在家看书  /  
+180. 去商店  /  
+181. 去学校  /  
+182. 你认识他吗？  /  Do you know him?
+183. 认识，他是我朋友，不是我同学。  /  Yes, he is my friend, not my classmate.
+184. 他是男的什么人？  /  Who is he to the man?
+185. 朋友  /  
+186. 同学  /  
+187. 十点，我们十一点吃饭吧。  /  Ten. Let's eat at eleven.
+188. 十点  /  
+189. 十一点  /  
+190. 十二点  /  
+191. 她在看电视。  /  She is watching TV.
+192. 今天下雨了。  /  It is raining today.
+193. 我家有一只猫。  /  My family has a cat.
+194. 我们去医院。  /  We are going to the hospital.
+195. 她在唱歌。  /  She is singing.
+196. 爸爸开车去公司。  /  Dad drives to the company.
+197. 明天很冷。  /  It is going to be very cold tomorrow.
+198. 你叫什么名字？  /  What is your name?
+199. 我叫小明。  /  My name is Xiaoming.
+200. 五块钱。  /  Five yuan.
+201. 你是哪国人？  /  Which country are you from?
+202. 我是中国人。  /  I am Chinese.
+203. 你会说汉语吗？  /  Can you speak Chinese?
+204. 会，我会说一点汉语。  /  Yes, I can speak a little Chinese.
+205. 我很忙。  /  I am very busy.
+206. 我想吃面包。  /  I want to eat bread.
+207. 我有一只猫。  /  I have a cat.
+208. 请给我一杯水。  /  Please give me a glass of water.
+209. 我想买一件衣服。  /  I want to buy some clothes.
+210. 这本书很好看。  /  This book is very good.
+211. 这个手机三千块。  /  This mobile phone is 3000 yuan.
+212. 他在看电视。  /  He is watching TV.
+213. 请说汉语。  /  Please speak Chinese.
+214. 她在打电话。  /  She is making a phone call.
+215. 现在几点了？  /  What time is it now?
+216. 他是谁？  /  Who is he?
 
 Picture items (emoji stand in for pictures; first picture listed is the intended answer):
 

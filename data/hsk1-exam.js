@@ -1225,6 +1225,356 @@ window.HSK1_EXAM = {
     }
    ],
    "ez": 1
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你几点吃饭？",
+     "py": "Nǐ jǐ diǎn chī fàn?",
+     "en": "What time do you eat?"
+    },
+    {
+     "s": "男",
+     "zh": "我七点回家，八点吃饭。",
+     "py": "Wǒ qī diǎn huí jiā, bā diǎn chī fàn.",
+     "en": "I get home at seven and eat at eight."
+    }
+   ],
+   "q": {
+    "zh": "他几点吃饭？",
+    "py": "Tā jǐ diǎn chī fàn?",
+    "en": "What time does he eat?"
+   },
+   "opts": [
+    {
+     "zh": "八点",
+     "py": "Bā diǎn"
+    },
+    {
+     "zh": "七点",
+     "py": "Qī diǎn"
+    },
+    {
+     "zh": "九点",
+     "py": "Jiǔ diǎn"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你喝茶吗？",
+     "py": "Nǐ hē chá ma?",
+     "en": "Do you drink tea?"
+    },
+    {
+     "s": "女",
+     "zh": "不喝，我喝水。",
+     "py": "Bù hē, wǒ hē shuǐ.",
+     "en": "No, I drink water."
+    }
+   ],
+   "q": {
+    "zh": "她喝什么？",
+    "py": "Tā hē shénme?",
+    "en": "What does she drink?"
+   },
+   "opts": [
+    {
+     "zh": "水",
+     "py": "Shuǐ"
+    },
+    {
+     "zh": "茶",
+     "py": "Chá"
+    },
+    {
+     "zh": "米饭",
+     "py": "Mǐfàn"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你哥哥多大？",
+     "py": "Nǐ gēge duō dà?",
+     "en": "How old is your older brother?"
+    },
+    {
+     "s": "男",
+     "zh": "他二十岁，我十八岁。",
+     "py": "Tā èrshí suì, wǒ shíbā suì.",
+     "en": "He is twenty and I am eighteen."
+    }
+   ],
+   "q": {
+    "zh": "哥哥多大？",
+    "py": "Gēge duō dà?",
+    "en": "How old is the older brother?"
+   },
+   "opts": [
+    {
+     "zh": "二十岁",
+     "py": "Èrshí suì"
+    },
+    {
+     "zh": "十八岁",
+     "py": "Shíbā suì"
+    },
+    {
+     "zh": "十岁",
+     "py": "Shí suì"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "今天星期几？",
+     "py": "Jīntiān xīngqī jǐ?",
+     "en": "What day is it today?"
+    },
+    {
+     "s": "女",
+     "zh": "今天星期三，明天星期四。",
+     "py": "Jīntiān xīngqīsān, míngtiān xīngqīsì.",
+     "en": "Today is Wednesday; tomorrow is Thursday."
+    }
+   ],
+   "q": {
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "en": "What day is it today?"
+   },
+   "opts": [
+    {
+     "zh": "星期三",
+     "py": "Xīngqīsān"
+    },
+    {
+     "zh": "星期四",
+     "py": "Xīngqīsì"
+    },
+    {
+     "zh": "星期五",
+     "py": "Xīngqīwǔ"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你是老师吗？",
+     "py": "Nǐ shì lǎoshī ma?",
+     "en": "Are you a teacher?"
+    },
+    {
+     "s": "男",
+     "zh": "不是，我是医生。",
+     "py": "Bú shì, wǒ shì yīshēng.",
+     "en": "No, I am a doctor."
+    }
+   ],
+   "q": {
+    "zh": "他是做什么的？",
+    "py": "Tā shì zuò shénme de?",
+    "en": "What does he do?"
+   },
+   "opts": [
+    {
+     "zh": "医生",
+     "py": "Yīshēng"
+    },
+    {
+     "zh": "老师",
+     "py": "Lǎoshī"
+    },
+    {
+     "zh": "学生",
+     "py": "Xuésheng"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "这个多少钱？",
+     "py": "Zhège duōshǎo qián?",
+     "en": "How much is this?"
+    },
+    {
+     "s": "女",
+     "zh": "一个三块，两个五块。",
+     "py": "Yí ge sān kuài, liǎng ge wǔ kuài.",
+     "en": "Three yuan for one, five yuan for two."
+    }
+   ],
+   "q": {
+    "zh": "两个多少钱？",
+    "py": "Liǎng ge duōshǎo qián?",
+    "en": "How much are two?"
+   },
+   "opts": [
+    {
+     "zh": "五块",
+     "py": "Wǔ kuài"
+    },
+    {
+     "zh": "三块",
+     "py": "Sān kuài"
+    },
+    {
+     "zh": "六块",
+     "py": "Liù kuài"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你家有几口人？",
+     "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "en": "How many people are in your family?"
+    },
+    {
+     "s": "男",
+     "zh": "爸爸、妈妈和我。",
+     "py": "Bàba, māma hé wǒ.",
+     "en": "Dad, Mom and me."
+    }
+   ],
+   "q": {
+    "zh": "他家有几口人？",
+    "py": "Tā jiā yǒu jǐ kǒu rén?",
+    "en": "How many people are in his family?"
+   },
+   "opts": [
+    {
+     "zh": "三口",
+     "py": "Sān kǒu"
+    },
+    {
+     "zh": "两口",
+     "py": "Liǎng kǒu"
+    },
+    {
+     "zh": "四口",
+     "py": "Sì kǒu"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你明天去商店吗？",
+     "py": "Nǐ míngtiān qù shāngdiàn ma?",
+     "en": "Are you going to the shop tomorrow?"
+    },
+    {
+     "s": "女",
+     "zh": "不去，我在家看书。",
+     "py": "Bú qù, wǒ zài jiā kàn shū.",
+     "en": "No, I will read at home."
+    }
+   ],
+   "q": {
+    "zh": "她明天做什么？",
+    "py": "Tā míngtiān zuò shénme?",
+    "en": "What will she do tomorrow?"
+   },
+   "opts": [
+    {
+     "zh": "在家看书",
+     "py": "Zài jiā kàn shū"
+    },
+    {
+     "zh": "去商店",
+     "py": "Qù shāngdiàn"
+    },
+    {
+     "zh": "去学校",
+     "py": "Qù xuéxiào"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你认识他吗？",
+     "py": "Nǐ rènshi tā ma?",
+     "en": "Do you know him?"
+    },
+    {
+     "s": "男",
+     "zh": "认识，他是我朋友，不是我同学。",
+     "py": "Rènshi, tā shì wǒ péngyou, bú shì wǒ tóngxué.",
+     "en": "Yes, he is my friend, not my classmate."
+    }
+   ],
+   "q": {
+    "zh": "他是男的什么人？",
+    "py": "Tā shì nán de shénme rén?",
+    "en": "Who is he to the man?"
+   },
+   "opts": [
+    {
+     "zh": "朋友",
+     "py": "Péngyou"
+    },
+    {
+     "zh": "同学",
+     "py": "Tóngxué"
+    },
+    {
+     "zh": "老师",
+     "py": "Lǎoshī"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "现在几点？",
+     "py": "Xiànzài jǐ diǎn?",
+     "en": "What time is it now?"
+    },
+    {
+     "s": "女",
+     "zh": "十点，我们十一点吃饭吧。",
+     "py": "Shí diǎn, wǒmen shíyī diǎn chī fàn ba.",
+     "en": "Ten. Let's eat at eleven."
+    }
+   ],
+   "q": {
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "en": "What time is it now?"
+   },
+   "opts": [
+    {
+     "zh": "十点",
+     "py": "Shí diǎn"
+    },
+    {
+     "zh": "十一点",
+     "py": "Shíyī diǎn"
+    },
+    {
+     "zh": "十二点",
+     "py": "Shí'èr diǎn"
+    }
+   ]
   }
  ],
  "R2": [
