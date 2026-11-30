@@ -235,5 +235,8 @@ window.SHANLU_LEXICON = {
 "中心": "zhōngxīn",
 "一大早": "yīdàzǎo",
 "海鲜": "hǎixiān",
-"最后": "zuìhòu"
+"最后": "zuìhòu",
+"左右": "zuǒyòu",
+"老家": "lǎojiā",
+"蓝色": "lánsè"
 };

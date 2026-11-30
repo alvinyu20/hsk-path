@@ -833,6 +833,246 @@
     "很高兴",
     "很冷"
    ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你几点吃饭？",
+     "en": "What time do you eat?"
+    },
+    {
+     "s": "男",
+     "zh": "我七点回家，八点吃饭。",
+     "en": "I get home at seven and eat at eight."
+    }
+   ],
+   "q": {
+    "zh": "他几点吃饭？",
+    "en": "What time does he eat?"
+   },
+   "opts": [
+    "八点",
+    "七点",
+    "九点"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你喝茶吗？",
+     "en": "Do you drink tea?"
+    },
+    {
+     "s": "女",
+     "zh": "不喝，我喝水。",
+     "en": "No, I drink water."
+    }
+   ],
+   "q": {
+    "zh": "她喝什么？",
+    "en": "What does she drink?"
+   },
+   "opts": [
+    "水",
+    "茶",
+    "米饭"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你哥哥多大？",
+     "en": "How old is your older brother?"
+    },
+    {
+     "s": "男",
+     "zh": "他二十岁，我十八岁。",
+     "en": "He is twenty and I am eighteen."
+    }
+   ],
+   "q": {
+    "zh": "哥哥多大？",
+    "en": "How old is the older brother?"
+   },
+   "opts": [
+    "二十岁",
+    "十八岁",
+    "十岁"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "今天星期几？",
+     "en": "What day is it today?"
+    },
+    {
+     "s": "女",
+     "zh": "今天星期三，明天星期四。",
+     "en": "Today is Wednesday; tomorrow is Thursday."
+    }
+   ],
+   "q": {
+    "zh": "今天星期几？",
+    "en": "What day is it today?"
+   },
+   "opts": [
+    "星期三",
+    "星期四",
+    "星期五"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你是老师吗？",
+     "en": "Are you a teacher?"
+    },
+    {
+     "s": "男",
+     "zh": "不是，我是医生。",
+     "en": "No, I am a doctor."
+    }
+   ],
+   "q": {
+    "zh": "他是做什么的？",
+    "en": "What does he do?"
+   },
+   "opts": [
+    "医生",
+    "老师",
+    "学生"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "这个多少钱？",
+     "en": "How much is this?"
+    },
+    {
+     "s": "女",
+     "zh": "一个三块，两个五块。",
+     "en": "Three yuan for one, five yuan for two."
+    }
+   ],
+   "q": {
+    "zh": "两个多少钱？",
+    "en": "How much are two?"
+   },
+   "opts": [
+    "五块",
+    "三块",
+    "六块"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你家有几口人？",
+     "en": "How many people are in your family?"
+    },
+    {
+     "s": "男",
+     "zh": "爸爸、妈妈和我。",
+     "en": "Dad, Mom and me."
+    }
+   ],
+   "q": {
+    "zh": "他家有几口人？",
+    "en": "How many people are in his family?"
+   },
+   "opts": [
+    "三口",
+    "两口",
+    "四口"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你明天去商店吗？",
+     "en": "Are you going to the shop tomorrow?"
+    },
+    {
+     "s": "女",
+     "zh": "不去，我在家看书。",
+     "en": "No, I will read at home."
+    }
+   ],
+   "q": {
+    "zh": "她明天做什么？",
+    "en": "What will she do tomorrow?"
+   },
+   "opts": [
+    "在家看书",
+    "去商店",
+    "去学校"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你认识他吗？",
+     "en": "Do you know him?"
+    },
+    {
+     "s": "男",
+     "zh": "认识，他是我朋友，不是我同学。",
+     "en": "Yes, he is my friend, not my classmate."
+    }
+   ],
+   "q": {
+    "zh": "他是男的什么人？",
+    "en": "Who is he to the man?"
+   },
+   "opts": [
+    "朋友",
+    "同学",
+    "老师"
+   ],
+   "pending": true
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "现在几点？",
+     "en": "What time is it now?"
+    },
+    {
+     "s": "女",
+     "zh": "十点，我们十一点吃饭吧。",
+     "en": "Ten. Let's eat at eleven."
+    }
+   ],
+   "q": {
+    "zh": "现在几点？",
+    "en": "What time is it now?"
+   },
+   "opts": [
+    "十点",
+    "十一点",
+    "十二点"
+   ],
+   "pending": true
   }
  ],
  "R1": [
