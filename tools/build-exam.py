@@ -3,7 +3,7 @@
 Pinyin is generated. The bank follows the layout of the official HSK 1 sample papers (4 listening parts and 4 reading parts, 5 questions each);
 the app draws one exam of 40 questions from it. Run:  python3 tools/build-exam.py
 """
-import json, os, sys
+import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pinyin_engine import Engine
 import levelcfg
@@ -245,6 +245,9 @@ def build_l3():
         full = e['zh'].replace('___', e['ans'])
         hint = lazy_pinyin(e['ans'], style=Style.TONE, v_to_u=True)[0]
         sentence_py = py(full)
+        light = lazy_pinyin(e['ans'], style=Style.NORMAL, v_to_u=True)[0]
+        if hint.lower() not in sentence_py.lower().replace(' ', '') and re.search(r'(?<![a-zü])' + light + r'(?![a-zü])', sentence_py.lower()):
+            hint = light   # the character is light in this word (打算 dǎsuan): the hint follows the sentence
         if hint.lower() not in sentence_py.lower().replace(' ', ''):
             die('W2 pinyin hint %s for %s is not in the sentence pinyin: %s' % (hint, e['ans'], sentence_py))
         out['W2'].append(dict(zh=e['zh'], full=full, ans=e['ans'], hint=hint, py=sentence_py, en=e['en']))
@@ -321,6 +324,9 @@ def build_l4():
         full = e['zh'].replace('___', e['ans'])
         hint = lazy_pinyin(e['ans'], style=Style.TONE, v_to_u=True)[0]
         sentence_py = py(full)
+        light = lazy_pinyin(e['ans'], style=Style.NORMAL, v_to_u=True)[0]
+        if hint.lower() not in sentence_py.lower().replace(' ', '') and re.search(r'(?<![a-zü])' + light + r'(?![a-zü])', sentence_py.lower()):
+            hint = light   # the character is light in this word (打算 dǎsuan): the hint follows the sentence
         if hint.lower() not in sentence_py.lower().replace(' ', ''):
             die('W2 pinyin hint %s for %s is not in the sentence pinyin: %s' % (hint, e['ans'], sentence_py))
         out['W2'].append(dict(zh=e['zh'], full=full, ans=e['ans'], hint=hint, py=sentence_py, en=e['en']))
@@ -398,6 +404,9 @@ def build_l5():
         full = e['zh'].replace('___', e['ans'])
         hint = lazy_pinyin(e['ans'], style=Style.TONE, v_to_u=True)[0]
         sentence_py = py(full)
+        light = lazy_pinyin(e['ans'], style=Style.NORMAL, v_to_u=True)[0]
+        if hint.lower() not in sentence_py.lower().replace(' ', '') and re.search(r'(?<![a-zü])' + light + r'(?![a-zü])', sentence_py.lower()):
+            hint = light   # the character is light in this word (打算 dǎsuan): the hint follows the sentence
         if hint.lower() not in sentence_py.lower().replace(' ', ''):
             die('W2 pinyin hint %s for %s is not in the sentence pinyin: %s' % (hint, e['ans'], sentence_py))
         out['W2'].append(dict(zh=e['zh'], full=full, ans=e['ans'], hint=hint, py=sentence_py, en=e['en']))

@@ -67,7 +67,6 @@
  {
   "id": "jianjian-shizhong-lianxu",
   "title": "渐渐, 始终 or 连续?",
-  "pending": true,
   "opts": ["渐渐", "始终", "连续"],
   "needs": ["jianjian"],
   "means": {
@@ -90,7 +89,6 @@
  {
   "id": "liji-jiangyao-shichang",
   "title": "立刻, 将要 or 时常?",
-  "pending": true,
   "opts": ["立刻", "将要", "时常"],
   "needs": ["shichang"],
   "means": {
@@ -113,7 +111,6 @@
  {
   "id": "yidan-yiner",
   "title": "一旦 or 因而?",
-  "pending": true,
   "opts": ["一旦", "因而"],
   "needs": ["yidan"],
   "means": {
@@ -134,7 +131,6 @@
  {
   "id": "bijing-buran",
   "title": "毕竟 or 不然?",
-  "pending": true,
   "opts": ["毕竟", "不然"],
   "needs": ["fanerr"],
   "means": {
@@ -155,7 +151,6 @@
  {
   "id": "bici-ruci",
   "title": "彼此 or 如此?",
-  "pending": true,
   "opts": ["彼此", "如此"],
   "needs": ["bici"],
   "means": {
@@ -176,7 +171,6 @@
  {
   "id": "suihou-cihou-zaici",
   "title": "随后, 此后 or 再次?",
-  "pending": true,
   "opts": ["随后", "此后", "再次"],
   "needs": ["suihou"],
   "means": {

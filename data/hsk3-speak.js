@@ -194,7 +194,7 @@ window.HSK3_SPEAK = {
     },
     {
      "zh": "打算",
-     "py": "dǎsuàn"
+     "py": "dǎsuan"
     },
     {
      "zh": "爬山",
@@ -216,7 +216,7 @@ window.HSK3_SPEAK = {
    "ai": [
     {
      "zh": "这个周末你有什么打算？",
-     "py": "Zhège zhōumò nǐ yǒu shénme dǎsuàn?",
+     "py": "Zhège zhōumò nǐ yǒu shénme dǎsuan?",
      "en": "What are your plans for this weekend?"
     },
     {
@@ -243,7 +243,7 @@ window.HSK3_SPEAK = {
    "you": [
     {
      "zh": "我还没有打算，你呢？",
-     "py": "Wǒ hái méiyǒu dǎsuàn, nǐ ne?",
+     "py": "Wǒ hái méiyǒu dǎsuan, nǐ ne?",
      "en": "I have no plan yet. What about you?"
     },
     {
@@ -890,6 +890,90 @@ window.HSK3_SPEAK = {
      "zh": "好的，谢谢你。",
      "py": "Hǎo de, xièxie nǐ.",
      "en": "Okay, thank you."
+    }
+   ],
+   "scene": "school"
+  },
+  {
+   "id": "library",
+   "glyph": "借",
+   "title": "Borrow books at the library",
+   "sub": "Study, 5 turns",
+   "goals": [
+    "Say what kind of book you want",
+    "Show your card and ask how many you can borrow",
+    "Ask what happens if you need longer",
+    "Thank the librarian"
+   ],
+   "words": [
+    {
+     "zh": "借",
+     "py": "jiè"
+    },
+    {
+     "zh": "还",
+     "py": "hái"
+    },
+    {
+     "zh": "历史",
+     "py": "lìshǐ"
+    },
+    {
+     "zh": "最多",
+     "py": "zuì duō"
+    },
+    {
+     "zh": "网上",
+     "py": "wǎngshàng"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "你好，你想借什么书？",
+     "py": "Nǐ hǎo, nǐ xiǎng jiè shénme shū?",
+     "en": "Hello, what book would you like to borrow?"
+    },
+    {
+     "zh": "历史书在二楼。你带借书卡了吗？",
+     "py": "Lìshǐ shū zài èr lóu. Nǐ dài jiè shū kǎ le ma?",
+     "en": "History books are on the 2nd floor. Did you bring your library card?"
+    },
+    {
+     "zh": "每次最多可以借五本，一个月以后要还回来。",
+     "py": "Měi cì zuì duō kěyǐ jiè wǔ běn, yí ge yuè yǐhòu yào hái huílái.",
+     "en": "You can borrow at most 5 each time, and you must bring them back after a month."
+    },
+    {
+     "zh": "没关系，你可以在网上再借一个月。",
+     "py": "Méiguānxi, nǐ kěyǐ zài wǎngshàng zài jiè yí ge yuè.",
+     "en": "No problem, you can borrow them for another month online."
+    },
+    {
+     "zh": "不客气，看完了就还回来吧。",
+     "py": "Bú kèqi, kàn wán le jiù hái huílái ba.",
+     "en": "You are welcome. Bring them back when you have finished."
+    }
+   ],
+   "you": [
+    {
+     "zh": "我想借几本关于中国历史的书。",
+     "py": "Wǒ xiǎng jiè jǐ běn guānyú Zhōngguó lìshǐ de shū.",
+     "en": "I would like to borrow some books about Chinese history."
+    },
+    {
+     "zh": "带了，在这儿。我可以借几本？",
+     "py": "Dài le, zài zhèr. Wǒ kěyǐ jiè jǐ běn?",
+     "en": "Yes, here it is. How many can I borrow?"
+    },
+    {
+     "zh": "如果一个月看不完，怎么办？",
+     "py": "Rúguǒ yí ge yuè kàn bù wán, zěnmebàn?",
+     "en": "What if I cannot finish them in a month?"
+    },
+    {
+     "zh": "太好了，谢谢你！",
+     "py": "Tài hǎo le, xièxie nǐ!",
+     "en": "Great, thank you!"
     }
    ],
    "scene": "school"

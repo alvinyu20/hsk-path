@@ -1093,7 +1093,7 @@ window.HSK4_LISTEN = {
   },
   {
    "zh": "周末我们打算去参观一家工厂。",
-   "py": "Zhōumò wǒmen dǎsuàn qù cānguān yì jiā gōngchǎng.",
+   "py": "Zhōumò wǒmen dǎsuan qù cānguān yì jiā gōngchǎng.",
    "en": "This weekend we plan to visit a factory.",
    "words": [
     {
@@ -1108,7 +1108,7 @@ window.HSK4_LISTEN = {
     },
     {
      "zh": "打算",
-     "py": "dǎsuàn",
+     "py": "dǎsuan",
      "key": "dasuan"
     },
     {
@@ -2076,7 +2076,7 @@ window.HSK4_LISTEN = {
   },
   {
    "zh": "我打算先去超市，然后回家做饭。",
-   "py": "Wǒ dǎsuàn xiān qù chāoshì, ránhòu huí jiā zuòfàn.",
+   "py": "Wǒ dǎsuan xiān qù chāoshì, ránhòu huí jiā zuòfàn.",
    "en": "I plan to go to the supermarket first, and then go home to cook.",
    "words": [
     {
@@ -2086,7 +2086,7 @@ window.HSK4_LISTEN = {
     },
     {
      "zh": "打算",
-     "py": "dǎsuàn",
+     "py": "dǎsuan",
      "key": "dasuan"
     },
     {
@@ -2678,6 +2678,889 @@ window.HSK4_LISTEN = {
    "notes": [
     "好听 hǎotīng: 好 only dips before the high 听.",
     "唱歌 chàng gē: a fall, then a high tone."
+   ]
+  },
+  {
+   "zh": "由于天气原因，航班推迟了两个小时。",
+   "py": "Yóuyú tiānqì yuányīn, hángbān tuīchí le liǎng ge xiǎoshí.",
+   "en": "Because of the weather, the flight was delayed by 2 hours.",
+   "words": [
+    {
+     "zh": "由于",
+     "py": "yóuyú",
+     "key": "youyu"
+    },
+    {
+     "zh": "天气",
+     "py": "tiānqì",
+     "key": "tianqi"
+    },
+    {
+     "zh": "原因",
+     "py": "yuányīn",
+     "key": "yuanyin"
+    },
+    {
+     "zh": "航班",
+     "py": "hángbān",
+     "key": "hangban"
+    },
+    {
+     "zh": "推迟",
+     "py": "tuīchí",
+     "key": "tuichi"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "两",
+     "py": "liǎng",
+     "key": "liang"
+    },
+    {
+     "zh": "个",
+     "py": "gè",
+     "key": "ge"
+    },
+    {
+     "zh": "小时",
+     "py": "xiǎoshí",
+     "key": "xiaoshi"
+    }
+   ],
+   "notes": [
+    "由于 yóuyú: two rising tones.",
+    "推迟 tuīchí: high and flat, then a rise."
+   ]
+  },
+  {
+   "zh": "这次考试的结果让大家都很吃惊。",
+   "py": "Zhè cì kǎoshì de jiéguǒ ràng dàjiā dōu hěn chījīng.",
+   "en": "The results of this exam surprised everyone.",
+   "words": [
+    {
+     "zh": "这",
+     "py": "zhè",
+     "key": "zhe"
+    },
+    {
+     "zh": "次",
+     "py": "cì",
+     "key": "ci"
+    },
+    {
+     "zh": "考试",
+     "py": "kǎoshì",
+     "key": "kaoshi"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "结果",
+     "py": "jiéguǒ",
+     "key": "jieguo"
+    },
+    {
+     "zh": "让",
+     "py": "ràng",
+     "key": "rang"
+    },
+    {
+     "zh": "大家",
+     "py": "dàjiā",
+     "key": "dajia"
+    },
+    {
+     "zh": "都",
+     "py": "dōu",
+     "key": "dou"
+    },
+    {
+     "zh": "很",
+     "py": "hěn",
+     "key": "hen"
+    },
+    {
+     "zh": "吃惊",
+     "py": "chījīng",
+     "key": "chijing"
+    }
+   ],
+   "notes": [
+    "结果 jiéguǒ: a rise, then a dip.",
+    "吃惊 chījīng: two high flat tones."
+   ]
+  },
+  {
+   "zh": "你可以帮我翻译一下这份材料吗？",
+   "py": "Nǐ kěyǐ bāng wǒ fānyì yíxià zhè fèn cáiliào ma?",
+   "en": "Can you translate this material for me?",
+   "words": [
+    {
+     "zh": "你",
+     "py": "nǐ",
+     "key": "ni"
+    },
+    {
+     "zh": "可以",
+     "py": "kěyǐ",
+     "key": "keyi"
+    },
+    {
+     "zh": "帮",
+     "py": "bāng",
+     "key": "bang"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "翻译",
+     "py": "fānyì",
+     "key": "fanyi"
+    },
+    {
+     "zh": "一下",
+     "py": "yíxià",
+     "key": "yixia"
+    },
+    {
+     "zh": "这",
+     "py": "zhè",
+     "key": "zhe"
+    },
+    {
+     "zh": "份",
+     "py": "fèn",
+     "key": "fen"
+    },
+    {
+     "zh": "材料",
+     "py": "cáiliào",
+     "key": "cailiao"
+    },
+    {
+     "zh": "吗",
+     "py": "ma",
+     "key": "ma"
+    }
+   ],
+   "notes": [
+    "翻译 fānyì: high and flat, then a fall.",
+    "材料 cáiliào: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "他的性格很活泼，大家都喜欢他。",
+   "py": "Tā de xìnggé hěn huópō, dàjiā dōu xǐhuan tā.",
+   "en": "He has a lively personality, and everyone likes him.",
+   "words": [
+    {
+     "zh": "他",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "性格",
+     "py": "xìnggé",
+     "key": "xingge"
+    },
+    {
+     "zh": "很",
+     "py": "hěn",
+     "key": "hen"
+    },
+    {
+     "zh": "活泼",
+     "py": "huópō",
+     "key": "huopo"
+    },
+    {
+     "zh": "大家",
+     "py": "dàjiā",
+     "key": "dajia"
+    },
+    {
+     "zh": "都",
+     "py": "dōu",
+     "key": "dou"
+    },
+    {
+     "zh": "喜欢",
+     "py": "xǐhuan",
+     "key": "xihuan"
+    },
+    {
+     "zh": "他",
+     "py": "tā",
+     "key": "ta"
+    }
+   ],
+   "notes": [
+    "性格 xìnggé: a fall, then a rise.",
+    "活泼 huópō: a rise, then a high flat tone (often said huópo)."
+   ]
+  },
+  {
+   "zh": "我们应该节约用水。",
+   "py": "Wǒmen yīnggāi jiéyuē yòng shuǐ.",
+   "en": "We should save water.",
+   "words": [
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "key": "women"
+    },
+    {
+     "zh": "应该",
+     "py": "yīnggāi",
+     "key": "yinggai"
+    },
+    {
+     "zh": "节约",
+     "py": "jiéyuē",
+     "key": "jieyue"
+    },
+    {
+     "zh": "用",
+     "py": "yòng",
+     "key": "yong"
+    },
+    {
+     "zh": "水",
+     "py": "shuǐ",
+     "key": "shui"
+    }
+   ],
+   "notes": [
+    "应该 yīnggāi: two high flat tones.",
+    "节约 jiéyuē: a rise, then a high flat tone."
+   ]
+  },
+  {
+   "zh": "他打算明年去国外留学。",
+   "py": "Tā dǎsuan míngnián qù guówài liúxué.",
+   "en": "He plans to study abroad next year.",
+   "words": [
+    {
+     "zh": "他",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "打算",
+     "py": "dǎsuan",
+     "key": "dasuan"
+    },
+    {
+     "zh": "明年",
+     "py": "míngnián",
+     "key": "mingnian"
+    },
+    {
+     "zh": "去",
+     "py": "qù",
+     "key": "qu"
+    },
+    {
+     "zh": "国外",
+     "py": "guówài",
+     "key": "guowai"
+    },
+    {
+     "zh": "留学",
+     "py": "liúxué",
+     "key": "liuxue"
+    }
+   ],
+   "notes": [
+    "打算 dǎsuan: 算 is light.",
+    "留学 liúxué: two rising tones."
+   ]
+  },
+  {
+   "zh": "这家公司的工资虽然不高，但是环境很好。",
+   "py": "Zhè jiā gōngsī de gōngzī suīrán bù gāo, dànshì huánjìng hěn hǎo.",
+   "en": "The pay at this company is not high, but the environment is good.",
+   "words": [
+    {
+     "zh": "这",
+     "py": "zhè",
+     "key": "zhe"
+    },
+    {
+     "zh": "家",
+     "py": "jiā",
+     "key": "jia"
+    },
+    {
+     "zh": "公司",
+     "py": "gōngsī",
+     "key": "gongsi"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "工资",
+     "py": "gōngzī",
+     "key": "gongzi"
+    },
+    {
+     "zh": "虽然",
+     "py": "suīrán",
+     "key": "suiran"
+    },
+    {
+     "zh": "不",
+     "py": "bù",
+     "key": "bu"
+    },
+    {
+     "zh": "高",
+     "py": "gāo",
+     "key": "gao"
+    },
+    {
+     "zh": "但是",
+     "py": "dànshì",
+     "key": "danshi"
+    },
+    {
+     "zh": "环境",
+     "py": "huánjìng",
+     "key": "huanjing"
+    },
+    {
+     "zh": "很",
+     "py": "hěn",
+     "key": "hen"
+    },
+    {
+     "zh": "好",
+     "py": "hǎo",
+     "key": "hao"
+    }
+   ],
+   "notes": [
+    "工资 gōngzī: two high flat tones.",
+    "环境 huánjìng: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "请把垃圾扔到垃圾桶里。",
+   "py": "Qǐng bǎ lājī rēng dào lājītǒng lǐ.",
+   "en": "Please throw the rubbish into the bin.",
+   "words": [
+    {
+     "zh": "请",
+     "py": "qǐng",
+     "key": "qing"
+    },
+    {
+     "zh": "把",
+     "py": "bǎ",
+     "key": "ba"
+    },
+    {
+     "zh": "垃圾",
+     "py": "lājī",
+     "key": "laji"
+    },
+    {
+     "zh": "扔",
+     "py": "rēng",
+     "key": "reng"
+    },
+    {
+     "zh": "到",
+     "py": "dào",
+     "key": "dao"
+    },
+    {
+     "zh": "垃圾桶",
+     "py": "lājītǒng",
+     "key": "lajitong"
+    },
+    {
+     "zh": "里",
+     "py": "lǐ",
+     "key": "li"
+    }
+   ],
+   "notes": [
+    "垃圾 lājī: two high flat tones.",
+    "扔 rēng: high and flat."
+   ]
+  },
+  {
+   "zh": "我们俩的看法完全不同。",
+   "py": "Wǒmen liǎ de kànfǎ wánquán bùtóng.",
+   "en": "The two of us have completely different views.",
+   "words": [
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "key": "women"
+    },
+    {
+     "zh": "俩",
+     "py": "liǎ",
+     "key": "lia"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "看法",
+     "py": "kànfǎ",
+     "key": "kanfa"
+    },
+    {
+     "zh": "完全",
+     "py": "wánquán",
+     "key": "wanquan"
+    },
+    {
+     "zh": "不同",
+     "py": "bùtóng",
+     "key": "butong"
+    }
+   ],
+   "notes": [
+    "完全 wánquán: two rising tones.",
+    "俩 liǎ: \"the two of\", a dip."
+   ]
+  },
+  {
+   "zh": "看到这个消息，她激动得哭了。",
+   "py": "Kàn dào zhège xiāoxi, tā jīdòng de kū le.",
+   "en": "When she saw the news, she was so moved she cried.",
+   "words": [
+    {
+     "zh": "看",
+     "py": "kàn",
+     "key": "kan"
+    },
+    {
+     "zh": "到",
+     "py": "dào",
+     "key": "dao"
+    },
+    {
+     "zh": "这个",
+     "py": "zhège",
+     "key": "zhege"
+    },
+    {
+     "zh": "消息",
+     "py": "xiāoxi",
+     "key": "xiaoxi"
+    },
+    {
+     "zh": "她",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "激动",
+     "py": "jīdòng",
+     "key": "jidong"
+    },
+    {
+     "zh": "得",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "哭",
+     "py": "kū",
+     "key": "ku"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    }
+   ],
+   "notes": [
+    "消息 xiāoxi: 息 is light.",
+    "激动 jīdòng: high and flat, then a fall."
+   ]
+  },
+  {
+   "zh": "这里禁止停车。",
+   "py": "Zhèlǐ jìnzhǐ tíngchē.",
+   "en": "Parking is forbidden here.",
+   "words": [
+    {
+     "zh": "这里",
+     "py": "zhèlǐ",
+     "key": "zheli"
+    },
+    {
+     "zh": "禁止",
+     "py": "jìnzhǐ",
+     "key": "jinzhi"
+    },
+    {
+     "zh": "停车",
+     "py": "tíngchē",
+     "key": "tingche"
+    }
+   ],
+   "notes": [
+    "禁止 jìnzhǐ: a fall, then a dip.",
+    "停车 tíngchē: a rise, then a high flat tone."
+   ]
+  },
+  {
+   "zh": "他每天坚持锻炼身体。",
+   "py": "Tā měitiān jiānchí duànliàn shēntǐ.",
+   "en": "He keeps up his exercise every day.",
+   "words": [
+    {
+     "zh": "他",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "每天",
+     "py": "měitiān",
+     "key": "meitian"
+    },
+    {
+     "zh": "坚持",
+     "py": "jiānchí",
+     "key": "jianchi"
+    },
+    {
+     "zh": "锻炼",
+     "py": "duànliàn",
+     "key": "duanlian"
+    },
+    {
+     "zh": "身体",
+     "py": "shēntǐ",
+     "key": "shenti"
+    }
+   ],
+   "notes": [
+    "坚持 jiānchí: high and flat, then a rise.",
+    "锻炼 duànliàn: two falling tones."
+   ]
+  },
+  {
+   "zh": "我们提前十分钟到了机场。",
+   "py": "Wǒmen tíqián shí fēnzhōng dào le jīchǎng.",
+   "en": "We arrived at the airport 10 minutes early.",
+   "words": [
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "key": "women"
+    },
+    {
+     "zh": "提前",
+     "py": "tíqián",
+     "key": "tiqian"
+    },
+    {
+     "zh": "十",
+     "py": "shí",
+     "key": "shi"
+    },
+    {
+     "zh": "分钟",
+     "py": "fēnzhōng",
+     "key": "fenzhong"
+    },
+    {
+     "zh": "到",
+     "py": "dào",
+     "key": "dao"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "机场",
+     "py": "jīchǎng",
+     "key": "jichang"
+    }
+   ],
+   "notes": [
+    "提前 tíqián: two rising tones.",
+    "机场 jīchǎng: high and flat, then a dip."
+   ]
+  },
+  {
+   "zh": "这本小说的内容非常精彩。",
+   "py": "Zhè běn xiǎoshuō de nèiróng fēicháng jīngcǎi.",
+   "en": "The story of this novel is wonderful.",
+   "words": [
+    {
+     "zh": "这",
+     "py": "zhè",
+     "key": "zhe"
+    },
+    {
+     "zh": "本",
+     "py": "běn",
+     "key": "ben"
+    },
+    {
+     "zh": "小说",
+     "py": "xiǎoshuō",
+     "key": "xiaoshuo"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "内容",
+     "py": "nèiróng",
+     "key": "neirong"
+    },
+    {
+     "zh": "非常",
+     "py": "fēicháng",
+     "key": "feichang"
+    },
+    {
+     "zh": "精彩",
+     "py": "jīngcǎi",
+     "key": "jingcai"
+    }
+   ],
+   "notes": [
+    "内容 nèiróng: a fall, then a rise.",
+    "精彩 jīngcǎi: high and flat, then a dip."
+   ]
+  },
+  {
+   "zh": "你好像误会我的意思了。",
+   "py": "Nǐ hǎoxiàng wùhuì wǒ de yìsi le.",
+   "en": "You seem to have misunderstood what I meant.",
+   "words": [
+    {
+     "zh": "你",
+     "py": "nǐ",
+     "key": "ni"
+    },
+    {
+     "zh": "好像",
+     "py": "hǎoxiàng",
+     "key": "haoxiang"
+    },
+    {
+     "zh": "误会",
+     "py": "wùhuì",
+     "key": "wuhui"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "意思",
+     "py": "yìsi",
+     "key": "yisi"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    }
+   ],
+   "notes": [
+    "误会 wùhuì: two falling tones.",
+    "意思 yìsi: 思 is light."
+   ]
+  },
+  {
+   "zh": "她把房间收拾得很干净。",
+   "py": "Tā bǎ fángjiān shōushi de hěn gānjìng.",
+   "en": "She tidied the room and made it very clean.",
+   "words": [
+    {
+     "zh": "她",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "把",
+     "py": "bǎ",
+     "key": "ba"
+    },
+    {
+     "zh": "房间",
+     "py": "fángjiān",
+     "key": "fangjian"
+    },
+    {
+     "zh": "收拾",
+     "py": "shōushi",
+     "key": "shoushi"
+    },
+    {
+     "zh": "得",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "很",
+     "py": "hěn",
+     "key": "hen"
+    },
+    {
+     "zh": "干净",
+     "py": "gānjìng",
+     "key": "ganjing"
+    }
+   ],
+   "notes": [
+    "收拾 shōushi: 拾 is light.",
+    "干净 gānjìng: high and flat, then a fall."
+   ]
+  },
+  {
+   "zh": "如果你有任何问题，可以给我打电话。",
+   "py": "Rúguǒ nǐ yǒu rènhé wèntí, kěyǐ gěi wǒ dǎ diànhuà.",
+   "en": "If you have any questions, you can phone me.",
+   "words": [
+    {
+     "zh": "如果",
+     "py": "rúguǒ",
+     "key": "ruguo"
+    },
+    {
+     "zh": "你",
+     "py": "nǐ",
+     "key": "ni"
+    },
+    {
+     "zh": "有",
+     "py": "yǒu",
+     "key": "you"
+    },
+    {
+     "zh": "任何",
+     "py": "rènhé",
+     "key": "renhe"
+    },
+    {
+     "zh": "问题",
+     "py": "wèntí",
+     "key": "wenti"
+    },
+    {
+     "zh": "可以",
+     "py": "kěyǐ",
+     "key": "keyi"
+    },
+    {
+     "zh": "给",
+     "py": "gěi",
+     "key": "gei"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "打电话",
+     "py": "dǎ diànhuà",
+     "key": "dadianhua"
+    }
+   ],
+   "notes": [
+    "任何 rènhé: a fall, then a rise.",
+    "电话 diànhuà: two falling tones."
+   ]
+  },
+  {
+   "zh": "这个城市的交通越来越方便了。",
+   "py": "Zhège chéngshì de jiāotōng yuè lái yuè fāngbiàn le.",
+   "en": "Transport in this city is getting more and more convenient.",
+   "words": [
+    {
+     "zh": "这个",
+     "py": "zhège",
+     "key": "zhege"
+    },
+    {
+     "zh": "城市",
+     "py": "chéngshì",
+     "key": "chengshi"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "交通",
+     "py": "jiāotōng",
+     "key": "jiaotong"
+    },
+    {
+     "zh": "越",
+     "py": "yuè",
+     "key": "yue"
+    },
+    {
+     "zh": "来",
+     "py": "lái",
+     "key": "lai"
+    },
+    {
+     "zh": "越",
+     "py": "yuè",
+     "key": "yue"
+    },
+    {
+     "zh": "方便",
+     "py": "fāngbiàn",
+     "key": "fangbian"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    }
+   ],
+   "notes": [
+    "交通 jiāotōng: two high flat tones.",
+    "方便 fāngbiàn: high and flat, then a fall."
    ]
   }
  ],
@@ -4661,7 +5544,7 @@ window.HSK4_LISTEN = {
    "zh": "打算",
    "t": [
     3,
-    4
+    5
    ]
   },
   {
@@ -5039,7 +5922,7 @@ window.HSK4_LISTEN = {
    "zh": "关系",
    "t": [
     1,
-    4
+    5
    ]
   },
   {
@@ -10247,7 +11130,7 @@ window.HSK4_LISTEN = {
    "zh": "态度",
    "t": [
     4,
-    4
+    5
    ]
   },
   {

@@ -1,4 +1,4 @@
-# Sentences, batch 8 of 8 (166 sentences)
+# Sentences, batch 8 of 8 (176 sentences)
 
 Copy everything below the line.
 
@@ -184,3 +184,13 @@ Sentences (Chinese / English):
 164. 请你听一下。  /  Please listen.
 165. 这里有一点茶。  /  There is a little tea here.
 166. 有的人不在家。  /  Some people are not at home.
+167. 这个苹果很好吃。  /  This apple is very tasty.
+168. 这个是我的。  /  This one is mine.
+169. 我不喜欢那个。  /  I do not like that one.
+170. 你要哪个？  /  Which one do you want?
+171. 哪个是你的？  /  Which one is yours?
+172. 这本书怎么样？  /  What is this book like?
+173. 我们去吃饭吧。  /  Let us go and eat.
+174. 你们好！  /  Hello, all of you!
+175. 你们几点吃饭？  /  What time do you eat?
+176. 他们在家。  /  They are at home.

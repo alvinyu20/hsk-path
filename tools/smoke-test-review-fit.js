@@ -1,0 +1,50 @@
+/* Browser test: on a phone, an answered Review card still fits above the tab bar (the phone layout does not scroll, so anything below is cut off),
+ * at the height an iPhone Home Screen app really has (844 minus ~80px of status bar and home bar) and with the mastery line showing; and a Say it
+ * card whose English is shared with another word (两 / 二 "two") shows its example with the word blanked, so the two can be told apart.
+ * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-review-fit.js */
+const path = require('path');
+const { chromium } = require('playwright');
+const root = path.join(__dirname, '..');
+const server = require('./test-static').server(root);
+let failures = 0;
+const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };
+(async () => {
+  await new Promise(r => server.listen(0, r));
+  const site = 'http://127.0.0.1:' + server.address().port + '/';
+  const browser = await chromium.launch();
+  for (const [it, typed] of [['高兴#h', ''], ['两#p', 'gao1xing4'], ['你好#p', 'ni3']]) {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 763 }, isMobile: true, hasTouch: true });
+    await ctx.addInitScript(() => { window.SHANLU_MUTE_SFX = true; if (!localStorage.getItem('shanlu-person')) localStorage.setItem('shanlu-person', JSON.stringify({ prefs: { typT: { v: 1, at: 1 } } })); });
+    const page = await ctx.newPage(); const errors = [];
+    page.on('pageerror', e => errors.push(String(e)));
+    await page.goto(site); await page.waitForSelector('.app'); await page.waitForTimeout(300);
+    await page.evaluate((it) => { const s = window.shanlu; s.go('review'); s.lapsed = {}; s.rvKey = null; s.setState({ rq: [it], rtotal: 1, rdone: 0, rstep: 0, rcomplete: false, qchecked: false, qchoice: null, qtyped: '', qfeed: '' }); }, it);
+    await page.waitForSelector('.rev .q-card');
+    const zh = it.split('#')[0];
+    if (it.endsWith('#p')) {
+      const rival = await page.evaluate((z) => window.shanlu.testApi.hasRival(z), zh);
+      const cue = await page.locator('.q-cue').count() ? await page.locator('.q-cue').innerText() : '';
+      if (zh === '两') check(rival && /＿＿/.test(cue) && cue.indexOf('两') < 0, 'Say it for 两 shows its example with the word blanked (' + cue + ')');
+      else check(!rival === !cue, 'Say it for ' + zh + ' shows a blanked example only when another word shares its English (' + (cue || 'none') + ')');
+      await page.fill('#answer-input', typed); await page.keyboard.press('Enter');
+    } else {
+      await page.locator('.rev .opt').nth(2).click();
+      if (await page.locator('.rev button', { hasText: /^Check$/ }).count()) await page.locator('.rev button', { hasText: /^Check$/ }).click();
+    }
+    await page.evaluate(() => window.shanlu.setState({ rlast: { zh: '高兴', from: 54, to: 60 } }));   // the mastery line, as after a few cards
+    await page.waitForSelector('.rev .fb');
+    await page.waitForTimeout(300);
+    const m = await page.evaluate(() => {
+      const nav = document.querySelector('.bnav, .tabbar, nav'); const top = nav ? nav.getBoundingClientRect().top : innerHeight;
+      const fb = document.querySelector('.rev .fb').getBoundingClientRect().bottom;
+      const rep = document.querySelector('.rev .fb .report').getBoundingClientRect().bottom;
+      const trk = document.querySelector('.rev .trk-flag'); return { top: Math.round(top), fb: Math.round(fb), rep: Math.round(rep), trk: trk ? Math.round(trk.getBoundingClientRect().bottom) : 0 };
+    });
+    check(m.fb <= m.top && m.rep <= m.top && m.trk <= m.top, it + ': the answer box, Report a mistake and Mark as tricky are above the tab bar (' + JSON.stringify(m) + ')');
+    check(errors.length === 0, it + ': no page errors' + (errors.length ? ': ' + errors[0] : ''));
+    await ctx.close();
+  }
+  await browser.close(); server.close();
+  console.log(failures ? failures + ' review fit check(s) failed' : 'all review fit checks passed');
+  process.exit(failures ? 1 : 0);
+})();

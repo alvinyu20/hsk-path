@@ -58,6 +58,23 @@ def lesson_ids(n):
     return ids
 
 
+MW_READ = {'扇': ('shān', 'shàn')}   # as a measure word 扇 is shàn (一扇门 yí shàn mén); the HSK 5 word 扇 is the verb shān (pinyin-overrides.tsv)
+
+
+def mw_py(py, a):
+    """Fix the reading of a measure word that the engine reads as another word, and 一 before it (yì → yí before a falling tone)."""
+    if a not in MW_READ or not py:
+        return py
+    old, new = MW_READ[a]
+    toks = py.split(' ')
+    for i, t in enumerate(toks):
+        if t.lower().strip(',.?!') == old:
+            toks[i] = t.replace(old, new).replace(old.capitalize(), new.capitalize())
+            if i and toks[i - 1].lower() == 'yì' and any(ch in new for ch in 'àèìòùǜ'):   # 一 rises before a falling tone
+                toks[i - 1] = toks[i - 1].replace('yì', 'yí').replace('Yì', 'Yí')
+    return ' '.join(toks)
+
+
 def measure_words(extra):
     """Measure words (content/measure-words.json): mws = the measure words (zh, lv, near = look-alikes used as wrong options first, means);
     cards = a phrase with the measure word as the [gap], its level and English, and `also` (other measure words that are just as right)."""
@@ -77,7 +94,7 @@ def measure_words(extra):
         for x in m['near']:
             if x not in by or x == m['zh']:
                 err(w + ': near %s is not another measure word' % x)
-        mws.append({'zh': m['zh'], 'lv': lv, 'py': eng5.word_py(m['zh']).split(' / ')[0], 'near': m['near'], 'means': m['means']})
+        mws.append({'zh': m['zh'], 'lv': lv, 'py': MW_READ[m['zh']][1] if m['zh'] in MW_READ else eng5.word_py(m['zh']).split(' / ')[0], 'near': m['near'], 'means': m['means']})
     cards = []
     seen = set()
     for i, c in enumerate(d['cards'], 1):
@@ -111,7 +128,7 @@ def measure_words(extra):
         if c.get('pending') and not os.environ.get('SHANLU_PENDING'):
             continue   # a new card waits off the site (checked all the same) until its review is applied
         cards.append({'lv': n, 'zh': full, 'pre': pre, 'post': post, 'a': a, 'also': c.get('also', []), 'en': c['en'], 'w': lw,
-                      'py': eng.sentence(full)[0].rstrip('.'), 'preQ': eng.sentence(pre)[0].rstrip('.') if CJK.search(pre) else '',
+                      'py': mw_py(eng.sentence(full)[0].rstrip('.'), a), 'preQ': eng.sentence(pre)[0].rstrip('.') if CJK.search(pre) else '',
                       'postQ': (lambda q: q[:1].lower() + q[1:])(eng.sentence(post)[0].rstrip('.')) if CJK.search(post) else ''})
     return {'mws': mws, 'cards': cards}
 

@@ -34,7 +34,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.evaluate(() => window.shanlu.go('games')); await page.waitForSelector('.gm');
     if (vp.width < 600) check((await page.locator('.navsub .subl').allInnerTexts()).join('|') === 'Path|Library|Games' && (await page.locator('.navsub .subl.on').innerText()).trim() === 'Games', 'Learn lists Path, Library and Games, with Games lit' + tag);
     const tiles = await page.locator('.gm-tile .gm-tn').allInnerTexts();
-    check(await page.locator('.top h1').innerText() === 'Games' && tiles.join('|') === 'Tell them apart|Measure words|Quick-fire numbers', 'the hub has a tile for each game (' + tiles.join(', ') + ')' + tag);
+    check(await page.locator('.top h1').innerText() === 'Games' && tiles.join('|') === 'Tell them apart|Measure words|Quick-fire numbers|Fast speech', 'the hub has a tile for each game (' + tiles.join(', ') + ')' + tag);
     // Tell them apart: its page; a locked set is folded away until asked for
     await tap(page.locator('.gm-tile', { hasText: 'Tell them apart' }));
     await page.waitForSelector('.gm-head');

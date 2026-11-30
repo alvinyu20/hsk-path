@@ -4370,3 +4370,23 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .gm-fsnote{font-size:15px}
 .gm-fsb{display:flex;flex-direction:column;gap:6px;flex-shrink:0}
 .gm-fsb .fc2{min-height:36px;padding:0 14px}
+/* Say it: the blanked example that tells two same-meaning words apart (快乐 / 高兴) */
+.q-cue{margin:-4px 0 12px;font-size:16px;text-align:center;line-height:1.4}
+.q-cue .zh{font-size:19px}
+/* Review on a phone, once a checked card is answered: the card shrinks so the answer box, Report a mistake and Mark as tricky fit above the
+   tab bar (the phone layout does not scroll; an iPhone Home Screen app loses ~80px to the status bar and home bar). */
+@media (max-width:720px){
+  .app.am .rev.ckd .q-card{padding:8px 14px 10px;gap:6px}
+  .app.am .rev.ckd .q-card .kick{display:none}
+  .app.am .rev.ckd .q-prompt{font-size:16px}
+  .app.am .rev.ckd .q-big{font-size:clamp(22px,3.6dvh,30px)}
+  .app.am .rev.ckd .q-big.zh{font-size:clamp(34px,6dvh,52px)}
+  .app.am .rev.ckd .listen{width:48px;height:48px;flex:none}
+  .app.am .rev.ckd .listen svg{width:24px;height:24px}
+  .app.am .rev.ckd .q-card .opts{gap:5px}
+  .app.am .rev.ckd .q-card .opt{min-height:0;padding-top:6px;padding-bottom:6px;font-size:16px;border-bottom-width:3px}
+  .app.am .rev.ckd .q-card .opt .zh{font-size:22px}
+  .app.am .rev.ckd .q-cue{display:none}
+  .app.am .rev.ckd .inp{min-height:0;padding-top:8px;padding-bottom:8px}
+  .app.am .rev .trk-flag{margin-top:2px;padding:3px 10px;font-size:13px}
+}

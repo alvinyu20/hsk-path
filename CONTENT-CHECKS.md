@@ -457,3 +457,21 @@ Nothing else was flagged, so all 180 went live.
 
 ### 29 Nov 2026, DeepSeek review: unseen round 3, HSK 1 and HSK 3
 DeepSeek read both packs and raised nothing.
+
+### 30 Nov 2026, DeepSeek review: Fast speech, Tell them apart HSK 4–5, measure words, clips, scenes (C3, C4, D1)
+Taken:
+- Pinyin light tones 打算 dǎsuan, 态度 tàidu, 关系 guānxi, 道理 dàoli, now in `pinyin-overrides.tsv`, so they change everywhere. An HSK 4 W2 hint (算 in 打算) now follows the light tone.
+- Measure word 扇 is shàn, so 一扇 reads yí shàn. The HSK 5 word 扇 "to fan" stays shān, so the fix is `MW_READ` in build-games.py, not the overrides.
+- "Also right" answers added: 个 for 那位先生, 两间房间 and 一家饭馆, and 片 for 一朵云. 支 and 身 are not measure words in the game, so they can never be options.
+- Tell them apart: 到底 with 吗 is possible, so the note no longer says "not with 吗".
+- Fast speech: the 这个 note uses zhèige rather than "jeige", and says "in the north, many people". The 不知道 note now says 道 keeps its falling tone.
+- HSK 5 bargain scene: now 我们的东西都是最好的，别的地方卖的是假的.
+
+Changed differently:
+- HSK 4 tour scene: DeepSeek suggested 价格包括…, but 包括 is HSK 5. It is now 每人八千块，机票、宾馆和门票都算在里面.
+
+Not changed:
+- 一杯牛奶: the English already says "a glass of milk".
+
+Everything else counted as approved, and all of it went live.
+

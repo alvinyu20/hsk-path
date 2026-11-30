@@ -895,6 +895,258 @@ window.HSK5_SPEAK = {
    "scene": "meeting"
   },
   {
+   "id": "results",
+   "glyph": "绩",
+   "title": "Talk about your exam results",
+   "sub": "Study, 5 turns",
+   "goals": [
+    "Say how you feel about your result",
+    "Explain your problem with the writing part",
+    "Ask for book suggestions",
+    "Thank the teacher and promise to prepare"
+   ],
+   "words": [
+    {
+     "zh": "成绩",
+     "py": "chéngjì"
+    },
+    {
+     "zh": "失望",
+     "py": "shīwàng"
+    },
+    {
+     "zh": "足够",
+     "py": "zúgòu"
+    },
+    {
+     "zh": "参考",
+     "py": "cānkǎo"
+    },
+    {
+     "zh": "推荐",
+     "py": "tuījiàn"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "请坐。这次考试你觉得怎么样？",
+     "py": "Qǐng zuò. Zhè cì kǎoshì nǐ juéde zěnmeyàng?",
+     "en": "Have a seat. How do you think this exam went?"
+    },
+    {
+     "zh": "你的阅读部分很好，主要是写作丢了不少分。",
+     "py": "Nǐ de yuèdú bùfen hěn hǎo, zhǔyào shì xiězuò diū le bù shǎo fēn.",
+     "en": "Your reading part was good; you mainly lost a lot of points in writing."
+    },
+    {
+     "zh": "那你平时要多练习，先想好要写什么，再开始写。",
+     "py": "Nà nǐ píngshí yào duō liànxí, xiān xiǎng hǎo yào xiě shénme, zài kāishǐ xiě.",
+     "en": "Then practise more, and decide what to write before you start."
+    },
+    {
+     "zh": "可以，我把书名发给你。另外，每个星期三下午我有空，有问题可以来找我。",
+     "py": "Kěyǐ, wǒ bǎ shū míng fā gěi nǐ. Lìngwài, měi ge xīngqīsān xiàwǔ wǒ yǒukòng, yǒu wèntí kěyǐ lái zhǎo wǒ.",
+     "en": "Sure, I will send you the titles. Also, I am free every Wednesday afternoon; if you have questions, you can come and find me."
+    },
+    {
+     "zh": "不用客气，我相信你下次一定能考好。",
+     "py": "Búyòng kèqi, wǒ xiāngxìn nǐ xiàcì yídìng néng kǎo hǎo.",
+     "en": "Not at all. I am sure you can do well next time."
+    }
+   ],
+   "you": [
+    {
+     "zh": "成绩不太理想，我有点失望。",
+     "py": "Chéngjì bú tài lǐxiǎng, wǒ yǒu diǎn shīwàng.",
+     "en": "My result was not ideal, and I am a bit disappointed."
+    },
+    {
+     "zh": "我也发现了，写作的时候我总是没有足够的时间。",
+     "py": "Wǒ yě fāxiàn le, xiězuò de shíhou wǒ zǒngshì méiyǒu zúgòu de shíjiān.",
+     "en": "I noticed that too; when writing I never have enough time."
+    },
+    {
+     "zh": "您能推荐几本适合我的参考书吗？",
+     "py": "Nín néng tuījiàn jǐ běn shìhé wǒ de cānkǎo shū ma?",
+     "en": "Could you recommend a few reference books that suit me?"
+    },
+    {
+     "zh": "太感谢您了，我一定会好好准备下次考试。",
+     "py": "Tài gǎnxiè nín le, wǒ yídìng huì hǎohǎo zhǔnbèi xiàcì kǎoshì.",
+     "en": "Thank you so much. I will definitely prepare well for the next exam."
+    }
+   ],
+   "scene": "meeting"
+  },
+  {
+   "id": "chores",
+   "glyph": "家",
+   "title": "Share the chores with a flatmate",
+   "sub": "Home, 5 turns",
+   "goals": [
+    "Agree that the kitchen needs cleaning",
+    "Agree to take turns and say when you can start",
+    "Suggest buying something useful",
+    "Plan when to go shopping"
+   ],
+   "words": [
+    {
+     "zh": "打扫",
+     "py": "dǎsǎo"
+    },
+    {
+     "zh": "卫生",
+     "py": "wèishēng"
+    },
+    {
+     "zh": "另外",
+     "py": "lìngwài"
+    },
+    {
+     "zh": "主意",
+     "py": "zhǔyi"
+    },
+    {
+     "zh": "一半",
+     "py": "yíbàn"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "你回来了！我们是不是该好好谈谈打扫卫生的事？",
+     "py": "Nǐ huílái le! Wǒmen shì bú shì gāi hǎohǎo tántan dǎsǎo wèishēng de shì?",
+     "en": "You are back! Should we have a proper talk about the cleaning?"
+    },
+    {
+     "zh": "要不我们一人打扫一个星期？",
+     "py": "Yàobù wǒmen yì rén dǎsǎo yí ge xīngqī?",
+     "en": "How about we each clean for one week at a time?"
+    },
+    {
+     "zh": "好的。还有，垃圾每天都要扔，要是放久了会有味道。",
+     "py": "Hǎo de. Hái yǒu, lājī měitiān dōu yào rēng, yàoshi fàng jiǔ le huì yǒu wèidào.",
+     "en": "OK. Also, the rubbish has to go out every day; if it sits too long, it smells."
+    },
+    {
+     "zh": "这个主意不错，我们一人出一半钱吧。",
+     "py": "Zhège zhǔyi búcuò, wǒmen yì rén chū yíbàn qián ba.",
+     "en": "Good idea; let us each pay half."
+    },
+    {
+     "zh": "就这么定了！我把今天说的写下来，贴在冰箱上。",
+     "py": "Jiù zhème dìng le! Wǒ bǎ jīntiān shuō de xiě xiàlái, tiē zài bīngxiāng shàng.",
+     "en": "Deal! I will write down what we said today and stick it on the fridge."
+    }
+   ],
+   "you": [
+    {
+     "zh": "好啊，我也觉得最近厨房有点乱。",
+     "py": "Hǎo a, wǒ yě juéde zuìjìn chúfáng yǒu diǎn luàn.",
+     "en": "Sure, I also feel the kitchen has been a bit messy lately."
+    },
+    {
+     "zh": "我同意。可是我下个星期要出差，这个星期我先来吧。",
+     "py": "Wǒ tóngyì. Kěshì wǒ xià ge xīngqī yào chūchāi, zhège xīngqī wǒ xiān lái ba.",
+     "en": "I agree. But I am away on business next week, so I will take this week first."
+    },
+    {
+     "zh": "没问题。另外，我们可以买一个大一点的垃圾桶吗？",
+     "py": "Méi wèntí. Lìngwài, wǒmen kěyǐ mǎi yí ge dà yì diǎn de lājītǒng ma?",
+     "en": "No problem. Also, could we buy a bigger bin?"
+    },
+    {
+     "zh": "好，那周末我们一起去商场看看。",
+     "py": "Hǎo, nà zhōumò wǒmen yìqǐ qù shāngchǎng kànkan.",
+     "en": "OK, then let us go and look at the mall together at the weekend."
+    }
+   ],
+   "scene": "repair"
+  },
+  {
+   "id": "bargain",
+   "glyph": "价",
+   "title": "Bargain at a market",
+   "sub": "Shopping, 5 turns",
+   "goals": [
+    "Ask the price",
+    "Say it is too expensive and why",
+    "Make an offer",
+    "Agree on a price for two"
+   ],
+   "words": [
+    {
+     "zh": "质量",
+     "py": "zhìliàng"
+    },
+    {
+     "zh": "一样",
+     "py": "yíyàng"
+    },
+    {
+     "zh": "假",
+     "py": "jiǎ"
+    },
+    {
+     "zh": "最低",
+     "py": "zuì dī"
+    },
+    {
+     "zh": "一共",
+     "py": "yígòng"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "来看看吧，这些都是我们自己做的，质量特别好。",
+     "py": "Lái kànkan ba, zhèxiē dōu shì wǒmen zìjǐ zuò de, zhìliàng tèbié hǎo.",
+     "en": "Come and have a look; we make all of these ourselves, and the quality is excellent."
+    },
+    {
+     "zh": "四百八十。你要是真喜欢，四百五十卖给你。",
+     "py": "Sì bǎi bāshí. Nǐ yàoshi zhēn xǐhuan, sì bǎi wǔshí mài gěi nǐ.",
+     "en": "480. If you really like it, I will sell it to you for 450."
+    },
+    {
+     "zh": "不可能，我们的东西都是最好的，别的地方卖的是假的。",
+     "py": "Bù kěnéng, wǒmen de dōngxi dōu shì zuìhǎo de, biéde dìfang mài de shì jiǎ de.",
+     "en": "That is not possible. Our things are the best; what they sell elsewhere is fake."
+    },
+    {
+     "zh": "哎呀，你可真厉害。好吧，最低三百八十。",
+     "py": "Āiyā, nǐ kě zhēn lìhai. Hǎo ba, zuì dī sān bǎi bāshí.",
+     "en": "Oh, you drive a hard bargain. Fine, 380 is my lowest price."
+    },
+    {
+     "zh": "行，算你便宜一点，两个一共七百二十。",
+     "py": "Xíng, suàn nǐ piányi yì diǎn, liǎng ge yígòng qī bǎi èrshí.",
+     "en": "OK, a little cheaper for you: 720 for the two."
+    }
+   ],
+   "you": [
+    {
+     "zh": "这个包挺漂亮的，多少钱？",
+     "py": "Zhège bāo tǐng piàoliang de, duōshǎo qián?",
+     "en": "This bag is really pretty. How much is it?"
+    },
+    {
+     "zh": "太贵了。我在别的地方看到一样的，才三百。",
+     "py": "Tài guì le. Wǒ zài biéde dìfang kàn dào yíyàng de, cái sān bǎi.",
+     "en": "Too expensive. I saw the same one somewhere else for only 300."
+    },
+    {
+     "zh": "三百五十，行的话我现在就买。",
+     "py": "Sān bǎi wǔshí, xíng dehuà wǒ xiànzài jiù mǎi.",
+     "en": "350, and if that is OK, I will buy it right now."
+    },
+    {
+     "zh": "三百六十吧，我买两个。",
+     "py": "Sān bǎi liùshí ba, wǒ mǎi liǎng ge.",
+     "en": "Make it 360, and I will buy two."
+    }
+   ],
+   "scene": "refund"
+  },
+  {
    "id": "bank-bad",
    "glyph": "银",
    "title": "Open a bank account: a bad day",
@@ -1094,7 +1346,7 @@ window.HSK5_SPEAK = {
   },
   {
    "zh": "我觉得你说得很有道理，不过我有不同的看法。",
-   "py": "Wǒ juéde nǐ shuō de hěn yǒu dàolǐ, búguò wǒ yǒu bùtóng de kànfǎ.",
+   "py": "Wǒ juéde nǐ shuō de hěn yǒu dàoli, búguò wǒ yǒu bùtóng de kànfǎ.",
    "en": "I think what you say makes a lot of sense, but I see it differently."
   },
   {

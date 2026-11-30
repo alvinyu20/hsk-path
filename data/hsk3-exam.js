@@ -847,7 +847,7 @@ window.HSK3_EXAM = {
     {
      "s": "",
      "zh": "今天天气很好，我们打算下午去公园玩。",
-     "py": "Jīntiān tiānqì hěn hǎo, wǒmen dǎsuàn xiàwǔ qù gōngyuán wán.",
+     "py": "Jīntiān tiānqì hěn hǎo, wǒmen dǎsuan xiàwǔ qù gōngyuán wán.",
      "en": "The weather is very good today. We plan to go to the park this afternoon."
     }
    ],
@@ -1476,7 +1476,7 @@ window.HSK3_EXAM = {
     {
      "s": "男",
      "zh": "周末你有什么打算？",
-     "py": "Zhōumò nǐ yǒu shénme dǎsuàn?",
+     "py": "Zhōumò nǐ yǒu shénme dǎsuan?",
      "en": "What are your plans for the weekend?"
     },
     {
@@ -2371,13 +2371,13 @@ window.HSK3_EXAM = {
     {
      "s": "男",
      "zh": "还没有，他打算明年结婚。",
-     "py": "Hái méiyǒu, tā dǎsuàn míngnián jiéhūn.",
+     "py": "Hái méiyǒu, tā dǎsuan míngnián jiéhūn.",
      "en": "Not yet. He plans to marry next year."
     }
    ],
    "q": {
     "zh": "哥哥打算什么时候结婚？",
-    "py": "Gēge dǎsuàn shénme shíhou jiéhūn?",
+    "py": "Gēge dǎsuan shénme shíhou jiéhūn?",
     "en": "When does the brother plan to marry?"
    },
    "opts": [
@@ -4645,7 +4645,7 @@ window.HSK3_EXAM = {
     {
      "s": "男",
      "zh": "本来打算去，但是公司太忙了。",
-     "py": "Běn lái dǎsuàn qù, dànshì gōngsī tài máng le.",
+     "py": "Běn lái dǎsuan qù, dànshì gōngsī tài máng le.",
      "en": "I was planning to, but the company is too busy."
     },
     {
@@ -6007,7 +6007,7 @@ window.HSK3_EXAM = {
     },
     {
      "zh": "我打算去国外旅游。",
-     "py": "Wǒ dǎsuàn qù guówài lǚyóu.",
+     "py": "Wǒ dǎsuan qù guówài lǚyóu.",
      "en": "I plan to travel abroad."
     }
    ],
@@ -6664,7 +6664,7 @@ window.HSK3_EXAM = {
    "en": "I like our new neighbours very much. They often bring us fruit, and we invite them to eat at our home too.",
    "q": {
     "zh": "他们和邻居的关系怎么样？",
-    "py": "Tāmen hé línjū de guānxì zěnmeyàng?",
+    "py": "Tāmen hé línjū de guānxi zěnmeyàng?",
     "en": "How is their relationship with the neighbours?"
    },
    "opts": [

@@ -2264,6 +2264,352 @@ window.HSK2_LISTEN = {
     "眼睛 yǎnjing: the last syllable is light and short.",
     "很大 hěn dà: 很 only dips before the falling 大."
    ]
+  },
+  {
+   "zh": "我每天早上七点起床，七点半去跑步。",
+   "py": "Wǒ měitiān zǎoshang qī diǎn qǐchuáng, qī diǎn bàn qù pǎobù.",
+   "en": "I get up at 7 every morning and go running at 7:30.",
+   "words": [
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "每天",
+     "py": "měitiān",
+     "key": "meitian"
+    },
+    {
+     "zh": "早上",
+     "py": "zǎoshang",
+     "key": "zaoshang"
+    },
+    {
+     "zh": "七",
+     "py": "qī",
+     "key": "qi"
+    },
+    {
+     "zh": "点",
+     "py": "diǎn",
+     "key": "dian"
+    },
+    {
+     "zh": "起床",
+     "py": "qǐchuáng",
+     "key": "qichuang"
+    },
+    {
+     "zh": "七",
+     "py": "qī",
+     "key": "qi"
+    },
+    {
+     "zh": "点",
+     "py": "diǎn",
+     "key": "dian"
+    },
+    {
+     "zh": "半",
+     "py": "bàn",
+     "key": "ban"
+    },
+    {
+     "zh": "去",
+     "py": "qù",
+     "key": "qu"
+    },
+    {
+     "zh": "跑步",
+     "py": "pǎobù",
+     "key": "paobu"
+    }
+   ],
+   "notes": [
+    "起床 qǐchuáng: 起 only dips before the rising 床.",
+    "跑步 pǎobù: a dip, then a fall."
+   ]
+  },
+  {
+   "zh": "这件衣服太贵了，有没有便宜一点的？",
+   "py": "Zhè jiàn yīfu tài guì le, yǒu méiyǒu piányi yì diǎn de?",
+   "en": "This piece of clothing is too expensive; do you have a cheaper one?",
+   "words": [
+    {
+     "zh": "这",
+     "py": "zhè",
+     "key": "zhe"
+    },
+    {
+     "zh": "件",
+     "py": "jiàn",
+     "key": "jian"
+    },
+    {
+     "zh": "衣服",
+     "py": "yīfu",
+     "key": "yifu"
+    },
+    {
+     "zh": "太",
+     "py": "tài",
+     "key": "tai"
+    },
+    {
+     "zh": "贵",
+     "py": "guì",
+     "key": "gui"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "有",
+     "py": "yǒu",
+     "key": "you"
+    },
+    {
+     "zh": "没有",
+     "py": "méiyǒu",
+     "key": "meiyou"
+    },
+    {
+     "zh": "便宜",
+     "py": "piányi",
+     "key": "pianyi"
+    },
+    {
+     "zh": "一",
+     "py": "yī",
+     "key": "yi"
+    },
+    {
+     "zh": "点",
+     "py": "diǎn",
+     "key": "dian"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    }
+   ],
+   "notes": [
+    "便宜 piányi: a rise, then a light 宜.",
+    "一点 yìdiǎn: 一 is said yì (falling) before the dipping 点."
+   ]
+  },
+  {
+   "zh": "她生病了，今天不能来上课。",
+   "py": "Tā shēngbìng le, jīntiān bù néng lái shàngkè.",
+   "en": "She is ill and cannot come to class today.",
+   "words": [
+    {
+     "zh": "她",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "生病",
+     "py": "shēngbìng",
+     "key": "shengbing"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "今天",
+     "py": "jīntiān",
+     "key": "jintian"
+    },
+    {
+     "zh": "不",
+     "py": "bù",
+     "key": "bu"
+    },
+    {
+     "zh": "能",
+     "py": "néng",
+     "key": "neng"
+    },
+    {
+     "zh": "来",
+     "py": "lái",
+     "key": "lai"
+    },
+    {
+     "zh": "上课",
+     "py": "shàngkè",
+     "key": "shangke"
+    }
+   ],
+   "notes": [
+    "生病 shēngbìng: high and flat, then a fall.",
+    "不能 bù néng: 不 stays falling before the rising 能."
+   ]
+  },
+  {
+   "zh": "从我家到学校要走二十分钟。",
+   "py": "Cóng wǒ jiā dào xuéxiào yào zǒu èrshí fēnzhōng.",
+   "en": "It takes 20 minutes to walk from my home to school.",
+   "words": [
+    {
+     "zh": "从",
+     "py": "cóng",
+     "key": "cong"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "家",
+     "py": "jiā",
+     "key": "jia"
+    },
+    {
+     "zh": "到",
+     "py": "dào",
+     "key": "dao"
+    },
+    {
+     "zh": "学校",
+     "py": "xuéxiào",
+     "key": "xuexiao"
+    },
+    {
+     "zh": "要",
+     "py": "yào",
+     "key": "yao"
+    },
+    {
+     "zh": "走",
+     "py": "zǒu",
+     "key": "zou"
+    },
+    {
+     "zh": "二",
+     "py": "èr",
+     "key": "er"
+    },
+    {
+     "zh": "十",
+     "py": "shí",
+     "key": "shi"
+    },
+    {
+     "zh": "分钟",
+     "py": "fēnzhōng",
+     "key": "fenzhong"
+    }
+   ],
+   "notes": [
+    "学校 xuéxiào: a rise, then a fall.",
+    "二十 èrshí: a fall, then a rise."
+   ]
+  },
+  {
+   "zh": "你喜欢喝咖啡还是喝茶？",
+   "py": "Nǐ xǐhuan hē kāfēi háishi hē chá?",
+   "en": "Do you like drinking coffee or tea?",
+   "words": [
+    {
+     "zh": "你",
+     "py": "nǐ",
+     "key": "ni"
+    },
+    {
+     "zh": "喜欢",
+     "py": "xǐhuan",
+     "key": "xihuan"
+    },
+    {
+     "zh": "喝",
+     "py": "hē",
+     "key": "he"
+    },
+    {
+     "zh": "咖啡",
+     "py": "kāfēi",
+     "key": "kafei"
+    },
+    {
+     "zh": "还是",
+     "py": "háishi",
+     "key": "haishi"
+    },
+    {
+     "zh": "喝",
+     "py": "hē",
+     "key": "he"
+    },
+    {
+     "zh": "茶",
+     "py": "chá",
+     "key": "cha"
+    }
+   ],
+   "notes": [
+    "咖啡 kāfēi: two high flat tones.",
+    "还是 háishi: in a question it means \"or\"; 是 is light."
+   ]
+  },
+  {
+   "zh": "外面下雪了，我们别出去了。",
+   "py": "Wàimiàn xià xuě le, wǒmen bié chūqù le.",
+   "en": "It has started snowing outside; let us not go out.",
+   "words": [
+    {
+     "zh": "外面",
+     "py": "wàimiàn",
+     "key": "waimian"
+    },
+    {
+     "zh": "下",
+     "py": "xià",
+     "key": "xia"
+    },
+    {
+     "zh": "雪",
+     "py": "xuě",
+     "key": "xue"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "key": "women"
+    },
+    {
+     "zh": "别",
+     "py": "bié",
+     "key": "bie"
+    },
+    {
+     "zh": "出去",
+     "py": "chūqù",
+     "key": "chuqu"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    }
+   ],
+   "notes": [
+    "下雪 xià xuě: a fall, then a dip.",
+    "出去 chūqu: 去 often goes light after a verb of movement."
+   ]
   }
  ],
  "tones": [

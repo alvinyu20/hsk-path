@@ -38,7 +38,7 @@ const tap = async (loc) => { await loc.evaluate(e => e.scrollIntoView({ block: '
     const hsk1 = FS.filter(s => s.lv === 1);
     check(await page.locator('.gm-list .gm-row:not(.locked)').count() === hsk1.length, 'at HSK 1 the HSK 1 sets are open (' + hsk1.length + ')' + tag);
     check(await page.locator('.gm-fsrow').count() === hsk1.reduce((a, s) => a + s.items.length, 0), 'How they sound lists every open phrase' + tag);
-    check(/jeige/.test(await page.locator('.gm-fsrow').first().innerText()), 'the first phrase says what fast speech does to it' + tag);
+    check(/zhèige/.test(await page.locator('.gm-fsrow').first().innerText()), 'the first phrase says what fast speech does to it' + tag);
     await tap(page.locator('.gm-fsrow .fc2', { hasText: 'Fast' }).first());
     check(await page.evaluate(() => /^fsf\./.test(window.shanlu.state.playing || '')), 'Fast plays the example' + tag);
     // a round: 8 sentences, played at 1.25× to start, three phrases to pick from

@@ -341,7 +341,7 @@ window.HSK4_EXAM = {
     {
      "s": "",
      "zh": "我本来打算周末去爬山，但是公司突然有事，我只好去上班了。",
-     "py": "Wǒ běnlái dǎsuàn zhōumò qù pá shān, dànshì gōngsī tūrán yǒu shì, wǒ zhǐhǎo qù shàngbān le.",
+     "py": "Wǒ běnlái dǎsuan zhōumò qù pá shān, dànshì gōngsī tūrán yǒu shì, wǒ zhǐhǎo qù shàngbān le.",
      "en": "I had planned to go hiking at the weekend, but something suddenly came up at the company, so I had to go to work."
     }
    ],
@@ -819,7 +819,7 @@ window.HSK4_EXAM = {
     {
      "s": "女",
      "zh": "这个周末你有什么打算？",
-     "py": "Zhège zhōumò nǐ yǒu shénme dǎsuàn?",
+     "py": "Zhège zhōumò nǐ yǒu shénme dǎsuan?",
      "en": "What are your plans for this weekend?"
     },
     {
@@ -1461,7 +1461,7 @@ window.HSK4_EXAM = {
    ],
    "q": {
     "zh": "男的下午打算做什么？",
-    "py": "Nán de xiàwǔ dǎsuàn zuò shénme?",
+    "py": "Nán de xiàwǔ dǎsuan zuò shénme?",
     "en": "What does the man plan to do in the afternoon?"
    },
    "opts": [
@@ -2048,7 +2048,7 @@ window.HSK4_EXAM = {
    ],
    "q": {
     "zh": "男的打算做什么？",
-    "py": "Nán de dǎsuàn zuò shénme?",
+    "py": "Nán de dǎsuan zuò shénme?",
     "en": "What does the man plan to do?"
    },
    "opts": [
@@ -2166,7 +2166,7 @@ window.HSK4_EXAM = {
    ],
    "q": {
     "zh": "女的周末打算做什么？",
-    "py": "Nǚ de zhōumò dǎsuàn zuò shénme?",
+    "py": "Nǚ de zhōumò dǎsuan zuò shénme?",
     "en": "What does the woman plan to do at the weekend?"
    },
    "opts": [
@@ -5639,7 +5639,7 @@ window.HSK4_EXAM = {
    ],
    "q": {
     "zh": "他们打算怎么去郊区？",
-    "py": "Tāmen dǎsuàn zěnme qù jiāoqū?",
+    "py": "Tāmen dǎsuan zěnme qù jiāoqū?",
     "en": "How do they plan to go to the countryside?"
    },
    "opts": [
@@ -5942,7 +5942,7 @@ window.HSK4_EXAM = {
     {
      "s": "男",
      "zh": "放心吧，我打算做蛋糕。",
-     "py": "Fàngxīn ba, wǒ dǎsuàn zuò dàngāo.",
+     "py": "Fàngxīn ba, wǒ dǎsuan zuò dàngāo.",
      "en": "Relax. I plan to make a cake."
     }
    ],
@@ -5999,7 +5999,7 @@ window.HSK4_EXAM = {
    ],
    "q": {
     "zh": "男的明天打算怎么去女的公司？",
-    "py": "Nán de míngtiān dǎsuàn zěnme qù nǚ de gōngsī?",
+    "py": "Nán de míngtiān dǎsuan zěnme qù nǚ de gōngsī?",
     "en": "How does the man plan to get to the woman's company tomorrow?"
    },
    "opts": [
@@ -6306,7 +6306,7 @@ window.HSK4_EXAM = {
    ],
    "q": {
     "zh": "他们下班以后打算做什么？",
-    "py": "Tāmen xiàbān yǐhòu dǎsuàn zuò shénme?",
+    "py": "Tāmen xiàbān yǐhòu dǎsuan zuò shénme?",
     "en": "What do they plan to do after work?"
    },
    "opts": [
@@ -6836,13 +6836,13 @@ window.HSK4_EXAM = {
     {
      "s": "",
      "zh": "我们班下个星期要举行一个中文晚会，每个同学都要准备一个节目。我打算和两个朋友一起唱一首中文歌。",
-     "py": "Wǒmen bān xià ge xīngqī yào jǔxíng yí ge Zhōngwén wǎnhuì, měi ge tóngxué dōu yào zhǔnbèi yí ge jiémù. Wǒ dǎsuàn hé liǎng ge péngyou yìqǐ chàng yì shǒu Zhōngwén gē.",
+     "py": "Wǒmen bān xià ge xīngqī yào jǔxíng yí ge Zhōngwén wǎnhuì, měi ge tóngxué dōu yào zhǔnbèi yí ge jiémù. Wǒ dǎsuan hé liǎng ge péngyou yìqǐ chàng yì shǒu Zhōngwén gē.",
      "en": "Our class is holding a Chinese evening next week, and every student has to prepare an act. I plan to sing a Chinese song with two friends."
     }
    ],
    "q": {
     "zh": "说话人打算在晚会上做什么？",
-    "py": "Shuōhuà rén dǎsuàn zài wǎnhuì shàng zuò shénme?",
+    "py": "Shuōhuà rén dǎsuan zài wǎnhuì shàng zuò shénme?",
     "en": "What does the speaker plan to do at the evening?"
    },
    "opts": [
@@ -7431,7 +7431,7 @@ window.HSK4_EXAM = {
     },
     {
      "zh": "和同事关系不好",
-     "py": "Hé tóngshì guānxì bù hǎo"
+     "py": "Hé tóngshì guānxi bù hǎo"
     },
     {
      "zh": "公司离家远",
@@ -7477,7 +7477,7 @@ window.HSK4_EXAM = {
     {
      "s": "",
      "zh": "我本来打算这个暑假去海边，可是机票太贵了，所以去了奶奶家住一个月。没想到，在奶奶家的生活比去海边还有意思。",
-     "py": "Wǒ běnlái dǎsuàn zhège shǔjià qù hǎibiān, kěshì jīpiào tài guì le, suǒyǐ qù le nǎinai jiā zhù yí ge yuè. Méi xiǎng dào, zài nǎinai jiā de shēnghuó bǐ qù hǎibiān hái yǒuyìsi.",
+     "py": "Wǒ běnlái dǎsuan zhège shǔjià qù hǎibiān, kěshì jīpiào tài guì le, suǒyǐ qù le nǎinai jiā zhù yí ge yuè. Méi xiǎng dào, zài nǎinai jiā de shēnghuó bǐ qù hǎibiān hái yǒuyìsi.",
      "en": "I had planned to go to the seaside this summer holiday, but the plane tickets were too expensive, so I went to stay at Grandma's for a month. I did not expect it, but life at Grandma's was even more fun than the seaside."
     }
    ],
@@ -8070,7 +8070,7 @@ window.HSK4_EXAM = {
     },
     {
      "zh": "态度",
-     "py": "tàidù"
+     "py": "tàidu"
     },
     {
      "zh": "速度",
@@ -8093,7 +8093,7 @@ window.HSK4_EXAM = {
     {
      "zh": "这个服务员的___很好，总是笑着跟客人说话。",
      "full": "这个服务员的态度很好，总是笑着跟客人说话。",
-     "py": "Zhège fúwùyuán de tàidù hěn hǎo, zǒngshì xiào zhe gēn kèrén shuōhuà.",
+     "py": "Zhège fúwùyuán de tàidu hěn hǎo, zǒngshì xiào zhe gēn kèrén shuōhuà.",
      "en": "This waiter has a very good attitude; he always smiles when he talks to customers.",
      "ans": 1
     },
@@ -8378,7 +8378,7 @@ window.HSK4_EXAM = {
    ],
    "zh": "我本来打算周末去爬山，可是听说周末要下雨，所以只好在家看书了。",
    "alts": [],
-   "py": "Wǒ běnlái dǎsuàn zhōumò qù pá shān, kěshì tīngshuō zhōumò yào xiàyǔ, suǒyǐ zhǐhǎo zài jiā kàn shū le.",
+   "py": "Wǒ běnlái dǎsuan zhōumò qù pá shān, kěshì tīngshuō zhōumò yào xiàyǔ, suǒyǐ zhǐhǎo zài jiā kàn shū le.",
    "en": "I had originally planned to go climbing at the weekend, but I heard it will rain at the weekend, so I just stayed at home and read."
   },
   {
@@ -8890,7 +8890,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "这个周末有雨，我们本来打算去爬山，只好改在家里做饭。我们一起做了饺子和几个小菜，虽然没去爬山，但是大家玩得很开心。",
-   "py": "Zhège zhōumò yǒu yǔ, wǒmen běnlái dǎsuàn qù pá shān, zhǐhǎo gǎi zài jiā lǐ zuòfàn. Wǒmen yìqǐ zuò le jiǎozi hé jǐ ge xiǎo cài, suīrán méi qù pá shān, dànshì dàjiā wán de hěn kāixīn.",
+   "py": "Zhège zhōumò yǒu yǔ, wǒmen běnlái dǎsuan qù pá shān, zhǐhǎo gǎi zài jiā lǐ zuòfàn. Wǒmen yìqǐ zuò le jiǎozi hé jǐ ge xiǎo cài, suīrán méi qù pá shān, dànshì dàjiā wán de hěn kāixīn.",
    "en": "It rains this weekend, so we had planned to go hiking but had to cook at home instead. We made dumplings and a few small dishes together, and although we did not go hiking, everyone had a very good time.",
    "q": {
     "zh": "周末他们做了什么？",
@@ -8974,7 +8974,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "张先生每年都带家人去旅行。他说，旅行不但能让孩子看到不同的地方，而且能让一家人有更多时间在一起。今年他们打算去海边。",
-   "py": "Zhāng xiānsheng měinián dōu dài jiārén qù lǚxíng. Tā shuō, lǚxíng búdàn néng ràng háizi kàn dào bùtóng de dìfang, érqiě néng ràng yìjiārén yǒu gèng duō shíjiān zài yìqǐ. Jīnnián tāmen dǎsuàn qù hǎibiān.",
+   "py": "Zhāng xiānsheng měinián dōu dài jiārén qù lǚxíng. Tā shuō, lǚxíng búdàn néng ràng háizi kàn dào bùtóng de dìfang, érqiě néng ràng yìjiārén yǒu gèng duō shíjiān zài yìqǐ. Jīnnián tāmen dǎsuan qù hǎibiān.",
    "en": "Mr Zhang takes his family travelling every year. He says that travelling can not only let the children see different places but also give the family more time together. This year they plan to go to the seaside.",
    "q": {
     "zh": "张先生为什么带家人旅行？",
@@ -9464,7 +9464,7 @@ window.HSK4_EXAM = {
     },
     {
      "zh": "没有关系",
-     "py": "Méiyǒu guānxì"
+     "py": "Méiyǒu guānxi"
     },
     {
      "zh": "要多工作一个小时",
@@ -9898,7 +9898,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "这家商店的东西质量很好，价格也不贵，而且服务员的态度特别好，所以我经常来这里买东西。",
-   "py": "Zhè jiā shāngdiàn de dōngxi zhìliàng hěn hǎo, jiàgé yě bú guì, érqiě fúwùyuán de tàidù tèbié hǎo, suǒyǐ wǒ jīngcháng lái zhèlǐ mǎi dōngxi.",
+   "py": "Zhè jiā shāngdiàn de dōngxi zhìliàng hěn hǎo, jiàgé yě bú guì, érqiě fúwùyuán de tàidu tèbié hǎo, suǒyǐ wǒ jīngcháng lái zhèlǐ mǎi dōngxi.",
    "en": "The goods in this shop are good quality and not expensive, and the staff are especially friendly, so I often shop here.",
    "q": {
     "zh": "说话人为什么经常去这家商店？",
@@ -10206,11 +10206,11 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "我的同事小高工作非常认真，每件事情都做得很好。经理很喜欢他，打算下个月让他当部门经理。",
-   "py": "Wǒ de tóngshì xiǎo gāo gōngzuò fēicháng rènzhēn, měi jiàn shìqing dōu zuò de hěn hǎo. Jīnglǐ hěn xǐhuan tā, dǎsuàn xià ge yuè ràng tā dāng bùmén jīnglǐ.",
+   "py": "Wǒ de tóngshì xiǎo gāo gōngzuò fēicháng rènzhēn, měi jiàn shìqing dōu zuò de hěn hǎo. Jīnglǐ hěn xǐhuan tā, dǎsuan xià ge yuè ràng tā dāng bùmén jīnglǐ.",
    "en": "My colleague Xiao Gao works very conscientiously and does everything well. The manager likes him a lot and plans to make him department manager next month.",
    "q": {
     "zh": "经理打算让小高做什么？",
-    "py": "Jīnglǐ dǎsuàn ràng xiǎo gāo zuò shénme?",
+    "py": "Jīnglǐ dǎsuan ràng xiǎo gāo zuò shénme?",
     "en": "What does the manager plan for Xiao Gao?"
    },
    "opts": [
@@ -10514,7 +10514,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "这台电视是我五年前买的，现在还能用，但是声音有时候会突然没有了。我打算周末去买一台新的。",
-   "py": "Zhè tái diànshì shì wǒ wǔ nián qián mǎi de, xiànzài hái néng yòng, dànshì shēngyīn yǒu shíhou huì tūrán méiyǒu le. Wǒ dǎsuàn zhōumò qù mǎi yì tái xīn de.",
+   "py": "Zhè tái diànshì shì wǒ wǔ nián qián mǎi de, xiànzài hái néng yòng, dànshì shēngyīn yǒu shíhou huì tūrán méiyǒu le. Wǒ dǎsuan zhōumò qù mǎi yì tái xīn de.",
    "en": "I bought this TV five years ago. It still works, but sometimes there is suddenly no sound. I plan to buy a new one at the weekend.",
    "q": {
     "zh": "电视有什么问题？",
@@ -11401,7 +11401,7 @@ window.HSK4_EXAM = {
     "我下个月打算去国外旅游",
     "下个月我打算去国外旅游"
    ],
-   "py": "Wǒ dǎsuàn xià ge yuè qù guówài lǚyóu",
+   "py": "Wǒ dǎsuan xià ge yuè qù guówài lǚyóu",
    "en": "I plan to travel abroad next month."
   },
   {
@@ -11432,8 +11432,8 @@ window.HSK4_EXAM = {
    "zh": "这个周末我打___去爬山。",
    "full": "这个周末我打算去爬山。",
    "ans": "算",
-   "hint": "suàn",
-   "py": "Zhège zhōumò wǒ dǎsuàn qù pá shān.",
+   "hint": "suan",
+   "py": "Zhège zhōumò wǒ dǎsuan qù pá shān.",
    "en": "This weekend I plan to go hiking."
   },
   {

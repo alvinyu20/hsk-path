@@ -624,7 +624,6 @@
    "title": "Borrow books at the library",
    "sub": "Study, 5 turns",
    "scene": "school",
-   "pending": true,
    "goals": [
     "Say what kind of book you want",
     "Show your card and ask how many you can borrow",

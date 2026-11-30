@@ -2579,6 +2579,598 @@ window.HSK3_LISTEN = {
     "一家 yì jiā: 一 is said yì before the high tone 家.",
     "前面 qiánmiàn: a rise, then a fall."
    ]
+  },
+  {
+   "zh": "我把作业忘在家里了，明天带来可以吗？",
+   "py": "Wǒ bǎ zuòyè wàng zài jiā lǐ le, míngtiān dài lái kěyǐ ma?",
+   "en": "I left my homework at home; can I bring it tomorrow?",
+   "words": [
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "把",
+     "py": "bǎ",
+     "key": "ba"
+    },
+    {
+     "zh": "作业",
+     "py": "zuòyè",
+     "key": "zuoye"
+    },
+    {
+     "zh": "忘",
+     "py": "wàng",
+     "key": "wang"
+    },
+    {
+     "zh": "在",
+     "py": "zài",
+     "key": "zai"
+    },
+    {
+     "zh": "家",
+     "py": "jiā",
+     "key": "jia"
+    },
+    {
+     "zh": "里",
+     "py": "lǐ",
+     "key": "li"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "明天",
+     "py": "míngtiān",
+     "key": "mingtian"
+    },
+    {
+     "zh": "带",
+     "py": "dài",
+     "key": "dai"
+    },
+    {
+     "zh": "来",
+     "py": "lái",
+     "key": "lai"
+    },
+    {
+     "zh": "可以",
+     "py": "kěyǐ",
+     "key": "keyi"
+    },
+    {
+     "zh": "吗",
+     "py": "ma",
+     "key": "ma"
+    }
+   ],
+   "notes": [
+    "作业 zuòyè: two falling tones.",
+    "可以 kěyǐ: two third tones, so 可 rises: kéyǐ."
+   ]
+  },
+  {
+   "zh": "这个问题比我想的容易多了。",
+   "py": "Zhège wèntí bǐ wǒ xiǎng de róngyì duō le.",
+   "en": "This question is much easier than I thought.",
+   "words": [
+    {
+     "zh": "这个",
+     "py": "zhège",
+     "key": "zhege"
+    },
+    {
+     "zh": "问题",
+     "py": "wèntí",
+     "key": "wenti"
+    },
+    {
+     "zh": "比",
+     "py": "bǐ",
+     "key": "bi"
+    },
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "想",
+     "py": "xiǎng",
+     "key": "xiang"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "容易",
+     "py": "róngyì",
+     "key": "rongyi"
+    },
+    {
+     "zh": "多",
+     "py": "duō",
+     "key": "duo"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    }
+   ],
+   "notes": [
+    "容易 róngyì: a rise, then a fall.",
+    "比 bǐ: a dip; it starts the comparison."
+   ]
+  },
+  {
+   "zh": "电梯坏了，我们只能走上去。",
+   "py": "Diàntī huài le, wǒmen zhǐnéng zǒu shàngqù.",
+   "en": "The lift is broken, so we can only walk up.",
+   "words": [
+    {
+     "zh": "电梯",
+     "py": "diàntī",
+     "key": "dianti"
+    },
+    {
+     "zh": "坏",
+     "py": "huài",
+     "key": "huai"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "key": "women"
+    },
+    {
+     "zh": "只能",
+     "py": "zhǐnéng",
+     "key": "zhineng"
+    },
+    {
+     "zh": "走",
+     "py": "zǒu",
+     "key": "zou"
+    },
+    {
+     "zh": "上去",
+     "py": "shàngqù",
+     "key": "shangqu"
+    }
+   ],
+   "notes": [
+    "电梯 diàntī: a fall, then a high flat tone.",
+    "只能 zhǐ néng: 只 dips before the rising 能."
+   ]
+  },
+  {
+   "zh": "他一边听音乐，一边做作业。",
+   "py": "Tā yìbiān tīng yīnyuè, yìbiān zuò zuòyè.",
+   "en": "He does his homework while listening to music.",
+   "words": [
+    {
+     "zh": "他",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "一边",
+     "py": "yìbiān",
+     "key": "yibian"
+    },
+    {
+     "zh": "听",
+     "py": "tīng",
+     "key": "ting"
+    },
+    {
+     "zh": "音乐",
+     "py": "yīnyuè",
+     "key": "yinyue"
+    },
+    {
+     "zh": "一边",
+     "py": "yìbiān",
+     "key": "yibian"
+    },
+    {
+     "zh": "做",
+     "py": "zuò",
+     "key": "zuo"
+    },
+    {
+     "zh": "作业",
+     "py": "zuòyè",
+     "key": "zuoye"
+    }
+   ],
+   "notes": [
+    "一边 yìbiān: 一 is said yì before the high flat 边.",
+    "音乐 yīnyuè: high and flat, then a fall."
+   ]
+  },
+  {
+   "zh": "我已经习惯了这里的天气。",
+   "py": "Wǒ yǐjīng xíguàn le zhèlǐ de tiānqì.",
+   "en": "I have got used to the weather here.",
+   "words": [
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "已经",
+     "py": "yǐjīng",
+     "key": "yijing"
+    },
+    {
+     "zh": "习惯",
+     "py": "xíguàn",
+     "key": "xiguan"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "这里",
+     "py": "zhèlǐ",
+     "key": "zheli"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "天气",
+     "py": "tiānqì",
+     "key": "tianqi"
+    }
+   ],
+   "notes": [
+    "已经 yǐjīng: a dip, then a high flat tone.",
+    "习惯 xíguàn: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "你最好先给他打个电话。",
+   "py": "Nǐ zuìhǎo xiān gěi tā dǎ ge diànhuà.",
+   "en": "You had better phone him first.",
+   "words": [
+    {
+     "zh": "你",
+     "py": "nǐ",
+     "key": "ni"
+    },
+    {
+     "zh": "最好",
+     "py": "zuìhǎo",
+     "key": "zuihao"
+    },
+    {
+     "zh": "先",
+     "py": "xiān",
+     "key": "xian"
+    },
+    {
+     "zh": "给",
+     "py": "gěi",
+     "key": "gei"
+    },
+    {
+     "zh": "他",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "打",
+     "py": "dǎ",
+     "key": "da"
+    },
+    {
+     "zh": "个",
+     "py": "gè",
+     "key": "ge"
+    },
+    {
+     "zh": "电话",
+     "py": "diànhuà",
+     "key": "dianhua"
+    }
+   ],
+   "notes": [
+    "最好 zuìhǎo: a fall, then a dip.",
+    "打个电话 dǎ ge diànhuà: 个 is light."
+   ]
+  },
+  {
+   "zh": "超市就在银行的对面。",
+   "py": "Chāoshì jiù zài yínháng de duìmiàn.",
+   "en": "The supermarket is right opposite the bank.",
+   "words": [
+    {
+     "zh": "超市",
+     "py": "chāoshì",
+     "key": "chaoshi"
+    },
+    {
+     "zh": "就",
+     "py": "jiù",
+     "key": "jiu"
+    },
+    {
+     "zh": "在",
+     "py": "zài",
+     "key": "zai"
+    },
+    {
+     "zh": "银行",
+     "py": "yínháng",
+     "key": "yinhang"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "对面",
+     "py": "duìmiàn",
+     "key": "duimian"
+    }
+   ],
+   "notes": [
+    "超市 chāoshì: high and flat, then a fall.",
+    "银行 yínháng: 行 is said háng here, a rise."
+   ]
+  },
+  {
+   "zh": "他突然站起来，走了出去。",
+   "py": "Tā tūrán zhàn qǐlái, zǒu le chūqù.",
+   "en": "He suddenly stood up and walked out.",
+   "words": [
+    {
+     "zh": "他",
+     "py": "tā",
+     "key": "ta"
+    },
+    {
+     "zh": "突然",
+     "py": "tūrán",
+     "key": "turan"
+    },
+    {
+     "zh": "站",
+     "py": "zhàn",
+     "key": "zhan"
+    },
+    {
+     "zh": "起来",
+     "py": "qǐlái",
+     "key": "qilai"
+    },
+    {
+     "zh": "走",
+     "py": "zǒu",
+     "key": "zou"
+    },
+    {
+     "zh": "了",
+     "py": "le",
+     "key": "le"
+    },
+    {
+     "zh": "出去",
+     "py": "chūqù",
+     "key": "chuqu"
+    }
+   ],
+   "notes": [
+    "突然 tūrán: high and flat, then a rise.",
+    "起来 qǐlai: 来 is light after the verb."
+   ]
+  },
+  {
+   "zh": "这个周末我们去爬山，怎么样？",
+   "py": "Zhège zhōumò wǒmen qù pá shān, zěnmeyàng?",
+   "en": "How about we go hiking this weekend?",
+   "words": [
+    {
+     "zh": "这个",
+     "py": "zhège",
+     "key": "zhege"
+    },
+    {
+     "zh": "周末",
+     "py": "zhōumò",
+     "key": "zhoumo"
+    },
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "key": "women"
+    },
+    {
+     "zh": "去",
+     "py": "qù",
+     "key": "qu"
+    },
+    {
+     "zh": "爬",
+     "py": "pá",
+     "key": "pa"
+    },
+    {
+     "zh": "山",
+     "py": "shān",
+     "key": "shan"
+    },
+    {
+     "zh": "怎么样",
+     "py": "zěnmeyàng",
+     "key": "zenmeyang"
+    }
+   ],
+   "notes": [
+    "周末 zhōumò: high and flat, then a fall.",
+    "爬山 pá shān: a rise, then a high flat tone."
+   ]
+  },
+  {
+   "zh": "我对历史很感兴趣。",
+   "py": "Wǒ duì lìshǐ hěn gǎnxìngqù.",
+   "en": "I am very interested in history.",
+   "words": [
+    {
+     "zh": "我",
+     "py": "wǒ",
+     "key": "wo"
+    },
+    {
+     "zh": "对",
+     "py": "duì",
+     "key": "dui"
+    },
+    {
+     "zh": "历史",
+     "py": "lìshǐ",
+     "key": "lishi"
+    },
+    {
+     "zh": "很",
+     "py": "hěn",
+     "key": "hen"
+    },
+    {
+     "zh": "感兴趣",
+     "py": "gǎnxìngqù",
+     "key": "ganxingqu"
+    }
+   ],
+   "notes": [
+    "历史 lìshǐ: a fall, then a dip.",
+    "兴趣 xìngqù: 兴 is said xìng here (interest), a fall."
+   ]
+  },
+  {
+   "zh": "刚才那个人是你的同事吗？",
+   "py": "Gāngcái nàge rén shì nǐ de tóngshì ma?",
+   "en": "Was that person just now your colleague?",
+   "words": [
+    {
+     "zh": "刚才",
+     "py": "gāngcái",
+     "key": "gangcai"
+    },
+    {
+     "zh": "那个",
+     "py": "nàge",
+     "key": "nage"
+    },
+    {
+     "zh": "人",
+     "py": "rén",
+     "key": "ren"
+    },
+    {
+     "zh": "是",
+     "py": "shì",
+     "key": "shi"
+    },
+    {
+     "zh": "你",
+     "py": "nǐ",
+     "key": "ni"
+    },
+    {
+     "zh": "的",
+     "py": "de",
+     "key": "de"
+    },
+    {
+     "zh": "同事",
+     "py": "tóngshì",
+     "key": "tongshi"
+    },
+    {
+     "zh": "吗",
+     "py": "ma",
+     "key": "ma"
+    }
+   ],
+   "notes": [
+    "刚才 gāngcái: high and flat, then a rise.",
+    "同事 tóngshì: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "别着急，我们还有很多时间。",
+   "py": "Bié zháojí, wǒmen hái yǒu hěn duō shíjiān.",
+   "en": "Do not worry; we still have plenty of time.",
+   "words": [
+    {
+     "zh": "别",
+     "py": "bié",
+     "key": "bie"
+    },
+    {
+     "zh": "着急",
+     "py": "zháojí",
+     "key": "zhaoji"
+    },
+    {
+     "zh": "我们",
+     "py": "wǒmen",
+     "key": "women"
+    },
+    {
+     "zh": "还",
+     "py": "hái",
+     "key": "hai"
+    },
+    {
+     "zh": "有",
+     "py": "yǒu",
+     "key": "you"
+    },
+    {
+     "zh": "很",
+     "py": "hěn",
+     "key": "hen"
+    },
+    {
+     "zh": "多",
+     "py": "duō",
+     "key": "duo"
+    },
+    {
+     "zh": "时间",
+     "py": "shíjiān",
+     "key": "shijian"
+    }
+   ],
+   "notes": [
+    "着急 zháojí: 着 is said zháo here; two rising tones.",
+    "还有 hái yǒu: 还 is said hái (still), a rise."
+   ]
   }
  ],
  "tones": [
@@ -4561,7 +5153,7 @@ window.HSK3_LISTEN = {
    "zh": "打算",
    "t": [
     3,
-    4
+    5
    ]
   },
   {
@@ -4939,7 +5531,7 @@ window.HSK3_LISTEN = {
    "zh": "关系",
    "t": [
     1,
-    4
+    5
    ]
   },
   {

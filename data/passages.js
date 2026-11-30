@@ -5085,13 +5085,13 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "你明年有什么打算？",
-     "py": "Nǐ míngnián yǒu shénme dǎsuàn?",
+     "py": "Nǐ míngnián yǒu shénme dǎsuan?",
      "en": "What are your plans for next year?"
     },
     {
      "s": "女",
      "zh": "为了提高我的汉语水平，我打算去中国留学。",
-     "py": "Wèile tígāo wǒ de Hànyǔ shuǐpíng, wǒ dǎsuàn qù Zhōngguó liúxué.",
+     "py": "Wèile tígāo wǒ de Hànyǔ shuǐpíng, wǒ dǎsuan qù Zhōngguó liúxué.",
      "en": "To improve my Chinese, I plan to study in China."
     },
     {
@@ -5122,7 +5122,7 @@ window.SHANLU_PASSAGES = {
    "qs": [
     {
      "zh": "女的明年打算做什么？",
-     "py": "Nǚ de míngnián dǎsuàn zuò shénme?",
+     "py": "Nǚ de míngnián dǎsuan zuò shénme?",
      "en": "What does the woman plan to do next year?",
      "opts": [
       {
@@ -5804,7 +5804,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "师傅打算怎么走？",
-     "py": "Shīfu dǎsuàn zěnme zǒu?",
+     "py": "Shīfu dǎsuan zěnme zǒu?",
      "en": "Which way does the driver plan to go?",
      "opts": [
       {
@@ -5845,7 +5845,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "没有关系",
-       "py": "Méiyǒu guānxì"
+       "py": "Méiyǒu guānxi"
       }
      ],
      "line": 4
@@ -6511,7 +6511,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "奖学金能付一半的学费，剩下的我打算自己打工赚。",
-     "py": "Jiǎngxuéjīn néng fù yíbàn de xuéfèi, shèng xià de wǒ dǎsuàn zìjǐ dǎgōng zhuàn.",
+     "py": "Jiǎngxuéjīn néng fù yíbàn de xuéfèi, shèng xià de wǒ dǎsuan zìjǐ dǎgōng zhuàn.",
      "en": "The scholarship can pay half of the fees; the rest I plan to earn myself with a part-time job."
     }
    ],
@@ -6590,7 +6590,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "剩下的学费女的打算怎么办？",
-     "py": "Shèng xià de xuéfèi nǚ de dǎsuàn zěnmebàn?",
+     "py": "Shèng xià de xuéfèi nǚ de dǎsuan zěnmebàn?",
      "en": "How does the woman plan to pay the rest of the fees?",
      "opts": [
       {
@@ -6717,7 +6717,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "没有关系",
-       "py": "Méiyǒu guānxì"
+       "py": "Méiyǒu guānxi"
       }
      ],
      "line": 2
@@ -6748,7 +6748,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "男的以后打算怎么做？",
-     "py": "Nán de yǐhòu dǎsuàn zěnme zuò?",
+     "py": "Nán de yǐhòu dǎsuan zěnme zuò?",
      "en": "What does the man plan to do from now on?",
      "opts": [
       {
@@ -8410,7 +8410,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "他们打算什么时候带儿子去看狗？",
-     "py": "Tāmen dǎsuàn shénme shíhou dài érzi qù kàn gǒu?",
+     "py": "Tāmen dǎsuan shénme shíhou dài érzi qù kàn gǒu?",
      "en": "When do they plan to take their son to look at dogs?",
      "opts": [
       {
@@ -8707,7 +8707,7 @@ window.SHANLU_PASSAGES = {
    "qs": [
     {
      "zh": "他们本来打算星期六做什么？",
-     "py": "Tāmen běnlái dǎsuàn xīngqīliù zuò shénme?",
+     "py": "Tāmen běnlái dǎsuan xīngqīliù zuò shénme?",
      "en": "What had they planned to do on Saturday?",
      "opts": [
       {
@@ -8779,7 +8779,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "看完电影他们打算做什么？",
-     "py": "Kàn wán diànyǐng tāmen dǎsuàn zuò shénme?",
+     "py": "Kàn wán diànyǐng tāmen dǎsuan zuò shénme?",
      "en": "What do they plan to do after the film?",
      "opts": [
       {
@@ -8880,7 +8880,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "现在我已经能看懂一些简单的中文报纸了，明年打算在这儿找工作。",
-     "py": "Xiànzài wǒ yǐjīng néng kàn dǒng yìxiē jiǎndān de Zhōngwén bàozhǐ le, míngnián dǎsuàn zài zhèr zhǎo gōngzuò.",
+     "py": "Xiànzài wǒ yǐjīng néng kàn dǒng yìxiē jiǎndān de Zhōngwén bàozhǐ le, míngnián dǎsuan zài zhèr zhǎo gōngzuò.",
      "en": "Now I can already read some simple Chinese newspapers, and next year I plan to find a job here."
     },
     {
@@ -8989,7 +8989,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "男的明年打算做什么？",
-     "py": "Nán de míngnián dǎsuàn zuò shénme?",
+     "py": "Nán de míngnián dǎsuan zuò shénme?",
      "en": "What does the man plan to do next year?",
      "opts": [
       {
@@ -10480,7 +10480,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "那你接下来打算做什么？",
-     "py": "Nà nǐ jiē xiàlái dǎsuàn zuò shénme?",
+     "py": "Nà nǐ jiē xiàlái dǎsuan zuò shénme?",
      "en": "So what do you plan to do next?"
     },
     {
@@ -11535,7 +11535,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "我自己存了十五万，剩下的打算跟一个朋友合作，他出另一半。",
-     "py": "Wǒ zìjǐ cún le shíwǔ wàn, shèng xià de dǎsuàn gēn yí ge péngyou hézuò, tā chū lìng yíbàn.",
+     "py": "Wǒ zìjǐ cún le shíwǔ wàn, shèng xià de dǎsuan gēn yí ge péngyou hézuò, tā chū lìng yíbàn.",
      "en": "I have saved 150,000 myself. For the rest I plan to go into it with a friend, and he will put in the other half."
     },
     {
@@ -11572,7 +11572,7 @@ window.SHANLU_PASSAGES = {
    "qs": [
     {
      "zh": "男的打算做什么？",
-     "py": "Nán de dǎsuàn zuò shénme?",
+     "py": "Nán de dǎsuan zuò shénme?",
      "en": "What is the man planning to do?",
      "opts": [
       {
@@ -12093,7 +12093,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "你真的打算买车啊？",
-     "py": "Nǐ zhēn de dǎsuàn mǎi chē a?",
+     "py": "Nǐ zhēn de dǎsuan mǎi chē a?",
      "en": "You really plan to buy a car?"
     },
     {
@@ -12219,7 +12219,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "他不打算停车",
-       "py": "Tā bù dǎsuàn tíngchē"
+       "py": "Tā bù dǎsuan tíngchē"
       }
      ],
      "line": 5
@@ -12684,7 +12684,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "学费是学校出的，生活费要靠自己。我打算到那边以后找份工作。",
-     "py": "Xuéfèi shì xuéxiào chū de, shēnghuófèi yào kào zìjǐ. Wǒ dǎsuàn dào nàbiān yǐhòu zhǎo fèn gōngzuò.",
+     "py": "Xuéfèi shì xuéxiào chū de, shēnghuófèi yào kào zìjǐ. Wǒ dǎsuan dào nàbiān yǐhòu zhǎo fèn gōngzuò.",
      "en": "The university pays the fees, but I have to cover my living costs myself. I plan to find a job when I get there."
     },
     {
@@ -12720,7 +12720,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "有道理。我最担心的是不习惯那边的饭，听说那边的人很少吃米饭。",
-     "py": "Yǒu dàolǐ. Wǒ zuì dānxīn de shì bù xíguàn nàbiān de fàn, tīngshuō nàbiān de rén hěn shǎo chī mǐfàn.",
+     "py": "Yǒu dàoli. Wǒ zuì dānxīn de shì bù xíguàn nàbiān de fàn, tīngshuō nàbiān de rén hěn shǎo chī mǐfàn.",
      "en": "That makes sense. What worries me most is not being used to the food there. I hear people there rarely eat rice."
     }
    ],
@@ -13394,7 +13394,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "如果修不好，男的打算怎么办？",
-     "py": "Rúguǒ xiū bù hǎo, nán de dǎsuàn zěnmebàn?",
+     "py": "Rúguǒ xiū bù hǎo, nán de dǎsuan zěnmebàn?",
      "en": "What will the man do if it does not get fixed?",
      "opts": [
       {
@@ -13485,7 +13485,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "你说得有道理，我不应该太着急。",
-     "py": "Nǐ shuō de yǒu dàolǐ, wǒ bù yīnggāi tài zháojí.",
+     "py": "Nǐ shuō de yǒu dàoli, wǒ bù yīnggāi tài zháojí.",
      "en": "You have a point. I shouldn't be in such a hurry."
     }
    ],
@@ -13662,7 +13662,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "有道理。我记得有一次我们没告诉父母就去河边玩，回家以后都被批评了。",
-     "py": "Yǒu dàolǐ. Wǒ jìde yǒu yí cì wǒmen méi gàosu fùmǔ jiù qù hé biān wán, huí jiā yǐhòu dōu bèi pīpíng le.",
+     "py": "Yǒu dàoli. Wǒ jìde yǒu yí cì wǒmen méi gàosu fùmǔ jiù qù hé biān wán, huí jiā yǐhòu dōu bèi pīpíng le.",
      "en": "True. I remember once we went to play by the river without telling our parents, and we both got told off when we got home."
     },
     {

@@ -69,7 +69,6 @@
  {
   "id": "reng-chongxin-jixu",
   "title": "仍然, 重新 or 继续?",
-  "pending": true,
   "opts": ["仍然", "重新", "继续"],
   "needs": ["reng"],
   "means": {
@@ -92,7 +91,6 @@
  {
   "id": "budebu-laibuji",
   "title": "不得不, 来不及 or 赶快?",
-  "pending": true,
   "opts": ["不得不", "来不及", "赶快"],
   "needs": ["budebu"],
   "means": {
@@ -115,12 +113,11 @@
  {
   "id": "nandao-daodi",
   "title": "难道 or 到底?",
-  "pending": true,
   "opts": ["难道", "到底"],
   "needs": ["nandao"],
   "means": {
    "难道": "难道…吗? asks about something you think cannot be true, to show surprise or disagreement. You already think you know the answer.",
-   "到底": "到底 presses for the real answer: 'just what, really'. It goes with a question word or A-not-A, not with 吗."
+   "到底": "到底 presses for the real answer: 'just what, really'. It usually goes with a question word or A-not-A; with 吗 it is possible but sounds more pressing."
   },
   "items": [
    {"zh": "你[难道]不知道明天考试吗？", "en": "Don't you know there's an exam tomorrow?", "why": "…吗, and you think they should know: 难道."},
@@ -136,7 +133,6 @@
  {
   "id": "zhishao-zuoyou-dayue",
   "title": "至少, 左右 or 大约?",
-  "pending": true,
   "opts": ["至少", "左右", "大约"],
   "needs": ["zhishao"],
   "means": {
@@ -159,7 +155,6 @@
  {
   "id": "yexu-kending-qianwan",
   "title": "也许, 肯定 or 千万?",
-  "pending": true,
   "opts": ["也许", "肯定", "千万"],
   "needs": ["yexu"],
   "means": {
@@ -182,7 +177,6 @@
  {
   "id": "duiyu-tongguo-suizhe",
   "title": "对于, 通过 or 随着?",
-  "pending": true,
   "opts": ["对于", "通过", "随着"],
   "needs": ["duiyu"],
   "means": {

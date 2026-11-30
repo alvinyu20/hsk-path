@@ -624,7 +624,6 @@
    "title": "Join a gym",
    "sub": "Sports, 5 turns",
    "scene": "coach",
-   "pending": true,
    "goals": [
     "Say you want a card and ask the price",
     "Say why you are not sure about a whole year",
@@ -685,7 +684,6 @@
    "title": "Plan a tour at a travel agency",
    "sub": "Travel, 5 turns",
    "scene": "visa",
-   "pending": true,
    "goals": [
     "Say where and when you want to go",
     "Say how many people and what hotel you want",
@@ -709,8 +707,8 @@
      "en": "Sure. How many of you are there in all? Any requirements for the hotel?"
     },
     {
-     "zh": "没问题。这个价格里有机票、宾馆和门票，每人八千块。",
-     "en": "No problem. This price covers plane tickets, hotel and entrance tickets: 8,000 yuan per person."
+     "zh": "没问题。每人八千块，机票、宾馆和门票都算在里面。",
+     "en": "No problem. 8,000 yuan per person, with plane tickets, hotel and entrance tickets all included."
     },
     {
      "zh": "如果您九月去，每人可以便宜一千五百。",

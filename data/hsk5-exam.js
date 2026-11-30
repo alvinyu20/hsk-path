@@ -618,13 +618,13 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "我打算去公园散步，下午在家休息。",
-     "py": "Wǒ dǎsuàn qù gōngyuán sànbù, xiàwǔ zài jiā xiūxi.",
+     "py": "Wǒ dǎsuan qù gōngyuán sànbù, xiàwǔ zài jiā xiūxi.",
      "en": "I plan to go for a walk in the park and rest at home in the afternoon."
     }
    ],
    "q": {
     "zh": "男的周末打算做什么？",
-    "py": "Nán de zhōumò dǎsuàn zuò shénme?",
+    "py": "Nán de zhōumò dǎsuan zuò shénme?",
     "en": "What does the man plan to do at the weekend?"
    },
    "opts": [
@@ -1804,7 +1804,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "女的是什么态度？",
-    "py": "Nǚ de shì shénme tàidù?",
+    "py": "Nǚ de shì shénme tàidu?",
     "en": "What is the woman's attitude?"
    },
    "opts": [
@@ -1882,7 +1882,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "女的打算怎么做？",
-    "py": "Nǚ de dǎsuàn zěnme zuò?",
+    "py": "Nǚ de dǎsuan zěnme zuò?",
     "en": "What does the woman plan to do?"
    },
    "opts": [
@@ -2368,7 +2368,7 @@ window.HSK5_EXAM = {
     },
     {
      "zh": "同事关系",
-     "py": "Tóngshì guānxì"
+     "py": "Tóngshì guānxi"
     }
    ]
   },
@@ -3091,7 +3091,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "男的打算什么时候告诉父母？",
-    "py": "Nán de dǎsuàn shénme shíhou gàosu fùmǔ?",
+    "py": "Nán de dǎsuan shénme shíhou gàosu fùmǔ?",
     "en": "When does the man plan to tell his parents?"
    },
    "opts": [
@@ -3109,7 +3109,7 @@ window.HSK5_EXAM = {
     },
     {
      "zh": "不打算告诉",
-     "py": "Bù dǎsuàn gàosu"
+     "py": "Bù dǎsuan gàosu"
     }
    ]
   },
@@ -3274,7 +3274,7 @@ window.HSK5_EXAM = {
     {
      "s": "女",
      "zh": "我打算住一年，能不能便宜一点？",
-     "py": "Wǒ dǎsuàn zhù yì nián, néng bù néng piányi yì diǎn?",
+     "py": "Wǒ dǎsuan zhù yì nián, néng bù néng piányi yì diǎn?",
      "en": "I plan to live here for a year. Can it be a bit cheaper?"
     },
     {
@@ -3417,7 +3417,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "你打算去哪个国家留学？",
-     "py": "Nǐ dǎsuàn qù nǎge guójiā liúxué?",
+     "py": "Nǐ dǎsuan qù nǎge guójiā liúxué?",
      "en": "Which country do you plan to study in?"
     },
     {
@@ -4082,7 +4082,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "女的是怎么打算的？",
-    "py": "Nǚ de shì zěnme dǎsuàn de?",
+    "py": "Nǚ de shì zěnme dǎsuan de?",
     "en": "What does the woman plan to do?"
    },
    "opts": [
@@ -4166,7 +4166,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "男的对装电梯是什么态度？",
-    "py": "Nán de duì zhuāng diàntī shì shénme tàidù?",
+    "py": "Nán de duì zhuāng diàntī shì shénme tàidu?",
     "en": "What is the man's attitude to installing a lift?"
    },
    "opts": [
@@ -4277,13 +4277,13 @@ window.HSK5_EXAM = {
     {
      "s": "",
      "zh": "这家书店在这个城市已经开了三十年。老板说，现在书店的生意不像以前那么好了，因为很多人在手机上看书。但是他不打算关门，因为他觉得，总有人喜欢拿着书，一页一页读。",
-     "py": "Zhè jiā shūdiàn zài zhège chéngshì yǐjīng kāi le sānshí nián. Lǎobǎn shuō, xiànzài shūdiàn de shēngyi bú xiàng yǐqián nàme hǎo le, yīnwèi hěn duō rén zài shǒujī shàng kàn shū. Dànshì tā bù dǎsuàn guān mén, yīnwèi tā juéde, zǒng yǒu rén xǐhuan ná zhe shū, yí yè yí yè dú.",
+     "py": "Zhè jiā shūdiàn zài zhège chéngshì yǐjīng kāi le sānshí nián. Lǎobǎn shuō, xiànzài shūdiàn de shēngyi bú xiàng yǐqián nàme hǎo le, yīnwèi hěn duō rén zài shǒujī shàng kàn shū. Dànshì tā bù dǎsuan guān mén, yīnwèi tā juéde, zǒng yǒu rén xǐhuan ná zhe shū, yí yè yí yè dú.",
      "en": "This bookshop has been open in this city for thirty years. The owner says that business is not as good as before, because many people read on their phones. But he does not plan to close, because he thinks there will always be people who like holding a paper book and reading it page by page."
     }
    ],
    "q": {
     "zh": "书店老板打算怎么办？",
-    "py": "Shūdiàn lǎobǎn dǎsuàn zěnmebàn?",
+    "py": "Shūdiàn lǎobǎn dǎsuan zěnmebàn?",
     "en": "What does the bookshop owner plan to do?"
    },
    "opts": [
@@ -4379,7 +4379,7 @@ window.HSK5_EXAM = {
     {
      "s": "女",
      "zh": "是啊，所以我打算再看看别的。",
-     "py": "Shì a, suǒyǐ wǒ dǎsuàn zài kànkan biéde.",
+     "py": "Shì a, suǒyǐ wǒ dǎsuan zài kànkan biéde.",
      "en": "Yes, so I plan to look at others."
     }
    ],
@@ -5534,13 +5534,13 @@ window.HSK5_EXAM = {
     {
      "s": "女",
      "zh": "恐怕不行了，她打算明年再考一次。",
-     "py": "Kǒngpà bùxíng le, tā dǎsuàn míngnián zài kǎo yí cì.",
+     "py": "Kǒngpà bùxíng le, tā dǎsuan míngnián zài kǎo yí cì.",
      "en": "I am afraid not. She plans to take it again next year."
     }
    ],
    "q": {
     "zh": "女儿打算怎么办？",
-    "py": "Nǚ'ér dǎsuàn zěnmebàn?",
+    "py": "Nǚ'ér dǎsuan zěnmebàn?",
     "en": "What does the daughter plan to do?"
    },
    "opts": [
@@ -6152,7 +6152,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "他们打算哪天去爬山？",
-    "py": "Tāmen dǎsuàn nǎ tiān qù pá shān?",
+    "py": "Tāmen dǎsuan nǎ tiān qù pá shān?",
     "en": "Which day do they plan to go hiking?"
    },
    "opts": [
@@ -6230,7 +6230,7 @@ window.HSK5_EXAM = {
     {
      "s": "女",
      "zh": "你女朋友生日快到了，打算送什么？",
-     "py": "Nǐ nǚpéngyou shēngrì kuài dào le, dǎsuàn sòng shénme?",
+     "py": "Nǐ nǚpéngyou shēngrì kuài dào le, dǎsuan sòng shénme?",
      "en": "Your girlfriend's birthday is coming up. What will you give her?"
     },
     {
@@ -6356,7 +6356,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "女的打算怎么做？",
-    "py": "Nǚ de dǎsuàn zěnme zuò?",
+    "py": "Nǚ de dǎsuan zěnme zuò?",
     "en": "What does the woman plan to do?"
    },
    "opts": [
@@ -6452,7 +6452,7 @@ window.HSK5_EXAM = {
     {
      "s": "女",
      "zh": "是啊，我打算下个月去看她们。",
-     "py": "Shì a, wǒ dǎsuàn xià ge yuè qù kàn tāmen.",
+     "py": "Shì a, wǒ dǎsuan xià ge yuè qù kàn tāmen.",
      "en": "Yes, I plan to go and see them next month."
     }
    ],
@@ -7610,7 +7610,7 @@ window.HSK5_EXAM = {
     {
      "s": "",
      "zh": "我们公司每年都会组织员工去旅游。今年本来打算去海边，但是因为天气原因，最后去了山里。大家虽然有点儿失望，但是玩得也很开心。",
-     "py": "Wǒmen gōngsī měinián dōu huì zǔzhī yuángōng qù lǚyóu. Jīnnián běnlái dǎsuàn qù hǎibiān, dànshì yīnwèi tiānqì yuányīn, zuìhòu qù le shān lǐ. Dàjiā suīrán yǒudiǎnr shīwàng, dànshì wán de yě hěn kāixīn.",
+     "py": "Wǒmen gōngsī měinián dōu huì zǔzhī yuángōng qù lǚyóu. Jīnnián běnlái dǎsuan qù hǎibiān, dànshì yīnwèi tiānqì yuányīn, zuìhòu qù le shān lǐ. Dàjiā suīrán yǒudiǎnr shīwàng, dànshì wán de yě hěn kāixīn.",
      "en": "Our company organises a trip for staff every year. This year we planned to go to the seaside, but because of the weather we went to the mountains in the end. Everyone was a bit disappointed but still had a great time."
     }
    ],
@@ -8071,7 +8071,7 @@ window.HSK5_EXAM = {
      },
      {
       "zh": "关系",
-      "py": "guānxì"
+      "py": "guānxi"
      }
     ],
     [
@@ -8428,7 +8428,7 @@ window.HSK5_EXAM = {
  "R2": [
   {
    "zh": "小明每天坐地铁上班，路上要花一个小时。他觉得路上的时间太长了，所以打算搬到公司附近住。",
-   "py": "Xiǎomíng měitiān zuò dìtiě shàngbān, lùshang yào huā yí ge xiǎoshí. Tā juéde lùshang de shíjiān tài cháng le, suǒyǐ dǎsuàn bān dào gōngsī fùjìn zhù.",
+   "py": "Xiǎomíng měitiān zuò dìtiě shàngbān, lùshang yào huā yí ge xiǎoshí. Tā juéde lùshang de shíjiān tài cháng le, suǒyǐ dǎsuan bān dào gōngsī fùjìn zhù.",
    "en": "Xiao Ming takes the underground to work every day, and the journey takes an hour. He thinks the time on the road is too long, so he plans to move to live near the company.",
    "opts": [
     {
@@ -9534,7 +9534,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "有一天，同事小张没有和我打招呼，我以为他不高兴了，一整天都很不舒服。后来才知道，他那天没戴眼镜，根本没看见我。我忍不住笑了，也明白了一个道理：别人的行为，不一定和我们有关。",
-   "py": "Yǒu yì tiān, tóngshì xiǎo zhāng méiyǒu hé wǒ dǎzhāohu, wǒ yǐwéi tā bù gāoxìng le, yì zhěng tiān dōu hěn bù shūfu. Hòulái cái zhīdào, tā nà tiān méi dài yǎnjìng, gēnběn méi kànjiàn wǒ. Wǒ rěn bú zhù xiào le, yě míngbai le yí ge dàolǐ: biérén de xíngwéi, bù yídìng hé wǒmen yǒuguān.",
+   "py": "Yǒu yì tiān, tóngshì xiǎo zhāng méiyǒu hé wǒ dǎzhāohu, wǒ yǐwéi tā bù gāoxìng le, yì zhěng tiān dōu hěn bù shūfu. Hòulái cái zhīdào, tā nà tiān méi dài yǎnjìng, gēnběn méi kànjiàn wǒ. Wǒ rěn bú zhù xiào le, yě míngbai le yí ge dàoli: biérén de xíngwéi, bù yídìng hé wǒmen yǒuguān.",
    "en": "One day, my colleague Xiao Zhang did not say hello to me. I thought he was unhappy and felt uncomfortable all day. Later I found out that he was not wearing his glasses that day and simply had not seen me. I could not help laughing, and I also understood a truth: other people's behaviour is not necessarily related to us.",
    "q": {
     "zh": "小张为什么没有和作者打招呼？",
@@ -10138,7 +10138,7 @@ window.HSK5_EXAM = {
     "我这个周末打算去参加朋友的婚礼",
     "我打算这个周末去参加朋友的婚礼"
    ],
-   "py": "Zhège zhōumò wǒ dǎsuàn qù cānjiā péngyou de hūnlǐ",
+   "py": "Zhège zhōumò wǒ dǎsuan qù cānjiā péngyou de hūnlǐ",
    "en": "This weekend I plan to go to a friend's wedding."
   },
   {

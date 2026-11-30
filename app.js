@@ -1150,7 +1150,12 @@
   };
   const TYPE_HELP = 'Write the tones as marks or numbers: nǐ hǎo or ni3 hao3. Hanzi also works.';
   const qTypePinyin = (zh, ex) => ({ type:'type', kicker:'Type it', prompt:'Type the pinyin for this word, with tones', big:zh, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:BANK[zh].py + ' · ' + BANK[zh].en, explain:TYPE_HELP + ' Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
-  const qSayIt = (zh, ex) => ({ type:'type', kicker:'Say it', prompt:'Say this out loud, then type its pinyin with tones', big:BANK[zh].en, bigCls:'en', sayEn:BANK[zh].en, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:zh + ' · ' + BANK[zh].py, explain:TYPE_HELP + ' Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
+  // A word whose English shares a meaning with another word (快乐 "happy" and 高兴 "happy, glad"): an English prompt alone cannot say which one is
+  // wanted, so the card adds its example sentence with the word blanked (生日＿＿！ Happy birthday!), which tells them apart.
+  const RIVAL = {};
+  const hasRival = (zh) => { if (zh in RIVAL) return RIVAL[zh]; const en = BANK[zh] && BANK[zh].en; RIVAL[zh] = !!en && Object.keys(BANK).some(o => o !== zh && BANK[o] && BANK[o].en && sharedSense(BANK[o].en, en)); return RIVAL[zh]; };
+  const cueOf = (zh, ex) => (ex && ex.zh && ex.zh.indexOf(zh) >= 0 && hasRival(zh) ? { cueZh:ex.zh.split(zh).join('＿＿'), cueEn:ex.en || '' } : {});
+  const qSayIt = (zh, ex) => Object.assign(cueOf(zh, ex), { type:'type', kicker:'Say it', prompt:'Say this out loud, then type its pinyin with tones', big:BANK[zh].en, bigCls:'en', sayEn:BANK[zh].en, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:zh + ' · ' + BANK[zh].py, explain:TYPE_HELP + ' Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
   const ORDER_IDS = 'abcd';
   const orderQ = (toks, base) => {
     let p;
@@ -5492,7 +5497,7 @@
       const GAME = { ta:{ name:'Tell them apart', glyph:'辨', cls:'g-ta', blurb:'One sentence, one gap, two or three patterns that look alike. A wrong pick tells you what your choice would have meant.' },
         mw:{ name:'Measure words', glyph:'量', cls:'g-mw', blurb:'一本书, 一张桌子, 一双鞋: pick the measure word that goes with the thing. Pairs you miss come back sooner.' },
         qf:{ name:'Quick-fire numbers', glyph:'数', cls:'g-qf', blurb:'Hear a number, price, time, date or phone number, and type it. Get 8 of 10 to open the next step.' },
-        fs:{ name:'Fast speech', glyph:'快', cls:'g-fs', blurb:'Everyday words shrink when people talk fast: 这个 becomes “jeige”, 我们 “wǒm”. Read how each one changes, then hear a sentence at speed and pick the word that was in it.' } };
+        fs:{ name:'Fast speech', glyph:'快', cls:'g-fs', blurb:'Everyday words shrink when people talk fast: 这个 becomes zhèige, 我们 “wǒm”. Read how each one changes, then hear a sentence at speed and pick the word that was in it.' } };
       const coinLine = (k) => (k === 'qf' ? qfCoin(1) + ' coins a right answer (' + qfCoin(1.25) + ' at 1.25×, ' + qfCoin(1.5) + ' at 1.5×)' : GM_COIN[k] + ' coins a right card') + ', +' + GM_PERFECT + ' for a perfect round. Half again the same day.';
       // every round of a game, as rows: open ones (to play) and locked ones (with what opens them)
       const rowsOf = (k) => {
@@ -7010,7 +7015,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const isSpot = q0.type === 'spot';
       const q = {
         kicker:q0.kicker, prompt:q0.prompt, big:q0.big || '', hasBig:!!q0.big, hasBigZh:!!q0.big && q0.type !== 'write', hasBigEn:!!q0.big && q0.type === 'write', bigCls:(q0.big || '').length > 3 ? 'sm' : '',
-        sub:q0.sub || '', hasSub:!!q0.sub, placeholder:q0.placeholder || '', bigZh:q0.bigCls !== 'en', bigEn:q0.bigCls === 'en',
+        sub:q0.sub || '', hasSub:!!q0.sub, placeholder:q0.placeholder || '', bigZh:q0.bigCls !== 'en', bigEn:q0.bigCls === 'en', hasCue:!!q0.cueZh, cueZh:q0.cueZh || '', cueEn:q0.cueEn || '',
         isTyped:isTyped && !(S.qself && q0.type === 'write'), isPyType:q0.type === 'type' || q0.type === 'cloze', isListen, isChoice, isOrder, isSpot, reveal:q0.reveal, explain:q0.explain, revealPy:q0.py || '', hasRevealPy:!!q0.py,
         reportUrl:q0.type === 'write'
           // a sentence written by the learner: the report carries what was typed and what the checker said, so a wrong verdict can be looked into
@@ -7617,7 +7622,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         autoplayLabel:prefGet('autoplay', true) !== false ? 'Words play by themselves. Turn off' : 'Words wait for a tap. Turn on', autoplayToggle:() => { prefSet('autoplay', prefGet('autoplay', true) === false); this.setState({ soundTick:(this.state.soundTick || 0) + 1 }); },
         soundOn:prefGet('sound', true) !== false, soundLabel:prefGet('sound', true) !== false ? 'Sounds are on. Turn off' : 'Sounds are off. Turn on', soundToggle:() => { const on = prefGet('sound', true) !== false; prefSet('sound', !on); this.setState({ soundTick:(this.state.soundTick || 0) + 1 }); if (!on) SFX.play('ok', true); }, soundTest:() => SFX.play('ok', true), soundTestDone:() => SFX.play('done', true),
         rcHead:rcHead, rcSub:rcSub, rcAcc:rcAcc, rcAccN:rcAccN, rcStreak:streakShown, hasHard:(S.rcounts.hard || 0) > 0, rcConfetti:rcAccN >= 60,
-        inReview:!S.rcomplete && S.rq.length > 0, endSession:this.endSession, rcomplete:S.rcomplete, rdone:S.rdone, rtotal:S.rtotal, rxp:S.rxp, rcounts:S.rcounts,
+        revCls:S.qchecked && rAuto ? 'ckd' : '', inReview:!S.rcomplete && S.rq.length > 0, endSession:this.endSession, rcomplete:S.rcomplete, rdone:S.rdone, rtotal:S.rtotal, rxp:S.rxp, rcounts:S.rcounts,
         rPct:(S.rtotal ? Math.round(S.rdone / S.rtotal * 100) : 0) + '%',
         lants:(() => { const lit = S.rtotal ? Math.floor(S.rdone / S.rtotal * 10) : 0; return Array.from({ length:10 }, (_, i) => ({ cls:i < lit ? 'lit' : (i === lit ? 'now' : '') })); })(),
         rmissList:(S.rmiss || []).map(zh => ({ zh })), hasRmiss:(S.rmiss || []).length > 0,
@@ -7730,7 +7735,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

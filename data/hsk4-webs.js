@@ -8115,7 +8115,7 @@ window.HSK4_WEBS = {
    "cta": "Review your words",
    "sentence": {
     "zh": "他的脾气不太好，但是工作态度很认真。",
-    "py": "Tā de píqi bú tài hǎo, dànshì gōngzuò tàidù hěn rènzhēn.",
+    "py": "Tā de píqi bú tài hǎo, dànshì gōngzuò tàidu hěn rènzhēn.",
     "en": "His temper is not great, but his attitude to work is very serious."
    },
    "words": [

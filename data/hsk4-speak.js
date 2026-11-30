@@ -895,6 +895,174 @@ window.HSK4_SPEAK = {
    "scene": "interview"
   },
   {
+   "id": "gym",
+   "glyph": "练",
+   "title": "Join a gym",
+   "sub": "Sports, 5 turns",
+   "goals": [
+    "Say you want a card and ask the price",
+    "Say why you are not sure about a whole year",
+    "Ask about a coach",
+    "Choose a time for the first lesson"
+   ],
+   "words": [
+    {
+     "zh": "锻炼",
+     "py": "duànliàn"
+    },
+    {
+     "zh": "坚持",
+     "py": "jiānchí"
+    },
+    {
+     "zh": "合适",
+     "py": "héshì"
+    },
+    {
+     "zh": "免费",
+     "py": "miǎnfèi"
+    },
+    {
+     "zh": "教练",
+     "py": "jiàoliàn"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "您好，欢迎！您是想来这里锻炼吗？",
+     "py": "Nín hǎo, huānyíng! Nín shì xiǎng lái zhèlǐ duànliàn ma?",
+     "en": "Hello, welcome! Would you like to come and exercise here?"
+    },
+    {
+     "zh": "一个月三百块，一年的话只要两千五百。",
+     "py": "Yí ge yuè sān bǎi kuài, yì nián dehuà zhǐyào liǎng qiān wǔ bǎi.",
+     "en": "300 yuan a month, or only 2,500 for a year."
+    },
+    {
+     "zh": "您可以先办一个月试试，觉得合适再办一年的。",
+     "py": "Nín kěyǐ xiān bàn yí ge yuè shìshi, juéde héshì zài bàn yì nián de.",
+     "en": "You can take a month first to try it, and get the year if it suits you."
+    },
+    {
+     "zh": "有的，第一次课是免费的。您想什么时候开始？",
+     "py": "Yǒude, dì yī cì kè shì miǎnfèi de. Nín xiǎng shénme shíhou kāishǐ?",
+     "en": "Yes. The first lesson is free. When would you like to start?"
+    },
+    {
+     "zh": "没问题，明天下午五点半，我们等您。",
+     "py": "Méi wèntí, míngtiān xiàwǔ wǔ diǎn bàn, wǒmen děng nín.",
+     "en": "No problem. Tomorrow at 5:30 in the afternoon, we will be waiting for you."
+    }
+   ],
+   "you": [
+    {
+     "zh": "对，我想办一张卡，请问一个月多少钱？",
+     "py": "Duì, wǒ xiǎng bàn yì zhāng kǎ, qǐngwèn yí ge yuè duōshǎo qián?",
+     "en": "Yes, I would like to get a card. How much is it a month, please?"
+    },
+    {
+     "zh": "一年的比较便宜，可是我不知道自己能不能坚持。",
+     "py": "Yì nián de bǐjiào piányi, kěshì wǒ bù zhīdào zìjǐ néng bù néng jiānchí.",
+     "en": "The year is cheaper, but I do not know whether I can keep it up."
+    },
+    {
+     "zh": "好主意。这里有没有教练可以教我？",
+     "py": "Hǎo zhǔyi. Zhèlǐ yǒu méiyǒu jiàoliàn kěyǐ jiāo wǒ?",
+     "en": "Good idea. Is there a coach here who can teach me?"
+    },
+    {
+     "zh": "明天下午可以吗？我五点以后有空。",
+     "py": "Míngtiān xiàwǔ kěyǐ ma? Wǒ wǔ diǎn yǐhòu yǒukòng.",
+     "en": "Is tomorrow afternoon OK? I am free after 5."
+    }
+   ],
+   "scene": "coach"
+  },
+  {
+   "id": "tour",
+   "glyph": "游",
+   "title": "Plan a tour at a travel agency",
+   "sub": "Travel, 5 turns",
+   "goals": [
+    "Say where and when you want to go",
+    "Say how many people and what hotel you want",
+    "Ask for something cheaper",
+    "Choose and ask about paying"
+   ],
+   "words": [
+    {
+     "zh": "旅游",
+     "py": "lǚyóu"
+    },
+    {
+     "zh": "要求",
+     "py": "yāoqiú"
+    },
+    {
+     "zh": "价格",
+     "py": "jiàgé"
+    },
+    {
+     "zh": "一半",
+     "py": "yíbàn"
+    },
+    {
+     "zh": "出发",
+     "py": "chūfā"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "您好，请问您打算去哪儿旅游？",
+     "py": "Nín hǎo, qǐngwèn nín dǎsuan qù nǎr lǚyóu?",
+     "en": "Hello, where are you planning to travel to?"
+    },
+    {
+     "zh": "好的。您一共几个人？对宾馆有什么要求？",
+     "py": "Hǎo de. Nín yígòng jǐ ge rén? Duì bīnguǎn yǒu shénme yāoqiú?",
+     "en": "Sure. How many of you are there in all? Any requirements for the hotel?"
+    },
+    {
+     "zh": "没问题。每人八千块，机票、宾馆和门票都算在里面。",
+     "py": "Méi wèntí. Měi rén bā qiān kuài, jīpiào, bīnguǎn hé ménpiào dōu suàn zài lǐmiàn.",
+     "en": "No problem. 8,000 yuan per person, with plane tickets, hotel and entrance tickets all included."
+    },
+    {
+     "zh": "如果您九月去，每人可以便宜一千五百。",
+     "py": "Rúguǒ nín jiǔyuè qù, měi rén kěyǐ piányi yì qiān wǔ bǎi.",
+     "en": "If you go in September, it is 1,500 cheaper per person."
+    },
+    {
+     "zh": "要先交一半，剩下的出发以前交就行。",
+     "py": "Yào xiān jiāo yíbàn, shèng xià de chūfā yǐqián jiāo jiù xíng.",
+     "en": "You pay half first, and the rest before you leave."
+    }
+   ],
+   "you": [
+    {
+     "zh": "我想十月去南方，大概玩一个星期。",
+     "py": "Wǒ xiǎng shíyuè qù nánfāng, dàgài wán yí ge xīngqī.",
+     "en": "I want to go to the south in October, for about a week."
+    },
+    {
+     "zh": "我们一共四个人，宾馆最好离市中心近一点。",
+     "py": "Wǒmen yígòng sì ge rén, bīnguǎn zuìhǎo lí shì zhōngxīn jìn yì diǎn.",
+     "en": "There are 4 of us in all, and the hotel had better be close to the city centre."
+    },
+    {
+     "zh": "价格有点高，有没有便宜一点的？",
+     "py": "Jiàgé yǒu diǎn gāo, yǒu méiyǒu piányi yì diǎn de?",
+     "en": "The price is a bit high. Is there anything cheaper?"
+    },
+    {
+     "zh": "那我们就九月去吧。需要先交钱吗？",
+     "py": "Nà wǒmen jiù jiǔyuè qù ba. Xūyào xiān jiāo qián ma?",
+     "en": "Then we will go in September. Do I need to pay first?"
+    }
+   ],
+   "scene": "visa"
+  },
+  {
    "id": "parcel-bad",
    "glyph": "寄",
    "title": "Send a parcel: a bad day",

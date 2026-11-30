@@ -10773,7 +10773,7 @@ window.HSK5_WEBS = {
    "cta": "Review your words",
    "sentence": {
     "zh": "我们的团队有十个成员，大家的关系很密切。",
-    "py": "Wǒmen de tuánduì yǒu shí ge chéngyuán, dàjiā de guānxì hěn mìqiè.",
+    "py": "Wǒmen de tuánduì yǒu shí ge chéngyuán, dàjiā de guānxi hěn mìqiè.",
     "en": "Our team has ten members, and everyone is close."
    },
    "words": [
@@ -11403,7 +11403,7 @@ window.HSK5_WEBS = {
    "cta": "Review your words",
    "sentence": {
     "zh": "他的观点很有道理，可是我有不同的看法。",
-    "py": "Tā de guāndiǎn hěn yǒu dàolǐ, kěshì wǒ yǒu bùtóng de kànfǎ.",
+    "py": "Tā de guāndiǎn hěn yǒu dàoli, kěshì wǒ yǒu bùtóng de kànfǎ.",
     "en": "His point of view makes a lot of sense, but I see it differently."
    },
    "words": [

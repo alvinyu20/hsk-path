@@ -216,7 +216,6 @@
    "title": "Talk about your exam results",
    "sub": "Study, 5 turns",
    "scene": "meeting",
-   "pending": true,
    "goals": [
     "Say how you feel about your result",
     "Explain your problem with the writing part",
@@ -277,7 +276,6 @@
    "title": "Share the chores with a flatmate",
    "sub": "Home, 5 turns",
    "scene": "repair",
-   "pending": true,
    "goals": [
     "Agree that the kitchen needs cleaning",
     "Agree to take turns and say when you can start",
@@ -338,7 +336,6 @@
    "title": "Bargain at a market",
    "sub": "Shopping, 5 turns",
    "scene": "refund",
-   "pending": true,
    "goals": [
     "Ask the price",
     "Say it is too expensive and why",
@@ -362,8 +359,8 @@
      "en": "480. If you really like it, I will sell it to you for 450."
     },
     {
-     "zh": "不可能，我们用的东西都是最好的，别的地方的是假的。",
-     "en": "That is not possible. We only use the best materials; the ones elsewhere are fakes."
+     "zh": "不可能，我们的东西都是最好的，别的地方卖的是假的。",
+     "en": "That is not possible. Our things are the best; what they sell elsewhere is fake."
     },
     {
      "zh": "哎呀，你可真厉害。好吧，最低三百八十。",

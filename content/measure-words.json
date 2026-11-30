@@ -698,31 +698,35 @@
    "lv": 2,
    "zh": "那[位]先生",
    "en": "that gentleman",
-   "pending": true
+   "also": [
+    "个"
+   ]
   },
   {
    "lv": 2,
    "zh": "两[间]房间",
    "en": "two rooms",
-   "pending": true
+   "also": [
+    "个"
+   ]
   },
   {
    "lv": 2,
    "zh": "一[只]手",
-   "en": "one hand",
-   "pending": true
+   "en": "one hand"
   },
   {
    "lv": 2,
    "zh": "一[杯]牛奶",
-   "en": "a glass of milk",
-   "pending": true
+   "en": "a glass of milk"
   },
   {
    "lv": 2,
    "zh": "一[家]饭馆",
    "en": "a restaurant",
-   "pending": true
+   "also": [
+    "个"
+   ]
   },
   {
    "lv": 5,
@@ -731,14 +735,12 @@
    "also": [
     "块",
     "个"
-   ],
-   "pending": true
+   ]
   },
   {
    "lv": 5,
    "zh": "一[根]筷子",
-   "en": "one chopstick",
-   "pending": true
+   "en": "one chopstick"
   },
   {
    "lv": 5,
@@ -746,20 +748,20 @@
    "en": "a window",
    "also": [
     "个"
-   ],
-   "pending": true
+   ]
   },
   {
    "lv": 5,
    "zh": "一[套]衣服",
-   "en": "an outfit (a set of clothes)",
-   "pending": true
+   "en": "an outfit (a set of clothes)"
   },
   {
    "lv": 5,
    "zh": "一[朵]云",
    "en": "a cloud",
-   "pending": true
+   "also": [
+    "片"
+   ]
   },
   {
    "lv": 5,
@@ -767,20 +769,17 @@
    "en": "a piano",
    "also": [
     "台"
-   ],
-   "pending": true
+   ]
   },
   {
    "lv": 5,
    "zh": "一[颗]牙",
-   "en": "a tooth",
-   "pending": true
+   "en": "a tooth"
   },
   {
    "lv": 5,
    "zh": "一[套]书",
-   "en": "a set of books",
-   "pending": true
+   "en": "a set of books"
   }
  ]
 }

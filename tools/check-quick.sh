@@ -79,6 +79,7 @@ case "$MODE" in
     last env NODE_PATH="$(npm root -g)" node tools/smoke-test-exam-mix.js
     last env NODE_PATH="$(npm root -g)" node tools/smoke-test-noise.js
     last env NODE_PATH="$(npm root -g)" node tools/smoke-test-fast-speech.js
+    last env NODE_PATH="$(npm root -g)" node tools/smoke-test-review-fit.js
     last env NODE_PATH="$(npm root -g)" node tools/smoke-test-remind.js
     last env NODE_PATH="$(npm root -g)" node tools/smoke-test-pwa.js
     last env NODE_PATH="$(npm root -g)" node tools/smoke-test-lab-voice.js
