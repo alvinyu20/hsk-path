@@ -92,8 +92,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.evaluate(() => { const s = window.shanlu; const ws = Object.assign({}, s.state.ws); const w = ws['你'];
     ws['你'] = { see: { s: 3, t: Date.now() - 30 * 864e5, d: 6 }, hear: w.hear, prod: w.prod }; s.setState({ ws, screen: 'review', rq: ['你'], rflip: true, qchecked: true, qcorrect: true }); });
   await page.waitForTimeout(120);
-  check(await page.locator('.leech').count() === 0 && await page.locator('.trk-row .trk-flag').count() === 1, 'a normal word offers "Mark as tricky" after the answer');
-  await page.locator('.trk-row .trk-flag').click(); await page.waitForTimeout(100);
+  check(await page.locator('.leech').count() === 0 && await page.locator('.rev .trk-in:visible, .rev .trk-row .trk-flag:visible').count() === 1, 'a normal word offers "Mark as tricky" after the answer (once: in the answer box\'s links on a checked card, else on its own row)');
+  await page.locator('.rev .trk-in:visible, .rev .trk-row .trk-flag:visible').click(); await page.waitForTimeout(100);
   check(await page.locator('.leech').count() === 1 && (await page.locator('.leech-h').textContent()).includes('marked'), 'marking it shows the tricky-word box');
   await page.locator('.leech-unmark').click(); await page.waitForTimeout(100);
   const fl = ((await person()).flag || {}).v || {};
