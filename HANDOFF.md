@@ -18,7 +18,7 @@ This is for the next agent working on Shanlu (this repo): what the project is, w
   - Content is hand-edited in `content/` (Chinese and English only). Python builders in `tools/` turn it into `data/*.js`, adding pinyin, levels and checks.
   - Friends, sync, the AI relay, the shared "Ask" answers and phone reminders run on a Cloudflare Worker (`worker/worker.js`, D1 database). Alvin pastes `worker.js` into the Cloudflare dashboard himself after it changes.
   - Recorded audio (about 22,250 recordings, Qwen voice longanhuan) lives in a **Cloudflare R2 bucket**, not in the repo. `audio/index.json` is the record; `audio.yml` records and uploads new ones.
-- **Checking:** there's no teacher. New content goes through review packs that Alvin pastes into DeepSeek or Qwen (often from his phone, through `review/pack.html`); we verify each claim before applying it. CI runs the content checks on every push (all data rebuilt, every sentence checked), the unit and Worker tests, and about 48 browser smoke tests.
+- **Checking:** there's no teacher. New content goes through review packs that Alvin pastes into DeepSeek or Qwen (often from his phone; send the packs as files); we verify each claim before applying it. CI runs the content checks on every push (all data rebuilt, every sentence checked), the unit and Worker tests, and about 48 browser smoke tests.
 
 ## 2. Where things stand
 - **Live** on GitHub Pages from `main`. **Nothing is half-finished.**
