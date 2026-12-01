@@ -369,6 +369,260 @@
     "兴奋"
    ],
    "en": "This news makes everyone very excited."
+  },
+  {
+   "words": [
+    "他",
+    "把",
+    "房间",
+    "收拾得",
+    "很干净"
+   ],
+   "en": "He has tidied the room, and it is very clean now.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这本小说",
+    "受到了",
+    "很多",
+    "年轻人的",
+    "欢迎"
+   ],
+   "en": "This novel has been welcomed by many young people.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我",
+    "从来没有",
+    "见过",
+    "这么美的",
+    "风景"
+   ],
+   "en": "I have never seen such beautiful scenery.",
+   "pending": true
+  },
+  {
+   "words": [
+    "请",
+    "把",
+    "你的想法",
+    "告诉",
+    "大家"
+   ],
+   "en": "Please tell everyone your idea.",
+   "pending": true
+  },
+  {
+   "words": [
+    "她",
+    "对这个结果",
+    "非常",
+    "满意"
+   ],
+   "en": "She is very satisfied with this result.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这个问题",
+    "值得",
+    "我们",
+    "认真",
+    "考虑"
+   ],
+   "en": "This problem deserves our careful thought.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "一边",
+    "听音乐",
+    "一边",
+    "做作业"
+   ],
+   "en": "He listens to music while doing his homework.",
+   "alts": [
+    [
+     "他",
+     "一边",
+     "做作业",
+     "一边",
+     "听音乐"
+    ]
+   ],
+   "pending": true
+  },
+  {
+   "words": [
+    "我们",
+    "必须",
+    "在周五以前",
+    "完成",
+    "这个任务"
+   ],
+   "en": "We must finish this task before Friday.",
+   "alts": [
+    [
+     "我们",
+     "在周五以前",
+     "必须",
+     "完成",
+     "这个任务"
+    ]
+   ],
+   "pending": true
+  },
+  {
+   "words": [
+    "这家饭馆的菜",
+    "又",
+    "便宜",
+    "又",
+    "好吃"
+   ],
+   "en": "The food at this restaurant is both cheap and tasty.",
+   "alts": [
+    [
+     "这家饭馆的菜",
+     "又",
+     "好吃",
+     "又",
+     "便宜"
+    ]
+   ],
+   "pending": true
+  },
+  {
+   "words": [
+    "他的建议",
+    "得到了",
+    "大家的",
+    "支持"
+   ],
+   "en": "His suggestion got everyone's support.",
+   "pending": true
+  },
+  {
+   "words": [
+    "弟弟",
+    "不小心",
+    "把杯子",
+    "打破了"
+   ],
+   "en": "My little brother broke the cup by accident.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我",
+    "已经",
+    "习惯了",
+    "这里的",
+    "气候"
+   ],
+   "en": "I have got used to the climate here.",
+   "pending": true
+  },
+  {
+   "words": [
+    "只要",
+    "你努力",
+    "就一定",
+    "能成功"
+   ],
+   "en": "As long as you work hard, you will definitely succeed.",
+   "pending": true
+  },
+  {
+   "words": [
+    "这次旅行",
+    "让我",
+    "学到了",
+    "很多东西"
+   ],
+   "en": "This trip taught me a lot.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他是",
+    "我们公司",
+    "最年轻的",
+    "经理"
+   ],
+   "en": "He is the youngest manager in our company.",
+   "pending": true
+  },
+  {
+   "words": [
+    "请大家",
+    "按照",
+    "顺序",
+    "排队"
+   ],
+   "en": "Please line up in order, everyone.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我",
+    "差点儿",
+    "把这件事",
+    "忘了"
+   ],
+   "en": "I almost forgot about this.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他的发音",
+    "比以前",
+    "标准",
+    "多了"
+   ],
+   "en": "His pronunciation is much more standard than before.",
+   "pending": true
+  },
+  {
+   "words": [
+    "我们",
+    "应该",
+    "尊重",
+    "别人的",
+    "意见"
+   ],
+   "en": "We should respect other people's opinions.",
+   "pending": true
+  },
+  {
+   "words": [
+    "他",
+    "打算",
+    "明年",
+    "去中国",
+    "留学"
+   ],
+   "en": "He plans to go and study in China next year.",
+   "alts": [
+    [
+     "他",
+     "明年",
+     "打算",
+     "去中国",
+     "留学"
+    ],
+    [
+     "明年",
+     "他",
+     "打算",
+     "去中国",
+     "留学"
+    ]
+   ],
+   "pending": true
   }
  ],
  "W2": [
@@ -451,6 +705,30 @@
    "zh": "他对工作非常认___。",
    "ans": "真",
    "en": "He is very serious about his work."
+  },
+  {
+   "zh": "这个周末我们去参___博物馆吧。",
+   "ans": "观",
+   "en": "Let's go and visit the museum this weekend.",
+   "pending": true
+  },
+  {
+   "zh": "他每天早上都去公园锻___身体。",
+   "ans": "炼",
+   "en": "Every morning he goes to the park to exercise.",
+   "pending": true
+  },
+  {
+   "zh": "我们要保___环境，不要乱扔垃圾。",
+   "ans": "护",
+   "en": "We must protect the environment and not drop litter.",
+   "pending": true
+  },
+  {
+   "zh": "这次比赛，我们班得了第一___。",
+   "ans": "名",
+   "en": "In this competition our class came first.",
+   "pending": true
   }
  ]
 }

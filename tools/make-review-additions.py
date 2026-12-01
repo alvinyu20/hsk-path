@@ -67,7 +67,13 @@ def exam_item(n, part, e):
     if 'words' in e:   # put pieces in order
         alts = ['/'.join(a) for a in e.get('alts', [])]
         return '%d. [%s %s] 正确顺序 / right order: %s  /  %s%s' % (n, PART_NAME[part[0] + '1'], part, ' | '.join(e['words']), e['en'], ('\n   也算对 / also accepted: ' + '; '.join(alts)) if alts else '')
+    if 'blanks' in e:   # HSK 5 cloze: a passage with five blanks, four words each (the first is right)
+        bl = '\n'.join('   (%d) %s' % (k + 1, '   '.join(('✓ ' if i == 0 else '  ') + o for i, o in enumerate(b))) for k, b in enumerate(e['blanks']))
+        return '%d. [%s %s] 选词填空 / choose the word for each blank\n   %s\n   %s\n%s' % (n, PART_NAME[part[0] + '1'], part, e['zh'], e['en'], bl)
     head = say(e['say']) if 'say' in e else '   %s  /  %s' % (e['zh'], e['en'])
+    if 'q' not in e:   # HSK 5 R2: which statement agrees with the text
+        opts = '   '.join(('✓ ' if i == 0 else '  ') + o for i, o in enumerate(e['opts']))
+        return '%d. [%s %s]\n%s\n   哪句和短文意思一致 / which statement agrees with the text:   %s' % (n, PART_NAME[part[0] + '1'], part, head, opts)
     opts = '   '.join(('✓ ' if i == 0 else '  ') + o for i, o in enumerate(e['opts']))
     return '%d. [%s %s]\n%s\n   问题 / question: %s  /  %s\n   选项 / options:   %s' % (n, PART_NAME[part[0] + '1'], part, head, e['q']['zh'], e['q']['en'], opts)
 

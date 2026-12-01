@@ -239,5 +239,8 @@ window.SHANLU_LEXICON = {
 "左右": "zuǒyòu",
 "老家": "lǎojiā",
 "蓝色": "lánsè",
-"国内": "guónèi"
+"国内": "guónèi",
+"坏事": "huàishì",
+"照相机": "zhàoxiàngjī",
+"半路": "bànlù"
 };
