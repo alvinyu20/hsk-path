@@ -1017,7 +1017,7 @@
     const r = comparePinyin(t, q.exp.py, tonesOptional());
     if (!r.ok) {   // a character's own tone is fine where the word changes it: a light syllable (睛 is jīng alone, light in 眼睛), 一/不 before another syllable, 儿 as r. Not for repeated words like 妈妈. See tools/build-neutral-alt.py
       const alt = NEUTRAL_ALT[q.exp.zh];
-      if (alt && String(q.exp.py).indexOf('/') < 0 && comparePinyin(t, alt, tonesOptional()).ok) return { ok:true, grade:'good', note:'Also right: those are the characters\' own tones. Said in the word it is ' + String(q.exp.py).trim() + ' (a light syllable, 一 or 不 changing tone, or 儿 as r).' };
+      if (alt && String(q.exp.py).indexOf('/') < 0 && comparePinyin(t, alt, tonesOptional()).ok) return { ok:true, grade:'good', note:(window.SHANLU_NEUTRAL_NOTE || {})[q.exp.zh] || 'Also right: those are the characters\' own tones. Said in the word it is ' + String(q.exp.py).trim() + ' (a light syllable, 一 or 不 changing tone, or 儿 as r).' };
     }
     if (!r.ok && q.cl && q.cl.length) {   // Fill it: another word listed for this gap (content/cloze-alts.tsv): also right, or a classic mix-up with a teaching note
       const ask = q.exp.zh + ' (' + q.exp.py.split('/')[0].trim() + ')';

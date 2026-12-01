@@ -55,7 +55,14 @@ def take(py, n):
 
 
 # words where the full-tone spelling is a DIFFERENT word, so it must not be accepted
-KEEP_STRICT = {'东西', '地方', '丈夫', '大人', '爱人'}   # dōngxi thing / dōngxī east-west; dìfang place / dìfāng region; zhàngfu husband / zhàngfū man; dàren adult / dàrén sir; àiren spouse / àirén lover
+KEEP_STRICT = {'东西', '地方', '丈夫'}   # dōngxi thing / dōngxī east-west; dìfang place / dìfāng local (地方政府); zhàngfu husband / zhàngfū a real man (大丈夫)
+
+# words whose full-tone reading is a second, older or polite sense in the dictionary, but which many people also say with the full tone in the
+# everyday sense (Alvin, 1 Dec 2026: 大人 typed da4ren2 was marked wrong). Accepted, with this note instead of the usual one.
+NOTE = {
+    '大人': 'Also right: many people say dàrén for "adult" too. The dictionary form is dàren; dàrén on its own is also the old polite title (as in 父亲大人).',
+    '爱人': 'Also right: many people say àirén for "spouse" too. The dictionary form is àiren; àirén can also mean "lover".',
+}
 
 
 # Characters that are light in some words but have a clear tone of their own, which a learner knows from the character (边 biān, 子 zǐ, 头 tóu, 里 lǐ, 得 dé, 头发's 发 fà).
@@ -129,6 +136,7 @@ def main():
         f.write('window.SHANLU_NEUTRAL_ALT = {\n')
         f.write(',\n'.join('%s: %s' % (json.dumps(k, ensure_ascii=False), json.dumps(alt[k], ensure_ascii=False)) for k in sorted(alt)))
         f.write('\n};\n')
+        f.write('window.SHANLU_NEUTRAL_NOTE = %s;\n' % json.dumps({k: v for k, v in NOTE.items() if k in alt}, ensure_ascii=False))
     print('neutral alternatives: %d words' % len(alt))
     for k in list(alt)[:25]:
         print(' ', k, alt[k])

@@ -114,6 +114,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await ck('妈妈', 'māma', 'ma1ma') && await ck('妈妈', 'māma', 'māma') && !(await ck('妈妈', 'māma', 'ma1ma1')), '妈妈: repeated words stay strict (ma1ma1 is wrong)');
     check(await ck('谢谢', 'xièxie', 'xie4xie') && !(await ck('谢谢', 'xièxie', 'xie4xie4')), '谢谢: repeated words stay strict');
     check(!(await ck('东西', 'dōngxi', 'dong1xi1')) && await ck('东西', 'dōngxi', 'dong1xi'), '东西: dōngxī is another word, so it stays wrong');
+    { const r = await page.evaluate(() => window.shanlu.testApi.checkTyped({ exp: { zh: '大人', py: 'dàren' }, accepts: [] }, 'da4ren2'));
+      check(r.ok && /dàrén for "adult"/.test(r.note) && await ck('大人', 'dàren', 'da4ren') && !(await ck('大人', 'dàren', 'da4ren4')), '大人: da4ren2 is right too, with a note on dàren / dàrén; another tone is not'); }
+    check(await ck('爱人', 'àiren', 'ai4ren2') && !(await ck('地方', 'dìfang', 'di4fang1')), '爱人: ai4ren2 is right; 地方 stays strict (dìfāng is "local")');
     check(await ck('孩子', 'háizi', 'hai2zi3') && await ck('孩子', 'háizi', 'hai2zi') && !(await ck('孩子', 'háizi', 'hai2zi4')), '孩子: 子 is zǐ on its own, so hai2zi3 is right; another tone is not');
     check(await ck('右边', 'yòubian', 'you4bian1') && await ck('右边', 'yòubian', 'you4bian') && !(await ck('右边', 'yòubian', 'you4bian2')), '右边: you4bian1 is right (边 is biān on its own)');
     check(await ck('便宜', 'piányi', 'pian2yi2') && !(await ck('便宜', 'piányi', 'pian2yi4')), '便宜: 宜 is yí, so yi2 is right and yi4 is wrong');

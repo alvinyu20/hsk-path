@@ -52,6 +52,7 @@ window.SHANLU_NEUTRAL_ALT = {
 "儿子": "érzǐ",
 "先生": "xiānshēng",
 "兔子": "tùzǐ",
+"关系": "guānxì",
 "凉快": "liángkuài",
 "力气": "lìqì",
 "功夫": "gōngfū",
@@ -76,6 +77,7 @@ window.SHANLU_NEUTRAL_ALT = {
 "困难": "kùnnán",
 "在乎": "zàihū",
 "外边": "wàibiān",
+"大人": "dàrén",
 "大夫": "dàifū",
 "大爷": "dàyé",
 "头发": "tóufà",
@@ -104,6 +106,7 @@ window.SHANLU_NEUTRAL_ALT = {
 "帽子": "màozǐ",
 "干活儿": "gànhuóér",
 "底下": "dǐxià",
+"态度": "tàidù",
 "意思": "yìsī",
 "懂得": "dǒngdé",
 "房子": "fángzǐ",
@@ -111,6 +114,7 @@ window.SHANLU_NEUTRAL_ALT = {
 "打听": "dǎtīng",
 "打扮": "dǎbàn",
 "打招呼": "dǎzhāohū",
+"打算": "dǎsuàn",
 "护士": "hùshì",
 "收拾": "shōushí",
 "故事": "gùshì",
@@ -148,6 +152,7 @@ window.SHANLU_NEUTRAL_ALT = {
 "点心": "diǎnxīn",
 "热闹": "rènào",
 "熟悉": "shúxī",
+"爱人": "àirén",
 "牌子": "páizǐ",
 "猴子": "hóuzǐ",
 "玫瑰": "méiguī",
@@ -206,6 +211,7 @@ window.SHANLU_NEUTRAL_ALT = {
 "这个": "zhègè",
 "这儿": "zhèér",
 "进一步": "jìnyībù",
+"道理": "dàolǐ",
 "那个": "nàgè",
 "那儿": "nàér",
 "部分": "bùfēn",
@@ -220,3 +226,4 @@ window.SHANLU_NEUTRAL_ALT = {
 "麻烦": "máfán",
 "鼻子": "bízǐ"
 };
+window.SHANLU_NEUTRAL_NOTE = {"大人": "Also right: many people say dàrén for \"adult\" too. The dictionary form is dàren; dàrén on its own is also the old polite title (as in 父亲大人).", "爱人": "Also right: many people say àirén for \"spouse\" too. The dictionary form is àiren; àirén can also mean \"lover\"."};
