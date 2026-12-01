@@ -498,7 +498,7 @@
   // B3: while a screen is being drawn, each word's info is worked out once per offset (it was worked out up to six times per word per draw)
   let WINFO = null;
   const winfo = (w, off) => {
-    if (WINFO && w) { let c = WINFO.get(w); if (!c) WINFO.set(w, c = {}); const k = off || 0; return c[k] || (c[k] = winfo0(w, off));   // shared: callers copy it (Object.assign({}, …)), never change it }
+    if (WINFO && w) { let c = WINFO.get(w); if (!c) WINFO.set(w, c = {}); const k = off || 0; return c[k] || (c[k] = winfo0(w, off)); }   // shared: callers copy it (Object.assign({}, …)), never change it
     return winfo0(w, off);
   };
   const winfo0 = (w, off) => {
