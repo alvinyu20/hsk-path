@@ -1,7 +1,7 @@
 /* Shanlu friends board: one small Cloudflare Worker + D1 database.
  *
- * What it stores per person: a first name, a few study totals that friends can see (see cleanStats), and that person's own saved progress
- * (so every one of their devices ends up with the same progress). Only the person's own key can read their progress; friends never get it.
+ * What it stores per person: a first name, a few study totals that friends can see (see cleanStats), that person's own saved progress
+ * (so every one of their devices ends up with the same progress) and their full answer history (the app keeps only the newest answers). Only the person's own key can read their progress; friends never get it.
  * How people get in: anyone who opens the site can join by typing a first name (joining is open; the limits below keep it from being abused). They get
  * back a secret key that the app keeps on their device (and in "their link" for a second device). The key is stored here only as a hash. There are no
  * passwords and no accounts. If you ever want joining to need a code again, set INVITE_CODE (below) and the app's join form will be refused until it is removed.
@@ -45,6 +45,7 @@ const normCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 const DAY_MS = 864e5;
 const MAX_PROGRESS = 700000;       // characters, for the compressed form {"v":2,"gz":"..."}; a person's whole saved progress is about 100,000 before compression
 const MAX_PROGRESS_PLAIN = 400000; // the plain form is parsed here, so it is held lower (400,000 characters parse in about 2 ms; the free plan allows 10 ms of CPU)
+const REVLOG_PER_PUT = 1000, REVLOG_PUT_BYTES = 80000, REVLOG_PER_GET = 2000, REVLOG_MAX = 1000000;   // answers per upload, its size, answers per read, and the most kept per person
 const JOIN_TRIES_PER_IP = 8, JOIN_TRIES_ALL = 60, TRY_WINDOW_MS = 36e5, INVITE_LIFE_MS = 7 * DAY_MS;
 const OPEN_JOINS_PER_IP = 20, OPEN_JOINS_ALL = 200;   // open joining: people who joined in the last hour (a household or a class on one network is fine)
 
@@ -78,6 +79,11 @@ function ensureSchema(env) {
       // phone reminders (Web Push): one row per phone or browser that switched them on. hour = local hour to remind, tz = its time zone,
       // n / streak = words due by then and the streak (sent by the app on each visit), studied = the last local day the app was used, sent = the last day reminded
       env.DB.prepare('CREATE TABLE IF NOT EXISTS push_subs (endpoint TEXT PRIMARY KEY, member_id TEXT NOT NULL, p256dh TEXT NOT NULL, auth TEXT NOT NULL, hour INTEGER NOT NULL, tz TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, streak INTEGER NOT NULL DEFAULT 0, studied TEXT, sent TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL)'),
+      // the full answer history (B5): the app keeps only the newest 800 answers per level, so every answer is also kept here, one row each:
+      // at = time (ms), lv = HSK level, w = word, sk = skill (s see / p produce / h hear), g = grade (a again / h hard / g good / e easy), k = kind (f flip / c choice / t typed / a audio).
+      // The key is the same as the app's own (time, word, skill), so sending an answer twice stores it once. Read back with GET /api/me/revlog (for a fitted review schedule, D6).
+      env.DB.prepare('CREATE TABLE IF NOT EXISTS revlog (member_id TEXT NOT NULL, at INTEGER NOT NULL, w TEXT NOT NULL, sk TEXT NOT NULL, lv INTEGER NOT NULL, g TEXT NOT NULL, k TEXT NOT NULL, PRIMARY KEY (member_id, at, w, sk)) WITHOUT ROWID'),
+      env.DB.prepare('CREATE TABLE IF NOT EXISTS revlog_n (member_id TEXT PRIMARY KEY, n INTEGER NOT NULL)'),   // how many answers each person has here (counting the rows every time would read them all)
     ]).catch((e) => { schemaReady = null; throw e; });
   }
   return schemaReady;
@@ -327,7 +333,7 @@ async function handle(req, env) {
     }
     const del = /^\/api\/admin\/members\/([0-9a-f]{16})$/.exec(path);
     if (del && req.method === 'DELETE') {
-      await env.DB.batch([env.DB.prepare('DELETE FROM cheers WHERE from_id = ? OR to_id = ?').bind(del[1], del[1]), env.DB.prepare('DELETE FROM push_subs WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM progress WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM ai_block WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM members WHERE id = ?').bind(del[1])]);
+      await env.DB.batch([env.DB.prepare('DELETE FROM cheers WHERE from_id = ? OR to_id = ?').bind(del[1], del[1]), env.DB.prepare('DELETE FROM push_subs WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM progress WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM revlog WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM revlog_n WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM ai_block WHERE member_id = ?').bind(del[1]), env.DB.prepare('DELETE FROM members WHERE id = ?').bind(del[1])]);
       return reply(req, env, { ok: true });
     }
     return fail(req, env, 404, 'not_found');
@@ -530,6 +536,50 @@ async function handle(req, env) {
     return reply(req, env, { ok: true, updated: cur ? cur.updated_at : now });
   }
 
+  // the full answer history (B5). PUT adds answers ({ e: [[at, lv, w, sk, g, k], ...] }, at most REVLOG_PER_PUT); answers already kept are skipped.
+  // GET ?after=<at>&n=<count> reads them back oldest first, REVLOG_PER_GET at a time (more: true means ask again with after = the last at).
+  if (path === '/api/me/revlog' && req.method === 'PUT') {
+    const body = await readJson(req, REVLOG_PUT_BYTES);
+    if (body.tooBig) return fail(req, env, 413, 'too_big');
+    if (body.bad || !body.value || !Array.isArray(body.value.e)) return fail(req, env, 400, 'bad_json');
+    const list = body.value.e;
+    if (list.length > REVLOG_PER_PUT) return fail(req, env, 413, 'too_big');
+    const rows = [];
+    for (const x of list) {
+      if (!Array.isArray(x) || x.length < 5) continue;
+      const at = x[0], lv = x[1], w = x[2], sk = x[3], g = x[4], k = x.length > 5 ? x[5] : '';
+      if (!Number.isInteger(at) || at < 1.5e12 || at > now + DAY_MS) continue;   // 1.5e12 is mid-2017: older times are not real answers
+      if (!Number.isInteger(lv) || lv < 1 || lv > 9) continue;
+      if (typeof w !== 'string' || !w || w.length > 16 || /[\u0000-\u001f]/.test(w)) continue;
+      if (['s', 'p', 'h'].indexOf(sk) < 0 || ['a', 'h', 'g', 'e'].indexOf(g) < 0 || ['f', 'c', 't', 'a', ''].indexOf(k) < 0) continue;
+      rows.push([at, w, sk, lv, g, k]);
+    }
+    const kept = (await env.DB.prepare('SELECT n FROM revlog_n WHERE member_id = ?').bind(me.id).first()) || { n: 0 };
+    if (kept.n + rows.length > REVLOG_MAX) return fail(req, env, 413, 'history_full');
+    // D1 allows 100 values per statement: 14 answers of 7 values each
+    const stmts = [];
+    for (let i = 0; i < rows.length; i += 14) {
+      const part = rows.slice(i, i + 14);
+      stmts.push(env.DB.prepare('INSERT OR IGNORE INTO revlog (member_id, at, w, sk, lv, g, k) VALUES ' + part.map(() => '(?, ?, ?, ?, ?, ?, ?)').join(', '))
+        .bind(...[].concat(...part.map((r) => [me.id].concat(r)))));
+    }
+    let added = 0;
+    if (stmts.length) for (const r of await env.DB.batch(stmts)) added += (r.meta && r.meta.changes) || 0;
+    if (added) await env.DB.prepare('INSERT INTO revlog_n (member_id, n) VALUES (?, ?) ON CONFLICT(member_id) DO UPDATE SET n = n + excluded.n').bind(me.id, added).run();
+    return reply(req, env, { ok: true, got: rows.length, added, total: kept.n + added, skipped: list.length - rows.length });
+  }
+
+  if (path === '/api/me/revlog' && req.method === 'GET') {
+    const after = url.searchParams.get('after') || '0', nq = url.searchParams.get('n');
+    if (!/^\d{1,15}$/.test(after) || (nq !== null && !/^\d{1,5}$/.test(nq))) return fail(req, env, 400, 'bad_query');
+    const n = Math.max(1, Math.min(REVLOG_PER_GET, nq === null ? REVLOG_PER_GET : Number(nq)));
+    const rows = (await env.DB.prepare('SELECT at, lv, w, sk, g, k FROM revlog WHERE member_id = ? AND at > ? ORDER BY at, w, sk LIMIT ?').bind(me.id, Number(after), n + 1).all()).results;
+    const more = rows.length > n;
+    const kept = await env.DB.prepare('SELECT n FROM revlog_n WHERE member_id = ?').bind(me.id).first();
+    const first = after === '0' ? (rows[0] ? rows[0].at : 0) : ((await env.DB.prepare('SELECT at FROM revlog WHERE member_id = ? ORDER BY at LIMIT 1').bind(me.id).first()) || { at: 0 }).at;
+    return reply(req, env, { e: rows.slice(0, n).map((r) => [r.at, r.lv, r.w, r.sk, r.g, r.k]), more, total: kept ? kept.n : 0, first });
+  }
+
   if (path === '/api/cheer' && req.method === 'POST') {
     const body = await readJson(req, 512);
     if (body.tooBig) return fail(req, env, 413, 'too_big');
@@ -543,7 +593,7 @@ async function handle(req, env) {
   }
 
   if (path === '/api/me' && req.method === 'DELETE') {
-    await env.DB.batch([env.DB.prepare('DELETE FROM cheers WHERE from_id = ? OR to_id = ?').bind(me.id, me.id), env.DB.prepare('DELETE FROM push_subs WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM progress WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM ai_block WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM members WHERE id = ?').bind(me.id)]);
+    await env.DB.batch([env.DB.prepare('DELETE FROM cheers WHERE from_id = ? OR to_id = ?').bind(me.id, me.id), env.DB.prepare('DELETE FROM push_subs WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM progress WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM revlog WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM revlog_n WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM ai_block WHERE member_id = ?').bind(me.id), env.DB.prepare('DELETE FROM members WHERE id = ?').bind(me.id)]);
     return reply(req, env, { ok: true });
   }
 

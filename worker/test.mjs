@@ -98,6 +98,22 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   await call('PUT', '/api/me/progress', { token: A, body: Object.assign({}, prog, { levels: { 1: { ws: {} } } }) });
   check((await call('GET', '/api/me/progress', { token: A })).json.progress.levels[1].ws && Object.keys((await call('GET', '/api/me/progress', { token: A })).json.progress.levels[1]).length === 1, 'a later save replaces the earlier one');
 
+  // the full answer history (B5): answers sent twice are kept once, bad ones are skipped, and only the person's own key reads them back
+  const T0 = Date.now() - 5 * 864e5;
+  const ans = []; for (let i = 0; i < 1000; i++) ans.push([T0 + i * 1000, 1 + (i % 5), '学习' + (i % 7), 'sph'[i % 3], 'ahge'[i % 4], 'fcta'[i % 4]]);
+  const rl1 = await call('PUT', '/api/me/revlog', { token: A, body: { e: ans } });
+  check(rl1.status === 200 && rl1.json.added === 1000 && rl1.json.total === 1000, 'a thousand answers are kept (' + JSON.stringify(rl1.json) + ')');
+  const rl2 = await call('PUT', '/api/me/revlog', { token: A, body: { e: ans.slice(990).concat([[T0 + 1e6, 2, '你好', 's', 'g', 'f'], [123, 1, 'x', 's', 'g', 'f'], [T0, 1, '好', 'q', 'g', 'f'], [T0, 0, '好', 's', 'g', 'f'], 'junk']) } });
+  check(rl2.status === 200 && rl2.json.added === 1 && rl2.json.total === 1001 && rl2.json.skipped === 4, 'answers sent again are not counted twice and bad ones are skipped (' + JSON.stringify(rl2.json) + ')');
+  check((await call('PUT', '/api/me/revlog', { token: A, body: { e: ans.concat([ans[0]]) } })).status === 413, 'more than 1000 answers in one upload is refused');
+  check((await call('PUT', '/api/me/revlog', { token: A, body: { x: 1 } })).status === 400 && (await call('PUT', '/api/me/revlog', { body: { e: [] } })).status === 401, 'the upload needs the right shape and a key');
+  const page1 = await call('GET', '/api/me/revlog?n=600', { token: A });
+  check(page1.status === 200 && page1.json.e.length === 600 && page1.json.more === true && page1.json.total === 1001 && page1.json.first === T0, 'the history reads back oldest first, a page at a time');
+  check(JSON.stringify(page1.json.e[0]) === JSON.stringify(ans[0]), 'an answer comes back exactly as sent');
+  const page2 = await call('GET', '/api/me/revlog?after=' + page1.json.e[599][0], { token: A });
+  check(page2.json.e.length === 401 && page2.json.more === false && page2.json.e[400][2] === '你好', 'the next page starts after the last one and ends the history');
+  check((await call('GET', '/api/me/revlog', { token: B })).json.total === 0 && (await call('GET', '/api/me/revlog?after=abc', { token: A })).status === 400, 'another person gets their own (empty) history; a bad query is refused');
+
   // admin
   check((await call('GET', '/api/admin/members')).status === 401 && (await call('GET', '/api/admin/members', { headers: { 'X-Admin-Key': 'nope' } })).status === 401, 'the admin list needs the admin key');
   const list = await call('GET', '/api/admin/members', { headers: { 'X-Admin-Key': 'admin-secret-key' } });
@@ -109,6 +125,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   // leaving
   check((await call('DELETE', '/api/me', { token: A })).status === 200 && (await call('GET', '/api/group', { token: A })).status === 401, 'leaving the group removes the person');
   check((await db.prepare('SELECT COUNT(*) AS n FROM progress WHERE member_id = ?').bind(a.json.id).first()).n === 0, 'leaving also deletes the saved progress');
+  check((await db.prepare('SELECT COUNT(*) AS n FROM revlog WHERE member_id = ?').bind(a.json.id).first()).n === 0 && !(await db.prepare('SELECT n FROM revlog_n WHERE member_id = ?').bind(a.json.id).first()), 'and the answer history');
   check((await call('GET', '/api/nothing', { token: 'x' })).status === 401 && (await call('POST', '/api/nothing')).status === 401, 'unknown routes need a key too');
 
   // cors

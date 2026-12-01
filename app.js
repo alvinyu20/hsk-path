@@ -2415,6 +2415,7 @@
       try {
         const r = await this.friendsProgressSyncRun();
         this.syncInfo = { ok:true, at:Date.now() };
+        this.revlogUpload().catch(() => {});   // the full answer history, after the progress (never fails the sync)
         if (this.state.syncBadMsg) this.setState({ syncBadMsg:'' });
         return r;
       } catch (e) {
@@ -2425,6 +2426,33 @@
       }
     };
     syncInfo = null;
+    // B5: the app keeps only the newest 800 answers per level (rlog); every answer also goes to the Worker, which keeps them all (for a review schedule
+    // fitted to the person, D6). localStorage 'shanlu-revlog-up' = { id, at }: the newest answer this device has sent for that member. Each upload sends what
+    // is newer than that, less a day: answers synced in from another device are a little older, and the server stores an answer it already has only once.
+    revlogUpload = async () => {
+      if (!FR || !FR.enabled() || !FR.identity() || this.revlogBusy || !FR.revlogPut) return;
+      const me = FR.identity().id, key = 'shanlu-revlog-up';
+      let up = null; try { up = JSON.parse(localStorage.getItem(key)); } catch (e) {}
+      const from = up && up.id === me ? (Number(up.at) || 0) - 864e5 : 0;
+      const all = [];
+      Object.keys(LVL.PROGRESS_KEYS || {}).map(Number).forEach(n => {
+        const st = readStore(n); (st && Array.isArray(st.rlog) ? st.rlog : []).forEach(e => { if (Array.isArray(e) && e[0] > from) all.push([e[0], n, e[1], e[2], e[3], e[4] || '']); });
+      });
+      if (!all.length) return;
+      all.sort((a, b) => a[0] - b[0]);
+      this.revlogBusy = true;
+      try {
+        for (let i = 0; i < all.length; i += 1000) {
+          const part = all.slice(i, i + 1000);
+          const r = await FR.revlogPut(part);
+          lsSet(key, JSON.stringify({ id:me, at:Math.max(up && up.id === me ? Number(up.at) || 0 : 0, part[part.length - 1][0]) }));
+          up = JSON.parse(localStorage.getItem(key));
+          if (r && typeof r.total === 'number') this.setState({ revlogN:r.total, revlogOld:false });
+        }
+      } catch (e) { if (e && e.status === 404) this.setState({ revlogOld:true }); }   // a Worker from before B5: nothing is lost, the answers go once it is updated (while still within the newest 800)
+      finally { this.revlogBusy = false; }
+    };
+    revlogBusy = false;
     // "Sync now": merge with the server right away and say what happened (the numbers are this device's, after the merge)
     friendsSyncNow = async () => {
       if (!FR || !FR.enabled() || !FR.identity() || this.state.frSyncing) return;
@@ -6768,7 +6796,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         frHomeShow:!!frIdent && !!S.fr && S.screen === 'home', frHomeText:frRows.filter(r => r.studiedToday).length + ' of ' + frRows.length + ' studied today',
         goFriendsHome:() => { this.go('friends'); this.friendsRefresh(false); },
         frSyncText:S.syncBadMsg ? 'Your progress could not sync: ' + S.syncBadMsg : (this.syncInfo && this.syncInfo.ok ? 'Progress last synced on this device ' + (Math.round((Date.now() - this.syncInfo.at) / 60000) < 1 ? 'just now' : Math.round((Date.now() - this.syncInfo.at) / 60000) + ' min ago') + '.' : 'Progress has not synced on this device yet in this session.'),
-        frSyncBad:!!S.syncBadMsg, frSyncNow:this.friendsSyncNow, frSyncLabel:S.frSyncing ? 'Syncing…' : 'Sync now',
+        frSyncBad:!!S.syncBadMsg, frHistLine:S.revlogOld ? 'Your full answer history is not kept on the server yet: the friends server needs the newest Worker code.' : (S.revlogN ? 'Every answer you have given is kept on the server: ' + S.revlogN.toLocaleString('en-US') + ' so far (this device keeps the newest 800 per level).' : ''), frHasHist:!!(S.revlogOld || S.revlogN), frSyncNow:this.friendsSyncNow, frSyncLabel:S.frSyncing ? 'Syncing…' : 'Sync now',
         frUpdated:S.fr ? (frAgo < 1 ? 'Updated just now' : 'Updated ' + frAgo + ' min ago') : '', frRefresh:() => this.friendsRefresh(true),
         frLinkText:S.frCopied ? 'Copied' : 'Copy my link', frCopy:this.friendsCopyLink, frQrLabel:S.frQrOpen ? 'Hide QR code' : 'Show QR code', frQrToggle:this.friendsQr, frQrShow:!!(S.frQrOpen && frIdent), frQrSrc:S.frQr, frQrHasImg:!!S.frQr, frQrErr:S.frQrErr, frQrHasErr:!!S.frQrErr, frMyLink:frIdent ? window.ShanluFriends.makeLink(location.href, frIdent) : '',
         frLeaveText:S.frLeaveAsk ? 'Tap again to leave' : 'Leave group', frLeave:this.friendsLeave, frTest:this.friendsTest, frTestLabel:S.frTesting ? 'Testing…' : 'Test connection',

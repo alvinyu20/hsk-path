@@ -158,6 +158,9 @@
       async pushDel(endpoint) { return call('DELETE', '/api/push', { endpoint }, identity()); },
       async pushTest() { return call('POST', '/api/push/test', {}, identity()); },
       async cheer(to) { return call('POST', '/api/cheer', { to }, identity()); },
+      // the full answer history (B5): add answers ([at, level, word, skill, grade, kind], at most 1000 a call; the server keeps each one once) and read them back
+      async revlogPut(e) { return call('PUT', '/api/me/revlog', { e }, identity()); },
+      async revlogGet(after, n) { return call('GET', '/api/me/revlog?after=' + Math.max(0, Math.floor(Number(after) || 0)) + (n ? '&n=' + n : ''), undefined, identity()); },
       async leave() { const id = identity(); if (id) { try { await call('DELETE', '/api/me', undefined, id); } catch (e) { if (e.status !== 401) throw e; } } forget(); },
     };
   }

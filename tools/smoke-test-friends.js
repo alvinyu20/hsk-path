@@ -263,10 +263,21 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await A.page.evaluate(() => window.shanlu.friendsProgressSync()); await A2.page.evaluate(() => window.shanlu.friendsProgressSync()); await A.page.evaluate(() => window.shanlu.friendsProgressSync());
   const coinA = await A.page.evaluate(() => window.shanlu.state.xp), coinA2 = await A2.page.evaluate(() => window.shanlu.state.xp);
   check(coinA === coin0 + 50 && coinA2 === coin0 + 50, 'coins earned on two devices between syncs both count (' + coin0 + ' + 30 + 20, got ' + coinA + ' and ' + coinA2 + ')');
+  // B5: every answer also goes to the server's full history, once, whichever device sends it
+  const hist = (pg) => pg.evaluate(async (api) => { const v = JSON.parse(localStorage.getItem('shanlu-friends')); const r = await fetch(api + '/api/me/revlog', { headers: { authorization: 'Bearer ' + v.id + '.' + v.key } }); return r.json(); }, api);
+  await A.page.evaluate(() => { const t = Date.now() - 3600e3; window.shanlu.setState({ rlog: (window.shanlu.state.rlog || []).concat([[t, '你好', 's', 'g', 'f'], [t + 1000, '朋友', 'h', 'a', 'a'], [t + 2000, '你好', 'p', 'e', 't']]) }); });
+  await A.page.evaluate(() => window.shanlu.friendsProgressSync()); await A.page.evaluate(() => window.shanlu.revlogUpload());
+  const h1 = await hist(A.page);
+  check(h1.total >= 3 && h1.e.some(e => e[2] === '朋友' && e[3] === 'h' && e[4] === 'a' && e[5] === 'a' && e[1] === 1), 'answers reach the full history on the server, with their level (' + h1.total + ' kept)');
+  await A2.page.evaluate(() => window.shanlu.friendsProgressSync()); await A2.page.evaluate(() => window.shanlu.revlogUpload());
+  await A.page.evaluate(() => window.shanlu.revlogUpload());
+  check((await hist(A2.page)).total === h1.total, 'the other device (which got them by sync) and sending again add nothing twice');
   // the Sync now button says what happened
   await A2.page.evaluate(() => window.shanlu.setState({ screen:'friends' }));
   await A2.page.locator('button', { hasText: 'Sync now' }).click(); await A2.page.waitForSelector('.banner:has-text("Synced.")');
   check((await text(A2.page)).includes('coins earned in total') && (await text(A2.page)).includes('Progress last synced'), 'Sync now reports the result and the page shows when progress last synced');
+  await A2.page.waitForSelector('.fr-hist');
+  check((await A2.page.locator('.fr-hist').innerText()).includes('Every answer you have given is kept on the server: ' + h1.total), 'the Friends page says how many answers the server keeps');
   await A2.page.evaluate(() => window.shanlu.setState({ mins: 10 })); await A2.page.evaluate(() => window.shanlu.friendsProgressSync());
   await A.page.evaluate(() => window.shanlu.friendsProgressSync());
   check(await A.page.evaluate(() => window.shanlu.state.mins === 10), 'and a later change on the second device comes back');
