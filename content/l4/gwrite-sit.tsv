@@ -1,5 +1,4 @@
-# pending
-# situations for Write it (GR3) at HSK 4: point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English. Written 30 Nov 2026; waiting for DeepSeek.
+# situations for Write it (GR3) at HSK 4: point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English. Written 30 Nov 2026; reviewed by DeepSeek the same day (fixes applied).
 g4-1	他连我的名字都不知道。	Your new classmate keeps calling you by the wrong name. Complain that he doesn't even know your name.
 g4-1	他连水都不喝。	Your friend is so busy studying that he skips everything. Say he doesn't even drink water.
 g4-1	我连手机也没有。	A friend asks for your phone number. Explain you don't even have a phone.
@@ -163,7 +162,7 @@ g4-54	考试之前，我要睡好。	Your friend wants to go out tonight, but yo
 g4-54	下班之后，我回家。	Your friend asks what you do in the evening. Say you go home after work.
 g4-54	我吃饭之前，要洗手。	Explain your rule to a child: wash hands before eating.
 g4-55	她做完工作，接着回家了。	Describe your sister's evening: she finished work, then went home.
-g4-55	他来到这个城市，从此住在这里。	Your friend asks why your uncle lives in Shanghai. Say he came to the city and has lived there ever since.
+g4-55	他来到这个城市，从此住在这里。	Your friend asks why your uncle lives in this city. Say he came here and has lived here ever since.
 g4-55	从此他不喝咖啡了。	Your friend had a bad night after drinking coffee. Since then, he stopped drinking it.
 g4-56	这两个包相同。	Your friend can't tell which bag is hers. Say the two bags are the same.
 g4-56	他们有同样的问题。	Two classmates both can't open the same file. Say they have the same problem.
@@ -197,7 +196,7 @@ g4-65	他每天不是工作，就是学习。	Describe your hard-working cousin:
 g4-65	这几天不是刮风，就是下雨。	Complain about this week's weather: if it isn't windy, it's raining.
 g4-66	我的自行车让朋友借走了。	Your classmate asks why you walked to school. Explain your bike was borrowed by a friend.
 g4-66	蛋糕叫弟弟吃了。	You come home and the cake is gone. Say your little brother ate it.
-g4-66	杯子让他打坏了。	Your mom asks what happened to the cup. Say he broke it.
+g4-66	杯子让他打坏了。	Your mom asks what happened to the cup. Point at your brother and say it was broken by him.
 g4-67	你把衣服洗一洗。	Your son's clothes are dirty. Tell him to give them a wash.
 g4-67	我把银行卡密码忘了。	You can't take money from the machine. Explain you forgot your card's PIN.
 g4-67	别把垃圾往地上扔。	You see a child about to drop litter. Tell him not to throw rubbish on the ground.
@@ -242,7 +241,7 @@ g4-80	这里有山有水，很漂亮。	Recommend your hometown's countryside: i
 g4-80	过年的时候家里有吃有喝。	Describe New Year at your grandparents': there's plenty to eat and drink.
 g4-81	别着急，我们有的是时间。	Your friend is rushing. Tell her not to worry: you have plenty of time.
 g4-81	以后有的是机会。	Your friend missed a job opportunity. Comfort him: there'll be plenty of chances later.
-g4-81	他有的是办法。	Your friend has a problem, and your uncle is great at fixing things. Say he has plenty of ideas.
+g4-81	他有的是办法。	Your friend has a problem, and your uncle is great at fixing things. Say he has plenty of ways to solve it.
 g4-82	他说不定已经到家了。	Your friend left an hour ago. Guess he may be home already.
 g4-82	明天说不定会下雨。	Your friend wants to plan a picnic for tomorrow. Say it might rain.
 g4-82	客人来不来还说不定。	Your mom asks if the guests are coming. Say it's not certain yet.
@@ -290,7 +289,7 @@ g4-96	让你休息你就休息。	The doctor told your mom to rest, but she keep
 g4-96	医生让你吃药，你就吃药。	Your brother doesn't want to take his medicine. Tell him to just take it if the doctor says so.
 g4-97	他病了，我说什么也得去看看他。	Your friend is in hospital. Say you must go and see him, whatever happens.
 g4-97	这次我说什么也得去。	You missed the last two reunions. Say this time you'll definitely go, whatever happens.
-g4-97	他说什么也不同意。	You tried hard to convince your dad, but he refuses. Say he won't agree, whatever you say.
+g4-97	他说什么也不同意。	Your dad is very stubborn. Say that whatever he is told, he won't agree.
 g4-98	买就买吧。	Your friend can't stop looking at a jacket. Give in: fine, buy it then.
 g4-98	去就去吧。	Your friend keeps begging you to go to the party. Give in: all right, let's go.
 g4-98	吃就吃吧，我也饿了。	Your friend wants to eat now even though it's early. Agree, since you're hungry too.

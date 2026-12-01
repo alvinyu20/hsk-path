@@ -378,8 +378,7 @@
     "收拾得",
     "很干净"
    ],
-   "en": "He has tidied the room, and it is very clean now.",
-   "pending": true
+   "en": "He has tidied the room, and it is very clean now."
   },
   {
    "words": [
@@ -389,8 +388,7 @@
     "年轻人的",
     "欢迎"
    ],
-   "en": "This novel has been welcomed by many young people.",
-   "pending": true
+   "en": "This novel has been welcomed by many young people."
   },
   {
    "words": [
@@ -400,8 +398,7 @@
     "这么美的",
     "风景"
    ],
-   "en": "I have never seen such beautiful scenery.",
-   "pending": true
+   "en": "I have never seen such beautiful scenery."
   },
   {
    "words": [
@@ -411,8 +408,7 @@
     "告诉",
     "大家"
    ],
-   "en": "Please tell everyone your idea.",
-   "pending": true
+   "en": "Please tell everyone your idea."
   },
   {
    "words": [
@@ -421,8 +417,7 @@
     "非常",
     "满意"
    ],
-   "en": "She is very satisfied with this result.",
-   "pending": true
+   "en": "She is very satisfied with this result."
   },
   {
    "words": [
@@ -432,8 +427,7 @@
     "认真",
     "考虑"
    ],
-   "en": "This problem deserves our careful thought.",
-   "pending": true
+   "en": "This problem deserves our careful thought."
   },
   {
    "words": [
@@ -452,8 +446,7 @@
      "一边",
      "听音乐"
     ]
-   ],
-   "pending": true
+   ]
   },
   {
    "words": [
@@ -472,8 +465,7 @@
      "完成",
      "这个任务"
     ]
-   ],
-   "pending": true
+   ]
   },
   {
    "words": [
@@ -492,8 +484,7 @@
      "又",
      "便宜"
     ]
-   ],
-   "pending": true
+   ]
   },
   {
    "words": [
@@ -502,8 +493,7 @@
     "大家的",
     "支持"
    ],
-   "en": "His suggestion got everyone's support.",
-   "pending": true
+   "en": "His suggestion got everyone's support."
   },
   {
    "words": [
@@ -512,8 +502,7 @@
     "把杯子",
     "打破了"
    ],
-   "en": "My little brother broke the cup by accident.",
-   "pending": true
+   "en": "My little brother broke the cup by accident."
   },
   {
    "words": [
@@ -523,8 +512,7 @@
     "这里的",
     "气候"
    ],
-   "en": "I have got used to the climate here.",
-   "pending": true
+   "en": "I have got used to the climate here."
   },
   {
    "words": [
@@ -533,8 +521,7 @@
     "就一定",
     "能成功"
    ],
-   "en": "As long as you work hard, you will definitely succeed.",
-   "pending": true
+   "en": "As long as you work hard, you will definitely succeed."
   },
   {
    "words": [
@@ -543,8 +530,7 @@
     "学到了",
     "很多东西"
    ],
-   "en": "This trip taught me a lot.",
-   "pending": true
+   "en": "This trip taught me a lot."
   },
   {
    "words": [
@@ -554,7 +540,14 @@
     "经理"
    ],
    "en": "He is the youngest manager in our company.",
-   "pending": true
+   "alts": [
+    [
+     "我们公司",
+     "他是",
+     "最年轻的",
+     "经理"
+    ]
+   ]
   },
   {
    "words": [
@@ -563,8 +556,7 @@
     "顺序",
     "排队"
    ],
-   "en": "Please line up in order, everyone.",
-   "pending": true
+   "en": "Please line up in order, everyone."
   },
   {
    "words": [
@@ -573,8 +565,7 @@
     "把这件事",
     "忘了"
    ],
-   "en": "I almost forgot about this.",
-   "pending": true
+   "en": "I almost forgot about this."
   },
   {
    "words": [
@@ -583,8 +574,7 @@
     "标准",
     "多了"
    ],
-   "en": "His pronunciation is much more standard than before.",
-   "pending": true
+   "en": "His pronunciation is much more standard than before."
   },
   {
    "words": [
@@ -594,8 +584,7 @@
     "别人的",
     "意见"
    ],
-   "en": "We should respect other people's opinions.",
-   "pending": true
+   "en": "We should respect other people's opinions."
   },
   {
    "words": [
@@ -621,8 +610,7 @@
      "去中国",
      "留学"
     ]
-   ],
-   "pending": true
+   ]
   }
  ],
  "W2": [
@@ -709,26 +697,22 @@
   {
    "zh": "这个周末我们去参___博物馆吧。",
    "ans": "观",
-   "en": "Let's go and visit the museum this weekend.",
-   "pending": true
+   "en": "Let's go and visit the museum this weekend."
   },
   {
    "zh": "他每天早上都去公园锻___身体。",
    "ans": "炼",
-   "en": "Every morning he goes to the park to exercise.",
-   "pending": true
+   "en": "Every morning he goes to the park to exercise."
   },
   {
    "zh": "我们要保___环境，不要乱扔垃圾。",
    "ans": "护",
-   "en": "We must protect the environment and not drop litter.",
-   "pending": true
+   "en": "We must protect the environment and not drop litter."
   },
   {
    "zh": "这次比赛，我们班得了第一___。",
    "ans": "名",
-   "en": "In this competition our class came first.",
-   "pending": true
+   "en": "In this competition our class came first."
   }
  ]
 }

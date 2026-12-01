@@ -1,5 +1,4 @@
-# pending
-# situations for Write it (GR3) at HSK 5: point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English. Written 30 Nov 2026; waiting for DeepSeek.
+# situations for Write it (GR3) at HSK 5: point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English. Written 30 Nov 2026; reviewed by DeepSeek the same day (fixes applied).
 g5-1	一旦下雨，我们就回家。	You're on a picnic and the sky is getting dark. Agree with your friends on a plan: the moment it starts raining, you'll go home.
 g5-1	一旦学会了，你就不会忘记。	Your friend is struggling to learn to ride a bike. Encourage her: once she has learned it, she'll never forget.
 g5-1	一旦考试结束，我就休息。	Your friend asks about your plans. Say that once the exam is over, you'll rest.
@@ -24,7 +23,7 @@ g5-7	没有运动，就没有健康。	Your friend never exercises. Tell him: no
 g5-8	他学汉语，为的是去中国工作。	A classmate asks why your friend studies Chinese. Say it's so he can work in China.
 g5-8	请给我你的电话号码，以便我给你打电话。	You've just met someone at a conference. Ask for their number so you can call them.
 g5-8	请早点来，以便我们按时开始。	You're organising a meeting. Ask everyone to come early so you can start on time.
-g5-9	我们以学校为中心。	You're explaining your city map to a visitor. Say everything is arranged around the school.
+g5-9	我们以学校为中心。	You and your classmates are drawing a map of your town. Say you're taking the school as the centre.
 g5-9	他以考上大学为目标。	Your cousin talks about his plans. Say getting into university is his goal.
 g5-9	她以当老师为目标。	Describe your sister's ambition: becoming a teacher is her goal.
 g5-10	我帮了他，他反而生气了。	You helped your friend, and he got angry instead of thanking you. Tell someone.
@@ -34,7 +33,7 @@ g5-11	快一点，不然我们会迟到。	Your friend is taking forever to get 
 g5-11	早点睡，不然明天你会很累。	Your son is still up at midnight. Tell him to go to bed, or he'll be tired tomorrow.
 g5-11	要不今天我们吃面条吧？	You and your friend can't decide what to eat. Suggest noodles today.
 g5-12	他毕竟还是个孩子。	Your friend is angry at a child who broke a vase. Remind him that he's only a child.
-g5-12	毕竟她是你的朋友。	Your friend refuses to help your other friend. Remind him that she is his friend, after all.
+g5-12	毕竟她是你的朋友。	Your friend refuses to help another friend of his. Remind him: she is his friend, after all.
 g5-12	他毕竟还年轻，别生气。	Your colleague is annoyed by a young new employee's mistake. Say the new employee is young, so don't be angry.
 g5-13	我说会下雨，果然下雨了。	You told everyone it would rain, and now it is raining. Point it out.
 g5-13	我想他会迟到，他果然迟到了。	You expected your friend to be late again. Say he was, just as you thought.
@@ -110,7 +109,7 @@ g5-36	他立即跑了过去。	Describe what your friend did when he saw the chi
 g5-36	她立刻给他打了电话。	Your sister heard her boyfriend had been in an accident. Say she phoned him straight away.
 g5-37	天渐渐黑了。	You've been reading in the park for hours. Say it's slowly getting dark.
 g5-37	他的汉语渐渐好起来了。	Your friend has studied hard for a year. Say his Chinese is gradually getting better.
-g5-37	他渐渐习惯了这里的生活。	Your cousin moved abroad last year. Say he's slowly getting used to life there.
+g5-37	他渐渐习惯了这里的生活。	Your cousin moved to your city last year. Say he's slowly getting used to life here.
 g5-38	他始终没有告诉我。	Your friend has a secret he's kept for years. Say he has never told you.
 g5-38	她始终相信自己。	Describe your sister: no matter what happens, she always believes in herself.
 g5-38	她始终没有改变主意。	Everyone tried to change your aunt's mind. Say she never changed it.
@@ -164,7 +163,7 @@ g5-54	他们有说有笑地走了进来。	Describe how your friends came into t
 g5-54	花园里有花有树。	Describe your grandmother's garden: there are flowers and trees.
 g5-55	我坐也不是，站也不是，不知道该怎么办。	You're at a party where you know nobody. Say you didn't know whether to sit or stand.
 g5-55	说也不是，不说也不是。	Your friend broke your vase. You don't know whether to tell her mom. Say speaking and keeping quiet both feel wrong.
-g5-55	去也不是，留也不是。	You're at a party you don't enjoy, but leaving would be rude. Say you can't go and can't stay.
+g5-55	去也不是，留也不是。	You're invited to a party you don't want to go to, but refusing would be rude. Say going is wrong, and staying at home is wrong too.
 g5-56	我不去，一来太远，二来我累了。	Your friend invites you to a far-away party. Give two reasons you're not going: it's far, and you're tired.
 g5-56	我喜欢这个城市，一来很漂亮，二来人很好。	Explain why you like your new city: first, it's pretty; second, the people are kind.
 g5-56	我不买，一来太贵，二来我不需要。	Your friend says you should buy the new phone. Give two reasons not to: it's expensive, and you don't need it.
