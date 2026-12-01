@@ -1,0 +1,296 @@
+# pending
+# situations for Write it (GR3) at HSK 5: point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English. Written 30 Nov 2026; waiting for DeepSeek.
+g5-1	一旦下雨，我们就回家。	You're on a picnic and the sky is getting dark. Agree with your friends on a plan: the moment it starts raining, you'll go home.
+g5-1	一旦学会了，你就不会忘记。	Your friend is struggling to learn to ride a bike. Encourage her: once she has learned it, she'll never forget.
+g5-1	一旦考试结束，我就休息。	Your friend asks about your plans. Say that once the exam is over, you'll rest.
+g5-2	他很努力，因而通过了考试。	Explain why your classmate passed: he worked very hard, and that's why.
+g5-2	她经常运动，因而身体很好。	Your friend wonders why your aunt is so healthy. Explain: she exercises a lot.
+g5-2	他每天学习，因而汉语进步了很多。	Explain why your colleague's Chinese has improved so much: he studied every day.
+g5-3	周末我或是看书，或是看电影。	A new friend asks what you do on weekends. Say you either read or watch films.
+g5-3	明天我们或是坐车，或是走路。	Your friend asks how you'll get to the museum tomorrow. Say you'll either take a car or walk.
+g5-3	晚上她或是做饭，或是看书。	Describe your sister's evenings: she either cooks or reads.
+g5-4	下雨也好，不下雨也好，我都去。	Your friend asks if you'll still come if it rains. Say you'll come rain or shine.
+g5-4	米饭也好，面条也好，我都喜欢。	Your host asks whether you'd like rice or noodles. Say you like both.
+g5-4	冷也好，热也好，他每天都跑步。	Describe your dad's running habit: hot or cold, he runs every day.
+g5-5	天气冷，加上时间晚，我没去。	Explain why you skipped the party: it was cold, and on top of that it was late.
+g5-5	我买了苹果、香蕉以及西瓜。	Tell your mom what fruit you bought: apples, bananas and watermelon.
+g5-5	路很远，加上下雨，我们迟到了。	Explain why you were late: the road was long, and on top of that it was raining.
+g5-6	再累，我也要完成工作。	Your boss says you look exhausted and can go home. Say that however tired you are, you'll finish the work.
+g5-6	再远，我们也要去。	Your friend says the famous restaurant is very far away. Say you'll go however far it is.
+g5-6	再忙，我也要给妈妈打电话。	Your friend asks how you keep in touch with your mom. Say however busy you are, you call her.
+g5-7	没有朋友，就没有快乐。	Your friend has been lonely since moving. Share a belief: without friends there's no happiness.
+g5-7	没有健康，就没有一切。	Your grandfather always says health comes first. Repeat his saying: without health you have nothing.
+g5-7	没有运动，就没有健康。	Your friend never exercises. Tell him: no exercise, no health.
+g5-8	他学汉语，为的是去中国工作。	A classmate asks why your friend studies Chinese. Say it's so he can work in China.
+g5-8	请给我你的电话号码，以便我给你打电话。	You've just met someone at a conference. Ask for their number so you can call them.
+g5-8	请早点来，以便我们按时开始。	You're organising a meeting. Ask everyone to come early so you can start on time.
+g5-9	我们以学校为中心。	You're explaining your city map to a visitor. Say everything is arranged around the school.
+g5-9	他以考上大学为目标。	Your cousin talks about his plans. Say getting into university is his goal.
+g5-9	她以当老师为目标。	Describe your sister's ambition: becoming a teacher is her goal.
+g5-10	我帮了他，他反而生气了。	You helped your friend, and he got angry instead of thanking you. Tell someone.
+g5-10	雨没有停，反而更大了。	You waited for the rain to stop, but it got heavier instead. Describe it.
+g5-10	我睡了很多，反而更累了。	You slept twelve hours but feel more tired than before. Complain.
+g5-11	快一点，不然我们会迟到。	Your friend is taking forever to get ready. Tell her to hurry or you'll be late.
+g5-11	早点睡，不然明天你会很累。	Your son is still up at midnight. Tell him to go to bed, or he'll be tired tomorrow.
+g5-11	要不今天我们吃面条吧？	You and your friend can't decide what to eat. Suggest noodles today.
+g5-12	他毕竟还是个孩子。	Your friend is angry at a child who broke a vase. Remind him that he's only a child.
+g5-12	毕竟她是你的朋友。	Your friend refuses to help your other friend. Remind him that she is his friend, after all.
+g5-12	他毕竟还年轻，别生气。	Your colleague is annoyed by a young new employee's mistake. Say the new employee is young, so don't be angry.
+g5-13	我说会下雨，果然下雨了。	You told everyone it would rain, and now it is raining. Point it out.
+g5-13	我想他会迟到，他果然迟到了。	You expected your friend to be late again. Say he was, just as you thought.
+g5-13	这里的菜果然很好吃。	Everyone said this restaurant was great. Now you've tried it, say it really is.
+g5-14	他居然忘了自己的生日。	Your friend's family threw him a surprise party, and he had forgotten his own birthday. Express surprise.
+g5-14	她居然没来。	Your friend promised to come, but she never showed up. Express surprise.
+g5-14	他居然不知道我的名字。	You've worked with someone for a year, and he still doesn't know your name. Express surprise.
+g5-15	他似乎很累。	Your friend keeps yawning. Say he seems very tired.
+g5-15	天仿佛要下雨了。	The sky has gone dark and the wind is picking up. Say it looks as if it's going to rain.
+g5-15	他似乎不喜欢这个电影。	Your friend keeps checking his phone during the film. Say he doesn't seem to like it.
+g5-16	从天气来看，明天会下雨。	Look at the dark clouds this evening. Judging from the weather, predict rain tomorrow.
+g5-16	从他的成绩来看，他学得很好。	Your classmate always gets top marks. Judging from his results, say he studies well.
+g5-16	从照片来看，她很年轻。	Your friend shows you a photo of her mother. Judging from the photo, say she looks very young.
+g5-17	拿我来说，我喜欢运动。	Someone says young people don't exercise. Use yourself as an example: you like sport.
+g5-17	拿上海来说，它很大。	Talking about Chinese cities, use Shanghai as an example: it's very big.
+g5-17	拿我哥哥来说，他每天都踢足球。	Someone says boys don't play sport anymore. Use your brother as an example: he plays football every day.
+g5-18	在我看来，这个计划很好。	Your manager asks what you think of the team's plan. Give your view: it's good.
+g5-18	在老师看来，他是对的。	Two classmates are arguing. Say that in the teacher's view, one of them is right.
+g5-18	在我看来，这个电影没有意思。	Your friend loved a film you found boring. Give your view.
+g5-19	总之，我们要努力。	You're ending a long team meeting. Sum up: in short, you must all work hard.
+g5-19	总之，这个计划很好。	After discussing the plan for an hour, sum it up: in short, it's a good plan.
+g5-19	他每天帮助别人，由此可见，他是个好人。	Your neighbour helps people every day. Draw a conclusion: he must be a good person.
+g5-20	到现在为止，我学了五十个词。	Your teacher asks about your progress. Say that up to now you've learned fifty words.
+g5-20	到今天为止，我读了三本书。	Your friend asks how much you've read this month. Say that up to today you've read three books.
+g5-20	会议到五点为止。	A colleague asks how long the meeting lasts. Say it goes on until five.
+g5-21	他凭自己的努力考上了大学。	Your friend's son got into university without anyone's help. Say he did it through his own effort.
+g5-21	你凭什么这样说？	Someone criticises you without knowing the facts. Demand on what grounds they say this.
+g5-21	你凭什么生我的气？	Your friend is angry with you for no reason. Ask on what grounds she's angry with you.
+g5-22	依据规定，你要早来。	A new student arrives late on the first day. Tell him that according to the rules he must come early.
+g5-22	依据规定，学生不能在这里吃东西。	A student is eating in the library. Tell him the rules say students can't eat here.
+g5-22	依据新的规定，学生不能带手机。	Tell the students about the new rule: they can't bring phones.
+g5-23	他靠卖水果生活。	Describe how the man at the market earns a living: by selling fruit.
+g5-23	我们要靠自己。	Your team keeps waiting for help. Say you must rely on yourselves.
+g5-23	他依靠朋友完成了工作。	Explain how your brother finished the big job: he relied on his friends.
+g5-24	请将书放在桌子上。	In a formal office, ask a colleague to put the book on the table.
+g5-24	他将这件事告诉了大家。	Your colleague shared the news at the meeting. Say he told everyone about it.
+g5-24	请将窗户关上。	At a formal event, ask someone to close the window.
+g5-25	这件事由我来做。	Your team is deciding who will handle a task. Volunteer to do it.
+g5-25	由你决定。	Your friend can't choose where to eat. Tell her it's up to her.
+g5-25	这个决定由老师做。	Your classmates argue about the class trip. Say the teacher will make the decision.
+g5-26	我所知道的就是这些。	After a long talk, tell your friend that's everything you know.
+g5-26	他所说的都是真的。	Your friend doubts a colleague's story. Say everything he said is true.
+g5-26	你所说的是对的。	Your friend is unsure whether her answer was correct. Say what she said is right.
+g5-27	这个消息令大家很高兴。	Tell your friend the effect of the good news: everyone was very happy.
+g5-27	他的话令我很感动。	Describe how you felt after your friend's speech: you were deeply moved.
+g5-27	这个消息令我很担心。	You heard the storm is coming your parents' way. Say the news makes you very worried.
+g5-28	我们彼此了解。	Someone asks how you and your best friend get on. Say you understand each other.
+g5-28	同学们彼此帮助。	Describe your class: the classmates help each other.
+g5-28	邻居们彼此帮助。	Describe your neighbourhood: the neighbours help one another.
+g5-29	他如此努力。	Your friend studies twelve hours a day. Say how hard he works.
+g5-29	事情就是如此。	Your friend complains that life is unfair. Reply that's just how things are.
+g5-29	他如此努力，大家都喜欢他。	Explain why your colleague is so popular: he works so hard that everyone likes him.
+g5-30	这个问题过于简单。	Your student finished the question in ten seconds. Say it was too simple.
+g5-30	不要过于担心。	Your friend can't sleep before a big test. Tell her not to worry too much.
+g5-30	这个计划过于简单。	Your boss shows you a plan with only one step. Say it's too simple.
+g5-31	请稍等一下。	You're on the phone and someone needs you. Ask them politely to wait a moment.
+g5-31	这个稍大一点。	You're trying on shoes. Say this pair is a little big.
+g5-31	今天稍冷一点。	You step outside without a jacket. Say it's a little cold today.
+g5-32	今天够冷的。	Your friend asks how the weather is in your city. Say it's quite cold today.
+g5-32	他够忙的。	Your friend asks if your brother can join you tonight. Say he's quite busy.
+g5-32	这个汤够热的。	You take a sip of soup and burn your mouth. Comment that it's quite hot.
+g5-33	你可要小心。	Your friend is going hiking alone in the mountains. Tell her she really must be careful.
+g5-33	这可不容易。	Your friend thinks passing HSK 5 will be quick. Tell him it really isn't easy.
+g5-33	你可别迟到。	Your friend has an important interview tomorrow. Warn him not to be late.
+g5-34	比赛将要开始。	You're at a football stadium and the players are coming out. Say the match is about to start.
+g5-34	我们将要搬家。	Your friend asks why you're packing boxes. Say your family is moving soon.
+g5-34	火车将要到站。	You hear an announcement on the platform. Say the train is about to arrive.
+g5-35	他时常去公园。	Your friend asks where your grandfather spends his free time. Say he often goes to the park.
+g5-35	我们要时刻注意安全。	Your factory has many machines. Remind workers to pay attention to safety at all times.
+g5-35	司机要时刻小心。	You're teaching a new driver. Say drivers must be careful at all times.
+g5-36	请立刻来。	Something urgent has happened at home. Ask your brother to come at once.
+g5-36	他立即跑了过去。	Describe what your friend did when he saw the child fall: he ran over at once.
+g5-36	她立刻给他打了电话。	Your sister heard her boyfriend had been in an accident. Say she phoned him straight away.
+g5-37	天渐渐黑了。	You've been reading in the park for hours. Say it's slowly getting dark.
+g5-37	他的汉语渐渐好起来了。	Your friend has studied hard for a year. Say his Chinese is gradually getting better.
+g5-37	他渐渐习惯了这里的生活。	Your cousin moved abroad last year. Say he's slowly getting used to life there.
+g5-38	他始终没有告诉我。	Your friend has a secret he's kept for years. Say he has never told you.
+g5-38	她始终相信自己。	Describe your sister: no matter what happens, she always believes in herself.
+g5-38	她始终没有改变主意。	Everyone tried to change your aunt's mind. Say she never changed it.
+g5-39	连续下了三天雨。	Describe last week's weather: it rained for three days in a row.
+g5-39	雨持续下了一个星期。	Tell your friend how long the rain lasted: a whole week.
+g5-39	他连续病了三天。	Explain why your brother missed school: he was ill for three days running.
+g5-40	我再次见到了他。	You ran into an old friend you hadn't seen in years. Say you saw him again.
+g5-40	请再次检查。	You've finished your exam paper. The teacher tells everyone to check their answers again. Repeat the instruction.
+g5-40	他再次来到了我们家。	Your old classmate visited your family a second time. Tell someone.
+g5-41	他先吃了饭，随后去上班了。	Describe your dad's morning: he ate first, then went to work.
+g5-41	此后，他每天都来这里。	Your friend found a great café last month. Say that since then, he comes here every day.
+g5-41	他做完作业，随后就睡觉了。	Describe your brother's evening: he finished his homework and then went to bed.
+g5-42	客人们陆续到了。	Describe the party: the guests arrived one after another.
+g5-42	他先后去过三个国家。	Your friend asks about your uncle's travels. Say he has been to three countries, one after the other.
+g5-42	学生们陆续走进了教室。	Describe the start of class: the students came in one by one.
+g5-43	今天简直太热了。	It's 40 degrees outside. Complain that it's simply too hot.
+g5-43	这里简直像一幅画。	You see a beautiful lake with mountains behind it. Say it's just like a painting.
+g5-43	这个房间简直太小了。	Your friend shows you his tiny new flat. Say the room is simply too small.
+g5-44	这绝对不是真的。	Your friend heard a rumour about you. Say it's absolutely not true.
+g5-44	你绝对可以相信他。	Your friend is unsure whether to lend money to her brother. Tell her she can absolutely trust him.
+g5-44	这绝对是个好主意。	Your friend suggests a picnic to cheer everyone up. Say it's absolutely a good idea.
+g5-45	我根本不知道这件事。	Your boss asks why you didn't act on the news. Say you didn't know about it at all.
+g5-45	他根本没来。	Your colleague claims he came to the meeting. Say he didn't come at all.
+g5-45	她根本不喜欢运动。	Your friend wants to take your sister to the gym. Tell him she doesn't like sport at all.
+g5-46	这个问题难以解决。	Your team has worked on the problem for weeks. Say it's hard to solve.
+g5-46	他的话让人难以相信。	Your friend says he walked 50 kilometres yesterday. Say his story is hard to believe.
+g5-46	他的想法难以接受。	Your colleague suggests firing half the staff. Say his idea is hard to accept.
+g5-47	请尽量早点来。	You're throwing a party and need help. Ask your friend to come as early as he can.
+g5-47	我会尽力帮你。	Your friend is moving house and is worried. Promise you'll do your best to help.
+g5-47	我会尽量多走路。	Your doctor told you to move more. Say you'll walk as much as you can.
+g5-48	万一下雨，我们就在家。	You're planning a picnic, but the sky looks grey. Say that if it happens to rain, you'll stay home.
+g5-48	万一你没找到我，就给我打电话。	You're meeting a friend in a crowded square. Tell her to call you if she can't find you.
+g5-48	万一我迟到，请你等我。	Your train might be delayed. Ask your friend to wait for you if you're late.
+g5-49	我再也不会相信他了。	Your friend lied to you again. Say you'll never trust him again.
+g5-49	他再也没回来过。	Your neighbour moved away ten years ago. Say he never came back.
+g5-49	我再也不喝咖啡了。	Coffee keeps you awake at night. Say you'll never drink it again.
+g5-50	我怎么也打不开门。	You're standing outside your flat with your key. Say however hard you try, you can't open the door.
+g5-50	我怎么都想不起来他的名字。	You meet someone you know at a party. Say however hard you try, you can't recall his name.
+g5-50	这个词我怎么也记不住。	You keep forgetting a new word. Say you can't remember it however you try.
+g5-51	他在房间里走来走去。	Your friend is very nervous before the interview. Describe what he's doing: walking back and forth in his room.
+g5-51	我想来想去，还是决定去了。	You weren't sure about the trip. Say that after thinking it over and over, you decided to go.
+g5-51	孩子们在花园里跑来跑去。	Describe the children in the garden: running back and forth.
+g5-52	他看着看着就睡着了。	Your dad was watching TV on the sofa. Describe what happened: he fell asleep while watching.
+g5-52	我们走着走着，下起雨来了。	You were out for a walk with a friend. Say that as you walked, it started raining.
+g5-52	他们聊着聊着就笑了。	Describe your friends at dinner: as they talked, they started laughing.
+g5-53	他说走就走。	Your brother is very spontaneous. Say he leaves the moment he decides to.
+g5-53	说干就干。	Your team has finally agreed on a plan. Say let's get to it right away.
+g5-53	她说买就买。	Describe your sister's shopping habits: she buys things the moment she decides to.
+g5-54	这里有山有水。	Recommend your hometown: it has mountains and rivers.
+g5-54	他们有说有笑地走了进来。	Describe how your friends came into the restaurant: chatting and laughing.
+g5-54	花园里有花有树。	Describe your grandmother's garden: there are flowers and trees.
+g5-55	我坐也不是，站也不是，不知道该怎么办。	You're at a party where you know nobody. Say you didn't know whether to sit or stand.
+g5-55	说也不是，不说也不是。	Your friend broke your vase. You don't know whether to tell her mom. Say speaking and keeping quiet both feel wrong.
+g5-55	去也不是，留也不是。	You're at a party you don't enjoy, but leaving would be rude. Say you can't go and can't stay.
+g5-56	我不去，一来太远，二来我累了。	Your friend invites you to a far-away party. Give two reasons you're not going: it's far, and you're tired.
+g5-56	我喜欢这个城市，一来很漂亮，二来人很好。	Explain why you like your new city: first, it's pretty; second, the people are kind.
+g5-56	我不买，一来太贵，二来我不需要。	Your friend says you should buy the new phone. Give two reasons not to: it's expensive, and you don't need it.
+g5-57	看你累的！	Your friend comes in after a long hike, barely able to stand. Comment on how tired she looks.
+g5-57	看你急的！	Your friend is frantic because his train leaves soon. Tell him how worried he looks.
+g5-57	看你饿的！	Your little brother is eating very fast. Comment on how hungry he is.
+g5-58	急什么急？时间还早。	Your friend is rushing you to leave for a film that starts in two hours. Tell her there's no need to hurry.
+g5-58	怕什么怕？	Your friend is scared of a small spider. Ask what there is to be afraid of.
+g5-58	等什么等？现在就去！	Your friend keeps saying "let's wait" to visit the museum. Tell him not to wait; go now.
+g5-59	什么钱不钱的，我们是朋友。	Your friend insists on paying you back for lunch. Brush it off: you're friends.
+g5-59	什么麻烦不麻烦的，这是小事。	Your neighbour apologises for asking you to water her plants. Say it's no trouble at all.
+g5-59	什么远不远的，我去。	Your friend worries the shop is too far for you to go. Brush it off and say you'll go.
+g5-60	他高兴得不得了。	Describe your brother's reaction when he passed his driving test: extremely happy.
+g5-60	今天热得不得了。	You walk outside at noon in July. Comment on the heat.
+g5-60	她忙得不得了。	Your mom asks about your sister. Say she's extremely busy.
+g5-61	风景美极了。	You reach the top of the mountain. Describe the view.
+g5-61	他累得很。	Your colleague just finished a night shift. Say he's very tired.
+g5-61	这个电影好看极了。	Your friend asks about the film you saw last night. Say it was extremely good.
+g5-62	他高兴得跳了起来。	Your friend got the job he wanted. Say he was so happy he jumped up.
+g5-62	他忙得没有时间吃饭。	Your colleague had back-to-back meetings. Say he was so busy he had no time to eat.
+g5-62	他累得马上就睡着了。	Describe your son after the long trip: so tired he fell asleep immediately.
+g5-63	菜太多了，我吃不了。	Your host keeps putting food on your plate. Say there's too much for you to finish.
+g5-63	你拿得了吗？	Your friend picks up three heavy suitcases. Ask if he can carry them.
+g5-63	这些你吃得了吗？	Your little brother ordered five plates of dumplings. Ask if he can eat it all.
+g5-64	天气热起来了。	It's May and you're starting to sweat. Say the weather is getting hot.
+g5-64	请你说下去。	Your friend stops halfway through her story. Ask her to keep talking.
+g5-64	请把他的名字写下来。	Someone tells you a contact's name and you need it later. Ask them to write it down.
+g5-65	这座城市有着很长的历史。	Introduce your hometown to a visitor: it has a long history.
+g5-65	他有着丰富的经验。	Recommend a doctor to a friend: he has rich experience.
+g5-65	他对年轻人有着很大的影响。	Describe a famous writer's effect: he has a big influence on young people.
+g5-66	他把我当作朋友。	Describe your relationship with your neighbour: he treats you as a friend.
+g5-66	我们把他看作老师。	Describe how your class sees your classmate who explains everything well: you all regard him as a teacher.
+g5-66	他们把老房子变成了学校。	Tell a visitor what happened to the old house in your village: they turned it into a school.
+g5-67	饭做好了。	Your family is waiting at the table. Tell them the meal is ready.
+g5-67	问题解决了。	Your boss asks about the computer problem. Say it's been solved.
+g5-67	工作做完了。	Your friend asks if you can go out. Say the work is done.
+g5-68	我们班来了一位新同学。	Your friend asks what's new at school. Say a new classmate has joined.
+g5-68	我丢了一本书。	You're searching your bag at the library. Say you've lost a book.
+g5-68	我丢了钥匙。	You can't get into your flat. Explain you lost your keys.
+g5-69	我们明天在学校门口见面。	You're arranging to meet a friend tomorrow. Say you'll meet at the school gate.
+g5-69	孩子们在院子里高兴地玩。	Describe what the children are doing in the yard: playing happily.
+g5-69	他每天早上在公园里跑步。	Describe your neighbour's morning routine: he runs in the park every morning.
+g5-70	我去商店买东西。	Your mom asks where you're going. Say you're going to the shop to buy things.
+g5-70	他坐飞机去上海。	Your friend asks how your boss travels to Shanghai. Say he goes by plane.
+g5-70	他坐公共汽车去上班。	Your friend asks how your dad gets to work. Say he goes by bus.
+g5-71	跟去年相比，今年雨多了。	Compare this year's weather with last year's: there's more rain.
+g5-71	跟他相比，我的汉语差一点。	Your classmate speaks Chinese very well. Compare yourselves: your Chinese is a bit worse.
+g5-71	跟上个月相比，价格低了。	Your friend asks about vegetable prices. Compare with last month: they're lower.
+g5-72	他比我大三岁。	Someone asks about your friend's age. Say he's three years older than you.
+g5-72	这本书比那本贵一点。	Your friend is choosing between two books. Say this one is a bit dearer than that one.
+g5-72	这个包比那个贵很多。	Compare two bags in the shop: this one is much more expensive.
+g5-73	桌子上有一朵花。	Describe what's on the dinner table: a single flower.
+g5-73	墙上挂着一幅画。	Describe your living room wall: a painting hangs there.
+g5-73	那里有两匹马。	You're in the countryside with a child. Point out two horses over there.
+g5-74	安全性很重要。	You're giving a talk to new workers. Stress that safety is very important.
+g5-74	这个可能性很小。	Your friend worries the plane might be cancelled. Say the chance is small.
+g5-74	下雨的可能性很小。	Your friend wants to bring an umbrella. Say the chance of rain is small.
+g5-75	欢迎来到本公司。	You're greeting visitors at your office. Welcome them to the company.
+g5-75	本月我们很忙。	A client wants a meeting this month. Say your company is very busy this month.
+g5-75	本店每天都开门。	A notice on the shop door. Write that the shop is open every day.
+g5-76	他是我最好的朋友之一。	Introduce your friend to your parents: he's one of your best friends.
+g5-76	上海是中国最大的城市之一。	Tell a visitor about Shanghai: it's one of China's biggest cities.
+g5-76	这是我最喜欢的歌之一。	A song comes on the radio. Tell your friend it's one of your favourites.
+g5-77	我不知道他是否同意。	Your colleague asks if the boss will agree to the plan. Say you don't know whether he agrees.
+g5-77	请告诉我你是否有空。	You want to invite your friend out. Ask her to let you know whether she's free.
+g5-77	我不知道她是否在家。	Someone asks if your sister is at home. Say you don't know whether she is.
+g5-78	请数数有几本书。	You're a teacher in a classroom with books on the desk. Ask a student to count how many there are.
+g5-78	他每天晚上喂鱼。	Describe your brother's evening job: he feeds the fish.
+g5-78	请给我倒一杯水。	You're thirsty at a friend's house. Ask him to pour you a glass of water.
+g5-79	哪怕只有一天，我也想去。	Your friend has only one day off for the beach. Say you want to go even if it's only one day.
+g5-79	哪怕下雨，我们也要去。	Your friend says the forecast is rainy for the trip. Say you'll go even if it rains.
+g5-79	哪怕很难，我也不放弃。	Your Chinese homework is very hard. Say you won't give up even if it's hard.
+g5-80	不是光有目标就可以，还要行动起来。	Your friend has big plans but never acts. Tell him having a goal isn't enough; he has to act.
+g5-80	不是光努力就够了，还要有好方法。	Your classmate studies all night but doesn't improve. Tell him hard work alone isn't enough; he needs a good method.
+g5-80	学汉语不是会说就行，还要会写。	Your friend can chat in Chinese but can't write. Say speaking isn't enough; you need to write too.
+g5-81	不尝不知道。	Your friend refuses to try durian. Tell her she won't know unless she tries.
+g5-81	明天八点，不见不散。	You're arranging to meet a friend tomorrow at eight. Promise you'll wait until she comes.
+g5-81	这件事不做不行。	Your colleague wants to skip an important task. Say it has to be done.
+g5-82	我的手机被他给弄坏了。	Your phone stopped working after your friend borrowed it. Say he broke it.
+g5-82	杯子被弟弟给打坏了。	You come home to a smashed cup. Say your little brother broke it.
+g5-82	我的自行车让人给骑走了。	You come out of the shop and your bike is gone. Say someone rode off on it.
+g5-83	他把书一放，就出去了。	Describe how your dad suddenly left: he put the book down and went out.
+g5-83	她把手机一扔，就哭了。	Describe your sister's reaction to the bad news: she threw down her phone and burst into tears.
+g5-83	妈妈把门一开，就看见了我。	Describe what happened when you came home late: Mom opened the door and saw you.
+g5-84	他把钱都买了衣服。	Your friend got paid and came back with bags of clothes. Say he spent all the money on clothes.
+g5-84	他把钱都买了书。	Your cousin loves reading. Say he spent all his money on books.
+g5-84	她把所有的钱都买了礼物。	Describe your sister before New Year: she spent all her money on presents.
+g5-85	墙上挂有一张地图。	Describe the classroom wall: a map hangs on it.
+g5-85	桌子上放有一些书。	Describe your desk: there are some books on it.
+g5-85	黑板上写有几个字。	Describe the blackboard: a few characters are written on it.
+g5-86	这种玩笑开不得。	Your friend is joking about someone's illness. Tell him this kind of joke mustn't be made.
+g5-86	这个药多吃不得。	Your brother wants to take double his medicine to get better faster. Warn him.
+g5-86	这件事急不得。	Your friend wants to finish a big project in one night. Tell him it mustn't be rushed.
+g5-87	他没日没夜地工作。	Describe your father before the deadline: he works day and night.
+g5-87	他没日没夜地学习。	Describe your cousin before the big exam: he studies day and night.
+g5-87	你别没日没夜地工作。	Your friend hasn't slept properly for a week because of work. Tell him not to work day and night.
+g5-88	这些汉字写得大的大，小的小。	Your teacher looks at a student's handwriting: some characters big, some small. Comment.
+g5-88	孩子们哭的哭，笑的笑。	Describe the children after the film: some are crying, some are laughing.
+g5-88	大家忙的忙，休息的休息。	Describe the office on a Friday afternoon: some people are busy, some are resting.
+g5-89	他高我一头。	Describe your tall friend: he's a head taller than you.
+g5-89	她大我三岁。	Tell someone your friend's age: she's three years older than you.
+g5-89	哥哥大我五岁。	Introduce your family: your brother is five years older than you.
+g5-90	这么小的病，用不着去医院。	Your friend has a small cold and wants to go to hospital. Say there's no need.
+g5-90	你用不着担心。	Your mom is worried about your trip. Tell her there's no need to worry.
+g5-90	时间还早，用不着这么急。	Your friend is rushing to the station two hours before the train. Tell him there's no need to hurry.
+g5-91	打也打不得，说也说不得。	Your friend's spoiled child is misbehaving. Describe the parent's problem: you can't hit him and you can't scold him.
+g5-91	这只猫骂也骂不得，打也打不得。	Your cat keeps scratching the sofa, but you love her too much. Say you can't scold or hit her.
+g5-91	对这个孩子他真没办法，打也打不得，说也说不得。	Describe how your friend handles his naughty son: he can't hit him and he can't scold him.
+g5-92	好是它，坏也是它。	You've just bought the only flat you could afford. Say good or bad, this is the one.
+g5-92	好是它，坏也是它，你没有别的选择。	Your friend complains about the only bus to the village. Say good or bad, there's no other choice.
+g5-92	对是它，错也是它。	Your team has picked the final answer. Say right or wrong, this is it.
+g5-93	闲着也是闲着，我来帮你吧。	Your friend is cleaning the kitchen and you have nothing to do. Offer to help, since you're free anyway.
+g5-93	等着也是等着，我们聊聊天吧。	You and your friend are stuck waiting for a delayed train. Suggest chatting, since you're waiting anyway.
+g5-93	坐着也是坐着，我们看看电视吧。	You're sitting at home with nothing to do. Suggest watching TV, since you're sitting here anyway.
+g5-94	不管怎么说，健康最重要。	Your friend is stressed about a failed exam. Say that whatever happens, health matters most.
+g5-94	不管怎么说，他是你爸爸。	Your friend is angry at his father. Say that whatever happens, he's still his dad.
+g5-94	不管怎么说，我们都应该试一试。	Your team isn't sure the plan will work. Say that anyway, you should try.
+g5-95	真有你的，这么难的题都做对了。	Your friend solved the hardest maths problem in class. Praise her.
+g5-95	真有你的，你怎么想到的？	Your friend came up with a brilliant idea. Praise him and ask how he thought of it.
+g5-95	真有你的，这么快就做完了。	Your friend finished the job in ten minutes. Praise him.
+g5-96	票是免费的，不看白不看。	Your company gave you free concert tickets. Say it'd be a waste not to go.
+g5-96	东西是免费的，不拿白不拿。	A shop is giving away free pens. Say it'd be a waste not to take some.
+g5-96	反正是免费的，不用白不用。	The hotel offers a free gym. Say it'd be a waste not to use it.
+g5-97	想来想去，还是这个办法最好。	After thinking of many ideas, say this one is still the best.
+g5-97	听来听去，都是一些差不多的意见。	You listened to everyone's opinions at the meeting. Say they were all much the same.
+g5-97	我们争来争去，还是没有结果。	You and your partner argued for an hour. Say you still have no result.
+g5-98	父母说什么就是什么。	Your friend asks who decides things in his family. Say whatever the parents say goes.
+g5-98	老师说什么就是什么。	Your classmate wants to argue with the teacher's decision. Say whatever the teacher says goes.
+g5-98	在家里，妈妈说什么就是什么。	Your friend asks who's in charge at your home. Say at home, whatever Mom says goes.

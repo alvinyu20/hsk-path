@@ -1,0 +1,299 @@
+# pending
+# situations for Write it (GR3) at HSK 4: point id <TAB> the model answer of a gwrite.tsv line <TAB> a situation in English. Written 30 Nov 2026; waiting for DeepSeek.
+g4-1	他连我的名字都不知道。	Your new classmate keeps calling you by the wrong name. Complain that he doesn't even know your name.
+g4-1	他连水都不喝。	Your friend is so busy studying that he skips everything. Say he doesn't even drink water.
+g4-1	我连手机也没有。	A friend asks for your phone number. Explain you don't even have a phone.
+g4-2	即使很贵，我也会买。	Your friend says the concert tickets are expensive. Say you will buy one even if it's pricey.
+g4-2	即使下雨，我们也去公园。	Your friend worries the forecast says rain for the park trip. Say you'll still go to the park even if it rains.
+g4-2	即使他很忙，他也会来看你。	Your friend is sick and thinks his busy brother won't visit. Reassure him the brother will come even if he's busy.
+g4-3	尽管很晚，他还是在工作。	It's 11 p.m. and your father is still at his desk. Tell your mother that although it's late he is still working.
+g4-3	尽管他已经七十岁了，还是常常踢足球。	Your grandfather is seventy and still plays football every week. Tell a friend about it.
+g4-3	尽管很难，她还是没有放弃。	Your sister found the exam very hard. Say that even though it was hard, she didn't give up.
+g4-4	不管他说什么，我都不相信。	Your friend keeps making excuses. Say that whatever he says, you won't believe it.
+g4-4	不管多累，他都去上课。	Your classmate never misses class, even when exhausted. Describe him.
+g4-4	不管谁来，我们都很高兴。	You're planning a party and don't mind who turns up. Say you'll be happy whoever comes.
+g4-5	要是你有空，就来看我。	You're saying goodbye to a friend. Tell them to come and see you if they're free.
+g4-5	要是冷，就多穿一点儿衣服。	Your little brother is going out in the cold. Tell him to put on more clothes if it's cold.
+g4-5	要是不贵，我就买。	You're looking at a jacket in a shop. Tell your friend you'll buy it if it's not expensive.
+g4-6	既然你来了，就跟我们一起吃吧。	A friend drops by just as you're having dinner. Since they're here, invite them to eat with you.
+g4-6	既然你喜欢，就买吧。	Your friend keeps picking up the same shirt. Since they like it, tell them to buy it.
+g4-6	既然下雨了，就别出去了。	Your roommate wants to go out, but it has started raining. Since it's raining, tell them not to go.
+g4-7	多穿一点儿衣服，否则你会冷。	It's snowing and your friend is in a T-shirt. Tell them to wear more, or they'll be cold.
+g4-7	要努力学习，否则不能通过考试。	Your cousin is playing games before a big exam. Tell him to study hard, or he won't pass.
+g4-7	明天早一点来，否则你会没有座位。	Seats go fast at tomorrow's talk. Tell your friend to come earlier, or there'll be no seat.
+g4-8	由于他生病了，因此不能来学校。	Explain to the teacher why your classmate isn't at school: he's ill.
+g4-8	由于人很多，因此我们等了很久。	Tell your friend why you were so late: there were lots of people and you had to wait a long time.
+g4-8	由于太热，因此我们没有出去。	Explain why you all stayed inside yesterday: it was too hot.
+g4-9	他很渴，于是喝了一点儿水。	Describe what your brother did after his run: he was thirsty, so he drank some water.
+g4-9	我很累，于是去睡觉了。	Tell your friend why you didn't reply last night: you were tired, so you went to bed.
+g4-9	天很冷，于是我多穿了一件衣服。	Describe what you did this morning when you felt how cold it was: you put on another layer.
+g4-10	我想买，不过太贵了。	You see a coat you love, but the price tag is high. Tell your friend.
+g4-10	他很忙，不过还是来看我。	Your friend works long hours but still visits you. Tell someone about him.
+g4-10	菜很好吃，然而人太多了。	You tried a popular restaurant. The food was good, but it was far too crowded.
+g4-11	她很好，并且很努力。	Describe your new colleague: she is kind, and she works hard too.
+g4-11	我喝咖啡，而他喝茶。	You and your friend order at a café: you have coffee, while he has tea. Describe it.
+g4-11	我姐姐喜欢猫，而我喜欢狗。	Your sister and you disagree about pets. Say she likes cats, while you like dogs.
+g4-12	她既漂亮又聪明。	Describe your friend's girlfriend: she is pretty and clever at the same time.
+g4-12	这本书既有意思又有用。	Recommend a book you read: it is both interesting and useful.
+g4-12	她既累又饿。	Your sister has just come home after a long day without food. Describe how she feels.
+g4-13	今天不是星期一，而是星期二。	Your friend thinks today is Monday. Correct him: it's Tuesday.
+g4-13	我不是生气，而是累了。	Your friend asks if you're angry because you're quiet. Explain you're not angry, just tired.
+g4-13	他不是学生，而是医生。	Someone thinks the man in the white coat is a student. Correct them: he's a doctor.
+g4-14	首先要洗手，其次要吃饭。	Tell a child the order of things before dinner: wash hands first, then eat.
+g4-14	首先我要做完作业，其次我要打扫房间。	Your friend asks you to go out. List what you must do first and second: homework, then tidying your room.
+g4-14	首先要有钱，其次要有时间。	Your friend wants to travel the world. Tell him what he needs first and second: money, then time.
+g4-15	这件衣服很好看；另外，也很便宜。	Tell your friend why you bought this shirt: it looks nice, and on top of that it's cheap.
+g4-15	他会说汉语；此外，他也会写汉字。	Recommend a classmate for a job: he speaks Chinese, and in addition he can write characters.
+g4-15	这个房间很大；此外，也很干净。	Describe the hotel room you just saw: it's big, and on top of that it's clean.
+g4-16	我喜欢水果，例如苹果。	Your host asks what you like to eat. Say you like fruit, giving apples as an example.
+g4-16	我有很多爱好，比如看书和游泳。	A new friend asks about your hobbies. Say you have lots, for example reading and swimming.
+g4-16	有很多地方可以去，比如公园和图书馆。	Your bored friend says there's nowhere to go. Give examples: the park and the library.
+g4-17	他同时工作和学习。	Describe your cousin's busy life: he works and studies at the same time.
+g4-17	这个办法很便宜，同时也很好。	You suggest a plan to your team. Say it's cheap and also good.
+g4-17	我在看电视，同时也在吃饭。	Your mom calls and asks what you're doing. You're watching TV and eating at the same time.
+g4-18	我很忙，甚至忘了吃饭。	Explain how busy your day was: you even forgot to eat.
+g4-18	天很冷，甚至下雪了。	Describe the weather back home: it's so cold it has even snowed.
+g4-18	天气很热，我甚至不想吃饭。	In the summer heat you've lost your appetite. Say you don't even want to eat.
+g4-19	我太累了，不得不休息。	After a long hike, your friend wants to keep going. Say you're too tired and have to rest.
+g4-19	商店关门了，我们只好回家。	You arrive at the shop and it's closed. Tell your friend you'll have to go home.
+g4-19	公共汽车没来，我们只好走路。	Explain why you're late: the bus didn't come, so you had to walk.
+g4-20	现在去，还来得及。	Your friend thinks it's too late to catch the film. Tell her that if she goes now she'll still make it.
+g4-20	我现在来不及吃饭。	A colleague invites you to lunch, but your meeting starts in two minutes. Say you don't have time to eat now.
+g4-20	跑快一点，还来得及。	You and your friend are running for a train. Tell him to run faster and you'll still make it.
+g4-21	请你赶快来。	Your friend is hurt and you need help right away. Ask someone to come quickly.
+g4-21	他赶紧去看医生了。	Your friend felt ill this morning. Say he quickly went to see a doctor.
+g4-21	你赶快吃吧。	The food is getting cold and you need to leave soon. Tell your friend to hurry up and eat.
+g4-22	难道你不来吗？	Your friend says he might skip your birthday party. Ask in disbelief whether he's really not coming.
+g4-22	难道你不认识他吗？	Your friend walks right past your famous neighbour. Ask in surprise whether she really doesn't know him.
+g4-22	难道这么难吗？	Your classmate complains about an easy exercise. Ask whether it can really be that hard.
+g4-23	你到底在做什么？	Your roommate is making a terrible noise at midnight. Ask what on earth he's doing.
+g4-23	他究竟是谁？	A stranger has been waiting outside your door for an hour. Ask who on earth he is.
+g4-23	我的手机到底在哪儿？	You've searched the whole flat for your phone. Ask yourself where on earth it is.
+g4-24	她竟然忘了带手机。	Your sister went out and left her phone at home. Express surprise.
+g4-24	他竟然五点就起床了。	Your brother, who usually sleeps till noon, was up at five. Express surprise.
+g4-24	他竟然走路来了。	Your colleague lives very far away, but he came on foot today. Express surprise.
+g4-25	原来你是他的哥哥。	You just found out the man you've been chatting with is your friend's brother. Express what you've realised.
+g4-25	我本来想买，可是太贵了。	Explain why you didn't buy the camera: you wanted to at first, but it was too expensive.
+g4-25	原来是你给我打的电话。	You've been wondering who phoned you. Now you find out it was your friend. Say what you've realised.
+g4-26	他说得完全对。	Your friend gave the correct answer in class. Say he's completely right.
+g4-26	她今天十分高兴。	Your sister got good news and is smiling all day. Describe her today.
+g4-26	我实在没有时间。	Your friend wants you to help with something today. Say you truly have no time.
+g4-27	他从来不说谢谢。	Your friend's son never thanks anyone. Complain about it.
+g4-27	我从来没吃过这个。	You're offered a dish you've never tasted. Say you've never eaten it before.
+g4-27	我从来没去过那个城市。	A friend asks if you know a certain city. Say you've never been there.
+g4-28	我并不生气。	Your friend apologises, thinking you're upset. Say you're not angry at all.
+g4-28	今天并不热。	Your friend packed shorts because she thought today would be hot. Tell her it's not hot at all.
+g4-28	这并不贵。	Your mom worries a gift cost too much. Say it isn't expensive at all.
+g4-29	夏天人们往往吃得很少。	Explain a habit you've noticed: in summer people tend to eat less.
+g4-29	周末他往往起得很晚。	Describe your roommate's weekend habit: he usually sleeps in late.
+g4-29	星期一他往往迟到。	Your boss asks about a colleague. Say he tends to be late on Mondays.
+g4-30	她偶尔给妈妈打电话。	A friend asks how often your sister calls home. Say she calls her mom now and then.
+g4-30	他老是玩游戏。	Complain about your little brother: he's always playing games.
+g4-30	我偶尔在外面吃饭。	A friend asks if you eat out a lot. Say only once in a while.
+g4-31	我差点儿忘了作业。	You remembered your homework at the last moment. Say you almost forgot it.
+g4-31	我差点儿丢了手机。	Your phone nearly fell out of your pocket on the bus. Say you almost lost it.
+g4-31	她差点儿哭了。	Your sister heard sad news and her eyes filled with tears. Say she almost cried.
+g4-32	我至少需要十分钟。	Your friend is waiting at the door. Say you need at least ten minutes to get ready.
+g4-32	大约有四十个人。	Your teacher asks how many people came to the talk. Give a rough number: about forty.
+g4-32	大约要半个小时。	A tourist asks how long the walk to the station takes. Say about half an hour.
+g4-33	我喜欢水果，尤其是西瓜。	Your host asks which fruit you like. Say you like fruit, especially watermelon.
+g4-33	这里有六个人，其中两个是医生。	Describe the group at the table: six people, two of whom are doctors.
+g4-33	我喜欢中国菜，尤其是面条。	Your friend asks about your favourite food. Say you like Chinese food, noodles above all.
+g4-34	他也许在学校。	Someone is looking for your brother. Guess that he might be at school.
+g4-34	我估计他会迟到。	Your friend still hasn't left home and the train is in ten minutes. Guess he'll be late.
+g4-34	恐怕我不能去。	Your friend invites you on a trip, but you have exams. Say you're afraid you can't go.
+g4-35	千万别迟到。	Your friend has an important interview tomorrow. Warn him not to be late, whatever happens.
+g4-35	今天我无法回家。	There's a big storm and all trains are cancelled. Say you have no way to get home today.
+g4-35	千万要带上钥匙。	Your roommate is leaving and you'll be out. Tell her she absolutely must take the key.
+g4-36	她仍然跟爸爸妈妈住在一起。	Your friend asks if your sister has moved out. Say she still lives with your parents.
+g4-36	外面仍然在下雨。	Your friend wants to go out and asks if the rain has stopped. Say it's still raining.
+g4-36	商店仍然开着门。	It's 10 p.m. and you thought the shop would be shut. Say it's still open.
+g4-37	我们明天继续吧。	It's late and the meeting isn't finished. Suggest carrying on tomorrow.
+g4-37	我想重新做一次。	You're unhappy with the drawing you made. Say you want to start it again.
+g4-37	他最终找到了手机。	Your friend searched for his phone all day. Say how it ended: he found it.
+g4-38	我有点儿累。	Your friend asks how you feel after work. Say you're a little tired.
+g4-38	请你稍微等一等。	You need a minute before you're ready. Ask your friend to wait a moment.
+g4-38	请稍微说慢一点。	The tour guide is speaking too fast for you. Ask her politely to speak a bit slower.
+g4-39	今天多么冷啊！	You step outside on a freezing morning. Exclaim how cold it is today.
+g4-39	他多么聪明啊！	Your friend solved a hard puzzle in seconds. Exclaim how clever he is.
+g4-39	这个菜多么好吃啊！	You taste your friend's cooking. Exclaim how delicious the dish is.
+g4-40	他很有钱，却不高兴。	Your rich neighbour always looks sad. Point out that he's rich but unhappy.
+g4-40	我喜欢，妈妈却不喜欢。	You love a dress, but your mother doesn't. Describe the situation.
+g4-40	我打了电话，他却没接。	You phoned your friend, but he didn't pick up. Tell someone.
+g4-41	我的汉语不如他好。	A friend thinks your Chinese is better than your classmate's. Say yours isn't as good as his.
+g4-41	今天更加热了。	Yesterday was hot, and today is even worse. Comment on the weather.
+g4-41	这本书不如那本有意思。	Your friend asks which book to borrow. Say this one isn't as interesting as that one.
+g4-42	对我来说，汉语不难。	Your friend wonders whether Chinese is difficult. Say that for you personally it isn't.
+g4-42	对老人来说，这个手机太小了。	Your grandmother can't read the text on her phone. Say that for older people this phone is too small.
+g4-42	对于这件事，我不太清楚。	Someone asks your view on a company decision. Say that as for this matter, you're not very clear on it.
+g4-43	通过听音乐，我学汉语。	Your friend asks how you study Chinese. Explain you do it by listening to music.
+g4-43	他通过了考试。	Your brother got his exam results. Say he passed.
+g4-43	我通过看电视提高汉语水平。	Explain how you improve your Chinese: by watching TV.
+g4-44	随着天气变热，我们常常去游泳。	Describe what your family does in summer: as the weather gets hot, you often go swimming.
+g4-44	随着城市变大，车越来越多。	Your hometown has grown fast. Say that as the city grows, there are more and more cars.
+g4-44	随着时间过去，我越来越想家。	You've been abroad for a year. Say that as time passes you miss home more and more.
+g4-45	请按照地图走。	Your friend is getting lost in a new city. Tell him to follow the map.
+g4-45	作为妈妈，她很爱孩子。	Describe your friend's attitude to her kids: as a mother she loves them very much.
+g4-45	作为老朋友，我想帮助你。	Your old friend is in trouble. Offer help as an old friend.
+g4-46	和这个相比，那个便宜一点儿。	Your friend is choosing between two phones. Say that compared with this one, that one is a bit cheaper.
+g4-46	与去年相比，我更忙了。	Your friend asks how your year is going. Say that compared with last year, you're busier.
+g4-46	与上个月相比，我不太忙。	A colleague asks if you're still swamped. Say that compared with last month you're not very busy.
+g4-47	这个消息使她很难过。	Your friend heard bad news about her exam. Say the news made her sad.
+g4-47	音乐使我很高兴。	Explain why you always listen to songs on the way to work: music makes you happy.
+g4-47	这首歌使我想起了家。	You hear a song from your hometown. Say it makes you think of home.
+g4-48	我一起床就喝水。	Your doctor asks about your morning routine. Say you drink water as soon as you get up.
+g4-48	他一看见我就笑。	Describe your little nephew: he laughs as soon as he sees you.
+g4-48	一下课，我们就回家。	Describe your class's routine: as soon as class ends, everyone goes home.
+g4-49	任何学生都可以来。	A visitor asks if only top students can join the club. Say any student can come.
+g4-49	你随便吃吧。	Your guest is shy at the dinner table. Tell her to eat whatever she likes.
+g4-49	你随便坐吧。	Your guest is standing in the living room. Tell him to sit wherever he likes.
+g4-50	所有的书都在这儿。	Your classmate is looking for the textbooks. Say all the books are here.
+g4-50	一切都准备好了。	Your boss asks if the meeting room is ready. Say everything is ready.
+g4-50	所有的学生都喜欢她。	Describe the new teacher's popularity: all the students like her.
+g4-51	公园里有许多人。	It's a sunny Sunday. Describe the park: lots of people.
+g4-51	我看完了整本书。	Your friend asks if you finished the novel. Say you read the whole thing.
+g4-51	我睡了整个下午。	Your friend asks what you did after lunch. Say you slept the whole afternoon.
+g4-52	有的人喜欢鱼，有的人喜欢肉。	At a restaurant, your friends can't agree. Say some people like fish and others like meat.
+g4-52	我的朋友有的是老师，有的是医生。	Someone asks what your friends do for work. Say some are teachers and some are doctors.
+g4-52	有的商店开门，有的商店关门。	You walk down the street at 8 a.m. Describe the shops: some open, some closed.
+g4-53	我们两个人互相学习。	Your friend asks how you and your language partner work. Say you learn from each other.
+g4-53	我们共同努力。	Your team faces a hard task. Encourage everyone to work hard together.
+g4-53	我们互相尊重。	Someone asks why you and your roommate get on so well. Say you respect each other.
+g4-54	考试之前，我要睡好。	Your friend wants to go out tonight, but your exam is tomorrow. Say that before the exam you must sleep well.
+g4-54	下班之后，我回家。	Your friend asks what you do in the evening. Say you go home after work.
+g4-54	我吃饭之前，要洗手。	Explain your rule to a child: wash hands before eating.
+g4-55	她做完工作，接着回家了。	Describe your sister's evening: she finished work, then went home.
+g4-55	他来到这个城市，从此住在这里。	Your friend asks why your uncle lives in Shanghai. Say he came to the city and has lived there ever since.
+g4-55	从此他不喝咖啡了。	Your friend had a bad night after drinking coffee. Since then, he stopped drinking it.
+g4-56	这两个包相同。	Your friend can't tell which bag is hers. Say the two bags are the same.
+g4-56	他们有同样的问题。	Two classmates both can't open the same file. Say they have the same problem.
+g4-56	我有同样的手机。	Your friend shows you her new phone, and you have the same model. Tell her.
+g4-57	她成为了一名医生。	Tell someone what your cousin does now: she became a doctor.
+g4-57	请说明一下这个词。	You don't understand a word in the text. Ask the teacher to explain it.
+g4-57	他成为了我的好朋友。	Describe how you met your best friend: you were colleagues, and he became a good friend.
+g4-58	这个周末你有空吗？	You want to invite your friend to a film. Ask if he's free this weekend.
+g4-58	我种了一些花。	Your neighbour asks what you did in the garden. Say you planted some flowers.
+g4-58	他在车上睡着了。	Describe your little brother on the long car ride: he fell asleep.
+g4-59	三分之一的学生是外国人。	Describe your school: a third of the students are foreigners.
+g4-59	打折以后便宜了百分之二十。	The shop has a sale. Tell your friend it's now 20% cheaper.
+g4-59	百分之八十的人同意。	Describe the result of the class vote: 80% of people agreed.
+g4-60	他的收入是我的两倍。	Your friend asks about your brother's salary. Say his income is double yours.
+g4-60	这个房间是那个的三倍大。	Compare two rooms you viewed: this one is three times as big.
+g4-60	今年的游客比去年多了一倍。	A local tells you this town is busier now. Say there are twice as many visitors as last year.
+g4-61	教室里有三十来个学生。	Your friend asks how big the class is. Say there are about thirty students.
+g4-61	他看上去四十来岁。	Describe the new teacher's age: he looks about forty.
+g4-61	这个西瓜十来公斤。	Describe the giant watermelon at the market: around ten kilos.
+g4-62	我吃了一大碗米饭。	Your mom asks how much you ate. Say you had a big bowl of rice.
+g4-62	他喝了一小杯咖啡。	Your friend asks if your dad drank much coffee. Say just a small cup.
+g4-62	她一脸高兴地跑了进来。	Describe how your sister came in after good news: she ran in with a big smile.
+g4-63	我不仅会说汉语，还会写汉字。	A friend asks about your Chinese. Say you can not only speak it but also write characters.
+g4-63	他不光是我的同事，也是我的好朋友。	Introduce a colleague at dinner: he's not just your colleague but also a good friend.
+g4-63	这个菜不仅便宜，而且好吃。	Recommend a dish: it's not only cheap but tasty too.
+g4-64	一方面我想去，另一方面我没有时间。	Your friend invites you to a concert. Explain: you want to go, but you have no time.
+g4-64	学汉语一方面有意思，另一方面很有用。	Your friend asks why you study Chinese. Say it's both interesting and useful.
+g4-64	一方面要努力学习，另一方面也要注意休息。	Give your friend advice before exams: study hard, but also make sure to rest.
+g4-65	周末他不是在家，就是在公园。	Your friend asks where your dad is on weekends. Say he's either at home or in the park.
+g4-65	他每天不是工作，就是学习。	Describe your hard-working cousin: every day he's either working or studying.
+g4-65	这几天不是刮风，就是下雨。	Complain about this week's weather: if it isn't windy, it's raining.
+g4-66	我的自行车让朋友借走了。	Your classmate asks why you walked to school. Explain your bike was borrowed by a friend.
+g4-66	蛋糕叫弟弟吃了。	You come home and the cake is gone. Say your little brother ate it.
+g4-66	杯子让他打坏了。	Your mom asks what happened to the cup. Say he broke it.
+g4-67	你把衣服洗一洗。	Your son's clothes are dirty. Tell him to give them a wash.
+g4-67	我把银行卡密码忘了。	You can't take money from the machine. Explain you forgot your card's PIN.
+g4-67	别把垃圾往地上扔。	You see a child about to drop litter. Tell him not to throw rubbish on the ground.
+g4-68	我累死了。	You come home after a twelve-hour shift. Say how tired you are.
+g4-68	考试的时候，我紧张死了。	Your friend asks how the exam went. Say you were terribly nervous during it.
+g4-68	他头疼得厉害。	Explain why your brother stayed in bed: his headache is really bad.
+g4-69	谁不认识他？	Your friend asks if people will recognise the famous actor. Ask rhetorically who doesn't know him.
+g4-69	我怎么知道？	Someone asks you where your roommate went. Answer that you have no idea, using a question.
+g4-69	这么好吃的菜，谁不喜欢？	Your friend wonders whether guests will like the dishes. Answer rhetorically: who wouldn't like such tasty food?
+g4-70	没有人不喜欢放假。	Your friend asks whether people will be happy about the long weekend. Say nobody dislikes holidays.
+g4-70	没有学生不喜欢他。	Describe the new teacher's popularity: there's no student who doesn't like him.
+g4-70	这件事我不能不告诉他。	Your friend asks if you'll tell your boss about the problem. Say you have no choice but to tell him.
+g4-71	这个房间真够大的。	You walk into your friend's new flat. Comment that the room is really big.
+g4-71	今天真够冷的。	You step outside in winter. Comment that it's really cold today.
+g4-71	你可真够忙的！	Your friend has three jobs and no free time. Comment on how busy she is.
+g4-72	天气一天比一天冷。	It's late autumn. Comment that the weather is getting colder every day.
+g4-72	他的汉语一年比一年好。	Your classmate has studied for three years. Say his Chinese gets better every year.
+g4-72	他的成绩一次比一次好。	Praise your student: his results get better every time.
+g4-73	在工作方面，他很有经验。	Recommend a colleague for a project: when it comes to work, he's very experienced.
+g4-73	在语言方面，他是我的老师。	Your friend speaks four languages. Say that when it comes to languages, he's your teacher.
+g4-73	在工作方面，他很认真。	Describe your colleague: when it comes to work, he's very serious.
+g4-74	他为了健康而每天跑步。	Explain why your dad runs every morning: for his health.
+g4-74	他为了家人而努力工作。	Explain why your uncle works so hard: for his family.
+g4-74	她为了学汉语而来到中国。	A classmate asks why your friend came to China. Say she came to learn Chinese.
+g4-75	拿我来说，我每天都跑步。	Your friend says nobody exercises anymore. Use yourself as an example: you run every day.
+g4-75	拿吃饭来说，南方人爱吃米饭。	Talking about differences between north and south, use food as the example: southerners love rice.
+g4-75	拿我来说，我不太喜欢运动。	Someone says everyone loves sport. Use yourself as a counter-example: you don't much like it.
+g4-76	我今天晚上就是不睡觉，也要把作业写完。	Your homework is due tomorrow and it's late. Say you'll finish it even if you don't sleep tonight.
+g4-76	就是明天下雨，我也要去。	Your friend says it might rain on the day of the trip. Say you'll go even if it rains.
+g4-76	就是没有人帮我，我也能做完。	Your friend offers to help with a big job. Say you can finish it even if nobody helps.
+g4-77	你不说我也知道。	Your friend is trying to hide his good news. Say you know even without him telling you.
+g4-77	他不吃饭也要看完。	Your son is reading a great book and won't come to dinner. Say he'll finish it even if he skips the meal.
+g4-77	你不告诉我，我也知道。	Your friend refuses to tell you what present she bought. Say you know anyway.
+g4-78	她一字一句说得很清楚。	Praise how your teacher speaks: every word and every sentence is clear.
+g4-78	他们一前一后走进了教室。	Describe how the two classmates came in: one in front, one behind.
+g4-78	我家有两只狗，一大一小。	A friend asks about your dogs. Say you have two: a big one and a small one.
+g4-79	那位老人无儿无女。	Describe the old man next door: he has no children.
+g4-79	他无儿无女，一个人生活。	Describe your neighbour: he has no children and lives on his own.
+g4-79	那位老人无儿无女，一个人住。	Tell your friend about the old man you visit: no children, living alone.
+g4-80	同学们有说有笑地走出了教室。	Describe the students leaving class after the exam: chatting and laughing.
+g4-80	这里有山有水，很漂亮。	Recommend your hometown's countryside: it has mountains and rivers and is beautiful.
+g4-80	过年的时候家里有吃有喝。	Describe New Year at your grandparents': there's plenty to eat and drink.
+g4-81	别着急，我们有的是时间。	Your friend is rushing. Tell her not to worry: you have plenty of time.
+g4-81	以后有的是机会。	Your friend missed a job opportunity. Comfort him: there'll be plenty of chances later.
+g4-81	他有的是办法。	Your friend has a problem, and your uncle is great at fixing things. Say he has plenty of ideas.
+g4-82	他说不定已经到家了。	Your friend left an hour ago. Guess he may be home already.
+g4-82	明天说不定会下雨。	Your friend wants to plan a picnic for tomorrow. Say it might rain.
+g4-82	客人来不来还说不定。	Your mom asks if the guests are coming. Say it's not certain yet.
+g4-83	我不怎么喜欢喝咖啡。	Your host offers you coffee. Say politely that you don't much like it.
+g4-83	这个菜不怎么好吃。	Your friend asks how the new restaurant's dish was. Say it wasn't very good.
+g4-83	我不怎么看电视。	Someone asks about your favourite TV shows. Say you don't watch TV much.
+g4-84	这就是说，你还有机会。	Your friend was knocked out in round one, but there's a second round. Spell out what this means: he still has a chance.
+g4-84	这就是说，我们得重新开始。	The computer lost all your work. Spell out what this means: you have to start again.
+g4-84	他没回答，这就是说，他不同意。	You asked your dad for permission and he said nothing. Explain what his silence means: he doesn't agree.
+g4-85	老师表扬我考得很好。	Tell your parents what happened in class: the teacher praised you for doing well in the exam.
+g4-85	妈妈批评他回家太晚。	Your brother got home at midnight. Say mom told him off for being so late.
+g4-85	大家选他当经理。	Explain how your colleague became manager: everyone chose him.
+g4-86	明天我去不了。	Your friend invites you to dinner tomorrow, but you have to work. Say you can't go.
+g4-86	这么多菜，我们吃得了吗？	Your friend ordered eight dishes for two people. Ask whether you can finish all that.
+g4-86	这个问题他解决不了。	Your colleague has been stuck on a problem for hours. Say he can't solve it.
+g4-87	我保证再也不迟到了。	Your teacher is upset that you were late again. Promise you'll never be late again.
+g4-87	我再也没见过他。	You met someone on a trip years ago. Say you never saw him again.
+g4-87	我再也不喝酒了。	After a terrible hangover, make a promise about alcohol.
+g4-88	我怎么也想不起来他的名字。	You meet someone you know but can't recall his name. Say you just can't think of it.
+g4-88	我怎么也打不开这个门。	You've been pushing and pulling the door for minutes. Say you just can't get it open.
+g4-88	这个字我怎么也记不住。	You keep forgetting how to write a character. Say you can't remember it however hard you try.
+g4-89	有什么好害怕的？	Your friend is nervous about the interview. Ask what there is to be afraid of.
+g4-89	有什么好担心的？	Your mom keeps worrying about your trip. Ask what there is to worry about.
+g4-89	这有什么好看的？	Your friend is excited about a boring film. Ask what's so great about it.
+g4-90	他是他，我是我。	Your friend keeps comparing you with your brother. Say he is he and you are you.
+g4-90	工作是工作，生活是生活。	Your friend checks work emails at dinner. Say work is work, and life is life.
+g4-90	你是你，我是我。	Your sister wants you to dress like her. Say you are you and she is she.
+g4-91	你去也得去，不去也得去。	Your friend doesn't want to go to his cousin's wedding. Tell him he has to go, like it or not.
+g4-91	这个药你吃也得吃，不吃也得吃。	Your son refuses to take his medicine. Tell him he has to take it, like it or not.
+g4-91	明天你来也得来，不来也得来。	Your colleague wants to skip tomorrow's meeting. Tell him he has to come, like it or not.
+g4-92	有什么想法，说就是了。	Your friend seems to want to say something but is hesitating. Tell her to just say it.
+g4-92	你放心，我做就是了。	Your mom keeps reminding you to do the dishes. Tell her to relax: you'll do it.
+g4-92	你不想去，不去就是了。	Your friend doesn't feel like going to the party. Tell him to just not go.
+g4-93	还大饭店呢，菜这么难吃。	You went to a fancy restaurant and the food was awful. Complain sarcastically.
+g4-93	还好朋友呢，生日都忘了。	Your best friend forgot your birthday. Complain sarcastically.
+g4-93	还大学生呢，这么简单的字都不认识。	A university student can't read an easy character. Tease him sarcastically.
+g4-94	我们只能走一步是一步。	Your team's plan has fallen apart. Say you can only take it one step at a time.
+g4-94	现在只能过一天是一天。	Your friend is going through a hard time. Say all you can do right now is live one day at a time.
+g4-94	走一步是一步吧。	Your friend asks how you'll handle the new job. Say you'll take it one step at a time.
+g4-95	我不饿，你吃你的吧。	Your friend waits to eat until you're ready, but you're not hungry. Tell him to go ahead and eat.
+g4-95	你忙你的，不用管我。	You visit a friend who is busy working. Tell him to carry on and not mind you.
+g4-95	你们玩你们的吧。	You need to rest, but the children are waiting for you to play. Tell them to go ahead and have fun.
+g4-96	老师让你多练，你就多练。	Your student complains about the teacher's advice to practise more. Tell him to just do it.
+g4-96	让你休息你就休息。	The doctor told your mom to rest, but she keeps cleaning. Tell her to just rest.
+g4-96	医生让你吃药，你就吃药。	Your brother doesn't want to take his medicine. Tell him to just take it if the doctor says so.
+g4-97	他病了，我说什么也得去看看他。	Your friend is in hospital. Say you must go and see him, whatever happens.
+g4-97	这次我说什么也得去。	You missed the last two reunions. Say this time you'll definitely go, whatever happens.
+g4-97	他说什么也不同意。	You tried hard to convince your dad, but he refuses. Say he won't agree, whatever you say.
+g4-98	买就买吧。	Your friend can't stop looking at a jacket. Give in: fine, buy it then.
+g4-98	去就去吧。	Your friend keeps begging you to go to the party. Give in: all right, let's go.
+g4-98	吃就吃吧，我也饿了。	Your friend wants to eat now even though it's early. Agree, since you're hungry too.
+g4-99	这些衣服便宜是便宜，就是质量不太好。	Your friend praises the cheap clothes. Agree they're cheap, but say the quality isn't great.
+g4-99	这个手机好是好，就是太贵了。	Your friend recommends a phone. Agree it's good, but say it's too expensive.
+g4-99	这家饭店近是近，可是菜不好吃。	Your friend suggests the nearby restaurant. Agree it's close, but say the food isn't good.
