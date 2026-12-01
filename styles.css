@@ -4384,3 +4384,23 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .rev .trk-in{display:none}
 .rev.ckd .trk-in{display:inline;margin-left:10px;padding-left:0}
 .rev.ckd .trk-row{display:none}
+
+.fb-l{display:contents}
+/* Review: Check and Continue in one spot (Alvin, 1 Dec 2026: "so my thumb doesn't have to keep moving"). On a phone the answer box drops to the bottom
+   (margin-top:auto; a Tricky word box goes above it) and is a grid: the text spans the width, then the links (.fb-l) sit beside Continue in the bottom-right
+   corner. Check stands in exactly that spot before answering (the box's padding as its margin). Both 150×50. tools/smoke-test-review-fit.js checks it. */
+@media (max-width:700px){
+  .app.am .rev > .btn.big.rev-go,.app.am .rev .fb > .btn.fb-go{min-width:150px;height:50px;min-height:50px;flex:0 0 auto;margin:0}
+  .app.am .rev > .btn.big.rev-go{align-self:flex-end;margin:0 14px 10px 0}
+  .app.am .rev .fb{margin-top:auto;order:2;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:2px;align-items:end}
+  .app.am .rev .fb > .fb-m{display:contents}
+  .app.am .rev .fb > .fb-m > *{grid-column:1 / -1;min-width:0}
+  .app.am .rev .fb > .fb-m > .fb-l{grid-column:1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;align-self:center;margin-top:4px}
+  .app.am .rev .fb .fb-l > *{margin:0;padding:0}
+  .app.am .rev .fb > .fb-go{grid-column:2}
+  .app.am .rev .leech{order:1}
+  .app.am .rev.ckd .listen{width:44px;height:44px}   /* once answered the big play button is only a replay: smaller, so the answer box and Continue fit */
+}
+@media (max-width:700px) and (max-height:700px){
+  .app.am .rev > .btn.big.rev-go{margin:0 12px 8px 0}
+}

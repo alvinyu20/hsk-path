@@ -21,14 +21,18 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.evaluate((it) => { const s = window.shanlu; s.go('review'); s.lapsed = {}; s.rvKey = null; s.setState({ rq: [it], rtotal: 1, rdone: 0, rstep: 0, rcomplete: false, qchecked: false, qchoice: null, qtyped: '', qfeed: '' }); }, it);
     await page.waitForSelector('.rev .q-card');
     const zh = it.split('#')[0];
+    // Check and Continue in the same spot, so the thumb stays put (Alvin, 1 Dec 2026)
+    const goBox = (t) => page.evaluate((t) => { const b = [...document.querySelectorAll('.rev button')].find(x => x.offsetParent && x.textContent.trim() === t); if (!b) return null; const r = b.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round); }, t);
+    let chk = null;
     if (it.endsWith('#p')) {
       const rival = await page.evaluate((z) => window.shanlu.testApi.hasRival(z), zh);
       const cue = await page.locator('.q-cue').count() ? await page.locator('.q-cue').innerText() : '';
       if (zh === '两') check(rival && /＿＿/.test(cue) && cue.indexOf('两') < 0, 'Say it for 两 shows its example with the word blanked (' + cue + ')');
       else check(!rival === !cue, 'Say it for ' + zh + ' shows a blanked example only when another word shares its English (' + (cue || 'none') + ')');
-      await page.fill('#answer-input', typed); await page.keyboard.press('Enter');
+      await page.fill('#answer-input', typed); chk = await goBox('Check'); await page.keyboard.press('Enter');
     } else {
       await page.locator('.rev .opt').nth(2).click();
+      chk = await goBox('Check');
       if (await page.locator('.rev button', { hasText: /^Check$/ }).count()) await page.locator('.rev button', { hasText: /^Check$/ }).click();
     }
     await page.evaluate(() => window.shanlu.setState({ rlast: { zh: '高兴', from: 54, to: 60 } }));   // the mastery line, as after a few cards
@@ -41,6 +45,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
       const trk = document.querySelector('.rev .fb .trk-in'); return { top: Math.round(top), fb: Math.round(fb), rep: Math.round(rep), trk: trk && trk.offsetParent ? Math.round(trk.getBoundingClientRect().bottom) : -1 };
     });
     check(m.fb <= m.top && m.rep <= m.top && m.trk > 0 && m.trk <= m.top, it + ': the answer box, Report a mistake and Mark as tricky are above the tab bar (' + JSON.stringify(m) + ')');
+    const cont = await goBox('Continue');
+    check(chk && cont && chk.every((v, i) => Math.abs(v - cont[i]) <= 1), it + ': Continue is exactly where Check was (' + JSON.stringify(chk) + ' / ' + JSON.stringify(cont) + ')');
+    check(cont && cont[1] + cont[3] <= m.top, it + ': Continue is above the tab bar');
     check(errors.length === 0, it + ': no page errors' + (errors.length ? ': ' + errors[0] : ''));
     await ctx.close();
   }
