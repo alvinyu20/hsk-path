@@ -15,6 +15,15 @@
   var DEFAULT_SIZE = { l: 20, r: 20 };          // exam entries saved before the totals were recorded were HSK 1: 20 + 20 questions
 
   function read(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
+  // read-only use: the parsed copy is kept while the saved text is the same (B3: a screen draw asked for the person's settings 300+ times,
+  // parsing the whole text each time). Callers must not change what it returns.
+  var seen = {};
+  function readC(key) {
+    var raw = null; try { raw = localStorage.getItem(key); } catch (e) { return null; }
+    var c = seen[key]; if (c && c.raw === raw) return c.val;
+    var val = null; try { val = JSON.parse(raw); } catch (e) { val = null; }
+    seen[key] = { raw: raw, val: val }; return val;
+  }
   function write(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
 
   // one saved sitting of the mock exam: { mode, l, r, lt, rt } (correct answers and totals per section)
@@ -35,22 +44,22 @@
   }
   function passedList(list) { var b = bestSections(list); return b.l >= PASS_PCT && b.r >= PASS_PCT; }
   function levelPassed(n) {
-    var memo = read(PASSED_KEY) || {};
+    var memo = readC(PASSED_KEY) || {};
     if (memo[n]) return true;
-    var saved = read(PROGRESS_KEYS[n]);
+    var saved = readC(PROGRESS_KEYS[n]);
     var list = saved && Array.isArray(saved.exams) ? saved.exams : [];
     if (passedList(list)) { markPassed(n); return true; }
     return false;
   }
   // "open" lock: every level can be studied; the exam only earns the seal (a person's setting, saved by app.js in 'shanlu-person')
-  function softLock() { var p = read('shanlu-person'); return !!(p && p.prefs && p.prefs.softLock && p.prefs.softLock.v === true); }
+  function softLock() { var p = readC('shanlu-person'); return !!(p && p.prefs && p.prefs.softLock && p.prefs.softLock.v === true); }
   function markPassed(n) {
     var memo = read(PASSED_KEY) || {};
     if (!memo[n]) { memo[n] = Date.now(); write(PASSED_KEY, memo); }
   }
   // "placed": the highest level the person tested out of with the level check (a person's setting, saved by app.js as the preference 'placed').
   // Levels up to the one after it are open. It opens levels, it does not count as passing an exam, so it earns no seal.
-  function placed() { var p = read('shanlu-person'); var v = p && p.prefs && p.prefs.placed && p.prefs.placed.v; return typeof v === 'number' && v > 0 ? Math.min(Math.floor(v), MAX_LEVEL) : 0; }
+  function placed() { var p = readC('shanlu-person'); var v = p && p.prefs && p.prefs.placed && p.prefs.placed.v; return typeof v === 'number' && v > 0 ? Math.min(Math.floor(v), MAX_LEVEL) : 0; }
   // the coins owed for a level exam: PASS_COINS the first time the saved sittings in `list` pass level n, 0 when it was paid before (paidAt is the saved time of that payment) or the level is not open to learners
   function passBonus(n, list, paidAt) { return n >= 1 && n <= MAX_LEVEL && !paidAt && passedList(list) ? PASS_COINS : 0; }
   function unlocked(n) { return n <= 1 || (n <= MAX_LEVEL && (softLock() || n <= placed() + 1 || levelPassed(n - 1))); }

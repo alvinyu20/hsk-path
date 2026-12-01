@@ -298,7 +298,12 @@
   // A word the level check marked "probably known" carries pk, the day it may first come back (the check releases 20 a day); one answer in Review removes it.
   // Due dates count in whole days, switching over at local midnight: what comes due later today is already due this morning (so the day's list is
   // fixed when the day starts), and what you reviewed today does not come back until tomorrow at the earliest. dueIn() is days until due; <= 0 means due.
-  const dayStartMs = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()).getTime(); };
+  let dayStart0 = 0, dayStart1 = 0;   // today's local midnight and the next one, worked out once a day (a screen draw asks thousands of times)
+  const dayStartMs = () => {
+    const t = Date.now(); if (t >= dayStart0 && t < dayStart1) return dayStart0;
+    const n = new Date(t); dayStart0 = new Date(n.getFullYear(), n.getMonth(), n.getDate()).getTime(); dayStart1 = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1).getTime();
+    return dayStart0;
+  };
   const dueIn = (d, off) => {
     let base = d.s * retK() - lOf(d) - (off || 0); if (d.pk) base = Math.max(base, (d.pk - Date.now()) / DAY_MS - (off || 0));
     base -= (dayStartMs() + DAY_MS - Date.now()) / DAY_MS;   // the rest of today counts as already here
@@ -490,7 +495,13 @@
     return ws;
   };
 
+  // B3: while a screen is being drawn, each word's info is worked out once per offset (it was worked out up to six times per word per draw)
+  let WINFO = null;
   const winfo = (w, off) => {
+    if (WINFO && w) { let c = WINFO.get(w); if (!c) WINFO.set(w, c = {}); const k = off || 0; return c[k] || (c[k] = winfo0(w, off));   // shared: callers copy it (Object.assign({}, …)), never change it }
+    return winfo0(w, off);
+  };
+  const winfo0 = (w, off) => {
     const started = DIMS.filter(k => w[k].s > 0);
     const m = wMastery(w);
     const lv = levelOf(m);
@@ -6678,7 +6689,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       };
     }
 
-    renderVals() {
+    renderVals() { WINFO = new WeakMap(); try { return this.renderValsAll(); } finally { WINFO = null; } }
+    renderValsAll() {
       this.state = rollDay(this.state);
       const S = this.state;
       const dark = S.theme === 'dark';
@@ -7213,13 +7225,16 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const dueLeft = BANK_KEYS.filter(zh => { const i = winfo(S.ws[zh], 0); return i.started && i.dueN <= 0; }).length;
 
       // my words
-      const rowsAll = BANK_KEYS.map(zh => Object.assign({ zh, py:BANK[zh].py, en:BANK[zh].en, pc:pc('w' + zh), play:() => this.sayAi(zh, 'w' + zh) }, winfo(S.ws[zh], S.woff)));
+      // B3: the word rows (one object per word, with its buttons) are made only on the screens that list words; the counts come from the infos
+      const needRows = S.screen === 'words' || S.screen === 'library';
+      const rowsAll = needRows ? BANK_KEYS.map(zh => Object.assign({ zh, py:BANK[zh].py, en:BANK[zh].en, pc:pc('w' + zh), play:() => this.sayAi(zh, 'w' + zh) }, winfo(S.ws[zh], S.woff))) : [];
       const lvKeys = ['new', 'learning', 'familiar', 'strong', 'mastered'];
-      const lvCount = {};
-      lvKeys.forEach(k => { lvCount[k] = rowsAll.filter(r => r.lv === k).length; });
-      const filters = [{ key:'all', label:'All', n:rowsAll.length }].concat(lvKeys.map(k => ({ key:k, label:LEVEL_LABEL[k], n:lvCount[k] })))
+      const lvCount = {}; let dueStartedN = 0;
+      lvKeys.forEach(k => { lvCount[k] = 0; });
+      BANK_KEYS.forEach(zh => { const i = winfo(S.ws[zh], S.woff); lvCount[i.lv] = (lvCount[i.lv] || 0) + 1; if (i.started && i.dueCls === 'due') dueStartedN++; });
+      const filters = [{ key:'all', label:'All', n:BANK_KEYS.length }].concat(lvKeys.map(k => ({ key:k, label:LEVEL_LABEL[k], n:lvCount[k] })))
         .map(f => ({ label:f.label, n:f.n, cls:S.wfilter === f.key ? 'on' : '', fn:() => this.setState({ wfilter:f.key, wshow:wPage() }) }));
-      const levelSegs = lvKeys.map(k => ({ cls:'lv-' + k, w:(lvCount[k] / rowsAll.length * 100).toFixed(1) + '%' }));
+      const levelSegs = lvKeys.map(k => ({ cls:'lv-' + k, w:(lvCount[k] / (BANK_KEYS.length || 1) * 100).toFixed(1) + '%' }));
       const sorters = { weak:(a, b) => a.recallN - b.recallN, due:(a, b) => a.dueN - b.dueN, strong:(a, b) => b.m - a.m };
       const qWords = S.wq.trim().toLowerCase();
       const qPlain = toneless(qWords);
@@ -7228,7 +7243,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const matchRank = (r) => (!qWords ? 0 : (r.zh === qWords || r.en.toLowerCase() === qWords || r.en.toLowerCase().split(/[,;(]\s*/)[0].trim() === qWords ? 0 : 1));
       const rowsFiltered = rowsAll.filter(r => (S.wfilter === 'all' || r.lv === S.wfilter) && matchRow(r)).sort((a, b) => matchRank(a) - matchRank(b) || sorters[S.wsort](a, b));
       const rowsShown = rowsFiltered.slice(0, Math.max(S.wshow, wPage())).map(r => { const n = r.lv === 'new' ? 0 : Math.max(1, Math.min(5, Math.ceil((parseFloat(r.mW) || 0) / 20))); return Object.assign({}, r, lvInfo(r.zh), { dots:[0, 1, 2, 3, 4].map(i => ({ cls:i < n ? 'on' : '' })) }); });
-      const dueAllN = rowsAll.filter(r => r.started && r.dueCls === 'due').length + lrnLive(S.ws, S.lrn).filter(z => !(rowsAll.find(r => r.zh === z) || {}).started).length;   // due words plus the ones just learned on the Path
+      const dueAllN = dueStartedN + lrnLive(S.ws, S.lrn).filter(z => !(BANK[z] && S.ws[z] && winfo(S.ws[z], S.woff).started)).length;   // due words plus the ones just learned on the Path
       // Library: look a word up by Chinese, pinyin or English
       const libQ = S.screen === 'library' ? String(S.lq || '').trim().toLowerCase() : '', libPlain = toneless(libQ);
       const libMatches = !libQ ? [] : rowsAll.filter(r => r.zh.indexOf(libQ) >= 0 || r.en.toLowerCase().indexOf(libQ) >= 0 || (libPlain.length > 0 && toneless(r.py).indexOf(libPlain) >= 0)).slice(0, 8)
@@ -7465,7 +7480,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         thirstCls:dueAllN > 0 ? '' : 'ok', thirstTitle:dueAllN > 0 ? dueAllN + (dueAllN === 1 ? ' word is thirsty' : ' words are thirsty') : 'The garden is watered', thirstSub:dueAllN > 0 ? 'A short review waters them before they fade.' : 'Nothing is due right now.',
         wordsSumLine:lvNow('mastered') + ' mastered · ' + lvNow('strong') + ' strong · ' + lvNow('familiar') + ' familiar · ' + lvNow('learning') + ' learning · ' + lvNow('new') + ' new',
         wordsReviewText:dueAllN > 0 ? 'Review ' + dueAllN + ' word' + (dueAllN === 1 ? '' : 's') : (startedCount >= totalW ? 'Practice all my words' : 'Learn new words'), wordsReviewGo:() => this.go(dueAllN > 0 || startedCount >= totalW ? 'review' : 'web'),
-        bankCount:rowsAll.length, filters, levelSegs, sortOpts, viewOpts, wrowsCls:wview === 'list' ? 'compact' : '', timeOpts, rows:rowsShown, hasMoreWords:moreCount > 0, moreWordsText:'Show ' + Math.min(moreCount, wview === 'list' ? 100 : 40) + ' more (' + moreCount + ' left)', showMoreWords:() => this.setState({ wshow:S.wshow + (wview === 'list' ? 100 : 40) }),
+        bankCount:BANK_KEYS.length, filters, levelSegs, sortOpts, viewOpts, wrowsCls:wview === 'list' ? 'compact' : '', timeOpts, rows:rowsShown, hasMoreWords:moreCount > 0, moreWordsText:'Show ' + Math.min(moreCount, wview === 'list' ? 100 : 40) + ' more (' + moreCount + ' left)', showMoreWords:() => this.setState({ wshow:S.wshow + (wview === 'list' ? 100 : 40) }),
         wq:S.wq, onWSearch:(e) => this.setState({ wq:e.target.value, wshow:wPage() }), noRows:rowsShown.length === 0,
 
         // shadowing
