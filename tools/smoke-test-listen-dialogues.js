@@ -45,8 +45,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   // a long list scrolls inside its card on a phone (the lab screen itself does not scroll)
   await page.evaluate(() => { const s = window.shanlu, T = s.testApi; [1, 2].forEach(n => window.SHANLU_PASSAGES[n].forEach(x => T.prefSet('psg.' + x.id, { b: 1, n: 1 }))); s.setState({ lmode: 'psg' }); });
-  await page.waitForTimeout(200);
-  await page.locator('.lpsg-row').last().scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => document.querySelectorAll('.lpsg-row').length === window.SHANLU_PASSAGES[1].length + window.SHANLU_PASSAGES[2].length);
+  await page.evaluate(() => { const c = document.querySelector('.lpsg'); c.scrollTop = c.scrollHeight; });
+  await page.waitForTimeout(100);
   const sc = await page.evaluate(() => { const c = document.querySelector('.lpsg'), e = [...document.querySelectorAll('.lpsg-row')].pop().getBoundingClientRect(), nav = document.querySelector('.bnav, nav'); return { scroll: c.scrollHeight > c.clientHeight, bottom: e.bottom, max: nav ? nav.getBoundingClientRect().top : innerHeight }; });
   check(sc.scroll && sc.bottom <= sc.max + 1, 'a long list scrolls inside its card and the last one can be reached');
 

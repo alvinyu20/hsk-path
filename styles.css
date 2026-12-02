@@ -3051,7 +3051,7 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
   .th-py{font-size:12px;margin-top:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .th-lan{display:none}
   /* Listening lab: the four modes are one slim row, names only */
-  .seg2.labtiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+  .seg2.labtiles{grid-template-columns:1fr 1fr 1.2fr .85fr 1.05fr;gap:6px}   /* widths follow the labels: Shadowing is the longest, Tone trainer wraps */
   .seg2.labtiles button:last-child{grid-column:auto}
   .labtiles button,.app.am .lab-main > .seg2.labtiles button{flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 2px 5px;border-radius:14px;border-width:1.5px;border-bottom-width:3px;text-align:center}
   .labtiles .lt-d{display:none}
