@@ -2344,7 +2344,7 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .ach-list .ach-card .ach-st{display:none}
 
 /* ===== Listening lab: mode tiles and a player card ===== */
-.seg2.labtiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;background:transparent;padding:0;border-radius:0;align-self:stretch}
+.seg2.labtiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;background:transparent;padding:0;border-radius:0;align-self:stretch}
 .labtiles button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 16px;border-radius:20px;border:2px solid var(--line);border-bottom-width:5px;background:var(--panel);color:var(--ink);text-align:left;cursor:pointer;min-height:0;height:auto;transition:transform .15s,border-color .15s}
 .labtiles button:hover{transform:translateY(-2px);border-color:var(--ink)}
 .labtiles button.on{background:var(--jade-soft);border-color:var(--jade)}
@@ -2352,7 +2352,7 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .labtiles button.on .lt-g{background:var(--panel)}
 .labtiles b{font:700 17px/1.2 'Bricolage Grotesque',sans-serif}
 .labtiles .lt-d{font-size:13.5px;color:var(--muted);font-weight:500;line-height:1.3}
-@media (max-width:760px){.seg2.labtiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.seg2.labtiles{grid-template-columns:repeat(2,minmax(0,1fr))}.seg2.labtiles button:last-child{grid-column:1/-1}}
 .dict{border-radius:28px;padding:26px 28px}
 .wave{flex:1 1 140px;min-width:100px;height:64px;display:flex;align-items:center;gap:4px}
 .wave i{flex:1;max-width:7px;border-radius:4px;background:var(--j3);height:30%;transition:height .3s}
@@ -3051,7 +3051,8 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
   .th-py{font-size:12px;margin-top:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .th-lan{display:none}
   /* Listening lab: the four modes are one slim row, names only */
-  .seg2.labtiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .seg2.labtiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+  .seg2.labtiles button:last-child{grid-column:auto}
   .labtiles button,.app.am .lab-main > .seg2.labtiles button{flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 2px 5px;border-radius:14px;border-width:1.5px;border-bottom-width:3px;text-align:center}
   .labtiles .lt-d{display:none}
   .labtiles .lt-g,.app.am .labtiles .lt-g{width:26px;height:26px;font-size:15px;border-radius:8px}
@@ -4435,3 +4436,18 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .app.t-dark .tile.tk-thing:not(.right):not(.wrong){background:#33284A;color:#C3AEEA}
 .gsay-tip{text-align:center}
 .gsay-no{margin-top:8px}
+
+/* Listening lab > Dialogues: the Path's passages you have heard, to do again */
+.lpsg{display:flex;flex-direction:column;gap:4px}
+.lpsg-sub{margin:2px 0 6px;font-size:15px}
+.lpsg-h{margin:12px 0 2px;font:700 15px/1.2 'Bricolage Grotesque',sans-serif;color:var(--muted)}
+.lpsg-row{display:flex;align-items:center;gap:10px;width:100%;padding:12px 4px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);text-align:left;cursor:pointer;font:inherit}
+.lpsg-row:hover{background:var(--bg)}
+.lpsg-m{flex:1;min-width:0}
+.lpsg-m b{display:block;font-weight:700}
+.lpsg-m span{display:block;font-size:14px;color:var(--muted)}
+.lpsg-tag{flex:0 0 auto;font-size:13px;font-weight:700;padding:3px 8px;border-radius:99px;background:color-mix(in srgb,var(--seal) 14%,transparent);color:var(--seal)}
+.lpsg-tag.ok{background:var(--jade-soft);color:var(--jade)}
+.lpsg-row .ic{flex:0 0 auto;width:20px;height:20px;color:var(--muted)}
+.lpsg-left{margin:10px 0 0;font-size:15px}
+.app.am .lab-main > .lpsg{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}

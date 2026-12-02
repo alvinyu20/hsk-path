@@ -5757,10 +5757,10 @@
         hasLesson:LESSON_AT[pt.lesson] !== undefined, open:() => { this.setState({ gsh:null }); this.openLessonById(pt.lesson); },
         placesText:pl.length > 1 ? 'It also shows up in ' + (pl.length - 1) + ' other ' + (pl.length - 1 === 1 ? 'place' : 'places') + ' on the Path.' : '', hasPlaces:pl.length > 1 } };
     };
-    psgOpen = (id) => {
+    psgOpen = (id, from) => {   // from: 'listen' when opened from the Listening lab's list (Back then returns there), else the Path
       const p = PSG_BY[id]; if (!p) return;
       this.stopNative();
-      this.setState({ psg:{ id, stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], ord:p.qs.map(() => shuffle([0, 1, 2, 3])), py:false, en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
+      this.setState({ psg:{ id, from:from === 'listen' ? 'listen' : 'path', stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], ord:p.qs.map(() => shuffle([0, 1, 2, 3])), py:false, en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
       this.go('passage');
     };
     psgPlay = () => {
@@ -5806,8 +5806,29 @@
       if (right === n && (g.nz || 0) >= 2) this.nzWin();
       this.setState({ psg:Object.assign({}, g, { stage:'done', right, gain, first:!prev, rungUp:now > was ? now : 0, rungGain }), xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(2, Math.round((Date.now() - g.t0) / 60000)) });
     };
-    psgAgain = () => { const g = this.state.psg; if (g) this.psgOpen(g.id); };
-    psgBack = () => { this.stopNative(); this.go('path'); };
+    psgAgain = () => { const g = this.state.psg; if (g) this.psgOpen(g.id, g.from); };
+    psgBack = () => { const g = this.state.psg; this.stopNative(); if (g && g.from === 'listen') { this.setState({ lmode:'psg' }); this.go('listen'); } else this.go('path'); };
+    // Listening lab > Conversations: every passage you have heard on a Path (any level), to listen to and answer again.
+    // The level on screen comes first, then the others from the top down; ones with a question missed say so.
+    lpsgVals = () => {
+      const all = window.SHANLU_PASSAGES || {}; const cur = LV || Math.max.apply(null, LVLS);
+      const lvs = Object.keys(all).map(Number).sort((a, b) => (a === cur ? -1 : b === cur ? 1 : b - a));
+      let heard = 0, left = 0;
+      const groups = lvs.map(n => {
+        const rows = [];
+        (all[n] || []).forEach(p => {
+          const r = psgRes(p.id); if (!r) { if (LVLS.indexOf(n) >= 0) left++; return; }
+          heard++; const k = p.qs.length; const rg = psgRung(r);
+          rows.push({ t:p.title, d:'Best ' + r.b + ' of ' + k + ' right' + (r.n > 1 ? ' · heard ' + r.n + ' times' : '') + (rg ? ' · ' + rungX(rg) + ' rung' : ''),
+            miss:r.b < k, missT:(k - r.b) + ' missed', all:r.b >= k, fn:() => this.psgOpen(p.id, 'listen') });
+        });
+        rows.sort((a, b) => (b.miss ? 1 : 0) - (a.miss ? 1 : 0));   // missed something: first
+        return { h:'HSK ' + n, rows, n:rows.length };
+      }).filter(g => g.n);
+      return { lpsgGroups:groups, lpsgNone:!heard, lpsgSome:!!heard,
+        lpsgSub:heard ? plural2(heard, 'conversation', 'conversations') + ' heard on your Path. Tap one to listen and answer again (a try after the first pays 2 coins per right answer).' : '',
+        lpsgLeft:left ? plural2(left, 'more is', 'more are') + ' waiting on your ' + (LV ? 'HSK ' + LV + ' ' : '') + 'Path.' : '', lpsgHasLeft:!!left, lpsgGoPath:() => this.go('path') };
+    };
     psgTog = (k) => { const g = this.state.psg; if (g) this.setState({ psg:Object.assign({}, g, { [k]:!g[k] }) }); };
     // the speed-rung ladder shown on a passage (before you answer) and on a Dictation clip. best: the rung already cleared;
     // heard: the slowest speed heard on this try (0 when nothing has played yet)
@@ -5830,7 +5851,7 @@
       const ansLines = [].concat(q.line).map(i => p.lines[i]).filter(Boolean); if (!ansLines.length) ansLines.push(p.lines[0]);
       const okNow = g.checked && ord[g.pick] === 0;
       Object.assign(out, {
-        isPassage:true, psgBack:this.psgBack, psgKick:'Listening · HSK ' + p.lv, psgTitle:p.title, psgScene:p.scene, psgQn:n,
+        isPassage:true, psgBack:this.psgBack, psgBackTo:g.from === 'listen' ? 'Listening' : 'Path', psgBackBtn:g.from === 'listen' ? 'Back to the list' : 'Back to the Path', psgKick:'Listening · HSK ' + p.lv, psgTitle:p.title, psgScene:p.scene, psgQn:n,
         psgStep:g.stage === 'qs' ? 'Question ' + (g.qi + 1) + ' of ' + n : g.stage === 'done' ? 'Done' : p.lines.length + ' lines',
         psgIntro:g.stage === 'intro', psgIsQ:g.stage === 'qs', psgIsDone:g.stage === 'done',
         psgPlay:this.psgPlay, psgPlayCls:(g.stage === 'intro' && !g.played ? 'pri' : '') + (S.playing === 'psg' ? ' on' : ''),
@@ -7614,7 +7635,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         // listening lab
         navListen:navCls('listen'), goListen:() => this.go('listen'), isListen:S.screen === 'listen' && HAS_LISTEN, isListenNA:S.screen === 'listen' && !HAS_LISTEN,
         isDict:S.lmode === 'dict', isTone:S.lmode === 'tone',
-        lDictCls:S.lmode === 'dict' ? 'on' : '', lToneCls:S.lmode === 'tone' ? 'on' : '',
+        lDictCls:S.lmode === 'dict' ? 'on' : '', lToneCls:S.lmode === 'tone' ? 'on' : '', lPsgCls:S.lmode === 'psg' ? 'on' : '', isLPsg:S.lmode === 'psg', setLPsg:() => { this.stopNative(); this.setState({ lmode:'psg' }); },
+        ...(S.screen === 'listen' && S.lmode === 'psg' ? this.lpsgVals() : { lpsgGroups:[], lpsgNone:false, lpsgSome:false, lpsgHasLeft:false }),
         setDict:() => this.setState({ lmode:'dict', mmix:false }), setTone:() => this.setState({ lmode:'tone' }),
         // Meaning: say what the clip means
         isMean:S.lmode === 'mean', lMeanCls:S.lmode === 'mean' ? 'on' : '', setMean:this.setMean,
@@ -7892,7 +7914,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { prefSet, prefGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

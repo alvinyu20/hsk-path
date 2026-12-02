@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=dff3884594 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=c384cbcf3d data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=e68b40df12 data/hsk3-words.js?v=75012fb646 data/hsk3-grammar.js?v=b49e190f08 data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=723642e163 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=83118bfc91 data/hsk4-words.js?v=8092d12410 data/hsk4-grammar.js?v=721c933e56 data/hsk4-webs.js?v=3b1ebf51a4 data/hsk4-speak.js?v=e40ab573fb data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=9799c042fb data/hsk5-words.js?v=b77ce1d40c data/hsk5-grammar.js?v=0f59d606f8 data/hsk5-webs.js?v=66961c4c7d data/hsk5-speak.js?v=00555b02ce data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=8cc3a1f816 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=b7bcb54979">
-<meta name="shanlu-version" content="84e9f43982">
+<meta name="shanlu-version" content="bcb7e24bce">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=7fbd5faaca">
+<link rel="stylesheet" href="styles.css?v=e61cce3d2b">
 </head>
 <body>
 <div id="app"></div>
@@ -2177,7 +2177,7 @@
   <!-- LISTENING PASSAGE (a Path stop): listen to a conversation, answer questions in Chinese, then read and replay the transcript -->
   <sc-if value="{{isPassage}}" hint-placeholder-val="{{ false }}">
   <div class="psg">
-    <button type="button" class="crumb" data-on-click="{{psgBack}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Path</button>
+    <button type="button" class="crumb" data-on-click="{{psgBack}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>{{psgBackTo}}</button>
     <section class="card psg-card">
       <div class="psg-top"><span class="kick">{{psgKick}}</span><span class="muted psg-step">{{psgStep}}</span></div>
       <h2 class="h2 psg-t">{{psgTitle}}</h2>
@@ -2225,7 +2225,7 @@
               <li class="{{l.cls}}"><button type="button" class="psg-lplay" aria-label="Play this line" data-on-click="{{l.play}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l11-7z"/></svg></button><span class="psg-who">{{l.who}}</span><span class="psg-lt"><span class="zh" lang="zh-Hans"><sc-for list="{{l.segs}}" as="g" hint-placeholder-count="1"><sc-if value="{{g.on}}" hint-placeholder-val="{{ false }}"><button type="button" class="{{g.cls}}" aria-label="{{g.lab}}" data-on-click="{{g.tap}}">{{g.t}}</button></sc-if><sc-if value="{{g.off}}" hint-placeholder-val="{{ true }}">{{g.t}}</sc-if></sc-for></span><sc-if value="{{psgShowPy}}" hint-placeholder-val="{{ false }}"><small class="psg-lpy">{{l.py}}</small></sc-if><sc-if value="{{psgShowEn}}" hint-placeholder-val="{{ false }}"><small class="muted psg-len">{{l.en}}</small></sc-if></span></li>
             </sc-for>
           </ol>
-          <div class="psg-ansb"><button type="button" class="btn" data-on-click="{{psgAgain}}">Listen and answer again</button><button type="button" class="btn pri" data-on-click="{{psgBack}}">Back to the Path</button></div>
+          <div class="psg-ansb"><button type="button" class="btn" data-on-click="{{psgAgain}}">Listen and answer again</button><button type="button" class="btn pri" data-on-click="{{psgBack}}">{{psgBackBtn}}</button></div>
           <p class="muted psg-note">AI-written practice, checked by rules but not yet by a teacher. Spotted a problem? <a href="{{psgReport}}" target="_blank" rel="noopener">Report it</a>.</p>
         </div>
       </sc-if>
@@ -2793,6 +2793,7 @@
         <button class="{{lMeanCls}}" data-on-click="{{setMean}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">意</i><b>Meaning</b><span class="lt-d">Hear it, then say what it means.</span></button>
         <button class="{{lShadowCls}}" data-on-click="{{setShadow}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">跟</i><b>Shadowing</b><span class="lt-d">Say it along with the voice.</span></button>
         <button class="{{lToneCls}}" data-on-click="{{setTone}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">调</i><b>Tone trainer</b><span class="lt-d">Which tone did you hear?</span></button>
+        <button class="{{lPsgCls}}" data-on-click="{{setLPsg}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">话</i><b>Dialogues</b><span class="lt-d">Replay the conversations from your Path.</span></button>
       </div>
 
       <sc-if value="{{isDict}}" hint-placeholder-val="{{ true }}">
@@ -3074,6 +3075,26 @@
           <sc-if value="{{toneAnswered}}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-weight:600">{{toneLine}} Press play for the next one.</p></sc-if>
           <sc-if value="{{hasToneStats}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:0">{{toneStats}} this session</p></sc-if>
           </sc-if>
+        </section>
+      </sc-if>
+
+      <sc-if value="{{isLPsg}}" hint-placeholder-val="{{ false }}">
+        <section class="card lpsg">
+          <div class="kick">Dialogues from your Path</div>
+          <sc-if value="{{lpsgSome}}" hint-placeholder-val="{{ true }}"><p class="muted lpsg-sub">{{lpsgSub}}</p></sc-if>
+          <sc-if value="{{lpsgNone}}" hint-placeholder-val="{{ false }}"><p class="muted lpsg-sub">Nothing here yet. The listening stops on your Path (a short conversation, then questions) show up here once you have done them.</p></sc-if>
+          <sc-for list="{{lpsgGroups}}" as="g" hint-placeholder-count="1">
+            <h3 class="lpsg-h">{{g.h}}</h3>
+            <sc-for list="{{g.rows}}" as="r" hint-placeholder-count="3">
+              <button type="button" class="lpsg-row" data-on-click="{{r.fn}}">
+                <span class="lpsg-m"><b>{{r.t}}</b><span>{{r.d}}</span></span>
+                <sc-if value="{{r.miss}}" hint-placeholder-val="{{ false }}"><span class="lpsg-tag">{{r.missT}}</span></sc-if>
+                <sc-if value="{{r.all}}" hint-placeholder-val="{{ true }}"><span class="lpsg-tag ok">All right</span></sc-if>
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+            </sc-for>
+          </sc-for>
+          <sc-if value="{{lpsgHasLeft}}" hint-placeholder-val="{{ false }}"><p class="muted lpsg-left">{{lpsgLeft}} <button type="button" class="linkbtn" data-on-click="{{lpsgGoPath}}">Go to the Path</button></p></sc-if>
         </section>
       </sc-if>
     </div>
@@ -3710,6 +3731,6 @@
 <script defer src="data/confusers.js?v=2d21e34783"></script>
 <script defer src="data/path.js?v=10380730be"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=fcf80c0a18"></script>
+<script defer src="app.js?v=099df4bdba"></script>
 </body>
 </html>
