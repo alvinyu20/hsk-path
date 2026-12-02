@@ -555,6 +555,26 @@
     return fresh.concat(see.concat(prod.slice(0, cap), hear.slice(0, cap)).sort(byKey).map(r => r.it));
   };
 
+  // GR1: one anchor sentence per grammar point rides along in the daily word Review, at most ANC_DAY a day. A queue item '@<point>' is an anchor card;
+  // its memory is the person pref gan = { point: { d: due (ms), i: interval (days), n: times seen, l: misses, t: last answer } } (merged entry by entry in sync.js).
+  // A point joins once its lesson has a score (gres, any level); due ones come first, then new ones in the order of the course.
+  const ANC_DAY = 5;
+  const isAnc = (it) => String(it).charAt(0) === '@';
+  const ancPt = (it) => { const p = gptReg()[String(it).slice(1)]; return p && p.anc ? p : null; };
+  const ancQueue = (gres) => {
+    const gan = prefGet('gan', {}) || {}; const now = Date.now(), d0 = dayStartMs();
+    const room = Math.max(0, ANC_DAY - Object.keys(gan).filter(k => ((gan[k] || {}).t || 0) >= d0).length);
+    if (!room) return [];
+    const top = Math.max.apply(null, LVLS); const reg = gptReg(); const due = [], fresh = [];
+    Object.keys(reg).forEach(pid => {
+      const p = reg[pid]; if (!p.anc || p.level > top || !(gres[p.lesson] > 0)) return;
+      const e = gan[pid]; if (!e) fresh.push(pid); else if ((e.d || 0) <= now && (e.t || 0) < d0) due.push([e.d || 0, pid]);
+    });
+    due.sort((a, b) => a[0] - b[0]);
+    return due.map(x => x[1]).concat(fresh).slice(0, room).map(pid => '@' + pid);
+  };
+  const withAnc = (rq, anc) => { const q = rq.slice(); anc.forEach((a, i) => q.splice(Math.min(q.length, 3 + i * 4), 0, a)); return q; };   // spread out: after the 3rd card, then every 4th
+
   // "Words in memory": every started word counts by its chance of being recalled right now, so the number rises when you learn and review
   // and falls when reviews slide. (XP points are still counted inside, only to keep the streak, but they are no longer shown.)
   const memOf = (ws) => { let sum = 0, n = 0; Object.keys(ws).forEach(z => { const i = winfo(ws[z], 0); if (i.started && !(ws[z].see && ws[z].see.pk)) { sum += i.recallN / 100; n++; } }); return { words:Math.round(sum), n, avg:n ? Math.round(100 * sum / n) : 0 }; };
@@ -755,7 +775,7 @@
   function rollDay(s) {
     const t = ymd(new Date());
     if (s.day === t) return s.mem0 == null || s.pbase == null || s.dcN == null ? Object.assign({}, s, { mem0:s.mem0 == null ? memOf(s.ws).words : s.mem0, pbase:s.pbase == null ? pathDoneCount(s) : s.pbase, dcN:s.dcN == null ? dueCountsNow(s).n : s.dcN, dcPaid:!!s.dcPaid, dcAmt:s.dcAmt || 0 }) : s;
-    const rq = buildQueue(s.ws, false);
+    const rq = withAnc(buildQueue(s.ws, false), ancQueue(s.gres || {}));
     return Object.assign({}, s, {
       mem0:memOf(s.ws).words, pbase:pathDoneCount(s), day:t, dayXp:0, dayMin:0, wlearned:{}, wrated:{}, wdelta:{}, wreveal:{}, webCredited:false,
       rcomplete:false, rdone:0, rxp:0, rq, rtotal:rq.length, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], rflip:false,
@@ -819,7 +839,7 @@
       if (Array.isArray(S.rq)) S.rq = S.rq.map(z => { const m = itemOf(z); return m.zh === f ? t + (m.t === 's' ? '' : '#' + m.t) : z; }).filter((z, i, arr) => arr.indexOf(z) === i);
     });
     // anything still pointing at a word that is not in this mode's list (the dropped twins) is left out of today's lists
-    if (Array.isArray(S.rq)) S.rq = S.rq.filter(z => BANK[itemOf(z).zh] && !staleNew(z, S.ws, S.lrn));   // queue items are a word, or word#l / #p / #h for a new, typed or heard card
+    if (Array.isArray(S.rq)) S.rq = S.rq.filter(z => isAnc(z) ? !!ancPt(z) : (BANK[itemOf(z).zh] && !staleNew(z, S.ws, S.lrn)));   // queue items are a word, or word#l / #p / #h for a new, typed or heard card
     if (S.lrn) S.lrn = lrnPrune(S.ws, S.lrn);   // a word that is already learned is not "learning" any more
     if (S.wlearned) Object.keys(S.wlearned).forEach(z => { if (!BANK[z]) delete S.wlearned[z]; });
     // words already added today (before this fix) still count towards the "learn new words" goal
@@ -888,7 +908,7 @@
     try { const rk = 'shanlu-gram-2026-11:' + KEY; if (!localStorage.getItem(rk)) { localStorage.setItem(rk, '1'); if (st.pbase != null) st.pbase = Math.min(st.pbase, pathDoneCount(st)); } } catch (e) {}
     try { const m = JSON.parse(localStorage.getItem('shanlu-placed-msg')); if (m && m.at) { localStorage.removeItem('shanlu-placed-msg'); st.pcNote = 'Level check done: you start at HSK ' + m.at + '. ' + (m.n ? m.n.toLocaleString('en-US') + ' words of ' + (m.top > 1 ? 'HSK 1 to ' + m.top : 'HSK 1') + ' come back in Review, about ' + m.perDay + ' a day from tomorrow, so any slips are caught.' : 'The levels before it are open.'); } } catch (e) {}
     // a saved Review queue can hold a word this view does not have (a word of a locked level, or one that was renamed): drawing it threw and froze the page
-    if (Array.isArray(st.rq)) { const n0 = st.rq.length; st.rq = st.rq.filter(z => BANK[itemOf(z).zh] && !staleNew(z, st.ws, st.lrn)); if (n0 && !st.rq.length) st.rcomplete = true; }
+    if (Array.isArray(st.rq)) { const n0 = st.rq.length; st.rq = st.rq.filter(z => isAnc(z) ? !!ancPt(z) : (BANK[itemOf(z).zh] && !staleNew(z, st.ws, st.lrn))); if (n0 && !st.rq.length) st.rcomplete = true; }
     st.dclip = pickClip(st.clipBest, []);   // the Listening lab opens on a random clip, not always the first
     st.drecent = [st.dclip];
     return st;
@@ -1193,7 +1213,7 @@
     const reg = {};
     LVLS.forEach(n => {
       const G = window['HSK' + n + '_GRAMMAR'] || {};
-      (G.points || []).forEach(p => { reg[p.id] = { id:p.id, title:p.title, lesson:p.lesson, level:n, write:p.write || [], pool:[] }; });
+      (G.points || []).forEach(p => { reg[p.id] = { id:p.id, title:p.title, lesson:p.lesson, level:n, write:p.write || [], pool:[], anc:p.anc || null }; });
       (G.lessons || []).forEach(l => (l.q || []).concat(l.qx || []).forEach(q => { if (q.pt && reg[q.pt]) reg[q.pt].pool.push(q); }));
     });
     GPT_REG = reg; return reg;
@@ -2688,7 +2708,7 @@
       if (screen === 'guide' && !onbRead().g) this.onbSet({ g:Date.now() });
       if (screen === 'journey') { otherXp(true); this.jyEnsure(); this.friendsRefresh(false); }
       if ((screen === 'voice' || screen === 'speak') && FR && FR.identity()) this.relayCheck();
-      this.setState(screen === 'path' ? { screen, pstop:'', plNote:'', plAlt:'' } : { screen }); try { window.scrollTo(0, 0); } catch (e) {}
+      this.setState(screen === 'path' ? { screen, pstop:'', plNote:'', plAlt:'' } : screen === 'review' && this.state.screen !== 'review' && !this.state.qchecked ? { screen, qpicked:[] } : { screen });   // (a grammar anchor card must not start with another screen's tiles picked) try { window.scrollTo(0, 0); } catch (e) {}
       if (screen === 'speak' && !HAS_SCRIPTS) { const S = this.state; if (S.aiOn && !S.aim.length && !S.aiBusy) this.aiStart(S.aiScn); }   // no scripts at this level: go straight to the AI conversation
       // on phones the tab bar scrolls sideways: keep the current tab in view
       setTimeout(() => { try { const bar = document.querySelector('.navs'); const on = bar && bar.querySelector('.nav.on'); if (on) bar.scrollLeft = on.offsetLeft - (bar.clientWidth - on.offsetWidth) / 2; } catch (e) {} }, 60);
@@ -3068,7 +3088,7 @@
       const q = shuffle(words.map(zh => (S.ws[zh].hear && S.ws[zh].hear.s > 0 && Math.random() < 0.5 ? zh + '#h' : zh)));
       this.lapsed = {}; this.rvKey = null;
       this.go('review');
-      this.setState({ rq:q, rtotal:q.length, rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
+      this.setState({ rq:q, rtotal:q.length, qpicked:[], rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
     };
     // tricky marks by hand: a word (Review) or a grammar point (quiz screens, Mistakes page)
     trickyToggle = (kind, id) => {
@@ -3786,6 +3806,7 @@
     lapsed = {}; glapsed = {}; rvKey = null;   // glapsed: grammar points missed this page load (each counted once in pref glapse)
     // the card on top of the queue: which kind of card it is. Stable for a given card (a hash), so a re-render does not change it.
     rKind = (it) => {
+      if (isAnc(it)) { const p = ancPt(it); const e = (prefGet('gan', {}) || {})[String(it).slice(1)] || {}; return p && p.anc.tiles.length && (e.n || 0) % 2 === 0 ? 'gorder' : 'gsay'; }
       const S = this.state; const m = itemOf(it);
       if (m.t === 'l') { const e = S.lrn[m.zh] || { st:-1 }; return e.st < 0 ? 'intro' : e.st === 0 ? 'choice' : 'type'; }
       if (m.t === 'p') return 'type';
@@ -3793,7 +3814,33 @@
       const share = typeof window.SHANLU_AUTO_SHARE === 'number' ? window.SHANLU_AUTO_SHARE : 35;   // (the browser tests set it to 0)
       return (strHash(m.zh) + Math.floor(Date.now() / 864e5) + S.rstep * 7) % 100 < share ? 'choice' : 'flip';   // about a third of recognition cards are checked for you
     };
+    // GR1 anchor cards: rebuild the sentence from its coloured tiles, or hear it and say it back (then check yourself)
+    ancQuestion = (it, kind) => {
+      const p = ancPt(it), a = p.anc;
+      const base = { rv:true, rit:it, anc:p.id, kicker:'Grammar · ' + p.title, reveal:a.zh, py:a.py, explain:a.en, reportUrl:report('Grammar anchor for ' + p.id + ' (' + p.title + ')', a.zh + ' ' + a.en) };
+      if (kind === 'gorder') {
+        const ord = shuffle(a.tiles.map((t, i) => i)); if (a.tiles.length > 1 && ord.every((v, i) => v === i)) ord.push(ord.shift());
+        const toks = a.tiles.map(t => t[0]);
+        // a time word may also start the sentence (明天你能来吗 = 你明天能来吗): the first two pieces swapped count as right too
+        const timey = (t) => t[1] === 'when' || /^(今天|明天|昨天|现在|晚上|早上|上午|下午|中午|以后|以前|后来|刚才|每天|周末|去年|明年|今年|最近|那时候)/.test(t[0]);
+        const swapOk = toks.length > 2 && (timey(a.tiles[0]) || timey(a.tiles[1])) && a.tiles[0][1] !== 'k' && a.tiles[1][1] !== 'k' ? [toks[1], toks[0]].concat(toks.slice(2)).join('|') : '';
+        return Object.assign(base, { type:'order', prompt:'Put it in order: ' + a.en, tiles:ord.map(i => a.tiles[i][0]), tileCls:ord.map(i => a.tiles[i][1] ? 'tk-' + a.tiles[i][1] : ''), toks, swapOk });
+      }
+      return Object.assign(base, { type:'gsay', prompt:'Listen, then say it out loud', audio:a.zh });
+    };
+    ancGrade = (it, r) => {
+      const S = this.state; const pid = String(it).slice(1); const now = Date.now();
+      const gan = Object.assign({}, prefGet('gan', {}) || {}); const e = Object.assign({ i:0, n:0, l:0 }, gan[pid] || {});
+      let again = false;
+      if (r === 'again') { e.l++; e.i = 0; e.d = now + 10 * 60000; again = !this.lapsed[it]; this.lapsed[it] = true; }   // once more later in this session
+      else { e.i = e.n === 0 || !e.i ? (r === 'easy' ? 3 : 1) : Math.max(1, Math.round(e.i * (r === 'hard' ? 1.3 : r === 'easy' ? 3 : 2.2))); e.d = now + e.i * 864e5; }
+      e.n++; e.t = now; gan[pid] = e; prefSet('gan', gan);
+      this.gptRecord(pid, 'r', r !== 'again', r);   // the grammar point's own memory (Grammar review) and its tricky count move too
+      return { rlog:[], ws:S.ws, lrn:S.lrn, gain:{ again:0, hard:2, good:4, easy:5 }[r], again, at:0, done:true, from:0, to:0 };
+    };
+    ancSelf = (ok) => { const S = this.state; if (!S.rq.length || !isAnc(S.rq[0])) return; const g = this.ancGrade(S.rq[0], ok ? 'good' : 'again'); g.rate = ok ? 'good' : 'again'; this.rLast = null; this.rAdvance(g); };
     rQuestion = (it, kind) => {
+      if (isAnc(it)) return this.ancQuestion(it, kind);
       const m = itemOf(it); const ex = pickEx(m.zh);
       let q;
       if (kind === 'audio') {
@@ -3806,6 +3853,7 @@
     };
     // one answer: changes the word's memory (or its learning step) and the log; returns what the queue should do next
     rGrade = (it, r, kind) => {
+      if (isAnc(it)) return this.ancGrade(it, r);
       const S = this.state; const m = itemOf(it); const zh = m.zh;
       const patch = { rlog:[] }; let again = false, at = 0, done = true, gain = { again:0, hard:2, good:4, easy:5 }[r];
       let ws = S.ws; const from = wMastery(S.ws[zh]);
@@ -3844,8 +3892,9 @@
       const S = this.state;
       if (!S.rq.length) return;
       const it = S.rq[0];
-      g = g || this.rLast || { ws:S.ws, lrn:S.lrn, rlog:[], gain:0, done:true, again:false, at:0, from:wMastery(S.ws[itemOf(it).zh]), to:wMastery(S.ws[itemOf(it).zh]), rate:null };   // (no grade kept: just move on, never throw)
-      const q = S.rq.slice(1).filter(z => BANK[itemOf(z).zh] && !staleNew(z, g.ws, g.lrn || S.lrn));
+      const anc = isAnc(it);
+      g = g || this.rLast || { ws:S.ws, lrn:S.lrn, rlog:[], gain:0, done:true, again:false, at:0, from:anc ? 0 : wMastery(S.ws[itemOf(it).zh]), to:anc ? 0 : wMastery(S.ws[itemOf(it).zh]), rate:null };   // (no grade kept: just move on, never throw)
+      const q = S.rq.slice(1).filter(z => isAnc(z) ? !!ancPt(z) : (BANK[itemOf(z).zh] && !staleNew(z, g.ws, g.lrn || S.lrn)));
       if (g.again) q.push(it); else if (g.at) q.splice(Math.min(g.at, q.length), 0, it);
       const counts = Object.assign({}, S.rcounts); const cr = g.rate || g.lrate; if (cr) counts[cr] = (counts[cr] || 0) + 1;
       const finished = q.length === 0;
@@ -3853,10 +3902,10 @@
       if (g.rate) { try { const t = ymd(new Date()); let d = null; try { d = JSON.parse(localStorage.getItem('shanlu-achday')); } catch (e) {} if (!d || d.d !== t) d = { d:t, n:0 }; d.n++; if (d.n >= 100) this.achEv.rev100 = 1; localStorage.setItem('shanlu-achday', JSON.stringify(d)); } catch (e) {} }
       if (finished) { const c = (counts.again || 0) + (counts.hard || 0) + (counts.good || 0) + (counts.easy || 0); if (c >= 10 && !counts.again && !counts.hard) this.achEv.perfect = 1; }
       this.setState({
-        rq:q, rflip:false, rpy:false, rdone:S.rdone + (g.done && !g.again ? 1 : 0), rstep:S.rstep + 1, rrun:g.rate ? ((g.rate === 'again' || g.rate === 'hard') ? 0 : (S.rrun || 0) + 1) : (S.rrun || 0), rmiss:(cr === 'again' || cr === 'hard') && (S.rmiss || []).indexOf(itemOf(it).zh) < 0 ? (S.rmiss || []).concat(itemOf(it).zh).slice(0, 8) : (S.rmiss || []), rxp:S.rxp + g.gain, rcomplete:finished, rcounts:counts,
+        rq:q, rflip:false, rpy:false, rdone:S.rdone + (g.done && !g.again ? 1 : 0), rstep:S.rstep + 1, rrun:g.rate ? ((g.rate === 'again' || g.rate === 'hard') ? 0 : (S.rrun || 0) + 1) : (S.rrun || 0), rmiss:!anc && (cr === 'again' || cr === 'hard') && (S.rmiss || []).indexOf(itemOf(it).zh) < 0 ? (S.rmiss || []).concat(itemOf(it).zh).slice(0, 8) : (S.rmiss || []), rxp:S.rxp + g.gain, rcomplete:finished, rcounts:counts,
         xp:S.xp + g.gain, dayXp:S.dayXp + g.gain, dayMin:S.dayMin + (finished ? Math.max(1, Math.round(S.rtotal * 0.5)) : 0),
-        ws:g.ws, lrn:g.lrn || S.lrn, rlog:g.rlog.length ? g.rlog : S.rlog, woff:0, rlast:g.rate ? { zh:itemOf(it).zh, from:g.from, to:g.to } : S.rlast,
-        qchecked:false, qchoice:null, qtyped:'', qcorrect:false, qfeed:''
+        ws:g.ws, lrn:g.lrn || S.lrn, rlog:g.rlog.length ? g.rlog : S.rlog, woff:0, rlast:g.rate && !anc ? { zh:itemOf(it).zh, from:g.from, to:g.to } : S.rlast,
+        qchecked:false, qchoice:null, qtyped:'', qpicked:[], qcorrect:false, qfeed:''
       });
       if (finished && onbRead().s === 'go') this.onbSet({ s:'done', d:ymd(new Date()) });   // the Start here session is over
     };
@@ -3890,7 +3939,7 @@
     practiceAnyway = () => {
       const q = buildQueue(this.state.ws, true, this.state.lrn);
       this.lapsed = {}; this.rvKey = null;
-      this.setState({ rq:q, rtotal:q.length, rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
+      this.setState({ rq:q, rtotal:q.length, qpicked:[], rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
     };
 
     // ----- quiz engine (tests and grammar practice) -----
@@ -3911,6 +3960,7 @@
       if (q.type === 'write' && !aiReadyNow()) return !S.qself;   // check yourself: an empty box just shows the model answer (you said it in your head or out loud)
       if (q.type === 'type' || q.type === 'cloze' || q.type === 'write') return this.norm(S.qtyped).length > 0 || (q.type === 'write' && S.qtyped.trim().length > 0);
       if (q.type === 'order') return S.qpicked.length === q.tiles.length;
+      if (q.type === 'gsay') return true;
       return S.qchoice !== null;
     };
     check = () => {
@@ -3918,10 +3968,14 @@
       if (S.qchecked || S.qbusy || !this.canCheck()) return;
       const q = this.curQ();
       if (q.type === 'write') { this.checkWrite(q); return; }
+      if (q.type === 'gsay') { this.setState({ qchecked:true, qcorrect:true, qfeed:'' }); return; }   // shows the sentence; you say whether you got it
       let ok = false, grade = 'again', feed = '';
       if (q.type === 'type' || q.type === 'cloze') { const r = checkTyped(q, S.qtyped); ok = !!r.ok; grade = ok ? 'good' : (r.grade || 'again'); feed = r.note || ''; }
       else if (q.type === 'listen' || q.type === 'mc') ok = S.qchoice === q.correct;
-      else if (q.type === 'order') ok = S.qpicked.map(id => q.tiles[id]).join('|') === q.toks.join('|');
+      else if (q.type === 'order') {
+        const got = S.qpicked.map(id => q.tiles[id]).join('|'); ok = got === q.toks.join('|');
+        if (!ok && q.swapOk && got === q.swapOk) { ok = true; feed = 'Also right: the time can come first. The lesson\'s sentence is the one below.'; }
+      }
       else if (q.type === 'spot') {
         ok = S.qchoice === q.spot || (q.also || []).indexOf(S.qchoice) >= 0;
         if (ok && S.qchoice !== q.spot) feed = 'Also right: the sentence works without ' + q.tokens[S.qchoice] + ' too. The model answer leaves out ' + q.tokens[q.spot] + '.';   // a second word that can go
@@ -3947,6 +4001,7 @@
     };
     next = () => {
       const S = this.state;
+      if (this.curQ() && this.curQ().type === 'gsay') { this.ancSelf(true); return; }   // Continue on a heard-and-said card: you got it
       if (this.curQ() && this.curQ().rv) { this.rAdvance(); return; }
       const total = this.quizQs.length;
       if (S.qi + 1 >= total) {
@@ -5654,6 +5709,54 @@
     // ----- listening passages (a Path stop of kind "l") -----
     // only: one line index, or a list (a question whose answer needs two lines points at both)
     psgLines = (p, only) => (only == null ? p.lines : [].concat(only).map(i => p.lines[i]).filter(Boolean)).map(l => ({ text:l.zh, pitch:l.s === '男' ? 0.8 : 1.25 }));
+    // GR2, grammar in the wild: with Show grammar on (person pref gshow), the grammar points of a passage's or scene's own level are underlined
+    // in their lines (data/grammar-spots.js, built from content/grammar-spots.tsv, loaded the first time it is needed); a tap opens a sheet
+    // with the point, its formula and a link to the lesson. Lessons say where on the Path their grammar shows up.
+    gsOn = () => !!prefGet('gshow', false);
+    gsToggle = () => { prefSet('gshow', !this.gsOn()); this.gsNeed(); this.setState({ vtick:(this.state.vtick || 0) + 1 }); };
+    gsNeed = () => {
+      if (window.SHANLU_GSPOTS || this.gsLoading || !window.ShanluData || !window.ShanluData.load) return;
+      this.gsLoading = true;
+      setTimeout(() => window.ShanluData.load(['data/grammar-spots.js'], () => { this.gsLoading = false; this.setState({ vtick:(this.state.vtick || 0) + 1 }); }), 0);
+    };
+    gsLoading = false;
+    gsSegs = (zh, kind, id, key) => {
+      const D = this.gsOn() ? window.SHANLU_GSPOTS : null;
+      if (this.gsOn() && !D) this.gsNeed();
+      const hits = D && D[kind] && D[kind][id] && D[kind][id][key];
+      if (!hits || !hits.length) return [{ t:zh, on:false, off:true }];
+      const own = new Array(zh.length).fill(-1);
+      hits.forEach((h, n) => { for (let j = 1; j + 1 < h.length; j += 2) for (let c = h[j]; c < h[j + 1] && c < zh.length; c++) if (own[c] < 0) own[c] = n; });
+      const segs = [];
+      for (let i = 0; i < zh.length;) {
+        let j = i; while (j < zh.length && own[j] === own[i]) j++;
+        const n = own[i], t = zh.slice(i, j);
+        if (n < 0) segs.push({ t, on:false, off:true });
+        else { const h = hits[n], pt = gptReg()[h[0]]; segs.push({ t, on:true, off:false, cls:'gs gs' + (n % 4), lab:'Grammar: ' + (pt ? pt.title : h[0]), tap:() => this.gsOpen(h[0], zh, h) }); }
+        i = j;
+      }
+      return segs;
+    };
+    gsOpen = (pid, zh, h) => { SFX.play('pop'); this.setState({ gsh:{ pid, zh, h } }); };
+    gsClose = () => this.setState({ gsh:null });
+    gsPlaces = (pids) => {   // where these points show up on the Path: [{ kind, title, lv }]
+      const D = window.SHANLU_GSPOTS; if (!D) return [];
+      const keys = []; pids.forEach(p => (D.seen[p] || []).forEach(k => { if (keys.indexOf(k) < 0) keys.push(k); }));
+      return keys.map(k => ({ kind:k[0] === 'l' ? 'Listening' : 'Speaking', title:(D.at[k] || [0, k])[1], lv:'HSK ' + (D.at[k] || [0])[0], n:(D.at[k] || [0])[0] })).sort((a, b) => a.n - b.n);
+    };
+    gsVals = (S) => {
+      const G = S.gsh, pt = G ? gptReg()[G.pid] : null;
+      if (!G || !pt) return { gsShOn:false, gsSh:{ title:'', lv:'', formula:[], hasFormula:false, segs:[], py:'', hasLesson:false, open:() => {}, placesText:'', places:[], hasPlaces:false } };
+      const L = lessonById(pt.lesson);
+      const segs = []; let at = 0;
+      for (let j = 1; j + 1 < G.h.length; j += 2) { if (G.h[j] > at) segs.push({ t:G.zh.slice(at, G.h[j]), on:false }); segs.push({ t:G.zh.slice(G.h[j], G.h[j + 1]), on:true }); at = G.h[j + 1]; }
+      if (at < G.zh.length) segs.push({ t:G.zh.slice(at), on:false });
+      const pl = this.gsPlaces([G.pid]);
+      return { gsShOn:true, gsClose:this.gsClose, gsSh:{ title:pt.title, lv:'HSK ' + pt.level + ' grammar', formula:L ? gChips(L) : [], hasFormula:!!L,
+        segs:segs.map(x => ({ t:x.t, cls:x.on ? 'gs-mk' : '' })),
+        hasLesson:LESSON_AT[pt.lesson] !== undefined, open:() => { this.setState({ gsh:null }); this.openLessonById(pt.lesson); },
+        placesText:pl.length > 1 ? 'It also shows up in ' + (pl.length - 1) + ' other ' + (pl.length - 1 === 1 ? 'place' : 'places') + ' on the Path.' : '', hasPlaces:pl.length > 1 } };
+    };
     psgOpen = (id) => {
       const p = PSG_BY[id]; if (!p) return;
       this.stopNative();
@@ -5741,12 +5844,13 @@
         psgOpts:ord.map((oi, k) => ({ k:k + 1, zh:q.opts[oi].zh, py:q.opts[oi].py, pick:() => this.psgPick(k),
           cls:g.checked ? (oi === 0 ? 'right' : k === g.pick ? 'wrong' : '') : '' })),
         psgChecked:g.stage === 'qs' && g.checked, psgAnsCls:okNow ? 'right' : 'wrong', psgVerdict:okNow ? 'Right! You heard it here:' : 'Not quite. The answer is ' + q.opts[0].zh + '. You can hear it here:',
-        psgAnsLines:ansLines.map(l => ({ who:who(l.s), zh:l.zh, py:l.py })), psgHearLine:this.psgHearLine, psgHearText:ansLines.length > 1 ? 'Hear those lines' : 'Hear that line',
+        psgAnsLines:ansLines.map(l => ({ who:who(l.s), zh:l.zh, py:l.py, segs:this.gsSegs(l.zh, 'l', p.id, 'line.' + p.lines.indexOf(l)) })), psgHearLine:this.psgHearLine, psgHearText:ansLines.length > 1 ? 'Hear those lines' : 'Hear that line',
         psgNext:this.psgNext, psgNextText:g.qi + 1 < n ? 'Next question' : 'See how you did',
         psgScore:(g.right || 0) + ' of ' + n + ' right',
         psgScoreSub:(g.gain ? '+' + g.gain + ' coins' + ([g.first && g.right === n ? 'all right: +' + PSG_BONUS : '', g.rungGain ? rungX(g.rungUp) + ' rung: +' + g.rungGain : ''].filter(Boolean).map(x => ' (' + x + ')').join('')) : 'No coins this time')
           + (g.rungUp && !g.rungGain ? '. New speed rung: ' + rungX(g.rungUp) : ''),
-        psgLines:p.lines.map((l, i) => ({ who:who(l.s), zh:l.zh, py:l.py, en:l.en, cls:p.qs.some(x => [].concat(x.line).indexOf(i) >= 0) ? 'ans' : '',
+        gsBtn:this.gsOn() ? 'Hide grammar' : 'Show grammar', gsTog:this.gsToggle,
+        psgLines:p.lines.map((l, i) => ({ who:who(l.s), zh:l.zh, py:l.py, en:l.en, segs:this.gsSegs(l.zh, 'l', p.id, 'line.' + i), cls:p.qs.some(x => [].concat(x.line).indexOf(i) >= 0) ? 'ans' : '',
           play:() => { this.ttsUnlock(); this.speakLines(this.psgLines(p, i), 'psgl', psgSpeed()); } })),
         psgAgain:this.psgAgain, psgReport:report('Listening passage ' + p.id, p.title)
       });
@@ -6007,10 +6111,10 @@
     reviewMore = () => {
       const clean = lrnPrune(this.state.ws, this.state.lrn);
       if (Object.keys(clean).length !== Object.keys(this.state.lrn || {}).length) this.setState({ lrn:clean });   // drop "learning" entries of words that are already learned
-      const q = buildQueue(this.state.ws, false, clean);
+      const q = withAnc(buildQueue(this.state.ws, false, clean), ancQueue(this.state.gres || {}));
       if (!q.length) return;
       this.lapsed = {}; this.rvKey = null;
-      this.setState({ rq:q, rtotal:q.length, rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
+      this.setState({ rq:q, rtotal:q.length, qpicked:[], rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
     };
     nextEx = (zh) => { const n = Object.assign({}, this.state.wexn); n[zh] = ((n[zh] || 0) + 1) % EXS[zh].length; this.setState({ wexn:n }); };
     toggleEx = (key) => { const x = Object.assign({}, this.state.wex); x[key] = !x[key]; this.setState({ wex:x }); };
@@ -7003,9 +7107,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
 
       // review
       const rit = S.rq.length ? S.rq[0] : bankKeys[0];
-      const rzh = itemOf(rit).zh;
+      const ritAnc = isAnc(rit);
+      const rzh = ritAnc ? bankKeys[0] : itemOf(rit).zh;   // (an anchor card has no word: the word fields below fill in harmlessly)
       const rkind = S.rq.length ? this.rKind(rit) : 'flip';
-      const rAuto = rkind === 'choice' || rkind === 'audio' || rkind === 'type';
+      const rAuto = rkind === 'choice' || rkind === 'audio' || rkind === 'type' || rkind === 'gorder' || rkind === 'gsay';
       if (S.screen === 'review' && S.rq.length && rAuto) {   // an auto-checked card is a one-question quiz: the Review screen reuses the quiz card
         const key = rit + '|' + S.rstep;
         if (this.rvKey !== key || !this.quizQs[0] || !this.quizQs[0].rv) { this.rvKey = key; this.quizQs = [this.rQuestion(rit, rkind)]; }
@@ -7018,7 +7123,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         if (S.screen === 'review' && S.rq.length && !S.rcomplete) {
           if (rkind === 'intro') { autoKey = rit + '|' + S.rstep + '|i'; autoText = rzh; }
           else if (rkind === 'flip' && S.rflip) { autoKey = rit + '|' + S.rstep + '|b'; autoText = rzh; }
-          else if (rkind === 'audio' && this.quizQs[0] && this.quizQs[0].audio) { autoKey = rit + '|' + S.rstep + '|a'; autoText = this.quizQs[0].audio; autoSlot = 'q'; }
+          else if ((rkind === 'audio' || rkind === 'gsay') && this.quizQs[0] && this.quizQs[0].audio) { autoKey = rit + '|' + S.rstep + '|a'; autoText = this.quizQs[0].audio; autoSlot = 'q'; }
         }
         if (autoKey !== this.autoKey) {
           this.autoKey = autoKey;
@@ -7056,7 +7161,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const q = {
         kicker:q0.kicker, prompt:q0.prompt, big:q0.big || '', hasBig:!!q0.big, hasBigZh:!!q0.big && q0.type !== 'write', hasBigEn:!!q0.big && q0.type === 'write', bigCls:(q0.big || '').length > 3 ? 'sm' : '',
         sub:q0.sub || '', hasSub:!!q0.sub, placeholder:q0.placeholder || '', bigZh:q0.bigCls !== 'en', bigEn:q0.bigCls === 'en', hasCue:!!q0.cueZh, cueZh:q0.cueZh || '', cueEn:q0.cueEn || '',
-        isTyped:isTyped && !(S.qself && q0.type === 'write'), isPyType:q0.type === 'type' || q0.type === 'cloze', isListen, isChoice, isOrder, isSpot, reveal:q0.reveal, explain:q0.explain, revealPy:q0.py || '', hasRevealPy:!!q0.py,
+        isTyped:isTyped && !(S.qself && q0.type === 'write'), isPyType:q0.type === 'type' || q0.type === 'cloze', isListen, isChoice, isOrder, isSpot, isGsay:q0.type === 'gsay', notGsay:q0.type !== 'gsay', hasRevealEn:q0.type === 'gsay' || !!q0.anc, reveal:q0.reveal, explain:q0.explain, revealPy:q0.py || '', hasRevealPy:!!q0.py,
         reportUrl:q0.type === 'write'
           // a sentence written by the learner: the report carries what was typed and what the checker said, so a wrong verdict can be looked into
           ? report('Grammar practice question ' + (S.qi + 1) + ' (Write it)', 'Write it: ' + q0.big + ' (' + q0.gtitle + ')', 'Model answer: ' + q0.model + '\nWhat I typed: ' + (S.qtyped || '') +
@@ -7070,8 +7175,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         return { label:o.label, k:oi + 1, cls, lang:/[\u3400-\u9fff]/.test(String(o.label || '')) ? 'zh-Hans' : 'en', lcls:isListen && !q0.optsLatin ? 'zh' : String(o.label || '').length > 34 ? 'long' : '', pick:() => { if (!this.state.qchecked) this.setState({ qchoice:o.id }); } };
       });
       const tileState = S.qchecked ? (S.qcorrect ? 'right' : 'wrong') : '';
-      const pickedTiles = (isOrder ? S.qpicked : []).map(id => ({ label:q0.tiles[id], cls:tileState, fn:() => this.unpick(id) }));
-      const bankTiles = (isOrder ? q0.tiles : []).map((label, id) => ({ label, cls:S.qpicked.indexOf(id) >= 0 ? 'ghost' : '', fn:() => this.pick(id) }));
+      const pickedTiles = (isOrder ? S.qpicked : []).map(id => ({ label:q0.tiles[id], cls:(tileState + ' ' + ((q0.tileCls || [])[id] || '')).trim(), fn:() => this.unpick(id) }));
+      const bankTiles = (isOrder ? q0.tiles : []).map((label, id) => ({ label, cls:(S.qpicked.indexOf(id) >= 0 ? 'ghost ' : '') + ((q0.tileCls || [])[id] || ''), fn:() => this.pick(id) }));
       const spotTokens = (isSpot ? q0.tokens : []).map((label, id) => {
         let cls = '';
         if (S.qchecked) { if (id === q0.spot || (id === S.qchoice && (q0.also || []).indexOf(id) >= 0)) cls = 'right'; else if (id === S.qchoice) cls = 'wrong'; }
@@ -7099,8 +7204,9 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const listenOnly = !S.szh && !S.spy && !S.sen;   // everything hidden: just listen
       for (let k = 0; k <= turns; k++) {
         const aiL = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)), meL = k < turns ? scnLine(sc.you[k], scnPick(S, sc, k)) : null;   // after a choice, the line you chose and the answer to it
-        if (S.sturn >= k) msgs.push({ who:'ai', isAi:true, zh:aiL.zh, py:aiL.py, en:aiL.en, showZh:S.szh, showPy:S.spy, showEn:S.sen, quiet:listenOnly, quietText:'Listen to Mingming', hasNote:false, note:'', noteCls:'', pc:pc('ai' + k), play:() => this.say(aiL.zh, 'ai' + k) });
-        if (k < turns && S.sturn > k) msgs.push({ who:'me', isAi:false, zh:meL.zh, py:meL.py, en:meL.en, showZh:S.szh, showPy:S.spy, showEn:S.sen, quiet:listenOnly, quietText:'You said it', hasNote:false, note:'', noteCls:'', pc:'', play:() => {} });
+        const aiK = 'ai.' + k + (k > 0 && scnPick(S, sc, k - 1) && sc.ai[k] && sc.ai[k].alt ? '.alt' : ''), meK = 'you.' + k + (k < turns && scnPick(S, sc, k) && sc.you[k].alt ? '.alt' : '');
+        if (S.sturn >= k) msgs.push({ segs:this.gsSegs(aiL.zh, 's', sc.id, aiK), who:'ai', isAi:true, zh:aiL.zh, py:aiL.py, en:aiL.en, showZh:S.szh, showPy:S.spy, showEn:S.sen, quiet:listenOnly, quietText:'Listen to Mingming', hasNote:false, note:'', noteCls:'', pc:pc('ai' + k), play:() => this.say(aiL.zh, 'ai' + k) });
+        if (k < turns && S.sturn > k) msgs.push({ segs:this.gsSegs(meL.zh, 's', sc.id, meK), who:'me', isAi:false, zh:meL.zh, py:meL.py, en:meL.en, showZh:S.szh, showPy:S.spy, showEn:S.sen, quiet:listenOnly, quietText:'You said it', hasNote:false, note:'', noteCls:'', pc:'', play:() => {} });
       }
       const canTalk = S.sturn < turns;
       const target = sc.you[Math.min(S.sturn, turns - 1)];
@@ -7303,7 +7409,12 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       // how a lesson is built decides how its formula is drawn: word order gets role colours; frames, add-ons and pick-one lists stay plain, with only the key word marked
       const slotRole = gSlotRole;
       const shapeOf = gShape(L);
+      const lpts = Object.keys(gptReg()).filter(k => gptReg()[k].lesson === L.id);
+      if (S.screen === 'grammar' && lpts.length) this.gsNeed();
+      const lPlaces = this.gsPlaces(lpts);
       const lesson = {
+        seenOn:lPlaces.length > 0, seenText:'This grammar shows up in ' + lPlaces.length + (lPlaces.length === 1 ? ' listening passage or speaking scene' : ' listening passages and speaking scenes') + ' on the Path:',
+        seenList:lPlaces.slice(0, 8).map(x => ({ t:x.kind + ': ' + x.title, lv:x.lv })), seenMore:lPlaces.length > 8 ? 'and ' + (lPlaces.length - 8) + ' more' : '', hasSeenMore:lPlaces.length > 8,
         kick:(L.cat ? L.cat + ' · ' : '') + 'Lesson ' + (S.glesson + 1) + ' of ' + LESSONS.length, hasLvTag:ALL, lvTag:'HSK ' + LESSON_LV[L.id], lvCls:(LESSON_LV[L.id] === TOPL ? 'cur' : 'old') + ' l' + LESSON_LV[L.id], title:L.title, pickLabel:(S.glesson + 1) + ' · ' + L.title,
         formula:L.formula.map(f => ({ t:f.t, cls:(f.k ? 'k ' : '') + (f.z ? 'zh ' : '') + (!f.k && shapeOf.k === 'slots' ? slotRole(f.t) : (!f.k && shapeOf.k !== 'slots' ? 'open' : '')), sep:f.sep, hasSep:f.sep !== '' })),
         explOpen:!S.explHide, explExpanded:S.explHide ? 'false' : 'true', explToggleText:S.explHide ? 'Show' : 'Hide', toggleExpl:() => this.setState({ explHide:!this.state.explHide }),
@@ -7446,11 +7557,12 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         ...frVals,
         ...this.pathVals(S),
         ...this.psgVals(S),
+        ...this.gsVals(S),
         ...this.gamesVals(S),
         ...this.acctVals(S, { level:LVN, streak:streakShown, coins:totalXp(S).toLocaleString('en-US'), mem:memNow.words, started:startedCount, total:bankKeys.length, guide:guideAvail }),
         ...this.jyView(S),
         ...this.askVals(S),
-        ...this.nbVals(S, { rzh, rkind, rAuto, shownEx:rex.zh }),
+        ...this.nbVals(S, { rzh:ritAnc ? '' : rzh, rkind, rAuto, shownEx:rex.zh }),
         isWChar:S.wmode === 'char', isWOpp:S.wmode === 'opp', isWTopic:S.wmode === 'topic',
         wCharCls:S.wmode === 'char' ? 'on' : '', wOppCls:S.wmode === 'opp' ? 'on' : '', wTopicCls:S.wmode === 'topic' ? 'on' : '',
         setWChar:() => this.setState({ wmode:'char' }), setWOpp:() => this.setState({ wmode:'opp' }), setWTopic:() => this.setState({ wmode:'topic' }),
@@ -7715,6 +7827,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         msgs, typing:false, canTalk, sdone:S.sdone, target, goals, wchips, scenarios, chatGlyph:sc.glyph, chatTitle:sc.title, chatSub:sc.sub, turnsText:turns + ' turns',
         shint:S.shint, noHint:!S.shint, toggleHint:() => this.setState({ shint:!this.state.shint }),
         zhCls:S.szh ? 'on' : '', pyCls:S.spy ? 'on' : '', enCls:S.sen ? 'on' : '', listenOnly:!S.szh && !S.spy && !S.sen,
+        gsCls:this.gsOn() ? 'on' : '', gsTogChat:this.gsToggle,
         toggleZh:() => this.setState({ szh:!this.state.szh }), listenOnlyNow:() => this.setState({ szh:false, spy:false, sen:false }),
         togglePy:() => this.setState({ spy:!this.state.spy }), toggleEn:() => this.setState({ sen:!this.state.sen }),
         sayIt:() => this.sayIt(false), resetSpeak:this.resetSpeak,
@@ -7727,14 +7840,15 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         playQ:() => this.sayAi(q0.audio || '', 'q'), listenCls:pc('q'),
         // a wrong answer keeps what you put in view next to the right one (on phones the card above can be scrolled out of sight)
         fbMine:S.qchecked && !S.qcorrect ? this.quizYours(q0, q0.type === 'order' && /[\u3400-\u9fff]/.test((q0.tiles || []).join('')) ? '' : ' ') : '', hasFbMine:!!(S.qchecked && !S.qcorrect && this.quizYours(q0, '')),
-        showCheck:!S.qchecked && !S.qself, checkLabel:S.qbusy ? 'Checking…' : (q0.type === 'write' && !aiReadyNow() && !String(S.qtyped || '').trim()) ? 'Show the answer' : 'Check',
+        showCheck:!S.qchecked && !S.qself, checkLabel:S.qbusy ? 'Checking…' : q0.type === 'gsay' ? 'Show it' : (q0.type === 'write' && !aiReadyNow() && !String(S.qtyped || '').trim()) ? 'Show the answer' : 'Check',
         // Write it (GR3): Say it, check yourself (no AI, or the AI could not be reached), the situation's plain meaning after the answer
         wrIs:q0.type === 'write', wrMicShow:q0.type === 'write' && !S.qchecked && !S.qself && this.hasMicNow(), wrMic:this.wrMic, wrMicCls:S.wrListen ? 'on' : '', wrMicLabel:S.wrListen ? 'Listening… tap to stop' : (S.asrBusy && q0.type === 'write') ? 'Working it out…' : 'Say it',
         wrSelfNote:q0.type === 'write' && !S.qchecked && !S.qself && !aiReadyNow(), wrSelfOffer:q0.type === 'write' && !!S.qerr && !S.qchecked && !S.qself && aiReadyNow() && !!String(S.qtyped || '').trim(), wrSelfGo:this.writeSelfStart,
         qself:!!S.qself && q0.type === 'write', wrModel:q0.model || '', wrModelPy:q0.model ? aiPinyin(segHsk(q0.model)) : '', wrModelEn:q0.en || '', wrMine:String(S.qtyped || '').trim(), wrHasMine:!!String(S.qtyped || '').trim(),
         wrHear:() => this.sayAi(q0.model || '', 'wself'), wrHearCls:pc('wself'), wrYes:() => this.writeSelf(true), wrNo:() => this.writeSelf(false), wrNeed:q0.need ? 'It should use ' + q0.need.split('|').map(alt => alt.split('+').join(' and ')).join(' or ') + '.' : '', hasQerr:!!S.qerr, qerr:S.qerr || '', checkCls:(canCheck && !S.qbusy) ? '' : 'dis', checkAria:canCheck ? 'false' : 'true', check:this.check,
         qchecked:S.qchecked, qcorrect:S.qcorrect, qwrong:!S.qcorrect, fbCls:S.qcorrect ? 'good' : 'bad',
-        fbTitle:S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
+        ancNo:() => this.ancSelf(false), goLabel:q0.type === 'gsay' && S.qchecked ? 'Got it' : 'Continue',
+        fbTitle:q0.type === 'gsay' ? 'Did you say it like this?' : S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
         next:this.next, nextLabel:S.qi + 1 >= total ? 'See results' : 'Continue',
         qcombo:S.qcombo, comboCls:S.qcombo >= 2 ? 'on' : '', exitQuiz:this.exitQuiz,
         resTitle, resSub, resScore:S.qscore + '/' + total, qbest:S.qbest, resGain,
@@ -7778,7 +7892,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

@@ -1,0 +1,368 @@
+# One anchor sentence per grammar point (GR1): point id <TAB> Chinese <TAB> English. It comes up in the daily word Review (at most 5 a day),
+# to rebuild from its coloured tiles or to hear and say back. Picked by tools/make-grammar-anchors.py from the lesson examples and the Write it
+# model answers (already reviewed sentences); edit by hand freely. tools/build-grammar.py checks that the point is found in it.
+g1-svo	我们学习汉语。	We study Chinese.
+g1-timeplace	爸爸晚上在家工作。	Dad works at home in the evening.
+g1-shi	她不是老师。	She is not a teacher.
+g1-hen	今天太冷了！	It is so cold today!
+g1-youdianr	今天有点儿冷。	It is a bit cold today.
+g1-ma	他喜欢茶吗？	Does he like tea?
+g1-qword	你家在哪儿？	Where is your home?
+g1-neg	我不是老师。	I am not a teacher.
+g1-buyao	不要在这儿说话。	Don't talk here.
+g1-you	你有时间吗？	Do you have time?
+g1-pron	他们在学校。	They are at school.
+g1-de	这是我的书。	This is my book.
+g1-measure	我有两本书。	I have two books.
+g1-liang	我有两个朋友。	I have two friends.
+g1-money	这个包子一块半。	This bun is one and a half yuan.
+g1-age	你儿子几岁了？	How old is your son now?
+g1-di	今天是我学汉语的第一天。	Today is my first day of learning Chinese.
+g1-clock	我七点起床。	I get up at seven o'clock.
+g1-date	我星期天在家。	I am at home on Sunday.
+g1-zai	他们在家吃饭。	They eat at home.
+g1-loc	书在桌子上。	The book is on the table.
+g1-xiang	你想喝什么？	What would you like to drink?
+g1-yao	我要一个包子。	I'll have a bun.
+g1-hui	你会开车吗？	Can you drive?
+g1-neng	你明天能来吗？	Can you come tomorrow?
+g1-keyi	我可以坐这儿吗？	May I sit here?
+g1-dou	我们都是学生。	We are all students.
+g1-ye	我也是学生。	I am a student too.
+g1-hai	你还想吃什么？	What else would you like to eat?
+g1-anota	你去不去学校？	Are you going to school?
+g1-ba	我们去吃饭吧。	Let's go and eat.
+g1-ne	你的手机呢？	Where is your phone?
+g1-prog	他正在看电视。	He is watching TV right now.
+g1-le1	我买了一本书。	I bought a book.
+g1-le2	现在八点了。	It is eight o'clock now.
+g1-he	我和他是同学。	He and I are classmates.
+g1-dui	他对我很好。	He is very nice to me.
+g1-serial	我去商店买水果。	I go to the shop to buy fruit.
+g1-give	我给妈妈打电话。	I call my mom.
+g1-qing	请坐。	Please sit.
+g1-yixia	我想休息一下。	I want to rest for a bit.
+g1-yixie	我想买一些水果。	I want to buy some fruit.
+g2-1	哥哥比我大三岁。	My older brother is three years older than me.
+g2-2	哥哥比我大三岁。	My older brother is three years older than me.
+g2-3	我没有他那么高。	I am not as tall as he is.
+g2-4	我最喜欢踢足球。	I like playing soccer most.
+g2-5	我没有他那么高。	I am not as tall as he is.
+g2-6	学校离我家很近。	The school is close to my home.
+g2-7	我从家走路到学校。	I walk from home to school.
+g2-8	请往左走，洗手间在右边。	Please go left; the restroom is on the right.
+g2-9	我们到机场了。	We have arrived at the airport.
+g2-10	她站在门口等你。	She is standing at the door waiting for you.
+g2-11	我去过中国。	I have been to China.
+g2-12	他笑着说话。	He talks with a smile.
+g2-13	快要下雨了。	It is about to rain.
+g2-14	他已经走了。	He has already left.
+g2-15	你累了，就休息吧。	If you are tired, then rest.
+g2-16	别走，再坐一会儿。	Do not go; sit a little longer.
+g2-17	因为下雨，所以我们在家看电影。	Because it is raining, we watch a movie at home.
+g2-18	虽然这个很贵，但是很好。	Although this one is expensive, it is good.
+g2-19	你喝红茶还是绿茶？	Do you drink black tea or green tea?
+g2-20	他跑得很快。	He runs very fast.
+g2-21	他慢慢地说。	He spoke slowly.
+g2-22	他让我等一会儿。	He asked me to wait a moment.
+g2-23	每天早上我都喝一杯茶。	Every morning I drink a cup of tea.
+g2-24	他经常去商场。	He often goes to the mall.
+g2-25	我去过三次中国。	I have been to China three times.
+g2-26	你听懂了吗？	Did you understand?
+g2-27	你下来，我们一起去。	Come down, and we will go together.
+g2-28	我们一起吃饭吧。	Let us eat together.
+g2-29	你是怎么来的？	How did you come?
+g2-30	我什么都喜欢吃。	I like eating everything.
+g2-31a	他可能不在家。	He may not be at home.
+g2-31b	我希望明天是晴天。	I hope tomorrow is sunny.
+g2-31c	我准备明年出国旅游。	I plan to travel abroad next year.
+g2-32	这间教室很大。	This classroom is big.
+g2-33	这个包两万块。	This bag costs 20000 yuan.
+g2-34	你今年多大了？	How old are you this year?
+g2-35	下雨的时候，我们在家看电影。	When it rains, we watch movies at home.
+g2-36	再想想，好吗？	Think about it some more, okay?
+g2-37	他一下课就回家。	He goes home as soon as class is over.
+g2-38	他还没起床呢。	He has not got up yet.
+g2-39	都十二点了，快睡觉吧。	It is already twelve, go to sleep.
+g2-40	今天我请你吃饭。	Today I invite you to a meal (my treat).
+g2-41	这是我送给你的。	This is my present to you.
+g2-42	我家在五楼。	My home is on the fifth floor.
+g2-43	你能帮我一个忙吗？	Can you do me a favour?
+g2-44	她有大大的眼睛。	She has big eyes.
+g2-45	这里多漂亮啊！	How beautiful it is here!
+g2-46	你有他高吗？	Are you as tall as him?
+g2-47	他跑得比我快。	He runs faster than me.
+g2-48	她个子很高。	She is tall.
+g2-49	我喜欢唱歌、跳舞什么的。	I like singing, dancing and things like that.
+g3-1	请把门打开。	Please open the door.
+g3-2	杯子被他打坏了。	The cup was broken by him.
+g3-3	你累的话，就休息一下。	If you are tired, take a rest.
+g3-4	这个饭馆不但很便宜，而且菜很好吃。	This restaurant is not only cheap, but the food is also delicious.
+g3-5	今天很冷，而且下雨了。	It is cold today, and it has started raining.
+g3-6	只要多听，就能听懂。	As long as you listen more, you will understand.
+g3-7	只有你来，我才去。	I will go only if you come.
+g3-8	除了米饭，我还想吃鱼。	Besides rice, I also want to eat fish.
+g3-9	为了去中国学习，他在学汉语。	In order to study in China, he is learning Chinese.
+g3-10	妈妈为孩子准备了早饭。	Mom prepared breakfast for the child.
+g3-11	我想看一个关于中国的电影。	I want to watch a movie about China.
+g3-12	根据他的话，火车晚点了。	According to what he says, the train is late.
+g3-13	我们坐火车或者坐飞机去。	We will go by train or by plane.
+g3-14	先洗手，再吃饭。	Wash your hands first, then eat.
+g3-15	妈妈一边做饭，一边听音乐。	Mom cooks while listening to music.
+g3-16	这个菜又好吃又便宜。	This dish is both delicious and cheap.
+g3-17	明天我再来。	I will come again tomorrow.
+g3-18	他越说越快。	He speaks faster and faster.
+g3-19	天气越来越冷了。	The weather has become colder and colder.
+g3-20	他八点才到学校。	He did not get to school until eight.
+g3-21	他八点才到学校。	He did not get to school until eight.
+g3-22	他刚刚出去。	He has only just gone out.
+g3-23	刚才谁给你打电话？	Who called you just now?
+g3-24	我一直在学汉语。	I have been studying Chinese all along.
+g3-25	他总是很早到学校。	He always gets to school very early.
+g3-26	我们常常在这儿见面。	We often meet here.
+g3-27	他的汉语挺好的。	His Chinese is quite good.
+g3-28	这两个字不一样。	These two characters are not the same.
+g3-29	他比我高多了。	He is much taller than me.
+g3-30	汉语不难学。	Chinese is not hard to learn.
+g3-31	你看得清楚吗？	Can you see clearly?
+g3-32	他笑起来了。	He started to laugh.
+g3-33	孩子们向老师跑去了。	The children ran toward the teacher.
+g3-34	我学了两年汉语。	I studied Chinese for two years.
+g3-35	我们三年没见面了。	We have not met for three years.
+g3-36	八点以前，我必须到。	I must arrive before eight.
+g3-37	他以前不喝咖啡，后来喝了。	He did not drink coffee before; later he did.
+g3-38	我前天见到了他。	I saw him the day before yesterday.
+g3-39	你应该多休息。	You should rest more.
+g3-40	你不用急，慢慢来。	There is no need to rush; take your time.
+g3-41	外面很冷，你最好多穿一点儿。	It is cold outside, so you had better wear a bit more.
+g3-42	他只会说汉语。	He can only speak Chinese.
+g3-43	他好像不在家。	He does not seem to be at home.
+g3-44	其实我不是老师。	Actually, I am not a teacher.
+g3-45	火车终于来了。	The train has finally come.
+g3-46	突然，他笑了。	Suddenly, he laughed.
+g3-47	我什么都没买。	I did not buy anything.
+g3-48	你想吃什么就吃什么。	Eat whatever you want.
+g3-49	教室里一个人也没有。	There is not a single person in the classroom.
+g3-50	我等了一个半小时。	I waited for an hour and a half.
+g3-51	这儿有两三个学生。	There are two or three students here.
+g3-52	孩子长大了。	The child has grown up.
+g3-53	我们打篮球打了一个下午。	We played basketball all afternoon.
+g3-54	开学已经两个星期了。	It has been two weeks since school started.
+g3-55	天气一会儿冷，一会儿热。	The weather is cold one moment and hot the next.
+g3-56	这张照片不比那张好看。	This photo is no better-looking than that one.
+g3-57	我比他早到十分钟。	I arrived ten minutes earlier than him.
+g3-58	你想吃一点儿什么吗？	Would you like something to eat?
+g3-59	我们班来了一个新同学。	A new classmate has joined our class.
+g3-60	你不是写完作业了吗？	Didn't you say you had finished your homework?
+g3-61	这个问题其实是很简单的。	This problem really is simple.
+g3-62	你着急什么啊？	What are you in such a hurry for?
+g3-63	这些苹果个个都很大。	Every one of these apples is big.
+g3-64	请一个一个地进来。	Please come in one at a time.
+g3-65	这件衣服不大不小，特别合适。	This top is neither too big nor too small; it fits really well.
+g3-66	他看上去很累。	He looks tired.
+g3-67	一般来说，早上锻炼比较好。	Generally speaking, it is better to exercise in the morning.
+g3-68	不一会儿，他就来了。	Before long, he arrived.
+g3-69	这家饭店的菜不怎么样。	The food at this restaurant is not great.
+g3-70	从明天起，我每天早上跑步。	From tomorrow on, I will run every morning.
+g3-71	在学习上，老师给了我很多帮助。	With my studies, my teacher gave me a lot of help.
+g3-72	对我来说，这个机会非常重要。	For me, this chance is very important.
+g3-73	我昨天买的那条裤子在哪儿？	Where are the trousers I bought yesterday?
+g3-74	请记住这个号码。	Please remember this number.
+g3-75	他考上大学了。	He got into university.
+g4-1	他连饭都没吃就走了。	He left without even eating.
+g4-2	即使明天下雨，我也要去。	Even if it rains tomorrow, I will go.
+g4-3	尽管她很累，但是她不想休息。	Although she is tired, she does not want to rest.
+g4-4	不管谁来，我们都欢迎。	No matter who comes, we welcome them.
+g4-5	要是你有时间，就来我家玩。	If you have time, come and play at my home.
+g4-6	既然你累了，就早点休息吧。	Since you are tired, rest early.
+g4-7	你要多喝水，否则会不舒服。	You must drink more water, or you will feel unwell.
+g4-8	由于天气不好，因此我们没有出去玩。	Because the weather was bad, we did not go out to play.
+g4-9	他很饿，于是去买了一个面包。	He was hungry, so he went and bought a bread roll.
+g4-10	我很想去，不过今天没有时间。	I very much want to go, but I have no time today.
+g4-11	他会说汉语，并且说得很好。	He can speak Chinese, and he speaks it well.
+g4-12	她既聪明又努力。	She is both clever and hard-working.
+g4-13	他不是老师，而是医生。	He is not a teacher but a doctor.
+g4-14	首先要多听，其次要多说。	First you must listen a lot; second you must speak a lot.
+g4-15	这个房间很大；另外，它离学校也很近。	This room is big; besides, it is close to the school.
+g4-16	我喜欢运动，例如游泳、跑步。	I like sports, for example swimming and running.
+g4-17	他在工作，同时也在学习汉语。	He is working and at the same time studying Chinese.
+g4-18	他很忙，甚至没有时间吃饭。	He is very busy; he does not even have time to eat.
+g4-19	太晚了，我不得不回家。	It is too late; I have to go home.
+g4-20	我们现在走还来得及。	If we leave now, there is still time.
+g4-21	你赶快去吧，别迟到。	Go quickly, do not be late.
+g4-22	难道你不知道吗？	Do you really not know?
+g4-23	你究竟去不去？	Are you going or not, once and for all?
+g4-24	他竟然忘了自己的生日。	He actually forgot his own birthday.
+g4-25	我本来想去，可是下雨了。	I originally wanted to go, but it rained.
+g4-26	我完全同意你说的。	I completely agree with what you say.
+g4-27	我从来不喝酒。	I never drink alcohol.
+g4-28	这个菜并不贵，只是有点儿辣。	This dish is not expensive at all; it is just a little spicy.
+g4-29	周末他往往在家休息。	At the weekend he tends to rest at home.
+g4-30	我偶尔去看电影。	I go to the cinema now and then.
+g4-31	我昨天差点儿迟到。	I was almost late yesterday.
+g4-32	我每天至少睡七个小时。	I sleep at least seven hours every day.
+g4-33	我喜欢水果，尤其是苹果。	I like fruit, especially apples.
+g4-34	我估计明天会下雨。	I guess it will rain tomorrow.
+g4-35	路上千万小心。	Be very careful on the road.
+g4-36	他仍然住在那个小城市里。	He still lives in that small city.
+g4-37	请继续说，我在听。	Please go on; I am listening.
+g4-38	这件衣服有点儿贵。	This piece of clothing is a bit dear.
+g4-39	她唱得多么好啊！	How well she sings!
+g4-40	他很聪明，却不努力。	He is clever, but he does not work hard.
+g4-41	这个手机不如那个手机好用。	This phone is not as easy to use as that one.
+g4-42	对我来说，汉字很难。	For me, characters are hard.
+g4-43	通过看电影，他学会了很多词。	By watching films, he has learned many words.
+g4-44	随着天气变冷，人们穿得越来越多。	As the weather gets cold, people wear more and more.
+g4-45	请按照老师说的做。	Please do it the way the teacher says.
+g4-46	与去年相比，今年的雨多了。	Compared with last year, there is more rain this year.
+g4-47	这个消息使我很高兴。	This news makes me very happy.
+g4-48	我一到家就给你打电话。	I will call you as soon as I get home.
+g4-49	任何人都可以来。	Anyone can come.
+g4-50	一切都很好，请放心。	Everything is fine; please rest assured.
+g4-51	他有许多朋友。	He has many friends.
+g4-52	这些书，有的好，有的不好。	Of these books, some are good and some are not.
+g4-53	我们有共同的爱好。	We have a common hobby.
+g4-54	吃饭之前，先洗手。	Before eating, wash your hands first.
+g4-55	他先吃饭，接着看电视。	He eats first, then watches TV.
+g4-56	我们的想法完全相同。	Our ideas are exactly the same.
+g4-57	他点头表示同意。	He nods to show agreement.
+g4-58	你明天有空吗？	Are you free tomorrow?
+g4-59	三分之一的学生是外国人。	One third of the students are foreigners.
+g4-60	他的收入是我的两倍。	His income is twice mine.
+g4-61	教室里有三十来个学生。	There are about thirty students in the classroom.
+g4-62	她一脸高兴地跑了进来。	She ran in, beaming.
+g4-63	我不仅会说汉语，还会写汉字。	I can not only speak Chinese but also write characters.
+g4-64	学汉语一方面有意思，另一方面很有用。	Learning Chinese is interesting on the one hand and useful on the other.
+g4-65	周末他不是在家，就是在公园。	At weekends he is either at home or in the park.
+g4-66	我的自行车让朋友借走了。	My bike was borrowed by a friend.
+g4-67	我把银行卡密码忘了。	I forgot my bank card PIN.
+g4-68	我累死了。	I'm dead tired.
+g4-69	谁不认识他？	Who doesn't know him?
+g4-70	没有人不喜欢放假。	There is nobody who doesn't like holidays.
+g4-71	这个房间真够大的。	This room is really big.
+g4-72	天气一天比一天冷。	The weather is getting colder by the day.
+g4-73	在工作方面，他很有经验。	When it comes to work, he is very experienced.
+g4-74	为了梦想而努力的人值得我们学习。	We should learn from people who work hard for their dreams.
+g4-75	拿我来说，我每天都跑步。	Take me, for example: I run every day.
+g4-76	就是很难，我也要学。	Even if it is hard, I want to learn it.
+g4-77	他不吃饭也要看完。	He'll finish reading even if he doesn't eat.
+g4-78	她一字一句说得很清楚。	She says every word clearly.
+g4-79	那位老人无儿无女。	That old man has no children.
+g4-80	同学们有说有笑地走出了教室。	The students walked out of the classroom chatting and laughing.
+g4-81	别着急，我们有的是时间。	Don't worry, we have plenty of time.
+g4-82	他说不定已经到家了。	He may be home already.
+g4-83	我不怎么喜欢喝咖啡。	I don't much like coffee.
+g4-84	他没有直接拒绝，这就是说，你还有机会。	He didn't turn you down directly; that is to say, you still have a chance.
+g4-85	大家选他当经理。	Everyone chose him as manager.
+g4-86	明天我去不了。	I can't go tomorrow.
+g4-87	我保证再也不迟到了。	I promise never to be late again.
+g4-88	我怎么也想不起来他的名字。	I just can't think of his name.
+g4-89	有什么好害怕的？	What is there to be afraid of?
+g4-90	他是他，我是我。	He is he and I am I.
+g4-91	你去也得去，不去也得去。	You have to go, like it or not.
+g4-92	有什么想法，说就是了。	If you have an idea, just say it.
+g4-93	还大饭店呢，菜这么难吃。	Some big restaurant this is: the food is so bad.
+g4-94	我们只能走一步是一步。	We can only take it one step at a time.
+g4-95	我不饿，你吃你的吧。	I'm not hungry, you go ahead and eat.
+g4-96	让你休息你就休息。	When you are told to rest, just rest.
+g4-97	他病了，我说什么也得去看看他。	He's ill; I must go and see him, whatever happens.
+g4-98	买就买吧，也不太贵。	Fine, buy it then; it's not that expensive.
+g4-99	这些衣服便宜是便宜，就是质量不太好。	These clothes are cheap all right, but the quality isn't great.
+g5-1	一旦下雨，比赛就会停。	Once it rains, the match will stop.
+g5-2	他经常运动，因而身体很好。	He often exercises, so his health is good.
+g5-3	周末我或是看书，或是看电影。	At the weekend I either read or watch films.
+g5-4	买也好，不买也好，我都没意见。	Whether to buy or not, I have no opinion.
+g5-5	桌子上有苹果、香蕉以及西瓜。	There are apples, bananas and watermelons on the table.
+g5-6	再累，我也要完成工作。	However tired I am, I will finish the work.
+g5-7	没有水，就没有生命。	Without water, there is no life.
+g5-8	他每天跑步，为的是身体健康。	He runs every day in order to be healthy.
+g5-9	以学校为中心，附近有很多商店。	With the school as the centre, there are many shops nearby.
+g5-10	雨不但没停，反而更大了。	The rain did not stop; on the contrary, it got heavier.
+g5-11	要不我们明天再去吧？	Or shall we go again tomorrow?
+g5-12	他毕竟还是个孩子，别生气。	He is only a child after all; do not be angry.
+g5-13	我说今天会下雨，果然下雨了。	I said it would rain today, and sure enough it rained.
+g5-14	他居然忘了自己的生日。	He actually forgot his own birthday.
+g5-15	他今天似乎不太高兴。	He seems not very happy today.
+g5-16	从天气来看，明天会下雨。	Judging from the weather, it will rain tomorrow.
+g5-17	拿我来说，我每天都跑步。	Take me, for example: I run every day.
+g5-18	在我看来，这个计划太难了。	In my view, this plan is too hard.
+g5-19	总之，我们要努力学习。	In short, we must study hard.
+g5-20	活动到下周五为止。	The event runs until next Friday.
+g5-21	他凭努力考上了大学。	He got into university by working hard.
+g5-22	依据这个规定，大家都要早点来。	According to this rule, everyone must come early.
+g5-23	他靠写文章生活。	He lives by writing articles.
+g5-24	请将书放在桌子上。	Please put the book on the table.
+g5-25	这件事由他来做。	He will take care of this.
+g5-26	他所说的都是真的。	Everything he says is true.
+g5-27	这件事令人吃惊。	This matter is surprising.
+g5-28	我们彼此了解。	We understand each other.
+g5-29	事情就是如此。	That is how things are.
+g5-30	这个问题过于简单。	This question is too simple.
+g5-31	请稍等一下。	Please wait a moment.
+g5-32	今天够冷的，多穿一点儿吧。	It is quite cold today; wear a bit more.
+g5-33	你可要小心啊！	You must be careful!
+g5-34	比赛将要开始。	The match is about to start.
+g5-35	他时常去公园跑步。	He often goes to the park to run.
+g5-36	听到电话响，他立刻跑了过去。	Hearing the phone ring, he ran over at once.
+g5-37	天渐渐黑了。	It is getting dark.
+g5-38	她始终相信自己会成功。	She always believes she will succeed.
+g5-39	他连续三天没有睡觉。	He did not sleep for three days in a row.
+g5-40	我再次见到了老朋友。	I saw my old friend again.
+g5-41	此时，天已经黑了。	At this moment, it was already dark.
+g5-42	客人们陆续到了。	The guests arrived one after another.
+g5-43	今天简直太热了。	Today is simply too hot.
+g5-44	这件事绝对不能告诉别人。	This absolutely cannot be told to anyone.
+g5-45	我根本不知道这件事。	I do not know about this at all.
+g5-46	这个问题难以解决。	This problem is hard to solve.
+g5-47	我会尽力帮你。	I will do my best to help you.
+g5-48	万一下雨，我们就在家看电影。	In case it rains, we will watch a movie at home.
+g5-49	我再也不会相信他了。	I will not trust him any more.
+g5-50	这个字我怎么也写不好。	However hard I try, I do not manage to write this character well.
+g5-51	他在房间里走来走去。	He walks back and forth in the room.
+g5-52	他看着看着就睡着了。	He fell asleep while watching.
+g5-53	他说走就走，没有等我们。	He left the moment he said so, and did not wait for us.
+g5-54	他们有说有笑地走进了教室。	They walked into the classroom talking and laughing.
+g5-55	他坐也不是，站也不是，不知道该怎么办。	He does not know whether to sit or stand, and does not know what to do.
+g5-56	我不去，一来太远，二来我累了。	I am not going: first it is far, second I am tired.
+g5-57	看你累的，快去休息吧。	Look how tired you are; go and rest quickly.
+g5-58	急什么急？时间还早呢。	Why the hurry? It is still early.
+g5-59	什么钱不钱的，我们是朋友！	Never mind money; we are friends!
+g5-60	这可不得了！	This is serious!
+g5-61	这里的风景美极了。	The scenery here is extremely beautiful.
+g5-62	他高兴得跳了起来。	He was so happy that he jumped up.
+g5-63	明天我有事，去不了。	I have something on tomorrow, so I will not make it.
+g5-64	天气热起来了。	The weather is getting hot.
+g5-65	他有着丰富的经验。	He has rich experience.
+g5-66	他把我当作朋友。	He treats me as a friend.
+g5-67	问题解决了。	The problem has been solved.
+g5-68	我们班来了一位新同学。	A new classmate has joined our class.
+g5-69	他每天早上在公园里认真地跑步。	Every morning he runs seriously in the park.
+g5-70	他坐飞机去上海。	He goes to Shanghai by plane.
+g5-71	跟他相比，我的汉语差多了。	Compared with him, my Chinese is much worse.
+g5-72	他比我大三岁。	He is three years older than me.
+g5-73	他骑着一匹马。	He is riding a horse.
+g5-74	这件事的重要性不用多说。	The importance of this matter needs no more words.
+g5-75	欢迎来到本公司。	Welcome to our company.
+g5-76	他是我最好的朋友之一。	He is one of my best friends.
+g5-77	我不知道他是否同意。	I do not know whether he agrees.
+g5-78	你要小心，别上当。	You must be careful; do not be fooled.
+g5-79	哪怕只有一天，我也想去。	Even if it's only one day, I want to go.
+g5-80	不是光有目标就可以，还要行动起来。	You can't just have a goal; you also have to act.
+g5-81	明天八点，不见不散。	Tomorrow at eight; I'll wait until you come.
+g5-82	我新买的衣服被他给洗坏了。	My new clothes got ruined in the wash by him.
+g5-83	孩子把书包一扔，就跑出去玩了。	The child tossed his schoolbag down and ran out to play.
+g5-84	他把钱都买了衣服。	He spent all the money on clothes.
+g5-85	墙上挂有一张地图。	A map hangs on the wall.
+g5-86	这件事急不得。	This mustn't be rushed.
+g5-87	他没日没夜地工作。	He works day and night.
+g5-88	这些汉字写得大的大，小的小。	These characters are written some big, some small.
+g5-89	他高我一头。	He is a head taller than me.
+g5-90	这么小的病，用不着去医院。	It's such a small illness; no need to go to hospital.
+g5-91	打也打不得，说也说不得。	You mustn't hit him and you mustn't scold him.
+g5-92	好是它，坏也是它。	Good or bad, this is it.
+g5-93	闲着也是闲着，我来帮你吧。	Since I'm free anyway, let me help you.
+g5-94	不管怎么说，健康最重要。	Anyway, health matters most.
+g5-95	真有你的，这么难的题都做对了。	You're amazing: you even got such a hard question right.
+g5-96	票是免费的，不看白不看。	The tickets are free; it'd be a waste not to go.
+g5-97	想来想去，还是这个办法最好。	After thinking it over and over, this is still the best way.
+g5-98	父母说什么就是什么。	Whatever the parents say goes.

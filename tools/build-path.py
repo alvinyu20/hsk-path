@@ -36,6 +36,72 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+PENDING = os.environ.get('SHANLU_PENDING') == '1'
+PENDING_SCENES = set()
+for _f in ('speaking.json', 'l2/speaking.json', 'l3/speaking.json', 'l4/speaking.json', 'l5/speaking.json'):
+    for _x in json.load(open(os.path.join(ROOT, 'content', _f), encoding='utf-8'))['scenarios']:
+        if _x.get('pending'):
+            PENDING_SCENES.add(_x['id'])
+_SPOTS = None
+
+
+def grammar_needs(n):
+    """{('s'|'l', id): set of lesson ids}: the lessons of this level that teach the grammar each scene or passage of the level uses (GR2)."""
+    global _SPOTS
+    from grammar_spots import Spotter, corpus, points
+    if _SPOTS is None:
+        sp = Spotter()
+        les = {p['id']: p['lessons'] for p in points()}
+        lvl = {p['id']: p['level'] for p in points()}
+        _SPOTS = {}
+        for it in corpus(pending=PENDING):
+            need = set()
+            for zh, _ in it['lines']:
+                for pid, _sp in sp.find(zh):
+                    if lvl[pid] == it['level']:
+                        need.update(les[pid])
+            _SPOTS[(it['level'], it['kind'], it['id'])] = need
+    return {(k, i): v for (lv, k, i), v in _SPOTS.items() if lv == n}
+
+
+def place_after_grammar(n, units, report):
+    """A scene or passage also waits for the grammar lessons of its level that it uses: it moves to just after the last of them
+    (after any scene or passage already waiting there), so the grammar in it has been taught when you get to it."""
+    if n == 1:
+        return      # HSK 1 scenes and passages are set phrases met before their grammar lesson; from HSK 2 on the grammar comes first
+    need = grammar_needs(n)
+    def flat():
+        return [(u, i, st) for u in units for i, st in enumerate(u['stops'])]
+    for key, lessons in need.items():
+        if not lessons:
+            continue
+        f = flat()
+        at = [j for j, (u, i, st) in enumerate(f) if st['k'] == key[0] and st.get(key[0]) == key[1]]
+        if not at:
+            continue
+        g = [j for j, (u, i, st) in enumerate(f) if st['k'] == 'g' and st['g'] in lessons]
+        if not g or max(g) < at[0]:
+            continue
+        u0, i0, st0 = f[at[0]]
+        u0['stops'].remove(st0)
+        f = flat()
+        j = max(jj for jj, (u, i, st) in enumerate(f) if st['k'] == 'g' and st['g'] in lessons)
+        gl = f[j][2]['g']
+        run = 0     # at most two practice stops in a row: past two, it waits for the next stop after them (in the next unit if need be)
+        while j + 1 < len(f):
+            if f[j + 1][2]['k'] in ('s', 'l'):
+                run += 1
+            elif run >= 2:
+                run = 0
+            else:
+                break
+            j += 1
+        u1, i1, _ = f[j]
+        u1['stops'].insert(i1 + 1, st0)
+        report.append('  note: HSK %s %s "%s" moved after grammar lesson %s (it uses that grammar)' % (n, 'scene' if key[0] == 's' else 'passage', key[1], gl))
+
+
 def build_level(n, cfg, data, problems, report):
     pre = 'h%s' % n
     topics = {t['name']: t['words'] for t in data['topics']}
@@ -134,6 +200,8 @@ def build_level(n, cfg, data, problems, report):
             if isinstance(item, dict) and 's' in item:   # a speaking stop: one practice script, said out loud with Mingming
                 flush()
                 sid = item['s']
+                if sid not in scns and sid in PENDING_SCENES:   # still waiting for its review: left out unless SHANLU_PENDING=1
+                    continue
                 if sid not in scns:
                     problems.append('HSK %s: practice script "%s" does not exist' % (n, sid))
                     continue
@@ -214,6 +282,7 @@ def build_level(n, cfg, data, problems, report):
         while i + 1 < len(u['stops']) and u['stops'][i + 1]['k'] in ('s', 'l'):   # after any speaking scene or passage already waiting there
             i += 1
         u['stops'].insert(i + 1, lp)
+    place_after_grammar(n, units, report)
     for g in scns:
         if used_scns.get(g, 0) != 1:
             problems.append('HSK %s: practice script "%s" is in the path %d times (needs exactly 1)' % (n, g, used_scns.get(g, 0)))

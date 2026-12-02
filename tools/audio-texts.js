@@ -40,6 +40,7 @@ const add = (text, voice, group) => {
   const G = window[N + '_GRAMMAR'];
   const walkG = (o) => { if (!o || typeof o !== 'object') return; if (Array.isArray(o.examples)) o.examples.forEach((e) => add(e.zh, 'f', 'extra')); Object.keys(o).forEach((k) => { if (o[k] && typeof o[k] === 'object') walkG(o[k]); }); };
   walkG(G);
+  ((G || {}).points || []).forEach((p) => { if (p.anc && p.anc.zh) add(p.anc.zh, 'f', 'extra'); });   // GR1 anchor sentences (Review's "listen and say it" cards)
   // exams: only the listening parts (L1..L4) are spoken
   const EX = window[N + '_EXAM'];
   if (EX) Object.keys(EX).filter((k) => /^L\d/.test(k)).forEach((part) => {

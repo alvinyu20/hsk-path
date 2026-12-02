@@ -859,6 +859,127 @@
      "en": "Okay, then I will call you back in a while."
     }
    ]
+  },
+  {
+   "id": "movehelp",
+   "glyph": "搬",
+   "title": "Help a friend move",
+   "sub": "Moving, 5 turns",
+   "scene": "rent",
+   "goals": [
+    "Say you can manage and he can get on (得了, 你忙你的)",
+    "Accept that it is heavy (重就重吧)",
+    "Say books and clothes go apart (书是书，衣服是衣服…就是了)",
+    "Say it must be done today whatever happens (说什么也得)"
+   ],
+   "words": [
+    "整理",
+    "箱子",
+    "重",
+    "分开",
+    "加油"
+   ],
+   "ai": [
+    {
+     "zh": "你一个人搬得了这么多东西吗？",
+     "en": "Can you move this much stuff on your own?"
+    },
+    {
+     "zh": "我今天没事，就帮你吧。这个箱子够重的！",
+     "en": "I have nothing on today, so I will help you. This box is really heavy!"
+    },
+    {
+     "zh": "你的东西怎么这么多？这些书和衣服放在一起吗？",
+     "en": "Why do you have so many things? Do these books and clothes go together?"
+    },
+    {
+     "zh": "好吧，你让我放哪儿我就放哪儿。我们明天再搬吧？",
+     "en": "All right, I will put things wherever you tell me. Shall we move the rest tomorrow?"
+    },
+    {
+     "zh": "好，加油！",
+     "en": "Okay, let us go for it!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "搬得了，你忙你的吧。",
+     "en": "I can manage. You get on with your own things."
+    },
+    {
+     "zh": "重就重吧，我们慢慢搬。",
+     "en": "If it is heavy, so be it; we will move it slowly."
+    },
+    {
+     "zh": "书是书，衣服是衣服，你分开放就是了。",
+     "en": "Books are books and clothes are clothes; you just put them apart."
+    },
+    {
+     "zh": "今天说什么也得搬完，明天我要上班。",
+     "en": "Whatever happens it has to be done today; I have work tomorrow."
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "oldphone",
+   "glyph": "机",
+   "title": "The company phone",
+   "sub": "Work, 5 turns",
+   "scene": "dayoff",
+   "goals": [
+    "Say there is nothing to worry about (有什么好…的)",
+    "Say this hardly counts as a phone (还…呢)",
+    "Say you will use it like it or not (…也得…)",
+    "Say you will take it a day at a time (一天是一天)"
+   ],
+   "words": [
+    "手机",
+    "担心",
+    "公司",
+    "旧"
+   ],
+   "ai": [
+    {
+     "zh": "你看，公司给的这个手机便宜是便宜，就是太慢了。",
+     "en": "You see, this phone the company gave us is cheap all right, but it is too slow."
+    },
+    {
+     "zh": "它连照片都发不出去！",
+     "en": "It does not even send photos out!"
+    },
+    {
+     "zh": "可是我们没有别的办法，这是公司的规定。",
+     "en": "But we have no choice; it is the company's rule."
+    },
+    {
+     "zh": "也许明年公司会换新的。",
+     "en": "Maybe the company will change them for new ones next year."
+    },
+    {
+     "zh": "希望吧！",
+     "en": "Let us hope so!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "慢有什么好担心的？能打电话就行。",
+     "en": "What is there to worry about in it being slow? As long as it can make calls, that is fine."
+    },
+    {
+     "zh": "这还叫手机呢！",
+     "en": "And you call this a phone!"
+    },
+    {
+     "zh": "好吧，我喜欢也得用，不喜欢也得用。",
+     "en": "All right, I have to use it whether I like it or not."
+    },
+    {
+     "zh": "那我用一天是一天吧。",
+     "en": "Then I will just take it a day at a time."
+    }
+   ],
+   "pending": true
   }
  ],
  "phrases": [

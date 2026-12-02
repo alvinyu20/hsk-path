@@ -292,6 +292,18 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
     const o = Object.assign({ right: true }, opts || {});
     const st = await page.evaluate(() => { const a = window.shanlu; const it = a.state.rq[0]; return { it, kind: a.rKind(it) }; });
     if (st.kind === 'intro') { await page.locator('button', { hasText: 'Got it, ask me soon' }).click(); return st.kind; }
+    if (st.kind === 'gsay') {   // GR1 grammar anchor: hear it, say it, check yourself
+      await page.locator('button', { hasText: /^\s*Show it\s*$/ }).click();
+      await page.locator(o.right ? '.rev .fb-go' : '.rev .gsay-no').click();
+      return st.kind;
+    }
+    if (st.kind === 'gorder') {   // GR1 grammar anchor: put the tiles in order
+      const used = await page.evaluate((right) => { const q = window.shanlu.quizQs[0]; const toks = right ? q.toks : q.toks.slice().reverse(); const used = []; toks.forEach(t => { used.push(q.tiles.findIndex((x, j) => x === t && used.indexOf(j) < 0)); }); return used; }, o.right);
+      for (const i of used) await page.evaluate((i) => window.shanlu.pick(i), i);
+      await page.locator('button', { hasText: /^\s*Check\s*$/ }).click();
+      await page.locator('button', { hasText: /^\s*Continue\s*$/ }).click();
+      return st.kind;
+    }
     if (st.kind === 'flip') {
       await page.locator('button', { hasText: 'Show answer' }).click();
       await page.locator('.rates .rate').nth(o.right ? 2 : 0).click();

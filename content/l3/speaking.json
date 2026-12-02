@@ -799,6 +799,126 @@
      "en": "Okay, thank you."
     }
    ]
+  },
+  {
+   "id": "dinnerout",
+   "glyph": "请",
+   "title": "Take a friend to dinner",
+   "sub": "Eating out, 5 turns",
+   "scene": "weekend",
+   "goals": [
+    "Say she can eat whatever she wants (想…什么就…什么)",
+    "Say you have not eaten out for weeks (…没…了)",
+    "Tell her there is no rush (急什么啊)",
+    "Say the dishes here are famous (是…的)"
+   ],
+   "words": [
+    "请客",
+    "饭馆",
+    "着急",
+    "有名"
+   ],
+   "ai": [
+    {
+     "zh": "今天晚上我们吃什么？",
+     "en": "What shall we eat tonight?"
+    },
+    {
+     "zh": "真的？那我们去那家又便宜又好吃的饭馆吧。",
+     "en": "Really? Then let us go to that restaurant that is cheap and tasty."
+    },
+    {
+     "zh": "我们快走吧，那家饭馆六点就有很多人了。",
+     "en": "Let us go quickly; that restaurant is full of people by six."
+    },
+    {
+     "zh": "好吧。我们点两三个菜就行了。",
+     "en": "All right. Two or three dishes will do for us."
+    },
+    {
+     "zh": "太好了，我们走吧！",
+     "en": "Great, let us go!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "你想吃什么就吃什么，我请客。",
+     "en": "Eat whatever you want; it is my treat."
+    },
+    {
+     "zh": "好啊。我已经三个星期没去饭馆了。",
+     "en": "Sure. I have not been to a restaurant for three weeks."
+    },
+    {
+     "zh": "急什么啊？现在才五点。",
+     "en": "What is the rush? It is only five now."
+    },
+    {
+     "zh": "好的。这家饭馆的菜是很有名的。",
+     "en": "Okay. The dishes in this restaurant really are famous."
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "newterm",
+   "glyph": "学",
+   "title": "The new term",
+   "sub": "School, 5 turns",
+   "scene": "school",
+   "goals": [
+    "Say there are still problems with your studies (在…上)",
+    "Say you have to see the teacher tomorrow (得 děi)",
+    "Say where the tall boy comes from",
+    "Say the term started two weeks ago (…已经…了)"
+   ],
+   "words": [
+    "学期",
+    "习惯",
+    "办公室",
+    "男生"
+   ],
+   "ai": [
+    {
+     "zh": "新学期怎么样？你习惯了吗？",
+     "en": "How is the new term? Have you got used to it?"
+    },
+    {
+     "zh": "有问题应该问老师。",
+     "en": "If you have problems, you should ask the teacher."
+    },
+    {
+     "zh": "你认识我们班那个穿白色衣服的高个子男生吗？",
+     "en": "Do you know that tall boy in our class who wears white?"
+    },
+    {
+     "zh": "真的？开学多长时间了？我觉得过得很快。",
+     "en": "Really? How long has the term been going? I feel it went by fast."
+    },
+    {
+     "zh": "是啊，我们一起努力吧！",
+     "en": "Yes, let us work hard together!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "习惯了。不过在学习上，我还有很多问题。",
+     "en": "Yes. But with my studies I still have a lot of problems."
+    },
+    {
+     "zh": "对，我明天得去办公室找老师。",
+     "en": "Right, tomorrow I have to go to the office to see the teacher."
+    },
+    {
+     "zh": "认识，他是从南方来的，数学特别好。",
+     "en": "I do. He comes from the south and is especially good at maths."
+    },
+    {
+     "zh": "开学已经两个星期了。",
+     "en": "The term started two weeks ago."
+    }
+   ],
+   "pending": true
   }
  ],
  "phrases": [

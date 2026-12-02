@@ -230,10 +230,99 @@ def main():
                 die('gwrite-sit.tsv line %d: the situation is English only' % n_)
             if use_:
                 hit[0]['sit'] = f_[2].strip()
+    # anchor sentences (GR1): content/grammar-anchors.tsv = point id <TAB> Chinese <TAB> English; one per point, met in the daily word Review.
+    # Its tiles (for "rebuild it") are the colour parts of the same sentence when it is a lesson example, else its words with the point's own
+    # pieces marked (tools/grammar_spots.py); 3 to 7 tiles.
+    ANC = {}
+    for line in open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'content', 'grammar-anchors.tsv'), encoding='utf-8'):
+        if line.strip() and not line.startswith('#'):
+            f_ = line.rstrip('\n').split('\t')
+            ANC[f_[0]] = (f_[1], f_[2])
+    PARTS_BY_ZH = {}
+    for (lid_, zh_), parts_ in PARTS.items():
+        PARTS_BY_ZH.setdefault(zh_, parts_)
+    SPOT = []
+    def anchor(pid):
+        if pid not in ANC:
+            die('content/grammar-anchors.tsv has no line for %s (run tools/make-grammar-anchors.py)' % pid)
+        zh, en = ANC[pid]
+        s_, toks = sent(zh, en)
+        if not SPOT:
+            from grammar_spots import Spotter
+            SPOT.append(Spotter())
+        hit = SPOT[0].find(zh, only=[pid])
+        if not hit:
+            report_.append('  note: anchor of %s does not show the point to tools/grammar_spots.py: %s' % (pid, zh))
+        spans = hit[0][1] if hit else []
+        tiles = []
+        parts = PARTS_BY_ZH.get(zh)
+        if parts:
+            for pr in parts:
+                if re.fullmatch(r'[，。！？、：；,.!?]+', pr['t']):
+                    if tiles and pr['t'] not in '。！？.!?':
+                        tiles[-1][0] += pr['t']
+                    continue
+                tiles.append([pr['t'], pr['c']])
+        if tiles:      # cut each coloured piece further at the engine's word breaks (more pieces to order), keeping its colour
+            fine, at = [], 0
+            cuts, pos = set(), 0
+            for t_ in toks:
+                i_ = zh.find(t_, pos)
+                if i_ < 0:
+                    continue
+                cuts.add(i_); cuts.add(i_ + len(t_)); pos = i_ + len(t_)
+            for t_ in tiles:
+                i_ = zh.find(t_[0], at)
+                if i_ < 0:
+                    fine = None; break
+                st_ = i_
+                for j_ in range(i_ + 1, i_ + len(t_[0])):
+                    if j_ in cuts and not re.match(r'[，。！？、：；,.!?]', zh[j_]):
+                        fine.append([zh[st_:j_], t_[1]]); st_ = j_
+                fine.append([zh[st_:i_ + len(t_[0])], t_[1]]); at = i_ + len(t_[0])
+            if fine:
+                tiles = fine
+        if len(tiles) < 3:
+            tiles, at = [], 0
+            for t_ in toks:
+                i_ = zh.find(t_, at)
+                if i_ < 0:
+                    continue
+                k_ = any(a_ < i_ + len(t_) and i_ < b_ for a_, b_ in spans)
+                tiles.append([t_, 'k' if k_ else '']); at = i_ + len(t_)
+        if tiles:      # anything the tiles skipped (inner punctuation) goes back onto the tile before it
+            fixed, at = [], 0
+            for t_ in tiles:
+                i_ = zh.find(t_[0], at)
+                if i_ < 0:
+                    fixed = None; break
+                if i_ > at and fixed:
+                    fixed[-1][0] += zh[at:i_]
+                fixed.append([t_[0], t_[1]]); at = i_ + len(t_[0])
+            if fixed is None:
+                tiles = []
+            else:
+                fixed[-1][0] += zh[at:]; tiles = fixed
+        for i_ in range(len(tiles)):      # punctuation stays with the tile before it; the sentence's last mark is not a tile
+            m_ = re.match(r'^([，。！？、：；,.!?]+)(.*)$', tiles[i_][0])
+            if m_ and i_ > 0:
+                tiles[i_ - 1][0] += m_.group(1); tiles[i_][0] = m_.group(2)
+        tiles = [t_ for t_ in tiles if t_[0]]
+        if tiles:
+            tiles[-1][0] = re.sub(r'[。！？.!?]+$', '', tiles[-1][0])
+            tiles = [t_ for t_ in tiles if t_[0]]
+        while len(tiles) > 7:      # join the two shortest neighbours that are not the point itself
+            best = min((len(tiles[i][0]) + len(tiles[i + 1][0]) + (99 if 'k' in (tiles[i][1], tiles[i + 1][1]) else 0) + (30 if tiles[i][1] != tiles[i + 1][1] else 0), i) for i in range(len(tiles) - 1))[1]
+            tiles[best:best + 2] = [[tiles[best][0] + tiles[best + 1][0], tiles[best][1] or tiles[best + 1][1]]]
+        s_['tiles'] = tiles if len(tiles) >= 3 else []
+        return s_
+    report_ = []
     points = []
     for p_ in pts_in:
         nq = sum(len(ix) for ix in p_['src'].values()) + sum(1 for q_ in more_in if q_['p'] == p_['id'])
-        points.append(dict(id=p_['id'], title=p_['title'], lesson=LESSON_OF_PT[p_['id']], n=nq, write=WRITE.get(p_['id'], [])))
+        points.append(dict(id=p_['id'], title=p_['title'], lesson=LESSON_OF_PT[p_['id']], n=nq, write=WRITE.get(p_['id'], []), anc=anchor(p_['id'])))
+    for r_ in report_:
+        print(r_)
 
     out_path = levelcfg.data_path('grammar')
     with open(out_path, 'w', encoding='utf-8') as f:

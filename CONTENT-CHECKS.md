@@ -484,3 +484,9 @@ New: 591 Write it situations (HSK 4: 297, HSK 5: 294, three per point) and 89 HS
 - Situations whose English did not match the model answer: HSK 5 以…为… (now "you're taking the school as the centre"), 毕竟 (pronouns), 渐渐 ("life there" vs 这里 → "here"), X也不是，Y也不是 (already at the party vs 去 → an invitation you don't want to accept); HSK 4 从此 ("Shanghai" vs 这个城市 → "this city"), 叫/让 passive (unclear "he" → "point at your brother"), 有的是 (办法 is "ways to solve it", not "ideas"), 说什么也 ("whatever you say" vs 他说什么 → "whatever he is told").
 - Exam: R3 English "Why don't fish drown?" left over from an edit (the Chinese is 鸟为什么会飞), now "Why can birds fly?"; "over 60" → "aged 60 and over" (六十岁以上 includes 60); W1 我们公司他是最年轻的经理 also accepted.
 Everything else counts as approved; the `pending` marks are gone and all of it is live.
+
+### 1 Dec 2026, grammar coverage of scenes and passages (GR1, GR2)
+- Measured with `tools/report-grammar-coverage.py` (patterns in `content/grammar-spots.tsv`): before, the Path's scenes and passages used 35/42, 25/51, 21/75, 19/99, 14/98 of each level's grammar points. Write-up: `review/grammar-coverage-2026-12-01.md`.
+- Added 24 passages and 10 speaking scenes (all `pending`) that carry the missing points; with them every level is at 100%. Level, pinyin, meaning, tie and lexicon checks pass. Waivers: `passage:p4-grandpa:line0` (儿 in 无儿无女), `scenario:mumworry:you0` (一来…二来…). Reviewed reading: 上当 shàngdàng (`pinyin-reviewed.tsv`).
+- Packs: `review/chinese-ai-new-items/listening-passages-HSK*-gr.md` and `speaking-additions-gr-scenes.md`. Waiting for the DeepSeek reply.
+- 365 grammar anchors (`content/grammar-anchors.tsv`) come from already reviewed lesson examples (352), Write it model answers (10) and first model answers (3); not sent for review.
