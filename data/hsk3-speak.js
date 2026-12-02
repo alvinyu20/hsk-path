@@ -1153,6 +1153,166 @@ window.HSK3_SPEAK = {
     }
    ],
    "bad": "train"
+  },
+  {
+   "id": "dinnerout",
+   "glyph": "请",
+   "title": "Take a friend to dinner",
+   "sub": "Eating out, 5 turns",
+   "goals": [
+    "Say she can eat whatever she wants (想…什么就…什么)",
+    "Say you have not eaten out for weeks (…没…了)",
+    "Tell her there is no rush (急什么啊)",
+    "Tell her the food here really is good (是…的)"
+   ],
+   "words": [
+    {
+     "zh": "请客",
+     "py": "qǐngkè"
+    },
+    {
+     "zh": "饭馆",
+     "py": "fànguǎn"
+    },
+    {
+     "zh": "着急",
+     "py": "zháojí"
+    },
+    {
+     "zh": "有名",
+     "py": "yǒumíng"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "今天晚上我们吃什么？",
+     "py": "Jīntiān wǎnshang wǒmen chī shénme?",
+     "en": "What shall we eat tonight?"
+    },
+    {
+     "zh": "真的？那我们去那家又便宜又好吃的饭馆吧。",
+     "py": "Zhēn de? Nà wǒmen qù nà jiā yòu piányi yòu hǎochī de fànguǎn ba.",
+     "en": "Really? Then let us go to that restaurant that is cheap and tasty."
+    },
+    {
+     "zh": "我们快走吧，那家饭馆六点就有很多人了。",
+     "py": "Wǒmen kuài zǒu ba, nà jiā fànguǎn liù diǎn jiù yǒu hěn duō rén le.",
+     "en": "Let us go quickly; that restaurant is full of people by six."
+    },
+    {
+     "zh": "好吧。我们点两三个菜就行了。",
+     "py": "Hǎo ba. Wǒmen diǎn liǎng sān ge cài jiù xíng le.",
+     "en": "All right. Two or three dishes will do for us."
+    },
+    {
+     "zh": "太好了，我们走吧！",
+     "py": "Tài hǎo le, wǒmen zǒu ba!",
+     "en": "Great, let us go!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "你想吃什么就吃什么，我请客。",
+     "py": "Nǐ xiǎng chī shénme jiù chī shénme, wǒ qǐngkè.",
+     "en": "Eat whatever you want; it is my treat."
+    },
+    {
+     "zh": "好啊。我已经三个星期没去饭馆了。",
+     "py": "Hǎo a. Wǒ yǐjīng sān ge xīngqī méi qù fànguǎn le.",
+     "en": "Sure. I have not been to a restaurant for three weeks."
+    },
+    {
+     "zh": "急什么啊？现在才五点。",
+     "py": "Jí shénme a? Xiànzài cái wǔ diǎn.",
+     "en": "What is the rush? It is only five now."
+    },
+    {
+     "zh": "好的。你放心，这家饭馆的菜是很好吃的。",
+     "py": "Hǎo de. Nǐ fàngxīn, zhè jiā fànguǎn de cài shì hěn hǎochī de.",
+     "en": "Okay. You relax: the food in this restaurant really is good."
+    }
+   ],
+   "scene": "weekend"
+  },
+  {
+   "id": "newterm",
+   "glyph": "学",
+   "title": "The new term",
+   "sub": "School, 5 turns",
+   "goals": [
+    "Say there are still problems with your studies (在…上)",
+    "Say you have to see the teacher tomorrow (得 děi)",
+    "Say where the tall boy comes from",
+    "Say the term started two weeks ago (…已经…了)"
+   ],
+   "words": [
+    {
+     "zh": "学期",
+     "py": "xuéqī"
+    },
+    {
+     "zh": "习惯",
+     "py": "xíguàn"
+    },
+    {
+     "zh": "办公室",
+     "py": "bàngōngshì"
+    },
+    {
+     "zh": "男生",
+     "py": "nánshēng"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "新学期怎么样？你习惯了吗？",
+     "py": "Xīn xuéqī zěnmeyàng? Nǐ xíguàn le ma?",
+     "en": "How is the new term? Have you got used to it?"
+    },
+    {
+     "zh": "有问题应该问老师。",
+     "py": "Yǒu wèntí yīnggāi wèn lǎoshī.",
+     "en": "If you have problems, you should ask the teacher."
+    },
+    {
+     "zh": "你认识我们班那个穿白色衣服的高个子男生吗？",
+     "py": "Nǐ rènshi wǒmen bān nàge chuān báisè yīfu de gāo gèzi nánshēng ma?",
+     "en": "Do you know that tall boy in our class who wears white?"
+    },
+    {
+     "zh": "真的？开学多长时间了？我觉得过得很快。",
+     "py": "Zhēn de? Kāixué duō cháng shíjiān le? Wǒ juéde guò de hěn kuài.",
+     "en": "Really? How long has the term been going? I feel it went by fast."
+    },
+    {
+     "zh": "是啊，我们一起努力吧！",
+     "py": "Shì a, wǒmen yìqǐ nǔlì ba!",
+     "en": "Yes, let us work hard together!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "习惯了。不过在学习上，我还有很多问题。",
+     "py": "Xíguàn le. Bù guo zài xuéxí shàng, wǒ hái yǒu hěn duō wèntí.",
+     "en": "Yes. But with my studies I still have a lot of problems."
+    },
+    {
+     "zh": "对，我明天得去办公室找老师。",
+     "py": "Duì, wǒ míngtiān děi qù bàngōngshì zhǎo lǎoshī.",
+     "en": "Right, tomorrow I have to go to the office to see the teacher."
+    },
+    {
+     "zh": "认识，他是从南方来的，数学特别好。",
+     "py": "Rènshi, tā shì cóng nánfāng lái de, shùxué tèbié hǎo.",
+     "en": "I do. He comes from the south and is especially good at maths."
+    },
+    {
+     "zh": "开学已经两个星期了。",
+     "py": "Kāixué yǐjīng liǎng ge xīngqī le.",
+     "en": "The term started two weeks ago."
+    }
+   ],
+   "scene": "school"
   }
  ],
  "phrases": [

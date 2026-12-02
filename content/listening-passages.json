@@ -900,8 +900,7 @@
      ],
      "line": 4
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p2-family",
@@ -1988,8 +1987,7 @@
      ],
      "line": 7
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p2-trip",
@@ -2088,8 +2086,7 @@
      ],
      "line": 7
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p2-present",
@@ -2119,8 +2116,8 @@
     },
     {
      "s": "女",
-     "zh": "好。我还让妈妈做了很多饺子，你明天拿来吧。",
-     "en": "Okay. I also asked my mum to make lots of dumplings; you bring them over tomorrow."
+     "zh": "好。我还让妈妈做了很多饺子，你明天来吃吧。",
+     "en": "Okay. I also asked my mum to make lots of dumplings; you come over and eat some tomorrow."
     },
     {
      "s": "男",
@@ -2178,8 +2175,7 @@
      ],
      "line": 4
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p3-move",
@@ -3286,8 +3282,7 @@
      ],
      "line": 7
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p3-lostbag",
@@ -3386,8 +3381,7 @@
      ],
      "line": 8
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p3-running",
@@ -3476,8 +3470,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p3-university",
@@ -3566,8 +3559,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p3-neighbour",
@@ -3651,8 +3643,7 @@
      ],
      "line": 4
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-neighbour",
@@ -6068,8 +6059,8 @@
     },
     {
      "s": "女",
-     "zh": "不仅修了高速公路，而且有了火车站。",
-     "en": "Not only has a motorway been built, there is a railway station too."
+     "zh": "不仅修了高速公路，而且还修了火车站。",
+     "en": "Not only has a motorway been built, a railway station has been built too."
     },
     {
      "s": "女",
@@ -6122,8 +6113,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-newjob",
@@ -6217,8 +6207,7 @@
      ],
      "line": 7
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-keys",
@@ -6312,8 +6301,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-market",
@@ -6402,8 +6390,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-dumplings",
@@ -6497,8 +6484,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-race",
@@ -6587,8 +6573,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-teacher",
@@ -6677,8 +6662,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-grandpa",
@@ -6723,8 +6707,8 @@
     },
     {
      "s": "女",
-     "zh": "接着，我们几个邻居都给了他相同的建议。他说，就是我们天天说，他也不听。",
-     "en": "Then several of us neighbours all gave him the same advice. He said that even if we told him every day, he would not listen."
+     "zh": "接着，我们几个邻居都给了他相同的建议。可是就是我们天天说，他也不听。",
+     "en": "Then several of us neighbours all gave him the same advice. But even if we tell him every day, he does not listen."
     }
    ],
    "qs": [
@@ -6740,8 +6724,8 @@
      "line": 0
     },
     {
-     "zh": "张爷爷去年以后不做什么了？",
-     "en": "What has Grandpa Zhang stopped doing since last year?",
+     "zh": "张爷爷去年生病以后不做什么了？",
+     "en": "What has Grandpa Zhang stopped doing since he fell ill last year?",
      "opts": [
       "吸烟",
       "吃肉",
@@ -6772,8 +6756,7 @@
      ],
      "line": 7
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-grandpa",
@@ -9308,8 +9291,8 @@
     },
     {
      "s": "女",
-     "zh": "从去年的情况来看，公司已经连续三年赚钱了。",
-     "en": "Judging by last year, the company has made money 3 years in a row."
+     "zh": "从这几年的情况来看，公司已经连续三年赚钱了。",
+     "en": "Judging by the last few years, the company has made money 3 years in a row."
     },
     {
      "s": "男",
@@ -9318,8 +9301,8 @@
     },
     {
      "s": "女",
-     "zh": "对。现在它已经是本市最大的公司之一，名字也渐渐被大家熟悉了。",
-     "en": "Yes. It is now one of the biggest companies in the city, and its name is gradually becoming familiar to everyone."
+     "zh": "对。现在它已经是本市最大的公司之一，大家也渐渐熟悉了它的名字。",
+     "en": "Yes. It is now one of the biggest companies in the city, and people are gradually getting to know its name."
     }
    ],
    "qs": [
@@ -9363,12 +9346,11 @@
       "是本市最大的公司之一",
       "刚成立一年",
       "员工越来越少",
-      "没有名字"
+      "刚搬到本市"
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-trick",
@@ -9378,7 +9360,7 @@
    "lines": [
     {
      "s": "男",
-     "zh": "我昨天上当了！有人打电话说我得了大奖，让我先交五百块钱。",
+     "zh": "我昨天上当了！有人打电话说我得到了一个大奖，让我先交五百块钱。",
      "en": "I was taken in yesterday! Someone called and said I had won a big prize, and told me to pay 500 yuan first."
     },
     {
@@ -9447,7 +9429,7 @@
      "line": 4
     },
     {
-     "zh": "男的的钱能拿回来吗？",
+     "zh": "男的能把钱拿回来吗？",
      "en": "Can the man get his money back?",
      "opts": [
       "还不知道",
@@ -9457,8 +9439,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-mountain",
@@ -9473,7 +9454,7 @@
     },
     {
      "s": "男",
-     "zh": "山路一旦下雨就很危险。",
+     "zh": "一旦下雨，山路就很危险。",
      "en": "Once it rains, the mountain path gets dangerous."
     },
     {
@@ -9483,13 +9464,13 @@
     },
     {
      "s": "男",
-     "zh": "好吧。那我们尽量早点出发，路上不要走得过于快。",
-     "en": "All right. Then let us try to set off as early as possible, and not walk too fast on the way."
+     "zh": "好吧。那我们尽量早点出发，路上不要过于着急，走得慢一点。",
+     "en": "All right. Then let us try to set off as early as possible, not be in too much of a hurry on the way, and walk a bit slowly."
     },
     {
      "s": "女",
-     "zh": "累了就稍休息一下。再累也要坚持，我们始终走在一起。",
-     "en": "When we are tired, we rest a little. However tired we are, we keep going, and we stay together the whole way."
+     "zh": "累了就说一声，我们稍等一会儿再走。再累也要坚持，我们始终走在一起。",
+     "en": "When you are tired, just say so, and we will wait a little before going on. However tired we are, we keep going, and we stay together the whole way."
     },
     {
      "s": "男",
@@ -9524,7 +9505,7 @@
      "zh": "男的建议怎么走？",
      "en": "How does the man suggest they walk?",
      "opts": [
-      "不要走得过于快",
+      "走得慢一点",
       "走得快一点",
       "一个人走",
       "晚点出发"
@@ -9542,8 +9523,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-language",
@@ -9578,7 +9558,7 @@
     },
     {
      "s": "女",
-     "zh": "这是我自己的经验。到现在为止，我已经学了三年。总之，方法要依据自己的情况来选。",
+     "zh": "这是我自己的经验。到现在为止，我已经学了三年。总之，方法要根据自己的情况来选。",
      "en": "It is my own experience. Up to now I have studied for 3 years. In short, you should choose a method based on your own situation."
     }
    ],
@@ -9620,15 +9600,14 @@
      "zh": "女的觉得学习方法应该怎么选？",
      "en": "How does the woman think a method should be chosen?",
      "opts": [
-      "依据自己的情况",
+      "根据自己的情况",
       "跟别人一样",
       "听老师的",
       "看书上怎么说"
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-evening",
@@ -9694,15 +9673,15 @@
      "en": "Who has come to the house?",
      "opts": [
       "爸爸的老同学",
-      "男的的老师",
+      "他的老师",
       "邻居",
       "妈妈的朋友"
      ],
      "line": 4
     },
     {
-     "zh": "男的的伞怎么了？",
-     "en": "What happened to the son's umbrella?",
+     "zh": "那把伞怎么了？",
+     "en": "What happened to the umbrella?",
      "opts": [
       "被妈妈弄丢了",
       "坏了",
@@ -9722,8 +9701,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-trainlate",
@@ -9794,7 +9772,7 @@
       "等下一列火车",
       "给家人打电话"
      ],
-     "line": 3
+     "line": 4
     },
     {
      "zh": "男的觉得大家应该怎么做？",
@@ -9807,8 +9785,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-hotpot2",
@@ -9818,18 +9795,18 @@
    "lines": [
     {
      "s": "女",
-     "zh": "周末我们去吃火锅或是饺子？",
-     "en": "At the weekend shall we have hot pot or dumplings?"
+     "zh": "周末我们去吃火锅或是饺子，你看怎么样？",
+     "en": "At the weekend let us have hot pot or dumplings. What do you think?"
     },
     {
      "s": "男",
-     "zh": "火锅也好，饺子也好，我都喜欢。",
-     "en": "Hot pot or dumplings, I like both."
+     "zh": "火锅也好，饺子也好，我都喜欢。听说新开的那家饺子店不错，不尝不知道，我们去试试吧。",
+     "en": "Hot pot or dumplings, I like both. I hear the new dumpling shop is good. You never know until you taste it, so let us try it."
     },
     {
      "s": "女",
-     "zh": "上次吃完火锅以后，你反而胃不舒服。",
-     "en": "Last time, after hot pot, your stomach did not feel well instead."
+     "zh": "上次你说多吃点火锅会暖和一些，结果胃反而不舒服了。",
+     "en": "Last time you said eating lots of hot pot would warm you up, but instead your stomach did not feel well."
     },
     {
      "s": "男",
@@ -9843,14 +9820,14 @@
     },
     {
      "s": "男",
-     "zh": "对，没有健康就没有一切。不试不知道，那次以后我才明白。周六晚上六点见！",
-     "en": "Right: with no health, you have nothing. You do not know until you try; only after that time did I understand. See you at six on Saturday evening!"
+     "zh": "对，没有健康就没有一切。那次以后我才明白。周六晚上六点见！",
+     "en": "Right: with no health, you have nothing. Only after that time did I understand. See you at six on Saturday evening!"
     }
    ],
    "qs": [
     {
-     "zh": "女的想吃什么？",
-     "en": "What does the woman want to eat?",
+     "zh": "女的周末想吃什么？",
+     "en": "What does the woman want to eat at the weekend?",
      "opts": [
       "火锅或是饺子",
       "烤肉",
@@ -9892,8 +9869,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   }
  ]
 }

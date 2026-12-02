@@ -1069,6 +1069,90 @@ window.HSK1_SPEAK = {
     }
    ],
    "bad": "shop"
+  },
+  {
+   "id": "newstudent",
+   "glyph": "新",
+   "title": "First day at school",
+   "sub": "School, 4 turns",
+   "goals": [
+    "Say the school is a bit big (有点儿)",
+    "Ask if you may ask a question (能)",
+    "Ask which room your class is in",
+    "Thank her (对…好)"
+   ],
+   "words": [
+    {
+     "zh": "第",
+     "py": "dì"
+    },
+    {
+     "zh": "有点儿",
+     "py": "yǒudiǎnr"
+    },
+    {
+     "zh": "能",
+     "py": "néng"
+    },
+    {
+     "zh": "一下",
+     "py": "yíxià"
+    },
+    {
+     "zh": "房间",
+     "py": "fángjiān"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "你好！今天是你第一天来学校吗？",
+     "py": "Nǐ hǎo! Jīntiān shì nǐ dì yī tiān lái xuéxiào ma?",
+     "en": "Hello! Is today your first day at school?"
+    },
+    {
+     "zh": "你会说汉语吗？",
+     "py": "Nǐ huì shuō Hànyǔ ma?",
+     "en": "Can you speak Chinese?"
+    },
+    {
+     "zh": "可以，你问吧。",
+     "py": "Kěyǐ, nǐ wèn ba.",
+     "en": "Sure, you go ahead and ask."
+    },
+    {
+     "zh": "在那边。我们去看一下吧。",
+     "py": "Zài nàbiān. Wǒmen qù kàn yíxià ba.",
+     "en": "Over there. Let us go and have a look."
+    },
+    {
+     "zh": "不客气。你叫什么名字？",
+     "py": "Bú kèqi. Nǐ jiào shénme míngzi?",
+     "en": "You are welcome. What is your name?"
+    }
+   ],
+   "you": [
+    {
+     "zh": "是，这个学校有点儿大，我不知道去哪儿。",
+     "py": "Shì, zhège xuéxiào yǒudiǎnr dà, wǒ bù zhīdào qù nǎr.",
+     "en": "Yes. This school is a bit big; I do not know where to go."
+    },
+    {
+     "zh": "会一点儿。我能问你一个问题吗？",
+     "py": "Huì yìdiǎnr. Wǒ néng wèn nǐ yí ge wèntí ma?",
+     "en": "A little. Can I ask you a question?"
+    },
+    {
+     "zh": "请问，我们的汉语课在哪个房间？",
+     "py": "Qǐngwèn, wǒmen de Hànyǔ kè zài nǎge fángjiān?",
+     "en": "Excuse me, which room is our Chinese class in?"
+    },
+    {
+     "zh": "谢谢你，你对我真好！",
+     "py": "Xièxie nǐ, nǐ duì wǒ zhēn hǎo!",
+     "en": "Thank you, you are really good to me!"
+    }
+   ],
+   "scene": "intro"
   }
  ],
  "phrases": [

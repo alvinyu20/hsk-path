@@ -918,20 +918,19 @@
      "zh": "今天说什么也得搬完，明天我要上班。",
      "en": "Whatever happens it has to be done today; I have work tomorrow."
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "oldphone",
    "glyph": "机",
    "title": "The company phone",
    "sub": "Work, 5 turns",
-   "scene": "dayoff",
+   "scene": "meeting",
    "goals": [
     "Say there is nothing to worry about (有什么好…的)",
     "Say this hardly counts as a phone (还…呢)",
     "Say you will use it like it or not (…也得…)",
-    "Say you will take it a day at a time (一天是一天)"
+    "Say you will use it for as long as it lasts (一天是一天)"
    ],
    "words": [
     "手机",
@@ -975,11 +974,10 @@
      "en": "All right, I have to use it whether I like it or not."
     },
     {
-     "zh": "那我用一天是一天吧。",
-     "en": "Then I will just take it a day at a time."
+     "zh": "那我能用一天是一天吧。",
+     "en": "Then I will use it for as long as it lasts."
     }
-   ],
-   "pending": true
+   ]
   }
  ],
  "phrases": [

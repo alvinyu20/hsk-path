@@ -17,8 +17,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const open = async (id) => { await page.evaluate((id) => { const a = window.shanlu; a.go('speak'); a.pickScenario(window.HSK1_SPEAK.scenarios.findIndex(s => s.id === id)); }, id); await page.waitForTimeout(100); };
   await page.evaluate(() => { window.shanlu.go('speak'); window.shanlu.setState({ sview:'pick' }); }); await page.waitForTimeout(100);
   const cards = await page.locator('.spk-card').allInnerTexts();
-  check(cards.length === 10 && !cards.some(c => /bad day:/i.test(c)) && cards.some(c => /Order a drink[\s\S]*and a bad day/.test(c)), 'the places list has 10 places; the bad-day versions are not cards of their own, and a place that has one says so');
-  check(/0 of 10 places visited/.test(await text()), 'the count is of places (bad-day versions are not counted on their own)');
+  check(cards.length === 11 && !cards.some(c => /bad day:/i.test(c)) && cards.some(c => /Order a drink[\s\S]*and a bad day/.test(c)), 'the places list has 11 places; the bad-day versions are not cards of their own, and a place that has one says so');
+  check(/0 of 11 places visited/.test(await text()), 'the count is of places (bad-day versions are not counted on their own)');
   // a choice: say the second line; Mingming answers that one
   await open('fruit');
   await page.locator('button', { hasText: 'I said it' }).click();

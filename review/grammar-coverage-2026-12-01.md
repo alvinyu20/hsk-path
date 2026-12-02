@@ -17,7 +17,7 @@ Question (Alvin): do the Path's speaking scenes and listening passages use the g
 
 So mostly vocabulary: the scenes and passages were written around the word lists, and the grammar that showed up did so by chance (mostly the basic points).
 
-## What was added (pending until the DeepSeek review)
+## What was added (reviewed by DeepSeek, live 1 Dec)
 24 passages and 10 speaking scenes, each written to carry several of the missing points of its level while staying inside the level's word list (the usual level, pinyin, English-meaning and tie checks all pass):
 - Passages: HSK 1 p1-firstday; HSK 2 p2-newflat, p2-trip, p2-present; HSK 3 p3-roommate, p3-lostbag, p3-running, p3-university, p3-neighbour; HSK 4 p4-hometown, p4-newjob, p4-keys, p4-market, p4-dumplings, p4-race, p4-teacher, p4-grandpa; HSK 5 p5-startup, p5-trick, p5-mountain, p5-language, p5-evening, p5-trainlate, p5-hotpot2.
 - Scenes: HSK 1 newstudent; HSK 2 classmate; HSK 3 dinnerout, newterm; HSK 4 movehelp, oldphone; HSK 5 roommate5, mumworry, kidsparty, freetickets. Scene goals name the pattern to use (e.g. "Thank her (对…好)").

@@ -202,7 +202,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   await nav('Speak');
   check((await page.locator('.subnav button', { hasText: 'Talk with AI' }).count()) === 1 && (await page.locator('.subnav button.on', { hasText: 'Speaking' }).count()) === 1, 'Speak has Speaking and Talk with AI in its strip at HSK 2');
   const scn = await page.evaluate(() => window.HSK2_SPEAK.scenarios.filter(s => !s.bad).map(s => s.title));
-  check(scn.length === 10 && (await text()).includes('Ask the way') && (await text()).includes('Order at a café'), 'the ten HSK 2 scripts are listed (bad-day versions apart)');
+  check(scn.length === 11 && (await text()).includes('Ask the way') && (await text()).includes('Order at a café'), 'the eleven HSK 2 scripts are listed (bad-day versions apart)');
   await page.locator('.spk-card').first().click();
   await page.locator('button', { hasText: 'I said it' }).first().click();
   check((await text()).includes('请问，车站在哪') || (await text()).includes('请问，车站在哪里'), 'an HSK 2 script plays: the first line of the first scenario shows after "I said it"');

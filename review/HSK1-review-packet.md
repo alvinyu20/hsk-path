@@ -702,6 +702,18 @@ Examples:
 - Learner: 两百块也太贵了。谢谢，再见！  — Even 200 yuan is too expensive. Thanks, goodbye!
 - Speaker: 好吧，再见！  — All right, goodbye!
 
+### First day at school
+
+- Speaker: 你好！今天是你第一天来学校吗？  — Hello! Is today your first day at school?
+- Learner: 是，这个学校有点儿大，我不知道去哪儿。  — Yes. This school is a bit big; I do not know where to go.
+- Speaker: 你会说汉语吗？  — Can you speak Chinese?
+- Learner: 会一点儿。我能问你一个问题吗？  — A little. Can I ask you a question?
+- Speaker: 可以，你问吧。  — Sure, you go ahead and ask.
+- Learner: 请问，我们的汉语课在哪个房间？  — Excuse me, which room is our Chinese class in?
+- Speaker: 在那边。我们去看一下吧。  — Over there. Let us go and have a look.
+- Learner: 谢谢你，你对我真好！  — Thank you, you are really good to me!
+- Speaker: 不客气。你叫什么名字？  — You are welcome. What is your name?
+
 ## 4. Listening clips and what to listen for
 
 1. 你好，我叫小明。  Nǐ hǎo, wǒ jiào Xiǎomíng.  — Hello, my name is Xiaoming.

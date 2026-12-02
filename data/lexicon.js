@@ -242,5 +242,6 @@ window.SHANLU_LEXICON = {
 "国内": "guónèi",
 "坏事": "huàishì",
 "照相机": "zhàoxiàngjī",
-"半路": "bànlù"
+"半路": "bànlù",
+"山路": "shānlù"
 };

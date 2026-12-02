@@ -1321,6 +1321,326 @@ window.HSK5_SPEAK = {
     }
    ],
    "bad": "repair"
+  },
+  {
+   "id": "roommate5",
+   "glyph": "吵",
+   "title": "A noisy roommate",
+   "sub": "Living together, 5 turns",
+   "goals": [
+    "Say you cannot sleep however you try (怎么也…不)",
+    "Say he plays the moment he feels like it (说玩就玩)",
+    "Say you thought it over and will move (想来想去)",
+    "Say you used to chat and laugh, but never again (有说有笑, 再也不)"
+   ],
+   "words": [
+    {
+     "zh": "吵",
+     "py": "chǎo"
+    },
+    {
+     "zh": "游戏",
+     "py": "yóuxì"
+    },
+    {
+     "zh": "可惜",
+     "py": "kěxī"
+    },
+    {
+     "zh": "陪",
+     "py": "péi"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "你看上去很累，怎么了？",
+     "py": "Nǐ kàn shàngqù hěn lèi, zěnme le?",
+     "en": "You look tired. What is wrong?"
+    },
+    {
+     "zh": "你跟他说过吗？",
+     "py": "Nǐ gēn tā shuō guo ma?",
+     "en": "Have you talked to him about it?"
+    },
+    {
+     "zh": "那你打算怎么办？",
+     "py": "Nà nǐ dǎsuan zěnmebàn?",
+     "en": "So what are you going to do?"
+    },
+    {
+     "zh": "你们以前不是关系很好吗？",
+     "py": "Nǐmen yǐqián bú shì guānxi hěn hǎo ma?",
+     "en": "Weren't you two on good terms before?"
+    },
+    {
+     "zh": "真可惜。我陪你去找房子吧。",
+     "py": "Zhēn kěxī. Wǒ péi nǐ qù zhǎo fángzi ba.",
+     "en": "What a pity. I will go with you to look for a flat."
+    }
+   ],
+   "you": [
+    {
+     "zh": "跟我一起住的朋友每天晚上玩游戏，太吵了，我怎么也睡不着。",
+     "py": "Gēn wǒ yìqǐ zhù de péngyou měitiān wǎnshang wán yóuxì, tài chǎo le, wǒ zěnme yě shuì bù zháo.",
+     "en": "The friend I live with plays games every night. It is so noisy that I cannot sleep however I try."
+    },
+    {
+     "zh": "说过。可是他说玩就玩，从来不管别人，真够烦的。",
+     "py": "Shuō guo. Kěshì tā shuō wán jiù wán, cónglái bùguǎn biérén, zhēn gòu fán de.",
+     "en": "I have. But he plays the moment he feels like it and never thinks about anyone else. It is really annoying."
+    },
+    {
+     "zh": "我想来想去，还是搬出去吧。",
+     "py": "Wǒ xiǎng lái xiǎng qù, háishi bān chūqù ba.",
+     "en": "I have thought it over and over; I had better move out."
+    },
+    {
+     "zh": "以前我们每天有说有笑的，现在我再也不想跟他住了。",
+     "py": "Yǐqián wǒmen měitiān yǒu shuō yǒu xiào de, xiànzài wǒ zài yě bù xiǎng gēn tā zhù le.",
+     "en": "We used to chat and laugh every day; now I never want to live with him again."
+    }
+   ],
+   "scene": "repair"
+  },
+  {
+   "id": "mumworry",
+   "glyph": "妈",
+   "title": "Mum is worried",
+   "sub": "Family, 5 turns",
+   "goals": [
+    "Give two reasons you are busy (一来…二来)",
+    "Brush off the tiredness (累什么累, 好得很)",
+    "Say you can neither eat nor not eat (…也不是，…也不是)",
+    "Promise to eat first"
+   ],
+   "words": [
+    {
+     "zh": "不得了",
+     "py": "bùdéliǎo"
+    },
+    {
+     "zh": "考试",
+     "py": "kǎoshì"
+    },
+    {
+     "zh": "身体",
+     "py": "shēntǐ"
+    },
+    {
+     "zh": "年轻",
+     "py": "niánqīng"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "看你忙的，连饭都不吃了！",
+     "py": "Kàn nǐ máng de, lián fàn dōu bù chī le!",
+     "en": "Look how busy you are; you are not even eating!"
+    },
+    {
+     "zh": "再忙也要吃饭。你没日没夜地工作，身体就会出问题的。",
+     "py": "Zài máng yě yào chī fàn. Nǐ méi rì méi yè de gōngzuò, shēntǐ jiù huì chū wèntí de.",
+     "en": "However busy you are, you must eat. You work day and night with no rest; your health will suffer."
+    },
+    {
+     "zh": "你总是这样，什么累不累的，身体不好就不得了了。",
+     "py": "Nǐ zǒngshì zhèyàng, shénme lèi bú lèi de, shēntǐ bù hǎo jiù bùdéliǎo le.",
+     "en": "You are always like this, tired or not tired: if your health goes, it will be terrible."
+    },
+    {
+     "zh": "工作可以等一会儿，饭先吃了再说。",
+     "py": "Gōngzuò kěyǐ děng yíhuìr, fàn xiān chī le zàishuō.",
+     "en": "The work can wait a bit; eat first, then we will see."
+    },
+    {
+     "zh": "这才对。",
+     "py": "Zhè cái duì.",
+     "en": "That is more like it."
+    }
+   ],
+   "you": [
+    {
+     "zh": "妈妈，一来我工作很多，二来马上要考试了。",
+     "py": "Māma, yì lái wǒ gōngzuò hěn duō, èr lái mǎshàng yào kǎoshì le.",
+     "en": "Mum, for one thing I have a lot of work, and for another I have an exam soon."
+    },
+    {
+     "zh": "累什么累，我年轻，身体好得很！",
+     "py": "Lèi shénme lèi, wǒ niánqīng, shēntǐ hǎo de hěn!",
+     "en": "Tired, my foot! I am young, and I am perfectly healthy!"
+    },
+    {
+     "zh": "好吧，可是我现在吃也不是，不吃也不是，工作还没做完呢。",
+     "py": "Hǎo ba, kěshì wǒ xiànzài chī yě bú shì, bù chī yě bú shì, gōngzuò hái méi zuò wán ne.",
+     "en": "All right, but right now eating is wrong and not eating is wrong too; my work is not done yet."
+    },
+    {
+     "zh": "好，我听你的，先吃饭。",
+     "py": "Hǎo, wǒ tīng nǐ de, xiān chī fàn.",
+     "en": "Okay, I will do as you say and eat first."
+    }
+   ],
+   "scene": "bank"
+  },
+  {
+   "id": "kidsparty",
+   "glyph": "孩",
+   "title": "A house full of children",
+   "sub": "Family, 5 turns",
+   "goals": [
+    "Say the children are big and small (大的大，小的小)",
+    "Say your brother is a head taller (高我一头)",
+    "Say you can neither hit nor scold him (打也打不得)",
+    "Say you are free anyway (闲着也是闲着)"
+   ],
+   "words": [
+    {
+     "zh": "热闹",
+     "py": "rènao"
+    },
+    {
+     "zh": "打破",
+     "py": "dǎpò"
+    },
+    {
+     "zh": "骂",
+     "py": "mà"
+    },
+    {
+     "zh": "闲",
+     "py": "xián"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "今天家里来了这么多孩子，真热闹！",
+     "py": "Jīntiān jiā lǐ lái le zhème duō háizi, zhēn rènao!",
+     "en": "So many children here today; it is really lively!"
+    },
+    {
+     "zh": "你弟弟长得真高！",
+     "py": "Nǐ dìdi zhǎng de zhēn gāo!",
+     "en": "Your younger brother is really tall!"
+    },
+    {
+     "zh": "他刚才把杯子打破了，你不说他吗？",
+     "py": "Tā gāngcái bǎ bēizi dǎpò le, nǐ bù shuō tā ma?",
+     "en": "He broke a cup just now. Aren't you going to tell him off?"
+    },
+    {
+     "zh": "那我帮你洗碗吧？",
+     "py": "Nà wǒ bāng nǐ xǐ wǎn ba?",
+     "en": "Then shall I help you wash the dishes?"
+    },
+    {
+     "zh": "好，那我去陪孩子们玩。",
+     "py": "Hǎo, nà wǒ qù péi háizimen wán.",
+     "en": "Okay, then I will go and play with the children."
+    }
+   ],
+   "you": [
+    {
+     "zh": "是啊，大的大，小的小，到处跑。",
+     "py": "Shì a, dà de dà, xiǎo de xiǎo, dàochù pǎo.",
+     "en": "Yes, big ones and small ones, running everywhere."
+    },
+    {
+     "zh": "他才十五岁，就高我一头了。",
+     "py": "Tā cái shíwǔ suì, jiù gāo wǒ yì tóu le.",
+     "en": "He is only 15 and already a head taller than me."
+    },
+    {
+     "zh": "今天他过生日，打也打不得，骂也骂不得。",
+     "py": "Jīntiān tā guò shēngrì, dǎ yě dǎ bù de, mà yě mà bù de.",
+     "en": "It is his birthday today; I must not hit him and must not scold him."
+    },
+    {
+     "zh": "用不着，反正我闲着也是闲着。",
+     "py": "Yòngbuzháo, fǎnzhèng wǒ xián zhe yě shì xián zhe.",
+     "en": "No need. I am free anyway, so it is no trouble."
+    }
+   ],
+   "scene": "bank"
+  },
+  {
+   "id": "freetickets",
+   "glyph": "票",
+   "title": "Free film tickets",
+   "sub": "Going out, 5 turns",
+   "goals": [
+    "Say it would be a waste not to go (不去白不去)",
+    "Say it is worth it anyway (不管怎么说)",
+    "Praise her for the best seats (真有你的)",
+    "Let her choose the food (什么就是什么)"
+   ],
+   "words": [
+    {
+     "zh": "免费",
+     "py": "miǎnfèi"
+    },
+    {
+     "zh": "值得",
+     "py": "zhídé"
+    },
+    {
+     "zh": "座位",
+     "py": "zuòwèi"
+    },
+    {
+     "zh": "火锅",
+     "py": "huǒguō"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "公司给了两张免费的电影票，你去吗？",
+     "py": "Gōngsī gěi le liǎng zhāng miǎnfèi de diànyǐng piào, nǐ qù ma?",
+     "en": "The company gave out two free film tickets. Are you going?"
+    },
+    {
+     "zh": "可是很多人说那个电影不好看。",
+     "py": "Kěshì hěn duō rén shuō nàge diànyǐng bù hǎokàn.",
+     "en": "But lots of people say that film is not good."
+    },
+    {
+     "zh": "好吧，好是它，坏也是它，就看这个。我已经换好票了，座位是今天晚上最好的。",
+     "py": "Hǎo ba, hǎo shì tā, huài yě shì tā, jiù kàn zhège. Wǒ yǐjīng huàn hǎo piào le, zuòwèi shì jīntiān wǎnshang zuìhǎo de.",
+     "en": "All right, good or bad, it is this one we see. I have already changed the tickets; the seats are the best for tonight."
+    },
+    {
+     "zh": "看完电影你想吃什么？",
+     "py": "Kàn wán diànyǐng nǐ xiǎng chī shénme?",
+     "en": "What do you want to eat after the film?"
+    },
+    {
+     "zh": "那就吃火锅吧，就这么定了！",
+     "py": "Nà jiù chī huǒguō ba, jiù zhème dìng le!",
+     "en": "Then let us have hot pot. That is settled!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "免费的？不去白不去！",
+     "py": "Miǎnfèi de? Bú qù bái bú qù!",
+     "en": "Free? It would be a waste not to go!"
+    },
+    {
+     "zh": "不管怎么说，免费的电影值得看。",
+     "py": "Bùguǎn zěnme shuō, miǎnfèi de diànyǐng zhídé kàn.",
+     "en": "Anyway, a free film is worth seeing."
+    },
+    {
+     "zh": "真有你的！",
+     "py": "Zhēn yǒu nǐ de!",
+     "en": "You are amazing!"
+    },
+    {
+     "zh": "听你的，你说什么就是什么。",
+     "py": "Tīng nǐ de, nǐ shuō shénme jiùshì shénme.",
+     "en": "Up to you; whatever you say goes."
+    }
+   ],
+   "scene": "repair"
   }
  ],
  "phrases": [

@@ -1237,6 +1237,170 @@ window.HSK4_SPEAK = {
     }
    ],
    "bad": "booking"
+  },
+  {
+   "id": "movehelp",
+   "glyph": "搬",
+   "title": "Help a friend move",
+   "sub": "Moving, 5 turns",
+   "goals": [
+    "Say you can manage and he can get on (得了, 你忙你的)",
+    "Accept that it is heavy (重就重吧)",
+    "Say books and clothes go apart (书是书，衣服是衣服…就是了)",
+    "Say it must be done today whatever happens (说什么也得)"
+   ],
+   "words": [
+    {
+     "zh": "整理",
+     "py": "zhěnglǐ"
+    },
+    {
+     "zh": "箱子",
+     "py": "xiāngzi"
+    },
+    {
+     "zh": "重",
+     "py": "zhòng"
+    },
+    {
+     "zh": "分开",
+     "py": "fēnkāi"
+    },
+    {
+     "zh": "加油",
+     "py": "jiāyóu"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "你一个人搬得了这么多东西吗？",
+     "py": "Nǐ yí ge rén bān de le zhème duō dōngxi ma?",
+     "en": "Can you move this much stuff on your own?"
+    },
+    {
+     "zh": "我今天没事，就帮你吧。这个箱子够重的！",
+     "py": "Wǒ jīntiān méishì, jiù bāng nǐ ba. Zhège xiāngzi gòu zhòng de!",
+     "en": "I have nothing on today, so I will help you. This box is really heavy!"
+    },
+    {
+     "zh": "你的东西怎么这么多？这些书和衣服放在一起吗？",
+     "py": "Nǐ de dōngxi zěnme zhème duō? Zhèxiē shū hé yīfu fàng zài yìqǐ ma?",
+     "en": "Why do you have so many things? Do these books and clothes go together?"
+    },
+    {
+     "zh": "好吧，你让我放哪儿我就放哪儿。我们明天再搬吧？",
+     "py": "Hǎo ba, nǐ ràng wǒ fàng nǎr wǒ jiù fàng nǎr. Wǒmen míngtiān zài bān ba?",
+     "en": "All right, I will put things wherever you tell me. Shall we move the rest tomorrow?"
+    },
+    {
+     "zh": "好，加油！",
+     "py": "Hǎo, jiāyóu!",
+     "en": "Okay, let us go for it!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "搬得了，你忙你的吧。",
+     "py": "Bān de liǎo, nǐ máng nǐ de ba.",
+     "en": "I can manage. You get on with your own things."
+    },
+    {
+     "zh": "重就重吧，我们慢慢搬。",
+     "py": "Zhòng jiù zhòng ba, wǒmen mànmàn bān.",
+     "en": "If it is heavy, so be it; we will move it slowly."
+    },
+    {
+     "zh": "书是书，衣服是衣服，你分开放就是了。",
+     "py": "Shū shì shū, yīfu shì yīfu, nǐ fēnkāi fàng jiùshì le.",
+     "en": "Books are books and clothes are clothes; you just put them apart."
+    },
+    {
+     "zh": "今天说什么也得搬完，明天我要上班。",
+     "py": "Jīntiān shuō shénme yě děi bān wán, míngtiān wǒ yào shàngbān.",
+     "en": "Whatever happens it has to be done today; I have work tomorrow."
+    }
+   ],
+   "scene": "rent"
+  },
+  {
+   "id": "oldphone",
+   "glyph": "机",
+   "title": "The company phone",
+   "sub": "Work, 5 turns",
+   "goals": [
+    "Say there is nothing to worry about (有什么好…的)",
+    "Say this hardly counts as a phone (还…呢)",
+    "Say you will use it like it or not (…也得…)",
+    "Say you will use it for as long as it lasts (一天是一天)"
+   ],
+   "words": [
+    {
+     "zh": "手机",
+     "py": "shǒujī"
+    },
+    {
+     "zh": "担心",
+     "py": "dānxīn"
+    },
+    {
+     "zh": "公司",
+     "py": "gōngsī"
+    },
+    {
+     "zh": "旧",
+     "py": "jiù"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "你看，公司给的这个手机便宜是便宜，就是太慢了。",
+     "py": "Nǐ kàn, gōngsī gěi de zhège shǒujī piányi shì piányi, jiùshì tài màn le.",
+     "en": "You see, this phone the company gave us is cheap all right, but it is too slow."
+    },
+    {
+     "zh": "它连照片都发不出去！",
+     "py": "Tā lián zhàopiàn dōu fā bù chūqù!",
+     "en": "It does not even send photos out!"
+    },
+    {
+     "zh": "可是我们没有别的办法，这是公司的规定。",
+     "py": "Kěshì wǒmen méiyǒu biéde bànfǎ, zhè shì gōngsī de guīdìng.",
+     "en": "But we have no choice; it is the company's rule."
+    },
+    {
+     "zh": "也许明年公司会换新的。",
+     "py": "Yěxǔ míngnián gōngsī huì huàn xīn de.",
+     "en": "Maybe the company will change them for new ones next year."
+    },
+    {
+     "zh": "希望吧！",
+     "py": "Xīwàng ba!",
+     "en": "Let us hope so!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "慢有什么好担心的？能打电话就行。",
+     "py": "Màn yǒu shénme hǎo dānxīn de? Néng dǎ diànhuà jiù xíng.",
+     "en": "What is there to worry about in it being slow? As long as it can make calls, that is fine."
+    },
+    {
+     "zh": "这还叫手机呢！",
+     "py": "Zhè hái jiào shǒujī ne!",
+     "en": "And you call this a phone!"
+    },
+    {
+     "zh": "好吧，我喜欢也得用，不喜欢也得用。",
+     "py": "Hǎo ba, wǒ xǐhuan yě děi yòng, bù xǐhuan yě děi yòng.",
+     "en": "All right, I have to use it whether I like it or not."
+    },
+    {
+     "zh": "那我能用一天是一天吧。",
+     "py": "Nà wǒ néng yòng yì tiān shì yì tiān ba.",
+     "en": "Then I will use it for as long as it lasts."
+    }
+   ],
+   "scene": "meeting"
   }
  ],
  "phrases": [

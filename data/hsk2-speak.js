@@ -1069,6 +1069,86 @@ window.HSK2_SPEAK = {
     }
    ],
    "bad": "airport"
+  },
+  {
+   "id": "classmate",
+   "glyph": "同",
+   "title": "A new classmate",
+   "sub": "School, 5 turns",
+   "goals": [
+    "Say when you came (是…的)",
+    "Say your home town is as big as here (有…这么)",
+    "Say your friend speaks better (比 with 得)",
+    "Say you go the moment class ends (一…就)"
+   ],
+   "words": [
+    {
+     "zh": "同学",
+     "py": "tóngxué"
+    },
+    {
+     "zh": "觉得",
+     "py": "juéde"
+    },
+    {
+     "zh": "经常",
+     "py": "jīngcháng"
+    },
+    {
+     "zh": "运动",
+     "py": "yùndòng"
+    }
+   ],
+   "ai": [
+    {
+     "zh": "你好！你是新来的同学吧？你是什么时候来的？",
+     "py": "Nǐ hǎo! Nǐ shì xīn lái de tóngxué ba? Nǐ shì shénme shíhou lái de?",
+     "en": "Hi! You are the new classmate, right? When did you come?"
+    },
+    {
+     "zh": "你觉得这儿怎么样？",
+     "py": "Nǐ juéde zhèr zěnmeyàng?",
+     "en": "What do you think of this place?"
+    },
+    {
+     "zh": "你汉语说得很好！",
+     "py": "Nǐ Hànyǔ shuō de hěn hǎo!",
+     "en": "You speak Chinese very well!"
+    },
+    {
+     "zh": "下课了你经常做什么？",
+     "py": "Xiàkè le nǐ jīngcháng zuò shénme?",
+     "en": "What do you usually do when class is over?"
+    },
+    {
+     "zh": "那我们明天一起去吧！",
+     "py": "Nà wǒmen míngtiān yìqǐ qù ba!",
+     "en": "Then let us go together tomorrow!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "我是上个星期来的。",
+     "py": "Wǒ shì shàng ge xīngqī lái de.",
+     "en": "I came last week."
+    },
+    {
+     "zh": "我觉得这儿很好。我家那儿有这儿这么大，但是没有这儿这么冷。",
+     "py": "Wǒ juéde zhèr hěn hǎo. Wǒ jiā nàr yǒu zhèr zhème dà, dànshì méiyǒu zhèr zhème lěng.",
+     "en": "I think it is great here. My home town is as big as this, but not as cold."
+    },
+    {
+     "zh": "谢谢，但是我朋友说得比我好多了。",
+     "py": "Xièxie, dànshì wǒ péngyou shuō de bǐ wǒ hǎo duō le.",
+     "en": "Thanks, but my friend speaks much better than me."
+    },
+    {
+     "zh": "我一下课就去运动。",
+     "py": "Wǒ yí xiàkè jiù qù yùndòng.",
+     "en": "I go and do sport the moment class ends."
+    }
+   ],
+   "scene": "exam"
   }
  ],
  "phrases": [
