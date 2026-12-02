@@ -4451,3 +4451,7 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .lpsg-row .ic{flex:0 0 auto;width:20px;height:20px;color:var(--muted)}
 .lpsg-left{margin:10px 0 0;font-size:15px}
 .app.am .lab-main > .lpsg{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+@media (max-width:374px){   /* small phones: the five labels no longer fit side by side, so Dialogues gets its own row */
+  .seg2.labtiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .seg2.labtiles button:last-child,.app.am .lab-main > .seg2.labtiles button:last-child{grid-column:1/-1;flex-direction:row;gap:8px;padding:6px 10px}
+}

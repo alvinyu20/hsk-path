@@ -29,6 +29,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(/more are waiting on your HSK 1 Path/.test(L.left), 'it says how many are still waiting on the Path (' + L.left.trim() + ')');
 
   // the five tiles fit side by side on a phone, labels inside their tiles
+  await page.evaluate(() => document.fonts.ready);
   const fit = await page.evaluate(() => [...document.querySelectorAll('.labtiles button')].map(b => { const r = b.getBoundingClientRect(), t = b.querySelector('b').getBoundingClientRect(); return { top: Math.round(r.top), ok: t.left >= r.left - 1 && t.right <= r.right + 1 && r.right <= innerWidth }; }));
   check(fit.length === 5 && fit.every(f => f.ok && f.top === fit[0].top), 'the five lab tiles sit in one row on a phone, labels inside');
 
