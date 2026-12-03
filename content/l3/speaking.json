@@ -810,7 +810,7 @@
     "Say she can eat whatever she wants (想…什么就…什么)",
     "Say you have not eaten out for weeks (…没…了)",
     "Tell her there is no rush (急什么啊)",
-    "Tell her the food here really is good (是…的)"
+    "Tell her not to worry: the food here is good"
    ],
    "words": [
     "请客",
@@ -854,7 +854,7 @@
      "en": "What is the rush? It is only five now."
     },
     {
-     "zh": "好的。你放心，这家饭馆的菜是很好吃的。",
+     "zh": "好的。你放心，这家饭馆的菜很好吃。",
      "en": "Okay. You relax: the food in this restaurant really is good."
     }
    ]

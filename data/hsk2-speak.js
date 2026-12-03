@@ -87,6 +87,86 @@ window.HSK2_SPEAK = {
      "py": "Hǎo de, xièxie nǐ!",
      "en": "Okay, thank you!"
     }
+   ],
+   "qs": [
+    {
+     "zh": "车站在哪儿？",
+     "py": "Chēzhàn zài nǎr?",
+     "en": "Where is the station?",
+     "opts": [
+      {
+       "zh": "在学校旁边",
+       "py": "Zài xuéxiào pángbiān"
+      },
+      {
+       "zh": "在医院旁边",
+       "py": "Zài yīyuàn pángbiān"
+      },
+      {
+       "zh": "在商店里",
+       "py": "Zài shāngdiàn lǐ"
+      },
+      {
+       "zh": "在学校里",
+       "py": "Zài xuéxiào lǐ"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "走路要多长时间？",
+     "py": "Zǒulù yào duō cháng shíjiān?",
+     "en": "How long is the walk?",
+     "opts": [
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      },
+      {
+       "zh": "五分钟",
+       "py": "Wǔ fēnzhōng"
+      },
+      {
+       "zh": "二十分钟",
+       "py": "Èrshí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "她说别往哪儿走？",
+     "py": "Tā shuō bié wǎng nǎr zǒu?",
+     "en": "Which way does she say not to go?",
+     "opts": [
+      {
+       "zh": "往右",
+       "py": "Wǎng yòu"
+      },
+      {
+       "zh": "往左",
+       "py": "Wǎng zuǒ"
+      },
+      {
+       "zh": "往前",
+       "py": "Wǎng qián"
+      },
+      {
+       "zh": "往后",
+       "py": "Wǎng hòu"
+      }
+     ],
+     "line": [
+      3
+     ]
+    }
    ]
   },
   {
@@ -173,6 +253,86 @@ window.HSK2_SPEAK = {
      "zh": "好的，给你。",
      "py": "Hǎo de, gěi nǐ.",
      "en": "Okay, here you are."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她问你要什么茶？",
+     "py": "Tā wèn nǐ yào shénme chá?",
+     "en": "What does she ask about the tea you want?",
+     "opts": [
+      {
+       "zh": "热的还是冷的",
+       "py": "Rè de háishi lěng de"
+      },
+      {
+       "zh": "大的还是小的",
+       "py": "Dà de háishi xiǎo de"
+      },
+      {
+       "zh": "红的还是绿的",
+       "py": "Hóng de háishi lǜ de"
+      },
+      {
+       "zh": "多的还是少的",
+       "py": "Duō de háishi shǎo de"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "这儿有什么吃的？",
+     "py": "Zhèr yǒu shénme chī de?",
+     "en": "What is there to eat?",
+     "opts": [
+      {
+       "zh": "面",
+       "py": "Miàn"
+      },
+      {
+       "zh": "米饭",
+       "py": "Mǐfàn"
+      },
+      {
+       "zh": "面包",
+       "py": "Miànbāo"
+      },
+      {
+       "zh": "鸡蛋",
+       "py": "Jīdàn"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "要给她多少钱？",
+     "py": "Yào gěi tā duōshǎo qián?",
+     "en": "How much do you pay her?",
+     "opts": [
+      {
+       "zh": "四十块",
+       "py": "Sìshí kuài"
+      },
+      {
+       "zh": "十四块",
+       "py": "Shísì kuài"
+      },
+      {
+       "zh": "四块",
+       "py": "Sì kuài"
+      },
+      {
+       "zh": "四百块",
+       "py": "Sì bǎi kuài"
+      }
+     ],
+     "line": [
+      3
+     ]
     }
    ]
   },
@@ -261,6 +421,86 @@ window.HSK2_SPEAK = {
      "py": "Xièxie nǐ, zàijiàn.",
      "en": "Thank you, goodbye."
     }
+   ],
+   "qs": [
+    {
+     "zh": "这个药一天吃几次？",
+     "py": "Zhège yào yì tiān chī jǐ cì?",
+     "en": "How many times a day should you take this medicine?",
+     "opts": [
+      {
+       "zh": "三次",
+       "py": "Sān cì"
+      },
+      {
+       "zh": "两次",
+       "py": "Liǎng cì"
+      },
+      {
+       "zh": "一次",
+       "py": "Yí cì"
+      },
+      {
+       "zh": "四次",
+       "py": "Sì cì"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "什么时候吃药？",
+     "py": "Shénme shíhou chī yào?",
+     "en": "When should you take it?",
+     "opts": [
+      {
+       "zh": "吃完饭",
+       "py": "Chī wán fàn"
+      },
+      {
+       "zh": "吃饭的时候",
+       "py": "Chī fàn de shíhou"
+      },
+      {
+       "zh": "睡觉的时候",
+       "py": "Shuìjiào de shíhou"
+      },
+      {
+       "zh": "早上起床",
+       "py": "Zǎoshang qǐchuáng"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "她说你要多做什么？",
+     "py": "Tā shuō nǐ yào duō zuò shénme?",
+     "en": "What does she say you should do more of?",
+     "opts": [
+      {
+       "zh": "休息",
+       "py": "Xiūxi"
+      },
+      {
+       "zh": "运动",
+       "py": "Yùndòng"
+      },
+      {
+       "zh": "吃饭",
+       "py": "Chī fàn"
+      },
+      {
+       "zh": "喝茶",
+       "py": "Hē chá"
+      }
+     ],
+     "line": [
+      2
+     ]
+    }
    ]
   },
   {
@@ -347,6 +587,86 @@ window.HSK2_SPEAK = {
      "zh": "好啊，我们一起去！",
      "py": "Hǎo a, wǒmen yìqǐ qù!",
      "en": "Great, let us go together!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她第一个问题问你什么？",
+     "py": "Tā dì yī ge wèntí wèn nǐ shénme?",
+     "en": "What is her first question to you?",
+     "opts": [
+      {
+       "zh": "你有什么爱好",
+       "py": "Nǐ yǒu shénme àihào"
+      },
+      {
+       "zh": "你经常游泳吗",
+       "py": "Nǐ jīngcháng yóuyǒng ma"
+      },
+      {
+       "zh": "你喜欢足球吗",
+       "py": "Nǐ xǐhuan zúqiú ma"
+      },
+      {
+       "zh": "你几点起床",
+       "py": "Nǐ jǐ diǎn qǐchuáng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "她也喜欢什么？",
+     "py": "Tā yě xǐhuan shénme?",
+     "en": "What does she like too?",
+     "opts": [
+      {
+       "zh": "足球",
+       "py": "Zúqiú"
+      },
+      {
+       "zh": "篮球",
+       "py": "Lánqiú"
+      },
+      {
+       "zh": "游泳",
+       "py": "Yóuyǒng"
+      },
+      {
+       "zh": "跳舞",
+       "py": "Tiàowǔ"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "她想跟你做什么？",
+     "py": "Tā xiǎng gēn nǐ zuò shénme?",
+     "en": "What does she want to do with you?",
+     "opts": [
+      {
+       "zh": "一起踢足球",
+       "py": "Yìqǐ tī zúqiú"
+      },
+      {
+       "zh": "一起游泳",
+       "py": "Yìqǐ yóuyǒng"
+      },
+      {
+       "zh": "一起跳舞",
+       "py": "Yìqǐ tiàowǔ"
+      },
+      {
+       "zh": "一起打篮球",
+       "py": "Yìqǐ dǎ lánqiú"
+      }
+     ],
+     "line": [
+      3
+     ]
     }
    ]
   },
@@ -435,6 +755,86 @@ window.HSK2_SPEAK = {
      "py": "Xièxie, duōshǎo qián?",
      "en": "Thanks, how much is it?"
     }
+   ],
+   "qs": [
+    {
+     "zh": "她说路上怎么样？",
+     "py": "Tā shuō lùshang zěnmeyàng?",
+     "en": "What does she say about the trip?",
+     "opts": [
+      {
+       "zh": "不远，很快就到",
+       "py": "Bù yuǎn, hěn kuài jiù dào"
+      },
+      {
+       "zh": "很远，要两个小时",
+       "py": "Hěn yuǎn, yào liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "车很多",
+       "py": "Chē hěn duō"
+      },
+      {
+       "zh": "下雨了",
+       "py": "Xiàyǔ le"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "要给她多少钱？",
+     "py": "Yào gěi tā duōshǎo qián?",
+     "en": "How much do you pay her?",
+     "opts": [
+      {
+       "zh": "一百块",
+       "py": "Yì bǎi kuài"
+      },
+      {
+       "zh": "十块",
+       "py": "Shí kuài"
+      },
+      {
+       "zh": "五十块",
+       "py": "Wǔshí kuài"
+      },
+      {
+       "zh": "两百块",
+       "py": "Liǎng bǎi kuài"
+      }
+     ],
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "她最可能是做什么的？",
+     "py": "Tā zuì kěnéng shì zuò shénme de?",
+     "en": "What does she most likely do?",
+     "opts": [
+      {
+       "zh": "开出租车的",
+       "py": "Kāi chūzūchē de"
+      },
+      {
+       "zh": "医生",
+       "py": "Yīshēng"
+      },
+      {
+       "zh": "老师",
+       "py": "Lǎoshī"
+      },
+      {
+       "zh": "卖书的",
+       "py": "Mài shū de"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
    ]
   },
   {
@@ -521,6 +921,86 @@ window.HSK2_SPEAK = {
      "zh": "好的，我六点到。",
      "py": "Hǎo de, wǒ liù diǎn dào.",
      "en": "Okay, I will be there at six."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她问你喝茶还是什么？",
+     "py": "Tā wèn nǐ hē chá háishi shénme?",
+     "en": "She asks if you drink tea or what?",
+     "opts": [
+      {
+       "zh": "咖啡",
+       "py": "Kāfēi"
+      },
+      {
+       "zh": "牛奶",
+       "py": "Niúnǎi"
+      },
+      {
+       "zh": "水",
+       "py": "Shuǐ"
+      },
+      {
+       "zh": "红茶",
+       "py": "Hóngchá"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "你们几点去饭馆？",
+     "py": "Nǐmen jǐ diǎn qù fànguǎn?",
+     "en": "What time are you going to the restaurant?",
+     "opts": [
+      {
+       "zh": "晚上六点",
+       "py": "Wǎnshang liù diǎn"
+      },
+      {
+       "zh": "下午六点",
+       "py": "Xiàwǔ liù diǎn"
+      },
+      {
+       "zh": "晚上七点",
+       "py": "Wǎnshang qī diǎn"
+      },
+      {
+       "zh": "中午十二点",
+       "py": "Zhōngwǔ shí'èr diǎn"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "你们在哪儿见？",
+     "py": "Nǐmen zài nǎr jiàn?",
+     "en": "Where are you meeting?",
+     "opts": [
+      {
+       "zh": "车站旁边",
+       "py": "Chēzhàn pángbiān"
+      },
+      {
+       "zh": "学校门口",
+       "py": "Xuéxiào ménkǒu"
+      },
+      {
+       "zh": "饭馆里",
+       "py": "Fànguǎn lǐ"
+      },
+      {
+       "zh": "她家",
+       "py": "Tā jiā"
+      }
+     ],
+     "line": [
+      3
+     ]
     }
    ]
   },
@@ -609,6 +1089,86 @@ window.HSK2_SPEAK = {
      "py": "Wǒ dǒng le, xièxie nǐ!",
      "en": "I understand now, thank you!"
     }
+   ],
+   "qs": [
+    {
+     "zh": "明天有什么考试？",
+     "py": "Míngtiān yǒu shénme kǎoshì?",
+     "en": "What exam is tomorrow?",
+     "opts": [
+      {
+       "zh": "汉语考试",
+       "py": "Hànyǔ kǎoshì"
+      },
+      {
+       "zh": "跑步考试",
+       "py": "Pǎobù kǎoshì"
+      },
+      {
+       "zh": "唱歌考试",
+       "py": "Chàng gē kǎoshì"
+      },
+      {
+       "zh": "没有考试",
+       "py": "Méiyǒu kǎoshì"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "这个词是什么意思？",
+     "py": "Zhège cí shì shénme yìsi?",
+     "en": "What does this word mean?",
+     "opts": [
+      {
+       "zh": "朋友",
+       "py": "Péngyou"
+      },
+      {
+       "zh": "老师",
+       "py": "Lǎoshī"
+      },
+      {
+       "zh": "同学",
+       "py": "Tóngxué"
+      },
+      {
+       "zh": "家人",
+       "py": "Jiārén"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "她说可以做什么？",
+     "py": "Tā shuō kěyǐ zuò shénme?",
+     "en": "What does she say she can do?",
+     "opts": [
+      {
+       "zh": "教你",
+       "py": "Jiāo nǐ"
+      },
+      {
+       "zh": "给你书",
+       "py": "Gěi nǐ shū"
+      },
+      {
+       "zh": "跟你考试",
+       "py": "Gēn nǐ kǎoshì"
+      },
+      {
+       "zh": "帮你写",
+       "py": "Bāng nǐ xiě"
+      }
+     ],
+     "line": [
+      2
+     ]
+    }
    ]
   },
   {
@@ -695,6 +1255,86 @@ window.HSK2_SPEAK = {
      "zh": "太贵了，便宜一点吧。",
      "py": "Tài guì le, piányi yì diǎn ba.",
      "en": "That is too expensive, make it cheaper."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她问你喜欢什么？",
+     "py": "Tā wèn nǐ xǐhuan shénme?",
+     "en": "What does she ask whether you like?",
+     "opts": [
+      {
+       "zh": "什么颜色",
+       "py": "Shénme yánsè"
+      },
+      {
+       "zh": "什么时候",
+       "py": "Shénme shíhou"
+      },
+      {
+       "zh": "多大的",
+       "py": "Duō dà de"
+      },
+      {
+       "zh": "多少钱",
+       "py": "Duōshǎo qián"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "小的那条多少钱？",
+     "py": "Xiǎo de nà tiáo duōshǎo qián?",
+     "en": "How much is the small pair?",
+     "opts": [
+      {
+       "zh": "二百块",
+       "py": "Èr bǎi kuài"
+      },
+      {
+       "zh": "一百八十块",
+       "py": "Yì bǎi bāshí kuài"
+      },
+      {
+       "zh": "一百块",
+       "py": "Yì bǎi kuài"
+      },
+      {
+       "zh": "八十块",
+       "py": "Bāshí kuài"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "最后多少钱？",
+     "py": "Zuìhòu duōshǎo qián?",
+     "en": "How much is it in the end?",
+     "opts": [
+      {
+       "zh": "一百八十块",
+       "py": "Yì bǎi bāshí kuài"
+      },
+      {
+       "zh": "二百块",
+       "py": "Èr bǎi kuài"
+      },
+      {
+       "zh": "一百块",
+       "py": "Yì bǎi kuài"
+      },
+      {
+       "zh": "八十块",
+       "py": "Bāshí kuài"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ]
   },
@@ -792,6 +1432,86 @@ window.HSK2_SPEAK = {
      "zh": "好的，谢谢！",
      "py": "Hǎo de, xièxie!",
      "en": "Okay, thank you!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "那本书多少钱？",
+     "py": "Nà běn shū duōshǎo qián?",
+     "en": "How much is that book?",
+     "opts": [
+      {
+       "zh": "八十块",
+       "py": "Bāshí kuài"
+      },
+      {
+       "zh": "五十块",
+       "py": "Wǔshí kuài"
+      },
+      {
+       "zh": "十八块",
+       "py": "Shíbā kuài"
+      },
+      {
+       "zh": "一百块",
+       "py": "Yì bǎi kuài"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "椅子在哪儿？",
+     "py": "Yǐzi zài nǎr?",
+     "en": "Where are the chairs?",
+     "opts": [
+      {
+       "zh": "那边",
+       "py": "Nàbiān"
+      },
+      {
+       "zh": "这边",
+       "py": "Zhèbiān"
+      },
+      {
+       "zh": "门口",
+       "py": "Ménkǒu"
+      },
+      {
+       "zh": "外面",
+       "py": "Wàimiàn"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "她问你什么？",
+     "py": "Tā wèn nǐ shénme?",
+     "en": "What does she ask you?",
+     "opts": [
+      {
+       "zh": "想买什么书",
+       "py": "Xiǎng mǎi shénme shū"
+      },
+      {
+       "zh": "想看什么电影",
+       "py": "Xiǎng kàn shénme diànyǐng"
+      },
+      {
+       "zh": "想喝什么",
+       "py": "Xiǎng hē shénme"
+      },
+      {
+       "zh": "想去哪儿",
+       "py": "Xiǎng qù nǎr"
+      }
+     ],
+     "line": [
+      0
+     ]
     }
    ],
    "scene": "shop"
@@ -892,6 +1612,112 @@ window.HSK2_SPEAK = {
      "en": "Okay, see you tomorrow!"
     }
    ],
+   "qs": [
+    {
+     "zh": "她想请你做什么？",
+     "py": "Tā xiǎng qǐng nǐ zuò shénme?",
+     "en": "What does she want to invite you to do?",
+     "opts": [
+      {
+       "zh": "看电影",
+       "py": "Kàn diànyǐng"
+      },
+      {
+       "zh": "吃饭",
+       "py": "Chī fàn"
+      },
+      {
+       "zh": "喝茶",
+       "py": "Hē chá"
+      },
+      {
+       "zh": "买书",
+       "py": "Mǎi shū"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "电影几点开始？",
+     "py": "Diànyǐng jǐ diǎn kāishǐ?",
+     "en": "What time does the film start?",
+     "opts": [
+      {
+       "zh": "三点",
+       "py": "Sān diǎn"
+      },
+      {
+       "zh": "两点半",
+       "py": "Liǎng diǎn bàn"
+      },
+      {
+       "zh": "三点半",
+       "py": "Sān diǎn bàn"
+      },
+      {
+       "zh": "两点",
+       "py": "Liǎng diǎn"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "你们在哪儿见？",
+     "py": "Nǐmen zài nǎr jiàn?",
+     "en": "Where are you meeting?",
+     "opts": [
+      {
+       "zh": "电影院门口",
+       "py": "Diànyǐngyuàn ménkǒu"
+      },
+      {
+       "zh": "学校门口",
+       "py": "Xuéxiào ménkǒu"
+      },
+      {
+       "zh": "车站",
+       "py": "Chēzhàn"
+      },
+      {
+       "zh": "饭馆",
+       "py": "Fànguǎn"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "你们几点见面？",
+     "py": "Nǐmen jǐ diǎn jiàn miàn?",
+     "en": "What time are you meeting?",
+     "opts": [
+      {
+       "zh": "两点半",
+       "py": "Liǎng diǎn bàn"
+      },
+      {
+       "zh": "三点",
+       "py": "Sān diǎn"
+      },
+      {
+       "zh": "两点",
+       "py": "Liǎng diǎn"
+      },
+      {
+       "zh": "三点半",
+       "py": "Sān diǎn bàn"
+      }
+     ],
+     "line": [
+      3
+     ]
+    }
+   ],
    "scene": "plan"
   },
   {
@@ -978,6 +1804,86 @@ window.HSK2_SPEAK = {
      "zh": "没关系，谢谢。",
      "py": "Méiguānxi, xièxie.",
      "en": "It does not matter, thank you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "为什么不能喝红茶？",
+     "py": "Wèishénme bù néng hē hóngchá?",
+     "en": "Why can you not have black tea?",
+     "opts": [
+      {
+       "zh": "没有了",
+       "py": "Méiyǒu le"
+      },
+      {
+       "zh": "太贵了",
+       "py": "Tài guì le"
+      },
+      {
+       "zh": "不好喝",
+       "py": "Bù hǎo hē"
+      },
+      {
+       "zh": "太热了",
+       "py": "Tài rè le"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "她给你的是什么？",
+     "py": "Tā gěi nǐ de shì shénme?",
+     "en": "What did she give you?",
+     "opts": [
+      {
+       "zh": "咖啡",
+       "py": "Kāfēi"
+      },
+      {
+       "zh": "绿茶",
+       "py": "Lǜchá"
+      },
+      {
+       "zh": "红茶",
+       "py": "Hóngchá"
+      },
+      {
+       "zh": "牛奶",
+       "py": "Niúnǎi"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "那杯绿茶要多少钱？",
+     "py": "Nà bēi lǜchá yào duōshǎo qián?",
+     "en": "How much is the green tea?",
+     "opts": [
+      {
+       "zh": "不要钱",
+       "py": "Búyào qián"
+      },
+      {
+       "zh": "十块",
+       "py": "Shí kuài"
+      },
+      {
+       "zh": "二十块",
+       "py": "Èrshí kuài"
+      },
+      {
+       "zh": "四十块",
+       "py": "Sìshí kuài"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ],
    "bad": "cafe2"
@@ -1068,6 +1974,86 @@ window.HSK2_SPEAK = {
      "en": "All right, thank you."
     }
    ],
+   "qs": [
+    {
+     "zh": "为什么走得很慢？",
+     "py": "Wèishénme zǒu de hěn màn?",
+     "en": "Why are you going slowly?",
+     "opts": [
+      {
+       "zh": "路上车太多了",
+       "py": "Lùshang chē tài duō le"
+      },
+      {
+       "zh": "下雨了",
+       "py": "Xiàyǔ le"
+      },
+      {
+       "zh": "车坏了",
+       "py": "Chē huài le"
+      },
+      {
+       "zh": "路很远",
+       "py": "Lù hěn yuǎn"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "你们可能几点到？",
+     "py": "Nǐmen kěnéng jǐ diǎn dào?",
+     "en": "What time might you arrive?",
+     "opts": [
+      {
+       "zh": "两点半",
+       "py": "Liǎng diǎn bàn"
+      },
+      {
+       "zh": "三点",
+       "py": "Sān diǎn"
+      },
+      {
+       "zh": "两点",
+       "py": "Liǎng diǎn"
+      },
+      {
+       "zh": "三点半",
+       "py": "Sān diǎn bàn"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "最后她说什么？",
+     "py": "Zuìhòu tā shuō shénme?",
+     "en": "What does she say at the end?",
+     "opts": [
+      {
+       "zh": "会开快一点",
+       "py": "Huì kāi kuài yì diǎn"
+      },
+      {
+       "zh": "会开慢一点",
+       "py": "Huì kāi màn yì diǎn"
+      },
+      {
+       "zh": "不去机场了",
+       "py": "Bú qù jīchǎng le"
+      },
+      {
+       "zh": "你要坐地铁",
+       "py": "Nǐ yào zuò dìtiě"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
+   ],
    "bad": "airport"
   },
   {
@@ -1146,6 +2132,86 @@ window.HSK2_SPEAK = {
      "zh": "我一下课就去运动。",
      "py": "Wǒ yí xiàkè jiù qù yùndòng.",
      "en": "I go and do sport the moment class ends."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她问你什么？",
+     "py": "Tā wèn nǐ shénme?",
+     "en": "What does she ask you?",
+     "opts": [
+      {
+       "zh": "是什么时候来的",
+       "py": "Shì shénme shíhou lái de"
+      },
+      {
+       "zh": "从哪儿来的",
+       "py": "Cóng nǎr lái de"
+      },
+      {
+       "zh": "住在哪儿",
+       "py": "Zhù zài nǎr"
+      },
+      {
+       "zh": "几岁了",
+       "py": "Jǐ suì le"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "她觉得你汉语说得怎么样？",
+     "py": "Tā juéde nǐ Hànyǔ shuō de zěnmeyàng?",
+     "en": "What does she think of your spoken Chinese?",
+     "opts": [
+      {
+       "zh": "很好",
+       "py": "Hěn hǎo"
+      },
+      {
+       "zh": "不太好",
+       "py": "Bú tài hǎo"
+      },
+      {
+       "zh": "比她好",
+       "py": "Bǐ tā hǎo"
+      },
+      {
+       "zh": "比你朋友好",
+       "py": "Bǐ nǐ péngyou hǎo"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "明天她想跟你做什么？",
+     "py": "Míngtiān tā xiǎng gēn nǐ zuò shénme?",
+     "en": "What does she want to do with you tomorrow?",
+     "opts": [
+      {
+       "zh": "一起去运动",
+       "py": "Yìqǐ qù yùndòng"
+      },
+      {
+       "zh": "一起上课",
+       "py": "Yìqǐ shàngkè"
+      },
+      {
+       "zh": "一起吃饭",
+       "py": "Yìqǐ chī fàn"
+      },
+      {
+       "zh": "一起看电影",
+       "py": "Yìqǐ kàn diànyǐng"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ],
    "scene": "exam"

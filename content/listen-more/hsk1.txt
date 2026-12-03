@@ -1,4 +1,3 @@
-# pending
 # More question types for the HSK 1 listening passages (tools/listen_more.py says the format).
 
 == p1-family
@@ -6,13 +5,13 @@ T 对 3 | 男的有一个妹妹。 = The man has a younger sister.
 T 错 3 | 小朋友是男的女儿。 = The child is the man's daughter.
 T 没说 | 他的爸爸是医生。 = His dad is a doctor.
 O | 女的看到男的家人。 = The woman sees the man's family. | 女的问小朋友是谁。 = The woman asks who the child is. | 男的说妹妹八岁。 = The man says his sister is eight.
-N 3 | 她是我女儿，她八岁。 = She is my daughter. She is eight. | 他是我哥哥，他十岁。 = He is my older brother. He is ten. | 我不认识她。 = I do not know her.
+N 3 | 这是我妈妈。 = This is my mum. | 是，这是我的家人。 = Yes, this is my family. | 我八岁。 = I am eight.
 I 0,1 | 他们在说谁？ = Who are they talking about? | 男的家人 | 女的家人 | 老师 | 医生
 
 == p1-time
 T 对 1 | 女的六点起床。 = The woman gets up at six.
 T 错 2 | 男的明天六点起床。 = The man gets up at six tomorrow.
-T 没说 | 他们去书店买书。 = They go to the bookshop to buy books.
+T 错 2 | 他们明天下午去书店。 = They go to the bookshop tomorrow afternoon.
 O | 女的起床。 = The woman gets up. | 男的起床。 = The man gets up. | 他们九点见。 = They meet at nine.
 N 3 | 好！我们晚上见。 = Great! We will see each other in the evening. | 我明天不起床。 = I am not getting up tomorrow. | 我七点去医院。 = I am going to the hospital at seven.
 I 2,3 | 他们是什么时候说的？ = When are they talking? | 今天 | 明天上午 | 明天晚上 | 星期天下午
@@ -22,7 +21,7 @@ T 对 1,2 | 女的说三块钱一个很贵。 = The woman says three kuai each i
 T 错 4 | 女的买了三个苹果。 = The woman bought three apples.
 T 没说 | 女的也买了米饭。 = The woman also bought rice.
 O | 女的问苹果多少钱。 = The woman asks how much the apples are. | 女的说很贵。 = The woman says it is expensive. | 女的买了五个苹果。 = The woman buys five apples.
-N 4 | 好，我买三个。 = Okay, I will buy three. | 不要了，太便宜了。 = I do not want them, they are too cheap. | 我不喜欢吃苹果。 = I do not like apples.
+N 4 | 三块钱太便宜了。 = Three kuai is too cheap. | 好，我买三块钱一个的。 = Okay, I will buy the three-kuai ones. | 我不吃水果，我买米饭。 = I do not eat fruit; I will buy rice.
 I 0,1 | 男的是做什么的？ = What does the man do? | 卖水果 | 看病 | 学习汉语 | 做饭
 
 == p1-clothes
@@ -30,7 +29,7 @@ T 对 3 | 那件衣服一百块。 = That piece of clothing is a hundred kuai.
 T 错 4 | 女的买了三百块的衣服。 = The woman bought the 300-kuai clothes.
 T 没说 | 那件衣服很漂亮。 = That piece of clothing is very pretty.
 O | 女的问这件衣服多少钱。 = The woman asks how much this one is. | 女的问那件多少钱。 = The woman asks about that one. | 女的买了便宜的那件。 = The woman buys the cheaper one.
-N 4 | 好，我买这件三百块的。 = Okay, I will buy this 300-kuai one. | 太便宜了，我不买。 = It is too cheap, I will not buy it. | 我想喝茶。 = I would like some tea.
+N 4 | 那件三百块，太贵了。 = That one is 300 kuai, too expensive. | 好，这件一百块，我买这件。 = Okay, this one is 100 kuai; I will buy this one. | 我想喝茶。 = I would like some tea.
 I 0,1 | 他们在哪儿？ = Where are they? | 商店 | 医院 | 学校 | 飞机上
 
 == p1-food
@@ -38,7 +37,7 @@ T 对 3 | 女的喝茶。 = The woman drinks tea.
 T 错 3 | 女的朋友要一杯茶。 = The woman's friend wants a cup of tea.
 T 没说 | 他们吃了很多菜。 = They ate a lot of dishes.
 O | 男的问她们想吃什么。 = The man asks what they want to eat. | 女的说要米饭和鸡蛋。 = The woman says rice and eggs. | 男的问她们喝什么。 = The man asks what they will drink.
-N 3 | 我们不喝，谢谢。我们想吃米饭。 = We will not drink anything, thanks. We want rice. | 我喝牛奶，我的朋友不吃饭。 = I will have milk; my friend is not eating. | 我想去商店。 = I want to go to the shop.
+N 3 | 我们想吃米饭和鸡蛋。 = We want rice and eggs. | 我们不吃米饭。 = We are not having rice. | 我想去商店。 = I want to go to the shop.
 I 0 | 男的在哪儿工作？ = Where does the man work? | 在饭店 | 在医院 | 在学校 | 在家
 
 == p1-work
@@ -46,7 +45,7 @@ T 对 1 | 女的爸爸是医生。 = The woman's dad is a doctor.
 T 错 3 | 女的爸爸下午五点下班。 = The woman's dad finishes work at five in the afternoon.
 T 没说 | 女的爸爸开车去医院。 = The woman's dad drives to the hospital.
 O | 男的问她爸爸在哪儿工作。 = The man asks where her dad works. | 男的问她爸爸忙不忙。 = The man asks if her dad is busy. | 女的说他晚上九点下班。 = She says he finishes at nine in the evening.
-N 3 | 不忙，他在家休息。 = He is not busy; he is resting at home. | 他是老师，在学校工作。 = He is a teacher; he works at a school. | 我也是医生。 = I am a doctor too.
+N 3 | 他在学校工作，他是老师。 = He works at a school; he is a teacher. | 他不工作，他在家。 = He does not work; he is at home. | 我也是医生。 = I am a doctor too.
 I 3 | 女的爸爸晚上回家早吗？ = Does her dad get home early in the evening? | 不早 | 很早 | 他不回家 | 下午回家
 
 == p1-weather
@@ -54,7 +53,7 @@ T 对 1 | 今天很冷。 = Today is very cold.
 T 错 3 | 明天也很冷。 = Tomorrow is very cold too.
 T 没说 | 后天天气很好。 = The day after tomorrow the weather is good.
 O | 女的问今天的天气。 = The woman asks about today's weather. | 男的说明天下雨。 = The man says it will rain tomorrow. | 男的说明天很热。 = The man says tomorrow will be hot.
-N 3 | 明天很冷，不热。 = Tomorrow is cold, not hot. | 今天下雨了。 = It rained today. | 我不喜欢下雨。 = I do not like rain.
+N 3 | 今天不冷，很热。 = Today is not cold; it is hot. | 明天不下雨。 = It will not rain tomorrow. | 我不喜欢下雨。 = I do not like rain.
 I 1 | 哪天要多穿衣服？ = Which day do you need to wear more clothes? | 今天 | 明天 | 后天 | 星期天
 
 == p1-sick
@@ -62,7 +61,7 @@ T 对 3 | 女的去医院了。 = The woman went to the hospital.
 T 错 3 | 医生说女的要休息五天。 = The doctor said she needs to rest five days.
 T 没说 | 女的明天去工作。 = The woman goes to work tomorrow.
 O | 女的生病了。 = The woman got sick. | 女的去医院看病。 = The woman went to see a doctor. | 男的说她回家休息吧。 = The man tells her to go home and rest.
-N 3 | 没去，我不想去医院。 = No, I did not want to go. | 去了。医生说我可以去工作。 = Yes. The doctor said I can go to work. | 我想吃米饭。 = I want to eat rice.
+N 3 | 我没有生病。 = I am not ill. | 医院在学校那边。 = The hospital is over by the school. | 我想吃米饭。 = I want to eat rice.
 I 0,4 | 男的是女的什么人？ = Who is the man to the woman? | 她的朋友 | 她的医生 | 她的老师 | 她的学生
 
 == p1-phone
@@ -85,8 +84,8 @@ I 1,2 | 星期天他们做什么？ = What do they do on Sunday? | 去看电影 
 T 对 1 | 男的家有两只狗。 = The man has two dogs at home.
 T 错 1 | 男的家有一只猫。 = The man has a cat at home.
 T 没说 | 女的家也有狗。 = The woman also has a dog at home.
-O | 女的问男的家有没有猫。 = The woman asks if he has a cat. | 女的说想去看看狗。 = The woman says she wants to see the dogs. | 女的明天去男的家。 = The woman goes to his home tomorrow.
-N 3 | 我不喜欢狗。 = I do not like dogs. | 我家也有两只猫。 = I have two cats too. | 你的猫很大。 = Your cat is big.
+O | 女的问男的家有没有猫。 = The woman asks if he has a cat. | 女的说想去看看狗。 = The woman says she wants to see the dogs. | 男的请女的明天去他家。 = The man invites her to his home tomorrow.
+N 3 | 你的猫大吗？ = Is your cat big? | 你的三只狗都很大吗？ = Are all three of your dogs big? | 你家有狗吗？ = Do you have dogs at home?
 I 3,4 | 女的想去男的家做什么？ = What does the woman want to do at the man's home? | 看狗 | 看猫 | 吃饭 | 学习
 
 == p1-chinese
@@ -94,7 +93,7 @@ T 对 1 | 女的在大学学汉语。 = The woman studies Chinese at university.
 T 错 3 | 女的今天写了十个汉字。 = The woman wrote ten characters today.
 T 没说 | 她的老师是中国人。 = Her teacher is Chinese.
 O | 男的问女的是不是在学汉语。 = The man asks if she is learning Chinese. | 男的问她喜欢不喜欢写汉字。 = The man asks if she likes writing characters. | 女的说今天写了一百个汉字。 = She says she wrote a hundred characters today.
-N 3 | 不喜欢，我不会写汉字。 = No, I cannot write characters. | 我喜欢看电影。 = I like watching films. | 我是老师。 = I am a teacher.
+N 3 | 我不学汉语。 = I do not study Chinese. | 是，我在医院学汉语。 = Yes, I study Chinese at the hospital. | 我喜欢看电影。 = I like watching films.
 I 1 | 女的是做什么的？ = What does the woman do? | 学生 | 医生 | 老师 | 卖东西的
 
 == p1-firstday
@@ -102,5 +101,5 @@ T 对 1 | 男的会说一点儿汉语。 = The man can speak a little Chinese.
 T 错 1 | 男的在中国很多年了。 = The man has been in China for many years.
 T 没说 | 女的是他的老师。 = The woman is his teacher.
 O | 男的说他会一点儿汉语。 = The man says he speaks a little Chinese. | 男的去买热茶。 = The man goes to buy hot tea. | 男的给女的一杯茶。 = The man gives the woman a cup of tea.
-N 3 | 不冷，今天很热。 = No, today is hot. | 我不会说汉语。 = I cannot speak Chinese. | 我想回家。 = I want to go home.
+N 3 | 我不会说汉语。 = I cannot speak Chinese. | 我在中国住了很多年了。 = I have lived in China for many years. | 我们明天见。 = We will see each other tomorrow.
 I 5,6 | 女的说男的怎么样？ = What does the woman say about the man? | 对她很好 | 不会说汉语 | 很忙 | 很冷

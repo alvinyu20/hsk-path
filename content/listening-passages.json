@@ -2205,13 +2205,13 @@
     },
     {
      "s": "女",
-     "zh": "星期六我去帮你搬东西吧？",
-     "en": "Shall I come and help you move things on Saturday?"
+     "zh": "你搬家那天，我去帮你搬东西吧？",
+     "en": "On the day you move, I will come and help you carry things, shall I?"
     },
     {
      "s": "男",
-     "zh": "太好了！星期六上午九点，你能来吗？",
-     "en": "Great! Nine on Saturday morning: can you come?"
+     "zh": "太好了！是下个月第一个星期六，上午九点，你能来吗？",
+     "en": "Great! It is the first Saturday of next month, at nine in the morning. Can you come?"
     },
     {
      "s": "女",
@@ -3302,8 +3302,8 @@
     },
     {
      "s": "女",
-     "zh": "除了手机，钱和护照都在里面。现在我一分钱也没有了。",
-     "en": "Apart from my phone, my money and passport are all in it. Now I do not have a single cent."
+     "zh": "除了手机，钱和护照也都在里面。现在我一分钱也没有了。",
+     "en": "Besides my phone, my money and passport are in it too. Now I do not have a single cent."
     },
     {
      "s": "男",

@@ -1,11 +1,10 @@
-# pending
 # More question types for the HSK 3 listening passages (tools/listen_more.py says the format).
 
 == p3-move
 T 对 3 | 新房子附近有一个公园。 = There is a park near the new flat.
 T 错 1 | 从新房子到公司坐地铁要一个小时。 = It takes an hour by metro from the new flat to the office.
 T 没说 | 男的一个人住新房子。 = The man lives in the new flat on his own.
-O | 女的听说男的要搬家。 = The woman hears that the man is moving. | 女的说星期六去帮他。 = She says she will help him on Saturday. | 男的下个月搬到新房子。 = He moves into the new flat next month.
+O | 女的听说男的要搬家。 = The woman hears that the man is moving. | 男的说新房子离公司很近。 = He says the new flat is close to his office. | 女的说搬家那天去帮他。 = She says she will help him on moving day.
 N 2 | 那太远了，你要早一点起床。 = That is far; you will have to get up a bit earlier. | 你为什么不搬家？ = Why are you not moving? | 我也想去公园。 = I want to go to the park too.
 I 1,3 | 男的为什么要搬到新房子？ = Why is the man moving to the new flat? | 离公司近，也很安静 | 新房子很大 | 新房子很便宜 | 他的家人住在那儿
 
@@ -14,7 +13,7 @@ T 对 3 | 女的晚上多吃水果。 = The woman eats more fruit in the evening
 T 错 5 | 女的已经坚持了半年。 = The woman has kept it up for half a year.
 T 没说 | 男的也想瘦一点儿。 = The man wants to lose some weight too.
 O | 女的开始每天早上跑步。 = The woman starts running every morning. | 女的瘦了五公斤。 = The woman loses five kilos. | 男的问她是怎么做到的。 = The man asks how she did it.
-N 3 | 我每天晚上吃很多米饭。 = I eat a lot of rice every evening. | 我没有瘦，你看错了。 = I have not lost weight; you are wrong. | 我不知道。 = I do not know.
+N 3 | 我没有瘦，你看错了。 = I have not lost weight; you are wrong. | 我瘦了十公斤。 = I lost ten kilos. | 你是怎么做到的？ = How did you do it?
 I 0,1 | 男的觉得女的最近怎么样？ = What does the man notice about the woman? | 瘦了 | 胖了 | 累了 | 病了
 
 == p3-season
@@ -22,7 +21,7 @@ T 对 1 | 男的觉得秋天很凉快。 = The man thinks autumn is cool.
 T 错 4 | 女的觉得春天风大，所以不喜欢春天。 = The woman does not like spring because it is windy.
 T 没说 | 男的不喜欢冬天。 = The man does not like winter.
 O | 女的问男的喜欢哪个季节。 = The woman asks which season he likes. | 男的说春天风很大。 = The man says spring is windy. | 女的说还是春天好。 = The woman says spring is still best.
-N 3 | 是啊，我也最喜欢春天。 = Yes, I like spring best too. | 但是秋天花都开了。 = But in autumn all the flowers open. | 我们去公园吧。 = Let us go to the park.
+N 3 | 我最喜欢夏天，很热。 = I like summer best; it is hot. | 但是秋天花都开了。 = But in autumn all the flowers open. | 是啊，所以我最不喜欢秋天。 = Yes, that is why autumn is the season I do not like at all.
 I 3,4 | 他们最后想的一样吗？ = Do they agree in the end? | 不一样，一个喜欢秋天，一个喜欢春天 | 一样，都喜欢秋天 | 一样，都喜欢春天 | 一样，都喜欢夏天
 
 == p3-exercise
@@ -30,7 +29,7 @@ T 对 3 | 女的有时候去游泳。 = The woman sometimes goes swimming.
 T 错 4 | 男的现在每天锻炼。 = The man exercises every day now.
 T 没说 | 女的每天早上走路去上班。 = The woman walks to work every morning.
 O | 男的问女的一个星期锻炼几次。 = The man asks how often she exercises. | 男的说他工作太忙了。 = He says he is too busy with work. | 女的说每天走路半个小时也不错。 = She says half an hour's walk a day is also good.
-N 5 | 那你别锻炼了。 = Then you should not exercise. | 我也很忙，我不锻炼。 = I am busy too, I do not exercise. | 你应该每天游泳三个小时。 = You should swim three hours a day.
+N 5 | 我一个星期锻炼五次。 = I exercise five times a week. | 我从来不游泳。 = I never swim. | 你应该每天游泳三个小时。 = You should swim three hours a day.
 I 4,5 | 女的是什么意思？ = What does the woman mean? | 再忙也可以做一点儿运动 | 男的应该换工作 | 男的不用锻炼 | 男的应该去游泳
 
 == p3-menu
@@ -46,7 +45,7 @@ T 对 3 | 银行旁边有一个超市。 = There is a supermarket next to the ba
 T 错 1 | 到第一个路口往左走。 = Turn left at the first crossing.
 T 没说 | 银行下午五点关门。 = The bank closes at five in the afternoon.
 O | 男的问附近有没有银行。 = The man asks if there is a bank nearby. | 男的问是不是在红绿灯那儿。 = He asks if it is at the traffic lights. | 男的问走过去要多久。 = He asks how long it takes to walk there.
-N 5 | 很远，你最好坐出租车。 = It is far; you had better take a taxi. | 这儿没有银行。 = There is no bank here. | 银行在超市里面。 = The bank is inside the supermarket.
+N 5 | 到第一个路口往左走。 = Turn left at the first crossing. | 这儿没有银行。 = There is no bank here. | 银行在超市里面。 = The bank is inside the supermarket.
 I 0,5 | 男的最可能怎么去银行？ = How will the man most likely get to the bank? | 走过去 | 坐飞机 | 坐火车 | 开车
 
 == p3-delay
@@ -54,7 +53,7 @@ T 对 1 | 男的带了护照。 = The man brought his passport.
 T 错 3 | 飞机十点起飞。 = The plane takes off at ten.
 T 没说 | 他们坐飞机去北方。 = They are flying north.
 O | 男的听说飞机晚点了。 = The man hears the flight is late. | 他们先去吃饭。 = They go and eat first. | 飞机十一点半起飞。 = The plane takes off at half past eleven.
-N 4 | 我们快跑，飞机要起飞了！ = Let us run, the plane is taking off! | 我们回家吧，今天不走了。 = Let us go home; we are not going today. | 你的护照呢？ = Where is your passport?
+N 4 | 我们快跑，飞机要起飞了！ = Let us run, the plane is taking off! | 飞机已经起飞了。 = The plane has already taken off. | 你的护照呢？ = Where is your passport?
 I 0,2 | 他们最可能在哪儿？ = Where are they most likely? | 机场 | 火车站 | 银行 | 医院
 I 3,4 | 现在最可能是几点？ = What time is it most likely now? | 九点多 | 十一点 | 十二点 | 七点
 
@@ -63,7 +62,7 @@ T 对 1 | 女的数学考了七十分。 = The woman got seventy in maths.
 T 错 3 | 女的觉得考试题太难了。 = The woman thinks the questions were too hard.
 T 没说 | 男的数学考了九十分。 = The man got ninety in maths.
 O | 女的每天晚上玩游戏。 = The woman plays games every evening. | 女的数学考了七十分。 = She gets seventy in maths. | 男的说下次一起去图书馆复习。 = He suggests revising in the library next time.
-N 3 | 是，题太难了，我都不会。 = Yes, the questions were too hard; I could not do any. | 我考得很好。 = I did very well. | 我不喜欢数学老师。 = I do not like the maths teacher.
+N 3 | 我考得很好。 = I did very well. | 我考了九十分。 = I got ninety. | 这次没有数学考试。 = There was no maths exam this time.
 I 3 | 女的觉得是谁的问题？ = Whose fault does the woman think it is? | 她自己的 | 老师的 | 考试题的 | 她朋友的
 I 4,5 | 男的对女的怎么样？ = How does the man treat the woman? | 愿意帮她学习 | 只喜欢玩游戏 | 数学不好 | 不关心她
 
@@ -72,7 +71,7 @@ T 对 0 | 外面在下雨。 = It is raining outside.
 T 错 3 | 男的最后骑自行车去上班。 = In the end the man cycles to work.
 T 没说 | 男的已经感冒了。 = The man already has a cold.
 O | 女的说外面刮大风了。 = The woman says it is very windy outside. | 女的说骑自行车不安全。 = She says cycling is not safe. | 男的决定坐地铁。 = The man decides to take the metro.
-N 2 | 好啊，骑自行车很安全。 = Sure, cycling is very safe. | 我也想骑自行车。 = I want to cycle too. | 你今天不上班吗？ = Are you not working today?
+N 2 | 好啊，骑自行车很安全。 = Sure, cycling is very safe. | 今天没有风，也没下雨。 = There is no wind and no rain today. | 你今天不上班吗？ = Are you not working today?
 I 0,5 | 女的和男的最可能是什么关系？ = What are they most likely to each other? | 家人 | 老师和学生 | 医生和看病的人 | 服务员和吃饭的人
 
 == p3-party
@@ -80,7 +79,7 @@ T 对 1 | 女的要在晚会上表演节目。 = The woman will perform at the p
 T 错 5 | 晚会八点开始。 = The party starts at eight.
 T 没说 | 男的也要唱歌。 = The man will sing too.
 O | 男的问女的参加不参加晚会。 = The man asks if she is going to the party. | 女的说她要唱中文歌。 = She says she will sing a Chinese song. | 男的问晚会几点开始。 = He asks what time the party starts.
-N 3 | 我一个人跳舞。 = I am dancing on my own. | 我不表演，我只看。 = I am not performing, just watching. | 我不知道。 = I do not know.
+N 3 | 我不表演，我只看。 = I am not performing, just watching. | 我不参加晚会。 = I am not going to the party. | 我不知道。 = I do not know.
 I 0,5 | 他们最可能是什么人？ = Who are they most likely? | 同学 | 医生和看病的人 | 服务员和吃饭的人 | 爸爸和女儿
 
 == p3-fever
@@ -88,7 +87,7 @@ T 对 1 | 男的头疼。 = The man has a headache.
 T 错 3 | 男的一开始就想去医院。 = The man wanted to go to the hospital from the start.
 T 没说 | 男的昨天晚上没睡好。 = The man did not sleep well last night.
 O | 女的问男的怎么了。 = The woman asks what is wrong. | 男的说休息一下就好了。 = The man says a rest will be enough. | 他们一起去医院。 = They go to the hospital together.
-N 3 | 好，我现在就去医院。 = Okay, I will go to the hospital now. | 我没有发烧。 = I do not have a fever. | 你也发烧了吗？ = Do you have a fever too?
+N 3 | 我没有发烧，头也不疼。 = I do not have a fever and my head does not hurt. | 你也发烧了吗？ = Do you have a fever too? | 你怎么了？看起来不太舒服。 = What is wrong? You do not look well.
 I 4,5 | 男的为什么最后去医院了？ = Why does the man go to the hospital in the end? | 女的说发烧要马上看医生 | 他的头不疼了 | 他想检查眼睛 | 医生给他打电话了
 
 == p3-study-abroad
@@ -96,15 +95,15 @@ T 对 3 | 女的怕冷。 = The woman is afraid of the cold.
 T 错 5 | 女的每天晚上都在饭馆工作。 = The woman works in a restaurant every evening.
 T 没说 | 女的已经买好了票。 = The woman has already bought her ticket.
 O | 女的在饭馆工作。 = The woman works in a restaurant. | 女的准备好护照和钱。 = She gets her passport and money ready. | 女的去中国留学。 = She goes to study in China.
-N 3 | 我想去北方，我喜欢冷的天气。 = I want to go north; I like cold weather. | 我不想去中国。 = I do not want to go to China. | 我的护照在包里。 = My passport is in my bag.
+N 3 | 我不想去中国。 = I do not want to go to China. | 我的汉语已经很好了，不用去了。 = My Chinese is already good; no need to go. | 我的护照在包里。 = My passport is in my bag.
 I 4,5 | 女的为什么周末在饭馆工作？ = Why does the woman work in a restaurant at weekends? | 为了去中国留学准备钱 | 她喜欢做饭 | 饭馆是她家的 | 她想学做中国菜
 
 == p3-roommate
 T 对 1 | 新同学刚搬来一个星期。 = The new roommate moved in a week ago.
 T 错 3 | 他们的习惯一样。 = They have the same habits.
 T 没说 | 新同学是外国人。 = The new roommate is a foreigner.
-O | 新同学早上一边听音乐一边做早饭。 = The roommate makes breakfast with music on in the morning. | 新同学在图书馆学习。 = He studies in the library. | 新同学晚上十点回来。 = He comes back at ten in the evening.
-N 3 | 一样，我们都起得很晚。 = The same: we both get up late. | 我们没有住在一起。 = We do not live together. | 他不喜欢打篮球。 = He does not like basketball.
+O | 新同学早上一边听音乐一边做早饭。 = The roommate makes breakfast with music on in the morning. | 新同学在图书馆学习。 = He studies in the library. | 新同学在图书馆学习到晚上十点。 = He studies in the library until ten in the evening.
+N 3 | 我们没有住在一起。 = We do not live together. | 他不喜欢打篮球。 = He does not like basketball. | 他还没搬来。 = He has not moved in yet.
 I 1,7 | 男的对新同学满意吗？ = Is the man happy with his new roommate? | 很满意 | 不满意 | 不知道 | 有点儿生气
 
 == p3-lostbag
@@ -112,7 +111,7 @@ T 对 2 | 女的包里有手机。 = The woman's phone was in her bag.
 T 错 5 | 包是服务员送来的。 = The waiter brought the bag back.
 T 没说 | 女的给了小孩儿一些钱。 = The woman gave the child some money.
 O | 女的在咖啡店喝了一杯咖啡。 = The woman had a coffee in a café. | 女的发现包不见了。 = She finds her bag is gone. | 他们去咖啡店问服务员。 = They go and ask at the café.
-N 5 | 服务员说没看见你的包。 = The waiter says he did not see your bag. | 你的包在家里。 = Your bag is at home. | 我们回家吧。 = Let us go home.
+N 5 | 你的包在家里，没有被拿走。 = Your bag is at home; nobody took it. | 你刚才没去咖啡店吗？ = Did you not go to the café just now? | 我们回家吧。 = Let us go home.
 I 6,8 | 女的最后怎么样？ = How does the woman feel at the end? | 很高兴 | 很着急 | 很生气 | 很难过
 
 == p3-running
@@ -120,7 +119,7 @@ T 对 1 | 女的今天跑了一个小时。 = The woman ran for an hour today.
 T 错 3 | 女的一开始跑步就很喜欢，不累。 = From the first day the woman loved running and was not tired.
 T 没说 | 男的弟弟每天都打篮球。 = The man's younger brother plays basketball every day.
 O | 女的上个月开始跑步。 = The woman started running last month. | 女的越跑越喜欢。 = She enjoys it more and more. | 男的说他也想锻炼。 = The man says he wants to exercise too.
-N 3 | 很累，所以我不跑了。 = Very tired, so I have stopped. | 不累，我只跑了十分钟。 = Not tired, I only ran ten minutes. | 我不喜欢跑步。 = I do not like running.
+N 3 | 我今天没跑步。 = I did not run today. | 不累，我只跑了十分钟。 = Not tired, I only ran ten minutes. | 我上个星期才开始跑。 = I only started running last week.
 I 4 | 男的为什么还没开始锻炼？ = Why has the man not started exercising? | 他觉得天气不好 | 他太忙了 | 他生病了 | 他不喜欢运动
 
 == p3-university
@@ -128,7 +127,7 @@ T 对 1 | 男的家人很高兴。 = The man's family is happy.
 T 错 3 | 男的已经决定学数学了。 = The man has already decided to study maths.
 T 没说 | 男的考上的大学在南方。 = The man's university is in the south.
 O | 男的考上大学了。 = The man gets into university. | 女的说应该根据兴趣来选。 = The woman says he should choose by interest. | 男的决定先问问老师。 = He decides to ask his teacher first.
-N 3 | 我想先工作，不上大学。 = I want to work first, not go to university. | 我已经学了两年了。 = I have studied it for two years. | 我还没考试。 = I have not taken the exam yet.
+N 3 | 我还没考试。 = I have not taken the exam yet. | 我没考上大学。 = I did not get into university. | 我已经学了两年了。 = I have studied it for two years.
 I 5,6 | 男的接下来最可能做什么？ = What will the man most likely do next? | 去找老师了解一下 | 马上开始上课 | 去找工作 | 去中国旅游
 
 == p3-neighbour
@@ -136,5 +135,5 @@ T 对 2 | 新邻居有三个孩子。 = The new neighbour has three children.
 T 错 4 | 新邻居每天比女的晚走半个小时。 = The neighbour leaves half an hour later than the woman every day.
 T 没说 | 新邻居的妻子是老师。 = The neighbour's wife is a teacher.
 O | 新邻居搬进了他们的楼。 = The neighbour moves into their building. | 孩子们一个一个走下楼梯。 = The children come down the stairs one by one. | 孩子们上了车。 = The children get in the car.
-N 2 | 他很老，家里只有他一个人。 = He is old and lives alone. | 我不认识他。 = I do not know him. | 他没有车。 = He does not have a car.
+N 2 | 我们楼里没有新邻居。 = There is no new neighbour in our building. | 你说的新邻居是谁？ = Who is the new neighbour you mean? | 他是我哥哥，我们一起住了很多年。 = He is my brother; we have lived together for years.
 I 4,5 | 新邻居每天早上做什么？ = What does the neighbour do every morning? | 开车送孩子去学校 | 走路去公司 | 带孩子去公园 | 坐地铁上班

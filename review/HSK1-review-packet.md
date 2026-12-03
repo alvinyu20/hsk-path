@@ -648,8 +648,8 @@ Examples:
 - Learner: 今天很冷，也下雨了。  — It is very cold today, and it is raining too.
 - Speaker: 对，太冷了！你想喝热茶吗？  — Yes, it is so cold! Would you like some hot tea?
 - Learner: 好，我想喝热茶，谢谢。  — Yes, I'd like some hot tea, thank you.
-- Speaker: 你喜欢冷的天气吗？  — Do you like cold weather?
-- Learner: 我不太喜欢冷的天气，我喜欢热的天气。  — I don't like cold weather much. I like hot weather.
+- Speaker: 你喜欢天气冷吗？  — Do you like it when the weather is cold?
+- Learner: 我不太喜欢天气冷，我喜欢天气热。  — I don't much like it when it is cold. I like it when it is hot.
 - Speaker: 我也是！明天天气很好。  — Me too! The weather will be very nice tomorrow.
 - Learner: 太好了！明天见！  — Great! See you tomorrow!
 - Speaker: 明天见！  — See you tomorrow!

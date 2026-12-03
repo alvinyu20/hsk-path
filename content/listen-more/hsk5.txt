@@ -1,4 +1,3 @@
-# pending
 # More question types for the HSK 5 listening passages (tools/listen_more.py says the format).
 
 == p5-grandpa
@@ -6,7 +5,7 @@ T 对 0 | 爷爷已经退休十五年了。 = Grandpa retired fifteen years ago.
 T 错 1 | 爷爷早上先练书法，然后去公园散步。 = In the morning Grandpa practises calligraphy first, then walks in the park.
 T 没说 | 爷爷的书法写得非常好。 = Grandpa's calligraphy is excellent.
 O | 爷爷六点起床。 = Grandpa gets up at six. | 爷爷去公园散步。 = He walks in the park. | 爷爷回家练书法。 = He goes home to practise calligraphy.
-N 3 | 周末的时候，爷爷一个人去旅游。 = At weekends Grandpa travels on his own. | 爷爷不喜欢周末。 = Grandpa does not like weekends. | 周末的时候，我们都很忙，没时间去看他。 = At weekends we are all busy and do not have time to visit him.
+N 3 | 爷爷今年八十岁了。 = Grandpa is eighty this year. | 爷爷每天中午才起床。 = Grandpa does not get up until noon every day. | 爷爷明年才退休。 = Grandpa only retires next year.
 I 1,2 | 爷爷的生活怎么样？ = What is Grandpa's life like? | 很有规律 | 很忙 | 很难过 | 很无聊
 
 == p5-hotpot
@@ -14,7 +13,7 @@ T 对 3 | 冰箱里有豆腐和土豆。 = There is tofu and potato in the fridg
 T 错 4 | 男的要去超市买鱼。 = The man is going to the supermarket for fish.
 T 没说 | 女的不喜欢吃羊肉。 = The woman does not like lamb.
 O | 女的说吃火锅吧。 = The woman suggests hotpot. | 男的去便利店买肉。 = The man goes to the shop for meat. | 他们最后煮面条。 = At the end they cook the noodles.
-N 4 | 那我们出去吃吧。 = Then let us eat out. | 那我们今天只吃蔬菜吧，不用买了。 = Then today let us just have vegetables; no need to buy anything. | 我不想吃火锅。 = I do not want hotpot.
+N 4 | 冰箱里有很多肉，不用买。 = There is plenty of meat in the fridge; no need to buy any. | 天气这么热，别吃火锅了。 = It is so hot; let us not have hotpot. | 我不想吃火锅。 = I do not want hotpot.
 I 0,1 | 现在最可能是什么季节？ = Which season is it most likely? | 冬天 | 夏天 | 春天 | 不知道
 
 == p5-flat
@@ -22,7 +21,7 @@ T 对 4 | 这套公寓的租金是四千八百块。 = The rent for this flat is
 T 错 3 | 这套公寓面积很大。 = This flat is very large.
 T 没说 | 这套公寓在十八楼。 = The flat is on floor 18.
 O | 男的说租金最好不超过五千。 = The man says the rent should not go over 5,000. | 女的给他介绍一套公寓。 = The woman shows him a flat. | 他们可能明天签合同。 = They may sign the contract tomorrow.
-N 3 | 这套租金六千，离地铁站很远。 = This one is 6,000 and far from the metro. | 您可以租两套。 = You can rent two. | 我们没有公寓了。 = We have no flats left.
+N 3 | 您是几个人住？ = How many of you will live there? | 您可以租两套。 = You can rent two. | 那您要找租金六千以上的吧。 = Then you are looking for rents above 6,000.
 I 1,6 | 女的最可能是做什么的？ = What does the woman most likely do? | 租房中介 | 男的同事 | 房子的邻居 | 银行的工作人员
 
 == p5-sale
@@ -30,7 +29,7 @@ T 对 1 | 原来一百块的东西现在八十块。 = Things that were 100 kuai
 T 错 3 | 买满三百元就送杯子。 = Spend 300 and you get a free cup.
 T 没说 | 这家店卖的是衣服和鞋。 = The shop sells clothes and shoes.
 O | 这家店开业了。 = The shop opens. | 五年以后，商店做打折活动。 = Five years later it holds a sale. | 活动到这个星期日结束。 = The sale ends this Sunday.
-N 2 | 会员每买一百块，还要多付十块。 = Members pay ten kuai more for every hundred. | 会员不能打折。 = Members get no discount. | 我们晚上八点关门。 = We close at eight in the evening.
+N 2 | 会员每买一百块，还要多付十块。 = Members pay ten kuai more for every hundred. | 所有商品都不打折。 = Nothing is on sale. | 原来一百块的，现在要一百二十块。 = Things that were 100 kuai now cost 120.
 I 0,4 | 说话的人最可能在哪儿？ = Where is the speaker most likely? | 商店里 | 医院里 | 学校里 | 飞机上
 I 1,2 | 一个会员买一百块的东西，最后要付多少钱？ = A member buys 100 kuai of goods; how much do they pay? | 七十块 | 八十块 | 九十块 | 一百块
 
@@ -39,7 +38,7 @@ T 对 3 | 两个司机都没事。 = Both (2) drivers are fine.
 T 错 1 | 女的在路上堵了半个小时。 = The woman was stuck in traffic for half an hour.
 T 没说 | 女的看见了车祸发生的过程。 = The woman saw the accident happen.
 O | 一辆车超速了。 = A car was speeding. | 两辆车撞在一起。 = Two cars collided. | 女的在路上堵了一个多小时。 = The woman was stuck for over an hour.
-N 3 | 很严重，三个人进了医院。 = Very serious; three people went to hospital. | 我没看见车祸。 = I did not see the accident. | 我明天再告诉你。 = I will tell you tomorrow.
+N 3 | 路上一点儿也不堵。 = There was no traffic at all. | 我是坐飞机来的。 = I came by plane. | 我早就到了。 = I got here ages ago.
 I 0,1 | 男的说“你怎么这么晚才到”，说明什么？ = What do the man's words 'why are you so late' show? | 他等了很长时间 | 他很高兴 | 他也来晚了 | 他不知道女的要来
 
 == p5-login
@@ -47,7 +46,7 @@ T 对 2 | 女的手机号码已经注册过了。 = The woman's phone number is 
 T 错 5 | 男的让女的重新注册。 = The man tells the woman to register again.
 T 没说 | 女的买到了明天的火车票。 = The woman got a train ticket for tomorrow.
 O | 女的注册不了。 = The woman tries but does not manage to register. | 女的发现她忘记密码了。 = She realises she has forgotten her password. | 女的设置了新密码。 = She sets a new password.
-N 3 | 你换一个手机号码再注册吧。 = You should register again with another number. | 这个软件坏了。 = This app is broken. | 你去火车站买吧。 = Buy it at the station.
+N 3 | 屏幕上显示什么？ = What does the screen say? | 你的手机号码还没注册过。 = Your number has not been registered yet. | 这个软件不能买火车票。 = This app cannot buy train tickets.
 I 0,3 | 女的以前很可能怎么样？ = What has the woman most likely done before? | 用过这个软件 | 没用过手机 | 在火车站工作过 | 买过很多火车票
 
 == p5-quit
@@ -55,7 +54,7 @@ T 对 3 | 有一家科技公司约女的面试。 = A tech company has invited h
 T 错 1 | 女的在那家公司一共工作了一年。 = She worked at that company for a year in total.
 T 没说 | 女的新工作的工资比原来高。 = Her new job pays more than the old one.
 O | 女的在那家公司实习。 = The woman interned at the company. | 女的辞职了。 = She quit. | 女的投了几份简历。 = She sent off some CVs.
-N 3 | 我打算休息一年，去旅游。 = I plan to take a year off to travel. | 我还在那家公司工作。 = I still work at that company. | 我想回学校读书。 = I want to go back to school.
+N 3 | 我还在那家公司工作。 = I still work at that company. | 他们给我提高了很多待遇。 = They raised my pay a lot. | 我在那家公司只工作了一个月。 = I only worked at that company for a month.
 I 5 | 女的以前每天怎么上班？ = How did she get to work before? | 挤地铁 | 开车 | 走路 | 骑自行车
 
 == p5-noise
@@ -63,7 +62,7 @@ T 对 2 | 女的上个星期去找过邻居。 = The woman went to see the neigh
 T 错 4 | 物业解决了这个问题。 = The property management solved the problem.
 T 没说 | 女的打算搬家。 = The woman plans to move.
 O | 女的去找邻居。 = The woman goes to the neighbours. | 女的给物业打电话。 = She phones the property management. | 男的建议她戴着耳机听音乐。 = The man suggests she wear headphones.
-N 4 | 我打过了，物业已经解决了，现在很安静。 = I did; they sorted it and it is quiet now. | 我不知道物业的电话。 = I do not know their number. | 我不想打电话。 = I do not want to call.
+N 4 | 我打过了，物业已经解决了，现在很安静。 = I did; they sorted it and it is quiet now. | 我还没去找过楼上的邻居。 = I have not been to see the neighbours upstairs yet. | 楼上的邻居家里没有孩子。 = The neighbours upstairs have no children.
 I 6 | 女的最后对这个办法是什么态度？ = What is the woman's attitude to this idea in the end? | 没有更好的办法，只能接受 | 非常满意 | 非常反对 | 觉得很有意思
 
 == p5-sleep
@@ -79,7 +78,7 @@ T 对 3 | 男的会教老人用智能手机。 = The man will teach old people t
 T 错 5 | 下一次活动在这个周末。 = The next event is this weekend.
 T 没说 | 男的已经参加了三次这样的活动。 = The man has done three of these events already.
 O | 男的报名参加志愿者活动。 = The man signs up to volunteer. | 男的这个周末去看望老人。 = He visits the old people this weekend. | 女的下个月可能一起去。 = The woman may go along next month.
-N 3 | 我们去给他们送钱。 = We go to give them money. | 我们去那儿玩游戏。 = We go there to play games. | 我还不知道。 = I do not know yet.
+N 3 | 我这个周末没有安排。 = I have nothing planned this weekend. | 我们去看望附近的孩子。 = We visit the children nearby. | 我还没报名。 = I have not signed up yet.
 I 4 | 女的觉得这个活动怎么样？ = What does the woman think of the event? | 很有意义 | 很无聊 | 太累了 | 很危险
 
 == p5-museum
@@ -87,7 +86,7 @@ T 对 1 | 这个城市有两千多年的历史。 = The city has over 2,000 year
 T 错 4 | 参观的时候可以拍照。 = You can take photos during the visit.
 T 没说 | 博物馆三楼可以喝咖啡。 = You can have coffee on the third floor.
 O | 大家先听介绍。 = Everyone first hears the introduction. | 大家参观一楼和二楼。 = They look round the first and second floors. | 参观以后可以买小礼物。 = Afterwards they can buy small presents.
-N 4 | 参观的时候可以随便拍照。 = You can take photos freely. | 二楼没有东西。 = There is nothing on the second floor. | 博物馆现在关门了。 = The museum is closed now.
+N 4 | 这个城市只有两百年的历史。 = The city has only 200 years of history. | 二楼没有东西。 = There is nothing on the second floor. | 博物馆现在关门了。 = The museum is closed now.
 I 0 | 说话的人最可能是谁？ = Who is the speaker most likely? | 导游 | 游客 | 警察 | 老师的学生
 
 == p5-move-south
@@ -95,7 +94,7 @@ T 对 2 | 他的父母年纪大了。 = His parents are getting old.
 T 错 3 | 坐高铁回来要八个多小时。 = It takes over eight hours to come back by high-speed train.
 T 没说 | 男的已经找到南方的工作了。 = The man has already found a job in the south.
 O | 男的说他在犹豫。 = The man says he is hesitating. | 女的说坐高铁回来也就四个多小时。 = The woman says it is only four hours by high-speed train. | 女的建议他跟父母商量。 = She suggests talking it over with his parents.
-N 2 | 是低一点儿，所以我不想去。 = It is a bit lower, so I do not want to go. | 我不知道工资多少。 = I do not know the pay. | 我已经决定去了。 = I have already decided to go.
+N 2 | 我不犹豫，我已经决定去了。 = I am not hesitating; I have decided to go. | 我在考虑去北方工作。 = I am thinking of working in the north. | 南方？我从来没想过去南方。 = The south? I have never thought of going south.
 I 4,5 | 男的最后决定去了吗？ = Has the man decided to go? | 还没有决定 | 决定去了 | 决定不去了 | 他父母不让他去
 
 == p5-cafe
@@ -103,7 +102,7 @@ T 对 4 | 男的自己存了十五万。 = The man has saved 15 wan (150,000) hi
 T 错 6 | 男的负责管钱。 = The man will look after the money.
 T 没说 | 他的朋友以前开过咖啡店。 = His friend has run a café before.
 O | 男的存了十五万。 = The man saves 15 wan (150,000). | 男的跟朋友商量好了谁负责什么。 = He agrees with his friend who does what. | 女的建议他先去别人的店里打工。 = She suggests he work in someone else's café first.
-N 3 | 这么少！你很快就能开店了。 = So little! You can open soon. | 你为什么不卖茶？ = Why do you not sell tea? | 我也想开店。 = I want to open a shop too.
+N 3 | 这么少！你很快就能开店了。 = So little! You can open soon. | 开店很容易，你别担心。 = Opening a shop is easy; you should not worry. | 你算过要花多少钱吗？ = Have you worked out how much it will cost?
 I 9 | 女的对男的开店是什么态度？ = What is the woman's attitude to his café plan? | 支持，但是让他小心 | 非常反对 | 一点儿也不关心 | 想跟他一起开
 I 8 | 男的为什么喜欢大学附近的地方？ = Why does the man like the place near the university? | 学生多，房租不太贵 | 离他家近 | 地方很大 | 他以前在那儿上学
 
@@ -111,8 +110,8 @@ I 8 | 男的为什么喜欢大学附近的地方？ = Why does the man like the 
 T 对 1 | 垃圾要分四种放。 = Rubbish will be sorted into four kinds.
 T 错 6 | 第一次分错了就要罚款。 = Getting it wrong the first time means a fine.
 T 没说 | 小区以前没有垃圾桶。 = The estate used to have no bins.
-O | 下个月一号开始用新办法。 = The new system starts on the first of next month. | 第一个月有人在旁边帮大家。 = In the first month someone will help. | 大家慢慢习惯垃圾分类。 = People slowly get used to sorting.
-N 3 | 扔垃圾的时间没有变化。 = The rubbish times have not changed. | 垃圾可以随时放在楼下。 = Rubbish can be left downstairs any time. | 我们不用分类了。 = We no longer need to sort.
+O | 早上七点，大家可以扔垃圾。 = At seven in the morning people can put out rubbish. | 上午十点，垃圾桶被收起来了。 = At ten in the morning the bins are taken away. | 晚上六点，又可以扔垃圾了。 = At six in the evening you can put out rubbish again.
+N 3 | 以后垃圾分三种放。 = From now on rubbish goes into three kinds. | 每座楼下面放两个垃圾桶。 = There will be two bins under each building. | 我们不用分类了。 = We no longer need to sort.
 I 0,8 | 说话的人最可能是谁？ = Who is the speaker most likely? | 小区的工作人员 | 一个学生 | 一个医生 | 一个司机
 I 3,4 | 早上十点能扔垃圾吗？ = Can you throw out rubbish at ten in the morning? | 不能 | 能 | 只能扔旧电池 | 只能扔旧衣服
 
@@ -121,7 +120,7 @@ T 对 1 | 男的觉得网上上课最大的好处是方便。 = The man thinks t
 T 错 9 | 男的认为以后网上上课会代替学校。 = The man thinks online classes will replace schools.
 T 没说 | 男的已经教了二十年书了。 = The man has taught for twenty years.
 O | 主持人问网上上课的好处。 = The host asks about the advantages. | 主持人问老师可以怎么做。 = She asks what teachers can do. | 主持人问会不会代替学校。 = She asks if it will replace schools.
-N 3 | 缺点是学费太贵了。 = The drawback is the high fees. | 网上上课没有缺点。 = Online classes have no drawbacks. | 我不太清楚。 = I am not sure.
+N 3 | 最大的好处是方便。 = The biggest advantage is convenience. | 学生每天要花很多时间在路上。 = Students spend a lot of time travelling every day. | 我觉得网上上课没有一点儿好处。 = I think online classes have no advantages at all.
 I 0 | 这段对话最可能在哪儿听到？ = Where would you most likely hear this conversation? | 广播或者电视节目里 | 教室里 | 医院里 | 饭馆里
 I 5 | 男的为什么每十分钟让学生回答问题？ = Why does the man ask a question every ten minutes? | 让学生认真听 | 检查作业 | 让学生休息 | 考试
 
@@ -130,7 +129,7 @@ T 对 5 | 公司有免费的停车位。 = The company has free parking.
 T 错 7 | 男的想买一辆大车。 = The man wants a big car.
 T 没说 | 男的已经学会开车十年了。 = The man learned to drive ten years ago.
 O | 男的查了开车上班要多长时间。 = The man checked how long the drive takes. | 女的问钱的问题。 = The woman asks about money. | 女的说周末陪他去看车。 = She says she will go car shopping with him at the weekend.
-N 5 | 我不怕花钱，钱多的是。 = I do not mind spending; I have plenty. | 我还是坐地铁吧。 = I will stick with the metro. | 我不会开车。 = I cannot drive.
+N 5 | 坐地铁上班只要十分钟。 = The metro to work takes only ten minutes. | 我查过了，开车要两个多小时。 = I checked: driving takes over two hours. | 我不会开车。 = I cannot drive.
 I 8,9 | 男的觉得女的怎么样？ = What does the man think of the woman? | 比他懂车 | 不懂车 | 太着急 | 不想帮他
 
 == p5-after-surgery
@@ -138,7 +137,7 @@ T 对 1 | 他的手术很成功。 = His operation went well.
 T 错 4 | 男的负责的项目现在由经理自己管。 = The manager is running his project himself now.
 T 没说 | 女的每天都来医院看男的。 = The woman visits him every day.
 O | 男的做了手术。 = The man had an operation. | 男的出院。 = He leaves hospital. | 男的在家休息一个月。 = He rests at home for a month.
-N 4 | 经理说你明天必须回来上班。 = The manager says you must be back at work tomorrow. | 你的项目已经被取消了。 = Your project has been cancelled. | 我不知道公司的事。 = I do not know about work.
+N 4 | 经理说你明天必须回来上班。 = The manager says you must be back at work tomorrow. | 你什么时候做手术？ = When are you having the operation? | 这些汤是我自己做的。 = I made this soup myself.
 I 3 | 男的觉得医院的饭怎么样？ = What does the man think of the hospital food? | 不好吃 | 很好吃 | 太辣了 | 太贵了
 I 0,2 | 男的和女的最可能是什么关系？ = What are they most likely to each other? | 同事 | 医生和病人 | 夫妻 | 老师和学生
 
@@ -147,7 +146,7 @@ T 对 2 | 北方人比较喜欢花茶。 = Northerners prefer flower tea.
 T 错 4 | 绿茶用的水越热越好。 = The hotter the water for green tea, the better.
 T 没说 | 红茶对身体最好。 = Black tea is best for your health.
 O | 她介绍中国茶的历史。 = She introduces the history of Chinese tea. | 她说倒茶要注意礼貌。 = She talks about manners when pouring. | 大家尝三种茶。 = Everyone tastes three teas.
-N 5 | 给客人倒茶一定要倒满。 = Always fill a guest's cup to the brim. | 喝茶不用注意礼貌。 = There is no etiquette for tea. | 客人要自己倒茶。 = Guests pour their own tea.
+N 5 | 绿茶的水越热越好，一百度最合适。 = The hotter the water for green tea the better; 100 degrees is best. | 南方人比较喜欢花茶。 = Southerners prefer flower tea. | 中国人喝茶只有一百多年的历史。 = The Chinese have only drunk tea for about 100 years.
 I 0,7 | 说话的人最可能是谁？ = Who is the speaker most likely? | 茶店的工作人员 | 医生 | 学生 | 司机
 I 4 | 如果水太热，绿茶会怎么样？ = What happens to green tea if the water is too hot? | 变苦 | 变甜 | 变凉 | 变红
 
@@ -156,23 +155,23 @@ T 对 3 | 生活费要女的自己出。 = She has to pay her own living costs.
 T 错 5 | 女的口语说得很流利。 = She speaks very fluently.
 T 没说 | 女的要去的国家在欧洲。 = The country she is going to is in Europe.
 O | 女的申请去国外交换。 = She applies for an exchange. | 申请通过了。 = The application is accepted. | 她每天练习口语。 = She practises speaking every day.
-N 3 | 都是学校出的，我不用花钱。 = The school pays for everything; I spend nothing. | 我还没申请。 = I have not applied yet. | 我不去了。 = I am not going.
+N 3 | 我还没申请。 = I have not applied yet. | 我要在那边读三年。 = I will study there for three years. | 申请没通过，我不去了。 = My application was not accepted, so I am not going.
 I 7,8 | 男的为什么建议她住宿舍？ = Why does the man suggest she live in the dorm? | 能认识更多人，练习语言 | 宿舍很便宜 | 宿舍离学校近 | 宿舍很安静
 
 == p5-lost-boy
 T 对 2 | 孩子穿着一条黑色的裤子。 = The child is wearing black trousers.
-T 错 1 | 孩子是在一楼不见的。 = The child was no longer seen from the first floor.
+T 错 1 | 孩子是在一楼走丢的。 = The child got lost on the first floor.
 T 没说 | 孩子的爸爸也在商场里。 = The child's father is also in the shopping centre.
 O | 妈妈在三楼找不到儿子了。 = A mother on the third floor cannot find her son. | 商场广播找孩子。 = The centre makes an announcement. | 妈妈在服务台等着。 = The mother waits at the service desk.
-N 2 | 孩子穿着一件白色的上衣。 = The child is wearing a white top. | 孩子已经找到了。 = The child has been found. | 请大家快点离开商场。 = Everyone please leave the centre.
+N 2 | 孩子已经找到了，谢谢大家。 = The child has been found; thank you, everyone. | 一位爸爸在一楼找不到他的女儿了。 = A father on the first floor cannot find his daughter. | 请大家快点离开商场。 = Everyone please leave the shopping centre quickly.
 I 0,7 | 这些内容最可能在哪儿听到？ = Where would you most likely hear this? | 商场里 | 学校里 | 医院里 | 飞机上
 
 == p5-presentation
 T 对 3 | 男的以前也会忘记要说什么。 = The man used to forget what to say too.
 T 错 2 | 女的报告的内容还没准备好。 = She has not prepared the content yet.
 T 没说 | 她的经理也会来听报告。 = Her manager will come to the talk.
-O | 女的准备好了报告的内容。 = She prepares the content. | 女的对着镜子练了好几遍。 = She practises several times. | 女的明天早一点儿到会议室。 = She will get to the meeting room early tomorrow.
-N 3 | 我也不知道，你别做报告了。 = I do not know either; you should not give the talk. | 我从来不紧张。 = I am never nervous. | 你明天请假吧。 = Take tomorrow off.
+O | 女的准备好了报告的内容。 = She prepares the content. | 女的已经练了好几遍。 = She has already practised several times. | 女的明天早一点儿到会议室。 = She will get to the meeting room early tomorrow.
+N 3 | 你的内容还没准备好吧？ = You have not prepared the content yet, have you? | 你明天要在全学校的人面前做报告吗？ = Are you giving a talk to the whole school tomorrow? | 你准备得怎么样了？ = How is your preparation going?
 I 7,9 | 男的想让女的明白什么？ = What does the man want her to understand? | 放松一点儿，不用太担心 | 报告一定要很长 | 一定不能出错 | 应该一直看电脑
 
 == p5-no-hot-water
@@ -180,7 +179,7 @@ T 对 2 | 上面的灯是亮的。 = The light on it is on.
 T 错 5 | 修理的师傅今天下午就能来。 = The repairman can come this afternoon (today).
 T 没说 | 女的已经在那儿住了三年了。 = The woman has lived there for three years.
 O | 女的家从昨天晚上开始没有热水。 = She has had no hot water since last night. | 女的给男的打电话。 = She phones the man. | 男的联系修理的师傅。 = He contacts the repairman.
-N 3 | 那你自己修一下吧。 = Then you fix it yourself. | 热水明天就会有的。 = The hot water will be back tomorrow. | 我不知道是什么问题。 = I do not know what is wrong.
+N 3 | 灯不亮，那就是没电了。 = The light is off, so there is no power. | 你家的水是热的吧？ = Your water is hot, I suppose? | 你看看上面的灯亮不亮。 = You see whether the light on it is on or not.
 I 0,9 | 男的最可能是谁？ = Who is the man most likely? | 房东 | 修理的师傅 | 女的同事 | 女的哥哥
 
 == p5-long-race
@@ -188,7 +187,7 @@ T 对 3 | 女的每天早上跑十公里。 = She runs ten kilometres every morn
 T 错 5 | 医生说她的脚问题很大。 = The doctor says her foot is seriously hurt.
 T 没说 | 这是女的第一次参加长跑比赛。 = This is her first long race.
 O | 女的每天练习跑步。 = She trains every day. | 女的把脚弄伤了。 = She hurts her foot. | 医生让她两个星期别跑。 = The doctor tells her not to run for two weeks.
-N 5 | 医生说我可以继续练，没问题。 = The doctor says I can keep training; no problem. | 医生让我明天就去比赛。 = The doctor tells me to race tomorrow. | 我没去看医生。 = I did not see a doctor.
+N 5 | 医生让我明天就去参加比赛。 = The doctor told me to race tomorrow. | 我的脚没有受伤。 = My foot is not hurt. | 医生说是我的手受伤了。 = The doctor says it is my hand that is hurt.
 I 2,3 | 女的为什么受伤了？ = Why did she get hurt? | 可能练得太多了 | 鞋太小了 | 路上有冰 | 她摔倒了
 
 == p5-wedding-words
@@ -196,7 +195,7 @@ T 对 4 | 她们从小学就是同学。 = They have been classmates since prima
 T 错 9 | 讲话最好讲半个小时。 = The speech should last half an hour.
 T 没说 | 婚礼在一个大饭店举行。 = The wedding is in a big hotel.
 O | 她们小时候一起去河边玩。 = As children they went to the river. | 她们回家以后被批评了。 = They got told off at home. | 她的朋友下个月结婚。 = Her friend gets married next month.
-N 3 | 我们刚认识一个月。 = We met a month ago. | 我不认识她。 = I do not know her. | 婚礼在下个星期。 = The wedding is next week.
+N 3 | 你为什么这么高兴？ = Why are you so happy? | 婚礼在下个星期吧？ = The wedding is next week, I suppose? | 我们刚认识一个月。 = We met only a month ago.
 I 1,2 | 女的现在心情怎么样？ = How does the woman feel? | 有点儿紧张 | 非常高兴 | 很生气 | 很轻松
 
 == p5-startup
@@ -204,7 +203,7 @@ T 对 1 | 公司的主要顾客是年轻人。 = The company's main customers ar
 T 错 2 | 公司刚开始有五十个员工。 = The company started with fifty staff.
 T 没说 | 公司的老板是一个女人。 = The company's boss is a woman.
 O | 公司成立了。 = The company is founded. | 很多人陆续来公司工作。 = More and more people join. | 公司连续三年赚钱。 = It makes money three years running.
-N 3 | 公司已经关门了。 = The company has closed. | 公司在哪儿？ = Where is the company? | 我也想开公司。 = I want to start a company too.
+N 3 | 公司已经关门了。 = The company has closed. | 公司是什么时候成立的？ = When was the company founded? | 刚开始有多少个员工？ = How many staff were there at the start?
 I 4,6 | 女的觉得公司的情况怎么样？ = What does the woman think of how the company is doing? | 很好 | 一般 | 不太好 | 很危险
 
 == p5-trick
@@ -212,7 +211,7 @@ T 对 0 | 打电话的人让男的先交五百块钱。 = The caller told him to
 T 错 4 | 那家银行确实有这个活动。 = The bank really does have this offer.
 T 没说 | 男的已经报警了。 = The man has already called the police.
 O | 有人给男的打电话。 = Someone phones the man. | 男的交了五百块钱。 = He pays 500 kuai. | 男的知道银行没有这个活动。 = He learns the bank has no such offer.
-N 2 | 没有，我一听就知道是骗人的。 = No; I knew at once it was a scam. | 我把他当作我的朋友了。 = I took him for my friend. | 我没接电话。 = I did not answer.
+N 2 | 没有，我一听就知道是骗人的。 = No; I knew at once it was a scam. | 我没接他的电话。 = I did not answer his call. | 我没给他钱。 = I did not give him any money.
 I 1,3 | 女的觉得男的怎么样？ = What does the woman think of the man? | 太容易相信别人 | 很聪明 | 很有钱 | 很小心
 
 == p5-mountain
@@ -220,7 +219,7 @@ T 对 2 | 下雨女的也要去。 = The woman will go even if it rains.
 T 错 5 | 他们上次爬山没有迷路。 = They did not get lost last time.
 T 没说 | 他们明天坐车去山下。 = They will take a bus to the foot of the mountain tomorrow.
 O | 他们上次爬山迷路了。 = Last time they got lost. | 他们这次准备带上地图。 = This time they plan to take a map. | 他们明天早点出发。 = They will set off early tomorrow.
-N 2 | 那我们别去了。 = Then let us not go. | 山不高，不危险。 = The mountain is not high or dangerous. | 我不喜欢爬山。 = I do not like climbing.
+N 2 | 山不高，不危险。 = The mountain is not high or dangerous. | 明天我们不是去看电影吗？ = Are we not going to the cinema tomorrow? | 山路下雨的时候最安全。 = Mountain paths are safest when it rains.
 I 4,5 | 男的是一个怎么样的人？ = What kind of person is the man? | 很小心 | 很着急 | 很懒 | 不关心别人
 
 == p5-language
@@ -228,7 +227,7 @@ T 对 1 | 女的每天在家听半个小时新闻。 = She listens to the news a
 T 错 5 | 女的已经学了五年外语了。 = She has studied the language for five years.
 T 没说 | 她的朋友是外国人。 = Her friend is a foreigner.
 O | 男的问学外语最重要的是什么。 = The man asks what matters most. | 女的说每天和朋友练习口语。 = She says she practises speaking with friends. | 男的问她的方法有什么依据。 = He asks what her method is based on.
-N 4 | 我只看书，从来不练口语。 = I only read; I never practise speaking. | 学外语不重要。 = Languages are not important. | 我不知道。 = I do not know.
+N 4 | 在你看来，学好外语最重要的是什么？ = In your view, what matters most in learning a language? | 你每天听两个小时新闻吗？ = Do you listen to the news for two hours a day? | 你从来不练口语吗？ = Do you never practise speaking?
 I 2,3 | 女的觉得学外语只看懂可以吗？ = Does she think understanding when reading is enough? | 不可以，还要会说 | 可以 | 只要会写就行 | 只要会听就行
 
 == p5-evening
@@ -236,15 +235,15 @@ T 对 1 | 男的作业已经写完了。 = He has already finished his homework.
 T 错 4 | 爸爸的老同学变化很大。 = Dad's old classmate has changed a lot.
 T 没说 | 客人今天晚上住在他们家。 = The guest is staying at their home tonight (today).
 O | 男的一进门就扔书包。 = He throws his bag down as he comes in. | 女的让他跟客人问好。 = She tells him to greet the guest. | 男的问他的伞在哪儿。 = He asks where his umbrella is.
-N 3 | 是我的老师。 = It is my teacher. | 家里没有人。 = There is no one home. | 我们出去吃饭吧。 = Let us eat out.
+N 3 | 家里没有人。 = There is no one home. | 我的作业还没写完。 = I have not finished my homework. | 我今天一点儿也不累。 = I am not tired at all today.
 I 0,6 | 女的和男的最可能是什么关系？ = What are they most likely to each other? | 妈妈和儿子 | 同事 | 老师和学生 | 邻居
 
 == p5-trainlate
 T 对 0 | 火车要晚点一个小时到站。 = The train will arrive an hour late.
 T 错 4 | 下车以后不用凭票出站。 = You do not need your ticket to leave the station.
 T 没说 | 火车上有饭可以吃。 = Food is served on the train.
-O | 广播说火车晚点了。 = The announcement says the train is late. | 男的问下车以后要不要凭票出站。 = He asks if a ticket is needed to leave. | 火车晚一个小时到站。 = The train arrives an hour late.
-N 2 | 由于天气很好，火车会提前到。 = As the weather is fine, the train will be early. | 火车不会晚点。 = The train will not be late. | 请大家下车。 = Everyone please get off.
+O | 广播说火车晚点了。 = The announcement says the train is late. | 男的问下车以后要不要凭票出站。 = He asks if a ticket is needed to leave. | 女的说要凭票出站。 = She says the ticket is needed.
+N 2 | 由于天气很好，火车会提前到。 = As the weather is fine, the train will be early. | 火车不会晚点。 = The train will not be late. | 本次列车将晚点两个小时。 = This train will be two hours late.
 I 0,4 | 女的最可能是谁？ = Who is the woman most likely? | 火车上的工作人员 | 乘客 | 警察 | 司机
 
 == p5-hotpot2
@@ -252,5 +251,5 @@ T 对 2 | 上次男的吃火锅以后胃不舒服。 = Last time his stomach did
 T 错 1 | 男的只喜欢吃饺子。 = He only likes dumplings.
 T 没说 | 新开的饺子店离他们家很近。 = The new dumpling shop is near their home.
 O | 男的吃了很多火锅。 = He ate a lot of hotpot. | 男的胃不舒服了。 = His stomach did not feel well. | 他们约好周六晚上六点见。 = They agree to meet at six on Saturday evening.
-N 3 | 那次是火锅不好吃。 = That time the hotpot did not taste good. | 我从来不吃火锅。 = I never eat hotpot. | 我没有不舒服。 = I was not ill.
+N 3 | 我从来不吃火锅。 = I never eat hotpot. | 我没有不舒服。 = I was not unwell. | 我只喜欢饺子，不喜欢火锅。 = I only like dumplings, not hotpot.
 I 4,5 | 他们这次最想注意什么？ = What do they most want to be careful about this time? | 别吃太多 | 别吃太辣 | 别花太多钱 | 别去太晚

@@ -1,4 +1,3 @@
-# pending
 # Play a Part (2 Dec 2026): questions at the end about what the other person said (tools/listen_more.py says the format).
 
 == way
@@ -7,7 +6,7 @@ Q 2 | 走路要多长时间？ = How long is the walk? | 十分钟 | 五分钟 |
 Q 3 | 她说别往哪儿走？ = Which way does she say not to go? | 往右 | 往左 | 往前 | 往后
 
 == cafe2
-Q 1 | 她问你茶要热的还是什么？ = She asks if you want your tea hot or what? | 冷的 | 大的 | 红的 | 小的
+Q 1 | 她问你要什么茶？ = What does she ask about the tea you want? | 热的还是冷的 | 大的还是小的 | 红的还是绿的 | 多的还是少的
 Q 2 | 这儿有什么吃的？ = What is there to eat? | 面 | 米饭 | 面包 | 鸡蛋
 Q 3 | 要给她多少钱？ = How much do you pay her? | 四十块 | 十四块 | 四块 | 四百块
 

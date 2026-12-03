@@ -87,6 +87,86 @@ window.HSK5_SPEAK = {
      "py": "Wǒ xiǎng tuì huò, yīnwèi zhè bù shǒujī de zhìliàng bú tài hǎo.",
      "en": "I want to return it, because the quality of this phone is not very good."
     }
+   ],
+   "qs": [
+    {
+     "zh": "她问你还留着什么？",
+     "py": "Tā wèn nǐ hái liú zhe shénme?",
+     "en": "What does she ask if you still have?",
+     "opts": [
+      {
+       "zh": "小票",
+       "py": "Xiǎo piào"
+      },
+      {
+       "zh": "手机的盒子",
+       "py": "Shǒujī de hézi"
+      },
+      {
+       "zh": "身份证",
+       "py": "Shēnfènzhèng"
+      },
+      {
+       "zh": "银行卡",
+       "py": "Yínhángkǎ"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "她给了你哪两个办法？",
+     "py": "Tā gěi le nǐ nǎ liǎng ge bànfǎ?",
+     "en": "What two options does she give you?",
+     "opts": [
+      {
+       "zh": "换一个新的，或者退钱",
+       "py": "Huàn yí ge xīn de, huòzhě tuì qián"
+      },
+      {
+       "zh": "修理，或者换一个",
+       "py": "Xiūlǐ, huòzhě huàn yí ge"
+      },
+      {
+       "zh": "退钱，或者打折",
+       "py": "Tuì qián, huòzhě dǎzhé"
+      },
+      {
+       "zh": "修理，或者送一个礼物",
+       "py": "Xiūlǐ, huòzhě sòng yí ge lǐwù"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "退钱以前你要做什么？",
+     "py": "Tuì qián yǐqián nǐ yào zuò shénme?",
+     "en": "What must you do before the refund?",
+     "opts": [
+      {
+       "zh": "签名",
+       "py": "Qiānmíng"
+      },
+      {
+       "zh": "付钱",
+       "py": "Fù qián"
+      },
+      {
+       "zh": "打电话",
+       "py": "Dǎ diànhuà"
+      },
+      {
+       "zh": "等一个星期",
+       "py": "Děng yí ge xīngqī"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
    ]
   },
   {
@@ -173,6 +253,86 @@ window.HSK5_SPEAK = {
      "zh": "好的，谢谢医生。我回家以后应该注意什么？",
      "py": "Hǎo de, xièxie yīshēng. Wǒ huí jiā yǐhòu yīnggāi zhùyì shénme?",
      "en": "Okay, thank you, doctor. What should I pay attention to when I get home?"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "医生觉得你怎么了？",
+     "py": "Yīshēng juéde nǐ zěnme le?",
+     "en": "What does the doctor think is wrong with you?",
+     "opts": [
+      {
+       "zh": "可能是感冒了",
+       "py": "Kěnéng shì gǎnmào le"
+      },
+      {
+       "zh": "很严重",
+       "py": "Hěn yánzhòng"
+      },
+      {
+       "zh": "吃坏了东西",
+       "py": "Chī huài le dōngxi"
+      },
+      {
+       "zh": "太累了",
+       "py": "Tài lèi le"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "医生开了几天的药？",
+     "py": "Yīshēng kāi le jǐ tiān de yào?",
+     "en": "How many days of medicine does the doctor prescribe?",
+     "opts": [
+      {
+       "zh": "三天",
+       "py": "Sān tiān"
+      },
+      {
+       "zh": "五天",
+       "py": "Wǔ tiān"
+      },
+      {
+       "zh": "一天",
+       "py": "Yì tiān"
+      },
+      {
+       "zh": "一个星期",
+       "py": "Yí ge xīngqī"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "医生让你什么时候再来？",
+     "py": "Yīshēng ràng nǐ shénme shíhou zài lái?",
+     "en": "When does the doctor tell you to come again?",
+     "opts": [
+      {
+       "zh": "三天以后",
+       "py": "Sān tiān yǐhòu"
+      },
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      },
+      {
+       "zh": "一个星期以后",
+       "py": "Yí ge xīngqī yǐhòu"
+      },
+      {
+       "zh": "不用再来",
+       "py": "Búyòng zài lái"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ]
   },
@@ -261,6 +421,86 @@ window.HSK5_SPEAK = {
      "py": "Qǐngwèn, wǒ měi ge yuè yào fù shǒuxùfèi ma?",
      "en": "Excuse me, do I have to pay a service charge every month?"
     }
+   ],
+   "qs": [
+    {
+     "zh": "她让你给她什么？",
+     "py": "Tā ràng nǐ gěi tā shénme?",
+     "en": "What does she ask you for?",
+     "opts": [
+      {
+       "zh": "身份证",
+       "py": "Shēnfènzhèng"
+      },
+      {
+       "zh": "护照",
+       "py": "Hùzhào"
+      },
+      {
+       "zh": "照片",
+       "py": "Zhàopiàn"
+      },
+      {
+       "zh": "银行卡",
+       "py": "Yínhángkǎ"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "银行卡什么时候能拿到？",
+     "py": "Yínhángkǎ shénme shíhou néng ná dào?",
+     "en": "When will you get the bank card?",
+     "opts": [
+      {
+       "zh": "三天以后",
+       "py": "Sān tiān yǐhòu"
+      },
+      {
+       "zh": "今天",
+       "py": "Jīntiān"
+      },
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      },
+      {
+       "zh": "一个星期以后",
+       "py": "Yí ge xīngqī yǐhòu"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "卡里的钱超过多少就不收费？",
+     "py": "Kǎ lǐ de qián chāoguò duōshǎo jiù bù shōufèi?",
+     "en": "Above what balance is there no fee?",
+     "opts": [
+      {
+       "zh": "一百块",
+       "py": "Yì bǎi kuài"
+      },
+      {
+       "zh": "五百块",
+       "py": "Wǔ bǎi kuài"
+      },
+      {
+       "zh": "一千块",
+       "py": "Yì qiān kuài"
+      },
+      {
+       "zh": "五十块",
+       "py": "Wǔshí kuài"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
    ]
   },
   {
@@ -347,6 +587,86 @@ window.HSK5_SPEAK = {
      "zh": "我也同意。不过我们要定一个时间表，这样才能按时完成。",
      "py": "Wǒ yě tóngyì. Búguò wǒmen yào dìng yí ge shíjiānbiǎo, zhèyàng cái néng ànshí wánchéng.",
      "en": "I agree too. But we need to set a schedule, so that we can finish on time."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "今天的会议讨论什么？",
+     "py": "Jīntiān de huìyì tǎolùn shénme?",
+     "en": "What is today's meeting about?",
+     "opts": [
+      {
+       "zh": "新产品的宣传方案",
+       "py": "Xīn chǎnpǐn de xuānchuán fāng'àn"
+      },
+      {
+       "zh": "新同事",
+       "py": "Xīn tóngshì"
+      },
+      {
+       "zh": "明年的工资",
+       "py": "Míngnián de gōngzī"
+      },
+      {
+       "zh": "公司搬家",
+       "py": "Gōngsī bānjiā"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "她担心什么？",
+     "py": "Tā dānxīn shénme?",
+     "en": "What is she worried about?",
+     "opts": [
+      {
+       "zh": "成本太高",
+       "py": "Chéngběn tài gāo"
+      },
+      {
+       "zh": "时间不够",
+       "py": "Shíjiān búgòu"
+      },
+      {
+       "zh": "顾客太少",
+       "py": "Gùkè tài shǎo"
+      },
+      {
+       "zh": "产品质量",
+       "py": "Chǎnpǐn zhìliàng"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "她最后同意怎么做？",
+     "py": "Tā zuìhòu tóngyì zěnme zuò?",
+     "en": "What does she agree to in the end?",
+     "opts": [
+      {
+       "zh": "先试一下",
+       "py": "Xiān shì yíxià"
+      },
+      {
+       "zh": "马上多做一些",
+       "py": "Mǎshàng duō zuò yìxiē"
+      },
+      {
+       "zh": "不做宣传",
+       "py": "Bú zuò xuānchuán"
+      },
+      {
+       "zh": "请更多有名的人",
+       "py": "Qǐng gèng duō yǒumíng de rén"
+      }
+     ],
+     "line": [
+      3
+     ]
     }
    ]
   },
@@ -435,6 +755,86 @@ window.HSK5_SPEAK = {
      "py": "Kěyǐ. Qǐngwèn shīfu lái zhīqián, huì xiān gěi wǒ dǎ diànhuà ma?",
      "en": "That is fine. Will the repairman call me first, before coming?"
     }
+   ],
+   "qs": [
+    {
+     "zh": "她问你什么？",
+     "py": "Tā wèn nǐ shénme?",
+     "en": "What does she ask you?",
+     "opts": [
+      {
+       "zh": "是什么时候开始坏的",
+       "py": "Shì shénme shíhou kāishǐ huài de"
+      },
+      {
+       "zh": "你住在几楼",
+       "py": "Nǐ zhù zài jǐ lóu"
+      },
+      {
+       "zh": "你的电话号码",
+       "py": "Nǐ de diànhuà hàomǎ"
+      },
+      {
+       "zh": "空调是什么颜色的",
+       "py": "Kōngtiáo shì shénme yánsè de"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "师傅大概几点到？",
+     "py": "Shīfu dàgài jǐ diǎn dào?",
+     "en": "About what time will the repairman come?",
+     "opts": [
+      {
+       "zh": "四点左右",
+       "py": "Sì diǎn zuǒyòu"
+      },
+      {
+       "zh": "三点",
+       "py": "Sān diǎn"
+      },
+      {
+       "zh": "五点以后",
+       "py": "Wǔ diǎn yǐhòu"
+      },
+      {
+       "zh": "明天上午",
+       "py": "Míngtiān shàngwǔ"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "师傅到了以后会怎么做？",
+     "py": "Shīfu dào le yǐhòu huì zěnme zuò?",
+     "en": "What will the repairman do when he arrives?",
+     "opts": [
+      {
+       "zh": "在楼下给你打电话",
+       "py": "Zài lóuxià gěi nǐ dǎ diànhuà"
+      },
+      {
+       "zh": "直接上楼敲门",
+       "py": "Zhíjiē shàng lóu qiāo mén"
+      },
+      {
+       "zh": "发短信",
+       "py": "Fā duǎnxìn"
+      },
+      {
+       "zh": "找邻居",
+       "py": "Zhǎo línjū"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
    ]
   },
   {
@@ -521,6 +921,86 @@ window.HSK5_SPEAK = {
      "zh": "如果我不小心迷路了，应该怎么联系你？",
      "py": "Rúguǒ wǒ bù xiǎoxīn mílù le, yīnggāi zěnme liánxì nǐ?",
      "en": "If I get lost by accident, how should I contact you?"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "上午去哪儿？",
+     "py": "Shàngwǔ qù nǎr?",
+     "en": "Where are they going in the morning?",
+     "opts": [
+      {
+       "zh": "参观古城",
+       "py": "Cānguān gǔ chéng"
+      },
+      {
+       "zh": "爬山",
+       "py": "Pá shān"
+      },
+      {
+       "zh": "买东西",
+       "py": "Mǎi dōngxi"
+      },
+      {
+       "zh": "吃饭",
+       "py": "Chī fàn"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "山上的门票一个人多少钱？",
+     "py": "Shān shàng de ménpiào yí ge rén duōshǎo qián?",
+     "en": "How much is the mountain ticket per person?",
+     "opts": [
+      {
+       "zh": "五十块",
+       "py": "Wǔshí kuài"
+      },
+      {
+       "zh": "十五块",
+       "py": "Shíwǔ kuài"
+      },
+      {
+       "zh": "一百块",
+       "py": "Yì bǎi kuài"
+      },
+      {
+       "zh": "免费",
+       "py": "Miǎnfèi"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "下午在哪儿集合？",
+     "py": "Xiàwǔ zài nǎr jíhé?",
+     "en": "Where do they meet in the afternoon?",
+     "opts": [
+      {
+       "zh": "山下的停车场",
+       "py": "Shān xià de tíngchēchǎng"
+      },
+      {
+       "zh": "古城门口",
+       "py": "Gǔ chéng ménkǒu"
+      },
+      {
+       "zh": "饭馆",
+       "py": "Fànguǎn"
+      },
+      {
+       "zh": "宾馆",
+       "py": "Bīnguǎn"
+      }
+     ],
+     "line": [
+      3
+     ]
     }
    ]
   },
@@ -609,6 +1089,86 @@ window.HSK5_SPEAK = {
      "py": "Hǎo de. Qǐngwèn wǒ hái xūyào dài shénme dōngxi?",
      "en": "Okay. Excuse me, what else do I need to bring?"
     }
+   ],
+   "qs": [
+    {
+     "zh": "活动不包括什么？",
+     "py": "Huódòng bù bāokuò shénme?",
+     "en": "Which activity is not mentioned?",
+     "opts": [
+      {
+       "zh": "打扫街道",
+       "py": "Dǎsǎo jiēdào"
+      },
+      {
+       "zh": "照顾老人",
+       "py": "Zhàogù lǎorén"
+      },
+      {
+       "zh": "教孩子学习",
+       "py": "Jiāo háizi xuéxí"
+      },
+      {
+       "zh": "整理旧书",
+       "py": "Zhěnglǐ jiù shū"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "参加这个活动要不要钱？",
+     "py": "Cānjiā zhège huódòng yào búyào qián?",
+     "en": "Does the activity cost money?",
+     "opts": [
+      {
+       "zh": "不要钱",
+       "py": "Búyào qián"
+      },
+      {
+       "zh": "要一百块",
+       "py": "Yào yì bǎi kuài"
+      },
+      {
+       "zh": "要五十块",
+       "py": "Yào wǔshí kuài"
+      },
+      {
+       "zh": "第一次不要钱",
+       "py": "Dì yī cì búyào qián"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "她说下次什么时候见？",
+     "py": "Tā shuō xiàcì shénme shíhou jiàn?",
+     "en": "When does she say you will meet?",
+     "opts": [
+      {
+       "zh": "下个星期六",
+       "py": "Xià ge xīngqīliù"
+      },
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      },
+      {
+       "zh": "这个星期天",
+       "py": "Zhège xīngqītiān"
+      },
+      {
+       "zh": "下个月",
+       "py": "Xià ge yuè"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
    ]
   },
   {
@@ -695,6 +1255,86 @@ window.HSK5_SPEAK = {
      "zh": "好的，我没有问题了。我现在可以签名吗？",
      "py": "Hǎo de, wǒ méiyǒu wèntí le. Wǒ xiànzài kěyǐ qiānmíng ma?",
      "en": "Okay, I have no more questions. Can I sign now?"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "试用期是多长时间？",
+     "py": "Shìyòngqī shì duō cháng shíjiān?",
+     "en": "How long is the probation period?",
+     "opts": [
+      {
+       "zh": "三个月",
+       "py": "Sān ge yuè"
+      },
+      {
+       "zh": "一个月",
+       "py": "Yí ge yuè"
+      },
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "试用期的工资是多少？",
+     "py": "Shìyòngqī de gōngzī shì duōshǎo?",
+     "en": "What is the pay during probation?",
+     "opts": [
+      {
+       "zh": "正式工资的一半",
+       "py": "Zhèngshì gōngzī de yíbàn"
+      },
+      {
+       "zh": "跟正式工资一样",
+       "py": "Gēn zhèngshì gōngzī yíyàng"
+      },
+      {
+       "zh": "没有工资",
+       "py": "Méiyǒu gōngzī"
+      },
+      {
+       "zh": "正式工资的三分之一",
+       "py": "Zhèngshì gōngzī de sān fēn zhī yī"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "她让你在哪儿签名？",
+     "py": "Tā ràng nǐ zài nǎr qiānmíng?",
+     "en": "Where does she ask you to sign?",
+     "opts": [
+      {
+       "zh": "最后一页",
+       "py": "Zuìhòu yí yè"
+      },
+      {
+       "zh": "第一页",
+       "py": "Dì yī yè"
+      },
+      {
+       "zh": "每一页",
+       "py": "Měi yí yè"
+      },
+      {
+       "zh": "中间一页",
+       "py": "Zhōngjiān yí yè"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ]
   },
@@ -792,6 +1432,86 @@ window.HSK5_SPEAK = {
      "zh": "对，就是这个！太感谢了，请帮我谢谢那个人。",
      "py": "Duì, jiùshì zhège! Tài gǎnxiè le, qǐng bāng wǒ xièxie nàge rén.",
      "en": "Yes, this is it! Thank you so much; please thank that person for me."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她问你什么？",
+     "py": "Tā wèn nǐ shénme?",
+     "en": "What does she ask you?",
+     "opts": [
+      {
+       "zh": "在哪一站下的车",
+       "py": "Zài nǎ yí zhàn xià de chē"
+      },
+      {
+       "zh": "在哪一站上的车",
+       "py": "Zài nǎ yí zhàn shàng de chē"
+      },
+      {
+       "zh": "在哪一站换的车",
+       "py": "Zài nǎ yí zhàn huàn de chē"
+      },
+      {
+       "zh": "在哪一站买的票",
+       "py": "Zài nǎ yí zhàn mǎi de piào"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "她问你手机的什么？",
+     "py": "Tā wèn nǐ shǒujī de shénme?",
+     "en": "What does she ask about your phone?",
+     "opts": [
+      {
+       "zh": "颜色",
+       "py": "Yánsè"
+      },
+      {
+       "zh": "价格",
+       "py": "Jiàgé"
+      },
+      {
+       "zh": "号码",
+       "py": "Hàomǎ"
+      },
+      {
+       "zh": "大小",
+       "py": "Dàxiǎo"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "最后她说你以后要怎么样？",
+     "py": "Zuìhòu tā shuō nǐ yǐhòu yào zěnmeyàng?",
+     "en": "What does she tell you at the end?",
+     "opts": [
+      {
+       "zh": "小心一点儿",
+       "py": "Xiǎoxīn yìdiǎnr"
+      },
+      {
+       "zh": "买个新手机",
+       "py": "Mǎi ge xīn shǒujī"
+      },
+      {
+       "zh": "别坐地铁",
+       "py": "Bié zuò dìtiě"
+      },
+      {
+       "zh": "早点回家",
+       "py": "Zǎo diǎn huí jiā"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ],
    "scene": "train"
@@ -892,6 +1612,60 @@ window.HSK5_SPEAK = {
      "en": "Okay, thank you very much for understanding. I will certainly finish on time."
     }
    ],
+   "qs": [
+    {
+     "zh": "教授问你什么？",
+     "py": "Jiàoshòu wèn nǐ shénme?",
+     "en": "What does the professor ask you?",
+     "opts": [
+      {
+       "zh": "你需要多长时间",
+       "py": "Nǐ xūyào duō cháng shíjiān"
+      },
+      {
+       "zh": "你家里出了什么事",
+       "py": "Nǐ jiā lǐ chū le shénme shì"
+      },
+      {
+       "zh": "你的论文写了多少",
+       "py": "Nǐ de lùnwén xiě le duōshǎo"
+      },
+      {
+       "zh": "你为什么不来上课",
+       "py": "Nǐ wèishénme bù lái shàngkè"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "教授说有问题怎么办？",
+     "py": "Jiàoshòu shuō yǒu wèntí zěnmebàn?",
+     "en": "What does the professor say to do if there is a problem?",
+     "opts": [
+      {
+       "zh": "随时去找教授",
+       "py": "Suíshí qù zhǎo jiàoshòu"
+      },
+      {
+       "zh": "给教授发信",
+       "py": "Gěi jiàoshòu fā xìn"
+      },
+      {
+       "zh": "问同学",
+       "py": "Wèn tóngxué"
+      },
+      {
+       "zh": "上网查",
+       "py": "Shàngwǎng chá"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
+   ],
    "scene": "meeting"
   },
   {
@@ -974,6 +1748,86 @@ window.HSK5_SPEAK = {
      "zh": "太感谢您了，我一定会好好准备下次考试。",
      "py": "Tài gǎnxiè nín le, wǒ yídìng huì hǎohǎo zhǔnbèi xiàcì kǎoshì.",
      "en": "Thank you so much. I will definitely prepare well for the next exam."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "你哪个部分丢了不少分？",
+     "py": "Nǐ nǎge bùfen diū le bù shǎo fēn?",
+     "en": "Which part did you lose a lot of marks on?",
+     "opts": [
+      {
+       "zh": "写作",
+       "py": "Xiězuò"
+      },
+      {
+       "zh": "阅读",
+       "py": "Yuèdú"
+      },
+      {
+       "zh": "听力",
+       "py": "Tīnglì"
+      },
+      {
+       "zh": "口语",
+       "py": "Kǒuyǔ"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "她建议你写作的时候先做什么？",
+     "py": "Tā jiànyì nǐ xiězuò de shíhou xiān zuò shénme?",
+     "en": "What does she suggest you do first when writing?",
+     "opts": [
+      {
+       "zh": "先想好要写什么",
+       "py": "Xiān xiǎng hǎo yào xiě shénme"
+      },
+      {
+       "zh": "先写最难的部分",
+       "py": "Xiān xiě zuì nán de bùfen"
+      },
+      {
+       "zh": "先看参考书",
+       "py": "Xiān kàn cānkǎo shū"
+      },
+      {
+       "zh": "先休息一下",
+       "py": "Xiān xiūxi yíxià"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "她每个星期几下午有空？",
+     "py": "Tā měi ge xīngqī jǐ xiàwǔ yǒukòng?",
+     "en": "Which afternoon is she free each week?",
+     "opts": [
+      {
+       "zh": "星期三",
+       "py": "Xīngqīsān"
+      },
+      {
+       "zh": "星期一",
+       "py": "Xīngqīyī"
+      },
+      {
+       "zh": "星期五",
+       "py": "Xīngqīwǔ"
+      },
+      {
+       "zh": "星期四",
+       "py": "Xīngqīsì"
+      }
+     ],
+     "line": [
+      3
+     ]
     }
    ],
    "scene": "meeting"
@@ -1060,6 +1914,86 @@ window.HSK5_SPEAK = {
      "en": "OK, then let us go and look at the mall together at the weekend."
     }
    ],
+   "qs": [
+    {
+     "zh": "她建议你们怎么打扫卫生？",
+     "py": "Tā jiànyì nǐmen zěnme dǎsǎo wèishēng?",
+     "en": "How does she suggest you share the cleaning?",
+     "opts": [
+      {
+       "zh": "一人打扫一个星期",
+       "py": "Yì rén dǎsǎo yí ge xīngqī"
+      },
+      {
+       "zh": "一起打扫",
+       "py": "Yìqǐ dǎsǎo"
+      },
+      {
+       "zh": "请人打扫",
+       "py": "Qǐng rén dǎsǎo"
+      },
+      {
+       "zh": "一人打扫一天",
+       "py": "Yì rén dǎsǎo yì tiān"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "她说垃圾要怎么样？",
+     "py": "Tā shuō lājī yào zěnmeyàng?",
+     "en": "What does she say about the rubbish?",
+     "opts": [
+      {
+       "zh": "每天都要扔",
+       "py": "Měitiān dōu yào rēng"
+      },
+      {
+       "zh": "一个星期扔一次",
+       "py": "Yí ge xīngqī rēng yí cì"
+      },
+      {
+       "zh": "放在门口",
+       "py": "Fàng zài ménkǒu"
+      },
+      {
+       "zh": "放在厨房",
+       "py": "Fàng zài chúfáng"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "买垃圾桶的钱怎么办？",
+     "py": "Mǎi lājītǒng de qián zěnmebàn?",
+     "en": "Who pays for the bin?",
+     "opts": [
+      {
+       "zh": "一人出一半",
+       "py": "Yì rén chū yíbàn"
+      },
+      {
+       "zh": "她出",
+       "py": "Tā chū"
+      },
+      {
+       "zh": "你出",
+       "py": "Nǐ chū"
+      },
+      {
+       "zh": "用公司的钱",
+       "py": "Yòng gōngsī de qián"
+      }
+     ],
+     "line": [
+      3
+     ]
+    }
+   ],
    "scene": "repair"
   },
   {
@@ -1142,6 +2076,86 @@ window.HSK5_SPEAK = {
      "zh": "三百六十吧，我买两个。",
      "py": "Sān bǎi liùshí ba, wǒ mǎi liǎng ge.",
      "en": "Make it 360, and I will buy two."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "那个包本来多少钱？",
+     "py": "Nàge bāo běnlái duōshǎo qián?",
+     "en": "What was the bag's first price?",
+     "opts": [
+      {
+       "zh": "四百八十",
+       "py": "Sì bǎi bāshí"
+      },
+      {
+       "zh": "四百五十",
+       "py": "Sì bǎi wǔshí"
+      },
+      {
+       "zh": "三百八十",
+       "py": "Sān bǎi bāshí"
+      },
+      {
+       "zh": "三百",
+       "py": "Sān bǎi"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "她说别的地方卖的是什么？",
+     "py": "Tā shuō biéde dìfang mài de shì shénme?",
+     "en": "What does she say about other stalls?",
+     "opts": [
+      {
+       "zh": "假的",
+       "py": "Jiǎ de"
+      },
+      {
+       "zh": "便宜的",
+       "py": "Piányi de"
+      },
+      {
+       "zh": "新的",
+       "py": "Xīn de"
+      },
+      {
+       "zh": "旧的",
+       "py": "Jiù de"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "两个包最后一共多少钱？",
+     "py": "Liǎng ge bāo zuìhòu yígòng duōshǎo qián?",
+     "en": "What do two bags cost in the end?",
+     "opts": [
+      {
+       "zh": "七百二十",
+       "py": "Qī bǎi èrshí"
+      },
+      {
+       "zh": "七百六十",
+       "py": "Qī bǎi liùshí"
+      },
+      {
+       "zh": "九百",
+       "py": "Jiǔ bǎi"
+      },
+      {
+       "zh": "六百",
+       "py": "Liù bǎi"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ],
    "scene": "refund"
@@ -1232,6 +2246,86 @@ window.HSK5_SPEAK = {
      "en": "Okay, then I will come back tomorrow morning with my ID card."
     }
    ],
+   "qs": [
+    {
+     "zh": "办这个业务必须用什么？",
+     "py": "Bàn zhège yèwù bìxū yòng shénme?",
+     "en": "What is required for this service?",
+     "opts": [
+      {
+       "zh": "身份证",
+       "py": "Shēnfènzhèng"
+      },
+      {
+       "zh": "护照",
+       "py": "Hùzhào"
+      },
+      {
+       "zh": "银行卡",
+       "py": "Yínhángkǎ"
+      },
+      {
+       "zh": "照片",
+       "py": "Zhàopiàn"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "银行几点下班？",
+     "py": "Yínháng jǐ diǎn xiàbān?",
+     "en": "When does the bank close?",
+     "opts": [
+      {
+       "zh": "下午五点",
+       "py": "Xiàwǔ wǔ diǎn"
+      },
+      {
+       "zh": "下午六点",
+       "py": "Xiàwǔ liù diǎn"
+      },
+      {
+       "zh": "晚上八点",
+       "py": "Wǎnshang bā diǎn"
+      },
+      {
+       "zh": "下午四点",
+       "py": "Xiàwǔ sì diǎn"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "她建议你下次来之前做什么？",
+     "py": "Tā jiànyì nǐ xiàcì lái zhīqián zuò shénme?",
+     "en": "What does she suggest before you come next time?",
+     "opts": [
+      {
+       "zh": "先打电话问清楚",
+       "py": "Xiān dǎ diànhuà wèn qīngchu"
+      },
+      {
+       "zh": "早点来",
+       "py": "Zǎo diǎn lái"
+      },
+      {
+       "zh": "带两个证件",
+       "py": "Dài liǎng ge zhèngjiàn"
+      },
+      {
+       "zh": "先在网上填表",
+       "py": "Xiān zài wǎngshàng tián biǎo"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
+   ],
    "bad": "bank"
   },
   {
@@ -1320,6 +2414,86 @@ window.HSK5_SPEAK = {
      "en": "Okay, hope it can be fixed for good this time."
     }
    ],
+   "qs": [
+    {
+     "zh": "师傅最早什么时候能去？",
+     "py": "Shīfu zuì zǎo shénme shíhou néng qù?",
+     "en": "When can the repairman come at the earliest?",
+     "opts": [
+      {
+       "zh": "明天下午",
+       "py": "Míngtiān xiàwǔ"
+      },
+      {
+       "zh": "今天下午",
+       "py": "Jīntiān xiàwǔ"
+      },
+      {
+       "zh": "明天上午",
+       "py": "Míngtiān shàngwǔ"
+      },
+      {
+       "zh": "后天",
+       "py": "Hòutiān"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "她说会再问问什么？",
+     "py": "Tā shuō huì zài wènwen shénme?",
+     "en": "What does she say she will check?",
+     "opts": [
+      {
+       "zh": "今天晚上能不能派人去",
+       "py": "Jīntiān wǎnshang néng bù néng pài rén qù"
+      },
+      {
+       "zh": "能不能换新的",
+       "py": "Néng bù néng huàn xīn de"
+      },
+      {
+       "zh": "经理在不在",
+       "py": "Jīnglǐ zài bú zài"
+      },
+      {
+       "zh": "要多少钱",
+       "py": "Yào duōshǎo qián"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "换新空调的问题她要问谁？",
+     "py": "Huàn xīn kōngtiáo de wèntí tā yào wèn shéi?",
+     "en": "Whom does she need to ask about a new air conditioner?",
+     "opts": [
+      {
+       "zh": "经理",
+       "py": "Jīnglǐ"
+      },
+      {
+       "zh": "师傅",
+       "py": "Shīfu"
+      },
+      {
+       "zh": "房东",
+       "py": "Fángdōng"
+      },
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      }
+     ],
+     "line": [
+      3
+     ]
+    }
+   ],
    "bad": "repair"
   },
   {
@@ -1398,6 +2572,86 @@ window.HSK5_SPEAK = {
      "zh": "以前我们每天有说有笑的，现在我再也不想跟他住了。",
      "py": "Yǐqián wǒmen měitiān yǒu shuō yǒu xiào de, xiànzài wǒ zài yě bù xiǎng gēn tā zhù le.",
      "en": "We used to chat and laugh every day; now I never want to live with him again."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她觉得你看上去怎么样？",
+     "py": "Tā juéde nǐ kàn shàngqù zěnmeyàng?",
+     "en": "How does she think you look?",
+     "opts": [
+      {
+       "zh": "很累",
+       "py": "Hěn lèi"
+      },
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      },
+      {
+       "zh": "很忙",
+       "py": "Hěn máng"
+      },
+      {
+       "zh": "生病了",
+       "py": "Shēngbìng le"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "她说你们以前的关系怎么样？",
+     "py": "Tā shuō nǐmen yǐqián de guānxi zěnmeyàng?",
+     "en": "What does she say about your relationship before?",
+     "opts": [
+      {
+       "zh": "很好",
+       "py": "Hěn hǎo"
+      },
+      {
+       "zh": "不好",
+       "py": "Bù hǎo"
+      },
+      {
+       "zh": "一般",
+       "py": "Yìbān"
+      },
+      {
+       "zh": "不认识",
+       "py": "Bú rènshi"
+      }
+     ],
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "她说要陪你做什么？",
+     "py": "Tā shuō yào péi nǐ zuò shénme?",
+     "en": "What does she offer to do with you?",
+     "opts": [
+      {
+       "zh": "找房子",
+       "py": "Zhǎo fángzi"
+      },
+      {
+       "zh": "去找那个朋友",
+       "py": "Qù zhǎo nàge péngyou"
+      },
+      {
+       "zh": "买耳机",
+       "py": "Mǎi ěrjī"
+      },
+      {
+       "zh": "打游戏",
+       "py": "Dǎ yóuxì"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ],
    "scene": "repair"
@@ -1480,6 +2734,86 @@ window.HSK5_SPEAK = {
      "en": "Okay, I will do as you say and eat first."
     }
    ],
+   "qs": [
+    {
+     "zh": "妈妈为什么不高兴？",
+     "py": "Māma wèishénme bù gāoxìng?",
+     "en": "Why is Mum unhappy?",
+     "opts": [
+      {
+       "zh": "你忙得连饭都不吃了",
+       "py": "Nǐ máng de lián fàn dōu bù chī le"
+      },
+      {
+       "zh": "你考试没考好",
+       "py": "Nǐ kǎoshì méi kǎo hǎo"
+      },
+      {
+       "zh": "你回家太晚",
+       "py": "Nǐ huí jiā tài wǎn"
+      },
+      {
+       "zh": "你不给她打电话",
+       "py": "Nǐ bù gěi tā dǎ diànhuà"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "妈妈担心什么？",
+     "py": "Māma dānxīn shénme?",
+     "en": "What is Mum worried about?",
+     "opts": [
+      {
+       "zh": "你的身体",
+       "py": "Nǐ de shēntǐ"
+      },
+      {
+       "zh": "你的工作",
+       "py": "Nǐ de gōngzuò"
+      },
+      {
+       "zh": "你的考试",
+       "py": "Nǐ de kǎoshì"
+      },
+      {
+       "zh": "你的朋友",
+       "py": "Nǐ de péngyou"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "妈妈让你先做什么？",
+     "py": "Māma ràng nǐ xiān zuò shénme?",
+     "en": "What does Mum tell you to do first?",
+     "opts": [
+      {
+       "zh": "吃饭",
+       "py": "Chī fàn"
+      },
+      {
+       "zh": "工作",
+       "py": "Gōngzuò"
+      },
+      {
+       "zh": "睡觉",
+       "py": "Shuìjiào"
+      },
+      {
+       "zh": "考试",
+       "py": "Kǎoshì"
+      }
+     ],
+     "line": [
+      3
+     ]
+    }
+   ],
    "scene": "bank"
   },
   {
@@ -1560,6 +2894,86 @@ window.HSK5_SPEAK = {
      "en": "No need. I am free anyway, so it is no trouble."
     }
    ],
+   "qs": [
+    {
+     "zh": "今天家里怎么样？",
+     "py": "Jīntiān jiā lǐ zěnmeyàng?",
+     "en": "What is it like at home today?",
+     "opts": [
+      {
+       "zh": "很热闹",
+       "py": "Hěn rènao"
+      },
+      {
+       "zh": "很安静",
+       "py": "Hěn ānjìng"
+      },
+      {
+       "zh": "很乱",
+       "py": "Hěn luàn"
+      },
+      {
+       "zh": "没有人",
+       "py": "Méiyǒu rén"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "她说你弟弟刚才做了什么？",
+     "py": "Tā shuō nǐ dìdi gāngcái zuò le shénme?",
+     "en": "What does she say your brother just did?",
+     "opts": [
+      {
+       "zh": "把杯子打破了",
+       "py": "Bǎ bēizi dǎpò le"
+      },
+      {
+       "zh": "把蛋糕吃完了",
+       "py": "Bǎ dàngāo chī wán le"
+      },
+      {
+       "zh": "哭了",
+       "py": "Kū le"
+      },
+      {
+       "zh": "跑出去了",
+       "py": "Pǎo chūqù le"
+      }
+     ],
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "她想帮你做什么？",
+     "py": "Tā xiǎng bāng nǐ zuò shénme?",
+     "en": "What would she like to help you with?",
+     "opts": [
+      {
+       "zh": "洗碗",
+       "py": "Xǐ wǎn"
+      },
+      {
+       "zh": "做饭",
+       "py": "Zuòfàn"
+      },
+      {
+       "zh": "打扫",
+       "py": "Dǎsǎo"
+      },
+      {
+       "zh": "买东西",
+       "py": "Mǎi dōngxi"
+      }
+     ],
+     "line": [
+      3
+     ]
+    }
+   ],
    "scene": "bank"
   },
   {
@@ -1603,9 +3017,9 @@ window.HSK5_SPEAK = {
      "en": "But lots of people say that film is not good."
     },
     {
-     "zh": "好吧，好是它，坏也是它，就看这个。我已经换好票了，座位是今天晚上最好的。",
-     "py": "Hǎo ba, hǎo shì tā, huài yě shì tā, jiù kàn zhège. Wǒ yǐjīng huàn hǎo piào le, zuòwèi shì jīntiān wǎnshang zuìhǎo de.",
-     "en": "All right, good or bad, it is this one we see. I have already changed the tickets; the seats are the best for tonight."
+     "zh": "好吧，好是它，坏也是它，就看这个。我已经换好票了，是今天晚上最好的座位。",
+     "py": "Hǎo ba, hǎo shì tā, huài yě shì tā, jiù kàn zhège. Wǒ yǐjīng huàn hǎo piào le, shì jīntiān wǎnshang zuìhǎo de zuòwèi.",
+     "en": "All right, good or bad, it is this one we see. I have already changed the tickets; they are the best seats tonight."
     },
     {
      "zh": "看完电影你想吃什么？",
@@ -1638,6 +3052,86 @@ window.HSK5_SPEAK = {
      "zh": "听你的，你说什么就是什么。",
      "py": "Tīng nǐ de, nǐ shuō shénme jiùshì shénme.",
      "en": "Up to you; whatever you say goes."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "公司给了几张电影票？",
+     "py": "Gōngsī gěi le jǐ zhāng diànyǐng piào?",
+     "en": "How many film tickets did the company give?",
+     "opts": [
+      {
+       "zh": "两张",
+       "py": "Liǎng zhāng"
+      },
+      {
+       "zh": "一张",
+       "py": "Yì zhāng"
+      },
+      {
+       "zh": "三张",
+       "py": "Sān zhāng"
+      },
+      {
+       "zh": "四张",
+       "py": "Sì zhāng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "很多人说那个电影怎么样？",
+     "py": "Hěn duō rén shuō nàge diànyǐng zěnmeyàng?",
+     "en": "What do many people say about the film?",
+     "opts": [
+      {
+       "zh": "不好看",
+       "py": "Bù hǎokàn"
+      },
+      {
+       "zh": "很好看",
+       "py": "Hěn hǎokàn"
+      },
+      {
+       "zh": "太长了",
+       "py": "Tài cháng le"
+      },
+      {
+       "zh": "很有意思",
+       "py": "Hěn yǒuyìsi"
+      }
+     ],
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "你们最后吃什么？",
+     "py": "Nǐmen zuìhòu chī shénme?",
+     "en": "What are you eating in the end?",
+     "opts": [
+      {
+       "zh": "火锅",
+       "py": "Huǒguō"
+      },
+      {
+       "zh": "饺子",
+       "py": "Jiǎozi"
+      },
+      {
+       "zh": "面条",
+       "py": "Miàntiáo"
+      },
+      {
+       "zh": "米饭",
+       "py": "Mǐfàn"
+      }
+     ],
+     "line": [
+      4
+     ]
     }
    ],
    "scene": "repair"

@@ -1,10 +1,9 @@
-# pending
 # Play a Part (2 Dec 2026): questions at the end about what the other person said (tools/listen_more.py says the format).
 
 == interview
 Q 1 | 她问你有没有什么？ = What does she ask if you have? | 工作经验 | 护照 | 汽车 | 孩子
-Q 2 | 她问你为什么想做什么？ = What does she ask why you want to do? | 来他们公司 | 换工作 | 去国外 | 学汉语
-Q 3 | 她问你对什么有什么要求？ = What does she ask about your expectations for? | 工资 | 时间 | 同事 | 地点
+Q 2 | 她问你什么？ = What does she ask you? | 为什么想来他们公司 | 为什么想换工作 | 为什么想去国外 | 为什么想学汉语
+Q 3 | 她问你对什么有要求？ = What does she ask about your expectations for? | 工资 | 时间 | 同事 | 地点
 
 == rent
 Q 1 | 房租本来一个月多少钱？ = What was the rent at first? | 三千块 | 两千八百块 | 两千块 | 三千五百块

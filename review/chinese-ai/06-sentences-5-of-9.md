@@ -1,4 +1,4 @@
-# Sentences, batch 5 of 8 (220 sentences)
+# Sentences, batch 5 of 9 (220 sentences)
 
 Copy everything below the line.
 
@@ -207,34 +207,34 @@ Sentences (Chinese / English):
 187. 是的，我想喝热茶。  /  Yes, I'd like hot tea.
 188. 我不想吃东西，谢谢。  /  I don't want anything to eat, thanks.
 189. 好的，谢谢！  /  Okay, thank you!
-190. 你好！你叫什么名字？  /  Hello! What is your name?
-191. 认识你，我很高兴。你在哪里工作？  /  I am very glad to meet you. Where do you work?
-192. 我是医生。你喜欢你的工作吗？  /  I am a doctor. Do you like your work?
-193. 你的汉语很好！  /  Your Chinese is very good!
-194. 再见！  /  Goodbye!
-195. 我在公司工作。你呢？  /  I work at a company. And you?
-196. 我很喜欢。我也喜欢学习汉语。  /  I like it a lot. I also like studying Chinese.
-197. 谢谢！再见！  /  Thank you! Goodbye!
-198. 你好！你想买什么？  /  Hello! What would you like to buy?
-199. 这件很好看，一百块。  /  This one looks very nice. It is 100 yuan.
-200. 这件八十块。  /  This one is 80 yuan.
-201. 好的。谢谢！  /  Okay. Thank you!
-202. 太贵了。有便宜的吗？  /  That is too expensive. Is there a cheaper one?
-203. 好，我要这件。  /  Good, I'll take this one.
-204. 谢谢，再见！  /  Thank you, goodbye!
-205. 你好！你想去哪里？  /  Hello! Where would you like to go?
-206. 医院在学校那边。  /  The hospital is over by the school.
-207. 可以。你坐出租车吧。  /  Yes, you can. Take a taxi.
-208. 我可以坐出租车去吗？  /  Can I take a taxi there?
-209. 好，谢谢你！  /  Okay, thank you!
-210. 你好！你家有几口人？  /  Hello! How many people are in your family?
-211. 你有哥哥吗？  /  Do you have an older brother?
-212. 你哥哥做什么工作？  /  What does your older brother do?
-213. 你们家人都很好吧？  /  Your family are all well, right?
-214. 太好了！再见！  /  Great! Goodbye!
-215. 有，我有一个哥哥。  /  Yes, I have an older brother.
-216. 他在医院工作，他是医生。  /  He works at a hospital. He is a doctor.
-217. 是的，我们都很好。  /  Yes, we are all fine.
-218. 你好！你明天有时间吗？  /  Hello! Do you have time tomorrow?
-219. 我们去看电影吧！  /  Let's go and watch a movie!
-220. 下午三点，怎么样？  /  How about three o'clock in the afternoon?
+190. 她问你想喝什么茶？  /  What tea does she ask if you want?
+191. 你要给她多少钱？  /  How much do you have to pay her?
+192. 她还问你什么？  /  What else does she ask you?
+193. 你好！你叫什么名字？  /  Hello! What is your name?
+194. 认识你，我很高兴。你在哪里工作？  /  I am very glad to meet you. Where do you work?
+195. 我是医生。你喜欢你的工作吗？  /  I am a doctor. Do you like your work?
+196. 你的汉语很好！  /  Your Chinese is very good!
+197. 再见！  /  Goodbye!
+198. 我在公司工作。你呢？  /  I work at a company. And you?
+199. 我很喜欢。我也喜欢学习汉语。  /  I like it a lot. I also like studying Chinese.
+200. 谢谢！再见！  /  Thank you! Goodbye!
+201. 她是做什么的？  /  What does she do?
+202. 她说你的汉语怎么样？  /  What does she say about your Chinese?
+203. 她问了你什么？  /  What did she ask you?
+204. 你好！你想买什么？  /  Hello! What would you like to buy?
+205. 这件很好看，一百块。  /  This one looks very nice. It is 100 yuan.
+206. 这件八十块。  /  This one is 80 yuan.
+207. 好的。谢谢！  /  Okay. Thank you!
+208. 太贵了。有便宜的吗？  /  That is too expensive. Is there a cheaper one?
+209. 好，我要这件。  /  Good, I'll take this one.
+210. 谢谢，再见！  /  Thank you, goodbye!
+211. 第一件衣服多少钱？  /  How much is the first item?
+212. 第二件衣服多少钱？  /  How much is the second item?
+213. 她说第一件衣服怎么样？  /  What does she say about the first item?
+214. 你好！你想去哪里？  /  Hello! Where would you like to go?
+215. 医院在学校那边。  /  The hospital is over by the school.
+216. 可以。你坐出租车吧。  /  Yes, you can. Take a taxi.
+217. 我可以坐出租车去吗？  /  Can I take a taxi there?
+218. 好，谢谢你！  /  Okay, thank you!
+219. 她说你可以怎么去？  /  How does she say you can go?
+220. 你好！你家有几口人？  /  Hello! How many people are in your family?
