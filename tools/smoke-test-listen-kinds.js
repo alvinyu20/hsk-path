@@ -28,10 +28,10 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     p.next = { at: 3, opts: [{ zh: '我们晚上见。', py: '' }, { zh: '我不起床。', py: '' }, { zh: '我去医院。', py: '' }] };
     p.infer = [{ zh: '他们什么时候说的？', py: '', en: '', opts: [{ zh: '今天', py: '' }, { zh: '明天', py: '' }, { zh: '后天', py: '' }, { zh: '昨天', py: '' }], line: [2] }];
   });
-  check(await page.evaluate(() => { const p = window.SHANLU_PASSAGES[1].find(x => x.id === 'p1-time'); return p.who.length > 0 && p.fill.length > 0; }), 'who said it and the missing word come with every passage');
+  check(await page.evaluate(() => { const p = window.SHANLU_PASSAGES[1].find(x => x.id === 'p1-time'); return p.who.length > 0 && !p.fill; }), 'who said it comes with every passage, and there is no missing-word question');
   await page.evaluate(() => window.shanlu.psgOpen('p1-time')); await page.waitForSelector('.psg-card');
   const kinds = await page.evaluate(() => window.shanlu.state.psg.list.map(x => x.t + (x.k === 'infer' ? ':infer' : '')));
-  check(['tf', 'who', 'order', 'fill', 'mc:infer'].every(k => kinds.indexOf(k) >= 0) && kinds.filter(k => k === 'tf').length === 2, 'one try draws a mix of kinds (' + kinds.join(',') + ')');
+  check(['tf', 'who', 'order', 'mc:infer'].every(k => kinds.indexOf(k) >= 0) && kinds.indexOf('fill') < 0 && kinds.filter(k => k === 'tf').length === 2, 'one try draws a mix of kinds (' + kinds.join(',') + ')');
   check(/stops partway/.test(await page.locator('.psg-how').innerText()) && await page.locator('.psg-nxgo[disabled]').count() === 1, 'the passage says it will stop partway, and What comes next waits for the start to be played');
 
   // what comes next
@@ -71,14 +71,6 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.locator('.psg-q .btn', { hasText: 'Check' }).click();
   check(/^Right/.test(await page.locator('.psg-ans').innerText()), 'the right order is marked right');
   await next();
-  // the missing word
-  await goTo('fill');
-  const f = await page.evaluate(() => window.shanlu.psgCur().f);
-  check((await page.locator('.psg-qzh').innerText()).indexOf(f.w) < 0 && /＿/.test(await page.locator('.psg-qzh').innerText()), 'the line shows with the word blanked (' + f.w + ')');
-  await page.fill('.psg-fin', f.py.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase());
-  await page.locator('.psg-fin').press('Enter');
-  check(/^Right/.test(await page.locator('.psg-ans').innerText()), 'pinyin without tones (any case) counts, and Enter checks it');
-  await next();
   // grammar by ear, if this passage has one
   if (kinds.indexOf('gram') >= 0) {
     await goTo('gram');
@@ -89,8 +81,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   // the rest right, then the result counts every question
   for (let i = 0; i < 12 && await page.evaluate(() => window.shanlu.state.psg.stage === 'qs'); i++) {
     await page.evaluate(() => { const a = window.shanlu; const it = a.psgCur(); if (it.t === 'order') { it.ord.map((x, i) => i).sort((p, q) => it.ord[p] - it.ord[q]).forEach(i => a.psgOTap(i)); } });
-    await page.evaluate(() => { const a = window.shanlu; const it = a.psgCur(); if (it.t === 'order') a.psgOCheck(); else if (it.t === 'fill') { a.psgType(it.f.w); } else a.psgPick(a.psgRight(it)); });
-    await page.evaluate(() => { const a = window.shanlu; if (a.psgCur().t === 'fill') a.psgFillCheck(); });
+    await page.evaluate(() => { const a = window.shanlu; const it = a.psgCur(); if (it.t === 'order') a.psgOCheck(); else a.psgPick(a.psgRight(it)); });
     await next();
   }
   const done = await page.evaluate(() => ({ s: window.shanlu.state.psg, r: window.shanlu.testApi.prefGet('psg.p1-time') }));

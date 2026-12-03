@@ -33,8 +33,6 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
         const seq = await page.evaluate((r) => { const it = window.shanlu.psgCur(); const o = it.ord.map((x, i) => i).sort((a, b) => it.ord[a] - it.ord[b]); return r ? o : o.reverse(); }, right);
         for (const i of seq) await page.evaluate((i) => window.shanlu.psgOTap(i), i);
         await page.evaluate(() => window.shanlu.psgOCheck());
-      } else if (t0 === 'fill') {
-        await page.evaluate((r) => { window.shanlu.psgType(r ? window.shanlu.psgCur().f.py : 'qqq'); }, right); await page.evaluate(() => window.shanlu.psgFillCheck());
       } else {
         const k = await page.evaluate((r) => { const a = window.shanlu; const it = a.psgCur(); const k = a.psgRight(it); const n = it.t === 'tf' ? 3 : it.t === 'who' ? 2 : 4; return r ? k : (k + 1) % n; }, right);
         await tap(page.locator('.psg-opts .opt').nth(k));
@@ -68,7 +66,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     // answer: the first question wrong, the rest right
     const nq = await page.evaluate(() => window.shanlu.state.psg.list.length) + (await page.evaluate(() => !!window.shanlu.state.psg.nx) ? 1 : 0);
     const kinds = await page.evaluate(() => window.shanlu.state.psg.list.map(x => x.t));
-    check(kinds.filter(k => k === 'mc').length >= 3 && kinds.indexOf('who') >= 0 && kinds.indexOf('fill') >= 0, 'a try mixes question kinds: ' + kinds.join(',') + tag);
+    check(kinds.filter(k => k === 'mc').length >= 3 && kinds.indexOf('who') >= 0 && kinds.indexOf('fill') < 0, 'a try mixes question kinds: ' + kinds.join(',') + tag);
     {
       const t1 = await answer1(false); const a = await page.locator('.psg-ans').innerText();
       check(/^Not quite/.test(a), 'a wrong answer is marked wrong (' + t1 + ')' + tag);

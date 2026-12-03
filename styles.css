@@ -4465,8 +4465,6 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .psg-ot .zh{font-size:19px}
 .psg-ot.on{border-color:var(--jade);background:var(--jade-soft)}
 .psg-ot.used{visibility:hidden;height:0;padding:0;border:0;margin:0}
-.psg-fill{display:flex;gap:8px;margin:10px 0}
-.psg-fill .psg-fin{flex:1;min-width:0;font-size:18px}
 .opt.gopt .zh{font-family:inherit;font-size:16px}
 .psg-hear{margin-top:4px}
 

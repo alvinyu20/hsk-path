@@ -404,22 +404,22 @@
   Object.keys(window.SHANLU_PASSAGES || {}).forEach(n => (window.SHANLU_PASSAGES[n] || []).forEach(p => { PSG_BY[p.id] = p; }));
   const PSG_COIN = 6, PSG_BONUS = 10, PSG_AGAIN = 2;   // first time: 6 per right answer and 10 more when all are right; after that 2 per right answer
   // One try at a passage (2 Dec): up to 3 of its detail questions, 1 "what's going on", 2 true / false / not said, 1 who said it, putting events
-  // in order, 1 missing word to type and 1 grammar pattern to pick by ear, in that order; "what comes next" happens during the first listen.
+  // in order and 1 grammar pattern to pick by ear (the missing-word kind was dropped 3 Dec: typing one word did not train listening), in that order; "what comes next" happens during the first listen.
   // Each try draws again, so a retry is not the same set. Kinds whose content is still waiting for review are simply absent from the data.
   const psgBuild = (p) => {
     const take = (arr, n) => shuffle((arr || []).slice()).slice(0, n);
     const mc = take(p.qs.map((q, i) => i), 3).sort((a, b) => a - b).map(i => ({ t:'mc', k:'q', q:p.qs[i] }));
     const out = mc.concat(take(p.infer, 1).map(q => ({ t:'mc', k:'infer', q })), take(p.tf, 2).map(q => ({ t:'tf', q })), take(p.who, 1).map(w => ({ t:'who', line:w.line })),
-      (p.order || []).length >= 3 ? [{ t:'order' }] : [], take(p.fill, 1).map(f => ({ t:'fill', f })), take(p.gram, 1).map(g => ({ t:'gram', g })));
+      (p.order || []).length >= 3 ? [{ t:'order' }] : [], take(p.gram, 1).map(g => ({ t:'gram', g })));
     return out.map(it => {
       if (it.t === 'mc' || it.t === 'gram') it.ord = shuffle([0, 1, 2, 3]);
       if (it.t === 'order') { const n = p.order.length; let o = shuffle(Array.from({ length:n }, (x, i) => i)); if (o.every((v, i) => v === i)) o = o.slice(1).concat(o[0]); it.ord = o; }
       return it;
     });
   };
-  const psgQN = (p) => Math.min(3, p.qs.length) + Math.min(1, (p.infer || []).length) + Math.min(2, (p.tf || []).length) + ((p.who || []).length ? 1 : 0) + ((p.order || []).length >= 3 ? 1 : 0) + ((p.fill || []).length ? 1 : 0) + ((p.gram || []).length ? 1 : 0) + (p.next ? 1 : 0);   // questions in one try
+  const psgQN = (p) => Math.min(3, p.qs.length) + Math.min(1, (p.infer || []).length) + Math.min(2, (p.tf || []).length) + ((p.who || []).length ? 1 : 0) + ((p.order || []).length >= 3 ? 1 : 0) + ((p.gram || []).length ? 1 : 0) + (p.next ? 1 : 0);   // questions in one try
   const psgBestT = (id) => { const r = psgRes(id); return r ? r.b + ' of ' + (r.k || PSG_BY[id].qs.length) : ''; };
-  const psgItemLines = (p, it) => it.t === 'mc' || it.t === 'tf' ? [].concat(it.q.line == null ? [] : it.q.line) : it.t === 'who' ? [it.line] : it.t === 'fill' ? [it.f.line] : it.t === 'gram' ? [it.g.line] : [];
+  const psgItemLines = (p, it) => it.t === 'mc' || it.t === 'tf' ? [].concat(it.q.line == null ? [] : it.q.line) : it.t === 'who' ? [it.line] : it.t === 'gram' ? [it.g.line] : [];
   // passage speed (its own setting, saved as the person pref 'psgSpeed'; absolute, not a multiple of the voice speed in Settings).
   // Speed rungs (0.8×, 1×, 1.25×, 1.5×): get every question right after hearing it only at a speed or faster, and that rung (and the ones
   // below it) is cleared for good. The first clear of 1.25× and of 1.5× pays coins, once per passage (RUNG_COIN.psg).
@@ -5826,7 +5826,7 @@
       const p = PSG_BY[id]; if (!p) return;
       this.stopNative();
       const nx = p.next ? { at:p.next.at, ord:shuffle([0, 1, 2, 3]), pick:null, done:false, start:false } : null;   // "What comes next?": the first listen stops before line at
-      this.setState({ psg:{ id, from:from === 'listen' ? 'listen' : 'path', stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], list:psgBuild(p), nx, otk:[], typed:'', py:false, en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
+      this.setState({ psg:{ id, from:from === 'listen' ? 'listen' : 'path', stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], list:psgBuild(p), nx, otk:[], py:false, en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
       this.go('passage');
     };
     psgPlay = () => {
@@ -5851,7 +5851,7 @@
       this.setState(g ? { psg:Object.assign({}, g, { minRate }) } : {});
     };
     psgSpeedStep = () => { const i = PSG_SPEEDS.indexOf(psgSpeed()); this.psgSetSpeed(PSG_SPEEDS[(i + 1) % PSG_SPEEDS.length]); };
-    psgAsk = () => { const g = this.state.psg; if (g && g.played && (!g.nx || g.nx.done)) { this.stopNative(); this.setState({ psg:Object.assign({}, g, { stage:'qs', qi:0, pick:null, checked:false, otk:[], typed:'' }) }); } };
+    psgAsk = () => { const g = this.state.psg; if (g && g.played && (!g.nx || g.nx.done)) { this.stopNative(); this.setState({ psg:Object.assign({}, g, { stage:'qs', qi:0, pick:null, checked:false, otk:[] }) }); } };
     // What comes next? (during the first listen): pick the next line, then hear the rest
     psgNxGo = () => { const g = this.state.psg; if (g && g.nx && g.nx.start && !g.nx.done) { this.stopNative(); this.setState({ psg:Object.assign({}, g, { stage:'next' }) }); } };
     psgNxPick = (k) => {
@@ -5875,18 +5875,13 @@
     };
     psgPick = (k) => {
       const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.stage !== 'qs') return;
-      if (it.t === 'order' || it.t === 'fill') return;
+      if (it.t === 'order') return;
       const n = it.t === 'tf' ? 3 : it.t === 'who' ? 2 : 4; if (k < 0 || k >= n) return;
       this.psgDone1(k === this.psgRight(it), { pick:k });
     };
     // put the events in order: tap to add, tap a placed one to take it back
     psgOTap = (i) => { const g = this.state.psg; if (!g || g.checked) return; const o = g.otk.indexOf(i) >= 0 ? g.otk.filter(x => x !== i) : g.otk.concat([i]); this.setState({ psg:Object.assign({}, g, { otk:o }) }); };
     psgOCheck = () => { const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.otk.length !== it.ord.length) return; this.psgDone1(g.otk.every((x, j) => it.ord[x] === j)); };
-    psgType = (v) => { const g = this.state.psg; if (g && !g.checked) this.setState({ psg:Object.assign({}, g, { typed:v }) }); };
-    psgFillCheck = () => {
-      const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || it.t !== 'fill' || !String(g.typed || '').trim()) return;
-      const t = String(g.typed).trim(); this.psgDone1(t === it.f.w || toneless(t) === toneless(it.f.py));
-    };
     psgHearLine = () => {
       const g = this.state.psg; const p = g && PSG_BY[g.id]; const it = this.psgCur(); if (!p || !it) return;
       this.ttsUnlock(); this.speakLines(this.psgLines(p, psgItemLines(p, it)), 'psgl', psgSpeed());
@@ -5894,7 +5889,7 @@
     };
     psgNext = () => {
       const S = this.state; const g = S.psg; const p = g && PSG_BY[g.id]; if (!p || !g.checked) return;
-      if (g.qi + 1 < g.list.length) { this.setState({ psg:Object.assign({}, g, { qi:g.qi + 1, pick:null, checked:false, otk:[], typed:'' }) }); return; }
+      if (g.qi + 1 < g.list.length) { this.setState({ psg:Object.assign({}, g, { qi:g.qi + 1, pick:null, checked:false, otk:[] }) }); return; }
       const all = g.ans.concat(g.nx ? [!!g.nx.ok] : []);
       const right = all.filter(Boolean).length, n = all.length; const prev = psgRes(p.id);
       const was = psgRung(prev), now = right === n ? Math.max(was, rungOf(g.minRate || 0)) : was;   // speed rungs: all right after hearing it only at that speed or faster
@@ -5952,7 +5947,7 @@
       const lineRow = (i) => { const l = p.lines[i]; return { who:who(l.s), zh:l.zh, py:l.py, segs:this.gsSegs(l.zh, 'l', p.id, 'line.' + i) }; };
       const nxOpen = !!(g.nx && !g.nx.done);
       // the question on screen, by kind
-      const KIND = { mc:it.k === 'infer' ? "What's going on?" : 'Question', tf:'True, false or not said?', who:'Who said it?', order:'Put them in order', fill:'Fill in the missing word', gram:'Grammar by ear' };
+      const KIND = { mc:it.k === 'infer' ? "What's going on?" : 'Question', tf:'True, false or not said?', who:'Who said it?', order:'Put them in order', gram:'Grammar by ear' };
       let qzh = '', qpy = '', qen = '', opts = [], verdict = '', lines = psgItemLines(p, it), extraAns = '';
       const right = this.psgRight(it);
       const optCls = (k) => g.checked ? (k === right ? 'right' : k === g.pick ? 'wrong' : '') : '';
@@ -5973,10 +5968,6 @@
         qzh = ''; qen = 'Play the line and pick the grammar pattern you hear in it.';
         opts = it.ord.map((oi, k) => ({ k:k + 1, zh:it.g.labels[oi], py:'', pick:() => this.psgPick(k), cls:optCls(k) + ' gopt' }));
         verdict = (g.checked && g.pick === right ? 'Right! ' : 'Not quite. ') + 'The pattern is ' + it.g.labels[0] + ':';
-      } else if (it.t === 'fill') {
-        const l = p.lines[it.f.line]; const blank = '＿'.repeat(Math.max(2, it.f.w.length));
-        qzh = l.zh.slice(0, it.f.at) + blank + l.zh.slice(it.f.at + it.f.w.length); qpy = ''; qen = 'Play the line, then type the missing word in pinyin (tones are optional).';
-        verdict = (g.checked && g.ans[g.ans.length - 1] ? 'Right! ' : 'Not quite. ') + 'The word is ' + it.f.w + ' (' + it.f.py + '):';
       } else if (it.t === 'order') {
         qzh = ''; qen = 'Tap them in the order they happen.';
         verdict = (g.checked && g.ans[g.ans.length - 1] ? 'Right! ' : 'Not quite. ') + 'This is the order:';
@@ -6002,13 +5993,12 @@
         psgRg:this.rungView('psg', psgRung(psgRes(p.id)), g.stage === 'intro', g.played ? g.minRate : 0),
         psgShowPy:!!g.py, psgShowEn:!!g.en, psgTogPy:() => this.psgTog('py'), psgTogEn:() => this.psgTog('en'),
         psgPyBtn:g.py ? 'Hide pinyin' : 'Show pinyin', psgEnBtn:g.en ? 'Hide English' : 'Show English',
-        psgQKind:KIND[it.t], psgQzh:qzh, psgHasQzh:!!qzh, psgQpy:qpy, psgQen:qen, psgEnAlways:it.t === 'gram' || it.t === 'fill' || it.t === 'order',
+        psgQKind:KIND[it.t], psgQzh:qzh, psgHasQzh:!!qzh, psgQpy:qpy, psgQen:qen, psgEnAlways:it.t === 'gram' || it.t === 'order',
         psgHasOpts:it.t === 'mc' || it.t === 'tf' || it.t === 'who' || it.t === 'gram', psgOpts:opts,
-        psgIsOrder:it.t === 'order', psgIsFill:it.t === 'fill', psgCanHear:(it.t === 'fill' || it.t === 'gram') && !g.checked,
+        psgIsOrder:it.t === 'order', psgCanHear:it.t === 'gram' && !g.checked,
         psgOPicked:it.t === 'order' ? g.otk.map(i => ({ zh:p.order[it.ord[i]].zh, py:p.order[it.ord[i]].py, fn:() => this.psgOTap(i) })) : [],
         psgOBank:it.t === 'order' ? it.ord.map((oi, i) => ({ zh:p.order[oi].zh, py:p.order[oi].py, cls:g.otk.indexOf(i) >= 0 ? 'used' : '', fn:() => this.psgOTap(i) })) : [],
         psgONone:it.t === 'order' && !g.otk.length, psgOCheck:this.psgOCheck, psgOOff:it.t !== 'order' || g.otk.length !== it.ord.length || g.checked,
-        psgTyped:g.typed || '', psgOnType:(e) => this.psgType(e.target.value), psgFillCheck:this.psgFillCheck, psgFillOff:!String(g.typed || '').trim() || g.checked,
         psgChecked:g.stage === 'qs' && g.checked, psgAnsCls:okNow ? 'right' : 'wrong', psgVerdict:verdict, psgExtraAns:extraAns, psgHasExtra:!!extraAns,
         psgAnsLines:lines.map(lineRow), psgHearLine:this.psgHearLine, psgHearText:lines.length > 1 ? 'Hear those lines' : 'Hear that line', psgHasHear:lines.length > 0,
         psgNext:this.psgNext, psgNextText:g.qi + 1 < list.length ? 'Next question' : 'See how you did',
@@ -8109,7 +8099,6 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
     document.addEventListener('pointerup', up); document.addEventListener('pointercancel', up); }
   document.addEventListener('keydown', (e) => {
     const t = e.target; if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (t && t.classList && t.classList.contains('psg-fin') && e.key === 'Enter') { e.preventDefault(); app.psgFillCheck(); return; }   // a passage's missing word: Enter checks it
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     const S = app.state;
     if (S.screen === 'review') {

@@ -238,26 +238,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "妈妈",
-     "at": 11,
-     "py": "māma"
-    },
-    {
-     "line": 3,
-     "w": "妹妹",
-     "at": 3,
-     "py": "mèimei"
-    },
-    {
-     "line": 4,
-     "w": "漂亮",
-     "at": 4,
-     "py": "piàoliang"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -522,26 +502,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "书店",
-     "at": 11,
-     "py": "shūdiàn"
-    },
-    {
-     "line": 0,
-     "w": "明天",
-     "at": 1,
-     "py": "míngtiān"
-    },
-    {
-     "line": 1,
-     "w": "起床",
-     "at": 3,
-     "py": "qǐchuáng"
     }
    ],
    "gram": [
@@ -829,20 +789,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "便宜",
-     "at": 4,
-     "py": "piányi"
-    },
-    {
-     "line": 3,
-     "w": "这些",
-     "at": 2,
-     "py": "zhèxiē"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -1115,20 +1061,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "便宜",
-     "at": 2,
-     "py": "piányi"
-    },
-    {
-     "line": 0,
-     "w": "衣服",
-     "at": 2,
-     "py": "yīfu"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -1395,26 +1327,6 @@ window.SHANLU_PASSAGES = {
      "line": 1
     }
    ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "什么",
-     "at": 3,
-     "py": "shénme"
-    },
-    {
-     "line": 3,
-     "w": "朋友",
-     "at": 6,
-     "py": "péngyou"
-    },
-    {
-     "line": 1,
-     "w": "米饭",
-     "at": 3,
-     "py": "mǐfàn"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -1676,26 +1588,6 @@ window.SHANLU_PASSAGES = {
      "line": 3
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "医生",
-     "at": 9,
-     "py": "yīshēng"
-    },
-    {
-     "line": 0,
-     "w": "工作",
-     "at": 6,
-     "py": "gōngzuò"
-    },
-    {
-     "line": 3,
-     "w": "非常",
-     "at": 0,
-     "py": "Fēicháng"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -1949,26 +1841,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 0
-    }
-   ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "今天",
-     "at": 0,
-     "py": "Jīntiān"
-    },
-    {
-     "line": 1,
-     "w": "下雨",
-     "at": 5,
-     "py": "xiàyǔ"
-    },
-    {
-     "line": 2,
-     "w": "明天",
-     "at": 0,
-     "py": "Míngtiān"
     }
    ],
    "gram": [
@@ -2245,26 +2117,6 @@ window.SHANLU_PASSAGES = {
      "line": 3
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "生病",
-     "at": 1,
-     "py": "shēngbìng"
-    },
-    {
-     "line": 3,
-     "w": "休息",
-     "at": 8,
-     "py": "xiūxi"
-    },
-    {
-     "line": 0,
-     "w": "怎么",
-     "at": 1,
-     "py": "zěnme"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -2535,26 +2387,6 @@ window.SHANLU_PASSAGES = {
      "line": 1
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "哪儿",
-     "at": 4,
-     "py": "nǎr"
-    },
-    {
-     "line": 4,
-     "w": "面包",
-     "at": 3,
-     "py": "miànbāo"
-    },
-    {
-     "line": 2,
-     "w": "什么",
-     "at": 1,
-     "py": "shénme"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -2823,26 +2655,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 0
-    }
-   ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "哪儿",
-     "at": 6,
-     "py": "nǎr"
-    },
-    {
-     "line": 1,
-     "w": "电影院",
-     "at": 3,
-     "py": "diànyǐngyuàn"
-    },
-    {
-     "line": 3,
-     "w": "出租车",
-     "at": 8,
-     "py": "chūzūchē"
     }
    ],
    "gram": [
@@ -3120,20 +2932,6 @@ window.SHANLU_PASSAGES = {
      "line": 3
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "没有",
-     "at": 0,
-     "py": "Méiyǒu"
-    },
-    {
-     "line": 4,
-     "w": "可以",
-     "at": 0,
-     "py": "Kěyǐ"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -3403,26 +3201,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "今天",
-     "at": 4,
-     "py": "jīntiān"
-    },
-    {
-     "line": 2,
-     "w": "汉字",
-     "at": 4,
-     "py": "hànzì"
-    },
-    {
-     "line": 0,
-     "w": "汉语",
-     "at": 4,
-     "py": "Hànyǔ"
     }
    ],
    "gram": [
@@ -3754,26 +3532,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "汉语",
-     "at": 5,
-     "py": "Hànyǔ"
-    },
-    {
-     "line": 2,
-     "w": "这里",
-     "at": 0,
-     "py": "Zhèlǐ"
-    },
-    {
-     "line": 3,
-     "w": "有点儿",
-     "at": 0,
-     "py": "Yǒudiǎnr"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -4056,26 +3814,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "跑步",
-     "at": 11,
-     "py": "pǎobù"
-    },
-    {
-     "line": 1,
-     "w": "爷爷",
-     "at": 4,
-     "py": "yéye"
-    },
-    {
-     "line": 2,
-     "w": "奶奶",
-     "at": 3,
-     "py": "nǎinai"
     }
    ],
    "gram": [
@@ -4363,26 +4101,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "商场",
-     "at": 9,
-     "py": "shāngchǎng"
-    },
-    {
-     "line": 3,
-     "w": "走路",
-     "at": 3,
-     "py": "zǒulù"
-    },
-    {
-     "line": 0,
-     "w": "哪儿",
-     "at": 7,
-     "py": "nǎr"
     }
    ],
    "gram": [
@@ -4676,26 +4394,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "白色",
-     "at": 11,
-     "py": "báisè"
-    },
-    {
-     "line": 2,
-     "w": "红色",
-     "at": 3,
-     "py": "hóngsè"
-    },
-    {
-     "line": 1,
-     "w": "颜色",
-     "at": 7,
-     "py": "yánsè"
-    }
-   ],
    "gram": [
     {
      "line": 6,
@@ -4976,26 +4674,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "前面",
-     "at": 11,
-     "py": "qiánmiàn"
-    },
-    {
-     "line": 1,
-     "w": "开始",
-     "at": 5,
-     "py": "kāishǐ"
-    },
-    {
-     "line": 0,
-     "w": "眼睛",
-     "at": 7,
-     "py": "yǎnjing"
     }
    ],
    "gram": [
@@ -5297,26 +4975,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "游泳",
-     "at": 11,
-     "py": "yóuyǒng"
-    },
-    {
-     "line": 1,
-     "w": "篮球",
-     "at": 5,
-     "py": "lánqiú"
-    },
-    {
-     "line": 3,
-     "w": "但是",
-     "at": 9,
-     "py": "dànshì"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -5591,26 +5249,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 2
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "路上",
-     "at": 6,
-     "py": "Lùshang"
-    },
-    {
-     "line": 1,
-     "w": "飞机",
-     "at": 8,
-     "py": "fēijī"
-    },
-    {
-     "line": 4,
-     "w": "谢谢",
-     "at": 4,
-     "py": "xièxie"
     }
    ],
    "gram": [
@@ -5892,26 +5530,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 5
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "上网",
-     "at": 5,
-     "py": "shàngwǎng"
-    },
-    {
-     "line": 5,
-     "w": "可以",
-     "at": 0,
-     "py": "Kěyǐ"
-    },
-    {
-     "line": 1,
-     "w": "房间",
-     "at": 8,
-     "py": "fángjiān"
     }
    ],
    "gram": [
@@ -6200,26 +5818,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "教室",
-     "at": 11,
-     "py": "jiàoshì"
-    },
-    {
-     "line": 0,
-     "w": "准备",
-     "at": 1,
-     "py": "zhǔnbèi"
-    },
-    {
-     "line": 5,
-     "w": "谢谢",
-     "at": 0,
-     "py": "Xièxie"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -6503,26 +6101,6 @@ window.SHANLU_PASSAGES = {
      "line": 1
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "路上",
-     "at": 7,
-     "py": "lùshang"
-    },
-    {
-     "line": 2,
-     "w": "公交车",
-     "at": 4,
-     "py": "gōngjiāochē"
-    },
-    {
-     "line": 4,
-     "w": "门口",
-     "at": 12,
-     "py": "ménkǒu"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -6799,20 +6377,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 2
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "不错",
-     "at": 11,
-     "py": "búcuò"
-    },
-    {
-     "line": 0,
-     "w": "哪个",
-     "at": 6,
-     "py": "nǎge"
     }
    ],
    "gram": [
@@ -7098,26 +6662,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 5
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "考试",
-     "at": 8,
-     "py": "kǎoshì"
-    },
-    {
-     "line": 0,
-     "w": "为什么",
-     "at": 3,
-     "py": "wèishénme"
-    },
-    {
-     "line": 1,
-     "w": "因为",
-     "at": 0,
-     "py": "Yīnwèi"
     }
    ],
    "gram": [
@@ -7422,26 +6966,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "还是",
-     "at": 5,
-     "py": "háishi"
-    },
-    {
-     "line": 2,
-     "w": "咖啡",
-     "at": 11,
-     "py": "kāfēi"
-    },
-    {
-     "line": 1,
-     "w": "晚上",
-     "at": 1,
-     "py": "wǎnshang"
     }
    ],
    "gram": [
@@ -7753,26 +7277,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 7,
-     "w": "这么",
-     "at": 12,
-     "py": "zhème"
-    },
-    {
-     "line": 3,
-     "w": "那么",
-     "at": 11,
-     "py": "nàme"
-    },
-    {
-     "line": 1,
-     "w": "走路",
-     "at": 15,
-     "py": "zǒulù"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -8078,26 +7582,6 @@ window.SHANLU_PASSAGES = {
      "line": 7
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "旅游",
-     "at": 4,
-     "py": "lǚyóu"
-    },
-    {
-     "line": 8,
-     "w": "希望",
-     "at": 4,
-     "py": "xīwàng"
-    },
-    {
-     "line": 1,
-     "w": "一起",
-     "at": 18,
-     "py": "yìqǐ"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -8399,26 +7883,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "虽然",
-     "at": 0,
-     "py": "Suīrán"
-    },
-    {
-     "line": 0,
-     "w": "生日",
-     "at": 6,
-     "py": "shēngrì"
-    },
-    {
-     "line": 6,
-     "w": "过去",
-     "at": 9,
-     "py": "guòqù"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -8714,26 +8178,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "搬家",
-     "at": 1,
-     "py": "bānjiā"
-    },
-    {
-     "line": 0,
-     "w": "听说",
-     "at": 1,
-     "py": "tīngshuō"
-    },
-    {
-     "line": 3,
-     "w": "公园",
-     "at": 16,
-     "py": "gōngyuán"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -9019,26 +8463,6 @@ window.SHANLU_PASSAGES = {
      "line": 1
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "最近",
-     "at": 1,
-     "py": "zuìjìn"
-    },
-    {
-     "line": 3,
-     "w": "公园",
-     "at": 6,
-     "py": "gōngyuán"
-    },
-    {
-     "line": 4,
-     "w": "坚持",
-     "at": 1,
-     "py": "jiānchí"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -9318,26 +8742,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "冬天",
-     "at": 11,
-     "py": "dōngtiān"
-    },
-    {
-     "line": 0,
-     "w": "季节",
-     "at": 6,
-     "py": "jìjié"
-    },
-    {
-     "line": 1,
-     "w": "秋天",
-     "at": 4,
-     "py": "qiūtiān"
     }
    ],
    "gram": [
@@ -9620,26 +9024,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "锻炼",
-     "at": 5,
-     "py": "duànliàn"
-    },
-    {
-     "line": 3,
-     "w": "常常",
-     "at": 1,
-     "py": "chángcháng"
-    },
-    {
-     "line": 1,
-     "w": "小时",
-     "at": 7,
-     "py": "xiǎoshí"
     }
    ],
    "gram": [
@@ -9935,26 +9319,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "别的",
-     "at": 2,
-     "py": "biéde"
-    },
-    {
-     "line": 5,
-     "w": "蛋糕",
-     "at": 3,
-     "py": "dàngāo"
-    },
-    {
-     "line": 0,
-     "w": "菜单",
-     "at": 8,
-     "py": "càidān"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -10239,26 +9603,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "差不多",
-     "at": 0,
-     "py": "Chàbuduō"
-    },
-    {
-     "line": 3,
-     "w": "红绿灯",
-     "at": 4,
-     "py": "hónglǜdēng"
-    },
-    {
-     "line": 0,
-     "w": "附近",
-     "at": 3,
-     "py": "fùjìn"
     }
    ],
    "gram": [
@@ -10576,26 +9920,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "护照",
-     "at": 2,
-     "py": "hùzhào"
-    },
-    {
-     "line": 2,
-     "w": "起飞",
-     "at": 7,
-     "py": "qǐfēi"
-    },
-    {
-     "line": 5,
-     "w": "行李",
-     "at": 2,
-     "py": "xíngli"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -10908,26 +10232,6 @@ window.SHANLU_PASSAGES = {
      "line": 3
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "数学",
-     "at": 2,
-     "py": "shùxué"
-    },
-    {
-     "line": 3,
-     "w": "游戏",
-     "at": 22,
-     "py": "yóuxì"
-    },
-    {
-     "line": 4,
-     "w": "图书馆",
-     "at": 11,
-     "py": "túshūguǎn"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -11217,26 +10521,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "关心",
-     "at": 5,
-     "py": "guānxīn"
-    },
-    {
-     "line": 4,
-     "w": "感冒",
-     "at": 7,
-     "py": "gǎnmào"
-    },
-    {
-     "line": 1,
-     "w": "自行车",
-     "at": 8,
-     "py": "zìxíngchē"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -11522,26 +10806,6 @@ window.SHANLU_PASSAGES = {
      "line": 5
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "参加",
-     "at": 10,
-     "py": "cānjiā"
-    },
-    {
-     "line": 2,
-     "w": "表演",
-     "at": 4,
-     "py": "biǎoyǎn"
-    },
-    {
-     "line": 4,
-     "w": "晚会",
-     "at": 4,
-     "py": "Wǎnhuì"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -11822,26 +11086,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 0
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "马上",
-     "at": 7,
-     "py": "mǎshàng"
-    },
-    {
-     "line": 1,
-     "w": "发烧",
-     "at": 3,
-     "py": "fāshāo"
-    },
-    {
-     "line": 2,
-     "w": "检查",
-     "at": 4,
-     "py": "jiǎnchá"
     }
    ],
    "gram": [
@@ -12133,26 +11377,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "留学",
-     "at": 17,
-     "py": "liúxué"
-    },
-    {
-     "line": 5,
-     "w": "周末",
-     "at": 7,
-     "py": "zhōumò"
-    },
-    {
-     "line": 2,
-     "w": "如果",
-     "at": 0,
-     "py": "Rúguǒ"
     }
    ],
    "gram": [
@@ -12459,26 +11683,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 0
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "一边",
-     "at": 11,
-     "py": "yìbiān"
-    },
-    {
-     "line": 5,
-     "w": "一直",
-     "at": 7,
-     "py": "yìzhí"
-    },
-    {
-     "line": 1,
-     "w": "一样",
-     "at": 18,
-     "py": "yíyàng"
     }
    ],
    "gram": [
@@ -12789,26 +11993,6 @@ window.SHANLU_PASSAGES = {
      "line": 6
     }
    ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "护照",
-     "at": 7,
-     "py": "hùzhào"
-    },
-    {
-     "line": 1,
-     "w": "着急",
-     "at": 1,
-     "py": "zháojí"
-    },
-    {
-     "line": 6,
-     "w": "终于",
-     "at": 12,
-     "py": "zhōngyú"
-    }
-   ],
    "gram": [
     {
      "line": 6,
@@ -13105,26 +12289,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 6,
-     "w": "而且",
-     "at": 25,
-     "py": "érqiě"
-    },
-    {
-     "line": 0,
-     "w": "最近",
-     "at": 1,
-     "py": "zuìjìn"
-    },
-    {
-     "line": 4,
-     "w": "可是",
-     "at": 6,
-     "py": "kěshì"
     }
    ],
    "gram": [
@@ -13428,26 +12592,6 @@ window.SHANLU_PASSAGES = {
      "line": 6
     }
    ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "决定",
-     "at": 12,
-     "py": "juédìng"
-    },
-    {
-     "line": 0,
-     "w": "听说",
-     "at": 0,
-     "py": "Tīngshuō"
-    },
-    {
-     "line": 4,
-     "w": "根据",
-     "at": 7,
-     "py": "gēnjù"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -13733,26 +12877,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 2
-    }
-   ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "年轻",
-     "at": 5,
-     "py": "niánqīng"
-    },
-    {
-     "line": 3,
-     "w": "可是",
-     "at": 8,
-     "py": "kěshì"
-    },
-    {
-     "line": 0,
-     "w": "邻居",
-     "at": 9,
-     "py": "línjū"
     }
    ],
    "gram": [
@@ -14043,26 +13167,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 6
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "垃圾",
-     "at": 7,
-     "py": "lājī"
-    },
-    {
-     "line": 2,
-     "w": "请问",
-     "at": 3,
-     "py": "Qǐngwèn"
-    },
-    {
-     "line": 1,
-     "w": "欢迎",
-     "at": 0,
-     "py": "Huānyíng"
     }
    ],
    "gram": [
@@ -14358,26 +13462,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "通知",
-     "at": 10,
-     "py": "tōngzhī"
-    },
-    {
-     "line": 0,
-     "w": "面试",
-     "at": 7,
-     "py": "miànshì"
-    },
-    {
-     "line": 3,
-     "w": "加班",
-     "at": 17,
-     "py": "jiābān"
     }
    ],
    "gram": [
@@ -14676,26 +13760,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "客厅",
-     "at": 0,
-     "py": "Kètīng"
-    },
-    {
-     "line": 7,
-     "w": "房东",
-     "at": 5,
-     "py": "fángdōng"
-    },
-    {
-     "line": 0,
-     "w": "房租",
-     "at": 7,
-     "py": "fángzū"
     }
    ],
    "gram": [
@@ -15011,26 +14075,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "来得及",
-     "at": 6,
-     "py": "láidejí"
-    },
-    {
-     "line": 4,
-     "w": "错过",
-     "at": 7,
-     "py": "cuòguò"
-    },
-    {
-     "line": 1,
-     "w": "堵车",
-     "at": 11,
-     "py": "dǔchē"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -15312,26 +14356,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 5
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "质量",
-     "at": 18,
-     "py": "zhìliàng"
-    },
-    {
-     "line": 1,
-     "w": "打折",
-     "at": 12,
-     "py": "dǎzhé"
-    },
-    {
-     "line": 0,
-     "w": "外套",
-     "at": 3,
-     "py": "wàitào"
     }
    ],
    "gram": [
@@ -15623,26 +14647,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "散步",
-     "at": 9,
-     "py": "sànbù"
-    },
-    {
-     "line": 3,
-     "w": "增加",
-     "at": 7,
-     "py": "zēngjiā"
-    },
-    {
-     "line": 1,
-     "w": "加班",
-     "at": 11,
-     "py": "jiābān"
-    }
-   ],
    "gram": [
     {
      "line": 4,
@@ -15929,26 +14933,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "材料",
-     "at": 10,
-     "py": "cáiliào"
-    },
-    {
-     "line": 5,
-     "w": "打印",
-     "at": 10,
-     "py": "dǎyìn"
-    },
-    {
-     "line": 1,
-     "w": "通知",
-     "at": 8,
-     "py": "tōngzhī"
     }
    ],
    "gram": [
@@ -16238,26 +15222,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 5
-    }
-   ],
-   "fill": [
-    {
-     "line": 6,
-     "w": "道歉",
-     "at": 7,
-     "py": "dàoqiàn"
-    },
-    {
-     "line": 5,
-     "w": "解释",
-     "at": 4,
-     "py": "jiěshì"
-    },
-    {
-     "line": 1,
-     "w": "误会",
-     "at": 11,
-     "py": "wùhuì"
     }
    ],
    "gram": [
@@ -16553,26 +15517,6 @@ window.SHANLU_PASSAGES = {
      "line": 3
     }
    ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "教育",
-     "at": 0,
-     "py": "Jiàoyù"
-    },
-    {
-     "line": 5,
-     "w": "学费",
-     "at": 8,
-     "py": "xuéfèi"
-    },
-    {
-     "line": 0,
-     "w": "申请",
-     "at": 1,
-     "py": "shēnqǐng"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -16856,26 +15800,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "免费",
-     "at": 14,
-     "py": "miǎnfèi"
-    },
-    {
-     "line": 5,
-     "w": "袋子",
-     "at": 7,
-     "py": "dàizi"
-    },
-    {
-     "line": 2,
-     "w": "浪费",
-     "at": 11,
-     "py": "làngfèi"
     }
    ],
    "gram": [
@@ -17165,26 +16089,6 @@ window.SHANLU_PASSAGES = {
      "line": 5
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "森林",
-     "at": 7,
-     "py": "sēnlín"
-    },
-    {
-     "line": 3,
-     "w": "摄氏度",
-     "at": 8,
-     "py": "shèshìdù"
-    },
-    {
-     "line": 1,
-     "w": "降温",
-     "at": 11,
-     "py": "jiàngwēn"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -17465,26 +16369,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "修理",
-     "at": 10,
-     "py": "xiūlǐ"
-    },
-    {
-     "line": 0,
-     "w": "信号",
-     "at": 8,
-     "py": "xìnhào"
-    },
-    {
-     "line": 4,
-     "w": "多少",
-     "at": 3,
-     "py": "duōshǎo"
     }
    ],
    "gram": [
@@ -17818,26 +16702,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 7,
-     "w": "身份证",
-     "at": 9,
-     "py": "shēnfènzhèng"
-    },
-    {
-     "line": 9,
-     "w": "感谢",
-     "at": 1,
-     "py": "gǎnxiè"
-    },
-    {
-     "line": 6,
-     "w": "里面",
-     "at": 9,
-     "py": "Lǐmiàn"
-    }
-   ],
    "gram": [
     {
      "line": 8,
@@ -18166,26 +17030,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 7
-    }
-   ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "西红柿",
-     "at": 5,
-     "py": "xīhóngshì"
-    },
-    {
-     "line": 3,
-     "w": "材料",
-     "at": 12,
-     "py": "cáiliào"
-    },
-    {
-     "line": 9,
-     "w": "周末",
-     "at": 6,
-     "py": "zhōumò"
     }
    ],
    "gram": [
@@ -18527,26 +17371,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 5,
-     "w": "改变",
-     "at": 7,
-     "py": "gǎibiàn"
-    },
-    {
-     "line": 3,
-     "w": "修理",
-     "at": 7,
-     "py": "xiūlǐ"
-    },
-    {
-     "line": 7,
-     "w": "理解",
-     "at": 5,
-     "py": "lǐjiě"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -18876,26 +17700,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "复杂",
-     "at": 17,
-     "py": "fùzá"
-    },
-    {
-     "line": 8,
-     "w": "主意",
-     "at": 1,
-     "py": "zhǔyi"
-    },
-    {
-     "line": 9,
-     "w": "高兴",
-     "at": 6,
-     "py": "gāoxìng"
     }
    ],
    "gram": [
@@ -19228,26 +18032,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 5
-    }
-   ],
-   "fill": [
-    {
-     "line": 6,
-     "w": "打针",
-     "at": 2,
-     "py": "dǎzhēn"
-    },
-    {
-     "line": 0,
-     "w": "大夫",
-     "at": 0,
-     "py": "Dàifu"
-    },
-    {
-     "line": 3,
-     "w": "东西",
-     "at": 1,
-     "py": "dōngxi"
     }
    ],
    "gram": [
@@ -19612,26 +18396,6 @@ window.SHANLU_PASSAGES = {
      "line": 7
     }
    ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "情况",
-     "at": 17,
-     "py": "qíngkuàng"
-    },
-    {
-     "line": 7,
-     "w": "父母",
-     "at": 4,
-     "py": "fùmǔ"
-    },
-    {
-     "line": 3,
-     "w": "听说",
-     "at": 0,
-     "py": "Tīngshuō"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -19983,26 +18747,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 6,
-     "w": "从来",
-     "at": 24,
-     "py": "cónglái"
-    },
-    {
-     "line": 2,
-     "w": "负责",
-     "at": 5,
-     "py": "fùzé"
-    },
-    {
-     "line": 1,
-     "w": "散步",
-     "at": 20,
-     "py": "sànbù"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -20334,26 +19078,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 7
-    }
-   ],
-   "fill": [
-    {
-     "line": 8,
-     "w": "情况",
-     "at": 19,
-     "py": "qíngkuàng"
-    },
-    {
-     "line": 6,
-     "w": "另外",
-     "at": 15,
-     "py": "Lìngwài"
-    },
-    {
-     "line": 3,
-     "w": "下班",
-     "at": 14,
-     "py": "xiàbān"
     }
    ],
    "gram": [
@@ -20689,26 +19413,6 @@ window.SHANLU_PASSAGES = {
      "line": 8
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "计划",
-     "at": 15,
-     "py": "jìhuà"
-    },
-    {
-     "line": 5,
-     "w": "不过",
-     "at": 8,
-     "py": "búguò"
-    },
-    {
-     "line": 3,
-     "w": "别的",
-     "at": 15,
-     "py": "biéde"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -21020,26 +19724,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 1,
-     "w": "公共",
-     "at": 12,
-     "py": "gōnggòng"
-    },
-    {
-     "line": 2,
-     "w": "就是",
-     "at": 14,
-     "py": "jiùshì"
-    },
-    {
-     "line": 5,
-     "w": "汉字",
-     "at": 0,
-     "py": "Hànzì"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -21372,26 +20056,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "密码",
-     "at": 15,
-     "py": "mìmǎ"
-    },
-    {
-     "line": 4,
-     "w": "地址",
-     "at": 0,
-     "py": "Dìzhǐ"
-    },
-    {
-     "line": 8,
-     "w": "如果",
-     "at": 0,
-     "py": "Rúguǒ"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -21703,26 +20367,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 4,
-     "w": "帽子",
-     "at": 14,
-     "py": "màozi"
-    },
-    {
-     "line": 2,
-     "w": "可以",
-     "at": 5,
-     "py": "kěyǐ"
-    },
-    {
-     "line": 3,
-     "w": "以前",
-     "at": 12,
-     "py": "yǐqián"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -22022,26 +20666,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 5
-    }
-   ],
-   "fill": [
-    {
-     "line": 6,
-     "w": "交通",
-     "at": 2,
-     "py": "jiāotōng"
-    },
-    {
-     "line": 1,
-     "w": "经济",
-     "at": 7,
-     "py": "jīngjì"
-    },
-    {
-     "line": 2,
-     "w": "老家",
-     "at": 13,
-     "py": "lǎojiā"
     }
    ],
    "gram": [
@@ -22353,26 +20977,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "工资",
-     "at": 5,
-     "py": "gōngzī"
-    },
-    {
-     "line": 0,
-     "w": "考虑",
-     "at": 10,
-     "py": "kǎolǜ"
-    },
-    {
-     "line": 7,
-     "w": "作为",
-     "at": 5,
-     "py": "Zuòwéi"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -22671,26 +21275,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 6
-    }
-   ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "差点儿",
-     "at": 3,
-     "py": "chàdiǎnr"
-    },
-    {
-     "line": 7,
-     "w": "千万",
-     "at": 4,
-     "py": "qiānwàn"
-    },
-    {
-     "line": 0,
-     "w": "钥匙",
-     "at": 2,
-     "py": "yàoshi"
     }
    ],
    "gram": [
@@ -22994,26 +21578,6 @@ window.SHANLU_PASSAGES = {
      "line": 1
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "偶尔",
-     "at": 0,
-     "py": "Ǒu'ěr"
-    },
-    {
-     "line": 6,
-     "w": "多么",
-     "at": 7,
-     "py": "duōme"
-    },
-    {
-     "line": 0,
-     "w": "市场",
-     "at": 8,
-     "py": "shìchǎng"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -23314,26 +21878,6 @@ window.SHANLU_PASSAGES = {
      "line": 1
     }
    ],
-   "fill": [
-    {
-     "line": 6,
-     "w": "随便",
-     "at": 13,
-     "py": "suíbiàn"
-    },
-    {
-     "line": 5,
-     "w": "加班",
-     "at": 11,
-     "py": "jiābān"
-    },
-    {
-     "line": 7,
-     "w": "确实",
-     "at": 0,
-     "py": "Quèshí"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -23632,26 +22176,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "报名",
-     "at": 7,
-     "py": "bàomíng"
-    },
-    {
-     "line": 2,
-     "w": "举行",
-     "at": 11,
-     "py": "jǔxíng"
-    },
-    {
-     "line": 5,
-     "w": "于是",
-     "at": 8,
-     "py": "yúshì"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -23945,26 +22469,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 2
-    }
-   ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "方面",
-     "at": 6,
-     "py": "fāngmiàn"
-    },
-    {
-     "line": 3,
-     "w": "严格",
-     "at": 1,
-     "py": "yángé"
-    },
-    {
-     "line": 6,
-     "w": "确实",
-     "at": 15,
-     "py": "quèshí"
     }
    ],
    "gram": [
@@ -24268,26 +22772,6 @@ window.SHANLU_PASSAGES = {
      "line": 5
     }
    ],
-   "fill": [
-    {
-     "line": 7,
-     "w": "建议",
-     "at": 16,
-     "py": "jiànyì"
-    },
-    {
-     "line": 3,
-     "w": "从此",
-     "at": 9,
-     "py": "cóngcǐ"
-    },
-    {
-     "line": 6,
-     "w": "接着",
-     "at": 0,
-     "py": "Jiēzhe"
-    }
-   ],
    "gram": [
     {
      "line": 7,
@@ -24584,26 +23068,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 2,
-     "w": "书法",
-     "at": 3,
-     "py": "shūfǎ"
-    },
-    {
-     "line": 3,
-     "w": "陪伴",
-     "at": 14,
-     "py": "péibàn"
-    },
-    {
-     "line": 4,
-     "w": "身体",
-     "at": 12,
-     "py": "shēntǐ"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -24917,26 +23381,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "豆腐",
-     "at": 4,
-     "py": "dòufu"
-    },
-    {
-     "line": 5,
-     "w": "火锅",
-     "at": 15,
-     "py": "Huǒguō"
-    },
-    {
-     "line": 4,
-     "w": "便利店",
-     "at": 6,
-     "py": "biànlìdiàn"
     }
    ],
    "gram": [
@@ -25255,26 +23699,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 6
-    }
-   ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "租金",
-     "at": 5,
-     "py": "zūjīn"
-    },
-    {
-     "line": 3,
-     "w": "家电",
-     "at": 25,
-     "py": "jiādiàn"
-    },
-    {
-     "line": 6,
-     "w": "合同",
-     "at": 24,
-     "py": "hétóng"
     }
    ],
    "gram": [
@@ -25602,26 +24026,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 3,
-     "w": "赠送",
-     "at": 11,
-     "py": "zèngsòng"
-    },
-    {
-     "line": 4,
-     "w": "营业",
-     "at": 7,
-     "py": "yíngyè"
-    },
-    {
-     "line": 0,
-     "w": "光临",
-     "at": 7,
-     "py": "guānglín"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -25934,26 +24338,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "车祸",
-     "at": 11,
-     "py": "chēhuò"
-    },
-    {
-     "line": 5,
-     "w": "罚款",
-     "at": 9,
-     "py": "fákuǎn"
-    },
-    {
-     "line": 4,
-     "w": "超速",
-     "at": 8,
-     "py": "chāosù"
     }
    ],
    "gram": [
@@ -26272,26 +24656,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "屏幕",
-     "at": 0,
-     "py": "Píngmù"
-    },
-    {
-     "line": 5,
-     "w": "输入",
-     "at": 33,
-     "py": "shūrù"
-    },
-    {
-     "line": 0,
-     "w": "软件",
-     "at": 5,
-     "py": "ruǎnjiàn"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -26599,26 +24963,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 1
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "前途",
-     "at": 7,
-     "py": "qiántú"
-    },
-    {
-     "line": 0,
-     "w": "辞职",
-     "at": 4,
-     "py": "cízhí"
-    },
-    {
-     "line": 3,
-     "w": "简历",
-     "at": 7,
-     "py": "jiǎnlì"
     }
    ],
    "gram": [
@@ -26932,26 +25276,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "物业",
-     "at": 5,
-     "py": "wùyè"
-    },
-    {
-     "line": 1,
-     "w": "沟通",
-     "at": 4,
-     "py": "gōutōng"
-    },
-    {
-     "line": 0,
-     "w": "邻居",
-     "at": 3,
-     "py": "línjū"
-    }
-   ],
    "gram": [
     {
      "line": 4,
@@ -27247,26 +25571,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 1,
-     "w": "失眠",
-     "at": 8,
-     "py": "shīmián"
-    },
-    {
-     "line": 2,
-     "w": "成年",
-     "at": 5,
-     "py": "chéngnián"
-    },
-    {
-     "line": 0,
-     "w": "熬夜",
-     "at": 7,
-     "py": "áoyè"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -27574,26 +25878,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "看望",
-     "at": 16,
-     "py": "kànwàng"
-    },
-    {
-     "line": 3,
-     "w": "智能",
-     "at": 20,
-     "py": "zhìnéng"
-    },
-    {
-     "line": 4,
-     "w": "意义",
-     "at": 5,
-     "py": "yìyì"
-    }
-   ],
    "gram": [
     {
      "line": 4,
@@ -27899,26 +26183,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 3,
-     "w": "国画",
-     "at": 6,
-     "py": "guóhuà"
-    },
-    {
-     "line": 2,
-     "w": "用品",
-     "at": 17,
-     "py": "yòngpǐn"
-    },
-    {
-     "line": 0,
-     "w": "博物馆",
-     "at": 18,
-     "py": "bówùguǎn"
-    }
-   ],
    "gram": [
     {
      "line": 0,
@@ -28225,26 +26489,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "说不定",
-     "at": 13,
-     "py": "shuōbudìng"
-    },
-    {
-     "line": 0,
-     "w": "犹豫",
-     "at": 2,
-     "py": "yóuyù"
-    },
-    {
-     "line": 5,
-     "w": "毕竟",
-     "at": 22,
-     "py": "Bìjìng"
     }
    ],
    "gram": [
@@ -28605,26 +26849,6 @@ window.SHANLU_PASSAGES = {
      "line": 3
     }
    ],
-   "fill": [
-    {
-     "line": 9,
-     "w": "辞职",
-     "at": 8,
-     "py": "cízhí"
-    },
-    {
-     "line": 5,
-     "w": "不然",
-     "at": 20,
-     "py": "bùrán"
-    },
-    {
-     "line": 7,
-     "w": "位置",
-     "at": 16,
-     "py": "wèizhì"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -28969,26 +27193,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 6,
-     "w": "罚款",
-     "at": 16,
-     "py": "fákuǎn"
-    },
-    {
-     "line": 0,
-     "w": "分类",
-     "at": 37,
-     "py": "fēnlèi"
-    },
-    {
-     "line": 1,
-     "w": "电池",
-     "at": 22,
-     "py": "diànchí"
-    }
-   ],
    "gram": [
     {
      "line": 4,
@@ -29344,26 +27548,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "集中",
-     "at": 7,
-     "py": "jízhōng"
-    },
-    {
-     "line": 8,
-     "w": "代替",
-     "at": 10,
-     "py": "dàitì"
-    },
-    {
-     "line": 5,
-     "w": "认真",
-     "at": 34,
-     "py": "rènzhēn"
-    }
-   ],
    "gram": [
     {
      "line": 6,
@@ -29692,26 +27876,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "保险",
-     "at": 11,
-     "py": "bǎoxiǎn"
-    },
-    {
-     "line": 2,
-     "w": "路上",
-     "at": 12,
-     "py": "lùshang"
-    },
-    {
-     "line": 5,
-     "w": "公司",
-     "at": 0,
-     "py": "Gōngsī"
     }
    ],
    "gram": [
@@ -30070,26 +28234,6 @@ window.SHANLU_PASSAGES = {
      "line": 8
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "项目",
-     "at": 15,
-     "py": "xiàngmù"
-    },
-    {
-     "line": 1,
-     "w": "手术",
-     "at": 11,
-     "py": "Shǒushù"
-    },
-    {
-     "line": 2,
-     "w": "一些",
-     "at": 9,
-     "py": "yìxiē"
-    }
-   ],
    "gram": [
     {
      "line": 9,
@@ -30427,26 +28571,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 1,
-     "w": "种类",
-     "at": 18,
-     "py": "zhǒnglèi"
-    },
-    {
-     "line": 6,
-     "w": "手指",
-     "at": 13,
-     "py": "shǒuzhǐ"
-    },
-    {
-     "line": 2,
-     "w": "绿茶",
-     "at": 5,
-     "py": "lǜchá"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -30778,26 +28902,6 @@ window.SHANLU_PASSAGES = {
      "line": 9
     }
    ],
-   "fill": [
-    {
-     "line": 9,
-     "w": "道理",
-     "at": 1,
-     "py": "dàoli"
-    },
-    {
-     "line": 0,
-     "w": "交换",
-     "at": 10,
-     "py": "jiāohuàn"
-    },
-    {
-     "line": 7,
-     "w": "宿舍",
-     "at": 3,
-     "py": "sùshè"
-    }
-   ],
    "gram": [
     {
      "line": 3,
@@ -31107,26 +29211,6 @@ window.SHANLU_PASSAGES = {
     }
    ],
    "who": [],
-   "fill": [
-    {
-     "line": 4,
-     "w": "尽快",
-     "at": 12,
-     "py": "jǐnkuài"
-    },
-    {
-     "line": 3,
-     "w": "白色",
-     "at": 14,
-     "py": "báisè"
-    },
-    {
-     "line": 5,
-     "w": "正在",
-     "at": 5,
-     "py": "zhèngzài"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -31454,26 +29538,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 6
-    }
-   ],
-   "fill": [
-    {
-     "line": 8,
-     "w": "万一",
-     "at": 0,
-     "py": "Wànyī"
-    },
-    {
-     "line": 0,
-     "w": "报告",
-     "at": 12,
-     "py": "bàogào"
-    },
-    {
-     "line": 3,
-     "w": "最好",
-     "at": 23,
-     "py": "zuìhǎo"
     }
    ],
    "gram": [
@@ -31805,26 +29869,6 @@ window.SHANLU_PASSAGES = {
      "line": 0
     }
    ],
-   "fill": [
-    {
-     "line": 7,
-     "w": "要不",
-     "at": 0,
-     "py": "Yàobú"
-    },
-    {
-     "line": 3,
-     "w": "机器",
-     "at": 14,
-     "py": "jīqì"
-    },
-    {
-     "line": 0,
-     "w": "一直",
-     "at": 15,
-     "py": "yìzhí"
-    }
-   ],
    "gram": [
     {
      "line": 7,
@@ -32153,26 +30197,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 9
-    }
-   ],
-   "fill": [
-    {
-     "line": 5,
-     "w": "不然",
-     "at": 21,
-     "py": "bùrán"
-    },
-    {
-     "line": 9,
-     "w": "道理",
-     "at": 4,
-     "py": "dàoli"
-    },
-    {
-     "line": 1,
-     "w": "小心",
-     "at": 12,
-     "py": "xiǎoxīn"
     }
    ],
    "gram": [
@@ -32506,26 +30530,6 @@ window.SHANLU_PASSAGES = {
      "line": 2
     }
    ],
-   "fill": [
-    {
-     "line": 6,
-     "w": "道理",
-     "at": 1,
-     "py": "dàoli"
-    },
-    {
-     "line": 0,
-     "w": "婚礼",
-     "at": 16,
-     "py": "hūnlǐ"
-    },
-    {
-     "line": 5,
-     "w": "一起",
-     "at": 20,
-     "py": "yìqǐ"
-    }
-   ],
    "gram": [
     {
      "line": 1,
@@ -32820,26 +30824,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "连续",
-     "at": 14,
-     "py": "liánxù"
-    },
-    {
-     "line": 2,
-     "w": "随后",
-     "at": 10,
-     "py": "suíhòu"
-    },
-    {
-     "line": 0,
-     "w": "成立",
-     "at": 9,
-     "py": "chénglì"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -33132,26 +31116,6 @@ window.SHANLU_PASSAGES = {
      "line": 3
     }
    ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "根本",
-     "at": 11,
-     "py": "gēnběn"
-    },
-    {
-     "line": 3,
-     "w": "果然",
-     "at": 11,
-     "py": "guǒrán"
-    },
-    {
-     "line": 2,
-     "w": "当作",
-     "at": 12,
-     "py": "dàngzuò"
-    }
-   ],
    "gram": [
     {
      "line": 5,
@@ -33437,26 +31401,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 3,
-     "w": "尽量",
-     "at": 6,
-     "py": "jǐnliàng"
-    },
-    {
-     "line": 5,
-     "w": "迷路",
-     "at": 9,
-     "py": "mílù"
-    },
-    {
-     "line": 2,
-     "w": "哪怕",
-     "at": 0,
-     "py": "Nǎpà"
-    }
-   ],
    "gram": [
     {
      "line": 4,
@@ -33739,26 +31683,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 3
-    }
-   ],
-   "fill": [
-    {
-     "line": 4,
-     "w": "依据",
-     "at": 9,
-     "py": "yījù"
-    },
-    {
-     "line": 3,
-     "w": "从而",
-     "at": 20,
-     "py": "cóng'ér"
-    },
-    {
-     "line": 5,
-     "w": "总之",
-     "at": 23,
-     "py": "Zǒngzhī"
     }
    ],
    "gram": [
@@ -34053,26 +31977,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 1,
-     "w": "今天",
-     "at": 0,
-     "py": "Jīntiān"
-    },
-    {
-     "line": 6,
-     "w": "对不起",
-     "at": 0,
-     "py": "Duìbuqǐ"
-    },
-    {
-     "line": 4,
-     "w": "相比",
-     "at": 12,
-     "py": "xiāngbǐ"
-    }
-   ],
    "gram": [
     {
      "line": 7,
@@ -34360,26 +32264,6 @@ window.SHANLU_PASSAGES = {
      "line": 4
     }
    ],
-   "fill": [
-    {
-     "line": 0,
-     "w": "列车",
-     "at": 10,
-     "py": "lièchē"
-    },
-    {
-     "line": 5,
-     "w": "彼此",
-     "at": 13,
-     "py": "bǐcǐ"
-    },
-    {
-     "line": 2,
-     "w": "如此",
-     "at": 4,
-     "py": "rúcǐ"
-    }
-   ],
    "gram": [
     {
      "line": 2,
@@ -34663,26 +32547,6 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 4
-    }
-   ],
-   "fill": [
-    {
-     "line": 2,
-     "w": "反而",
-     "at": 18,
-     "py": "fǎn'ér"
-    },
-    {
-     "line": 0,
-     "w": "火锅",
-     "at": 6,
-     "py": "huǒguō"
-    },
-    {
-     "line": 3,
-     "w": "似乎",
-     "at": 2,
-     "py": "sìhū"
     }
    ],
    "gram": [

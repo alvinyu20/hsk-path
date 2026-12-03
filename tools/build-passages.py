@@ -36,8 +36,8 @@ def stable(s):
 
 
 def auto_items(p, lines, eng, own, known_lv, spot, gpts):
-    """who said it, fill in the missing word, grammar by ear: made from the reviewed lines themselves"""
-    who, fill, gram = [], [], []
+    """who said it and grammar by ear: made from the reviewed lines themselves (the missing-word kind was dropped 3 Dec)"""
+    who, gram = [], []
     if len({l['s'] for l in lines}) == 2:
         cand = [i for i, l in enumerate(lines) if len(HAN.findall(l['zh'])) >= 6]
         cand.sort(key=lambda i: stable(p['id'] + 'w%d' % i))
@@ -45,24 +45,6 @@ def auto_items(p, lines, eng, own, known_lv, spot, gpts):
             for i in cand:
                 if lines[i]['s'] == s_:
                     who.append({'line': i}); break
-    for i, l in enumerate(lines):
-        _, toks = eng.sentence(l['zh'])
-        pys = [w.strip('，。！？、：；,.!?“”"') for w in l['py'].split()]
-        if len(pys) != len(toks): continue
-        at = 0
-        for t, py in zip(toks, pys):
-            j = l['zh'].find(t, at)
-            if j < 0: break
-            at = j + len(t)
-            if t in SKIP_FILL or len(t) < 2 or not all(HAN.match(c) for c in t) or t not in known_lv: continue
-            fill.append({'line': i, 'w': t, 'at': j, 'py': py, 'own': t in own})
-    fill.sort(key=lambda f: (not f['own'], stable(p['id'] + f['w'] + str(f['line']))))
-    seen, out = set(), []
-    for f in fill:
-        if f['line'] in seen or f['w'] in [x['w'] for x in out]: continue
-        seen.add(f['line']); out.append({k: f[k] for k in ('line', 'w', 'at', 'py')})
-        if len(out) == 3: break
-    fill = out
     lv = p['level']
     found_all = set()
     per_line = []
@@ -87,7 +69,7 @@ def auto_items(p, lines, eng, own, known_lv, spot, gpts):
         if len(opts) < 3: continue
         used.add(pid); gram.append({'line': i, 'pid': pid, 'opts': [pid] + opts, 'labels': [gpts[x]['title'] for x in [pid] + opts]})
         if len(gram) == 2: break
-    return who, fill, gram
+    return who, gram
 
 
 def main():
@@ -186,8 +168,8 @@ def main():
             if missing: problems.append(w0 + ': missing ' + ' '.join(missing))
         elif lv in more_written:
             problems.append(where + ': no block in content/listen-more/hsk%d.txt' % lv)
-        who, fill, gram = auto_items(p, lines, eng, own, known_of[lv], spot, gpts)
-        extra.update(who=who, fill=fill, gram=gram)
+        who, gram = auto_items(p, lines, eng, own, known_of[lv], spot, gpts)
+        extra.update(who=who, gram=gram)
         if p.get('pending'):
             pending.append(pid)
             if not with_pending: continue
