@@ -4484,3 +4484,36 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .chat.sp-qmode .dock{flex:1 1 auto;min-height:0;overflow-y:auto;align-items:flex-start;border-top:0}
 .app.am .chat.sp-qmode .dock{flex:1 1 auto;flex-wrap:wrap}
 .st-lsr{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+/* Passage card without scrolling (3 Dec): back button in the top row, speed / room / noise as drop-downs, pinyin / English / grammar as pills beside the question kind, short options two to a row */
+.psg-top{align-items:center;flex-wrap:wrap}
+.psg-top .psg-back{margin:0 0 0 -10px;min-height:36px;padding-right:8px}
+.psg-kick{flex:1;min-width:0}
+.psg-play{align-items:center}
+.psg-ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:-4px}
+.psg-ctl:empty{display:none}
+.psg-sel{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 4px 0 12px;border:1px solid var(--line);border-radius:99px;background:var(--bg)}
+.psg-sel .psg-spl{margin:0}
+.psg-sel select{border:0;background:transparent;color:var(--ink);font:600 15px 'Source Sans 3',sans-serif;padding:8px 6px;cursor:pointer;max-width:9.5em}
+.psg-sel:focus-within{border-color:var(--ink)}
+.psg-qhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px}
+.psg-qhead .kick{margin:0}
+.psg-qhead .psg-tog{gap:6px;flex-wrap:wrap}
+.psg-pill{min-height:34px;padding:0 12px}
+.psg-pill.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.psg-opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:600px){
+  .psg{gap:0}
+  .psg-card{gap:10px;padding:12px 14px 14px}
+  .psg-q{gap:8px;padding-top:10px}
+  .psg-opts{gap:8px}
+  .psg-opts .opt{min-height:52px;padding-top:6px;padding-bottom:6px}
+  .psg-opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .psg-opts.two .opt{padding-left:44px}
+  .psg-ans{padding:10px 12px}
+}
+.psg-sel.nz-lv{margin-top:0}
+.psg-ansb{scroll-margin-bottom:96px}
+@media (max-width:600px){
+  .app.scr-passage .subnav{display:none}
+  .psg-card.ckd .psg-play,.psg-card.ckd .psg-ctl,.psg-card.ckd .rung-box{display:none}
+}

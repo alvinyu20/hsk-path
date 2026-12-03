@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=d84d0a07b3">
+<link rel="stylesheet" href="styles.css?v=01ae278da1">
 </head>
 <body>
 <div id="app"></div>
@@ -2211,9 +2211,8 @@
   <!-- LISTENING PASSAGE (a Path stop): listen to a conversation, answer questions in Chinese, then read and replay the transcript -->
   <sc-if value="{{isPassage}}" hint-placeholder-val="{{ false }}">
   <div class="psg">
-    <button type="button" class="crumb" data-on-click="{{psgBack}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>{{psgBackTo}}</button>
-    <section class="card psg-card">
-      <div class="psg-top"><span class="kick">{{psgKick}}</span><span class="muted psg-step">{{psgStep}}</span></div>
+    <section class="card psg-card {{psgCardCls}}">
+      <div class="psg-top"><button type="button" class="crumb psg-back" data-on-click="{{psgBack}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>{{psgBackTo}}</button><span class="kick psg-kick">{{psgKick}}</span><span class="muted psg-step">{{psgStep}}</span></div>
       <h2 class="h2 psg-t">{{psgTitle}}</h2>
       <sc-if value="{{psgIntro}}" hint-placeholder-val="{{ true }}">
         <p class="psg-scene">{{psgScene}}</p>
@@ -2223,17 +2222,18 @@
         <button type="button" class="btn {{psgPlayCls}}" data-on-click="{{psgPlay}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l11-7z"/></svg>{{psgPlayText}}</button>
         <sc-if value="{{psgNxOpen}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn pri psg-nxgo" disabled="{{psgNxOff}}" data-on-click="{{psgNxGo}}">What comes next?</button></sc-if>
         <sc-if value="{{psgIntro}}" hint-placeholder-val="{{ true }}"><sc-if value="{{psgNoNx}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn pri" disabled="{{psgAskOff}}" data-on-click="{{psgAsk}}">Answer the questions</button></sc-if></sc-if>
+        <label class="psg-sel psg-speed"><span class="muted psg-spl">Speed</span><select aria-label="Playback speed" data-on-input="{{psgSpeedSel}}"><sc-for list="{{psgSpeeds}}" as="o" hint-placeholder-count="4"><option value="{{o.v}}" selected="{{o.sel}}">{{o.label}}</option></sc-for></select></label>
       </div>
-      <div class="psg-speed" role="group" aria-label="Playback speed"><span class="muted psg-spl">Speed</span><sc-for list="{{psgSpeeds}}" as="o" hint-placeholder-count="3"><button type="button" class="fc2 {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
-      <div class="psg-room" role="group" aria-label="Background noise"><span class="muted psg-spl">Room</span><sc-for list="{{nzOpts}}" as="o" hint-placeholder-count="4"><button type="button" class="fc2 {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div>
-      <sc-if value="{{nzOn}}" hint-placeholder-val="{{ false }}"><div class="psg-room nz-lv" role="group" aria-label="How loud the room is"><span class="muted psg-spl">Noise</span><sc-for list="{{nzLvOpts}}" as="o" hint-placeholder-count="3"><button type="button" class="fc2 {{o.cls}}" aria-pressed="{{o.pressed}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for></div></sc-if>
+      <div class="psg-ctl">
+        <label class="psg-sel psg-room" aria-label="Background noise"><span class="muted psg-spl">Room</span><select aria-label="Background noise" data-on-input="{{nzSel}}"><sc-for list="{{nzOpts}}" as="o" hint-placeholder-count="4"><option value="{{o.v}}" selected="{{o.sel}}">{{o.label}}</option></sc-for></select></label>
+        <sc-if value="{{nzOn}}" hint-placeholder-val="{{ false }}"><label class="psg-sel psg-room nz-lv" aria-label="How loud the room is"><span class="muted psg-spl">Noise</span><select aria-label="How loud the room is" data-on-input="{{nzLvSel}}"><sc-for list="{{nzLvOpts}}" as="o" hint-placeholder-count="3"><option value="{{o.v}}" selected="{{o.sel}}">{{o.label}}</option></sc-for></select></label></sc-if>
+      </div>
       <sc-if value="{{psgRg.show}}" hint-placeholder-val="{{ true }}"><div class="rung-box {{psgRg.cls}}"><div class="rungs" role="list" aria-label="Speed rungs"><span class="muted rung-l">Speed rungs</span><sc-for list="{{psgRg.steps}}" as="r" hint-placeholder-count="4"><span role="listitem" class="rung {{r.cls}}">{{r.label}}<i aria-hidden="true">{{r.mark}}</i></span></sc-for></div><p class="rung-t">{{psgRg.text}}</p></div></sc-if>
       <sc-if value="{{psgIsNext}}" hint-placeholder-val="{{ false }}">
         <div class="psg-q psg-nx">
-          <p class="kick">What comes next?</p>
+          <div class="psg-qhead"><p class="kick">What comes next?</p><div class="psg-tog"><button type="button" class="fc2 psg-pill {{psgPyCls}}" aria-pressed="{{psgPyOn}}" data-on-click="{{psgTogPy}}">Pinyin</button></div></div>
           <p class="muted psg-qen">The conversation stopped here. What does {{psgNxWho}} say next?</p>
-          <div class="psg-tog"><button type="button" class="linkbtn" data-on-click="{{psgTogPy}}">{{psgPyBtn}}</button></div>
-          <div class="opts psg-opts">
+          <div class="opts psg-opts {{psgNxOptsCls}}">
             <sc-for list="{{psgNxOpts}}" as="o" hint-placeholder-count="4">
               <button type="button" class="opt {{o.cls}}" data-on-click="{{o.pick}}"><i class="optk" aria-hidden="true">{{o.k}}</i><span class="zh" lang="zh-Hans">{{o.zh}}<sc-if value="{{psgShowPy}}" hint-placeholder-val="{{ false }}"><small class="psg-opy">{{o.py}}</small></sc-if></span></button>
             </sc-for>
@@ -2250,15 +2250,14 @@
       </sc-if>
       <sc-if value="{{psgIsQ}}" hint-placeholder-val="{{ false }}">
         <div class="psg-q">
-          <p class="kick psg-qk">{{psgQKind}}</p>
+          <div class="psg-qhead"><p class="kick psg-qk">{{psgQKind}}</p><div class="psg-tog"><button type="button" class="fc2 psg-pill {{psgPyCls}}" aria-pressed="{{psgPyOn}}" data-on-click="{{psgTogPy}}">Pinyin</button><button type="button" class="fc2 psg-pill {{psgEnCls}}" aria-pressed="{{psgEnOn}}" data-on-click="{{psgTogEn}}">English</button><button type="button" class="fc2 psg-pill gs-tog {{gsCls}}" aria-pressed="{{gsOnS}}" data-on-click="{{gsTog}}">Grammar</button></div></div>
           <sc-if value="{{psgHasQzh}}" hint-placeholder-val="{{ true }}"><p class="psg-qzh zh" lang="zh-Hans">{{psgQzh}}</p></sc-if>
           <sc-if value="{{psgShowPy}}" hint-placeholder-val="{{ false }}"><p class="psg-qpy">{{psgQpy}}</p></sc-if>
           <sc-if value="{{psgEnAlways}}" hint-placeholder-val="{{ false }}"><p class="muted psg-qen">{{psgQen}}</p></sc-if>
           <sc-if value="{{psgShowEn}}" hint-placeholder-val="{{ false }}"><sc-if value="{{psgHasQzh}}" hint-placeholder-val="{{ true }}"><p class="muted psg-qen">{{psgQen}}</p></sc-if></sc-if>
-          <div class="psg-tog"><button type="button" class="linkbtn" data-on-click="{{psgTogPy}}">{{psgPyBtn}}</button><button type="button" class="linkbtn" data-on-click="{{psgTogEn}}">{{psgEnBtn}}</button><button type="button" class="linkbtn gs-tog" data-on-click="{{gsTog}}">{{gsBtn}}</button></div>
           <sc-if value="{{psgCanHear}}" hint-placeholder-val="{{ false }}"><div class="psg-play"><button type="button" class="btn psg-hear" data-on-click="{{psgHearLine}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l11-7z"/></svg>Play the line</button></div></sc-if>
           <sc-if value="{{psgHasOpts}}" hint-placeholder-val="{{ true }}">
-          <div class="opts psg-opts">
+          <div class="opts psg-opts {{psgOptsCls}}">
             <sc-for list="{{psgOpts}}" as="o" hint-placeholder-count="4">
               <button type="button" class="opt {{o.cls}}" data-on-click="{{o.pick}}"><i class="optk" aria-hidden="true">{{o.k}}</i><span class="zh" lang="zh-Hans">{{o.zh}}<sc-if value="{{psgShowPy}}" hint-placeholder-val="{{ false }}"><small class="psg-opy">{{o.py}}</small></sc-if></span></button>
             </sc-for>
@@ -3802,6 +3801,6 @@
 <script defer src="data/confusers.js?v=2d21e34783"></script>
 <script defer src="data/path.js?v=3e05afd8e4"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=546f085aab"></script>
+<script defer src="app.js?v=f6f7480ee2"></script>
 </body>
 </html>

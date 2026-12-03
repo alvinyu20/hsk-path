@@ -5826,7 +5826,7 @@
       const p = PSG_BY[id]; if (!p) return;
       this.stopNative();
       const nx = p.next ? { at:p.next.at, ord:shuffle([0, 1, 2, 3]), pick:null, done:false, start:false } : null;   // "What comes next?": the first listen stops before line at
-      this.setState({ psg:{ id, from:from === 'listen' ? 'listen' : 'path', stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], list:psgBuild(p), nx, otk:[], py:false, en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
+      this.setState({ psg:{ id, from:from === 'listen' ? 'listen' : 'path', stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], list:psgBuild(p), nx, otk:[], py:!!prefGet('psgpy', true), en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
       this.go('passage');
     };
     psgPlay = () => {
@@ -5859,6 +5859,7 @@
       const ok = g.nx.ord[k] === 0; SFX.play(ok ? 'ok' : 'bad');
       this.setState({ psg:Object.assign({}, g, { nx:Object.assign({}, g.nx, { pick:k, ok }) }) });
       if (!ok) this.nbLog();
+      this.psgShowAns();
     };
     psgNxRest = () => {
       const g = this.state.psg; const p = g && PSG_BY[g.id]; if (!p || !g.nx || g.nx.pick === null) return;
@@ -5872,7 +5873,10 @@
       const g = this.state.psg; SFX.play(ok ? 'ok' : 'bad');
       this.setState({ psg:Object.assign({}, g, extra || {}, { checked:true, ans:g.ans.concat([ok]) }) });
       if (!ok) this.nbLog();
+      this.psgShowAns();
     };
+    // after an answer, bring the answer box and its Next button into view (phones: no scrolling by hand)
+    psgShowAns = () => setTimeout(() => { try { const el = document.querySelector('.psg-ans .psg-ansb'); if (el) el.scrollIntoView({ block:'nearest', behavior:'smooth' }); } catch (e) {} }, 60);
     psgPick = (k) => {
       const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.stage !== 'qs') return;
       if (it.t === 'order') return;
@@ -5924,7 +5928,7 @@
         lpsgSub:heard ? plural2(heard, 'conversation', 'conversations') + ' heard on your Path. Tap one to listen and answer again (a try after the first pays 2 coins per right answer).' : '',
         lpsgLeft:left ? plural2(left, 'more is', 'more are') + ' waiting on your ' + (LV ? 'HSK ' + LV + ' ' : '') + 'Path.' : '', lpsgHasLeft:!!left, lpsgGoPath:() => this.go('path') };
     };
-    psgTog = (k) => { const g = this.state.psg; if (g) this.setState({ psg:Object.assign({}, g, { [k]:!g[k] }) }); };
+    psgTog = (k) => { const g = this.state.psg; if (!g) return; if (k === 'py') prefSet('psgpy', !g.py); this.setState({ psg:Object.assign({}, g, { [k]:!g[k] }) }); };   // pinyin on/off is remembered (pref psgpy, on by default)
     // the speed-rung ladder shown on a passage (before you answer) and on a Dictation clip. best: the rung already cleared;
     // heard: the slowest speed heard on this try (0 when nothing has played yet)
     rungView = (kind, best, show, heard) => {
@@ -5954,7 +5958,7 @@
       if (it.t === 'mc') {
         qzh = it.q.zh; qpy = it.q.py; qen = it.q.en;
         opts = it.ord.map((oi, k) => ({ k:k + 1, zh:it.q.opts[oi].zh, py:it.q.opts[oi].py, pick:() => this.psgPick(k), cls:optCls(k) }));
-        verdict = g.checked && g.pick === right ? 'Right! You heard it here:' : 'Not quite. The answer is ' + it.q.opts[0].zh + '. You can hear it here:';
+        verdict = g.checked && g.pick === right ? 'Right! You heard it here:' : 'Not quite. It is ' + it.q.opts[0].zh + ':';
       } else if (it.t === 'tf') {
         qzh = it.q.zh; qpy = it.q.py; qen = it.q.en;
         opts = [['对', 'True'], ['错', 'False'], ['没说', 'Not said']].map((x, k) => ({ k:k + 1, zh:x[0], py:x[1], pick:() => this.psgPick(k), cls:optCls(k) }));
@@ -5979,19 +5983,21 @@
       const nxOpts = g.nx ? g.nx.ord.map((oi, k) => { const o = oi === 0 ? p.lines[g.nx.at] : p.next.opts[oi - 1]; return { k:k + 1, zh:o.zh, py:o.py, pick:() => this.psgNxPick(k), cls:g.nx.pick === null ? '' : k === nxRight ? 'right' : k === g.nx.pick ? 'wrong' : '' }; }) : [];
       const nxWho = g.nx ? (p.lines[g.nx.at].s === '男' ? 'the man (男)' : 'the woman (女)') : '';
       Object.assign(out, {
-        isPassage:true, psgBack:this.psgBack, psgBackTo:g.from === 'listen' ? 'Listening' : 'Path', psgBackBtn:g.from === 'listen' ? 'Back to the list' : 'Back to the Path', psgKick:'Listening · HSK ' + p.lv, psgTitle:p.title, psgScene:p.scene, psgQn:n,
+        isPassage:true, psgCardCls:(g.stage === 'qs' && g.checked) || (g.stage === 'next' && g.nx && g.nx.pick !== null) ? 'ckd' : '', psgBack:this.psgBack, psgBackTo:g.from === 'listen' ? 'Listening' : 'Path', psgBackBtn:g.from === 'listen' ? 'Back to the list' : 'Back to the Path', psgKick:'Listening · HSK ' + p.lv, psgTitle:p.title, psgScene:p.scene, psgQn:n,
         psgStep:g.stage === 'qs' ? 'Question ' + (g.qi + 1 + (g.nx ? 1 : 0)) + ' of ' + n : g.stage === 'done' ? 'Done' : g.stage === 'next' ? 'Question 1 of ' + n : p.lines.length + ' lines',
         psgIntro:g.stage === 'intro', psgIsQ:g.stage === 'qs', psgIsNext:g.stage === 'next', psgIsDone:g.stage === 'done',
         psgPlay:this.psgPlay, psgPlayCls:(g.stage === 'intro' && !g.played && !(g.nx && g.nx.start) ? 'pri' : '') + (S.playing === 'psg' ? ' on' : ''),
-        psgPlayText:S.playing === 'psg' ? 'Playing…' : nxOpen ? (g.nx.start ? 'Play the start again' : 'Play the start') : g.played ? 'Play the conversation again' : 'Play the conversation',
+        psgPlayText:S.playing === 'psg' ? 'Playing…' : nxOpen ? (g.nx.start ? 'Play the start again' : 'Play the start') : g.played ? 'Play again' : 'Play the conversation',
         psgNxOpen:nxOpen && g.stage === 'intro', psgNoNx:!(nxOpen && g.stage === 'intro'), psgNxGo:this.psgNxGo, psgNxOff:!(g.nx && g.nx.start),
         psgHowText:g.nx ? 'Listen first: there is no text yet. The conversation stops partway and you guess what comes next, then you hear the rest and answer ' + (n - 1) + ' questions.' : 'Listen first: there is no text yet. Then answer ' + n + ' questions. You can play it again as often as you like.',
         psgNxWho:nxWho, psgNxOpts:nxOpts, psgNxPicked:!!(g.nx && g.nx.pick !== null), psgNxCls:g.nx && g.nx.ok ? 'right' : 'wrong',
         psgNxVerdict:g.nx && g.nx.pick !== null ? (g.nx.ok ? 'Right! That is what comes next.' : 'Not quite. This is what comes next:') : '', psgNxLine:g.nx ? lineRow(g.nx.at) : { who:'', zh:'', py:'', segs:[] }, psgNxRest:this.psgNxRest,
         psgAsk:this.psgAsk, psgAskOff:!g.played,
-        psgSpeeds:PSG_SPEEDS.map(r => ({ label:rungX(r), cls:r === psgSpeed() ? 'on' : '', pressed:r === psgSpeed() ? 'true' : 'false', fn:() => this.psgSetSpeed(r) })),
+        psgSpeeds:PSG_SPEEDS.map(r => ({ v:String(r), label:rungX(r), sel:r === psgSpeed(), cls:r === psgSpeed() ? 'on' : '', pressed:r === psgSpeed() ? 'true' : 'false', fn:() => this.psgSetSpeed(r) })),
+        psgSpeedSel:(e) => this.psgSetSpeed(Number(e.target.value)),
         psgRg:this.rungView('psg', psgRung(psgRes(p.id)), g.stage === 'intro', g.played ? g.minRate : 0),
-        psgShowPy:!!g.py, psgShowEn:!!g.en, psgTogPy:() => this.psgTog('py'), psgTogEn:() => this.psgTog('en'),
+        psgShowPy:!!g.py, psgShowEn:!!g.en, psgPyCls:g.py ? 'on' : '', psgPyOn:g.py ? 'true' : 'false', psgEnCls:g.en ? 'on' : '', psgEnOn:g.en ? 'true' : 'false', gsCls:this.gsOn() ? 'on' : '', gsOnS:this.gsOn() ? 'true' : 'false',
+        psgOptsCls:opts.length && opts.every(o => [...String(o.zh)].length <= 4) ? 'two' : '', psgNxOptsCls:nxOpts.length && nxOpts.every(o => [...String(o.zh)].length <= 4) ? 'two' : '', psgTogPy:() => this.psgTog('py'), psgTogEn:() => this.psgTog('en'),
         psgPyBtn:g.py ? 'Hide pinyin' : 'Show pinyin', psgEnBtn:g.en ? 'Hide English' : 'Show English',
         psgQKind:KIND[it.t], psgQzh:qzh, psgHasQzh:!!qzh, psgQpy:qpy, psgQen:qen, psgEnAlways:it.t === 'gram' || it.t === 'order',
         psgHasOpts:it.t === 'mc' || it.t === 'tf' || it.t === 'who' || it.t === 'gram', psgOpts:opts,
@@ -7604,10 +7610,11 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       // D1: the room under the clip, and mixed voices (listening lab)
       const nzS = nzScene(), nzL = nzLevel(), vmix = !!prefGet('vmix', false);
       const nzVals = {
-        nzOpts:NZ_SCENES.map(x => ({ label:x[1], cls:x[0] === nzS ? 'on' : '', pressed:x[0] === nzS ? 'true' : 'false', fn:() => this.noiseSet(x[0]) })),
+        nzSel:(e) => this.noiseSet(e.target.value), nzLvSel:(e) => this.noiseSet(undefined, Number(e.target.value)),
+        nzOpts:NZ_SCENES.map(x => ({ v:x[0], sel:x[0] === nzS, label:x[1], cls:x[0] === nzS ? 'on' : '', pressed:x[0] === nzS ? 'true' : 'false', fn:() => this.noiseSet(x[0]) })),
         nzOpen:!!S.nzOpen, nzOpenA:S.nzOpen ? 'true' : 'false', nzToggle:() => this.setState({ nzOpen:!this.state.nzOpen }),
         nzSum:(S.nzOpen ? '▾ ' : '▸ ') + 'Room and voices: ' + (nzS ? NZ_SCENES.find(x => x[0] === nzS)[1] + ' (' + NZ_LEVELS.find(x => x[0] === nzL)[1].toLowerCase() + ')' : 'quiet') + (vmix ? ', mixed voices' : ''),
-        nzOn:!!nzS, nzLvOpts:NZ_LEVELS.map(x => ({ label:x[1], cls:x[0] === nzL ? 'on' : '', pressed:x[0] === nzL ? 'true' : 'false', fn:() => this.noiseSet(undefined, x[0]) })),
+        nzOn:!!nzS, nzLvOpts:NZ_LEVELS.map(x => ({ v:String(x[0]), sel:x[0] === nzL, label:x[1], cls:x[0] === nzL ? 'on' : '', pressed:x[0] === nzL ? 'true' : 'false', fn:() => this.noiseSet(undefined, x[0]) })),
         nzHint:!nzS ? 'Real life is rarely quiet. Pick a room to hear the clip over chatter, traffic or a train.' : nzL >= 2 ? 'Busy or loud and all right counts for the Noisy room achievements.' : 'Light: easy to hear through. Busy or Loud counts for the Noisy room achievements.',
         vmixOpts:[[false, 'One voice'], [true, 'Mix voices']].map(x => ({ label:x[1], cls:x[0] === vmix ? 'on' : '', pressed:x[0] === vmix ? 'true' : 'false', fn:() => this.voiceMixSet(x[0]) })),
         vmixNote:vmix ? (S.dvoice ? 'This clip: ' + ({ m:'a man', v2:'a second woman', v3:'a third woman' })[S.dvoice] + '.' : 'This clip: the usual voice (no other recording of it yet).') : 'Mix voices plays each clip in one of four voices, so your ear does not get used to one speaker.',

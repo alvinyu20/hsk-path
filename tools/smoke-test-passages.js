@@ -77,7 +77,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     t = await page.locator('.psg-card').innerText();
     check(new RegExp((nq - 1) + ' of ' + nq + ' right').test(t) && new RegExp('\\+' + ((nq - 1) * 6) + ' coins').test(t), 'the result: ' + (nq - 1) + ' of ' + nq + ' right, 6 coins a right answer the first time' + tag);
     check(await page.locator('.psg-tr li').count() === 5 && /小明，这是你的家人吗/.test(t), 'the transcript shows every line after the questions' + tag);
-    await tap(page.locator('.psg-tog .linkbtn', { hasText: 'Show English' }));
+    await tap(page.locator('.psg-done .psg-tog .linkbtn', { hasText: 'Show English' }));
     check(/Is this your family/i.test(await page.locator('.psg-tr').innerText()), 'English can be shown under each line' + tag);
     const xp1 = await page.evaluate(() => window.shanlu.state.xp);
     check(xp1 === (nq - 1) * 6, 'coins were added (' + xp1 + ')' + tag);
@@ -96,12 +96,12 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(/New speed rung: 1×/.test(t), 'all right at 1× clears the 1× rung (no coins for it)' + tag);
     // speed rungs: 0.8×, 1×, 1.25× and 1.5× buttons; a rung pays once, for all right after listening only at that speed or faster
     await page.evaluate(() => window.shanlu.pathStart('h1.l.p1-family')); await page.waitForSelector('.psg-card');
-    const spd = await page.locator('.psg-speed .fc2').allInnerTexts();
-    check(spd.join(' ') === '0.8× 1× 1.25× 1.5×' && await page.locator('.psg-speed .fc2.on').innerText() === '1×', 'the passage has its own speed buttons, 1× to start (' + spd.join(' ') + ')' + tag);
+    const spd = await page.locator('.psg-speed select option').allInnerTexts();
+    check(spd.join(' ') === '0.8× 1× 1.25× 1.5×' && await page.locator('.psg-speed select').inputValue() === '1', 'the passage has its own speed menu, 1× to start (' + spd.join(' ') + ')' + tag);
     const rg = await page.locator('.psg-card .rung').allInnerTexts();
     check(rg.length === 4 && await page.locator('.psg-card .rung.got').count() === 2 && /1\.25×/.test(await page.locator('.psg-card .rung.next').innerText())
       && /Next rung: 1\.25×.*\+10 coins/.test(await page.locator('.psg-card .rung-t').innerText()), 'the ladder shows 0.8× and 1× cleared and 1.25× next, with its coins (' + rg.join(' ').replace(/\s+/g, ' ') + ')' + tag);
-    await tap(page.locator('.psg-speed .fc2', { hasText: '1.25×' }));
+    await page.locator('.psg-speed select').selectOption('1.25');
     await listen(true);
     check(await page.evaluate(() => window.shanlu.state.psg.minRate === 1.25) && /counts for the 1\.25× rung/.test(await page.locator('.psg-card .rung-t').innerText()), 'playing at 1.25× makes this try count for the 1.25× rung' + tag);
     await tap(page.locator('.psg-play .btn', { hasText: 'Answer the questions' }));
@@ -112,7 +112,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(pp.sp === 1.25 && pp.r === 1.25, 'the chosen speed and the cleared rung are saved with the person' + tag);
     // a rung is paid once; a slower listen keeps this try below the next rung
     await tap(page.locator('.psg-ansb .btn', { hasText: 'Listen and answer again' }));
-    check(await page.locator('.psg-card .rung.got').count() === 3 && await page.locator('.psg-speed .fc2.on').innerText() === '1.25×', 'three rungs are cleared now, and the speed is remembered' + tag);
+    check(await page.locator('.psg-card .rung.got').count() === 3 && await page.locator('.psg-speed select').inputValue() === '1.25', 'three rungs are cleared now, and the speed is remembered' + tag);
     await page.evaluate(() => window.shanlu.psgSetSpeed(0.8));
     await listen(true);
     check(await page.evaluate(() => window.shanlu.state.psg.minRate === 0.8) && /cannot climb past your 1\.25× rung/.test(await page.locator('.psg-card .rung-t').innerText()), 'a slower listen is remembered for this try, and the ladder says it cannot climb' + tag);

@@ -78,7 +78,7 @@ const waitFor = async (page, fn, ms) => { const t0 = Date.now(); while (Date.now
     await tap(page.locator('.dict .nz-lv .lad', { hasText: 'Loud' }));
     await page.evaluate(() => window.shanlu.psgOpen(window.SHANLU_PASSAGES[1][0].id));
     await page.waitForSelector('.psg-room');
-    check(await page.locator('.psg-room[aria-label="Background noise"] .fc2.on').innerText() === 'Metro', 'the passage shows the same room' + tag);
+    check(await page.locator('.psg-room[aria-label="Background noise"] select').inputValue() === 'metro', 'the passage shows the same room' + tag);
     await page.evaluate(() => window.shanlu.psgPlay());
     check(await waitFor(page, () => window.ShanluNoise.playing() && window.ShanluNoise.scene() === 'metro', 3000), 'the metro plays under the passage' + tag);
     check(await page.evaluate(() => window.shanlu.state.psg.nz === 3), 'the passage remembers it was heard in a loud room' + tag);
