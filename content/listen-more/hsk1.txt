@@ -103,3 +103,96 @@ T 没说 | 女的是他的老师。 = The woman is his teacher.
 O | 男的说他会一点儿汉语。 = The man says he speaks a little Chinese. | 男的去买热茶。 = The man goes to buy hot tea. | 男的给女的一杯茶。 = The man gives the woman a cup of tea.
 N 3 | 我不会说汉语。 = I cannot speak Chinese. | 我在中国住了很多年了。 = I have lived in China for many years. | 我们明天见。 = We will see each other tomorrow.
 I 5,6 | 女的说男的怎么样？ = What does the woman say about the man? | 对她很好 | 不会说汉语 | 很忙 | 很冷
+
+# ---- doubling (3 Dec 2026): blocks for the new passages ----
+== p1-newfriend
+T 对 0 | 女的叫小雨。 = The woman is called Xiaoyu.
+T 错 3 | 男的是这个学校的学生。 = The man is a student at this school.
+T 没说 | 女的是中国人。 = The woman is Chinese.
+O | 女的说了她的名字。 = The woman says her name. | 男的说他是老师。 = The man says he is a teacher. | 女的对男的说对不起。 = The woman says sorry to the man.
+N 3 | 我叫小雨。 = I am called Xiaoyu. | 认识你很高兴。 = I am very happy to meet you. | 你是这个学校的学生吗？ = Are you a student at this school?
+I 2,3 | 他们在哪儿？ = Where are they? | 在学校 | 在医院 | 在饭店 | 在商店
+== p1-taxi
+T 对 2 | 现在两点。 = It is two o'clock now.
+T 错 5 | 女的给了男的四十块。 = The woman gave the man forty kuai.
+T 没说 | 女的和朋友去大学。 = The woman goes to the university with a friend.
+O | 女的说去大学。 = The woman says she is going to the university. | 女的问要多少钱。 = The woman asks how much it is. | 女的给了男的五十块。 = The woman gives the man fifty kuai. | 男的找了女的十块。 = The man gives her ten kuai of change.
+N 4 | 我去大学。 = I am going to the university. | 现在两点，没问题。 = It is two o'clock now; there is no problem. | 给你五十块。 = I give you fifty.
+I 0,6 | 男的是做什么的？ = What does the man do? | 开出租车的 | 医生 | 老师 | 大学生
+== p1-tea
+T 对 3 | 女的不喝牛奶。 = The woman does not drink milk.
+T 错 6 | 他的爸爸妈妈在家。 = His dad and mum are at home.
+T 没说 | 男的家很大。 = The man's home is big.
+O | 女的来到男的家。 = The woman comes to the man's home. | 女的说要喝茶。 = The woman says she will have tea. | 男的请她吃苹果。 = The man offers her an apple.
+N 4 | 你喝牛奶吧。 = You have milk. | 你想喝什么？ = What would you like to drink? | 我家没有茶。 = There is no tea in my home.
+I 1 | 这是在哪儿？ = Where is this? | 在男的家 | 在饭店 | 在商店 | 在学校
+== p1-weekend
+T 对 3 | 男的觉得那个电影很好看。 = The man thinks the film was very good.
+T 错 4 | 女的昨天下午去看电影了。 = The woman went to a film yesterday afternoon.
+T 没说 | 那个电影是新的。 = The film is a new one.
+O | 男的上午在家睡觉。 = The man sleeps at home in the morning. | 男的下午去看电影。 = The man goes to a film in the afternoon. | 女的晚上和妈妈去饭店。 = The woman goes to a restaurant with her mum in the evening.
+N 5 | 你晚上在家吃饭了吗？ = Did you eat at home in the evening? | 昨天是星期几？ = What day was yesterday? | 我下午在家睡觉了。 = I slept at home in the afternoon.
+I 0 | 他们今天说话，今天是星期几？ = They are talking today. What day is it today? | 星期一 | 星期天 | 星期六 | 星期五
+== p1-supermarket
+T 对 1 | 面包是今天早上做的。 = The bread was made this morning.
+T 错 4 | 女的要十个鸡蛋。 = The woman wants ten eggs.
+T 没说 | 女的也买了牛奶。 = The woman bought milk too.
+O | 女的问面包多少钱。 = The woman asks how much the bread is. | 女的问鸡蛋多少钱。 = The woman asks how much the eggs are. | 女的问有没有牛奶。 = The woman asks if there is milk.
+N 5 | 鸡蛋十块钱十个。 = Eggs are ten kuai for ten. | 面包八块，你要几个？ = Bread is eight kuai. How many do you want? | 这儿没有面包。 = There is no bread here.
+I 0,7 | 他们在哪儿？ = Where are they? | 在超市 | 在医院 | 在学校 | 在家里
+== p1-latesleep
+T 对 4 | 男的八点上课。 = The man's class is at eight.
+T 错 2 | 今天是星期六。 = Today is Saturday.
+T 没说 | 男的昨天晚上很晚睡觉。 = The man went to bed very late last night.
+O | 妈妈说现在七点半了。 = Mum says it is half past seven. | 男的看了手机。 = The man looks at his phone. | 妈妈要他吃一个包子。 = Mum wants him to eat a baozi.
+N 2 | 现在七点半了。 = It is half past seven now. | 妈妈，今天我不上学。 = Mum, I do not go to school today. | 你怎么还不睡觉？ = Why are you not asleep yet?
+I 1 | 男的怎么还在睡觉？ = Why is the man still asleep? | 他觉得今天是星期六 | 他生病了 | 他不喜欢上学 | 他昨天很晚睡觉
+== p1-lunch
+T 对 4 | 那个饭店在学校外边。 = That restaurant is outside the school.
+T 错 3 | 女的喜欢吃面条儿。 = The woman likes noodles.
+T 没说 | 那个饭店很贵。 = That restaurant is very expensive.
+O | 男的说去吃午饭。 = The man says they should have lunch. | 女的说她想吃米饭。 = The woman says she wants rice. | 他们说去学校外边的饭店。 = They decide on the restaurant outside the school.
+N 4 | 你想吃什么？ = What do you want to eat? | 好，那我们都吃面条儿吧。 = Okay, then let us both have noodles. | 我也不喜欢吃面条儿。 = I do not like noodles either.
+I 0,6 | 他们是什么人？ = Who are they? | 同学 | 爸爸和女儿 | 医生 | 开出租车的人
+== p1-newphone
+T 对 4 | 女的觉得男的手机太贵了。 = The woman thinks the man's phone is too expensive.
+T 错 1 | 男的手机是今天买的。 = The man bought his phone today.
+T 没说 | 男的手机是在商店买的。 = The man bought his phone in a shop.
+O | 男的去年买了一个手机。 = The man buys a phone last year. | 那个手机不能打电话了。 = That phone stops making calls. | 男的昨天买了新手机。 = The man buys a new phone yesterday.
+N 4 | 你的手机多少钱？ = How much was your phone? | 是，这是我的新手机。 = Yes, this is my new phone. | 你的新手机不漂亮。 = Your new phone is not pretty.
+I 0,4 | 女的觉得男的新手机怎么样？ = What does the woman think of the man's new phone? | 很漂亮，也很贵 | 不漂亮，很便宜 | 很便宜 | 不能打电话
+== p1-hospital
+T 对 4 | 女的看见了那个大学。 = The woman saw the university.
+T 错 8 | 女的生病了。 = The woman is ill.
+T 没说 | 女的儿子八岁。 = The woman's son is eight.
+O | 女的问医院在哪儿。 = The woman asks where the hospital is. | 男的说坐出租车去。 = The man says to take a taxi. | 女的说她儿子生病了。 = The woman says her son is ill.
+N 4 | 请问，大学在哪儿？ = Excuse me, where is the university? | 医院在大学后边。 = The hospital is behind the university. | 我在医院工作。 = I work at the hospital.
+I 8 | 女的去医院做什么？ = What is the woman going to the hospital for? | 看儿子 | 看病 | 工作 | 学习
+== p1-worklate
+T 对 1 | 男的今天很忙。 = The man is very busy today.
+T 错 7 | 明天男的要上班。 = The man has to work tomorrow.
+T 没说 | 孩子在家看电视。 = The child is watching TV at home.
+O | 女的给男的打电话。 = The woman calls the man. | 男的说八点半回家。 = The man says he will be home at half past eight. | 男的说明天去看电影。 = The man says they will go to a film tomorrow.
+N 3 | 我下班了，现在在家。 = I have finished work and am at home now. | 你几点回家？ = What time will you come home? | 今天我不忙。 = I am not busy today.
+I 3 | 他们是什么人？ = Who are they? | 一家人 | 同学 | 老师和学生 | 医生和女士
+== p1-cooking
+T 对 2 | 今天晚上男的做饭。 = The man cooks this evening.
+T 错 4 | 家里有很多鸡蛋。 = There are a lot of eggs at home.
+T 没说 | 超市里人很多。 = There are a lot of people in the supermarket.
+O | 女的说昨天她做饭了。 = The woman says she cooked yesterday. | 男的说家里没有鸡蛋了。 = The man says there are no eggs at home. | 男的要开车去超市。 = The man is going to drive to the supermarket.
+N 4 | 你做吧，昨天是我做的。 = You cook. I cooked yesterday. | 今天晚上谁做饭？ = Who is cooking this evening? | 好，我也想吃米饭。 = Okay, I want rice too.
+I 0 | 他们什么时候说话？ = When are they talking? | 晚饭前 | 早饭前 | 午饭后 | 晚饭后
+== p1-snow
+T 对 2 | 女的喜欢下雪。 = The woman likes snow.
+T 错 3 | 男的不想在家。 = The man does not want to stay at home.
+T 没说 | 明天也下雪。 = It will snow tomorrow too.
+O | 女的看见外边下雪了。 = The woman sees it is snowing. | 男的说想在家看电视。 = The man says he wants to watch TV at home. | 他们说去外边玩一个小时。 = They agree to play outside for an hour.
+N 3 | 外边没下雪。 = It is not snowing outside. | 你看，外边下雪了！ = You look, it is snowing outside! | 今天很热。 = It is hot today.
+I 5 | 他们要去做什么？ = What are they going to do? | 去外边玩 | 在家看电视 | 去商店 | 睡觉
+== p1-cat
+T 对 1 | 男的没看见那只猫。 = The man has not seen the cat.
+T 错 2 | 猫在桌子下边。 = The cat is under the table.
+T 没说 | 猫昨天没吃饭。 = The cat did not eat yesterday.
+O | 女的问男的看见她的猫了吗。 = The woman asks if the man has seen her cat. | 女的看了她的衣服里。 = The woman looks in her clothes. | 他们知道猫在车里。 = They find out the cat is in the car.
+N 3 | 我看见了，它在桌子下边。 = I saw it. It is under the table. | 你看见我的猫了吗？ = Have you seen my cat? | 它在房间里。 = It is in the room.
+I 6 | 女的现在怎么样？ = How is the woman now? | 很高兴 | 生病了 | 很忙 | 很冷

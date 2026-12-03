@@ -502,3 +502,8 @@ Everything else counts as approved; the `pending` marks are gone and all of it i
   - Applied: HSK 1 time T3, dogs order, weather scene (天气冷 / 天气热), cafe-bad Q4 option; HSK 2 cafe2 Q1 (她问你要什么茶？ 热的还是冷的…), class order; HSK 3 move lines 4-5 (你搬家那天…, 是下个月第一个星期六), move and roommate order, lostbag line 2 (也都在里面), dinnerout (是…的 dropped; coverage stays 100%); HSK 4 interview Q2/Q3, oldphone (慢一点有什么好担心的); HSK 5 lostphone Q1, freetickets (是今天晚上最好的座位), lost-boy T2 (走丢), presentation, trainlate and rubbish order (only things said, in time order).
   - Rejected: 小区, 高铁, 检票, 护照 above level (HSK 3 on the site's 3.0 list); HSK 2 有这儿这么大 (point g2 有…这么); 能用一天是一天 (natural set phrase, HSK 4 point); p4-race order (the 去年 practice did happen first).
   - Live 3 Dec (pending removed); re-recorded lines: speaking weather (HSK 1), move, lostbag, dinnerout (HSK 3), oldphone (HSK 4), freetickets (HSK 5).
+
+### 3 Dec 2026, doubling the Path dialogues (HSK 1-3 first)
+- Fill in the missing word removed from passages (Alvin: typing one word did not train listening).
+- 45 new passages, all `pending`: HSK 1 +13 (13 → 26), HSK 2 +15 (15 → 30), HSK 3 +17 (17 → 34), each with 4 detail questions and T / O / N / I in `content/listen-more/hskN.txt`. HSK 2 ones lean on the points that had only one use before (离, 着, 快要, 一…就…, 虽然…但是…, 条, …的时候). Level, meaning, pinyin, tie and lexicon checks pass; grammar coverage stays 100%.
+- Packs: `review/chinese-ai-new-items/listening-new-HSK1-1/2.md`, `-HSK2-1/2.md`, `-HSK3-1/2.md`. Waiting for the DeepSeek reply. HSK 4 and 5 next.

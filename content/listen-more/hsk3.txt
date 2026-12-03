@@ -137,3 +137,124 @@ T 没说 | 新邻居的妻子是老师。 = The neighbour's wife is a teacher.
 O | 新邻居搬进了他们的楼。 = The neighbour moves into their building. | 孩子们一个一个走下楼梯。 = The children come down the stairs one by one. | 孩子们上了车。 = The children get in the car.
 N 2 | 我们楼里没有新邻居。 = There is no new neighbour in our building. | 你说的新邻居是谁？ = Who is the new neighbour you mean? | 他是我哥哥，我们一起住了很多年。 = He is my brother; we have lived together for years.
 I 4,5 | 新邻居每天早上做什么？ = What does the neighbour do every morning? | 开车送孩子去学校 | 走路去公司 | 带孩子去公园 | 坐地铁上班
+
+# ---- doubling (3 Dec 2026): blocks for the new passages ----
+== p3-panda
+T 对 6,7 | 爸爸给女儿照了一张照片。 = Dad takes a photo of his daughter.
+T 错 0 | 他们很快就找到了大熊猫。 = They found the pandas very quickly.
+T 没说 | 那儿有两只大熊猫。 = There are two pandas there.
+O | 他们找了半天大熊猫。 = They look for the pandas for a long time. | 他们看了地图。 = They look at the map. | 女儿让爸爸给她照相。 = The daughter asks her dad to take a photo.
+N 3 | 大熊猫在动物园的东北边。 = The pandas are in the north-east of the zoo. | 那儿一个人也没有。 = There is nobody there at all. | 我们找了半天了。 = We have been looking for ages.
+I 6 | 女孩儿现在怎么样？ = How does the girl feel now? | 很开心 | 很难过 | 很累，想回家 | 很生气
+== p3-cake
+T 对 0 | 女的让男的把蛋糕放在冰箱里。 = The woman asks the man to put the cake in the fridge.
+T 错 3 | 男的记得明天是妈妈的生日。 = The man remembered that tomorrow is Mum's birthday.
+T 没说 | 蛋糕很贵。 = The cake is very expensive.
+O | 女的买了一个蛋糕。 = The woman buys a cake. | 男的把蛋糕放在冰箱里。 = The man puts the cake in the fridge. | 妈妈过生日。 = Mum has her birthday.
+N 3 | 这个蛋糕是为谁买的？ = Who did you buy this cake for? | 明天是我的生日。 = Tomorrow is my birthday. | 我们把蛋糕放在外边吧。 = Let us leave the cake outside.
+I 2 | 他们是什么人？ = Who are they? | 一家人 | 同事 | 老师和学生 | 邻居
+== p3-library
+T 对 5 | 办卡需要写电话号码。 = Getting a card needs a phone number.
+T 错 2 | 男的已经有借书卡了。 = The man already has a library card.
+T 没说 | 男的借的书都是历史书。 = The books the man borrows are all history books.
+O | 男的说他没有借书卡。 = The man says he has no library card. | 男的写了名字和电话号码。 = The man writes his name and phone number. | 男的借了三本书。 = The man borrows three books.
+N 3 | 请给我你的借书卡。 = Please give me your library card. | 好的，你的卡没问题。 = Okay, there is no problem with your card. | 我想借这三本书。 = I would like to borrow these three books.
+I 0,1 | 他们在哪儿？ = Where are they? | 在图书馆 | 在书店 | 在银行 | 在教室
+== p3-cold
+T 对 2 | 女的有一点儿发烧。 = The woman has a slight fever.
+T 错 4,5 | 女的下午会去参加会议。 = The woman will go to the meeting in the afternoon.
+T 没说 | 女的昨天也没去上班。 = The woman did not go to work yesterday either.
+O | 女的把东西发到了经理的邮箱。 = The woman sends the things to the manager's email. | 女的给经理打电话请假。 = The woman calls the manager to ask for a day off. | 小张参加下午的会议。 = Xiao Zhang goes to the afternoon meeting.
+N 3 | 你发烧了吗？ = Do you have a fever? | 你的头不疼就好。 = It is good that your head does not hurt. | 我今天想请假。 = I would like to take time off today.
+I 3 | 经理觉得女的应该做什么？ = What does the manager think the woman should do? | 好好休息 | 下午来开会 | 现在就来公司 | 给小张打电话
+== p3-bike
+T 对 2 | 自行车是女的早上放在门口的。 = The woman left the bike at the gate in the morning.
+T 错 6 | 自行车是一个女孩儿骑走的。 = A girl rode the bike away.
+T 没说 | 自行车是黄色的。 = The bike is yellow.
+O | 女的早上把自行车放在小区门口。 = The woman leaves her bike at the gate in the morning. | 一个男孩儿把自行车骑走了。 = A boy rides the bike away. | 他们去问门口的叔叔。 = They go and ask the man at the gate.
+N 3 | 我的自行车不见了！ = My bike is gone! | 你记得放在哪儿了吗？ = Do you remember where you left it? | 你的自行车就在门口啊。 = Your bike is right at the gate.
+I 4 | 女的为什么很着急？ = Why is the woman so anxious? | 因为自行车是刚买的 | 因为她要去上班 | 因为她不会走路 | 因为那是别人的车
+== p3-highspeed
+T 对 4 | 女的有三个箱子。 = The woman has three cases.
+T 错 7 | 现在已经开始检票了。 = The ticket check has already started.
+T 没说 | 女的是一个人去的。 = The woman is travelling alone.
+O | 女的问在哪儿检票。 = The woman asks where the ticket check is. | 女的说她有三个箱子。 = The woman says she has three cases. | 八点五十开始检票。 = The ticket check starts at 8:50.
+N 4 | 每个人只能带两个箱子。 = Each person can only take two cases. | 我只有一个箱子。 = I only have one case. | 请问，在哪儿检票？ = Excuse me, where is the ticket check?
+I 0 | 他们在哪儿？ = Where are they? | 在高铁站 | 在机场 | 在宾馆 | 在银行
+== p3-photo
+T 对 4 | 照片后面有河。 = There is a river behind them in the photo.
+T 错 3 | 女的弟弟现在比她矮。 = The woman's brother is now shorter than her.
+T 没说 | 照片是女的妈妈照的。 = The woman's mum took the photo.
+O | 他们照了这张照片。 = They take this photo. | 男的问照片里的男孩儿是谁。 = The man asks who the boy in the photo is. | 男的问女的还经常回去吗。 = The man asks if she still goes back often.
+N 3 | 那是十年前照的。 = It was taken ten years ago. | 照片里没有男孩儿。 = There is no boy in the photo. | 这张照片里的人是你吗？ = Is this you in the photo?
+I 5 | 女的觉得奶奶家那儿怎么样？ = What does the woman think of the place near her grandma's? | 环境很好 | 太远了 | 人太多 | 很冷
+== p3-shoes
+T 对 0 | 那双鞋是昨天买的。 = That pair of shoes was bought yesterday.
+T 错 5 | 新的那双鞋颜色不一样。 = The new pair is a different colour.
+T 没说 | 女的经常来这个商店。 = The woman often comes to this shop.
+O | 女的昨天买了一双鞋。 = The woman buys a pair of shoes yesterday. | 女的来商店换鞋。 = The woman comes to the shop to change them. | 女的试了新的那双。 = The woman tries on the new pair.
+N 3 | 你还记得是多大号的吗？ = Do you remember what size they are? | 我昨天买了一双鞋。 = I bought a pair of shoes yesterday. | 三十七号的太大了吗？ = Are the 37s too big?
+I 6,7 | 女的买的新鞋怎么样？ = What are the new shoes like? | 合适，但是贵一点儿 | 不合适 | 便宜一点儿 | 颜色不一样
+== p3-lostway
+T 对 0,1 | 女的走错路了。 = The woman has gone the wrong way.
+T 错 5 | 去公园要坐车。 = You need a bus to get to the park.
+T 没说 | 女的是外国人。 = The woman is a foreigner.
+O | 女的问去世界公园怎么走。 = The woman asks the way to World Park. | 女的过红绿灯。 = The woman goes past the traffic light. | 女的经过一个银行。 = The woman passes a bank.
+N 3 | 你应该向南走。 = You should head south. | 去世界公园怎么走？ = How do I get to World Park? | 你走的方向是对的。 = You are going the right way.
+I 7 | 男的为什么对这儿很了解？ = Why does the man know this place so well? | 他在这儿住了二十多年 | 他是这儿的司机 | 他在公园工作 | 他经常看地图
+== p3-homework
+T 对 5 | 他妹妹今天去学校了。 = His sister went to school today.
+T 错 0 | 他的作业已经完成了。 = His homework is already finished.
+T 没说 | 他妹妹发烧了。 = His sister has a fever.
+O | 他的爸爸妈妈去了外地。 = His dad and mum go out of town. | 男的照顾生病的妹妹。 = The boy looks after his sick sister. | 男的今天晚上做作业。 = The boy does his homework this evening.
+N 2 | 你的作业怎么又没完成？ = Why have you not finished your homework again? | 你妹妹生病了吗？ = Is your sister ill? | 我昨天晚上一直在照顾我妹妹。 = Last night I was looking after my sister the whole time.
+I 4,6 | 老师对男的怎么样？ = How does the teacher treat the boy? | 很关心他 | 很生气 | 不想听他说 | 让他明天别来
+== p3-badminton
+T 对 3 | 那个运动员后来越打越好。 = The player played better and better later on.
+T 错 0 | 男的看了今天的比赛。 = The man watched today's match.
+T 没说 | 那个运动员今年十八岁。 = The player is eighteen this year.
+O | 运动员开始的时候得分很少。 = The player scores very little at the start. | 运动员越打越好。 = The player plays better and better. | 运动员得了第一。 = The player comes first.
+N 4 | 我们学校的运动员打得怎么样？ = How did our school's player do? | 我也在体育馆里看了。 = I watched in the sports hall too. | 她一开始就打得非常好。 = She played very well right from the start.
+I 2 | 他们是什么人？ = Who are they? | 同学 | 运动员 | 老师和学生 | 邻居
+== p3-takeaway
+T 对 3 | 男的觉得外卖不太健康。 = The man thinks takeaway is not very healthy.
+T 错 4 | 女的做的饭很好吃。 = The food the woman cooks tastes good.
+T 没说 | 女的今天中午也叫了外卖。 = The woman ordered takeaway at lunch today too.
+O | 女的说想叫外卖。 = The woman says she wants takeaway. | 男的说他们自己做。 = The man says they will cook. | 女的帮男的洗菜。 = The woman helps the man wash the vegetables. | 女的洗碗。 = The woman washes the bowls.
+N 4 | 我们叫外卖吧？ = Shall we order takeaway? | 冰箱里什么也没有。 = There is nothing in the fridge. | 我们这个星期没叫过外卖。 = We have not ordered takeaway this week.
+I 5,6 | 他们晚上吃什么？ = What will they eat this evening? | 自己做的饭 | 外卖 | 饭馆的菜 | 方便面
+== p3-summer
+T 对 5 | 坐高铁比坐飞机便宜。 = The high-speed train is cheaper than flying.
+T 错 2 | 男的已经决定了假期做什么。 = The man has already decided what to do in the holidays.
+T 没说 | 女的以前去过南方。 = The woman has been to the south before.
+O | 女的说她打算去南方。 = The woman says she plans to go south. | 女的请男的一起去。 = The woman asks the man to come along. | 男的说回家问问他爸爸妈妈。 = The man says he will ask his parents.
+N 3 | 假期你打算做什么？ = What are you planning to do in the holidays? | 我也打算在家复习。 = I am planning to review at home too. | 我还没决定。 = I have not decided yet.
+I 6 | 男的想不想去？ = Does the man want to go? | 有点儿想去 | 一点儿也不想去 | 已经决定去了 | 他爸妈不让他去
+== p3-guest
+T 对 7 | 男的已经吃饱了。 = The man is already full.
+T 错 3,4 | 阿姨只做了一个菜。 = Auntie made only one dish.
+T 没说 | 男的是阿姨儿子的同学。 = The man is a classmate of auntie's son.
+O | 男的给阿姨带了水果。 = The man brings auntie some fruit. | 男的尝了鱼。 = The man tries the fish. | 男的吃饱了。 = The man is full.
+N 3 | 这是我给您带的水果。 = This is some fruit I brought for you. | 欢迎欢迎！快请进。 = Welcome, welcome! Please come in. | 阿姨，我已经吃饱了。 = Auntie, I am already full.
+I 0,2 | 这是在哪儿？ = Where is this? | 在阿姨家 | 在饭馆 | 在男的家 | 在宾馆
+== p3-grandma
+T 对 5 | 奶奶现在好多了。 = Grandma is much better now.
+T 错 1 | 女的每天上班以前去医院。 = The woman goes to the hospital every day before work.
+T 没说 | 奶奶住在女的家。 = Grandma lives at the woman's home.
+O | 奶奶发烧发了一个星期。 = Grandma has a fever for a week. | 奶奶住院了。 = Grandma goes into hospital. | 奶奶后天出院。 = Grandma leaves hospital the day after tomorrow.
+N 4 | 你奶奶怎么了？ = What is wrong with your grandma? | 你奶奶住院了吗？ = Is your grandma in hospital? | 我每天去医院照顾她。 = I go to the hospital every day to look after her.
+I 0,1 | 他们是什么人？ = Who are they? | 同事 | 一家人 | 医生和病人 | 老师和学生
+== p3-phoneoff
+T 对 3 | 男的在图书馆复习。 = The son was revising at the library.
+T 错 3 | 男的看了时间，但是不想回家。 = The son saw the time but did not want to come home.
+T 没说 | 男的明天有考试。 = The son has an exam tomorrow.
+O | 男的去图书馆复习。 = The son goes to the library to revise. | 手机没电了。 = His phone runs out of battery. | 妈妈给他打了很多电话。 = Mum calls him many times. | 男的十一点回家。 = The son gets home at eleven.
+N 3 | 你去哪儿了？ = Where did you go? | 我的手机一直开着。 = My phone was on the whole time. | 我一直在家里。 = I was at home the whole time.
+I 6 | 妈妈现在怎么样？ = How is Mum now? | 不生气了，很关心他 | 非常生气 | 很难过 | 想睡觉
+== p3-newjob
+T 对 3 | 经理很关心新来的人。 = The manager cares about the new people.
+T 错 1 | 男的已经习惯新工作了。 = The man is already used to the new job.
+T 没说 | 男的每天开车上班。 = The man drives to work every day.
+O | 女的问新工作怎么样。 = The woman asks how the new job is. | 男的说同事们很热情。 = The man says the colleagues are warm. | 女的让他坚持一下。 = The woman tells him to keep at it.
+N 3 | 我已经习惯了。 = I am used to it already. | 新工作怎么样？ = How is the new job? | 公司离我家很近。 = The company is close to my home.
+I 6 | 女的觉得男的以后会怎么样？ = What does the woman think will happen? | 会习惯的 | 会换工作 | 会搬家 | 会生病

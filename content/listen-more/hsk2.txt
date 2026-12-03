@@ -120,3 +120,110 @@ T 没说 | 男的送给小明一本书。 = The man gives Xiaoming a book.
 O | 女的说想送小明一本书。 = The woman says she wants to give Xiaoming a book. | 男的请女的帮忙。 = The man asks the woman for help. | 他们一起去商店。 = They go to the shop together.
 N 2 | 明天是我的生日。 = Tomorrow is my birthday. | 我想送给他一件衣服。 = I want to give him some clothes. | 你能帮我一个忙吗？ = Can you do me a favour?
 I 4,5 | 明天男的最可能去哪儿？ = Where will the man most likely go tomorrow? | 女的家 | 学校 | 饭店 | 医院
+
+# ---- doubling (3 Dec 2026): blocks for the new passages ----
+== p2-washroom
+T 对 5 | 洗手间在咖啡店旁边。 = The washroom is next to the café.
+T 错 3 | 上三楼要从右边上去。 = To go up to the third floor you go up on the right.
+T 没说 | 三楼的人很多。 = There are a lot of people on the third floor.
+O | 女的往前走，在左边上去。 = The woman walks ahead and goes up on the left. | 女的到了三楼。 = The woman gets to the third floor. | 女的出来往右走。 = The woman comes out and goes right.
+N 3 | 洗手间在一楼。 = The washroom is on the first floor. | 请问洗手间在哪儿？ = Excuse me, where is the washroom? | 三楼也没有洗手间。 = There is no washroom on the third floor either.
+I 0,5 | 他们可能在哪儿？ = Where might they be? | 在商场里 | 在学校 | 在医院 | 在机场
+== p2-football
+T 对 2 | 男的要教女的踢足球。 = The man will teach the woman football.
+T 错 3 | 现在外面不热。 = It is not hot outside now.
+T 没说 | 女的很喜欢跑步。 = The woman likes running a lot.
+O | 男的说去踢足球。 = The man says to go and play football. | 女的说她没踢过。 = The woman says she has never played. | 他们说五点去。 = They agree to go at five.
+N 3 | 我经常踢足球，我会踢。 = I often play football; I can play. | 我们去踢足球吧！ = Let us go and play football! | 好，我教你吧。 = Okay, I will teach you.
+I 3,4 | 女的为什么不想现在去？ = Why does the woman not want to go now? | 因为外面太热了 | 因为她不喜欢足球 | 因为她身体不舒服 | 因为她要上课
+== p2-cloudy
+T 对 2 | 妈妈让他打车去。 = Mum tells him to take a taxi.
+T 错 3 | 车站离他们家很远。 = The station is far from their home.
+T 没说 | 他的同学是女孩儿。 = His classmate is a girl.
+O | 妈妈说可能会下雨。 = Mum says it may rain. | 男的说他十点要去车站。 = The man says he has to be at the station at ten. | 男的说他打车去。 = The man says he will take a taxi.
+N 3 | 今天是晴天，不会下雨。 = It is sunny today; it will not rain. | 那你别出门了。 = Then you should not go out. | 我没跟同学说好。 = I have not arranged anything with my classmate.
+I 0,4 | 妈妈为什么让他打车？ = Why does Mum tell him to take a taxi? | 因为可能会下雨 | 因为车站很远 | 因为他身体不舒服 | 因为他很累
+== p2-party
+T 对 3 | 男的今天二十岁了。 = The man is twenty today.
+T 错 6 | 女的会跳舞。 = The woman can dance.
+T 没说 | 女的是男的同学。 = The woman is the man's classmate.
+O | 女的送给男的花。 = The woman gives the man flowers. | 男的请她进去。 = The man asks her to come in. | 女的说她唱歌。 = The woman says she will sing.
+N 3 | 生日快乐！ = Happy birthday! | 这些花不漂亮。 = These flowers are not pretty. | 你今天多大了？ = How old are you today?
+I 3 | 他们现在在哪儿说话？ = Where are they talking now? | 在门口 | 在学校 | 在饭馆 | 在商场
+== p2-newclassmate
+T 对 3 | 新同学从小在中国住。 = The new classmate has lived in China since he was small.
+T 错 3 | 新同学是中国人。 = The new classmate is Chinese.
+T 没说 | 新同学有一个妹妹。 = The new classmate has a younger sister.
+O | 女的看见了新同学。 = The woman sees the new classmate. | 男的说新同学喜欢打篮球。 = The man says the new classmate likes basketball. | 女的让男的给她介绍。 = The woman asks the man to introduce her.
+N 3 | 那个男孩儿个子不高。 = That boy is not tall. | 他是我们的新老师。 = He is our new teacher. | 他是谁？ = Who is he?
+I 6,7 | 女的想做什么？ = What does the woman want to do? | 认识那个新同学 | 学打篮球 | 去外国旅游 | 去他家玩
+== p2-swim
+T 对 5 | 女的丈夫游得很快。 = The woman's husband swims fast.
+T 错 1 | 女的已经学了一年了。 = The woman has been learning for a year.
+T 没说 | 他们每个星期游三次。 = They swim three times a week.
+O | 女的丈夫从小学会了游泳。 = The woman's husband learned to swim as a child. | 女的开始学游泳。 = The woman starts learning to swim. | 女的现在能游一会儿了。 = The woman can now swim for a while.
+N 4 | 你会游泳吗？ = Can you swim? | 你游得真快！ = You swim really fast! | 你学了多长时间了？ = How long have you been learning?
+I 7 | 女的觉得游泳怎么样？ = What does the woman think of swimming? | 很累，但是很舒服 | 很没意思 | 一点儿也不累 | 很不舒服
+== p2-fish
+T 对 3 | 他们只有两个人。 = There are only two of them.
+T 错 5 | 女的想喝红茶。 = The woman wants black tea.
+T 没说 | 这个饭馆离他们家很近。 = The restaurant is close to their home.
+O | 男的说这儿的鱼很好吃。 = The man says the fish here is tasty. | 男的想要四个菜。 = The man wants four dishes. | 他们要了一条鱼和一个肉菜。 = They order a fish and a meat dish.
+N 3 | 我很喜欢吃鱼。 = I really like fish. | 这个饭馆的鱼很好吃。 = The fish at this restaurant is tasty. | 我不吃肉。 = I do not eat meat.
+I 3 | 女的为什么说太多了？ = Why does the woman say it is too much? | 因为他们只有两个人 | 因为菜太贵了 | 因为她不吃鱼 | 因为她不想吃饭
+== p2-trousers
+T 对 1 | 他们有红色的裤子。 = They have red trousers.
+T 错 6 | 女的只买了一条裤子。 = The woman bought only one pair of trousers.
+T 没说 | 女的是给丈夫买的。 = The woman is buying them for her husband.
+O | 女的说要黑色的。 = The woman says she wants black. | 女的觉得那条有点儿长。 = The woman thinks the pair is a bit long. | 女的买了两条。 = The woman buys two pairs.
+N 3 | 我要白色的。 = I want white. | 我们没有黑色的。 = We do not have black. | 你喜欢什么颜色的？ = What colour do you like?
+I 5,6 | 女的为什么买了两条？ = Why does the woman buy two pairs? | 因为买两条便宜一些 | 因为她丈夫也要 | 因为第一条太长了 | 因为她喜欢红色
+== p2-headache
+T 对 3 | 女的家里没有药了。 = There is no medicine left at the woman's home.
+T 错 3 | 女的已经吃药了。 = The woman has already taken medicine.
+T 没说 | 男的也头疼。 = The man has a headache too.
+O | 女的昨天睡得很晚。 = The woman went to bed late yesterday. | 女的头疼。 = The woman has a headache. | 男的去药店买药。 = The man goes to the pharmacy to buy medicine.
+N 2 | 你怎么了？ = What is wrong with you? | 我头有点儿疼。 = My head hurts a bit. | 你昨天睡得很早，对吗？ = You went to bed early yesterday, right?
+I 4 | 他们在哪儿说话？ = Where are they talking? | 在公司 | 在家 | 在医院 | 在药店
+== p2-drawing
+T 对 4 | 画里的小女孩儿在笑。 = The little girl in the picture is smiling.
+T 错 5 | 小鸟是绿色的。 = The little bird is green.
+T 没说 | 女孩儿今年六岁。 = The girl is six this year.
+O | 爸爸问女儿在画什么。 = Dad asks what his daughter is drawing. | 爸爸问那个小女孩儿是不是她。 = Dad asks if the little girl is her. | 爸爸说画得真好。 = Dad says it is really well drawn.
+N 3 | 这是爸爸，这是妈妈。 = This is Dad, and this is Mum. | 因为爸爸个子不高。 = Because Dad is not tall. | 你在画什么？ = What are you drawing?
+I 0,1 | 他们是什么人？ = Who are they? | 爸爸和女儿 | 老师和学生 | 哥哥和妹妹 | 同学
+== p2-homework
+T 对 1 | 男的写错了一个字。 = The boy wrote one character wrong.
+T 错 6 | 男的都做完了。 = The boy has finished everything.
+T 没说 | 姐姐是老师。 = The sister is a teacher.
+O | 男的请姐姐教他。 = The boy asks his sister to teach him. | 姐姐说他写错了一个字。 = The sister says he wrote a character wrong. | 男的说他懂了。 = The boy says he understands.
+N 2 | 这个题我不懂。 = I do not understand this question. | 你写错了一个字。 = You wrote a character wrong. | 姐姐，你写错了。 = Sis, you wrote it wrong.
+I 0 | 他们是什么人？ = Who are they? | 姐姐和弟弟 | 妈妈和儿子 | 老师和学生 | 同学
+== p2-pickup
+T 对 6 | 门口有一个咖啡店。 = There is a café by the door.
+T 错 1 | 女的已经到机场了。 = The woman has already arrived at the airport.
+T 没说 | 奶奶是从外国回来的。 = Grandma is coming back from abroad.
+O | 男的到了机场。 = The man arrives at the airport. | 女的到了机场。 = The woman arrives at the airport. | 奶奶的飞机到了。 = Grandma's plane gets in.
+N 4 | 我还在路上。 = I am still on the way. | 奶奶的飞机三点到。 = Grandma's plane gets in at three. | 现在两点，还早。 = It is two o'clock now; it is still early.
+I 2 | 他们去机场做什么？ = What are they at the airport for? | 等奶奶 | 坐飞机 | 买机票 | 喝咖啡
+== p2-newyear
+T 对 1 | 男的已经买好机票了。 = The man has already bought his ticket.
+T 错 3 | 男的家离这儿很近。 = The man's home is close to here.
+T 没说 | 男的跟妻子一起回去。 = The man is going back with his wife.
+O | 男的买好了机票。 = The man buys his plane ticket. | 男的下个星期五回家。 = The man goes home next Friday. | 男的过完年回来。 = The man comes back after New Year.
+N 3 | 我不回去，我在这儿过年。 = I am not going back; I am spending New Year here. | 我还没买机票。 = I have not bought a ticket yet. | 你回家吗？ = Are you going home?
+I 5 | 男的为什么买很贵的机票？ = Why does the man buy an expensive ticket? | 因为他很想爷爷奶奶 | 因为他有很多钱 | 因为没有火车 | 因为他要出国
+== p2-watch
+T 对 8 | 手表是女的丈夫送的。 = The watch was a gift from the woman's husband.
+T 错 3 | 洗手间里有手表。 = The watch is in the washroom.
+T 没说 | 手表很贵。 = The watch is very expensive.
+O | 女的昨天晚上洗手。 = The woman washes her hands last night. | 男的去洗手间看。 = The man goes to look in the washroom. | 他们在书包旁边看见了手表。 = They see the watch next to the schoolbag.
+N 3 | 你看见我的手表了吗？ = Have you seen my watch? | 你昨天晚上没去洗手间吗？ = Did you not go to the washroom last night? | 昨天晚上我在洗手间洗手了。 = Last night I washed my hands in the washroom.
+I 6 | 女的现在怎么样？ = How is the woman now? | 很高兴 | 很累 | 不舒服 | 很忙
+== p2-busormetro
+T 对 1 | 公交车站就在前面。 = The bus stop is just ahead.
+T 错 5 | 地铁站离这儿很近。 = The metro station is close to here.
+T 没说 | 女的去火车站买票。 = The woman is going to the railway station to buy a ticket.
+O | 女的问坐几路车。 = The woman asks which bus to take. | 男的说路上车很多。 = The man says there is a lot of traffic. | 女的说她坐地铁。 = The woman says she will take the metro.
+N 4 | 坐三路公交车。 = Take the number three bus. | 路上车很少，太好了。 = There is little traffic; that is great. | 要坐多长时间？ = How long does it take?
+I 3,4 | 女的为什么不坐公交车？ = Why does the woman not take the bus? | 因为路上车太多了 | 因为公交车站太远了 | 因为她没有钱 | 因为她喜欢打车
