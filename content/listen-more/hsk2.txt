@@ -126,7 +126,7 @@ I 4,5 | 明天男的最可能去哪儿？ = Where will the man most likely go to
 T 对 5 | 洗手间在咖啡店旁边。 = The washroom is next to the café.
 T 错 3 | 上三楼要从右边上去。 = To go up to the third floor you go up on the right.
 T 没说 | 三楼的人很多。 = There are a lot of people on the third floor.
-O | 女的往前走，在左边上去。 = The woman walks ahead and goes up on the left. | 女的到了三楼。 = The woman gets to the third floor. | 女的出来往右走。 = The woman comes out and goes right.
+O | 女的往前走，从左边上去。 = The woman walks ahead and goes up on the left. | 女的到了三楼。 = The woman gets to the third floor. | 女的到了三楼往右走。 = On the third floor the woman goes right.
 N 3 | 洗手间在一楼。 = The washroom is on the first floor. | 请问洗手间在哪儿？ = Excuse me, where is the washroom? | 三楼也没有洗手间。 = There is no washroom on the third floor either.
 I 0,5 | 他们可能在哪儿？ = Where might they be? | 在商场里 | 在学校 | 在医院 | 在机场
 == p2-football

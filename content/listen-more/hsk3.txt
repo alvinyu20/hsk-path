@@ -228,7 +228,7 @@ T 对 5 | 坐高铁比坐飞机便宜。 = The high-speed train is cheaper than 
 T 错 2 | 男的已经决定了假期做什么。 = The man has already decided what to do in the holidays.
 T 没说 | 女的以前去过南方。 = The woman has been to the south before.
 O | 女的说她打算去南方。 = The woman says she plans to go south. | 女的请男的一起去。 = The woman asks the man to come along. | 男的说回家问问他爸爸妈妈。 = The man says he will ask his parents.
-N 3 | 假期你打算做什么？ = What are you planning to do in the holidays? | 我也打算在家复习。 = I am planning to review at home too. | 我还没决定。 = I have not decided yet.
+N 3 | 假期你打算做什么？ = What are you planning to do in the holidays? | 我不喜欢旅游。 = I do not like travelling. | 我还没决定。 = I have not decided yet.
 I 6 | 男的想不想去？ = Does the man want to go? | 有点儿想去 | 一点儿也不想去 | 已经决定去了 | 他爸妈不让他去
 == p3-guest
 T 对 7 | 男的已经吃饱了。 = The man is already full.
@@ -249,7 +249,7 @@ T 对 3 | 男的在图书馆复习。 = The son was revising at the library.
 T 错 3 | 男的看了时间，但是不想回家。 = The son saw the time but did not want to come home.
 T 没说 | 男的明天有考试。 = The son has an exam tomorrow.
 O | 男的去图书馆复习。 = The son goes to the library to revise. | 手机没电了。 = His phone runs out of battery. | 妈妈给他打了很多电话。 = Mum calls him many times. | 男的十一点回家。 = The son gets home at eleven.
-N 3 | 你去哪儿了？ = Where did you go? | 我的手机一直开着。 = My phone was on the whole time. | 我一直在家里。 = I was at home the whole time.
+N 3 | 你去哪儿了？ = Where did you go? | 我的手机一直开着。 = My phone was on the whole time. | 我把手机丢了。 = I lost my phone.
 I 6 | 妈妈现在怎么样？ = How is Mum now? | 不生气了，很关心他 | 非常生气 | 很难过 | 想睡觉
 == p3-newjob
 T 对 3 | 经理很关心新来的人。 = The manager cares about the new people.

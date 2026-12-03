@@ -253,3 +253,222 @@ T 没说 | 新开的饺子店离他们家很近。 = The new dumpling shop is ne
 O | 男的吃了很多火锅。 = He ate a lot of hotpot. | 男的胃不舒服了。 = His stomach did not feel well. | 他们约好周六晚上六点见。 = They agree to meet at six on Saturday evening.
 N 3 | 我从来不吃火锅。 = I never eat hotpot. | 我没有不舒服。 = I was not unwell. | 我只喜欢饺子，不喜欢火锅。 = I only like dumplings, not hotpot.
 I 4,5 | 他们这次最想注意什么？ = What do they most want to be careful about this time? | 别吃太多 | 别吃太辣 | 别花太多钱 | 别去太晚
+
+# ---- doubling (3 Dec 2026): blocks for the new passages ----
+== p5-renovation
+T 对 4 | 小区规定周末不能装修。 = The estate's rules say no building work at weekends.
+T 错 1 | 男的家刚开始装修。 = The man's flat has only just started being done up.
+T 没说 | 女的家在男的家楼下。 = The woman lives below the man.
+O | 男的家开始装修。 = Work starts on the man's flat. | 今天早上七点工人开始干活。 = This morning the workers start at seven. | 女的来找男的。 = The woman comes to see the man.
+N 3 | 您家是在装修吧？ = You are having your flat done up, right? | 今天是星期一，我们可以装修。 = Today is Monday; we are allowed to do building work. | 我们家没有装修啊。 = We are not having any work done.
+I 7 | 男的对女的态度怎么样？ = How does the man treat the woman? | 很客气 | 很不高兴 | 不在乎 | 很生气
+== p5-promotion
+T 对 4 | 男的还没答应经理。 = The man has not said yes to the manager yet.
+T 错 2 | 新工作只要去一年。 = The new job is only for one year.
+T 没说 | 男的以前去过南方。 = The man has been to the south before.
+O | 经理找男的谈话。 = The manager talks to the man. | 男的跟妻子商量。 = The man talks it over with his wife. | 男的下周告诉经理他的决定。 = The man tells the manager his decision next week.
+N 3 | 工资会提高吗？ = Will the pay go up? | 去五年？那太长了。 = Five years? That is too long. | 比现在少百分之三十？ = 30% less than now?
+I 6 | 男的现在怎么想？ = What is the man thinking now? | 还在犹豫 | 已经决定去了 | 决定不去了 | 让女的决定
+== p5-allergy
+T 对 5 | 西红柿炒鸡蛋里完全没有花生。 = The tomato and egg has no peanuts at all.
+T 错 3 | 男的保证炒鸡肉里一点儿花生都没有。 = The man promises the chicken will have no peanuts at all.
+T 没说 | 女的是一个人来吃饭的。 = The woman is eating alone.
+O | 女的说她对花生过敏。 = The woman says she is allergic to peanuts. | 女的换了一个菜。 = The woman changes dish. | 男的在单子上写清楚。 = The man writes it clearly on the order.
+N 3 | 炒鸡肉里有花生。 = The chicken has peanuts. | 我对花生过敏。 = I am allergic to peanuts. | 我们店的菜都没有花生。 = Our dishes do not have peanuts.
+I 6,7 | 女的最后怎么样？ = How does the woman feel at the end? | 比较放心了 | 很生气 | 不想吃了 | 要换一家饭店
+== p5-grandmapay
+T 对 5 | 付钱以前要再确认一次。 = You confirm once more before paying.
+T 错 0 | 奶奶以前从来没学过。 = Grandma has never been taught before.
+T 没说 | 奶奶每天去买菜。 = Grandma goes to the market every day.
+O | 打开软件。 = Open the app. | 扫二维码。 = Scan the QR code. | 输入钱数。 = Enter the amount. | 输入密码。 = Enter the password.
+N 3 | 您先打开这个软件。 = You first open this app. | 不对，二维码不用扫。 = No, you do not scan the QR code. | 你再教我一遍。 = You teach me once more.
+I 0 | 男的和女的是什么关系？ = What is their relationship? | 孙子和奶奶 | 儿子和妈妈 | 同事 | 老师和学生
+== p5-trainer
+T 对 6 | 男的经常加班到很晚。 = The man often works late.
+T 错 3 | 女的觉得光跑步效果很好。 = The woman thinks running alone works very well.
+T 没说 | 男的每天都来练。 = The man comes to train every day.
+O | 男的在这儿练了半年。 = The man trains here for half a year. | 女的建议他加力量训练。 = The woman suggests he add strength training. | 坚持两个月看效果。 = He keeps it up for two months to see results.
+N 3 | 你一般每次练多长时间？ = How long do you usually train each time? | 你跑得太少了，每天跑三个小时吧。 = You run too little; run three hours a day. | 我主要是跑步。 = I mostly run.
+I 0 | 男的为什么来找女的？ = Why does the man come to the woman? | 体重没什么变化 | 他受伤了 | 他想当教练 | 他想换健身房
+== p5-fine
+T 对 3 | 那条路上有好几个拍照的设备。 = There are several cameras on that road.
+T 错 2 | 男的开到了一百。 = The man was doing 100.
+T 没说 | 男的接的是他妈妈。 = The person the man picked up was his mother.
+O | 男的去机场接人。 = The man goes to the airport to pick someone up. | 男的开得太快，被拍了。 = The man drives too fast and is caught. | 男的今天收到通知。 = The man gets the notice today.
+N 3 | 你在哪儿开得太快了？ = Where were you driving too fast? | 那条路上没有拍照的设备。 = There are no cameras on that road. | 那条路最快能开一百，你没开快啊。 = You can do 100 on that road; you were not too fast.
+I 6 | 男的以后会怎么做？ = What will the man do from now on? | 开慢一点儿 | 不开车了 | 换一条路 | 开得更快
+== p5-buyrent
+T 对 4 | 房租每年都在涨。 = The rent goes up every year.
+T 错 1 | 他们的存款已经够首付了。 = Their savings are already enough for the down payment.
+T 没说 | 他们有一个孩子。 = They have a child.
+O | 他们租房子租了五年。 = They rent for five years. | 他们决定看远一点儿的地方。 = They decide to look further out. | 这个周末去看房子。 = They go to see flats this weekend.
+N 3 | 我们租房子已经五年了。 = We have been renting for five years. | 那就够了，我们下个月就买。 = Then that is enough; we will buy next month. | 首付只要三十万。 = The down payment is only 300,000.
+I 3,5 | 男的对买房子是什么态度？ = What is the man's attitude to buying? | 担心压力太大 | 非常想马上买 | 一点儿也不想买 | 让女的父母买
+== p5-vet
+T 对 2 | 女的朋友前天给猫吃了鱼。 = The woman's friend gave the cat fish the day before yesterday.
+T 错 3 | 猫的嘴里有问题。 = There is something wrong in the cat's mouth.
+T 没说 | 猫已经五岁了。 = The cat is five years old.
+O | 朋友给猫吃了鱼。 = A friend gives the cat fish. | 猫不怎么吃东西了。 = The cat stops eating much. | 医生给猫检查。 = The vet examines the cat. | 给猫照片子。 = The cat has an X-ray.
+N 3 | 它最近吃过什么特别的东西吗？ = Has it eaten anything unusual lately? | 我的猫这两天不怎么吃东西。 = My cat has hardly eaten these two days. | 你的猫很好，没有问题。 = Your cat is fine; nothing is wrong.
+I 0,6 | 女的现在心情怎么样？ = How does the woman feel now? | 很担心 | 很高兴 | 很生气 | 很轻松
+== p5-teamtrip
+T 对 2 | 部门里有人带孩子。 = Some people in the department are bringing children.
+T 错 6 | 女的已经把问卷发给大家了。 = The woman has already sent everyone the questionnaire.
+T 没说 | 公司给每个人一千块。 = The company gives everyone 1,000 kuai.
+O | 男的说去海边。 = The man suggests the seaside. | 男的说去山里。 = The man suggests the mountains. | 女的做一个问卷。 = The woman makes a questionnaire.
+N 3 | 我觉得去海边不错。 = I think the seaside would be good. | 部门里没有人带孩子。 = Nobody in the department is bringing children. | 海边对小孩子很安全。 = The sea is very safe for small children.
+I 0 | 他们是什么关系？ = What is their relationship? | 同事 | 夫妻 | 同学 | 邻居
+== p5-ebook
+T 对 4 | 女的家的书架快放不下了。 = The woman's bookshelves are almost too full to fit any more.
+T 错 1 | 女的看电子书看多久都没问题。 = The woman has no problem reading e-books for a long time.
+T 没说 | 男的每天看两个小时书。 = The man reads two hours a day.
+O | 男的问女的为什么还看纸的书。 = The man asks why she still reads paper books. | 女的说电子书看久了眼睛受不了。 = The woman says her eyes cannot take e-books for long. | 女的说要把书捐给图书馆。 = The woman says she will give books to the library.
+N 3 | 我不喜欢纸的书。 = I do not like paper books. | 你怎么还在看纸的书？ = Why are you still reading paper books? | 我的眼睛看多久都没问题。 = My eyes have no problem however long I read.
+I 6 | 男的觉得捐书怎么样？ = What does the man think of giving the books away? | 很有意义 | 很浪费 | 太麻烦 | 没有必要
+== p5-piano
+T 对 1 | 女儿最近不想去学钢琴了。 = The daughter does not want to go to piano lately.
+T 错 3 | 男的觉得应该马上让女儿放弃。 = The man thinks his daughter should give up at once.
+T 没说 | 女儿钢琴弹得很好。 = The daughter plays the piano well.
+O | 女儿学了三年钢琴。 = The daughter learns piano for three years. | 女儿说她更喜欢画画。 = The daughter says she prefers drawing. | 男的想让女儿钢琴和画画都学。 = The man thinks of letting her do both piano and drawing.
+N 3 | 我女儿学了五年了。 = My daughter has been learning for five years. | 你女儿学钢琴学了几年了？ = How long has your daughter been learning piano? | 她很喜欢钢琴，每天都想练。 = She loves the piano and wants to practise every day.
+I 6 | 女的建议男的先做什么？ = What does the woman suggest the man do first? | 问问孩子自己的想法 | 给孩子换老师 | 不让孩子画画 | 多花一些钱
+== p5-fake
+T 对 4 | 店里不同意退。 = The shop will not take it back.
+T 错 2 | 这个包比商场贵。 = The bag cost more than in the shopping centre.
+T 没说 | 女的在网上买过很多东西。 = The woman has bought many things online.
+O | 女的在网上买了一个包。 = The woman buys a bag online. | 女的跟店里联系。 = The woman contacts the shop. | 女的向网站反映。 = The woman reports it to the website.
+N 3 | 我就觉得奇怪。 = I thought it was strange. | 这么贵，一定是真的。 = It is so expensive, it must be real. | 你看我在网上买的这个包。 = Look at this bag I bought online.
+I 6 | 女的以后买东西会怎么样？ = How will the woman shop from now on? | 不再只看价格便宜 | 只在网上买 | 买得更多 | 不买包了
+== p5-hospitalqueue
+T 对 1 | 大部分医院都可以提前预约。 = Most hospitals let you book ahead.
+T 错 0 | 男的到了医院马上就看上了。 = The man was seen as soon as he got to the hospital.
+T 没说 | 男的得了感冒。 = The man has a cold.
+O | 男的早上七点开始排队。 = The man starts queuing at seven in the morning. | 男的十一点看上病。 = The man is seen at eleven. | 女的教他怎么预约。 = The woman shows him how to book.
+N 3 | 我早上七点就去排队了。 = I went to queue at seven in the morning. | 现在医院都不能预约。 = Hospitals do not take bookings now. | 你没有在网上预约吗？ = Did you not book online?
+I 6 | 男的现在觉得怎么样？ = How does the man feel now? | 后悔白等了四个小时 | 很满意 | 很喜欢排队 | 不想再看病
+== p5-reunion
+T 对 6 | 女的在以前的中学教语文。 = The woman teaches Chinese at their old secondary school.
+T 错 3 | 男的一直在那家外国公司工作。 = The man has always worked at that foreign company.
+T 没说 | 男的结婚了。 = The man is married.
+O | 男的毕业以后去了南方。 = The man goes south after graduating. | 男的在外国公司干了几年。 = The man works at a foreign company for a few years. | 男的去年自己开了公司。 = The man starts his own company last year.
+N 3 | 你倒是一点儿没变。 = You have not changed at all. | 我现在还没工作。 = I do not have a job yet. | 你现在在哪儿工作？ = Where do you work now?
+I 0 | 他们是什么关系？ = What is their relationship? | 老同学 | 同事 | 夫妻 | 老师和学生
+== p5-rentrise
+T 对 3 | 女的从来没晚交过房租。 = The woman has never been late with the rent.
+T 错 6 | 男的不同意少涨。 = The owner will not take a smaller rise.
+T 没说 | 女的一个人住。 = The woman lives alone.
+O | 女的在这儿住了三年。 = The woman lives here for three years. | 合同下个月到期。 = The contract ends next month. | 女的再签两年。 = The woman signs for two more years.
+N 3 | 附近的房子都涨了。 = Everything nearby has gone up. | 涨五百没问题，我马上签。 = 500 more is no problem; I will sign now. | 我刚搬来，还没住多久。 = I have only just moved in and have not lived here long.
+I 6 | 男的为什么同意少涨？ = Why does the owner agree to a smaller rise? | 女的再签两年 | 附近房子不涨了 | 女的给他送了礼物 | 他觉得涨太多不好意思
+== p5-exhibition
+T 对 2 | 七十年代街上几乎看不到汽车。 = In the 1970s there were hardly any cars on the streets.
+T 错 4 | 女的更喜欢现在的照片。 = The woman prefers the recent photos.
+T 没说 | 看展览不要门票。 = The exhibition does not need a ticket.
+O | 一位老人拍了五十年照片。 = An old man takes photos for fifty years. | 他们来看展览。 = They come to the exhibition. | 男的想带爸爸妈妈来看。 = The man wants to bring his parents.
+N 3 | 那时候街上都是汽车。 = Back then the streets were full of cars. | 这些照片都是一位老人拍的。 = These photos were all taken by one old man. | 这张照片里一辆自行车也没有。 = There is not a single bike in this photo.
+I 5 | 男的为什么想带父母来看？ = Why does the man want to bring his parents? | 他们肯定有很多回忆 | 他们喜欢拍照 | 他们以前在火车站工作 | 门票很便宜
+== p5-countryside
+T 对 2 | 有的孩子每天要走一个多小时山路上学。 = Some children walk over an hour on mountain paths to school every day.
+T 错 4 | 女的父母一开始就支持她。 = The woman's parents supported her from the start.
+T 没说 | 女的以前当过老师。 = The woman has been a teacher before.
+O | 女的报名去山区当老师。 = The woman signs up to teach in the mountains. | 女的父母一开始反对。 = Her parents are against it at first. | 女的父母后来支持了。 = Her parents come round later.
+N 3 | 那儿条件应该很艰苦吧？ = The conditions must be very hard, surely? | 学校有很多老师。 = The school has lots of teachers. | 我明年去西部教书。 = I am going to teach in the west next year.
+I 7 | 男的对女的怎么样？ = How does the man feel about the woman? | 觉得她很了不起 | 很担心，不让她去 | 觉得她很傻 | 不关心
+== p5-bikeshare
+T 对 1 | 女的骑车去公司只要十分钟。 = The woman's bike ride to work takes only ten minutes.
+T 错 3 | 现在车可以随便停。 = Now you can leave the bikes anywhere.
+T 没说 | 男的家附近没有共享单车。 = There are no shared bikes near the man's home.
+O | 男的问女的骑过吗。 = The man asks if she has ridden one. | 男的说有的人随便扔车。 = The man says some people leave bikes anywhere. | 女的说骑之前要检查。 = The woman says to check before riding.
+N 3 | 我从来没骑过。 = I have never ridden one. | 现在街上到处都是共享单车。 = Shared bikes are everywhere now. | 一次要十块钱。 = A ride costs ten kuai.
+I 5 | 发现车坏了应该怎么做？ = What should you do if a bike is broken? | 在软件里告诉他们 | 自己修 | 扔到河里 | 换一辆就行，不用管
+== p5-noodleshop
+T 对 1 | 这家面店网上评价很高。 = The noodle shop has high reviews online.
+T 错 0 | 他们前面只有几个人。 = There are only a few people ahead of them.
+T 没说 | 女的来过这家店。 = The woman has been to the shop before.
+O | 男的想换一家。 = The man wants to go elsewhere. | 女的说同事去过好几次。 = The woman says her colleague has been several times. | 他们决定再等等。 = They decide to wait a bit more.
+N 3 | 我们才排了五分钟。 = We have only queued five minutes. | 要不我们换一家吧？ = Shall we try somewhere else? | 这家面店刚开了一年。 = The noodle shop only opened a year ago.
+I 0,2 | 男的一开始怎么样？ = How does the man feel at first? | 有点儿不想等了 | 非常有耐心 | 已经吃过了 | 想去别的城市
+== p5-powercut
+T 对 6 | 电梯也停了。 = The lift is off too.
+T 错 2 | 停电是因为没交电费。 = The power is off because the bill was not paid.
+T 没说 | 女的现在在公司。 = The woman is at work now.
+O | 小区停电了。 = The estate loses power. | 女的把肉拿到她妈妈家。 = The woman takes the meat to her mum's. | 晚上八点就有电了。 = The power is back by eight in the evening.
+N 3 | 停电了吗？我早就知道了。 = The power is off? I knew long ago. | 物业说正在抢修。 = The management says they are fixing it. | 下午两点多就停了。 = It went off just after two in the afternoon.
+I 0 | 他们是什么关系？ = What is their relationship? | 夫妻 | 邻居 | 同事 | 儿子和妈妈
+== p5-dentist
+T 对 4 | 男的从小就怕看牙。 = The man has been scared of having his teeth looked at since he was little.
+T 错 6 | 男的决定下次再来治。 = The man decides to come back for treatment another time.
+T 没说 | 男的每天吃很多甜的。 = The man eats a lot of sweet things every day.
+O | 医生给男的检查。 = The dentist examines the man. | 医生先给他用药。 = The dentist gives him medicine first. | 医生给他治牙。 = The dentist treats his tooth. | 两个小时以后才能吃东西。 = He can eat only after two hours.
+N 3 | 这颗牙一点儿问题也没有。 = There is nothing wrong with this tooth. | 我晚上疼得睡不着。 = At night it hurts so much that I cannot sleep. | 张开嘴我看看。 = Open your mouth and let me see.
+I 1 | 他们在哪儿？ = Where are they? | 医院 | 学校 | 饭店 | 公司
+== p5-credit
+T 对 4 | 开会的时候女的什么都没说。 = The woman said nothing in the meeting.
+T 错 2 | 小马帮女的做了方案。 = Xiao Ma helped the woman do the plan.
+T 没说 | 小马是新来的同事。 = Xiao Ma is a new colleague.
+O | 女的写了方案。 = The woman writes the plan. | 女的把方案发给小马。 = The woman sends it to Xiao Ma. | 小马拿去给经理看。 = Xiao Ma shows it to the manager.
+N 3 | 那个方案不是你一个人做的吗？ = Did you not do that plan on your own? | 小马说得对，那是他想出来的。 = Xiao Ma is right; it was his idea. | 我上周发给他看了。 = I sent it to him last week.
+I 0 | 女的现在心情怎么样？ = How does the woman feel now? | 非常生气 | 很高兴 | 很轻松 | 很累，想休息
+== p5-wrongdish
+T 对 4 | 男的想先给孩子要一碗米饭。 = The man wants a bowl of rice for the children first.
+T 错 1 | 饭店没有弄错。 = The restaurant made no mistake.
+T 没说 | 他们点了四个菜。 = They ordered four dishes.
+O | 服务员上错了菜。 = The waiter brings the wrong dish. | 服务员先送来米饭。 = The waiter brings the rice first. | 厨房做好不辣的鱼。 = The kitchen makes the fish that is not spicy.
+N 3 | 我们点的是不辣的鱼。 = We ordered fish that is not spicy. | 这就是你们点的菜，没错。 = This is what you ordered; there is no mistake. | 我们已经等了快半个小时了。 = We have been waiting almost half an hour.
+I 6 | 男的最后觉得怎么样？ = How does the man feel in the end? | 还算满意 | 非常生气 | 要马上走 | 不想付钱
+== p5-smoking
+T 对 3 | 男的现在一天抽五六根。 = The man now smokes five or six a day.
+T 错 1 | 男的觉得自己咳嗽是因为抽烟。 = The man thinks his cough is from smoking.
+T 没说 | 男的在公司也抽烟。 = The man smokes at work too.
+O | 男的以前一天抽一包。 = The man used to smoke a pack a day. | 男的现在一天抽五六根。 = The man now smokes five or six a day. | 男的从明天开始不抽了。 = The man stops from tomorrow.
+N 3 | 我一根烟也不抽。 = I do not smoke a single cigarette. | 你昨天晚上又咳嗽了一夜。 = You were coughing all night again last night. | 我才咳嗽了一天。 = I have only been coughing for a day.
+I 7 | 男的最后怎么样？ = How does the man respond in the end? | 同意试一试 | 还是不同意 | 去医院了 | 生气了
+== p5-flightcancel
+T 对 1 | 今天去那儿的航班都取消了。 = All flights there today are cancelled.
+T 错 8 | 女的改到了明天的航班。 = The woman changed to tomorrow's flight.
+T 没说 | 女的带了很多行李。 = The woman has a lot of luggage.
+O | 目的地下大雪。 = It snows heavily at the destination. | 航班取消了。 = The flight is cancelled. | 女的把机票退了。 = The woman gets her money back for the ticket. | 女的坐晚上的高铁。 = The woman takes the evening high-speed train.
+N 3 | 由于下大雪，航班取消了。 = Because of heavy snow, the flight is cancelled. | 您的航班没有取消。 = Your flight is not cancelled. | 明天上午我有一个很重要的会。 = I have a very important meeting tomorrow morning.
+I 2 | 女的为什么一定要今天走？ = Why must the woman leave today? | 明天上午有很重要的会 | 想早一点儿回家 | 机票太贵 | 喜欢坐高铁
+== p5-babycare
+T 对 1 | 男的爸爸明年三月退休。 = The man's father retires in March next year.
+T 错 4 | 请阿姨很便宜。 = A nanny is cheap.
+T 没说 | 他们的孩子是女孩儿。 = Their baby is a girl.
+O | 女的假期结束。 = The woman's leave ends. | 男的爸爸退休。 = The man's father retires. | 男的妈妈来帮忙。 = The man's mother comes to help.
+N 3 | 我妈妈说她下个月就能过来。 = My mum says she can come over next month. | 我的假期下个月就结束了。 = My leave ends next month. | 那中间这几个月怎么办？ = Then what about the months in between?
+I 5 | 男的为什么不太想送幼儿园？ = Why does the man not really want to use the nursery? | 孩子太小，不放心 | 太贵了 | 太远了 | 幼儿园没有位子
+== p5-calligraphy
+T 对 5 | 女的爸爸交了不少朋友。 = The woman's father has made a lot of friends.
+T 错 3 | 书法班是女的爸爸自己报名的。 = The woman's father signed up for the class himself.
+T 没说 | 女的爸爸以前是老师。 = The woman's father used to be a teacher.
+O | 女的爸爸退休了。 = The woman's father retires. | 他每天在家看电视。 = He watches TV at home every day. | 女的给他报名参加了书法班。 = The woman signs him up for calligraphy. | 他每天早上练两个小时。 = He practises two hours every morning.
+N 3 | 他退休以后每天去旅游。 = Since retiring he travels every day. | 我们一点儿也不担心。 = We were not worried at all. | 你爸爸退休以后在家做什么？ = What does your dad do at home since retiring?
+I 5 | 现在女的爸爸怎么样？ = How is the woman's father now? | 比以前好多了 | 还是没有精神 | 每天看电视 | 身体不好
+== p5-movers
+T 对 4 | 新家有电梯。 = The new place has a lift.
+T 错 7 | 他们也负责安装冰箱和洗衣机。 = They also set up the fridge and washing machine.
+T 没说 | 女的一个人住。 = The woman lives alone.
+O | 女的预约搬家。 = The woman books the move. | 工人从六楼把东西搬下来。 = The workers carry things down from the sixth floor. | 东西被搬到城北的新家。 = Everything goes to the new place in the north.
+N 3 | 两个房间。 = Two rooms. | 东西这么少，一个箱子就够了。 = With so little stuff, one box is enough. | 您家有几个房间？ = How many rooms does your flat have?
+I 0,1 | 男的是做什么的？ = What does the man do? | 在搬家公司工作 | 是房东 | 卖家具 | 开出租车
+== p5-resume
+T 对 0 | 男的一个面试通知都没有收到。 = The man has not had a single interview.
+T 错 3 | 女的觉得唱歌比赛一定要写上。 = The woman thinks the singing contests must stay in.
+T 没说 | 男的大学学的是市场。 = The man studied marketing at university.
+O | 男的投了二十多家公司。 = The man applies to over twenty companies. | 女的帮他看简历。 = The woman looks at his CV. | 男的今天晚上改简历。 = The man revises his CV this evening.
+N 3 | 你写得太少了，再多写几页。 = You wrote too little; add a few more pages. | 我投了二十多家公司。 = I have applied to over twenty companies. | 你写了整整四页？ = You wrote four whole pages?
+I 0 | 男的为什么请女的帮忙？ = Why does the man ask the woman for help? | 投了很多简历都没有面试 | 他不会写字 | 他想去女的公司 | 他的电脑坏了
+== p5-midautumn
+T 对 3 | 男的买到的票没有座位。 = The man's ticket has no seat.
+T 错 6 | 女的今年回老家过节。 = The woman is going home for the festival this year.
+T 没说 | 男的老家在南方。 = The man's home town is in the south.
+O | 男的去年因为加班没回家。 = The man does not go home last year because of work. | 男的抢到了没有座位的票。 = The man gets a ticket with no seat. | 男的明天去问经理。 = The man asks the manager tomorrow.
+N 3 | 我今年不回去了。 = I am not going back this year. | 节前的票特别难买。 = Tickets before the holiday are hard to get. | 车票买到了吗？ = Did you get a ticket?
+I 7 | 男的为什么羡慕女的？ = Why does the man envy the woman? | 她不用挤火车 | 她有很多假期 | 她父母会做饭 | 她买到了票
+== p5-carpool
+T 对 3 | 女的坐地铁上班差不多要一个小时。 = The woman's metro ride to work takes about an hour.
+T 错 6 | 男的要女的给一半油钱。 = The man wants the woman to pay half the petrol.
+T 没说 | 那辆车是男的新买的。 = The man has just bought that car.
+O | 男的知道女的也住在这个小区。 = The man learns she lives on the estate too. | 他们说好一起开车上班。 = They agree to drive to work together. | 明天早上在小区门口见。 = They meet at the gate tomorrow morning.
+N 4 | 你每天怎么上班？ = How do you get to work every day? | 我也是坐地铁上班。 = I take the metro to work too. | 我住在五号楼。 = I live in Building 5.
+I 4 | 男的为什么让女的坐他的车？ = Why does the man offer the woman a ride in his car? | 他们正好一路 | 女的给他钱 | 他想要一杯咖啡 | 地铁坏了

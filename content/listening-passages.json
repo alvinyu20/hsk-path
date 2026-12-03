@@ -907,7 +907,6 @@
    "level": 1,
    "title": "Nice to meet you",
    "scene": "A new student meets someone at school.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -992,7 +991,6 @@
    "level": 1,
    "title": "To the university",
    "scene": "A woman takes a taxi.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -1026,7 +1024,7 @@
     },
     {
      "s": "男",
-     "zh": "找你十块。谢谢您！",
+     "zh": "找您十块。谢谢您！",
      "en": "Here are ten kuai of change for you. Thank you!"
     }
    ],
@@ -1082,7 +1080,6 @@
    "level": 1,
    "title": "At a friend's home",
    "scene": "A woman visits a friend at his home.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -1172,7 +1169,6 @@
    "level": 1,
    "title": "Yesterday was Sunday",
    "scene": "Two friends talk about what they did yesterday.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -1262,7 +1258,6 @@
    "level": 1,
    "title": "Bread and eggs",
    "scene": "A woman buys food at a supermarket.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -1357,7 +1352,6 @@
    "level": 1,
    "title": "Still in bed",
    "scene": "A mother wakes her son.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -1447,7 +1441,6 @@
    "level": 1,
    "title": "Noodles or rice",
    "scene": "Two classmates go for lunch.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -1537,7 +1530,6 @@
    "level": 1,
    "title": "A new phone",
    "scene": "A woman sees her friend's new phone.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -1632,7 +1624,6 @@
    "level": 1,
    "title": "Behind the university",
    "scene": "A woman asks a man the way to the hospital.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -1732,7 +1723,6 @@
    "level": 1,
    "title": "Still at work",
    "scene": "A woman calls her husband in the evening.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -1827,7 +1817,6 @@
    "level": 1,
    "title": "Who is cooking tonight?",
    "scene": "A couple talk about dinner.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -1922,7 +1911,6 @@
    "level": 1,
    "title": "It is snowing!",
    "scene": "Two friends see the snow.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -2012,7 +2000,6 @@
    "level": 1,
    "title": "Where is the cat?",
    "scene": "A woman cannot find her cat.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -2026,7 +2013,7 @@
     },
     {
      "s": "女",
-     "zh": "不在。桌子下边、椅子上边，都没有。",
+     "zh": "不在。桌子下边、椅子上，都没有。",
      "en": "It is not. It is not under the table or on the chairs."
     },
     {
@@ -3380,7 +3367,6 @@
    "level": 2,
    "title": "Up to the third floor",
    "scene": "A woman asks the way in a shopping centre.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -3399,7 +3385,7 @@
     },
     {
      "s": "男",
-     "zh": "你往前走，在左边上去。",
+     "zh": "你往前走，从左边上去。",
      "en": "You go straight ahead and go up on the left."
     },
     {
@@ -3409,8 +3395,8 @@
     },
     {
      "s": "男",
-     "zh": "出来往右走，洗手间就在咖啡店旁边。",
-     "en": "When you come out, go right. The washroom is just next to the café."
+     "zh": "往右走，洗手间就在咖啡店旁边。",
+     "en": "You go right. The washroom is just next to the café."
     },
     {
      "s": "女",
@@ -3475,7 +3461,6 @@
    "level": 2,
    "title": "Football after class",
    "scene": "Two classmates talk about playing football.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -3565,7 +3550,6 @@
    "level": 2,
    "title": "It might rain",
    "scene": "A mother talks to her son before he goes out.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -3655,7 +3639,6 @@
    "level": 2,
    "title": "Twenty today",
    "scene": "A woman arrives at a friend's birthday party.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -3750,7 +3733,6 @@
    "level": 2,
    "title": "The tall new boy",
    "scene": "Two students talk about a new classmate.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -3845,7 +3827,6 @@
    "level": 2,
    "title": "Learning to swim",
    "scene": "Two friends talk about swimming lessons.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -3940,7 +3921,6 @@
    "level": 2,
    "title": "One fish, one meat dish",
    "scene": "Two people order at a restaurant.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -4030,7 +4010,6 @@
    "level": 2,
    "title": "Black or white?",
    "scene": "A woman buys trousers in a shop.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -4120,7 +4099,6 @@
    "level": 2,
    "title": "A headache at work",
    "scene": "A woman does not feel well at work.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -4210,7 +4188,6 @@
    "level": 2,
    "title": "A picture of our family",
    "scene": "A father looks at his daughter's drawing.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -4300,7 +4277,6 @@
    "level": 2,
    "title": "One character wrong",
    "scene": "A boy asks his older sister for help.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -4395,7 +4371,6 @@
    "level": 2,
    "title": "Door number three",
    "scene": "A man calls his wife from the airport.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -4490,7 +4465,6 @@
    "level": 2,
    "title": "Home for New Year",
    "scene": "Two colleagues talk about the New Year holiday.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -4585,7 +4559,6 @@
    "level": 2,
    "title": "The lost watch",
    "scene": "A woman cannot find her watch.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -4688,7 +4661,6 @@
    "level": 2,
    "title": "Bus or metro?",
    "scene": "A woman asks how to get to the railway station.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -6246,7 +6218,6 @@
    "level": 3,
    "title": "The pandas",
    "scene": "A father and daughter at the zoo.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -6341,7 +6312,6 @@
    "level": 3,
    "title": "A cake for Mum",
    "scene": "A couple talk about a birthday.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -6436,7 +6406,6 @@
    "level": 3,
    "title": "A library card",
    "scene": "A new student wants to borrow books.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -6531,7 +6500,6 @@
    "level": 3,
    "title": "A day off",
    "scene": "A woman calls her manager about a cold.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -6626,7 +6594,6 @@
    "level": 3,
    "title": "Where is my bike?",
    "scene": "A woman finds her bike gone.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -6721,7 +6688,6 @@
    "level": 3,
    "title": "Gate twelve",
    "scene": "A woman asks for help at a high-speed train station.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -6816,7 +6782,6 @@
    "level": 3,
    "title": "An old photo",
    "scene": "Two friends look at an old photo.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -6911,7 +6876,6 @@
    "level": 3,
    "title": "One size up",
    "scene": "A woman takes shoes back to a shop.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -7006,7 +6970,6 @@
    "level": 3,
    "title": "Which way is north?",
    "scene": "A visitor asks a man for directions.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -7101,7 +7064,6 @@
    "level": 3,
    "title": "Homework not finished",
    "scene": "A teacher talks to a student after class.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -7196,7 +7158,6 @@
    "level": 3,
    "title": "First place",
    "scene": "Two friends talk about a badminton match.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -7291,7 +7252,6 @@
    "level": 3,
    "title": "Takeaway again?",
    "scene": "Two flatmates decide on dinner.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -7381,7 +7341,6 @@
    "level": 3,
    "title": "Plans for the holidays",
    "scene": "Two classmates talk about the summer holidays.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -7471,7 +7430,6 @@
    "level": 3,
    "title": "Better than a restaurant",
    "scene": "A young man visits a friend's family for dinner.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -7566,7 +7524,6 @@
    "level": 3,
    "title": "Grandma is in hospital",
    "scene": "A woman tells a colleague why she keeps taking time off.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -7656,7 +7613,6 @@
    "level": 3,
    "title": "Why was your phone off?",
    "scene": "A mother has been waiting for her son.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -7746,7 +7702,6 @@
    "level": 3,
    "title": "The first week",
    "scene": "A man tells a friend about his new job.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -10945,6 +10900,2987 @@
    ]
   },
   {
+   "id": "p4-delivery",
+   "level": 4,
+   "title": "Sent next door",
+   "scene": "A woman calls the man who delivered her parcel.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "喂，你好。网上说我买的东西已经送到了，可是我还没有收到。",
+     "en": "Hello. Online it says the thing I bought has been delivered, but I have not received it yet."
+    },
+    {
+     "s": "男",
+     "zh": "请问您的地址是？",
+     "en": "What is your address, please?"
+    },
+    {
+     "s": "女",
+     "zh": "我住在三号楼五零二。",
+     "en": "I live in Building 3, number 5-0-2."
+    },
+    {
+     "s": "男",
+     "zh": "我查一下……不好意思，我可能把您的东西送到五零一了。",
+     "en": "I will check... Sorry, I may have taken your things to 501."
+    },
+    {
+     "s": "女",
+     "zh": "五零一？那是我邻居家。",
+     "en": "501? That is my neighbour's."
+    },
+    {
+     "s": "男",
+     "zh": "真抱歉。我现在正好在附近，十分钟以后过去帮您拿回来。",
+     "en": "I am really sorry. I happen to be nearby now. I will come over in ten minutes and get it back for you."
+    },
+    {
+     "s": "女",
+     "zh": "不用了，我自己去邻居家问问吧。",
+     "en": "No need. I will go to my neighbour's and ask myself."
+    },
+    {
+     "s": "男",
+     "zh": "那太感谢您了。以后我一定注意。",
+     "en": "Thank you so much. I will be careful from now on."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么打电话？",
+     "en": "Why does the woman call?",
+     "opts": [
+      "她没收到买的东西",
+      "她要换地址",
+      "东西坏了",
+      "她想再买一些"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的住在几号？",
+     "en": "What is the woman's flat number?",
+     "opts": [
+      "五零二",
+      "五零一",
+      "三零二",
+      "五零三"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "东西被送到了哪儿？",
+     "en": "Where were the things taken?",
+     "opts": [
+      "邻居家",
+      "楼下",
+      "小区门口",
+      "别的小区"
+     ],
+     "line": [
+      3,
+      4
+     ]
+    },
+    {
+     "zh": "最后谁去拿东西？",
+     "en": "Who goes to get the things in the end?",
+     "opts": [
+      "女的自己",
+      "送东西的男的",
+      "邻居",
+      "他们一起去"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p4-chores",
+   "level": 4,
+   "title": "Whose turn is it?",
+   "scene": "Two flatmates talk about cleaning.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "厨房又这么脏，昨天不是该你打扫吗？",
+     "en": "The kitchen is dirty again. Was it not your turn to clean yesterday?"
+    },
+    {
+     "s": "男",
+     "zh": "我昨天加班到十一点，回来累死了，就忘了。",
+     "en": "I worked late until eleven yesterday. I was dead tired when I got back, so I forgot."
+    },
+    {
+     "s": "女",
+     "zh": "你上个星期也是这么说的。",
+     "en": "You said the same thing last week."
+    },
+    {
+     "s": "男",
+     "zh": "对不起，我今天晚上一定打扫，而且这个星期的垃圾都由我来扔。",
+     "en": "Sorry. I will clean this evening for sure, and I will take out all the rubbish this week."
+    },
+    {
+     "s": "女",
+     "zh": "好吧。我觉得我们应该写一个表，按照表上的安排做。",
+     "en": "All right. I think we should make a chart and do things as it says."
+    },
+    {
+     "s": "男",
+     "zh": "好主意。我们互相提醒，谁忘了就请对方吃饭。",
+     "en": "Good idea. We remind each other, and whoever forgets buys the other a meal."
+    },
+    {
+     "s": "女",
+     "zh": "这个办法不错！",
+     "en": "That is a good idea!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "昨天应该谁打扫厨房？",
+     "en": "Whose turn was it to clean the kitchen yesterday?",
+     "opts": [
+      "男的",
+      "女的",
+      "他们两个人",
+      "他们的邻居"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的昨天为什么没打扫？",
+     "en": "Why did the man not clean yesterday?",
+     "opts": [
+      "他加班太累，忘了",
+      "他生病了",
+      "他不在家",
+      "他觉得不该他打扫"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个星期的垃圾谁扔？",
+     "en": "Who takes out the rubbish this week?",
+     "opts": [
+      "男的",
+      "女的",
+      "两个人一起",
+      "楼下的阿姨"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "谁忘了要做什么？",
+     "en": "What does whoever forgets have to do?",
+     "opts": [
+      "请对方吃饭",
+      "打扫一个星期",
+      "给对方钱",
+      "扔垃圾"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-wedding",
+   "level": 4,
+   "title": "How much to give?",
+   "scene": "Two colleagues talk about a wedding.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "小张下个月结婚，你收到他的邀请了吗？",
+     "en": "Xiao Zhang is getting married next month. Have you received his invitation?"
+    },
+    {
+     "s": "女",
+     "zh": "收到了。是星期六中午，我正好有空。",
+     "en": "Yes. It is on Saturday at noon, and I happen to be free."
+    },
+    {
+     "s": "男",
+     "zh": "你打算送什么？",
+     "en": "What are you planning to give?"
+    },
+    {
+     "s": "女",
+     "zh": "一般大家都送钱。我准备送五百，你觉得够吗？",
+     "en": "Usually everyone gives money. I am planning to give 500. Do you think that is enough?"
+    },
+    {
+     "s": "男",
+     "zh": "够了。我跟他关系一般，我打算送三百。",
+     "en": "It is enough. He and I are just ordinary friends; I am planning to give 300."
+    },
+    {
+     "s": "女",
+     "zh": "我跟他是一起进的公司，平时他帮了我不少忙。",
+     "en": "He and I joined the company at the same time, and he has helped me a lot."
+    },
+    {
+     "s": "男",
+     "zh": "那你送得多一点儿也是应该的。到时候我们一起去吧？",
+     "en": "Then it is right that you give a bit more. Shall we go together on the day?"
+    },
+    {
+     "s": "女",
+     "zh": "好啊，我开车，顺便去接你。",
+     "en": "Sure. I will drive and pick you up on the way."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "谁要结婚？",
+     "en": "Who is getting married?",
+     "opts": [
+      "小张",
+      "男的",
+      "女的",
+      "他们的经理"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的准备送多少钱？",
+     "en": "How much is the woman planning to give?",
+     "opts": [
+      "五百",
+      "三百",
+      "八百",
+      "一千"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的为什么送得多一点儿？",
+     "en": "Why does the woman give a bit more?",
+     "opts": [
+      "小张平时帮了她很多忙",
+      "她的钱比较多",
+      "她是小张的姐姐",
+      "她觉得三百太少"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "他们怎么去？",
+     "en": "How will they go?",
+     "opts": [
+      "女的开车去接男的",
+      "男的开车",
+      "坐地铁",
+      "打车"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-password",
+   "level": 4,
+   "title": "The password",
+   "scene": "A man has forgotten his bank card password.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "完了，我把银行卡的密码忘了！",
+     "en": "Oh no, I have forgotten my bank card password!"
+    },
+    {
+     "s": "女",
+     "zh": "你试过生日吗？很多人用生日做密码。",
+     "en": "Have you tried your birthday? A lot of people use their birthday as a password."
+    },
+    {
+     "s": "男",
+     "zh": "试了，不对。已经错了三次了，再错一次，这张卡就不能用了。",
+     "en": "I did; it is wrong. I have got it wrong three times already. One more and this card cannot be used."
+    },
+    {
+     "s": "女",
+     "zh": "那你千万别再试了。带上护照去银行，重新办一个密码吧。",
+     "en": "Then you must not try again. Take your passport to the bank and get a new password."
+    },
+    {
+     "s": "男",
+     "zh": "银行几点关门？",
+     "en": "What time does the bank close?"
+    },
+    {
+     "s": "女",
+     "zh": "一般五点。现在四点二十，你赶快去，应该来得及。",
+     "en": "Usually five. It is 4:20 now. If you hurry, you should make it."
+    },
+    {
+     "s": "男",
+     "zh": "好，我马上走。以后我要换一个容易记的密码。",
+     "en": "Okay, I will go right away. From now on I will use a password that is easy to remember."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的忘了什么？",
+     "en": "What has the man forgotten?",
+     "opts": [
+      "银行卡的密码",
+      "他的护照",
+      "他的手机",
+      "银行的地址"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的已经错了几次？",
+     "en": "How many times has the man got it wrong?",
+     "opts": [
+      "三次",
+      "两次",
+      "一次",
+      "四次"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的让男的带什么去银行？",
+     "en": "What does the woman tell the man to take to the bank?",
+     "opts": [
+      "护照",
+      "照片",
+      "生日",
+      "手机"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "银行一般几点关门？",
+     "en": "What time does the bank usually close?",
+     "opts": [
+      "五点",
+      "四点二十",
+      "六点",
+      "四点"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-deposit",
+   "level": 4,
+   "title": "Moving out",
+   "scene": "A tenant hands the flat back to the owner.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "马先生，房子我已经打扫干净了，您检查一下吧。",
+     "en": "Mr Ma, I have cleaned the flat. You check it."
+    },
+    {
+     "s": "男",
+     "zh": "好。客厅、房间都很干净……这个桌子怎么有点儿坏了？",
+     "en": "Okay. The living room and the rooms are both clean... Why is this table a bit broken?"
+    },
+    {
+     "s": "女",
+     "zh": "我搬进来的时候它就是这样的，我当时拍了照片。",
+     "en": "It was like that when I moved in. I took photos at the time."
+    },
+    {
+     "s": "男",
+     "zh": "是吗？我看看……还真是。对不起，是我记错了。",
+     "en": "Really? Let me see... It is true. Sorry, I remembered it wrong."
+    },
+    {
+     "s": "女",
+     "zh": "没关系。那我交的三千块钱，什么时候能还给我？",
+     "en": "That is all right. When can the 3,000 kuai I paid come back to me?"
+    },
+    {
+     "s": "男",
+     "zh": "我现在就给你。另外，水电费还有一百二十块，我从里面减掉。",
+     "en": "I will give it to you now. Also, there are 120 kuai of water and electricity, which I will take out of it."
+    },
+    {
+     "s": "女",
+     "zh": "好的，那就是两千八百八十块。",
+     "en": "Okay, so that is 2,880 kuai."
+    },
+    {
+     "s": "男",
+     "zh": "对。这一年你把房子照顾得很好，谢谢你。",
+     "en": "Right. You took good care of the flat over the year. Thank you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的发现什么有问题？",
+     "en": "What does the man find a problem with?",
+     "opts": [
+      "桌子",
+      "客厅",
+      "房间",
+      "照片"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "桌子是什么时候坏的？",
+     "en": "When did the table get broken?",
+     "opts": [
+      "女的搬进来以前",
+      "女的搬走以前",
+      "昨天",
+      "上个月"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的最后给女的多少钱？",
+     "en": "How much does the man give the woman in the end?",
+     "opts": [
+      "两千八百八十块",
+      "三千块",
+      "一百二十块",
+      "三千一百二十块"
+     ],
+     "line": 6
+    },
+    {
+     "zh": "男的觉得女的怎么样？",
+     "en": "What does the man think of the woman?",
+     "opts": [
+      "把房子照顾得很好",
+      "把桌子弄坏了",
+      "房子没打扫干净",
+      "不应该照照片"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-lift",
+   "level": 4,
+   "title": "The lift is broken again",
+   "scene": "Two neighbours have to take the stairs.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "电梯又坏了！我住十八楼，走上去要累死了。",
+     "en": "The lift is broken again! I live on the 18th floor. Walking up will kill me."
+    },
+    {
+     "s": "女",
+     "zh": "我住十二楼，也差不多。楼下的通知说，下午才能修好。",
+     "en": "I live on the 12th; it is about the same. The notice downstairs says it will not be fixed until the afternoon."
+    },
+    {
+     "s": "男",
+     "zh": "这个月已经坏了三次了，难道就不能换一个新的吗？",
+     "en": "It has broken down three times this month already. Can they not just put in a new one?"
+    },
+    {
+     "s": "女",
+     "zh": "听说换电梯要花很多钱，大家正在讨论。",
+     "en": "I hear a new lift costs a lot of money. People are discussing it."
+    },
+    {
+     "s": "男",
+     "zh": "我买了这么多东西，怎么拿上去啊？",
+     "en": "I have bought so many things. How am I going to carry them up?"
+    },
+    {
+     "s": "女",
+     "zh": "我帮你拿一些吧，我也要上去。",
+     "en": "I will carry some for you. I am going up too."
+    },
+    {
+     "s": "男",
+     "zh": "太谢谢你了！到了十二楼你就别送了，剩下的我自己来。",
+     "en": "Thank you so much! When we get to the 12th floor, you stop there; I will do the rest myself."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的住几楼？",
+     "en": "Which floor does the man live on?",
+     "opts": [
+      "十八楼",
+      "十二楼",
+      "八楼",
+      "二十楼"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "电梯什么时候能修好？",
+     "en": "When will the lift be fixed?",
+     "opts": [
+      "下午",
+      "上午",
+      "明天",
+      "晚上"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个月电梯坏了几次？",
+     "en": "How many times has the lift broken down this month?",
+     "opts": [
+      "三次",
+      "两次",
+      "一次",
+      "十二次"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的帮男的做什么？",
+     "en": "What does the woman help the man with?",
+     "opts": [
+      "拿东西",
+      "修电梯",
+      "买东西",
+      "打电话"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-haircut",
+   "level": 4,
+   "title": "Short hair",
+   "scene": "A man notices his colleague's new haircut.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你去理发了？头发短了很多。",
+     "en": "Have you had a haircut? Your hair is much shorter."
+    },
+    {
+     "s": "女",
+     "zh": "对，昨天刚去的。怎么样？",
+     "en": "Yes, I only went yesterday. What do you think?"
+    },
+    {
+     "s": "男",
+     "zh": "挺好看的，看起来比以前年轻多了。",
+     "en": "It looks nice. You look much younger than before."
+    },
+    {
+     "s": "女",
+     "zh": "真的吗？我本来只想短一点儿，没想到会这么短。",
+     "en": "Really? I only wanted it a little shorter. I did not expect it to be this short."
+    },
+    {
+     "s": "男",
+     "zh": "短头发夏天凉快，而且洗起来也方便。",
+     "en": "Short hair is cool in summer, and it is easy to wash too."
+    },
+    {
+     "s": "女",
+     "zh": "那倒是。就是我妈妈说我像个男孩子。",
+     "en": "That is true. It is just that my mum says I look like a boy."
+    },
+    {
+     "s": "男",
+     "zh": "别听她的，我觉得很适合你。",
+     "en": "Do not listen to her. I think it suits you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的什么时候去理发的？",
+     "en": "When did the woman get her hair cut?",
+     "opts": [
+      "昨天",
+      "今天",
+      "上个星期",
+      "前天"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得女的看起来怎么样？",
+     "en": "What does the man think she looks like?",
+     "opts": [
+      "比以前年轻",
+      "比以前老",
+      "跟以前一样",
+      "像个男孩子"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的本来想怎么样？",
+     "en": "What did the woman want at first?",
+     "opts": [
+      "只短一点儿",
+      "短很多",
+      "不理发",
+      "换个颜色"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "谁说女的像男孩子？",
+     "en": "Who says she looks like a boy?",
+     "opts": [
+      "她妈妈",
+      "男的",
+      "理发的师傅",
+      "她的朋友"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-traffic",
+   "level": 4,
+   "title": "Ten minutes late",
+   "scene": "A man arrives late for a meeting.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你怎么现在才到？会议都开始十分钟了。",
+     "en": "Why are you only getting here now? The meeting started ten minutes ago."
+    },
+    {
+     "s": "男",
+     "zh": "别提了，路上堵车很厉害，一个小时才走了几公里。",
+     "en": "Do not ask. The traffic was terrible. In an hour I only went a few kilometres."
+    },
+    {
+     "s": "女",
+     "zh": "你怎么不坐地铁？",
+     "en": "Why did you not take the metro?"
+    },
+    {
+     "s": "男",
+     "zh": "本来想坐的，可是我要先去另一家公司拿一些材料。",
+     "en": "I was going to, but first I had to pick up some documents from another company."
+    },
+    {
+     "s": "女",
+     "zh": "材料拿到了吗？经理正等着呢。",
+     "en": "Did you get the documents? The manager is waiting."
+    },
+    {
+     "s": "男",
+     "zh": "拿到了，差点儿忘在出租车上，还好司机叫住了我。",
+     "en": "I got them. I nearly left them in the taxi, but luckily the driver called me back."
+    },
+    {
+     "s": "女",
+     "zh": "那你赶紧进去吧，我帮你跟经理解释一下。",
+     "en": "Then hurry in. I will explain to the manager for you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "会议开始多长时间了？",
+     "en": "How long ago did the meeting start?",
+     "opts": [
+      "十分钟",
+      "一个小时",
+      "二十分钟",
+      "还没开始"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的为什么来晚了？",
+     "en": "Why is the man late?",
+     "opts": [
+      "路上堵车",
+      "他起床晚了",
+      "他坐错地铁了",
+      "他忘了开会"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的先去了哪儿？",
+     "en": "Where did the man go first?",
+     "opts": [
+      "另一家公司",
+      "地铁站",
+      "银行",
+      "经理家"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "材料差点儿忘在哪儿？",
+     "en": "Where did he nearly leave the documents?",
+     "opts": [
+      "出租车上",
+      "地铁上",
+      "另一家公司",
+      "家里"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-diet",
+   "level": 4,
+   "title": "Eight kilos lighter",
+   "scene": "A woman asks a friend how he lost weight.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你最近瘦了不少啊，是怎么瘦下来的？",
+     "en": "You have lost a lot of weight lately. How did you do it?"
+    },
+    {
+     "s": "男",
+     "zh": "主要是少吃多运动。晚饭我只吃一点儿水果和菜。",
+     "en": "Mainly eating less and exercising more. For dinner I only eat a little fruit and vegetables."
+    },
+    {
+     "s": "女",
+     "zh": "只吃水果和菜？不会饿吗？",
+     "en": "Only fruit and vegetables? Do you not get hungry?"
+    },
+    {
+     "s": "男",
+     "zh": "刚开始的时候饿得睡不着，后来就慢慢习惯了。",
+     "en": "At first I was so hungry I could not sleep, but then I slowly got used to it."
+    },
+    {
+     "s": "女",
+     "zh": "运动呢？你每天做什么运动？",
+     "en": "And exercise? What do you do every day?"
+    },
+    {
+     "s": "男",
+     "zh": "每天至少跑步四十分钟，周末去游泳。坚持了三个月，瘦了八公斤。",
+     "en": "I run for at least forty minutes every day and swim at weekends. I kept it up for three months and lost eight kilos."
+    },
+    {
+     "s": "女",
+     "zh": "太厉害了！我也想瘦一点儿，可是总是坚持不下去。",
+     "en": "Amazing! I want to lose weight too, but I never keep it up."
+    },
+    {
+     "s": "男",
+     "zh": "我们一起跑吧，两个人比较容易坚持。",
+     "en": "Let us run together. It is easier to keep going with two."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的晚饭吃什么？",
+     "en": "What does the man eat for dinner?",
+     "opts": [
+      "一点儿水果和菜",
+      "米饭和肉",
+      "什么也不吃",
+      "面条"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的每天至少跑多长时间？",
+     "en": "How long does the man run every day at least?",
+     "opts": [
+      "四十分钟",
+      "三十分钟",
+      "一个小时",
+      "二十分钟"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的坚持了多长时间？",
+     "en": "How long has the man kept it up?",
+     "opts": [
+      "三个月",
+      "八个月",
+      "一个月",
+      "半年"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的瘦了多少？",
+     "en": "How much weight has the man lost?",
+     "opts": [
+      "八公斤",
+      "三公斤",
+      "四公斤",
+      "十公斤"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-concert",
+   "level": 4,
+   "title": "Sold out in ten minutes",
+   "scene": "A woman tries to get concert tickets.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "怎么办？音乐会的票竟然卖完了！",
+     "en": "What shall I do? The concert tickets have actually sold out!"
+    },
+    {
+     "s": "男",
+     "zh": "不会吧？昨天才开始卖。",
+     "en": "Surely not? They only went on sale yesterday."
+    },
+    {
+     "s": "女",
+     "zh": "网上说，开始卖票不到十分钟就全部卖完了。",
+     "en": "Online it says they were all gone in not even ten minutes."
+    },
+    {
+     "s": "男",
+     "zh": "这个歌手这么受欢迎啊。",
+     "en": "This singer is that popular!"
+    },
+    {
+     "s": "女",
+     "zh": "是啊，我等了两年，他才来我们这儿。",
+     "en": "Yes. I waited two years for him to come to us here."
+    },
+    {
+     "s": "男",
+     "zh": "别难过。我有个朋友在那儿工作，我帮你问问有没有多的票。",
+     "en": "Do not be sad. I have a friend who works there. I will ask him if there are any spare tickets."
+    },
+    {
+     "s": "女",
+     "zh": "真的吗？要是能买到，多贵我都愿意。",
+     "en": "Really? If I can get one, I will pay any price."
+    },
+    {
+     "s": "男",
+     "zh": "我只能帮你问问，不一定有啊。",
+     "en": "I can only ask for you. There may not be any."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "什么卖完了？",
+     "en": "What has sold out?",
+     "opts": [
+      "音乐会的票",
+      "电影票",
+      "火车票",
+      "那个歌手的书"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "票是什么时候开始卖的？",
+     "en": "When did the tickets go on sale?",
+     "opts": [
+      "昨天",
+      "今天",
+      "前天",
+      "两年前"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "票多长时间就卖完了？",
+     "en": "How quickly did the tickets sell out?",
+     "opts": [
+      "不到十分钟",
+      "一个小时",
+      "一天",
+      "两天"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的要帮女的做什么？",
+     "en": "What will the man do for the woman?",
+     "opts": [
+      "问朋友有没有多的票",
+      "给她买票",
+      "带她去看",
+      "给她钱"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-borrowcar",
+   "level": 4,
+   "title": "Borrowing a car",
+   "scene": "A man asks a friend to lend him her car.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "下个星期六我能借你的车用一天吗？我要帮妹妹搬家。",
+     "en": "Can I borrow your car for a day next Saturday? I am helping my sister move."
+    },
+    {
+     "s": "女",
+     "zh": "没问题。不过车最近有点儿问题，空调不太凉。",
+     "en": "No problem. But the car has had a small problem lately: the air conditioning is not very cold."
+    },
+    {
+     "s": "男",
+     "zh": "没关系，现在已经不太热了。",
+     "en": "That does not matter. It is not that hot any more."
+    },
+    {
+     "s": "女",
+     "zh": "还有，油不多了，你出发以前记得去加油。",
+     "en": "Also, there is not much petrol. Remember to fill up before you set off."
+    },
+    {
+     "s": "男",
+     "zh": "当然。用完了我会把油加满再还给你。",
+     "en": "Of course. When I have finished, I will fill it up before I give it back to you."
+    },
+    {
+     "s": "女",
+     "zh": "你妹妹搬到哪儿？远不远？",
+     "en": "Where is your sister moving to? Is it far?"
+    },
+    {
+     "s": "男",
+     "zh": "不远，从城东搬到城西，开车四十分钟左右。",
+     "en": "Not far. From the east of the city to the west, about forty minutes by car."
+    },
+    {
+     "s": "女",
+     "zh": "那钥匙我星期五晚上给你送过去。",
+     "en": "Then I will bring the key over to you on Friday evening."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的为什么借车？",
+     "en": "Why does the man borrow the car?",
+     "opts": [
+      "帮妹妹搬家",
+      "去旅游",
+      "去机场",
+      "他的车坏了"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "车有什么问题？",
+     "en": "What is wrong with the car?",
+     "opts": [
+      "空调不太凉",
+      "不能开",
+      "太旧了",
+      "门坏了"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的还车以前要做什么？",
+     "en": "What will the man do before he gives the car back?",
+     "opts": [
+      "把油加满",
+      "把车洗干净",
+      "修空调",
+      "给女的打电话"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的什么时候给男的钥匙？",
+     "en": "When will the woman give the man the key?",
+     "opts": [
+      "星期五晚上",
+      "星期六早上",
+      "星期天",
+      "现在"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-return",
+   "level": 4,
+   "title": "Not the colour in the photo",
+   "scene": "A woman cannot return a skirt she bought online.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "这条裙子是在网上买的，穿上以后发现颜色跟照片上的不一样。",
+     "en": "I bought this skirt online. After putting it on, I found the colour is not the same as in the photo."
+    },
+    {
+     "s": "男",
+     "zh": "那你可以让他们把钱还给你，七天以内都可以。",
+     "en": "Then you can get them to give your money back. You can within seven days."
+    },
+    {
+     "s": "女",
+     "zh": "我已经买了八天了。",
+     "en": "I bought it eight days ago."
+    },
+    {
+     "s": "男",
+     "zh": "那就麻烦了。你先跟店里联系一下，说明一下情况。",
+     "en": "That is a problem. You contact the shop first and explain the situation."
+    },
+    {
+     "s": "女",
+     "zh": "我联系了，他们说可以换，但是不能还钱。",
+     "en": "I did. They said I can change it, but they will not give the money back."
+    },
+    {
+     "s": "男",
+     "zh": "换一条也行啊，换个别的颜色。",
+     "en": "Changing it is fine too. Change it for another colour."
+    },
+    {
+     "s": "女",
+     "zh": "只好这样了。下次买衣服，我还是去商店试了再买。",
+     "en": "I will have to. Next time I buy clothes, I will go to a shop and try them on before I buy."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么不满意？",
+     "en": "Why is the woman unhappy?",
+     "opts": [
+      "颜色跟照片上的不一样",
+      "裙子太大",
+      "裙子太贵",
+      "裙子坏了"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "买了多少天以内可以把钱要回来？",
+     "en": "Within how many days can you get your money back?",
+     "opts": [
+      "七天",
+      "八天",
+      "十天",
+      "三天"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "店里怎么说？",
+     "en": "What did the shop say?",
+     "opts": [
+      "可以换，不能还钱",
+      "可以还钱",
+      "不能换也不能还钱",
+      "让她再买一条"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的下次打算怎么买衣服？",
+     "en": "How will the woman buy clothes next time?",
+     "opts": [
+      "去商店试了再买",
+      "还在网上买",
+      "让男的帮她买",
+      "不买衣服了"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p4-hotelroom",
+   "level": 4,
+   "title": "Next to the lift",
+   "scene": "A hotel guest cannot sleep.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "喂，你好，我是八零六的客人。我的房间旁边就是电梯，声音很大，我睡不着。",
+     "en": "Hello, I am the guest in 8-0-6. My room is right next to the lift. It is very loud, and I cannot sleep."
+    },
+    {
+     "s": "女",
+     "zh": "非常抱歉。我帮您查一下有没有别的房间。",
+     "en": "I am very sorry. I will check for you whether there are other rooms."
+    },
+    {
+     "s": "男",
+     "zh": "最好安静一点儿的，我明天早上还要开会。",
+     "en": "A quieter one, if possible. I have a meeting tomorrow morning."
+    },
+    {
+     "s": "女",
+     "zh": "十二层有一个房间，在最里边，应该很安静。",
+     "en": "There is a room on the 12th floor at the far end. It should be very quiet."
+    },
+    {
+     "s": "男",
+     "zh": "价格一样吗？",
+     "en": "Is the price the same?"
+    },
+    {
+     "s": "女",
+     "zh": "一样的。不过那个房间稍微小一点儿，可以吗？",
+     "en": "The same. But that room is slightly smaller. Is that all right?"
+    },
+    {
+     "s": "男",
+     "zh": "没关系，能睡好就行。我现在就搬过去。",
+     "en": "That does not matter, as long as I can sleep well. I will move over now."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的住几号房间？",
+     "en": "Which room is the man in?",
+     "opts": [
+      "八零六",
+      "六零八",
+      "八零八",
+      "一二零六"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的为什么睡不着？",
+     "en": "Why can the man not sleep?",
+     "opts": [
+      "房间在电梯旁边，声音很大",
+      "房间太热",
+      "床太小",
+      "他明天要开会"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "新房间在几层？",
+     "en": "Which floor is the new room on?",
+     "opts": [
+      "十二层",
+      "八层",
+      "六层",
+      "十层"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "新房间跟原来的比怎么样？",
+     "en": "How is the new room compared with the old one?",
+     "opts": [
+      "价格一样，小一点儿",
+      "价格贵一点儿",
+      "大一点儿",
+      "价格便宜一点儿"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-luggage",
+   "level": 4,
+   "title": "My case did not come out",
+   "scene": "A passenger at the airport cannot find her case.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，我等了半个多小时，我的箱子还没出来。",
+     "en": "Hello, I have waited over half an hour, and my case still has not come out."
+    },
+    {
+     "s": "男",
+     "zh": "请把您的机票给我看一下。",
+     "en": "Please show me your ticket."
+    },
+    {
+     "s": "女",
+     "zh": "给您。",
+     "en": "Here you are."
+    },
+    {
+     "s": "男",
+     "zh": "我查了一下，您的箱子可能被放到别的航班上了。",
+     "en": "I have checked. Your case may have been put on another flight."
+    },
+    {
+     "s": "女",
+     "zh": "那怎么办？里面有我明天开会要用的材料！",
+     "en": "Then what shall I do? It has the documents I need for a meeting tomorrow!"
+    },
+    {
+     "s": "男",
+     "zh": "别着急，下一个航班晚上八点到。箱子一到，我们就给您送到宾馆。",
+     "en": "Do not worry. The next flight gets in at eight this evening. As soon as the case arrives, we will take it to your hotel."
+    },
+    {
+     "s": "女",
+     "zh": "那今天晚上我需要的东西怎么办？",
+     "en": "Then what about the things I need this evening?"
+    },
+    {
+     "s": "男",
+     "zh": "您可以先买一些，我们会把钱还给您。",
+     "en": "You can buy some first, and we will pay you back."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的等了多长时间？",
+     "en": "How long has the woman waited?",
+     "opts": [
+      "半个多小时",
+      "十分钟",
+      "两个小时",
+      "八个小时"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "箱子可能在哪儿？",
+     "en": "Where might the case be?",
+     "opts": [
+      "别的航班上",
+      "宾馆里",
+      "出租车上",
+      "机场外面"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "箱子什么时候能到？",
+     "en": "When can the case arrive?",
+     "opts": [
+      "晚上八点",
+      "明天早上",
+      "下午两点",
+      "不知道"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "女的为什么着急？",
+     "en": "Why is the woman anxious?",
+     "opts": [
+      "箱子里有开会用的材料",
+      "她要赶飞机",
+      "箱子里有很多钱",
+      "她明天要回国"
+     ],
+     "line": 4
+    }
+   ]
+  },
+  {
+   "id": "p4-exchange",
+   "level": 4,
+   "title": "Half Chinese, half English",
+   "scene": "Two students arrange to practise languages together.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，你就是在网上找人练习汉语的那个留学生吧？",
+     "en": "Hello, you are the international student who was looking online for someone to practise Chinese with, right?"
+    },
+    {
+     "s": "男",
+     "zh": "对，是我。你想练习外语？",
+     "en": "Yes, that is me. You want to practise a foreign language?"
+    },
+    {
+     "s": "女",
+     "zh": "是的，我明年要去国外读书，口语一直不太好。",
+     "en": "Yes. I am going abroad to study next year, and my speaking has never been very good."
+    },
+    {
+     "s": "男",
+     "zh": "我的汉语听力还可以，但是说得不够好。",
+     "en": "My Chinese listening is all right, but my speaking is not good enough."
+    },
+    {
+     "s": "女",
+     "zh": "那我们每次一个小时，前半个小时说汉语，后半个小时说外语，怎么样？",
+     "en": "Then how about we do an hour each time: Chinese for the first half hour and your language for the second?"
+    },
+    {
+     "s": "男",
+     "zh": "好主意。一个星期见两次可以吗？",
+     "en": "Good idea. Can we meet twice a week?"
+    },
+    {
+     "s": "女",
+     "zh": "可以。星期二和星期四下午我都没课。",
+     "en": "Yes. I have no classes on Tuesday and Thursday afternoons."
+    },
+    {
+     "s": "男",
+     "zh": "那就这样定了。我们在学校的咖啡店见吧。",
+     "en": "Then that is settled. Let us meet in the school café."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么要练外语？",
+     "en": "Why does the woman want to practise a foreign language?",
+     "opts": [
+      "明年要去国外读书",
+      "她要找工作",
+      "她喜欢外国电影",
+      "她是外语老师"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的什么不够好？",
+     "en": "What is the man not good enough at?",
+     "opts": [
+      "说汉语",
+      "听汉语",
+      "写汉字",
+      "读汉语"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "每次前半个小时说什么？",
+     "en": "What do they speak in the first half hour?",
+     "opts": [
+      "汉语",
+      "外语",
+      "他们自己决定",
+      "他们不说话"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们一个星期见几次？",
+     "en": "How many times a week will they meet?",
+     "opts": [
+      "两次",
+      "一次",
+      "三次",
+      "四次"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-appointment",
+   "level": 4,
+   "title": "Saturday morning",
+   "scene": "A man calls a hospital about his eyes.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你好，我眼睛不舒服，想看医生。明天上午还能挂号吗？",
+     "en": "Hello, my eyes do not feel well and I would like to see a doctor. Can I still book for tomorrow morning?"
+    },
+    {
+     "s": "女",
+     "zh": "明天上午的号已经满了，下午三点以后还有。",
+     "en": "Tomorrow morning is full. There are still places after three in the afternoon."
+    },
+    {
+     "s": "男",
+     "zh": "下午我要上班……星期六有医生吗？",
+     "en": "I work in the afternoon... Are there doctors on Saturday?"
+    },
+    {
+     "s": "女",
+     "zh": "星期六上午有，不过只有一位医生，人会比较多。",
+     "en": "Saturday morning, yes, but there is only one doctor, so it will be quite busy."
+    },
+    {
+     "s": "男",
+     "zh": "那我就挂星期六上午的吧。需要带什么吗？",
+     "en": "Then I will book Saturday morning. Do I need to bring anything?"
+    },
+    {
+     "s": "女",
+     "zh": "带上身份证和以前的检查结果就可以。最好早一点儿来，八点开始看病。",
+     "en": "Just bring your ID card and any earlier test results. You had better come early; the doctor starts at eight."
+    },
+    {
+     "s": "男",
+     "zh": "我的眼睛最近总是又干又疼，看电脑时间长了就看不清楚。",
+     "en": "Lately my eyes are always dry and sore. After a long time at the computer I cannot see clearly."
+    },
+    {
+     "s": "女",
+     "zh": "这种情况很常见，医生会给你详细检查的。",
+     "en": "That is very common. The doctor will examine you carefully."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的为什么不挂明天下午的号？",
+     "en": "Why does the man not book tomorrow afternoon?",
+     "opts": [
+      "下午要上班",
+      "明天下午没有医生",
+      "他要考试",
+      "太贵了"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的挂了什么时候的号？",
+     "en": "When does the man book?",
+     "opts": [
+      "星期六上午",
+      "明天上午",
+      "明天下午",
+      "星期六下午"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的让男的带什么？",
+     "en": "What does the woman tell the man to bring?",
+     "opts": [
+      "身份证和以前的检查结果",
+      "钱和照片",
+      "他的电脑",
+      "什么也不用带"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的眼睛怎么了？",
+     "en": "What is wrong with the man's eyes?",
+     "opts": [
+      "又干又疼",
+      "很红",
+      "看不见了",
+      "很累"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p4-umbrella",
+   "level": 4,
+   "title": "Two umbrellas",
+   "scene": "A colleague lends a woman an umbrella.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "外面突然下这么大的雨，我没带伞，怎么办？",
+     "en": "It is suddenly pouring outside, and I did not bring an umbrella. What shall I do?"
+    },
+    {
+     "s": "男",
+     "zh": "我这儿有两把伞，借你一把吧。",
+     "en": "I have two umbrellas here. You borrow one."
+    },
+    {
+     "s": "女",
+     "zh": "太好了！我明天一定还给你。",
+     "en": "Great! I will be sure to give it back to you tomorrow."
+    },
+    {
+     "s": "男",
+     "zh": "不着急。不过这把伞有点儿旧了，打开的时候要小心。",
+     "en": "No hurry. But this umbrella is a bit old, so be careful when you open it."
+    },
+    {
+     "s": "女",
+     "zh": "没事，能用就行。你怎么有两把？",
+     "en": "That is fine, as long as it works. Why do you have two?"
+    },
+    {
+     "s": "男",
+     "zh": "上次也是下雨，我忘了带，只好在楼下的超市又买了一把。",
+     "en": "Last time it rained I forgot mine too, so I had to buy another one at the supermarket downstairs."
+    },
+    {
+     "s": "女",
+     "zh": "原来是这样。手机上说明天还有雨，你千万别忘了带伞回家。",
+     "en": "So that is why. My phone says it will rain tomorrow too. You must not forget to take an umbrella home."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么着急？",
+     "en": "Why is the woman anxious?",
+     "opts": [
+      "下大雨，她没带伞",
+      "她要迟到了",
+      "她的伞坏了",
+      "她忘了带钥匙"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的有几把伞？",
+     "en": "How many umbrellas does the man have?",
+     "opts": [
+      "两把",
+      "一把",
+      "三把",
+      "没有伞"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的什么时候还伞？",
+     "en": "When will the woman give the umbrella back?",
+     "opts": [
+      "明天",
+      "今天晚上",
+      "下个星期",
+      "不用还"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的为什么有两把伞？",
+     "en": "Why does the man have two umbrellas?",
+     "opts": [
+      "上次下雨又买了一把",
+      "他喜欢买伞",
+      "一把是同事的",
+      "公司给的"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-praise",
+   "level": 4,
+   "title": "The manager liked it",
+   "scene": "Two colleagues talk after a meeting.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "今天开会的时候，经理表扬了你写的材料，说写得很有水平。",
+     "en": "In today's meeting the manager praised what you wrote. He said it was very well written."
+    },
+    {
+     "s": "女",
+     "zh": "真的吗？我写了一个星期，改了好几遍。",
+     "en": "Really? I spent a week writing it and changed it several times."
+    },
+    {
+     "s": "男",
+     "zh": "所以你上个星期每天都加班啊。",
+     "en": "So that is why you worked late every day last week."
+    },
+    {
+     "s": "女",
+     "zh": "是啊。不过里面有很多数是小马帮我查的，我要谢谢他。",
+     "en": "Yes. But Xiao Ma looked up a lot of the numbers in it for me. I want to thank him."
+    },
+    {
+     "s": "男",
+     "zh": "经理还说，下个月想让你去参加一个重要的会议。",
+     "en": "The manager also said he would like you to go to an important meeting next month."
+    },
+    {
+     "s": "女",
+     "zh": "我担心自己经验不够。",
+     "en": "I am worried I do not have enough experience."
+    },
+    {
+     "s": "男",
+     "zh": "别担心，通过这次的材料，大家都看到了你的能力。",
+     "en": "Do not worry. Through this piece of work everyone has seen what you can do."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "经理表扬了女的什么？",
+     "en": "What did the manager praise the woman for?",
+     "opts": [
+      "材料写得好",
+      "每天加班",
+      "开会说得好",
+      "帮了小马"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的写材料用了多长时间？",
+     "en": "How long did the woman spend writing it?",
+     "opts": [
+      "一个星期",
+      "一个月",
+      "三天",
+      "两个星期"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "谁帮女的查了数字？",
+     "en": "Who looked up the numbers for the woman?",
+     "opts": [
+      "小马",
+      "男的",
+      "经理",
+      "她自己"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的为什么担心？",
+     "en": "Why is the woman worried?",
+     "opts": [
+      "怕经验不够",
+      "怕材料写错了",
+      "怕经理生气",
+      "怕要加班"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-catsit",
+   "level": 4,
+   "title": "Look after my cat",
+   "scene": "A woman asks a neighbour for help while she is away.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我下个星期要出差五天，能不能请你帮我照顾一下我的猫？",
+     "en": "I am going on a five-day work trip next week. Could I ask you to look after my cat?"
+    },
+    {
+     "s": "男",
+     "zh": "当然可以。要怎么照顾？",
+     "en": "Of course. How should I look after it?"
+    },
+    {
+     "s": "女",
+     "zh": "每天给它一些吃的，再加一点儿水就行。它很安静，不会给你找麻烦。",
+     "en": "Just give it some food and a little water every day. It is very quiet and will not cause you any trouble."
+    },
+    {
+     "s": "男",
+     "zh": "好。你家的钥匙呢？",
+     "en": "Okay. What about your key?"
+    },
+    {
+     "s": "女",
+     "zh": "我走之前把钥匙给你。另外，如果有我的东西送来，麻烦你帮我收一下。",
+     "en": "I will give you the key before I go. Also, if anything is delivered for me, I would trouble you to take it in."
+    },
+    {
+     "s": "男",
+     "zh": "没问题。你去哪儿出差？",
+     "en": "No problem. Where are you going for work?"
+    },
+    {
+     "s": "女",
+     "zh": "去南方的一个城市，那儿有一个很重要的会议。",
+     "en": "A city in the south. There is a very important meeting there."
+    },
+    {
+     "s": "男",
+     "zh": "放心吧，你回来的时候，它一定还好好的。",
+     "en": "Relax. When you come back, it will be fine."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的要出差几天？",
+     "en": "How many days will the woman be away?",
+     "opts": [
+      "五天",
+      "两天",
+      "一个星期",
+      "十天"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "要多长时间给猫吃一次东西？",
+     "en": "How often should the cat be fed?",
+     "opts": [
+      "一天一次",
+      "两天一次",
+      "五天一次",
+      "一个星期一次"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的什么时候把钥匙给男的？",
+     "en": "When will the woman give the man the key?",
+     "opts": [
+      "走之前",
+      "回来以后",
+      "现在",
+      "下个星期五"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的还请男的帮什么忙？",
+     "en": "What else does the woman ask the man to do?",
+     "opts": [
+      "收送来的东西",
+      "照顾花",
+      "打扫房间",
+      "交水电费"
+     ],
+     "line": 4
+    }
+   ]
+  },
+  {
+   "id": "p4-overtime",
+   "level": 4,
+   "title": "Working late again",
+   "scene": "A woman calls her husband at eight in the evening.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你今天又要加班吗？都八点了。",
+     "en": "Are you working late again today? It is already eight o'clock."
+    },
+    {
+     "s": "男",
+     "zh": "是啊，明天要交一份材料，还有一部分没写完。",
+     "en": "Yes. I have to hand in some documents tomorrow, and part of it is still not finished."
+    },
+    {
+     "s": "女",
+     "zh": "这个月你几乎每天都加班，身体受得了吗？",
+     "en": "You have worked late almost every day this month. Can your body take it?"
+    },
+    {
+     "s": "男",
+     "zh": "没办法，公司最近特别忙。等忙完这个月就好了。",
+     "en": "I have no choice. The company is especially busy lately. Once this month is over it will be fine."
+    },
+    {
+     "s": "女",
+     "zh": "那你吃晚饭了吗？",
+     "en": "Then have you had dinner?"
+    },
+    {
+     "s": "男",
+     "zh": "还没呢，一会儿随便吃一点儿面包吧。",
+     "en": "Not yet. I will just eat some bread in a while."
+    },
+    {
+     "s": "女",
+     "zh": "那怎么行？我给你送饭过去吧。",
+     "en": "How is that all right? I will bring you some food."
+    },
+    {
+     "s": "男",
+     "zh": "不用了，太远了。我十点以前一定回家。",
+     "en": "There is no need; it is too far. I will be home before ten for sure."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的为什么加班？",
+     "en": "Why is the man working late?",
+     "opts": [
+      "明天要交材料",
+      "经理让他加班",
+      "他想多赚钱",
+      "他白天迟到了"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个月男的加班多不多？",
+     "en": "Has the man worked late a lot this month?",
+     "opts": [
+      "几乎每天都加班",
+      "只加了一两次",
+      "每个周末加班",
+      "从来不加班"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的晚饭打算吃什么？",
+     "en": "What does the man plan to have for dinner?",
+     "opts": [
+      "面包",
+      "女的做的饭",
+      "面条",
+      "他不吃"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的说几点以前回家？",
+     "en": "Before what time does the man say he will be home?",
+     "opts": [
+      "十点",
+      "八点",
+      "九点",
+      "十一点"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-sofa",
+   "level": 4,
+   "title": "Twice the price",
+   "scene": "A couple choose a sofa in a shop.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看这个沙发怎么样？颜色很适合我们家的客厅。",
+     "en": "What do you think of this sofa? The colour suits our living room."
+    },
+    {
+     "s": "男",
+     "zh": "好看是好看，可是太大了，我们的客厅放不下。",
+     "en": "It is nice, but it is too big. It will not fit in our living room."
+    },
+    {
+     "s": "女",
+     "zh": "那边那个小一点儿的呢？",
+     "en": "What about the smaller one over there?"
+    },
+    {
+     "s": "男",
+     "zh": "大小正合适，不过价格比这个贵了一倍。",
+     "en": "The size is just right, but the price is twice as much as this one."
+    },
+    {
+     "s": "女",
+     "zh": "我问问……他们说这个周末买可以打折。",
+     "en": "Let me ask... They say if we buy it this weekend, there is a discount."
+    },
+    {
+     "s": "男",
+     "zh": "打折以后也比这个贵不少。",
+     "en": "Even with the discount it is a lot more expensive than this one."
+    },
+    {
+     "s": "女",
+     "zh": "可是质量好，至少能用十年。",
+     "en": "But the quality is good. It will last at least ten years."
+    },
+    {
+     "s": "男",
+     "zh": "你说得也对。那我们周末再来买吧。",
+     "en": "You are right too. Then let us come back and buy it at the weekend."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "第一个沙发有什么问题？",
+     "en": "What is wrong with the first sofa?",
+     "opts": [
+      "太大了",
+      "太贵了",
+      "颜色不好",
+      "质量不好"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "小一点儿的沙发价格怎么样？",
+     "en": "How is the price of the smaller sofa?",
+     "opts": [
+      "贵了一倍",
+      "便宜一半",
+      "一样",
+      "贵一点儿"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "什么时候买可以打折？",
+     "en": "When can they get a discount?",
+     "opts": [
+      "这个周末",
+      "今天",
+      "下个月",
+      "明天"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们打算什么时候买？",
+     "en": "When are they planning to buy it?",
+     "opts": [
+      "周末",
+      "今天",
+      "下个月",
+      "不买了"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-graduate",
+   "level": 4,
+   "title": "Work or study?",
+   "scene": "Two students talk about what to do after graduating.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "马上就要毕业了，你找到工作了吗？",
+     "en": "We are about to graduate. Have you found a job?"
+    },
+    {
+     "s": "女",
+     "zh": "还没有。我在考虑是先工作还是继续读研究生。",
+     "en": "Not yet. I am thinking about whether to work first or carry on with graduate study."
+    },
+    {
+     "s": "男",
+     "zh": "我觉得先工作几年比较好，多一些经验。",
+     "en": "I think it is better to work a few years first and get more experience."
+    },
+    {
+     "s": "女",
+     "zh": "可是我父母希望我读研究生，他们说读完研究生更好找工作。",
+     "en": "But my parents hope I will do graduate study. They say it is easier to find work after that."
+    },
+    {
+     "s": "男",
+     "zh": "那你自己呢？",
+     "en": "And what about you?"
+    },
+    {
+     "s": "女",
+     "zh": "说真的，我对研究不太感兴趣，我更想早一点儿自己赚钱。",
+     "en": "To be honest, I am not very interested in research. I would rather earn my own money sooner."
+    },
+    {
+     "s": "男",
+     "zh": "那就跟父母好好谈谈，最后还是要你自己决定。",
+     "en": "Then have a good talk with your parents. In the end it is your decision."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的找到工作了吗？",
+     "en": "Has the woman found a job?",
+     "opts": [
+      "还没有",
+      "找到了",
+      "她不想找",
+      "快找到了"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得女的应该怎么做？",
+     "en": "What does the man think the woman should do?",
+     "opts": [
+      "先工作几年",
+      "读研究生",
+      "出国",
+      "听父母的"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的父母希望她做什么？",
+     "en": "What do the woman's parents hope she will do?",
+     "opts": [
+      "读研究生",
+      "先工作",
+      "回家",
+      "出国"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的自己更想做什么？",
+     "en": "What would the woman herself rather do?",
+     "opts": [
+      "早一点儿自己赚钱",
+      "读研究生",
+      "出国旅游",
+      "当老师"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-driving",
+   "level": 4,
+   "title": "Too nervous to park",
+   "scene": "A woman talks about her driving test.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "听说你在学开车？学得怎么样了？",
+     "en": "I hear you are learning to drive? How is it going?"
+    },
+    {
+     "s": "女",
+     "zh": "别提了，昨天考试又没通过。",
+     "en": "Do not ask. I failed the test again yesterday."
+    },
+    {
+     "s": "男",
+     "zh": "怎么回事？是哪儿出问题了？",
+     "en": "What happened? What went wrong?"
+    },
+    {
+     "s": "女",
+     "zh": "停车的时候太紧张，停了好几次都没停好。",
+     "en": "When I was parking I was too nervous. I tried several times and still did not park properly."
+    },
+    {
+     "s": "男",
+     "zh": "刚开始学的人往往都这样，多练习就好了。",
+     "en": "People who are just learning are often like that. More practice and you will be fine."
+    },
+    {
+     "s": "女",
+     "zh": "我已经练了两个月了。老师说我开得没问题，就是心里太紧张。",
+     "en": "I have practised for two months already. My teacher says there is no problem with my driving; I am just too nervous."
+    },
+    {
+     "s": "男",
+     "zh": "那下次考试以前好好休息，别想太多。",
+     "en": "Then rest well before the next test, and do not think about it too much."
+    },
+    {
+     "s": "女",
+     "zh": "下次考试在两个星期以后，希望能顺利通过。",
+     "en": "The next test is in two weeks. I hope I can pass it smoothly."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的昨天考试怎么样？",
+     "en": "How did the woman's test go yesterday?",
+     "opts": [
+      "没通过",
+      "通过了",
+      "她没去考",
+      "考得很好"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的什么时候出了问题？",
+     "en": "When did the woman have a problem?",
+     "opts": [
+      "停车的时候",
+      "开得太快的时候",
+      "下雨的时候",
+      "晚上开车的时候"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的学了多长时间了？",
+     "en": "How long has the woman been learning?",
+     "opts": [
+      "两个月",
+      "两个星期",
+      "一个月",
+      "半年"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "下次考试是什么时候？",
+     "en": "When is the next test?",
+     "opts": [
+      "两个星期以后",
+      "两个月以后",
+      "下个星期",
+      "明天"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-beach",
+   "level": 4,
+   "title": "Thirty-five degrees",
+   "scene": "A couple plan a trip to the sea.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "手机上说周末气温很高，非常热，我们还去海边吗？",
+     "en": "My phone says it will be very hot at the weekend. Are we still going to the sea?"
+    },
+    {
+     "s": "男",
+     "zh": "去啊，正好可以游泳。",
+     "en": "Of course. It is perfect for swimming."
+    },
+    {
+     "s": "女",
+     "zh": "可是太阳太大了，上次去完回来，我的脸疼了好几天。",
+     "en": "But the sun is too strong. Last time, after we came back, my face hurt for days."
+    },
+    {
+     "s": "男",
+     "zh": "那我们早上就去，中午最热的时候在宾馆休息，下午四点以后再去海边。",
+     "en": "Then let us go in the morning, rest at the hotel at noon when it is hottest, and go back to the sea after four in the afternoon."
+    },
+    {
+     "s": "女",
+     "zh": "这个办法不错。我再带上帽子。",
+     "en": "That is a good plan. I will take a hat too."
+    },
+    {
+     "s": "男",
+     "zh": "天这么热，一定要多喝水。",
+     "en": "In this heat we must drink a lot of water."
+    },
+    {
+     "s": "女",
+     "zh": "对了，手机上还说，星期天下午可能会下大雨。",
+     "en": "Oh, my phone also says it may rain heavily on Sunday afternoon."
+    },
+    {
+     "s": "男",
+     "zh": "那我们星期天上午就回来。",
+     "en": "Then we will come back on Sunday morning."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "周末天气怎么样？",
+     "en": "What will the weather be like at the weekend?",
+     "opts": [
+      "非常热",
+      "很冷",
+      "下大雨",
+      "很凉快"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的上次去海边怎么了？",
+     "en": "What happened to the woman last time at the sea?",
+     "opts": [
+      "脸疼了好几天",
+      "生病了",
+      "丢了东西",
+      "没游泳"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "中午他们打算做什么？",
+     "en": "What do they plan to do at noon?",
+     "opts": [
+      "在宾馆休息",
+      "游泳",
+      "吃饭",
+      "回家"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "他们什么时候回来？",
+     "en": "When will they come back?",
+     "opts": [
+      "星期天上午",
+      "星期天下午",
+      "星期六晚上",
+      "星期一"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-lastbus",
+   "level": 4,
+   "title": "Five minutes too late",
+   "scene": "A man misses the last bus after a dinner.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "完了，最后一班车十一点就走了，我来晚了五分钟。",
+     "en": "Oh no, the last bus left at eleven. I am five minutes late."
+    },
+    {
+     "s": "女",
+     "zh": "那你怎么回去？",
+     "en": "Then how will you get back?"
+    },
+    {
+     "s": "男",
+     "zh": "只好打车了。从这儿到我家，打车要一百多块。",
+     "en": "I will have to take a taxi. From here to my place a taxi costs over 100 kuai."
+    },
+    {
+     "s": "女",
+     "zh": "这么贵！要不你今天晚上住我这儿吧，客厅有沙发。",
+     "en": "So expensive! You stay at my place tonight. There is a sofa in the living room."
+    },
+    {
+     "s": "男",
+     "zh": "那太麻烦你了。",
+     "en": "That is too much trouble for you."
+    },
+    {
+     "s": "女",
+     "zh": "有什么麻烦的？我们是老同学了。明天早上我们一起去公司。",
+     "en": "What trouble? We are old classmates. Tomorrow morning we will go to the office together."
+    },
+    {
+     "s": "男",
+     "zh": "那好吧。早知道今天就不喝这么多了。",
+     "en": "All right then. If I had known, I would not have had so much to drink today."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "最后一班车几点走的？",
+     "en": "What time did the last bus leave?",
+     "opts": [
+      "十一点",
+      "十点五十五",
+      "十一点五分",
+      "十二点"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "打车回家要多少钱？",
+     "en": "How much is a taxi home?",
+     "opts": [
+      "一百多块",
+      "五十块",
+      "两百块",
+      "十几块"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的今天晚上住在哪儿？",
+     "en": "Where will the man sleep tonight?",
+     "opts": [
+      "女的家",
+      "自己家",
+      "宾馆",
+      "公司"
+     ],
+     "line": [
+      3,
+      6
+     ]
+    },
+    {
+     "zh": "他们是什么关系？",
+     "en": "What is their relationship?",
+     "opts": [
+      "老同学",
+      "夫妻",
+      "邻居",
+      "兄妹"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-aircon",
+   "level": 4,
+   "title": "No cold air",
+   "scene": "A woman calls a repairman about her air conditioner.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "喂，师傅吗？我家的空调坏了，不出冷风了。",
+     "en": "Hello, is that the repairman? My air conditioner is broken. It does not blow cold air any more."
+    },
+    {
+     "s": "男",
+     "zh": "您的空调用了几年了？",
+     "en": "How many years have you had it?"
+    },
+    {
+     "s": "女",
+     "zh": "大概五六年了。上个月还好好的，这两天突然不凉了。",
+     "en": "About five or six years. It was fine last month, but these last two days it suddenly stopped being cold."
+    },
+    {
+     "s": "男",
+     "zh": "可能是里面的东西坏了，要去看看才知道。",
+     "en": "Maybe something inside is broken. I need to look to know."
+    },
+    {
+     "s": "女",
+     "zh": "您今天能来吗？天气太热了，晚上热得睡不着。",
+     "en": "Can you come today? It is so hot that I cannot sleep at night."
+    },
+    {
+     "s": "男",
+     "zh": "今天的安排都满了，最早明天上午十点。",
+     "en": "Today is fully booked. The earliest is ten tomorrow morning."
+    },
+    {
+     "s": "女",
+     "zh": "好吧，那就明天上午。修一下大概要多少钱？",
+     "en": "All right, tomorrow morning then. About how much will the repair cost?"
+    },
+    {
+     "s": "男",
+     "zh": "要看是什么问题，一般在两百到五百之间。",
+     "en": "It depends on the problem. Usually between 200 and 500."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "空调怎么了？",
+     "en": "What is wrong with the air conditioner?",
+     "opts": [
+      "不出冷风了",
+      "声音太大",
+      "关不上",
+      "太旧了，不能用"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "空调用了多长时间了？",
+     "en": "How long has the air conditioner been used?",
+     "opts": [
+      "五六年",
+      "一两年",
+      "十年",
+      "一个月"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "师傅什么时候来？",
+     "en": "When will the repairman come?",
+     "opts": [
+      "明天上午十点",
+      "今天下午",
+      "今天晚上",
+      "明天下午"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "修空调一般要多少钱？",
+     "en": "Usually how much does the repair cost?",
+     "opts": [
+      "两百到五百",
+      "一百到两百",
+      "五百以上",
+      "不要钱"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p4-sonphone",
+   "level": 4,
+   "title": "Too much time on the phone",
+   "scene": "Parents talk about their son.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "儿子最近每天玩手机玩到很晚，成绩也下降了。",
+     "en": "Our son has been on his phone until late every night lately, and his grades have dropped."
+    },
+    {
+     "s": "男",
+     "zh": "我也发现了。可是直接把手机拿走，他肯定会生气。",
+     "en": "I have noticed too. But if we just take the phone away, he will certainly get angry."
+    },
+    {
+     "s": "女",
+     "zh": "那怎么办？总不能一直这样下去吧。",
+     "en": "Then what shall we do? It cannot go on like this."
+    },
+    {
+     "s": "男",
+     "zh": "我们跟他商量一下，规定每天最多玩一个小时。",
+     "en": "Let us talk it over with him and set a rule: an hour a day at most."
+    },
+    {
+     "s": "女",
+     "zh": "还有，晚上十点以后，手机放在客厅，不能带进房间。",
+     "en": "Also, after ten at night the phone stays in the living room. He cannot take it into his room."
+    },
+    {
+     "s": "男",
+     "zh": "好。而且我们自己也要少玩手机。",
+     "en": "Okay. And we should use our phones less ourselves."
+    },
+    {
+     "s": "女",
+     "zh": "你说得对。吃饭的时候大家都别看手机。",
+     "en": "You are right. At meals nobody looks at their phone."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "儿子最近怎么了？",
+     "en": "What is wrong with their son lately?",
+     "opts": [
+      "玩手机太晚，成绩下降了",
+      "生病了",
+      "不想上学",
+      "不想吃饭"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的为什么不想直接拿走手机？",
+     "en": "Why does the man not want to just take the phone away?",
+     "opts": [
+      "儿子会生气",
+      "手机太贵",
+      "儿子要用手机学习",
+      "他自己要用"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "每天最多玩多长时间？",
+     "en": "How long a day at most?",
+     "opts": [
+      "一个小时",
+      "两个小时",
+      "半个小时",
+      "十分钟"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "晚上十点以后手机放在哪儿？",
+     "en": "Where does the phone go after ten at night?",
+     "opts": [
+      "客厅",
+      "儿子的房间",
+      "爸爸那儿",
+      "学校"
+     ],
+     "line": 4
+    }
+   ]
+  },
+  {
+   "id": "p4-parttime",
+   "level": 4,
+   "title": "Weekends at the café",
+   "scene": "A student talks about his part-time job.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你每个周末都在咖啡店打工？",
+     "en": "You work at a café every weekend?"
+    },
+    {
+     "s": "男",
+     "zh": "对，已经做了半年了。一个小时二十五块，一个月能赚一千多。",
+     "en": "Yes, for half a year now. It is 25 kuai an hour, so I can earn over 1,000 a month."
+    },
+    {
+     "s": "女",
+     "zh": "不影响学习吗？",
+     "en": "Does it not affect your studies?"
+    },
+    {
+     "s": "男",
+     "zh": "还好，我只有星期六和星期天去，平时还是好好学习。",
+     "en": "It is all right. I only go on Saturdays and Sundays; during the week I still study hard."
+    },
+    {
+     "s": "女",
+     "zh": "在咖啡店工作有意思吗？",
+     "en": "Is working in a café interesting?"
+    },
+    {
+     "s": "男",
+     "zh": "挺有意思的，能认识很多人，还学会了做咖啡。",
+     "en": "Quite interesting. I meet a lot of people, and I have learned to make coffee."
+    },
+    {
+     "s": "女",
+     "zh": "我也想找一份这样的工作，你们店还要人吗？",
+     "en": "I would like to find a job like that too. Does your café need anyone?"
+    },
+    {
+     "s": "男",
+     "zh": "店里正好在找人，我帮你问问经理。",
+     "en": "The café happens to be looking for people. I will ask the manager for you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的打工多长时间了？",
+     "en": "How long has the man been working there?",
+     "opts": [
+      "半年",
+      "一年",
+      "三个月",
+      "两年"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "一个小时多少钱？",
+     "en": "How much is it an hour?",
+     "opts": [
+      "二十五块",
+      "十五块",
+      "五十块",
+      "一千块"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的什么时候去打工？",
+     "en": "When does the man go to work?",
+     "opts": [
+      "星期六和星期天",
+      "每天晚上",
+      "星期一到星期五",
+      "只有星期六"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的学会了什么？",
+     "en": "What has the man learned?",
+     "opts": [
+      "做咖啡",
+      "做蛋糕",
+      "说外语",
+      "当经理"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-lostdog",
+   "level": 4,
+   "title": "A small white dog",
+   "scene": "A woman asks a man if he has seen her dog.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看见一只白色的小狗了吗？是我家的，刚才跑出去了。",
+     "en": "Have you seen a small white dog? It is from my home. It ran out just now."
+    },
+    {
+     "s": "男",
+     "zh": "白色的？大概多大？",
+     "en": "White? About how big?"
+    },
+    {
+     "s": "女",
+     "zh": "不太大，身上穿着一件红色的衣服。",
+     "en": "Not very big. It is wearing a red coat."
+    },
+    {
+     "s": "男",
+     "zh": "我十分钟前好像在公园门口看到过一只，正在跟几个孩子玩。",
+     "en": "About ten minutes ago I think I saw one at the park gate. It was playing with some children."
+    },
+    {
+     "s": "女",
+     "zh": "太好了！公园往哪边走？",
+     "en": "Great! Which way is the park?"
+    },
+    {
+     "s": "男",
+     "zh": "往前走，到第二个路口往左走。",
+     "en": "Go straight ahead and turn left at the second crossing."
+    },
+    {
+     "s": "女",
+     "zh": "谢谢您！要是您再看到它，麻烦给我打个电话。",
+     "en": "Thank you! If you see it again, I would trouble you to give me a call."
+    },
+    {
+     "s": "男",
+     "zh": "好，你留个电话吧。",
+     "en": "Okay. You leave me your number."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的在找什么？",
+     "en": "What is the woman looking for?",
+     "opts": [
+      "一只白色的小狗",
+      "一只黑色的猫",
+      "她的孩子",
+      "一件红色的衣服"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "小狗身上穿着什么？",
+     "en": "What is the dog wearing?",
+     "opts": [
+      "红色的衣服",
+      "白色的衣服",
+      "什么也没穿",
+      "蓝色的衣服"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的在哪儿看到过一只小狗？",
+     "en": "Where did the man see a small dog?",
+     "opts": [
+      "公园门口",
+      "路口",
+      "超市里",
+      "女的家门口"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "去公园怎么走？",
+     "en": "How do you get to the park?",
+     "opts": [
+      "到第二个路口往左走",
+      "到第一个路口往左走",
+      "到第二个路口往右走",
+      "一直往前走"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-fishrecipe",
+   "level": 4,
+   "title": "Dad's fish",
+   "scene": "A daughter calls her father for a recipe.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "爸爸，您做的鱼怎么那么好吃？我想做给朋友吃。",
+     "en": "Dad, how is your fish so tasty? I want to cook it for my friends."
+    },
+    {
+     "s": "男",
+     "zh": "其实不难。先把鱼洗干净，然后放一点儿盐，等十分钟。",
+     "en": "It is not hard really. First wash the fish clean, then add a little salt and wait ten minutes."
+    },
+    {
+     "s": "女",
+     "zh": "然后呢？",
+     "en": "And then?"
+    },
+    {
+     "s": "男",
+     "zh": "然后把油热一下。油热了以后，再把鱼放进去。",
+     "en": "Then heat the oil. When the oil is hot, put the fish in."
+    },
+    {
+     "s": "女",
+     "zh": "要做多长时间？",
+     "en": "How long does it cook?"
+    },
+    {
+     "s": "男",
+     "zh": "每边五分钟左右。千万别着急，火不要太大。",
+     "en": "About 5 minutes each side. Do not rush, and the heat should not be too high."
+    },
+    {
+     "s": "女",
+     "zh": "好，我都记下来了。要是做得不好吃怎么办？",
+     "en": "Okay, I have written it all down. What if it does not taste good?"
+    },
+    {
+     "s": "男",
+     "zh": "那就请他们去饭馆吃吧！",
+     "en": "Then take them to a restaurant!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的想做什么菜？",
+     "en": "What dish does the woman want to make?",
+     "opts": [
+      "鱼",
+      "肉",
+      "鸡",
+      "面条"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "第一步要做什么？",
+     "en": "What is the first step?",
+     "opts": [
+      "把鱼洗干净",
+      "放盐",
+      "把油热了",
+      "把鱼放进油里"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "放盐以后要等多长时间？",
+     "en": "How long do you wait after adding salt?",
+     "opts": [
+      "十分钟",
+      "五分钟",
+      "半个小时",
+      "一个小时"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "每边要做多长时间？",
+     "en": "How long does each side cook?",
+     "opts": [
+      "五分钟左右",
+      "十分钟",
+      "两分钟",
+      "半个小时"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p4-bookclub",
+   "level": 4,
+   "title": "Keep reading",
+   "scene": "Two members of a book club talk about this month's novel.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我们读书会这个月读的那本小说，你看完了吗？",
+     "en": "Have you finished the novel our book club is reading this month?"
+    },
+    {
+     "s": "男",
+     "zh": "才看了一半。说真的，前面有点儿无聊，我差点儿就不看了。",
+     "en": "I have only read half. Honestly, the beginning is a bit boring. I nearly stopped reading."
+    },
+    {
+     "s": "女",
+     "zh": "坚持看下去吧，后面越来越精彩。",
+     "en": "Keep reading. It gets more and more exciting later on."
+    },
+    {
+     "s": "男",
+     "zh": "真的吗？那我今天晚上继续看。",
+     "en": "Really? Then I will keep reading this evening."
+    },
+    {
+     "s": "女",
+     "zh": "这次的作者很有名，二十多个国家的人都在看他的书。",
+     "en": "This author is very famous. People in over twenty countries read his books."
+    },
+    {
+     "s": "男",
+     "zh": "所以那么多人说好。我们什么时候讨论？",
+     "en": "So that is why so many people say it is good. When are we discussing it?"
+    },
+    {
+     "s": "女",
+     "zh": "下个星期五晚上七点，在学校图书馆二楼。",
+     "en": "Next Friday at seven in the evening, on the second floor of the school library."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的看了多少了？",
+     "en": "How much has the man read?",
+     "opts": [
+      "一半",
+      "看完了",
+      "一点儿也没看",
+      "三分之一"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得前面怎么样？",
+     "en": "What does the man think of the beginning?",
+     "opts": [
+      "有点儿无聊",
+      "很精彩",
+      "太难了",
+      "太短了"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "多少个国家的人在看那个作者的书？",
+     "en": "In how many countries do people read the author's books?",
+     "opts": [
+      "二十多个",
+      "十几个",
+      "两个",
+      "一百多个"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们什么时候讨论？",
+     "en": "When will they discuss it?",
+     "opts": [
+      "下个星期五晚上七点",
+      "这个星期五晚上",
+      "下个星期六上午",
+      "下个星期五下午"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p4-printer",
+   "level": 4,
+   "title": "Stuck paper",
+   "scene": "A woman's documents will not print.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "打印机又出问题了，我的材料打不出来。",
+     "en": "The printer is playing up again. My documents will not print."
+    },
+    {
+     "s": "男",
+     "zh": "是不是没纸了？",
+     "en": "Is there no paper left?"
+    },
+    {
+     "s": "女",
+     "zh": "纸是满的，我刚加的。",
+     "en": "It is full of paper. I just put some in."
+    },
+    {
+     "s": "男",
+     "zh": "那可能是里面有纸卡住了。我来看看……真的，有一张纸在里面。",
+     "en": "Then maybe some paper is stuck inside. Let me look... Yes, there is a sheet in there."
+    },
+    {
+     "s": "女",
+     "zh": "能拿出来吗？我十分钟以后要用这些材料开会。",
+     "en": "Can you get it out? I need these documents for a meeting in ten minutes."
+    },
+    {
+     "s": "男",
+     "zh": "好了，拿出来了。你再试试。",
+     "en": "There, it is out. You try again."
+    },
+    {
+     "s": "女",
+     "zh": "太好了，能打了！你怎么什么都会？",
+     "en": "Great, it is printing! How do you know how to do everything?"
+    },
+    {
+     "s": "男",
+     "zh": "这台打印机经常这样，我已经弄过好几次了。",
+     "en": "This printer often does this. I have already dealt with it several times."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么着急？",
+     "en": "Why is the woman in a hurry?",
+     "opts": [
+      "十分钟以后要开会",
+      "她要下班了",
+      "打印机是她弄坏的",
+      "经理在等她"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "打印机有什么问题？",
+     "en": "What is wrong with the printer?",
+     "opts": [
+      "里面有一张纸",
+      "没纸了",
+      "没电了",
+      "坏了，不能修"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的以前弄过这台打印机吗？",
+     "en": "Has the man dealt with this printer before?",
+     "opts": [
+      "弄过好几次",
+      "没弄过",
+      "弄过一次",
+      "他不会弄"
+     ],
+     "line": 7
+    },
+    {
+     "zh": "最后材料打出来了吗？",
+     "en": "Did the documents print in the end?",
+     "opts": [
+      "打出来了",
+      "没打出来",
+      "打出来一半",
+      "不知道"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
    "id": "p5-grandpa",
    "level": 5,
    "title": "Grandpa's mornings",
@@ -14054,6 +16990,2888 @@
       "周五晚上"
      ],
      "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-renovation",
+   "level": 5,
+   "title": "Drilling on a Sunday",
+   "scene": "A woman complains to her neighbour about building work.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "不好意思，打扰一下。您家是在装修吧？",
+     "en": "Sorry to bother you. You are having your flat done up, right?"
+    },
+    {
+     "s": "男",
+     "zh": "是的，已经快一个月了，给大家带来麻烦了。",
+     "en": "Yes, it has been almost a month. It has caused everyone trouble."
+    },
+    {
+     "s": "女",
+     "zh": "平时白天吵一点儿我们能理解，可是今天是星期天，早上七点就开始了。",
+     "en": "We understand some noise on weekdays, but today is Sunday and it started at seven in the morning."
+    },
+    {
+     "s": "男",
+     "zh": "真对不起，工人可能是想早一点儿干完。我马上跟他们说。",
+     "en": "I am really sorry. The workers probably want to finish early. I will talk to them right away."
+    },
+    {
+     "s": "女",
+     "zh": "按照小区的规定，周末是不能装修的。",
+     "en": "Under the estate's rules, building work is not allowed at weekends."
+    },
+    {
+     "s": "男",
+     "zh": "这个我还真不知道。那从今天起，周末都停下来，工作日也九点以后再开始。",
+     "en": "I really did not know that. Then from today, all work stops at weekends, and on weekdays it will not start until after nine."
+    },
+    {
+     "s": "女",
+     "zh": "那太好了。我孩子正在准备考试，需要安静的环境。",
+     "en": "That would be great. My child is preparing for exams and needs a quiet place."
+    },
+    {
+     "s": "男",
+     "zh": "明白。估计再过两个星期就能做完，请您再等一等。",
+     "en": "I understand. It should be finished in about two more weeks. Would you please wait a little longer."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的家装修多长时间了？",
+     "en": "How long has the man's flat been under work?",
+     "opts": [
+      "快一个月了",
+      "两个星期",
+      "一个星期",
+      "两个月"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "今天早上几点开始的？",
+     "en": "What time did it start this morning?",
+     "opts": [
+      "七点",
+      "九点",
+      "八点",
+      "六点"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "按照小区的规定，什么时候不能装修？",
+     "en": "Under the estate's rules, when is building work not allowed?",
+     "opts": [
+      "周末",
+      "工作日",
+      "晚上",
+      "中午"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的为什么需要安静？",
+     "en": "Why does the woman need quiet?",
+     "opts": [
+      "孩子在准备考试",
+      "她晚上上班",
+      "她生病了",
+      "她家有老人"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-promotion",
+   "level": 5,
+   "title": "A promotion far away",
+   "scene": "A man tells his wife about a job offer.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "今天经理找我谈话，说想让我去南方的分公司当部门经理。",
+     "en": "Today the manager had a talk with me. He wants me to go to the branch in the south as a department manager."
+    },
+    {
+     "s": "女",
+     "zh": "这是好事啊！工资会提高吗？",
+     "en": "That is good news! Will your pay go up?"
+    },
+    {
+     "s": "男",
+     "zh": "会，比现在多百分之三十。但是要去三年，最快明年春天就得过去。",
+     "en": "Yes, 30% more than now. But it is for three years, and I would have to go in spring next year at the earliest."
+    },
+    {
+     "s": "女",
+     "zh": "三年？那孩子怎么办？他刚上小学，我们总不能让他换学校吧。",
+     "en": "Three years? What about our son? He has just started primary school; we cannot make him change schools."
+    },
+    {
+     "s": "男",
+     "zh": "我也是这么想的。所以我还没答应，说要跟家里商量一下。",
+     "en": "That is what I thought too. So I have not said yes yet. I said I need to talk it over with the family."
+    },
+    {
+     "s": "女",
+     "zh": "要不你先一个人去，我们周末去看你，或者你每个月回来一次？",
+     "en": "Or you go alone first, and we visit you at weekends, or you come back once a month?"
+    },
+    {
+     "s": "男",
+     "zh": "这样太辛苦了。不过机会难得，我再考虑考虑，下周告诉经理我的决定。",
+     "en": "That would be very tiring. But a chance like this is rare. I will think about it more and tell the manager my decision next week."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "经理想让男的做什么？",
+     "en": "What does the manager want the man to do?",
+     "opts": [
+      "去南方的分公司当部门经理",
+      "去国外学习",
+      "换一个部门",
+      "当公司的总经理"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "新工作的工资比现在多多少？",
+     "en": "How much more is the pay in the new job?",
+     "opts": [
+      "百分之三十",
+      "百分之十",
+      "一倍",
+      "一样"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的担心什么？",
+     "en": "What is the woman worried about?",
+     "opts": [
+      "孩子要换学校",
+      "男的工资太低",
+      "南方太热",
+      "男的太累"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的什么时候告诉经理他的决定？",
+     "en": "When will the man tell the manager his decision?",
+     "opts": [
+      "下周",
+      "明天",
+      "明年春天",
+      "这个周末"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-allergy",
+   "level": 5,
+   "title": "No peanuts, please",
+   "scene": "A woman orders at a restaurant.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "服务员，我对花生过敏，这几个菜里有没有放花生？",
+     "en": "Excuse me, I am allergic to peanuts. Do any of these dishes have peanuts in them?"
+    },
+    {
+     "s": "男",
+     "zh": "这个炒鸡肉里有花生，其他几个都没有。",
+     "en": "This stir-fried chicken has peanuts. The others do not."
+    },
+    {
+     "s": "女",
+     "zh": "那炒鸡肉能不能不放花生？",
+     "en": "Then can the chicken be made without peanuts?"
+    },
+    {
+     "s": "男",
+     "zh": "可以是可以，不过做菜的锅可能是同一个，我不敢保证一点儿都没有。",
+     "en": "It can, but the cooking pan may be the same one, so I cannot promise there is none at all."
+    },
+    {
+     "s": "女",
+     "zh": "那就算了，我换一个菜吧。这个西红柿炒鸡蛋呢？",
+     "en": "Then forget it; I will change dish. What about the tomato and egg?"
+    },
+    {
+     "s": "男",
+     "zh": "这个完全没有花生，而且是我们店卖得最好的菜。",
+     "en": "That has no peanuts at all, and it is our best-selling dish."
+    },
+    {
+     "s": "女",
+     "zh": "好，就要这个。另外，麻烦你跟厨房说一声，我的菜里千万别放花生。",
+     "en": "Good, I will have that. Also, I would trouble you to tell the kitchen: do not put any peanuts in my food."
+    },
+    {
+     "s": "男",
+     "zh": "放心，我会在单子上写清楚的。",
+     "en": "Relax. I will write it clearly on the order."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的对什么过敏？",
+     "en": "What is the woman allergic to?",
+     "opts": [
+      "花生",
+      "鱼",
+      "肉",
+      "油"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "哪个菜里有花生？",
+     "en": "Which dish has peanuts?",
+     "opts": [
+      "炒鸡肉",
+      "西红柿炒鸡蛋",
+      "每个菜都有",
+      "一个也没有"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的为什么不敢保证炒鸡肉里一点儿花生都没有？",
+     "en": "Why does the man not dare promise there will be no peanuts at all?",
+     "opts": [
+      "做菜的锅可能是同一个",
+      "厨师不同意",
+      "花生已经放进去了",
+      "店里太忙"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的最后点了什么？",
+     "en": "What does the woman order in the end?",
+     "opts": [
+      "西红柿炒鸡蛋",
+      "炒鸡肉",
+      "两个都点了",
+      "什么也没点"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-grandmapay",
+   "level": 5,
+   "title": "Paying with a phone",
+   "scene": "A grandson teaches his grandma to pay with her phone.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "小明，现在买菜都用手机付钱，我老是弄不明白，你再教我一遍。",
+     "en": "Xiaoming, everyone pays with their phone at the market now. I never get it. You teach me once more."
+    },
+    {
+     "s": "男",
+     "zh": "好。您先打开这个软件，点一下这里的“扫一扫”。",
+     "en": "Okay. You first open this app and tap Scan here."
+    },
+    {
+     "s": "女",
+     "zh": "然后对着人家的那个方块拍一下？",
+     "en": "Then point it at their little square?"
+    },
+    {
+     "s": "男",
+     "zh": "对，那叫二维码。扫完以后输入要付的钱数，再输入密码就行了。",
+     "en": "Yes, that is called a QR code. After scanning, enter the amount, then your password, and that is it."
+    },
+    {
+     "s": "女",
+     "zh": "要是我输错了钱数怎么办？",
+     "en": "What if I enter the wrong amount?"
+    },
+    {
+     "s": "男",
+     "zh": "付钱以前会让您再确认一次，看清楚了再按。万一付错了，可以让对方退给您。",
+     "en": "It asks you to confirm before paying, so look carefully before you press. If you do pay wrongly, you can ask them to pay you back."
+    },
+    {
+     "s": "女",
+     "zh": "哎，现在的东西越来越复杂了。我还是觉得用现金方便。",
+     "en": "Oh, things are getting more and more complicated. I still find cash easier."
+    },
+    {
+     "s": "男",
+     "zh": "多用几次就熟练了。这样出门不用带钱包，也不怕找不开零钱。",
+     "en": "Use it a few more times and you will get the hang of it. This way you do not need a wallet when you go out, and you need not worry about change."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "奶奶想学什么？",
+     "en": "What does Grandma want to learn?",
+     "opts": [
+      "用手机付钱",
+      "用手机打电话",
+      "在网上买菜",
+      "用手机拍照"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "扫完以后先做什么？",
+     "en": "What do you do first after scanning?",
+     "opts": [
+      "输入要付的钱数",
+      "输入密码",
+      "按确认",
+      "给人家看手机"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "要是付错了钱怎么办？",
+     "en": "What if you pay the wrong amount?",
+     "opts": [
+      "让对方退给您",
+      "再付一次",
+      "去银行",
+      "打电话给孙子"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "奶奶觉得用什么比较方便？",
+     "en": "What does Grandma find easier?",
+     "opts": [
+      "现金",
+      "手机",
+      "银行卡",
+      "都不方便"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-trainer",
+   "level": 5,
+   "title": "A personal trainer",
+   "scene": "A man talks to a gym trainer.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "我在这儿练了半年，体重一直没什么变化，你帮我看看问题在哪儿。",
+     "en": "I have been training here for half a year and my weight has hardly changed. You help me see where the problem is."
+    },
+    {
+     "s": "女",
+     "zh": "你一般每次练多长时间？主要做什么？",
+     "en": "How long do you usually train each time? What do you mostly do?"
+    },
+    {
+     "s": "男",
+     "zh": "每次一个半小时，大部分时间都在跑步。",
+     "en": "An hour and a half each time, mostly running."
+    },
+    {
+     "s": "女",
+     "zh": "光跑步效果有限。你得加一些力量训练，肌肉多了，用掉的热量也多。",
+     "en": "Running alone has limited effect. You need to add some strength training. More muscle burns more energy."
+    },
+    {
+     "s": "男",
+     "zh": "那饮食方面有什么要注意的吗？",
+     "en": "Is there anything I should watch in my diet?"
+    },
+    {
+     "s": "女",
+     "zh": "少吃油炸食品和甜的东西，晚上八点以后尽量别吃东西。",
+     "en": "Eat less fried food and sweet things, and try not to eat anything after eight in the evening."
+    },
+    {
+     "s": "男",
+     "zh": "我经常加班到很晚，回家总想吃一点儿东西。",
+     "en": "I often work late, and when I get home I always want something to eat."
+    },
+    {
+     "s": "女",
+     "zh": "实在饿的话，可以喝杯牛奶或者吃个水果。坚持两个月，肯定能看到效果。",
+     "en": "If you are really hungry, have a glass of milk or a piece of fruit. Keep it up for two months and you will definitely see results."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的练了多长时间了？",
+     "en": "How long has the man been training?",
+     "opts": [
+      "半年",
+      "一年",
+      "两个月",
+      "一个半小时"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的每次主要做什么？",
+     "en": "What does the man mostly do each time?",
+     "opts": [
+      "跑步",
+      "游泳",
+      "力量训练",
+      "打球"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的建议男的加什么？",
+     "en": "What does the woman suggest he add?",
+     "opts": [
+      "力量训练",
+      "跑步",
+      "游泳",
+      "晚饭"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "晚上饿的时候可以吃什么？",
+     "en": "What can he have when hungry in the evening?",
+     "opts": [
+      "牛奶或者水果",
+      "面包",
+      "甜的东西",
+      "油炸食品"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p5-fine",
+   "level": 5,
+   "title": "Too fast",
+   "scene": "A man tells a colleague about a fine.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "真让人头疼，今天收到通知，开车开得太快，被罚了两百块。",
+     "en": "What a headache. I got a notice today: I was fined 200 kuai for driving too fast."
+    },
+    {
+     "s": "女",
+     "zh": "你在哪儿开得太快了？",
+     "en": "Where were you driving too fast?"
+    },
+    {
+     "s": "男",
+     "zh": "就是上周去机场接人的那条路，最快只能开八十，我开到了九十五。",
+     "en": "On the road to the airport last week, when I went to pick someone up. The most you can do is 80, and I was doing 95."
+    },
+    {
+     "s": "女",
+     "zh": "那条路上有好几个拍照的设备，很多人都在那儿被拍过。",
+     "en": "There are several cameras on that road. A lot of people have been caught there."
+    },
+    {
+     "s": "男",
+     "zh": "我当时急着赶时间，飞机快到了，一点儿也没注意。",
+     "en": "I was in a hurry at the time; the plane was about to land, and I did not notice at all."
+    },
+    {
+     "s": "女",
+     "zh": "再急也要注意安全啊，罚钱是小事，出了事故就麻烦了。",
+     "en": "However much of a hurry you are in, you have to be careful. A fine is a small thing; an accident would be serious."
+    },
+    {
+     "s": "男",
+     "zh": "你说得对，以后晚一点儿也没关系，我再也不开那么快了。",
+     "en": "You are right. From now on it does not matter if I am a bit late; I will never drive that fast again."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的被罚了多少钱？",
+     "en": "How much was the man fined?",
+     "opts": [
+      "两百块",
+      "九十五块",
+      "八十块",
+      "三百块"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "那条路最快能开多少？",
+     "en": "What is the most you can do on that road?",
+     "opts": [
+      "八十",
+      "九十五",
+      "六十",
+      "一百"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的那天为什么开得快？",
+     "en": "Why was the man driving fast that day?",
+     "opts": [
+      "要去机场接人，赶时间",
+      "要去上班",
+      "路上没有车",
+      "他的车坏了"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的觉得什么最重要？",
+     "en": "What does the woman think matters most?",
+     "opts": [
+      "安全",
+      "时间",
+      "钱",
+      "工作"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-buyrent",
+   "level": 5,
+   "title": "Buy or keep renting?",
+   "scene": "A couple talk about buying a flat.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我们租房子已经五年了，要不要考虑买一套？",
+     "en": "We have been renting for five years. Should we think about buying a flat?"
+    },
+    {
+     "s": "男",
+     "zh": "我也想过。可是首付至少要一百万，我们现在的存款只有六十多万。",
+     "en": "I have thought about it too. But the down payment is at least 1,000,000, and we only have a bit over 600,000 saved."
+    },
+    {
+     "s": "女",
+     "zh": "我爸爸妈妈说可以借我们三十万。",
+     "en": "My parents say they can lend us 300,000."
+    },
+    {
+     "s": "男",
+     "zh": "那也还差一些。而且以后每个月都要花一万多，压力太大了。",
+     "en": "That is still a little short. And after that we would have to spend over 10,000 every month. That is too much pressure."
+    },
+    {
+     "s": "女",
+     "zh": "可是租房子也很贵啊，房租每年都在涨，而且房东随时可能让我们搬走。",
+     "en": "But renting is expensive too. The rent goes up every year, and the owner could tell us to move out at any time."
+    },
+    {
+     "s": "男",
+     "zh": "这倒是。要不我们看看远一点儿的地方，价格会便宜不少。",
+     "en": "That is true. Maybe we look further out. Prices will be a lot lower."
+    },
+    {
+     "s": "女",
+     "zh": "远一点儿也行，只要交通方便，离地铁站近就好。",
+     "en": "Further out is fine, as long as transport is easy and it is near a metro station."
+    },
+    {
+     "s": "男",
+     "zh": "好，这个周末我们去看几套。",
+     "en": "Okay, this weekend we will go and see a few."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们租房子多长时间了？",
+     "en": "How long have they been renting?",
+     "opts": [
+      "五年",
+      "一年",
+      "三年",
+      "十年"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "首付至少要多少钱？",
+     "en": "How much is the down payment at least?",
+     "opts": [
+      "一百万",
+      "六十万",
+      "三十万",
+      "一万"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的爸爸妈妈可以借给他们多少钱？",
+     "en": "How much can the woman's parents lend them?",
+     "opts": [
+      "三十万",
+      "六十万",
+      "一百万",
+      "十万"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的对房子有什么要求？",
+     "en": "What does the woman want in a flat?",
+     "opts": [
+      "交通方便，离地铁站近",
+      "一定要在市中心",
+      "要很大",
+      "要便宜，远一点儿没关系"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-vet",
+   "level": 5,
+   "title": "The cat will not eat",
+   "scene": "A woman takes her cat to the vet.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "医生，我的猫这两天不怎么吃东西，老是躺着不动。",
+     "en": "Doctor, my cat has hardly eaten these last two days and keeps lying there without moving."
+    },
+    {
+     "s": "男",
+     "zh": "它最近吃过什么特别的东西吗？",
+     "en": "Has it eaten anything unusual lately?"
+    },
+    {
+     "s": "女",
+     "zh": "前天我朋友来家里，给它吃了一些鱼，不知道鱼是不是新鲜。",
+     "en": "The day before yesterday a friend came over and gave it some fish. I do not know whether the fish was fresh."
+    },
+    {
+     "s": "男",
+     "zh": "我先给它检查一下……嘴里没有问题，肚子有点儿硬。我建议照一张片子看看。",
+     "en": "Let me examine it first... Nothing wrong in its mouth, but its belly is a bit hard. I suggest an X-ray."
+    },
+    {
+     "s": "女",
+     "zh": "照片子要多长时间？",
+     "en": "How long does an X-ray take?"
+    },
+    {
+     "s": "男",
+     "zh": "半个小时左右就有结果。您先在外面等一下。",
+     "en": "The result will be ready in about half an hour. You wait outside for now."
+    },
+    {
+     "s": "女",
+     "zh": "好的。医生，它不会有什么危险吧？",
+     "en": "Okay. Doctor, it is not in any danger, is it?"
+    },
+    {
+     "s": "男",
+     "zh": "别太担心，发现得比较早，一般问题都不大。",
+     "en": "Do not worry too much. You noticed early, so it is usually not serious."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "猫怎么了？",
+     "en": "What is wrong with the cat?",
+     "opts": [
+      "不怎么吃东西，老是躺着",
+      "一直叫",
+      "跑出去了",
+      "吃得太多"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "猫前天吃了什么？",
+     "en": "What did the cat eat the day before yesterday?",
+     "opts": [
+      "鱼",
+      "肉",
+      "鸡蛋",
+      "米饭"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "医生发现什么问题？",
+     "en": "What does the vet find?",
+     "opts": [
+      "肚子有点儿硬",
+      "嘴里有问题",
+      "发烧了",
+      "腿受伤了"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "多长时间能有结果？",
+     "en": "How long until the result?",
+     "opts": [
+      "半个小时左右",
+      "两个小时",
+      "一天",
+      "十分钟"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-teamtrip",
+   "level": 5,
+   "title": "Where should we go?",
+   "scene": "Two colleagues plan a company trip.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "公司这次组织旅游，让我们部门自己决定去哪儿，你有什么想法？",
+     "en": "The company is organising a trip and our department gets to decide where. What ideas do you have?"
+    },
+    {
+     "s": "男",
+     "zh": "我觉得去海边不错，大家平时坐办公室，正好可以放松一下。",
+     "en": "I think the seaside would be good. Everyone sits in the office all day, so it is a chance to relax."
+    },
+    {
+     "s": "女",
+     "zh": "可是部门里有几个人带孩子，海边对小孩子不太安全。",
+     "en": "But a few people in the department are bringing children, and the sea is not very safe for small kids."
+    },
+    {
+     "s": "男",
+     "zh": "那去山里怎么样？可以爬山，还能吃当地的特色菜。",
+     "en": "Then how about the mountains? We can climb, and eat local specialities too."
+    },
+    {
+     "s": "女",
+     "zh": "爬山对年纪大的同事来说可能太累了。",
+     "en": "Climbing might be too tiring for our older colleagues."
+    },
+    {
+     "s": "男",
+     "zh": "这也不行那也不行，那就让大家投票吧。",
+     "en": "If nothing works, then let us have everyone vote."
+    },
+    {
+     "s": "女",
+     "zh": "好主意。我做一个问卷，把海边、山里和老城都放进去，今天下班前发给大家。",
+     "en": "Good idea. I will make a questionnaire with the seaside, the mountains and the old part of a city in it, and send it to everyone before work ends today."
+    },
+    {
+     "s": "男",
+     "zh": "记得写上时间和费用，大家好比较。",
+     "en": "Remember to put in the dates and costs, so it is easy for people to compare."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "这次旅游由谁决定去哪儿？",
+     "en": "Who decides where to go on the trip?",
+     "opts": [
+      "他们部门自己",
+      "公司经理",
+      "旅行社",
+      "男的一个人"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的为什么觉得海边不合适？",
+     "en": "Why does the woman think the seaside is not suitable?",
+     "opts": [
+      "对小孩子不太安全",
+      "太远",
+      "太贵",
+      "天气太冷"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的为什么觉得爬山不合适？",
+     "en": "Why does the woman think climbing is not suitable?",
+     "opts": [
+      "年纪大的同事会太累",
+      "山里不安全",
+      "没有好吃的",
+      "孩子不喜欢"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "最后他们打算怎么决定？",
+     "en": "How do they plan to decide in the end?",
+     "opts": [
+      "让大家投票",
+      "经理决定",
+      "女的决定",
+      "去海边"
+     ],
+     "line": [
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-ebook",
+   "level": 5,
+   "title": "Paper or screen?",
+   "scene": "Two friends talk about reading.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你怎么还在看纸的书？现在用手机看电子书多方便。",
+     "en": "Why are you still reading paper books? Reading e-books on a phone is so convenient now."
+    },
+    {
+     "s": "女",
+     "zh": "电子书方便是方便，可是看久了眼睛受不了。",
+     "en": "E-books are convenient, but my eyes cannot take it for long."
+    },
+    {
+     "s": "男",
+     "zh": "那你可以把字调大一点儿，看一会儿就休息一下。",
+     "en": "Then you can make the words bigger, and rest after reading for a while."
+    },
+    {
+     "s": "女",
+     "zh": "我还是喜欢纸的感觉，看到哪儿就在哪儿做个记号，看起来很清楚。",
+     "en": "I still like the feel of paper. I mark where I got to, and it is easy to see."
+    },
+    {
+     "s": "男",
+     "zh": "可是纸的书又重又占地方，你家的书架都快放不下了。",
+     "en": "But paper books are heavy and take up space. Your bookshelves are almost too full to fit any more."
+    },
+    {
+     "s": "女",
+     "zh": "这倒是事实。我打算把看过的书整理一下，有些捐给学校的图书馆。",
+     "en": "That is true. I plan to sort out the books I have read and give some to the school library."
+    },
+    {
+     "s": "男",
+     "zh": "这个想法好，书放着也是浪费，给更多的人看才有意义。",
+     "en": "That is a good idea. Books just sitting there are a waste; it means more if more people read them."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的觉得电子书怎么样？",
+     "en": "What does the man think of e-books?",
+     "opts": [
+      "很方便",
+      "对眼睛不好",
+      "太贵",
+      "不能做记号"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的为什么不喜欢电子书？",
+     "en": "Why does the woman not like e-books?",
+     "opts": [
+      "看久了眼睛受不了",
+      "太贵",
+      "不方便",
+      "没有好书"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "纸的书有什么问题？",
+     "en": "What is the problem with paper books?",
+     "opts": [
+      "又重又占地方",
+      "对眼睛不好",
+      "太便宜",
+      "不能做记号"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的打算把一些书怎么样？",
+     "en": "What does the woman plan to do with some books?",
+     "opts": [
+      "捐给学校的图书馆",
+      "卖掉",
+      "送给男的",
+      "扔掉"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-piano",
+   "level": 5,
+   "title": "Piano lessons",
+   "scene": "Two parents talk about their children's classes.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你女儿学钢琴学了几年了？",
+     "en": "How many years has your daughter been learning the piano?"
+    },
+    {
+     "s": "男",
+     "zh": "三年了。最近她说什么都不想去了，每次练琴都要我催好几遍。",
+     "en": "Three years. Lately she says she does not want to go at all, and every time she practises I have to remind her several times."
+    },
+    {
+     "s": "女",
+     "zh": "是不是觉得太难了？很多孩子到了这个阶段都这样。",
+     "en": "Maybe she finds it too hard? A lot of children are like that at this stage."
+    },
+    {
+     "s": "男",
+     "zh": "她说她更喜欢画画。可是我们已经花了那么多钱，就这么放弃太可惜了。",
+     "en": "She says she prefers drawing. But we have spent so much money; giving up just like that would be a shame."
+    },
+    {
+     "s": "女",
+     "zh": "我觉得兴趣最重要。让她必须学，她也学不好，反而会讨厌音乐。",
+     "en": "I think interest matters most. If you make her learn, she will not learn well, and she may even end up hating music."
+    },
+    {
+     "s": "男",
+     "zh": "你说的也有道理。要不让她钢琴和画画都学，钢琴每周少练一点儿？",
+     "en": "You have a point. Maybe let her do both, with a bit less piano practice each week?"
+    },
+    {
+     "s": "女",
+     "zh": "可以先试试，最重要的是问问孩子自己的想法。",
+     "en": "You can try that first. The most important thing is to ask what she herself wants."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女儿学钢琴学了几年了？",
+     "en": "How long has the daughter been learning piano?",
+     "opts": [
+      "三年",
+      "一年",
+      "五年",
+      "半年"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女儿更喜欢什么？",
+     "en": "What does the daughter prefer?",
+     "opts": [
+      "画画",
+      "唱歌",
+      "跳舞",
+      "弹钢琴"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的为什么不想让女儿放弃？",
+     "en": "Why does the man not want his daughter to give up?",
+     "opts": [
+      "已经花了很多钱",
+      "女儿弹得很好",
+      "老师不同意",
+      "女儿要比赛"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的觉得什么最重要？",
+     "en": "What does the woman think matters most?",
+     "opts": [
+      "孩子的兴趣",
+      "花的钱",
+      "老师的意见",
+      "考试成绩"
+     ],
+     "line": 4
+    }
+   ]
+  },
+  {
+   "id": "p5-fake",
+   "level": 5,
+   "title": "Too cheap to be true",
+   "scene": "A woman finds the bag she bought online is fake.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看我在网上买的这个包，是不是有点儿不对？",
+     "en": "Look at this bag I bought online. Is something not right about it?"
+    },
+    {
+     "s": "男",
+     "zh": "我看看……上面的字不太清楚，摸起来也很硬。",
+     "en": "Let me see... The words on it are not very clear, and it feels very hard."
+    },
+    {
+     "s": "女",
+     "zh": "我就觉得奇怪，比商场便宜了一半多。",
+     "en": "I thought it was strange. It was over half the price of the shopping centre."
+    },
+    {
+     "s": "男",
+     "zh": "价格低得这么奇怪，很可能是假的。你跟店里联系了吗？",
+     "en": "A price that low is strange; it is almost certainly fake. Have you contacted the shop?"
+    },
+    {
+     "s": "女",
+     "zh": "联系了，他们说是真的，不同意退。",
+     "en": "I did. They say it is real and will not take it back."
+    },
+    {
+     "s": "男",
+     "zh": "那你可以向网站反映，把照片和你们在网上说的话都保存好，作为证据。",
+     "en": "Then you can report it to the website. Keep the photos and what you said to each other online as evidence."
+    },
+    {
+     "s": "女",
+     "zh": "好，我今天就去反映。以后再也不只看价格了。",
+     "en": "Okay, I will report it today. From now on I will never look only at the price."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的买的是什么？",
+     "en": "What did the woman buy?",
+     "opts": [
+      "包",
+      "衣服",
+      "鞋",
+      "手表"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的发现什么不对？",
+     "en": "What does the man find wrong?",
+     "opts": [
+      "字不清楚，摸起来很硬",
+      "颜色不对",
+      "太小了",
+      "有一个洞"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个包比商场便宜多少？",
+     "en": "How much cheaper than the shopping centre was the bag?",
+     "opts": [
+      "一半多",
+      "一点儿",
+      "一样",
+      "一倍"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的建议女的怎么做？",
+     "en": "What does the man suggest?",
+     "opts": [
+      "向网站反映，保存证据",
+      "再买一个",
+      "去商场换",
+      "自己留着用"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-hospitalqueue",
+   "level": 5,
+   "title": "Book online",
+   "scene": "A man complains about waiting at the hospital.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "今天去医院看病，从早上七点排队，十一点才看上，医生跟我说了不到五分钟。",
+     "en": "I went to the hospital today. I queued from seven in the morning and was not seen until eleven, and the doctor talked to me for less than five minutes."
+    },
+    {
+     "s": "女",
+     "zh": "你没有在网上预约吗？现在大部分医院都可以提前预约，按时间去就行。",
+     "en": "Did you not book online? Most hospitals let you book ahead now; you just go at your time."
+    },
+    {
+     "s": "男",
+     "zh": "我不知道还有这个办法。怎么预约？",
+     "en": "I did not know about this way. How do you book?"
+    },
+    {
+     "s": "女",
+     "zh": "上医院的网站，选好医生，再选一个时间段就可以了。",
+     "en": "Go on the hospital's website, choose the doctor, then pick a time slot."
+    },
+    {
+     "s": "男",
+     "zh": "那要是临时有事去不了呢？",
+     "en": "What if something comes up and I am not able to go?"
+    },
+    {
+     "s": "女",
+     "zh": "提前一天取消就行，不过一个月里取消超过三次，就会被限制预约。",
+     "en": "Just cancel a day ahead. But if you cancel more than three times in a month, you will not be able to book for a while."
+    },
+    {
+     "s": "男",
+     "zh": "原来这么方便，早知道就不用白白等四个小时了。",
+     "en": "So it is that easy. If I had known, I would not have wasted four hours waiting."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的等了多长时间？",
+     "en": "How long did the man wait?",
+     "opts": [
+      "四个小时",
+      "五分钟",
+      "七个小时",
+      "十一个小时"
+     ],
+     "line": [
+      0,
+      6
+     ]
+    },
+    {
+     "zh": "医生跟男的说了多长时间？",
+     "en": "How long did the doctor talk to the man?",
+     "opts": [
+      "不到五分钟",
+      "半个小时",
+      "十分钟",
+      "一个小时"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "预约以后去不了，应该怎么做？",
+     "en": "What should you do if you are not able to go after booking?",
+     "opts": [
+      "提前一天取消",
+      "直接不去",
+      "打电话给医生",
+      "再预约一次"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "一个月里取消超过几次会被限制？",
+     "en": "More than how many cancellations a month leads to limits?",
+     "opts": [
+      "三次",
+      "一次",
+      "五次",
+      "十次"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-reunion",
+   "level": 5,
+   "title": "Ten years later",
+   "scene": "Two old classmates meet at a reunion.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你是小张？天哪，十年没见，你变化太大了，我差点儿没认出来。",
+     "en": "Are you Xiao Zhang? Goodness, ten years! You have changed so much, I nearly did not recognise you."
+    },
+    {
+     "s": "男",
+     "zh": "是我！你倒是一点儿没变，还跟上学的时候一样。",
+     "en": "It is me! You have not changed at all; you look just like you did at school."
+    },
+    {
+     "s": "女",
+     "zh": "哪里，老了好多。你现在在哪儿工作？",
+     "en": "Oh, I have aged a lot. Where do you work now?"
+    },
+    {
+     "s": "男",
+     "zh": "毕业以后去了南方，在一家外国公司干了几年，去年自己开了个小公司。",
+     "en": "After graduating I went south and worked at a foreign company for a few years. Last year I started a small company of my own."
+    },
+    {
+     "s": "女",
+     "zh": "真厉害！当时班里数你最不爱学习，没想到你现在最成功。",
+     "en": "Amazing! Back then you liked studying the least in our class. I never thought you would be the most successful."
+    },
+    {
+     "s": "男",
+     "zh": "别取笑我了。你呢？听说你当了老师？",
+     "en": "Stop teasing me. What about you? I heard you became a teacher?"
+    },
+    {
+     "s": "女",
+     "zh": "对，在我们以前的中学教语文，现在还是高老师的同事呢。",
+     "en": "Yes. I teach Chinese at our old secondary school. I am even Teacher Gao's colleague now."
+    },
+    {
+     "s": "男",
+     "zh": "是吗？那今天一定要跟高老师好好喝一杯。",
+     "en": "Really? Then today I must have a good drink with Teacher Gao."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们多长时间没见了？",
+     "en": "How long have they not seen each other?",
+     "opts": [
+      "十年",
+      "五年",
+      "一年",
+      "二十年"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的去年做了什么？",
+     "en": "What did the man do last year?",
+     "opts": [
+      "自己开了一个公司",
+      "去了南方",
+      "结婚了",
+      "当了老师"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "上学的时候男的怎么样？",
+     "en": "What was the man like at school?",
+     "opts": [
+      "最不爱学习",
+      "最爱学习",
+      "成绩最好",
+      "最有名"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的现在做什么工作？",
+     "en": "What does the woman do now?",
+     "opts": [
+      "中学老师",
+      "公司经理",
+      "医生",
+      "在外国公司工作"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-rentrise",
+   "level": 5,
+   "title": "The rent is going up",
+   "scene": "A tenant talks to the owner on the phone.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "喂，小马，跟你商量一件事。合同下个月到期，再签的话，房租要涨五百。",
+     "en": "Hello, Xiao Ma, I need to talk something over with you. The contract ends next month. If you renew, the rent goes up 500."
+    },
+    {
+     "s": "女",
+     "zh": "五百？一下子涨这么多，我有点儿接受不了。",
+     "en": "500? Such a big rise all at once is something I cannot really accept."
+    },
+    {
+     "s": "男",
+     "zh": "附近的房子都涨了，我这已经算少的了。",
+     "en": "Everything nearby has gone up. Mine is already on the low side."
+    },
+    {
+     "s": "女",
+     "zh": "我在这儿住了三年，从来没晚交过房租，房子也一直保持得很干净。",
+     "en": "I have lived here for three years, never been late with the rent, and always kept the flat clean."
+    },
+    {
+     "s": "男",
+     "zh": "这个我知道，我对你很满意。",
+     "en": "I know that. I am very happy with you."
+    },
+    {
+     "s": "女",
+     "zh": "那能不能少涨一点儿？比如涨三百，我再签两年。",
+     "en": "Then could you raise it a bit less? Say 300 more, and I will sign for two more years."
+    },
+    {
+     "s": "男",
+     "zh": "签两年的话……行，就按你说的办。",
+     "en": "For two years... All right, we will do as you say."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "合同什么时候到期？",
+     "en": "When does the contract end?",
+     "opts": [
+      "下个月",
+      "这个月",
+      "两年以后",
+      "三年以后"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的一开始说房租要涨多少？",
+     "en": "How much did the owner first say the rent would rise?",
+     "opts": [
+      "五百",
+      "三百",
+      "两百",
+      "八百"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的在这儿住了多长时间？",
+     "en": "How long has the woman lived here?",
+     "opts": [
+      "三年",
+      "两年",
+      "一年",
+      "五年"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "最后房租涨多少？",
+     "en": "How much does the rent rise in the end?",
+     "opts": [
+      "三百",
+      "五百",
+      "两百",
+      "不涨"
+     ],
+     "line": [
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-exhibition",
+   "level": 5,
+   "title": "Photos of the old city",
+   "scene": "Two friends at a photo exhibition.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "这些照片都是一位老人拍的，记录了这座城市五十年的变化。",
+     "en": "These photos were all taken by one old man. They record fifty years of change in this city."
+    },
+    {
+     "s": "男",
+     "zh": "你看这张，是七十年代的火车站，跟现在比简直认不出来。",
+     "en": "Look at this one: the railway station in the 1970s. Compared with now, you would hardly recognise it."
+    },
+    {
+     "s": "女",
+     "zh": "那时候街上都是自行车，几乎看不到汽车。",
+     "en": "Back then the streets were full of bikes; you hardly saw a car."
+    },
+    {
+     "s": "男",
+     "zh": "这张很有意思，同一个路口，左边是八十年代的，右边是去年拍的。",
+     "en": "This one is interesting: the same crossing, the 1980s on the left and last year on the right."
+    },
+    {
+     "s": "女",
+     "zh": "前后一对比，变化真是太大了。不过我还是更喜欢老照片里那种安静的感觉。",
+     "en": "Side by side, the change is huge. But I still prefer the quiet feeling of the old photos."
+    },
+    {
+     "s": "男",
+     "zh": "展览到月底结束，我想带我爸爸妈妈也来看看，他们肯定有很多回忆。",
+     "en": "The exhibition ends at the end of the month. I want to bring my parents too; they will surely have lots of memories."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "这些照片是谁拍的？",
+     "en": "Who took the photos?",
+     "opts": [
+      "一位老人",
+      "男的",
+      "女的",
+      "很多人"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "照片记录了多长时间的变化？",
+     "en": "How many years of change do the photos record?",
+     "opts": [
+      "五十年",
+      "七十年",
+      "八十年",
+      "十年"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "七十年代的街上怎么样？",
+     "en": "What were the streets like in the 1970s?",
+     "opts": [
+      "都是自行车",
+      "都是汽车",
+      "人很少",
+      "很安静"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的想带谁来看？",
+     "en": "Who does the man want to bring?",
+     "opts": [
+      "他爸爸妈妈",
+      "他的孩子",
+      "他的同事",
+      "女的"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-countryside",
+   "level": 5,
+   "title": "A year of teaching",
+   "scene": "A woman tells a friend she will teach in a village.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我报名去山区当老师，明年去西部的一个小学教一年书。",
+     "en": "I have signed up to teach in the mountains. Next year I am going to teach for a year at a primary school in the west."
+    },
+    {
+     "s": "男",
+     "zh": "一年？那儿条件应该很艰苦吧？",
+     "en": "A year? The conditions there must be very hard, surely?"
+    },
+    {
+     "s": "女",
+     "zh": "听说学校只有四个老师，有的孩子每天要走一个多小时山路来上学。",
+     "en": "I hear the school has only four teachers, and some children walk over an hour on mountain paths to school every day."
+    },
+    {
+     "s": "男",
+     "zh": "你父母同意吗？",
+     "en": "Do your parents agree?"
+    },
+    {
+     "s": "女",
+     "zh": "一开始反对，后来看我真的很想去，也就支持了。",
+     "en": "They were against it at first, but when they saw I really wanted to go, they came round."
+    },
+    {
+     "s": "男",
+     "zh": "那你的工作怎么办？",
+     "en": "What about your job?"
+    },
+    {
+     "s": "女",
+     "zh": "公司同意我离开一年，回来还能继续干。",
+     "en": "The company has agreed to let me leave for a year, and I can carry on when I come back."
+    },
+    {
+     "s": "男",
+     "zh": "你真了不起。需要什么书或者笔和本子，告诉我，我帮你寄过去。",
+     "en": "You are amazing. If you need books or pens and notebooks, tell me and I will send them."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的要去做什么？",
+     "en": "What is the woman going to do?",
+     "opts": [
+      "去山区的小学教书",
+      "去西部旅游",
+      "去上大学",
+      "去山里工作一个月"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "那个学校有几个老师？",
+     "en": "How many teachers does the school have?",
+     "opts": [
+      "四个",
+      "一个",
+      "十个",
+      "两个"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的父母一开始怎么样？",
+     "en": "How did her parents react at first?",
+     "opts": [
+      "反对",
+      "支持",
+      "不关心",
+      "很高兴"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "她的工作怎么办？",
+     "en": "What happens with her job?",
+     "opts": [
+      "公司让她回来以后继续干",
+      "她辞职了",
+      "她在山里也工作",
+      "她换了工作"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-bikeshare",
+   "level": 5,
+   "title": "Shared bikes",
+   "scene": "Two people talk about the bikes on the street.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "现在街上到处都是共享单车，你骑过吗？",
+     "en": "Shared bikes are everywhere on the streets now. Have you ridden one?"
+    },
+    {
+     "s": "女",
+     "zh": "天天骑。从地铁站到公司有两公里，骑车十分钟就到了，一次才一块五。",
+     "en": "Every day. It is two kilometres from the metro to my office; ten minutes by bike, and only 1.5 kuai a ride."
+    },
+    {
+     "s": "男",
+     "zh": "确实方便。不过我看有的人用完就随便一扔，人行道都被占了。",
+     "en": "It is convenient. But I see some people just leave them anywhere, and the pavements are blocked."
+    },
+    {
+     "s": "女",
+     "zh": "是啊，有的车还被扔到河里。现在规定要停在指定的地方，否则要多交钱。",
+     "en": "Yes, some even get thrown in the river. Now the rule is you must park in set places, or you pay extra."
+    },
+    {
+     "s": "男",
+     "zh": "这个办法好。我最担心的是安全，有的车不太好骑。",
+     "en": "That is a good idea. My biggest worry is safety; some bikes are not easy to ride."
+    },
+    {
+     "s": "女",
+     "zh": "所以骑之前一定要先检查一下，发现坏了就在软件里告诉他们。",
+     "en": "So always check before you ride, and if it is broken, tell them in the app."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的多长时间骑一次？",
+     "en": "How often does the woman ride?",
+     "opts": [
+      "每天",
+      "每个周末",
+      "很少",
+      "从来不骑"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "骑一次多少钱？",
+     "en": "How much is a ride?",
+     "opts": [
+      "一块五",
+      "两块",
+      "五毛",
+      "十块"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "车没停在指定的地方会怎么样？",
+     "en": "What happens if a bike is not parked in a set place?",
+     "opts": [
+      "要多交钱",
+      "车会被拿走",
+      "不能再骑",
+      "没关系"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的最担心什么？",
+     "en": "What worries the man most?",
+     "opts": [
+      "安全",
+      "价格",
+      "车太少",
+      "太远"
+     ],
+     "line": 4
+    }
+   ]
+  },
+  {
+   "id": "p5-noodleshop",
+   "level": 5,
+   "title": "An hour for noodles",
+   "scene": "Two friends queue at a famous noodle shop.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "已经排了四十分钟了，前面还有二十多个人，要不我们换一家吧？",
+     "en": "We have queued forty minutes and there are still over twenty people ahead. Shall we try somewhere else?"
+    },
+    {
+     "s": "女",
+     "zh": "都等了这么久了，现在走太可惜了。这家面店开了三十多年，网上评价特别高。",
+     "en": "We have waited so long; leaving now would be a waste. This noodle shop has been open over thirty years, and its reviews online are really high."
+    },
+    {
+     "s": "男",
+     "zh": "网上的评价不一定可信，有的是商家花钱请人写的。",
+     "en": "Online reviews are not always reliable. Some are paid for by the shop."
+    },
+    {
+     "s": "女",
+     "zh": "这家不一样，我同事去过好几次，说他们的牛肉面汤是用牛肉煮了一夜的。",
+     "en": "This one is different. My colleague has been several times and says their beef noodle broth is cooked from beef overnight."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那就再等等。听说他们每天只卖三百碗，卖完就关门？",
+     "en": "All right, we will wait a bit more. I hear they only sell 300 bowls a day and close when they sell out?"
+    },
+    {
+     "s": "女",
+     "zh": "对，所以我们得赶在中午以前排到。",
+     "en": "Yes, so we need to get to the front before noon."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们排了多长时间了？",
+     "en": "How long have they queued?",
+     "opts": [
+      "四十分钟",
+      "二十分钟",
+      "一个小时",
+      "三十分钟"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "这家面店开了多长时间了？",
+     "en": "How long has the noodle shop been open?",
+     "opts": [
+      "三十多年",
+      "二十多年",
+      "四十年",
+      "三年"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "牛肉面的汤是怎么做的？",
+     "en": "How is the beef noodle broth made?",
+     "opts": [
+      "用牛肉煮了一夜",
+      "用牛肉煮了一个小时",
+      "买别人做好的",
+      "用鸡肉做的"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "这家店每天卖多少碗？",
+     "en": "How many bowls does the shop sell a day?",
+     "opts": [
+      "三百碗",
+      "二十碗",
+      "一百碗",
+      "一千碗"
+     ],
+     "line": 4
+    }
+   ]
+  },
+  {
+   "id": "p5-powercut",
+   "level": 5,
+   "title": "No power, no lift",
+   "scene": "A woman calls her husband during a power cut.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "喂，咱们小区停电了，你知道吗？",
+     "en": "Hello, there is a power cut on our estate. Did you know?"
+    },
+    {
+     "s": "男",
+     "zh": "不知道啊。什么时候停的？",
+     "en": "No. When did it go off?"
+    },
+    {
+     "s": "女",
+     "zh": "下午两点多就停了，物业说是线路出了问题，正在抢修。",
+     "en": "Just after two in the afternoon. The management says there is a problem with the wiring and they are rushing to fix it."
+    },
+    {
+     "s": "男",
+     "zh": "那冰箱里的东西怎么办？天这么热，肉很容易坏。",
+     "en": "What about the food in the fridge? In this heat, meat goes off easily."
+    },
+    {
+     "s": "女",
+     "zh": "我已经把肉拿到我妈妈家了，她住的那座楼没停电。",
+     "en": "I have already taken the meat to my mum's; her building has not lost power."
+    },
+    {
+     "s": "男",
+     "zh": "还是你想得周到。估计什么时候能来电？",
+     "en": "You think of everything. When do they think the power will be back?"
+    },
+    {
+     "s": "女",
+     "zh": "说是晚上八点以前。你下班要是早到，别坐电梯，电梯也停了。",
+     "en": "Before eight this evening, they say. If you get home early, do not take the lift; it is off too."
+    },
+    {
+     "s": "男",
+     "zh": "好，我们家在十六楼呢，我还是在外面吃完饭再回去吧。",
+     "en": "Okay. We are on the 16th floor. I will eat out before I come home."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "什么时候开始停电的？",
+     "en": "When did the power go off?",
+     "opts": [
+      "下午两点多",
+      "早上八点",
+      "晚上八点",
+      "中午十二点"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "为什么停电？",
+     "en": "Why is the power off?",
+     "opts": [
+      "线路出了问题",
+      "天太热",
+      "没交电费",
+      "下大雨"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的把肉拿到了哪儿？",
+     "en": "Where did the woman take the meat?",
+     "opts": [
+      "她妈妈家",
+      "邻居家",
+      "公司",
+      "超市"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "男的打算怎么做？",
+     "en": "What does the man plan to do?",
+     "opts": [
+      "在外面吃完饭再回家",
+      "马上回家",
+      "坐电梯上去",
+      "去妈妈家吃饭"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p5-dentist",
+   "level": 5,
+   "title": "Three visits",
+   "scene": "A patient at the dentist.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "医生，我这颗牙一吃冷的热的就疼，晚上疼得睡不着。",
+     "en": "Doctor, this tooth hurts whenever I eat anything cold or hot. At night it hurts so much that I cannot sleep."
+    },
+    {
+     "s": "女",
+     "zh": "张开嘴我看看……这颗牙坏得很厉害，里面已经有问题了。",
+     "en": "Open your mouth and let me see... This tooth is badly damaged; there is already a problem inside."
+    },
+    {
+     "s": "男",
+     "zh": "还能治好吗？",
+     "en": "Can it still be treated?"
+    },
+    {
+     "s": "女",
+     "zh": "能，不过要来三次，每次一个小时左右。第一次今天就可以做。",
+     "en": "Yes, but you need to come three times, about an hour each time. The first one can be done today."
+    },
+    {
+     "s": "男",
+     "zh": "治牙疼不疼？我从小就怕看牙。",
+     "en": "Does it hurt to have a tooth treated? I have been scared of having my teeth looked at since I was little."
+    },
+    {
+     "s": "女",
+     "zh": "会先给你用药，基本感觉不到疼。不过做完以后两个小时内不能吃东西。",
+     "en": "You will have medicine first, so you will hardly feel any pain. But you cannot eat for two hours afterwards."
+    },
+    {
+     "s": "男",
+     "zh": "那好吧，今天就开始。",
+     "en": "All right then, let us start today."
+    },
+    {
+     "s": "女",
+     "zh": "以后少吃甜的，每天早晚认真刷牙，半年来检查一次。",
+     "en": "From now on eat fewer sweet things, brush your teeth carefully morning and evening, and come for a check-up every half year."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他的牙怎么了？",
+     "en": "What is wrong with his tooth?",
+     "opts": [
+      "吃冷的热的就疼",
+      "掉了",
+      "太黄",
+      "长得不好看"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "治这颗牙要来几次？",
+     "en": "How many visits will treating the tooth take?",
+     "opts": [
+      "三次",
+      "一次",
+      "两次",
+      "五次"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "做完以后多长时间内不能吃东西？",
+     "en": "For how long after can he not eat?",
+     "opts": [
+      "两个小时",
+      "一天",
+      "半个小时",
+      "半年"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "医生让男的多长时间来检查一次？",
+     "en": "How often should he come for a check-up?",
+     "opts": [
+      "半年",
+      "一年",
+      "一个月",
+      "两年"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p5-credit",
+   "level": 5,
+   "title": "Whose idea was it?",
+   "scene": "A woman is upset with a colleague.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "气死我了！今天开会，小马说我的方案是他自己想出来的。",
+     "en": "I am so angry! In today's meeting Xiao Ma said my plan was his own idea."
+    },
+    {
+     "s": "男",
+     "zh": "怎么回事？那个方案不是你一个人做的吗？",
+     "en": "What happened? Did you not do that plan on your own?"
+    },
+    {
+     "s": "女",
+     "zh": "是啊，我上周发给他看，想听听他的意见，没想到他直接拿去给经理看了。",
+     "en": "Yes. Last week I sent it to him for his opinion. I never expected him to take it straight to the manager."
+    },
+    {
+     "s": "男",
+     "zh": "经理知道是你写的吗？",
+     "en": "Does the manager know you wrote it?"
+    },
+    {
+     "s": "女",
+     "zh": "不知道。我当时太吃惊了，什么都没说。",
+     "en": "No. I was so shocked I did not say anything."
+    },
+    {
+     "s": "男",
+     "zh": "你手里有证据吗？比如发给他的邮件。",
+     "en": "Do you have proof? For example, the email you sent him."
+    },
+    {
+     "s": "女",
+     "zh": "有，邮件里有时间，还有我最早写的几份。",
+     "en": "Yes. The email has the time on it, and I have the first few drafts I wrote."
+    },
+    {
+     "s": "男",
+     "zh": "那就好办了。别跟他吵，直接找经理把情况说清楚，让事实说话。",
+     "en": "Then it is easy. Do not argue with him. Go straight to the manager, explain the situation, and let the facts speak."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么生气？",
+     "en": "Why is the woman angry?",
+     "opts": [
+      "小马说她的方案是他想出来的",
+      "经理批评了她",
+      "方案没通过",
+      "小马开会迟到了"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的上周为什么把方案发给小马？",
+     "en": "Why did the woman send the plan to Xiao Ma last week?",
+     "opts": [
+      "想听听他的意见",
+      "让他给经理看",
+      "让他修改",
+      "发错了"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的有什么证据？",
+     "en": "What proof does the woman have?",
+     "opts": [
+      "邮件和她最早写的几份",
+      "照片",
+      "别人的话",
+      "没有证据"
+     ],
+     "line": 6
+    },
+    {
+     "zh": "男的建议女的怎么做？",
+     "en": "What does the man suggest?",
+     "opts": [
+      "找经理把情况说清楚",
+      "跟小马吵",
+      "什么也不做",
+      "换工作"
+     ],
+     "line": 7
+    }
+   ]
+  },
+  {
+   "id": "p5-wrongdish",
+   "level": 5,
+   "title": "That is not what we ordered",
+   "scene": "A diner calls the waiter over.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "服务员，这个菜好像不是我们点的。我们点的是不辣的鱼，这个是辣的。",
+     "en": "Waiter, this does not seem to be what we ordered. We ordered fish that is not spicy; this is spicy."
+    },
+    {
+     "s": "女",
+     "zh": "不好意思，我查一下单子……确实是我们弄错了，这是旁边那张桌子的。",
+     "en": "Sorry, let me check the order... It really was our mistake. This is for the table next to you."
+    },
+    {
+     "s": "男",
+     "zh": "我们已经等了快半个小时了，孩子都饿了。",
+     "en": "We have been waiting almost half an hour, and the children are hungry."
+    },
+    {
+     "s": "女",
+     "zh": "实在抱歉。我马上让厨房先做你们的鱼，大概十分钟。",
+     "en": "I am really sorry. I will have the kitchen do your fish first; about ten minutes."
+    },
+    {
+     "s": "男",
+     "zh": "好吧。能先给孩子上一碗米饭吗？",
+     "en": "All right. Can you bring a bowl of rice for the children first?"
+    },
+    {
+     "s": "女",
+     "zh": "没问题，米饭马上就来。为了表示抱歉，今天送你们一些水果。",
+     "en": "No problem, the rice is coming right away. To say sorry, we will give you some fruit today."
+    },
+    {
+     "s": "男",
+     "zh": "谢谢，你们服务态度还是不错的。",
+     "en": "Thanks. Your service is still good."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的点的是什么鱼？",
+     "en": "What kind of fish did the man order?",
+     "opts": [
+      "不辣的鱼",
+      "辣的鱼",
+      "两个都点了",
+      "他没点鱼"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "上错的菜是谁的？",
+     "en": "Whose dish was brought by mistake?",
+     "opts": [
+      "旁边那张桌子的",
+      "厨房的",
+      "他们自己的",
+      "服务员的"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "他们等了多长时间了？",
+     "en": "How long have they waited?",
+     "opts": [
+      "快半个小时",
+      "十分钟",
+      "一个小时",
+      "五分钟"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "饭店送了他们什么？",
+     "en": "What does the restaurant give them for free?",
+     "opts": [
+      "一些水果",
+      "一碗米饭",
+      "一条鱼",
+      "一个辣的菜"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-smoking",
+   "level": 5,
+   "title": "Five or six a day",
+   "scene": "A woman talks to her husband about his smoking.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你昨天晚上又咳嗽了一夜，还是去医院检查一下吧。",
+     "en": "You were coughing all night again last night. You should go to the hospital for a check-up."
+    },
+    {
+     "s": "男",
+     "zh": "没事，就是有点儿感冒。",
+     "en": "It is nothing, just a bit of a cold."
+    },
+    {
+     "s": "女",
+     "zh": "感冒？都咳嗽一个多月了。我看就是抽烟抽的。",
+     "en": "What cold? You have been coughing for over a month. I think it is from smoking."
+    },
+    {
+     "s": "男",
+     "zh": "我已经少抽多了，以前一天一包，现在一天才五六根。",
+     "en": "I already smoke a lot less. I used to have a pack a day; now it is only five or six."
+    },
+    {
+     "s": "女",
+     "zh": "少抽也是抽。医生说了，对你这个年纪的人来说，最好一根都别抽。",
+     "en": "Smoking less is still smoking. The doctor said that for someone your age, it is best not to have a single one."
+    },
+    {
+     "s": "男",
+     "zh": "这么多年的习惯了，哪有那么容易改？",
+     "en": "It is a habit of so many years. How is it that easy to change?"
+    },
+    {
+     "s": "女",
+     "zh": "我买了一些糖，你想抽的时候就吃一块。儿子也说，只要你不抽了，周末就陪你去爬山。",
+     "en": "I bought some sweets; when you want to smoke, have one. Our son also says that as long as you stop, he will go climbing with you at weekends."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那我试试，从明天开始。",
+     "en": "All right, I will try, starting tomorrow."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的咳嗽多长时间了？",
+     "en": "How long has the man been coughing?",
+     "opts": [
+      "一个多月",
+      "一个星期",
+      "一夜",
+      "一年"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的以前一天抽多少？",
+     "en": "How much did the man smoke a day before?",
+     "opts": [
+      "一包",
+      "五六根",
+      "十根",
+      "两包"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的给男的买了什么？",
+     "en": "What did the woman buy for the man?",
+     "opts": [
+      "糖",
+      "药",
+      "烟",
+      "水果"
+     ],
+     "line": 6
+    },
+    {
+     "zh": "儿子说男的不抽了，就怎么样？",
+     "en": "What does their son say he will do if the man stops?",
+     "opts": [
+      "周末陪他去爬山",
+      "给他买礼物",
+      "请他吃饭",
+      "陪他去医院"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-flightcancel",
+   "level": 5,
+   "title": "The flight is cancelled",
+   "scene": "A woman learns her flight has been cancelled.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，我的航班显示取消了，这是怎么回事？",
+     "en": "Hello, my flight shows as cancelled. What is going on?"
+    },
+    {
+     "s": "男",
+     "zh": "很抱歉，由于目的地下大雪，机场关闭，今天所有去那儿的航班都取消了。",
+     "en": "I am very sorry. Because of heavy snow at your destination, the airport is closed, and all flights there today are cancelled."
+    },
+    {
+     "s": "女",
+     "zh": "那我怎么办？明天上午我有一个很重要的会。",
+     "en": "Then what do I do? I have a very important meeting tomorrow morning."
+    },
+    {
+     "s": "男",
+     "zh": "您可以免费改到明天早上七点的航班，或者把钱全部退给您。",
+     "en": "You can change to the seven o'clock flight tomorrow morning for free, or get all your money back."
+    },
+    {
+     "s": "女",
+     "zh": "明天七点的话，到那儿是几点？",
+     "en": "If it is seven tomorrow, what time do I arrive?"
+    },
+    {
+     "s": "男",
+     "zh": "九点半左右。不过要看明天的天气情况，也可能继续晚点。",
+     "en": "Around half past nine. But it depends on tomorrow's weather; it may still be late."
+    },
+    {
+     "s": "女",
+     "zh": "那不一定能赶上。坐高铁要多长时间？",
+     "en": "Then I might not make it. How long by high-speed train?"
+    },
+    {
+     "s": "男",
+     "zh": "大概五个小时。今天晚上还有一班，十点到。",
+     "en": "About five hours. There is one more this evening, arriving at ten."
+    },
+    {
+     "s": "女",
+     "zh": "那我还是把机票退了，坐今天晚上的高铁吧。",
+     "en": "Then I will get my money back for the plane ticket and catch tonight's high-speed train."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "航班为什么取消了？",
+     "en": "Why was the flight cancelled?",
+     "opts": [
+      "目的地下大雪，机场关闭",
+      "飞机坏了",
+      "乘客太少",
+      "女的来晚了"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "改了以后的航班几点起飞？",
+     "en": "What time does the changed flight leave?",
+     "opts": [
+      "明天早上七点",
+      "明天早上九点半",
+      "今天晚上十点",
+      "明天中午"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "坐高铁要多长时间？",
+     "en": "How long does the high-speed train take?",
+     "opts": [
+      "大概五个小时",
+      "两个小时",
+      "十个小时",
+      "半个小时"
+     ],
+     "line": 7
+    },
+    {
+     "zh": "女的最后决定怎么做？",
+     "en": "What does the woman decide in the end?",
+     "opts": [
+      "把机票退了，坐今天晚上的高铁",
+      "改到明天早上的航班",
+      "不去开会了",
+      "等明天的天气"
+     ],
+     "line": 8
+    }
+   ]
+  },
+  {
+   "id": "p5-babycare",
+   "level": 5,
+   "title": "Who will look after the baby?",
+   "scene": "A couple talk about going back to work.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我的假期下个月就结束了，孩子谁来带呢？",
+     "en": "My leave ends next month. Who is going to look after the baby?"
+    },
+    {
+     "s": "男",
+     "zh": "我妈妈说她可以过来帮忙，不过她得等我爸爸退休以后，那要到明年三月。",
+     "en": "My mum says she can come and help, but she has to wait until my dad retires, and that is not until March next year."
+    },
+    {
+     "s": "女",
+     "zh": "那中间这几个月怎么办？",
+     "en": "Then what about the months in between?"
+    },
+    {
+     "s": "男",
+     "zh": "要不请一个阿姨？我同事家请的那个阿姨挺好的，有经验，也很细心。",
+     "en": "Shall we hire a nanny? The one my colleague's family has is very good: experienced and careful."
+    },
+    {
+     "s": "女",
+     "zh": "请阿姨一个月要七八千，差不多是我工资的一半了。",
+     "en": "A nanny costs 7,000 or 8,000 a month. That is almost half my salary."
+    },
+    {
+     "s": "男",
+     "zh": "也可以送到附近的幼儿园，不过孩子太小，我有点儿不放心。",
+     "en": "We could also use the nursery nearby, but the baby is so small, I am a bit uneasy about it and do not feel at ease."
+    },
+    {
+     "s": "女",
+     "zh": "我问问公司能不能这几个月先在家工作，每周去两天。",
+     "en": "I will ask the company if I can work from home for these few months and go in two days a week."
+    },
+    {
+     "s": "男",
+     "zh": "如果能这样就最好了。",
+     "en": "If that works, that would be best."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的什么时候回去上班？",
+     "en": "When does the woman go back to work?",
+     "opts": [
+      "下个月",
+      "明年三月",
+      "下个星期",
+      "两个月以后"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的妈妈什么时候能来帮忙？",
+     "en": "When can the man's mother come to help?",
+     "opts": [
+      "明年三月以后",
+      "下个月",
+      "现在",
+      "她不能来"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "请阿姨一个月要多少钱？",
+     "en": "How much is a nanny a month?",
+     "opts": [
+      "七八千",
+      "三四千",
+      "一万多",
+      "两千"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的打算问公司什么？",
+     "en": "What will the woman ask her company?",
+     "opts": [
+      "能不能先在家工作",
+      "能不能再休几个月",
+      "能不能涨工资",
+      "能不能带孩子上班"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-calligraphy",
+   "level": 5,
+   "title": "Dad's new hobby",
+   "scene": "A woman tells a friend about her retired father.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你爸爸退休以后在家做什么？",
+     "en": "What does your dad do at home since he retired?"
+    },
+    {
+     "s": "女",
+     "zh": "刚退休那阵子，他每天在家看电视，一点儿精神都没有，我们都很担心。",
+     "en": "Just after he retired he watched TV at home all day and had no energy at all. We were all worried."
+    },
+    {
+     "s": "男",
+     "zh": "不少人退休后都这样，突然闲下来不习惯。",
+     "en": "Lots of people are like that after retiring. They are not used to suddenly having nothing to do."
+    },
+    {
+     "s": "女",
+     "zh": "后来我给他报名参加了一个老年大学的书法班，没想到他特别感兴趣。",
+     "en": "Then I signed him up for a calligraphy class at a university for older people. I did not expect him to love it so much."
+    },
+    {
+     "s": "男",
+     "zh": "书法可以让人静下心来，对身体也好。",
+     "en": "Calligraphy calms you down, and it is good for your health too."
+    },
+    {
+     "s": "女",
+     "zh": "是啊，他现在每天早上练两个小时，还交了很多朋友，身体也比以前好多了。",
+     "en": "Yes. Now he practises two hours every morning and has made lots of friends. His health is much better than before too."
+    },
+    {
+     "s": "男",
+     "zh": "下次你让他给我写一幅字吧，我挂在客厅里。",
+     "en": "Next time you ask him to write a piece for me. I will hang it in my living room."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她爸爸刚退休的时候怎么样？",
+     "en": "What was her father like just after retiring?",
+     "opts": [
+      "每天看电视，没有精神",
+      "每天出去旅游",
+      "每天练书法",
+      "很忙"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的让爸爸参加了什么班？",
+     "en": "What class did the woman sign her father up for?",
+     "opts": [
+      "书法班",
+      "画画班",
+      "太极班",
+      "唱歌班"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "爸爸现在每天早上练多长时间？",
+     "en": "How long does her father practise every morning now?",
+     "opts": [
+      "两个小时",
+      "一个小时",
+      "半个小时",
+      "三个小时"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的想让女的爸爸做什么？",
+     "en": "What does the man want her father to do?",
+     "opts": [
+      "给他写一幅字",
+      "教他书法",
+      "跟他一起去上课",
+      "来他家做客"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-movers",
+   "level": 5,
+   "title": "Moving company",
+   "scene": "A woman books a moving company.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，我想预约搬家，下周六上午，从城东搬到城北。",
+     "en": "Hello, I would like to book a move for next Saturday morning, from the east of the city to the north."
+    },
+    {
+     "s": "男",
+     "zh": "好的。请问您家有几个房间？东西多不多？",
+     "en": "Okay. How many rooms does your flat have, please? Do you have much stuff?"
+    },
+    {
+     "s": "女",
+     "zh": "两个房间，家具不多，主要是书和衣服，大概三十个箱子。",
+     "en": "Two rooms. Not much furniture, mostly books and clothes, about thirty boxes."
+    },
+    {
+     "s": "男",
+     "zh": "有电梯吗？",
+     "en": "Is there a lift?"
+    },
+    {
+     "s": "女",
+     "zh": "旧家在六楼，没有电梯；新家有电梯。",
+     "en": "The old place is on the sixth floor with no lift; the new place has one."
+    },
+    {
+     "s": "男",
+     "zh": "没电梯的话要多收两百块。一共是八百五十块，包括两个工人和一辆车。",
+     "en": "Without a lift there is an extra 200 kuai. That is 850 in total, including two workers and a van."
+    },
+    {
+     "s": "女",
+     "zh": "冰箱和洗衣机你们负责安装吗？",
+     "en": "Do you take care of setting up the fridge and washing machine?"
+    },
+    {
+     "s": "男",
+     "zh": "搬没问题，安装的话要另外找师傅。",
+     "en": "Moving them is no problem, but for installing them you need to find someone else."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的什么时候搬家？",
+     "en": "When is the woman moving?",
+     "opts": [
+      "下周六上午",
+      "这周六上午",
+      "下周日",
+      "下周六下午"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "她的东西主要是什么？",
+     "en": "What are most of her things?",
+     "opts": [
+      "书和衣服",
+      "家具",
+      "电器",
+      "箱子"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "为什么要多收两百块？",
+     "en": "Why is there an extra 200 kuai?",
+     "opts": [
+      "旧家没有电梯",
+      "新家没有电梯",
+      "东西太多",
+      "路太远"
+     ],
+     "line": [
+      4,
+      5
+     ]
+    },
+    {
+     "zh": "搬家一共多少钱？",
+     "en": "How much does the move cost in total?",
+     "opts": [
+      "八百五",
+      "两百",
+      "六百五",
+      "一千"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-resume",
+   "level": 5,
+   "title": "One page is enough",
+   "scene": "A woman helps a friend with his CV.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "帮我看看简历吧，我投了二十多家公司，一个面试通知都没有收到。",
+     "en": "Help me look at my CV. I have applied to over twenty companies and have not had a single interview."
+    },
+    {
+     "s": "女",
+     "zh": "我看看……你写了整整四页？招聘的人一般只看一会儿，太长了反而没人看。",
+     "en": "Let me see... You wrote four whole pages? Recruiters usually only look for a short while; if it is too long, nobody reads it."
+    },
+    {
+     "s": "男",
+     "zh": "我是怕写少了，显得经验不够。",
+     "en": "I was afraid that if I wrote less, I would not look experienced enough."
+    },
+    {
+     "s": "女",
+     "zh": "重要的不是多，而是跟这份工作有没有关系。你应聘的是市场方面的工作，大学时候参加的那些唱歌比赛就可以删掉。",
+     "en": "What matters is not how much, but whether it relates to the job. You are applying for marketing jobs, so you can cut those university singing contests."
+    },
+    {
+     "s": "男",
+     "zh": "那我的实习经历要不要写详细一点儿？",
+     "en": "Then should I write my internships in more detail?"
+    },
+    {
+     "s": "女",
+     "zh": "要，特别是你在那家广告公司做的活动，最好用数字说明结果，比如吸引了多少客户。",
+     "en": "Yes, especially the events you ran at that advertising company. It is best to show the results with numbers, like how many customers you attracted."
+    },
+    {
+     "s": "男",
+     "zh": "明白了。我今天晚上就改，改完再发给你看。",
+     "en": "Got it. I will revise it tonight and send it to you when it is done."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的投了多少家公司？",
+     "en": "How many companies has the man applied to?",
+     "opts": [
+      "二十多家",
+      "四家",
+      "十家",
+      "一家"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "他的简历有几页？",
+     "en": "How many pages is his CV?",
+     "opts": [
+      "四页",
+      "一页",
+      "两页",
+      "二十页"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的想找什么工作？",
+     "en": "What kind of job is the man looking for?",
+     "opts": [
+      "市场工作",
+      "唱歌",
+      "广告设计",
+      "大学老师"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的建议用什么说明结果？",
+     "en": "What does the woman suggest using to show results?",
+     "opts": [
+      "数字",
+      "照片",
+      "别人的话",
+      "比赛奖状"
+     ],
+     "line": 5
+    }
+   ]
+  },
+  {
+   "id": "p5-midautumn",
+   "level": 5,
+   "title": "Home for the festival",
+   "scene": "Two colleagues talk about the Mid-Autumn Festival.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "女",
+     "zh": "快过节了，你今年回老家吗？",
+     "en": "The festival is nearly here. Are you going home this year?"
+    },
+    {
+     "s": "男",
+     "zh": "回。去年因为加班没回去，我妈妈在电话里说了好久。",
+     "en": "Yes. Last year I did not go because of work, and my mum went on about it on the phone for ages."
+    },
+    {
+     "s": "女",
+     "zh": "车票买到了吗？节前的票特别难买。",
+     "en": "Did you get a ticket? Tickets before the holiday are really hard to get."
+    },
+    {
+     "s": "男",
+     "zh": "抢了好几天才抢到，还没有座位，要站六个小时。",
+     "en": "I tried for days before I got one, and there is no seat. Six hours on my feet."
+    },
+    {
+     "s": "女",
+     "zh": "太辛苦了！你可以跟公司申请提前一天走，那天的票可能好买一点儿。",
+     "en": "That is so tiring! You could ask the company to let you leave a day early; tickets might be easier that day."
+    },
+    {
+     "s": "男",
+     "zh": "好主意，我明天去问问经理。你呢？",
+     "en": "Good idea. I will ask the manager tomorrow. What about you?"
+    },
+    {
+     "s": "女",
+     "zh": "我父母来这边过节，我们打算一家人在家一起吃饭，晚上一起看月亮。",
+     "en": "My parents are coming here for the festival. We plan to have dinner at home as a family and look at the moon together in the evening."
+    },
+    {
+     "s": "男",
+     "zh": "真羡慕你，不用挤火车。",
+     "en": "I envy you; you do not have to squeeze onto a train."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的去年为什么没回家？",
+     "en": "Why did the man not go home last year?",
+     "opts": [
+      "因为加班",
+      "因为没买到票",
+      "因为生病了",
+      "因为他妈妈来了"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的买的票怎么样？",
+     "en": "What is the man's ticket like?",
+     "opts": [
+      "没有座位",
+      "有座位",
+      "可以睡觉",
+      "是坐飞机"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的建议男的怎么做？",
+     "en": "What does the woman suggest?",
+     "opts": [
+      "申请提前一天走",
+      "坐飞机回去",
+      "今年不回去",
+      "让他妈妈来"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的今年怎么过节？",
+     "en": "How will the woman spend the festival this year?",
+     "opts": [
+      "跟父母在家吃饭、看月亮",
+      "回老家",
+      "去旅游",
+      "在公司加班"
+     ],
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "p5-carpool",
+   "level": 5,
+   "title": "Sharing a ride",
+   "scene": "Two colleagues find out they live on the same estate.",
+   "pending": true,
+   "lines": [
+    {
+     "s": "男",
+     "zh": "听说你也住在我们那个小区？",
+     "en": "I hear you live on our estate too?"
+    },
+    {
+     "s": "女",
+     "zh": "对，在五号楼。你每天怎么上班？",
+     "en": "Yes, in Building 5. How do you get to work every day?"
+    },
+    {
+     "s": "男",
+     "zh": "开车，路上要四十分钟。你呢？",
+     "en": "I drive. It takes forty minutes. And you?"
+    },
+    {
+     "s": "女",
+     "zh": "坐地铁，中间要换两次车，差不多一个小时。",
+     "en": "The metro. I change twice, and it takes about an hour."
+    },
+    {
+     "s": "男",
+     "zh": "那以后你坐我的车吧，我们正好一路。",
+     "en": "Then from now on you ride in my car. We go the same way anyway."
+    },
+    {
+     "s": "女",
+     "zh": "那多不好意思。这样吧，油钱我们一人一半。",
+     "en": "That is too kind. Let us do this: we split the petrol money half and half."
+    },
+    {
+     "s": "男",
+     "zh": "不用那么客气。你要是不好意思，偶尔请我喝杯咖啡就行。",
+     "en": "No need to be so polite. If you feel bad, just buy me a coffee now and then."
+    },
+    {
+     "s": "女",
+     "zh": "好，那就这么说定了。明天早上八点我在小区门口等你。",
+     "en": "Okay, that is settled then. I will wait for you at the gate of the estate at eight tomorrow morning."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的住在几号楼？",
+     "en": "Which building does the woman live in?",
+     "opts": [
+      "五号",
+      "四号",
+      "八号",
+      "一号"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的开车上班要多长时间？",
+     "en": "How long does the man's drive to work take?",
+     "opts": [
+      "四十分钟",
+      "一个小时",
+      "二十分钟",
+      "两个小时"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的坐地铁要换几次车？",
+     "en": "How many times does the woman change on the metro?",
+     "opts": [
+      "两次",
+      "一次",
+      "三次",
+      "不用换"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "他们明天几点见？",
+     "en": "What time will they meet tomorrow?",
+     "opts": [
+      "八点",
+      "七点",
+      "九点",
+      "八点半"
+     ],
+     "line": 7
     }
    ]
   }

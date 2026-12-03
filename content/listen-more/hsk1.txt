@@ -166,7 +166,7 @@ T 对 4 | 女的看见了那个大学。 = The woman saw the university.
 T 错 8 | 女的生病了。 = The woman is ill.
 T 没说 | 女的儿子八岁。 = The woman's son is eight.
 O | 女的问医院在哪儿。 = The woman asks where the hospital is. | 男的说坐出租车去。 = The man says to take a taxi. | 女的说她儿子生病了。 = The woman says her son is ill.
-N 4 | 请问，大学在哪儿？ = Excuse me, where is the university? | 医院在大学后边。 = The hospital is behind the university. | 我在医院工作。 = I work at the hospital.
+N 4 | 请问，大学在哪儿？ = Excuse me, where is the university? | 医院在大学后边。 = The hospital is behind the university. | 医院在大学前边，对吗？ = The hospital is in front of the university, right?
 I 8 | 女的去医院做什么？ = What is the woman going to the hospital for? | 看儿子 | 看病 | 工作 | 学习
 == p1-worklate
 T 对 1 | 男的今天很忙。 = The man is very busy today.
@@ -180,7 +180,7 @@ T 对 2 | 今天晚上男的做饭。 = The man cooks this evening.
 T 错 4 | 家里有很多鸡蛋。 = There are a lot of eggs at home.
 T 没说 | 超市里人很多。 = There are a lot of people in the supermarket.
 O | 女的说昨天她做饭了。 = The woman says she cooked yesterday. | 男的说家里没有鸡蛋了。 = The man says there are no eggs at home. | 男的要开车去超市。 = The man is going to drive to the supermarket.
-N 4 | 你做吧，昨天是我做的。 = You cook. I cooked yesterday. | 今天晚上谁做饭？ = Who is cooking this evening? | 好，我也想吃米饭。 = Okay, I want rice too.
+N 4 | 你做吧，昨天是我做的。 = You cook. I cooked yesterday. | 今天晚上谁做饭？ = Who is cooking this evening? | 我不做饭。 = I am not cooking.
 I 0 | 他们什么时候说话？ = When are they talking? | 晚饭前 | 早饭前 | 午饭后 | 晚饭后
 == p1-snow
 T 对 2 | 女的喜欢下雪。 = The woman likes snow.

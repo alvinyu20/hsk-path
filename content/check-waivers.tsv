@@ -228,3 +228,15 @@ word-note:否则.4	level	the note names 要不然 (HSK 5) on purpose, as the spo
 word-note:竟然.3	level	the note names 居然 (HSK 5) on purpose, as the near-twin of 竟然	居然
 passage:p4-grandpa:line0	level	儿 in 无儿无女 is the set phrase taught by grammar point g4-79 (无A无B)	楼下的张爷爷无儿无女，一个人住。
 scenario:mumworry:you0	meaning	一来…二来… is "for one thing … for another", not the numbers 1 and 2	妈妈，一来我工作很多，二来马上要考试了。
+passage:p5-buyrent:line1	meaning	一百万 is 1,000,000 and 六十多万 is over 600,000; the checker reads 万 numbers as separate pieces
+passage:p5-buyrent:line2	meaning	三十万 is 300,000; the checker reads 万 numbers as separate pieces
+passage:p5-buyrent:next2	meaning	三十万 is 300,000; the checker reads 万 numbers as separate pieces
+passage:p5-exhibition:line1	meaning	七十年代 is the 1970s; the checker does not read decades
+passage:p5-exhibition:line3	meaning	八十年代 is the 1980s; the checker does not read decades
+passage:p5-exhibition:q2	meaning	七十年代 is the 1970s; the checker does not read decades
+passage:p5-exhibition:tf0	meaning	七十年代 is the 1970s; the checker does not read decades
+passage:p5-promotion:line2	meaning	百分之三十 is 30%; the checker reads 百分之 as 100 and 0
+passage:p5-promotion:next2	meaning	百分之三十 is 30%; the checker reads 百分之 as 100 and 0
+passage:p5-rentrise:line1	meaning	五百？ alone is "500?"; the checker joins it with 一下子 into 501
+passage:p5-hospitalqueue:line4	meaning	去不了 is a "cannot" complement (verb + 不了), so "not able to" is right without 能
+passage:p5-hospitalqueue:q2	meaning	去不了 is a "cannot" complement (verb + 不了), so "not able to" is right without 能

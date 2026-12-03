@@ -259,3 +259,229 @@ T 没说 | 张爷爷每天早上去公园跑步。 = Grandpa Zhang runs in the p
 O | 张爷爷生了一场病。 = Grandpa Zhang falls ill. | 张爷爷不吸烟了。 = He stops smoking. | 邻居们都给他相同的建议。 = The neighbours all give him the same advice.
 N 2 | 他跟儿子一起住。 = He lives with his son. | 他已经搬走了。 = He has already moved away. | 他有很多孩子。 = He has many children.
 I 5,7 | 张爷爷是一个怎么样的人？ = What is Grandpa Zhang like? | 很快乐，但是不愿意听别人的建议 | 很难过，不爱说话 | 很听医生的话 | 很喜欢运动
+
+# ---- doubling (3 Dec 2026): blocks for the new passages ----
+== p4-delivery
+T 对 5 | 男的现在在附近。 = The man is nearby now.
+T 错 0 | 女的已经收到了东西。 = The woman has received her things.
+T 没说 | 女的在网上买的是衣服。 = What the woman bought online is clothes.
+O | 女的在网上买了东西。 = The woman buys something online. | 男的把东西送到了五零一。 = The man delivers it to 501. | 女的去邻居家问。 = The woman goes to ask at her neighbour's.
+N 3 | 请问您的地址是？ = What is your address, please? | 我还没有收到东西。 = I have not received my things yet. | 您住在一号楼吧？ = You live in Building 1, right?
+I 1,3,5 | 男的是做什么工作的？ = What is the man's job? | 给人送东西 | 在小区工作 | 在商店卖东西 | 在银行工作
+== p4-chores
+T 对 2 | 男的上个星期也忘了打扫。 = The man forgot to clean last week too.
+T 错 1 | 男的昨天十点就回家了。 = The man was home by ten yesterday.
+T 没说 | 女的每天都做饭。 = The woman cooks every day.
+O | 男的昨天加班到十一点。 = The man works late until eleven yesterday. | 女的发现厨房很脏。 = The woman finds the kitchen dirty. | 他们决定写一个表。 = They decide to make a chart.
+N 3 | 我昨天一点儿也不累。 = I was not tired at all yesterday. | 厨房又这么脏！ = The kitchen is dirty again! | 昨天不是该你打扫吗？ = Was it not your turn to clean yesterday?
+I 0 | 他们是什么关系？ = What is their relationship? | 一起住的人 | 老师和学生 | 经理和同事 | 医生和病人
+== p4-wedding
+T 对 5 | 女的和小张是一起进的公司。 = The woman and Xiao Zhang joined the company at the same time.
+T 错 4 | 男的和小张关系很好。 = The man and Xiao Zhang are close.
+T 没说 | 小张的妻子也是他们的同事。 = Xiao Zhang's wife is also their colleague.
+O | 女的和小张进了公司。 = The woman and Xiao Zhang join the company. | 他们收到了小张的邀请。 = They receive Xiao Zhang's invitation. | 女的开车去接男的。 = The woman drives to pick up the man.
+N 4 | 你收到他的邀请了吗？ = Have you received his invitation? | 我准备送五百。 = I am planning to give 500. | 小张是谁？ = Who is Xiao Zhang?
+I 4,5 | 男的为什么只送三百？ = Why does the man give only 300? | 他跟小张关系一般 | 他没有钱 | 他不想去 | 女的让他送三百
+== p4-password
+T 对 2 | 男的用生日试过了。 = The man tried his birthday.
+T 错 5 | 现在已经五点了。 = It is already five o'clock.
+T 没说 | 这张卡里有很多钱。 = There is a lot of money on this card.
+O | 男的忘了密码。 = The man forgets his password. | 男的试了生日。 = The man tries his birthday. | 男的去银行。 = The man goes to the bank.
+N 3 | 你试过生日吗？ = Have you tried your birthday? | 密码是你的生日，对吗？ = The password is your birthday, right? | 我把银行卡的密码忘了。 = I have forgotten my bank card password.
+I 5 | 女的为什么让男的赶快去？ = Why does the woman tell the man to hurry? | 银行快关门了 | 银行人很多 | 卡要被别人用了 | 她要用钱
+== p4-deposit
+T 对 7 | 女的在这儿住了一年。 = The woman has lived here for a year.
+T 错 3 | 男的一开始就知道桌子以前就坏了。 = The man knew from the start that the table was already broken.
+T 没说 | 女的要搬到别的城市。 = The woman is moving to another city.
+O | 女的搬进来的时候拍了照片。 = The woman takes photos when she moves in. | 女的把房子打扫干净了。 = The woman cleans the flat. | 男的检查房子。 = The man checks the flat. | 男的把钱给女的。 = The man gives the woman the money.
+N 3 | 我搬进来的时候它就是这样的。 = It was like that when I moved in. | 房子还没打扫干净，你再打扫一下。 = The flat is not clean yet; you clean it again. | 您检查一下吧。 = You check it.
+I 0,4 | 他们是什么关系？ = What is their relationship? | 房东和住房子的人 | 夫妻 | 同事 | 邻居
+== p4-lift
+T 对 0,1 | 女的住得比男的低。 = The woman lives lower down than the man.
+T 错 1 | 电梯上午就能修好。 = The lift will be fixed in the morning.
+T 没说 | 男的买的都是水果。 = Everything the man bought is fruit.
+O | 电梯坏了。 = The lift breaks down. | 他们一起走楼梯上去。 = They walk up the stairs together. | 女的到了十二楼。 = The woman reaches the 12th floor.
+N 4 | 我住十二楼，也差不多。 = I live on the 12th; it is about the same. | 电梯好了，我们坐电梯上去吧。 = The lift is working; let us take it up. | 我住二楼，不用走很多。 = I live on the 2nd floor, so I do not have far to walk.
+I 2 | 男的对电梯怎么样？ = How does the man feel about the lift? | 很不满意 | 很满意 | 不关心 | 想自己修
+== p4-haircut
+T 对 3 | 头发比女的想的短。 = The hair is shorter than the woman wanted.
+T 错 6 | 男的觉得短头发不适合女的。 = The man thinks short hair does not suit the woman.
+T 没说 | 女的花了一百块理发。 = The woman spent 100 kuai on the haircut.
+O | 女的去理发。 = The woman goes for a haircut. | 头发变得很短。 = The hair becomes very short. | 男的说很好看。 = The man says it looks nice.
+N 3 | 我还没去，明天去。 = I have not been yet; I am going tomorrow. | 你看起来比以前老了。 = You look older than before. | 你去理发了？ = Have you had a haircut?
+I 3,5 | 女的对新头发满意吗？ = Is the woman happy with her new hair? | 还可以，但是有点儿担心 | 很满意，一点儿也不担心 | 很不满意 | 她还没看
+== p4-traffic
+T 对 5 | 司机叫住了男的。 = The driver called the man back.
+T 错 3 | 男的是坐地铁来的。 = The man came by metro.
+T 没说 | 经理很生气。 = The manager is very angry.
+O | 男的去另一家公司拿材料。 = The man goes to another company for the documents. | 男的坐出租车，路上堵车。 = The man takes a taxi and gets stuck in traffic. | 男的差点儿把材料忘在车上。 = The man nearly leaves the documents in the car.
+N 3 | 我是坐地铁来的。 = I came by metro. | 会议都开始十分钟了。 = The meeting started ten minutes ago. | 路上一点儿也没堵车。 = There was no traffic jam at all.
+I 0,6 | 他们是什么关系？ = What is their relationship? | 同事 | 夫妻 | 司机和客人 | 老师和学生
+== p4-diet
+T 对 5 | 男的周末去游泳。 = The man swims at weekends.
+T 错 3 | 男的一开始就不觉得饿。 = The man did not feel hungry from the start.
+T 没说 | 女的今天跑步了。 = The woman went running today.
+O | 男的开始少吃多运动。 = The man starts eating less and exercising more. | 男的饿得睡不着。 = The man is so hungry he does not sleep. | 男的慢慢习惯了。 = The man slowly gets used to it. | 男的瘦了八公斤。 = The man loses eight kilos.
+N 3 | 我晚饭吃很多米饭。 = I eat a lot of rice for dinner. | 你最近瘦了不少啊。 = You have lost a lot of weight lately. | 只吃水果和菜？不会饿吗？ = Only fruit and vegetables? Do you not get hungry?
+I 7 | 男的最后想做什么？ = What does the man suggest at the end? | 跟女的一起跑步 | 不再运动 | 去游泳 | 请女的吃饭
+== p4-concert
+T 对 4 | 女的等了两年。 = The woman waited two years.
+T 错 7 | 男的已经帮女的买到票了。 = The man has already got a ticket for the woman.
+T 没说 | 音乐会在下个星期六。 = The concert is next Saturday.
+O | 票开始在网上卖。 = The tickets go on sale online. | 不到十分钟票就卖完了。 = They sell out in not even ten minutes. | 男的说帮女的问朋友。 = The man says he will ask his friend for her.
+N 3 | 票还有很多，你别担心。 = There are lots of tickets left; you should not worry. | 昨天才开始卖。 = They only went on sale yesterday. | 票是今天开始卖的吧？ = They went on sale today, right?
+I 4,6 | 女的为什么那么想去？ = Why does the woman want to go so much? | 她很喜欢那个歌手 | 票很便宜 | 她朋友也去 | 男的请她去
+== p4-borrowcar
+T 对 0 | 男的要借一天。 = The man wants to borrow it for one day.
+T 错 3 | 车里的油很多。 = There is a lot of petrol in the car.
+T 没说 | 妹妹的新家离男的家很近。 = His sister's new home is close to the man's.
+O | 女的星期五晚上送钥匙。 = The woman brings the key on Friday evening. | 男的出发以前去加油。 = The man fills up before setting off. | 男的帮妹妹搬家。 = The man helps his sister move. | 男的把油加满，还车。 = The man fills the tank and returns the car.
+N 3 | 我要帮妹妹搬家。 = I am helping my sister move. | 那你别借了，我的车不能开。 = Then you should not borrow it; my car does not work. | 现在天气还很热。 = The weather is still very hot now.
+I 1 | 女的愿意借车吗？ = Is the woman willing to lend the car? | 愿意 | 不愿意 | 要男的给钱 | 要跟男的一起去
+== p4-return
+T 对 2 | 女的买了八天了。 = The woman bought it eight days ago.
+T 错 4 | 店里同意还钱。 = The shop agreed to give the money back.
+T 没说 | 那条裙子是红色的。 = The skirt is red.
+O | 女的在网上买了一条裙子。 = The woman buys a skirt online. | 女的发现颜色不一样。 = The woman finds the colour is different. | 女的跟店里联系。 = The woman contacts the shop.
+N 3 | 那你今天就能把钱要回来。 = Then you can get your money back today. | 我已经买了八天了。 = I bought it eight days ago. | 七天以内都可以。 = You can within seven days.
+I 5,6 | 女的最后会怎么做？ = What will the woman do in the end? | 换一条别的颜色的 | 把钱要回来 | 自己留着穿 | 送给朋友
+== p4-hotelroom
+T 对 2 | 男的明天早上要开会。 = The man has a meeting tomorrow morning.
+T 错 5 | 新房间比原来的大。 = The new room is bigger than the old one.
+T 没说 | 宾馆里客人很多。 = There are a lot of guests in the hotel.
+O | 男的打电话说声音太大。 = The man calls to say it is too loud. | 女的帮他找别的房间。 = The woman finds him another room. | 男的搬到十二层。 = The man moves to the 12th floor.
+N 3 | 我明天早上还要开会。 = I have a meeting tomorrow morning. | 电梯旁边很安静啊。 = It is very quiet next to the lift. | 您是哪个房间的客人？ = Which room are you in?
+I 0,1 | 男的现在在哪儿？ = Where is the man now? | 宾馆 | 医院 | 公司 | 机场
+== p4-luggage
+T 对 5 | 箱子到了会送到宾馆。 = The case will be taken to the hotel when it arrives.
+T 错 3 | 箱子已经找到了，在机场里。 = The case has been found; it is in the airport.
+T 没说 | 女的住的宾馆离机场很远。 = The woman's hotel is far from the airport.
+O | 箱子被放到了别的航班上。 = The case is put on another flight. | 女的等了半个多小时。 = The woman waits over half an hour. | 晚上八点箱子到了。 = The case arrives at eight in the evening. | 箱子被送到宾馆。 = The case is taken to the hotel.
+N 4 | 我的箱子已经出来了。 = My case has come out. | 请把您的机票给我看一下。 = Please show me your ticket. | 太好了，箱子找到了。 = Great, the case has been found.
+I 4 | 女的这次来做什么？ = What is the woman here for this time? | 开会 | 旅游 | 看朋友 | 买东西
+== p4-exchange
+T 对 6 | 女的星期二下午没课。 = The woman has no class on Tuesday afternoon.
+T 错 3 | 男的汉语说得非常好。 = The man speaks Chinese very well.
+T 没说 | 女的要去的大学很有名。 = The university the woman is going to is famous.
+O | 男的在网上找人练习汉语。 = The man looks online for someone to practise Chinese with. | 他们决定一个星期见两次。 = They decide to meet twice a week. | 他们在学校的咖啡店见面。 = They meet in the school café.
+N 3 | 我明年要去国外读书。 = I am going abroad to study next year. | 我不想教你外语。 = I do not want to teach you my language. | 你就是那个留学生吧？ = You are that international student, right?
+I 0 | 他们是什么关系？ = What is their relationship? | 刚认识的人 | 老朋友 | 同事 | 老师和学生
+== p4-appointment
+T 对 3 | 星期六上午只有一位医生。 = There is only one doctor on Saturday morning.
+T 错 1 | 明天上午还能挂号。 = Tomorrow morning can still be booked.
+T 没说 | 男的戴眼镜。 = The man wears glasses.
+O | 男的打电话想挂号。 = The man calls to book. | 男的挂了星期六上午的号。 = The man books Saturday morning. | 星期六八点医生开始看病。 = On Saturday the doctor starts at eight.
+N 4 | 明天上午的号已经满了。 = Tomorrow morning is full. | 那我挂明天上午的吧。 = Then I will book tomorrow morning. | 星期六有医生吗？ = Are there doctors on Saturday?
+I 6 | 男的眼睛不舒服，可能是因为什么？ = Why might the man's eyes not feel well? | 看电脑的时间太长 | 睡得太多 | 吃得太辣 | 运动太少
+== p4-umbrella
+T 对 6 | 明天还会下雨。 = It will rain tomorrow too.
+T 错 3 | 男的借给女的那把伞是新的。 = The umbrella the man lends the woman is new.
+T 没说 | 男的家离公司很近。 = The man's home is close to the office.
+O | 上次下雨男的没带伞。 = Last time it rained the man had no umbrella. | 男的在超市又买了一把伞。 = The man buys another umbrella at the supermarket. | 男的借给女的一把伞。 = The man lends the woman an umbrella.
+N 3 | 我只有一把伞，不能借你。 = I have only one umbrella; I cannot lend you one. | 我明天一定还给你。 = I will be sure to give it back to you tomorrow. | 外面没下雨啊。 = It is not raining outside.
+I 5 | 他们最可能在哪儿？ = Where are they most likely to be? | 公司 | 超市 | 家里 | 公园
+== p4-praise
+T 对 2 | 女的上个星期每天都加班。 = The woman worked late every day last week.
+T 错 3 | 材料是女的一个人完成的。 = The woman did it all by herself.
+T 没说 | 女的在这家公司工作了三年。 = The woman has worked at this company for three years.
+O | 女的写了一个星期。 = The woman spends a week writing. | 经理在会上表扬了她写的材料。 = The manager praises her work in the meeting. | 女的下个月去参加会议。 = The woman goes to the meeting next month.
+N 3 | 我只写了一天。 = I only spent a day on it. | 经理表扬了你写的材料。 = The manager praised what you wrote. | 我上个星期没加班。 = I did not work late last week.
+I 6 | 男的觉得女的怎么样？ = What does the man think of the woman? | 很有能力 | 经验很多 | 写得太慢 | 不应该去开会
+== p4-catsit
+T 对 6 | 女的去南方出差。 = The woman is going south for work.
+T 错 2 | 猫两天吃一次东西就行。 = The cat only needs food every two days.
+T 没说 | 男的也养了一只猫。 = The man has a cat too.
+O | 女的把钥匙给男的。 = The woman gives the man the key. | 女的去南方出差。 = The woman goes south for work. | 男的每天给猫吃的。 = The man feeds the cat every day.
+N 3 | 我下个星期要出差五天。 = I am going away for work for five days next week. | 对不起，我没时间帮你。 = Sorry, I have no time to help you. | 要怎么照顾？ = How should I look after them?
+I 3,4 | 他们最可能是什么关系？ = What is their most likely relationship? | 邻居 | 夫妻 | 一起住的人 | 医生和病人
+== p4-overtime
+T 对 0 | 现在八点了。 = It is eight o'clock now.
+T 错 5 | 男的已经吃过晚饭了。 = The man has already had dinner.
+T 没说 | 男的每天开车上班。 = The man drives to work every day.
+O | 男的这个月几乎每天加班。 = The man works late almost every day this month. | 女的给男的打电话。 = The woman calls the man. | 男的十点以前回家。 = The man gets home before ten.
+N 3 | 我今天不加班，马上回家。 = I am not working late today; I am coming home now. | 你今天又要加班吗？ = Are you working late again today? | 这个月我只加了一次班。 = I have only worked late once this month.
+I 2,6 | 女的对男的怎么样？ = How does the woman feel about the man? | 很关心他 | 很生气 | 不关心他 | 想让他换工作
+== p4-sofa
+T 对 6 | 小一点儿的沙发质量很好。 = The smaller sofa is good quality.
+T 错 7 | 他们今天就买了沙发。 = They bought the sofa today.
+T 没说 | 他们刚搬了新家。 = They have just moved house.
+O | 他们看了第一个沙发。 = They look at the first sofa. | 女的问了打折的事。 = The woman asks about a discount. | 他们周末来买沙发。 = They come back at the weekend to buy the sofa.
+N 3 | 你看这个沙发怎么样？ = What do you think of this sofa? | 我们的客厅很大，放得下。 = Our living room is big; it will fit. | 那边没有沙发啊。 = There is no sofa over there.
+I 6,7 | 男的为什么同意了？ = Why does the man agree? | 女的说得对 | 沙发便宜了 | 他喜欢那个颜色 | 他不想再找了
+== p4-graduate
+T 对 0 | 他们快要毕业了。 = They are about to graduate.
+T 错 5 | 女的对研究很感兴趣。 = The woman is very interested in research.
+T 没说 | 男的已经找到工作了。 = The man has already found a job.
+O | 男的问女的找到工作了吗。 = The man asks if the woman has found a job. | 女的说父母希望她读研究生。 = The woman says her parents want her to do graduate study. | 男的让她跟父母好好谈谈。 = The man tells her to have a good talk with her parents.
+N 4 | 你找到工作了吗？ = Have you found a job? | 我父母希望我读研究生。 = My parents hope I will do graduate study. | 那你就先工作吧，你父母也同意。 = Then work first; your parents agree too.
+I 6 | 女的最可能先做什么？ = What is the woman most likely to do first? | 跟父母谈谈 | 马上出国 | 去当老师 | 去读研究生
+== p4-driving
+T 对 1 | 女的不是第一次考试。 = It was not the woman's first test.
+T 错 5 | 老师说她开车开得不好。 = Her teacher says her driving is not good.
+T 没说 | 女的买了新车。 = The woman has bought a new car.
+O | 女的学了两个月开车。 = The woman learns to drive for two months. | 女的昨天考试没通过。 = The woman does not pass her test yesterday. | 女的两个星期以后再考。 = The woman takes it again in two weeks.
+N 3 | 我昨天通过了！ = I passed yesterday! | 你学得怎么样了？ = How is your learning going? | 我还没开始学。 = I have not started learning yet.
+I 5 | 女的最大的问题是什么？ = What is the woman's biggest problem? | 太紧张 | 开得不好 | 不认识路 | 练得太少
+== p4-beach
+T 对 6 | 星期天下午可能会下大雨。 = It may rain heavily on Sunday afternoon.
+T 错 3 | 他们打算中午去游泳。 = They plan to swim at noon.
+T 没说 | 他们开车去海边。 = They are driving to the sea.
+O | 他们早上就去海边。 = They go to the sea in the morning. | 中午在宾馆休息。 = They rest at the hotel at noon. | 下午四点以后再去海边。 = They go back to the sea after four in the afternoon.
+N 3 | 周末很凉快，不用担心。 = It will be cool at the weekend; do not worry. | 去啊，正好可以游泳。 = Of course; it is perfect for swimming. | 上次你的脸一点儿也没疼。 = Last time your face did not hurt at all.
+I 2 | 女的为什么不太想去？ = Why is the woman not keen to go? | 怕太阳太大 | 不会游泳 | 海边太远 | 没有时间
+== p4-lastbus
+T 对 0 | 男的晚了五分钟。 = The man is five minutes late.
+T 错 6 | 男的最后打车回家了。 = The man took a taxi home in the end.
+T 没说 | 女的家离公司很远。 = The woman's home is far from the office.
+O | 男的喝了很多。 = The man drinks a lot. | 最后一班车走了。 = The last bus leaves. | 男的住在女的家。 = The man stays at the woman's place. | 他们一起去公司。 = They go to the office together.
+N 3 | 那你怎么回去？ = Then how will you get back? | 最后一班车还没走。 = The last bus has not left yet. | 打车只要十块钱。 = A taxi is only ten kuai.
+I 2,3 | 女的为什么让男的住在她那儿？ = Why does the woman invite the man to stay at her place? | 打车太贵了 | 她怕一个人在家 | 她家很大 | 她明天要早起
+== p4-aircon
+T 对 4 | 女的晚上睡不着。 = The woman cannot sleep at night.
+T 错 2 | 空调上个月就坏了。 = The air conditioner broke last month.
+T 没说 | 女的家住在一楼。 = The woman lives on the ground floor.
+O | 空调用了五六年。 = The air conditioner is used for five or six years. | 这两天空调突然不凉了。 = These last two days it suddenly stops being cold. | 师傅明天上午来修。 = The repairman comes tomorrow morning.
+N 4 | 我家的空调用了五六年了。 = I have had my air conditioner for five or six years. | 今天的安排都满了。 = Today is fully booked. | 我家的空调很好，不用修了。 = My air conditioner is fine; it does not need fixing.
+I 0 | 男的是做什么的？ = What does the man do? | 修空调的 | 卖空调的 | 房东 | 医生
+== p4-sonphone
+T 对 3 | 他们打算跟儿子商量。 = They plan to talk it over with their son.
+T 错 6 | 吃饭的时候可以看手机。 = Phones are allowed at meals.
+T 没说 | 儿子今年十五岁。 = The son is fifteen this year.
+O | 儿子每天玩手机玩到很晚。 = The son is on his phone until late every night. | 儿子的成绩下降了。 = The son's grades drop. | 他们决定跟儿子商量。 = They decide to talk it over with their son.
+N 3 | 儿子的成绩提高了不少。 = Our son's grades have gone up a lot. | 我没发现他玩手机。 = I have not noticed him using his phone. | 儿子最近每天玩手机玩到很晚。 = Our son has been on his phone until late every night.
+I 0 | 他们是什么人？ = Who are they? | 儿子的爸爸妈妈 | 儿子的老师 | 儿子的同学 | 邻居
+== p4-parttime
+T 对 1 | 男的一个月能赚一千多。 = The man can earn over 1,000 a month.
+T 错 3 | 男的每天都去咖啡店。 = The man goes to the café every day.
+T 没说 | 女的以前也在咖啡店工作过。 = The woman has worked in a café before.
+O | 男的开始在咖啡店打工。 = The man starts working at the café. | 男的学会了做咖啡。 = The man learns to make coffee. | 男的帮女的问经理。 = The man asks the manager for the woman.
+N 3 | 不影响学习吗？ = Does it not affect your studies? | 我每天都去，没时间学习了。 = I go every day; I have no time to study. | 我还没开始打工。 = I have not started working yet.
+I 6 | 女的为什么问店里还要不要人？ = Why does the woman ask if the café needs anyone? | 她也想打工 | 她想去喝咖啡 | 她是经理 | 她想买那个店
+== p4-lostdog
+T 对 3 | 那只小狗在跟孩子玩。 = The dog was playing with children.
+T 错 3 | 男的看到小狗跑进了超市。 = The man saw the dog run into a supermarket.
+T 没说 | 小狗三岁了。 = The dog is three years old.
+O | 小狗跑出去了。 = The dog runs out. | 小狗在公园门口跟孩子玩。 = The dog plays with children at the park gate. | 女的去公园找小狗。 = The woman goes to the park to look for it.
+N 3 | 是我家的，刚才跑出去了。 = It is from my home; it ran out just now. | 黑色的？我没看见。 = Black? I have not seen it. | 它没穿衣服吧？ = It is not wearing anything, is it?
+I 0 | 女的开始的时候心情怎么样？ = How does the woman feel at the start? | 很着急 | 很高兴 | 很生气 | 很轻松
+== p4-fishrecipe
+T 对 6 | 女的把方法都记下来了。 = The woman has written the method down.
+T 错 1 | 爸爸说做鱼很难。 = Dad says cooking fish is hard.
+T 没说 | 朋友们明天来女的家。 = The friends are coming to the woman's home tomorrow.
+O | 把鱼洗干净。 = Wash the fish. | 放一点儿盐。 = Add a little salt. | 把鱼放进热油里。 = Put the fish in the hot oil.
+N 3 | 先把鱼洗干净。 = First wash the fish. | 然后呢？ = And then? | 做鱼太难了，你别做了。 = Fish is too hard to cook; you should not do it.
+I 0 | 他们是什么关系？ = What is their relationship? | 爸爸和女儿 | 夫妻 | 同事 | 朋友
+== p4-bookclub
+T 对 2 | 女的觉得后面越来越精彩。 = The woman thinks it gets more and more exciting.
+T 错 6 | 他们在咖啡店讨论。 = They will discuss it in a café.
+T 没说 | 男的读过那个作者别的书。 = The man has read other books by that author.
+O | 男的开始看那本小说。 = The man starts reading the novel. | 男的今天晚上继续看。 = The man keeps reading this evening. | 他们下个星期五讨论。 = They discuss it next Friday.
+N 3 | 我已经看完了。 = I have already finished it. | 后面越来越精彩。 = It gets more and more exciting later on. | 前面很精彩，后面很无聊。 = The beginning is exciting and the end is boring.
+I 2 | 女的想让男的做什么？ = What does the woman want the man to do? | 把书看完 | 别看了 | 买一本新书 | 写一本书
+== p4-printer
+T 对 4 | 女的十分钟以后要开会。 = The woman has a meeting in ten minutes.
+T 错 2 | 打印机里没纸了。 = There is no paper left in the printer.
+T 没说 | 男的是公司的经理。 = The man is the company's manager.
+O | 女的给打印机加了纸。 = The woman puts paper in the printer. | 男的把里面的纸拿出来。 = The man takes the sheet out. | 材料打出来了。 = The documents print.
+N 3 | 是不是没纸了？ = Is there no paper left? | 那你再加一点儿纸吧。 = Then you put some more paper in. | 我刚加的纸。 = I just put paper in.
+I 6 | 女的觉得男的怎么样？ = What does the woman think of the man? | 什么都会 | 什么都不会 | 太慢了 | 不爱帮忙
