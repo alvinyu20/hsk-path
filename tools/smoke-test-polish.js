@@ -81,6 +81,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.waitForTimeout(200);
   let said = await page.evaluate(() => window.__said.slice());
   check(said.includes('ai0'), 'opening a practice script plays the first line by itself (' + said.join(',') + ')');
+  await page.evaluate(() => { window.shanlu.spRate('g'); }); await page.waitForTimeout(50);   // Play a Part: say you caught her line first
   await page.evaluate(() => window.shanlu.sayIt()); await page.waitForTimeout(100);
   said = await page.evaluate(() => window.__said.slice());
   check(said.includes('ai1'), 'after you say your line the next line plays by itself even with the text showing');

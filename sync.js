@@ -53,6 +53,7 @@
     return out;
   }
   function unionObj(a, b) { const o = Object.assign({}, a || {}); Object.keys(b || {}).forEach(k => { if (b[k]) o[k] = b[k]; }); return o; }
+  function latestObj(a, b) { const v = (x) => (x === true ? 1 : Number(x) || 0); const o = Object.assign({}, a || {}); Object.keys(b || {}).forEach(k => { if (b[k] && v(b[k]) > v(o[k])) o[k] = b[k]; }); return o; }
   function maxObj(a, b) { const o = Object.assign({}, a || {}); Object.keys(b || {}).forEach(k => { o[k] = Math.max(o[k] || 0, b[k] || 0); }); return o; }
   function sumObj(o) { let t = 0; Object.keys(o || {}).forEach(k => { t += Number(o[k]) || 0; }); return t; }
 
@@ -89,7 +90,7 @@
     // grammar points: each point's own record; the one answered most recently wins (ties settle the same way on every device)
     out.gpt = {};
     Object.keys(Object.assign({}, a.gpt || {}, b.gpt || {})).forEach(id => { const x = (a.gpt || {})[id], y = (b.gpt || {})[id]; out.gpt[id] = !x ? y : !y ? x : ((x.at || 0) !== (y.at || 0) ? ((x.at || 0) > (y.at || 0) ? x : y) : (JSON.stringify(x) >= JSON.stringify(y) ? x : y)); });
-    out.sres = unionObj(a.sres, b.sres);
+    out.sres = latestObj(a.sres, b.sres);   // a scene's receipt: true (old) or the time it was done; the later one counts (Start over in Settings compares it)
     out.misses = maxObj(a.misses, b.misses);
     out.mbest = maxObj(a.mbest, b.mbest);
     const n = Math.max((a.clipBest || []).length, (b.clipBest || []).length);

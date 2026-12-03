@@ -1,0 +1,82 @@
+# pending
+# Play a Part (2 Dec 2026): questions at the end about what the other person said (tools/listen_more.py says the format).
+
+== interview
+Q 1 | 她问你有没有什么？ = What does she ask if you have? | 工作经验 | 护照 | 汽车 | 孩子
+Q 2 | 她问你为什么想做什么？ = What does she ask why you want to do? | 来他们公司 | 换工作 | 去国外 | 学汉语
+Q 3 | 她问你对什么有什么要求？ = What does she ask about your expectations for? | 工资 | 时间 | 同事 | 地点
+
+== rent
+Q 1 | 房租本来一个月多少钱？ = What was the rent at first? | 三千块 | 两千八百块 | 两千块 | 三千五百块
+Q 2 | 最后房租是多少？ = What is the rent in the end? | 两千八百块 | 三千块 | 两千五百块 | 三千二百块
+Q 4 | 你什么时候可以搬进来？ = When can you move in? | 下个星期一 | 明天 | 下个月 | 这个周末
+
+== parcel
+Q 2 | 寄这个快递要多少钱？ = How much does it cost to send? | 三十块 | 十三块 | 五十块 | 二十块
+Q 3 | 快递什么时候能到？ = When will it arrive? | 明天 | 后天 | 今天 | 下个星期
+Q 4 | 可以怎么付钱？ = How can you pay? | 用手机 | 只能给现金 | 用银行卡 | 明天再付
+
+== late
+Q 0 | 他们等了你多长时间？ = How long did they wait for you? | 半个小时 | 一个小时 | 十分钟 | 两个小时
+Q 1 | 她为什么不高兴？ = Why is she unhappy? | 你没有提前打电话 | 你没有带礼物 | 你穿错了衣服 | 你忘了她的名字
+Q 4 | 活动什么时候开始？ = When does the event start? | 现在就要开始了 | 一个小时以后 | 已经结束了 | 明天
+
+== booking
+Q 2 | 星期六晚上几点以后才有座位？ = After what time are tables free on Saturday evening? | 七点 | 六点半 | 八点 | 六点
+Q 2 | 为什么六点半没有座位？ = Why is there no table at half past six? | 很多人聚餐 | 餐厅六点关门 | 厨师不在 | 餐厅在装修
+Q 3 | 餐厅给你们什么？ = What does the restaurant give you? | 打折 | 免费的菜 | 免费的饮料 | 一个大房间
+
+== visa
+Q 1 | 她让你给她什么？ = What does she ask you to give her? | 护照和照片 | 钱和照片 | 机票和护照 | 地址和电话
+Q 3 | 签证一般要多长时间？ = How long does a visa usually take? | 一个星期 | 一个月 | 三天 | 两个星期
+Q 3 | 通过以后他们会怎么做？ = What will they do once it is approved? | 给你打电话 | 给你发信 | 让你再来一次 | 把护照寄给你
+
+== coach
+Q 0 | 她是你的什么人？ = Who is she to you? | 教练 | 医生 | 同事 | 老师
+Q 2 | 她说你每天可以跑多长时间？ = How long does she say you can run each day? | 三十分钟 | 一个小时 | 十分钟 | 两个小时
+Q 3 | 她说运动可以让人怎么样？ = What does she say exercise can do? | 放松 | 变胖 | 很累 | 生病
+
+== cheer
+Q 0 | 她为什么紧张？ = Why is she nervous? | 明天有考试 | 明天要面试 | 明天要坐飞机 | 明天要搬家
+Q 2 | 她问你什么？ = What does she ask you? | 今天晚上应该怎么复习 | 你明天考不考试 | 你想吃什么 | 你住在哪儿
+Q 3 | 考完以后她想做什么？ = What does she want to do after the exam? | 一起吃饭 | 一起旅游 | 去睡觉 | 去看电影
+
+== neighbour
+Q 2 | 他们家为什么声音大？ = Why are they being loud? | 在给朋友过生日 | 在看电影 | 在搬家 | 在打扫卫生
+Q 0 | 她开门的时候问你什么？ = What does she ask you when she opens the door? | 你找谁 | 你几岁 | 你住在哪儿 | 你吃饭了吗
+Q 4 | 最后她说什么？ = What does she say at the end? | 晚安 | 再见 | 生日快乐 | 对不起
+
+== dayoff
+Q 1 | 经理问你什么？ = What does the manager ask you? | 是不是家里有事 | 是不是生病了 | 是不是想换工作 | 是不是太累了
+Q 2 | 经理担心什么？ = What is the manager worried about? | 你手上的工作 | 你妈妈的身体 | 你的工资 | 你的同事
+Q 4 | 经理最后说什么？ = What does the manager say at the end? | 希望你妈妈一切都好 | 下个星期别来上班了 | 下次别请假了 | 你要加班
+
+== gym
+Q 1 | 一年的卡多少钱？ = How much is a year's card? | 两千五百块 | 三百块 | 三千块 | 两千块
+Q 2 | 她建议你先怎么做？ = What does she suggest you do first? | 先办一个月试试 | 先办一年的 | 先跑步 | 先去看医生
+Q 3 | 第一次课怎么样？ = What about the first lesson? | 免费 | 很贵 | 要一个小时 | 在明天上午
+
+== tour
+Q 1 | 她问你对什么有要求？ = What does she ask about your requirements for? | 宾馆 | 飞机 | 饭菜 | 天气
+Q 2 | 每人多少钱？ = How much is it per person? | 八千块 | 六千五百块 | 一千五百块 | 四千块
+Q 4 | 什么时候要先交一半的钱？ = When do you pay the first half? | 现在 | 出发以前 | 回来以后 | 九月
+
+== parcel-bad
+Q 1 | 快递最快什么时候能到？ = When can the parcel arrive at the earliest? | 后天 | 明天 | 今天 | 下个星期
+Q 2 | 更快的要多付多少钱？ = How much extra is the faster service? | 五十块 | 十五块 | 一百块 | 三十块
+Q 3 | 你写的电话号码有什么问题？ = What is wrong with the phone number you wrote? | 少写了一位 | 多写了一位 | 写错了名字 | 写得太小了
+
+== booking-bad
+Q 1 | 星期六晚上为什么不能订？ = Why can you not book for Saturday evening? | 已经订满了 | 餐厅关门 | 人太少了 | 厨师生病了
+Q 2 | 她说什么时候还有座位？ = When does she say there are tables? | 星期天晚上 | 星期六中午 | 星期五晚上 | 下个星期六
+Q 3 | 她让你问好了以后做什么？ = What does she ask you to do after asking? | 再给他们打电话 | 直接来餐厅 | 先交钱 | 发短信
+
+== movehelp
+Q 1 | 她说那个箱子怎么样？ = What does she say about that box? | 够重的 | 很轻 | 很漂亮 | 太大了
+Q 2 | 她问书和衣服怎么样？ = What does she ask about the books and clothes? | 放不放在一起 | 要不要扔 | 是不是新的 | 是谁的
+Q 3 | 她想什么时候再搬？ = When does she suggest finishing the move? | 明天 | 今天晚上 | 下个星期 | 周末
+
+== oldphone
+Q 0 | 公司给的手机有什么问题？ = What is wrong with the company phone? | 太慢了 | 太贵了 | 太大了 | 不能打电话
+Q 1 | 那个手机不能做什么？ = What can that phone not do? | 发照片 | 打电话 | 发短信 | 上网听音乐
+Q 3 | 她觉得明年会怎么样？ = What does she think might happen next year? | 公司会换新手机 | 她会换工作 | 公司会给她钱 | 公司会关门

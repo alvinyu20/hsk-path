@@ -41,6 +41,7 @@ if (SPEAK) {
   SPEAK.scenarios.forEach(s => {
     s.ai.forEach((e, i) => { add('scenario:' + s.id + ':ai' + i, e.zh, e.py, e.en); if (e.alt) add('scenario:' + s.id + ':ai' + i + ':alt', e.alt.zh, e.alt.py, e.alt.en); });
     s.you.forEach((e, i) => { add('scenario:' + s.id + ':you' + i, e.zh, e.py, e.en); if (e.alt) add('scenario:' + s.id + ':you' + i + ':alt', e.alt.zh, e.alt.py, e.alt.en); });
+    (s.qs || []).forEach((q, i) => { add('scenario:' + s.id + ':q' + i, q.zh, q.py, q.en); q.opts.forEach((o, j) => add('scenario:' + s.id + ':q' + i + ':opt' + j, o.zh, o.py, '', { levelOnly: true })); });
   });
   SPEAK.phrases.forEach((e, i) => add('phrase:' + i, e.zh, e.py, e.en));
 }
@@ -51,6 +52,10 @@ if (SPEAK) {
     add('passage:' + p.id + ':q' + i, q.zh, q.py, q.en);
     q.opts.forEach((o, j) => add('passage:' + p.id + ':q' + i + ':opt' + j, o.zh, o.py, '', { levelOnly: true }));
   });
+  (p.tf || []).forEach((t, i) => add('passage:' + p.id + ':tf' + i, t.zh, t.py, t.en));
+  (p.order || []).forEach((o, i) => add('passage:' + p.id + ':order' + i, o.zh, o.py, o.en));
+  if (p.next) p.next.opts.forEach((o, i) => add('passage:' + p.id + ':next' + i, o.zh, o.py, o.en));
+  (p.infer || []).forEach((q, i) => { add('passage:' + p.id + ':infer' + i, q.zh, q.py, q.en); q.opts.forEach((o, j) => add('passage:' + p.id + ':infer' + i + ':opt' + j, o.zh, o.py, '', { levelOnly: true })); });
 });
 if (LISTEN) {
   LISTEN.clips.forEach((c, i) => {

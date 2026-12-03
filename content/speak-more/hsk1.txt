@@ -1,0 +1,65 @@
+# pending
+# Play a Part (2 Dec 2026): questions at the end about what the other person said (tools/listen_more.py says the format).
+
+== cafe
+Q 1 | 她问你想喝什么茶？ = What tea does she ask if you want? | 热茶 | 冷茶 | 很多茶 | 中国茶
+Q 3 | 你要给她多少钱？ = How much do you have to pay her? | 十块 | 三块 | 五块 | 八块
+Q 2 | 她还问你什么？ = What else does she ask you? | 想不想吃东西 | 想不想喝水 | 你叫什么名字 | 你几点回家
+
+== intro
+Q 2 | 她是做什么的？ = What does she do? | 医生 | 老师 | 学生 | 在公司工作
+Q 3 | 她说你的汉语怎么样？ = What does she say about your Chinese? | 很好 | 不好 | 有点儿不好 | 她不认识
+Q 1 | 她问了你什么？ = What did she ask you? | 你在哪儿工作 | 你在哪儿住 | 你在哪儿学习 | 你在哪儿吃饭
+
+== shop
+Q 1 | 第一件衣服多少钱？ = How much is the first item? | 一百块 | 八十块 | 十块 | 三百块
+Q 2 | 第二件衣服多少钱？ = How much is the second item? | 八十块 | 一百块 | 十八块 | 八百块
+Q 1 | 她说第一件衣服怎么样？ = What does she say about the first item? | 很好看 | 很便宜 | 很大 | 不好看
+
+== where
+Q 1 | 医院在哪儿？ = Where is the hospital? | 在学校那边 | 在商店里 | 在家里 | 在飞机上
+Q 2 | 她说你可以怎么去？ = How does she say you can go? | 坐出租车 | 坐飞机 | 坐火车 | 开车
+
+== family
+Q 0 | 她第一个问题是什么？ = What is her first question? | 你家有几口人 | 你叫什么名字 | 你在哪儿工作 | 你几岁
+Q 2 | 她问你哥哥什么？ = What does she ask about your brother? | 做什么工作 | 几岁了 | 在哪儿住 | 喜欢什么
+Q 3 | 她问你的家人怎么样？ = What does she ask about your family? | 都很好吧 | 都在家吧 | 都在工作吧 | 都在学习吧
+
+== plan
+Q 1 | 她想明天做什么？ = What does she want to do tomorrow? | 看电影 | 买衣服 | 喝茶 | 去医院
+Q 2 | 她说几点去？ = What time does she say? | 下午三点 | 上午三点 | 下午四点 | 晚上八点
+Q 3 | 你们在哪儿见？ = Where are you meeting? | 电影院 | 学校 | 商店 | 她家
+
+== phone
+Q 1 | 你朋友的妈妈在哪儿？ = Where is your friend's mum? | 在公司工作 | 在家 | 在医院 | 在商店
+Q 2 | 她妈妈几点下班？ = What time does her mum finish work? | 六点 | 五点 | 七点 | 九点
+Q 0 | 电话里的人问你什么？ = What does the person on the phone ask you? | 你是谁 | 你在哪儿 | 你几点回家 | 你想吃什么
+
+== weather
+Q 1 | 她问你想不想喝什么？ = What does she offer you to drink? | 热茶 | 冷水 | 牛奶 | 热水
+Q 3 | 她说明天天气怎么样？ = What does she say about tomorrow's weather? | 很好 | 很冷 | 下雨 | 很热
+Q 2 | 她问你喜欢什么？ = What does she ask whether you like? | 冷的天气 | 热茶 | 下雨 | 看电影
+
+== fruit
+Q 1 | 她问你什么？ = What does she ask you? | 要几个 | 要大的还是小的 | 想喝什么 | 几点回家
+Q 3 | 你给她钱，她问什么？ = When you pay, what does she ask? | 你还想买什么 | 你要几个 | 你叫什么名字 | 你家在哪儿
+
+== visit
+Q 3 | 你朋友家有几口人？ = How many people are in your friend's family? | 四口 | 三口 | 五口 | 两口
+Q 4 | 她哥哥在哪儿？ = Where is her brother? | 在学校 | 在家 | 在公司 | 在医院
+Q 0 | 你来了，她请你做什么？ = When you arrive, what does she ask you to do? | 坐 | 喝茶 | 吃饭 | 看书
+
+== cafe-bad
+Q 1 | 今天能喝茶吗？ = Can you have tea today? | 不能，没有茶了 | 能，茶很好喝 | 能，十块钱 | 不能，茶太贵了
+Q 3 | 水多少钱？ = How much is the water? | 三块 | 十块 | 两块 | 五块
+Q 4 | 你的钱在家里，她说什么？ = Your money is at home; what does she say? | 明天给她 | 现在回家 | 不能喝了 | 去找朋友
+
+== shop-bad
+Q 1 | 第一件衣服多少钱？ = How much is the first item? | 三百块 | 两百块 | 一百块 | 八十块
+Q 2 | 她说有没有便宜的？ = Does she say there are cheaper ones? | 没有，都是三百块 | 有，一百块 | 有，八十块 | 有，两百块
+Q 3 | 她说那件衣服现在多少钱？ = How much does she say the item is now? | 两百块 | 三百块 | 一百块 | 八十块
+
+== newstudent
+Q 1 | 她问你会不会什么？ = What does she ask if you can do? | 说汉语 | 写汉字 | 开车 | 做饭
+Q 3 | 汉语课在哪儿？ = Where is the Chinese class? | 在那边 | 在家里 | 在医院 | 在商店
+Q 4 | 她想知道你的什么？ = What does she want to know about you? | 名字 | 几岁 | 家在哪儿 | 喜欢什么

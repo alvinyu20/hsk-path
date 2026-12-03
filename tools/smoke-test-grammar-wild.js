@@ -47,7 +47,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   // a speaking chat: the Grammar toggle there is the same switch
   const sc = await page.evaluate(() => { const D = window.SHANLU_GSPOTS; const ids = (window.HSK1_SPEAK.scenarios || []).map(x => x.id); return ids.find(id => D.s[id] && D.s[id]['ai.0']); });
-  await page.evaluate((id) => { const s = window.shanlu; const i = window.HSK1_SPEAK.scenarios.findIndex(x => x.id === id); s.go('speak'); s.pickScenario(i); s.setState({ sturn: 2 }); }, sc);
+  await page.evaluate((id) => { const s = window.shanlu; const i = window.HSK1_SPEAK.scenarios.findIndex(x => x.id === id); s.go('speak'); s.pickScenario(i); s.setState({ sturn: 2, srate: { 0: 'g', 1: 'g', 2: 'g' } }); }, sc);   // Play a Part: her lines show once rated
   await page.waitForSelector('.msgs button.gs', { timeout: 5000 });
   check(await page.locator('.msgs button.gs').count() > 0, 'a speaking chat underlines its grammar too (' + sc + ')');
   await page.locator('.gs-tog', { hasText: 'Grammar' }).click();

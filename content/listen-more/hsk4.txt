@@ -1,0 +1,262 @@
+# pending
+# More question types for the HSK 4 listening passages (tools/listen_more.py says the format).
+
+== p4-neighbour
+T 对 3 | 超市晚上十一点才关门。 = The supermarket does not close until eleven at night.
+T 错 1 | 男的刚搬来不久。 = The man moved in recently.
+T 没说 | 女的一个人住。 = The woman lives alone.
+O | 女的搬到男的对面。 = The woman moves in opposite the man. | 女的问附近哪儿有超市。 = She asks where there is a supermarket nearby. | 女的问垃圾应该放在哪儿。 = She asks where the rubbish goes.
+N 3 | 附近没有超市，你要坐车去。 = There is no supermarket nearby; you have to take a bus. | 我也是刚搬来的，不太清楚。 = I just moved here too; I am not sure. | 垃圾放在楼下。 = Rubbish goes downstairs.
+I 1,6 | 男的给人的感觉怎么样？ = What impression does the man give? | 很热情，愿意帮助别人 | 不太想说话 | 对女的很不满意 | 很着急
+
+== p4-interview
+T 对 1 | 男的回答问题回答得很流利。 = The man answered the questions fluently.
+T 错 5 | 男的已经知道面试的结果了。 = The man already knows the result of the interview.
+T 没说 | 男的现在的工作也要经常加班。 = The man's current job also means a lot of overtime.
+O | 男的去面试了。 = The man goes to an interview. | 经理问了他很多问题。 = The manager asks him a lot of questions. | 公司下个星期通知他结果。 = The company will tell him the result next week.
+N 3 | 一样，没有比现在的高。 = The same; not higher than now. | 我还没去面试。 = I have not been to the interview yet. | 经理不在公司。 = The manager is not in the office.
+I 2,3 | 那家公司的工作有什么好的地方？ = What is good about the job at that company? | 工资高 | 不用加班 | 离家近 | 工作很轻松
+
+== p4-rent
+T 对 3 | 家具都是新的。 = The furniture is all new.
+T 错 1 | 水电费在房租里。 = Water and electricity are included in the rent.
+T 没说 | 房子在十楼。 = The flat is on the tenth floor.
+O | 男的问房租多少钱。 = The man asks how much the rent is. | 男的问离地铁站远不远。 = He asks if it is far from the metro. | 女的说跟房东说一下。 = She says she will tell the landlord.
+N 4 | 有点儿远，要坐公交车。 = A bit far; you need the bus. | 你要看房子吗？ = Do you want to see the flat? | 厨房也很大。 = The kitchen is big too.
+I 6,7 | 女的最可能是谁？ = Who is the woman most likely? | 帮房东租房子的人 | 男的同事 | 男的邻居 | 房东的孩子
+
+== p4-flight
+T 对 1 | 现在是一点半。 = It is half past one now.
+T 错 3 | 高速上车很多。 = There is a lot of traffic on the motorway.
+T 没说 | 女的要回北方。 = The woman is going back north.
+O | 女的说她要赶下午三点的航班。 = The woman says she has to catch a three in the afternoon flight. | 师傅说他走高速。 = The driver says he will take the motorway. | 师傅说一定来得及。 = The driver says they will definitely make it.
+N 3 | 那我们走小路吧，小路更快。 = Then let us take the small roads; they are quicker. | 你的航班已经起飞了。 = Your flight has already left. | 你明天再走吧。 = You should leave tomorrow instead.
+I 0,1 | 女的现在最可能在哪儿？ = Where is the woman most likely now? | 出租车上 | 飞机上 | 机场里 | 地铁上
+I 4 | 女的为什么这么着急？ = Why is the woman so anxious? | 怕错过航班 | 怕师傅走错路 | 她没带护照 | 她身体不舒服
+
+== p4-online
+T 对 1 | 外套是打折的时候买的。 = The jacket was bought in a sale.
+T 错 4 | 男的上次买的鞋质量很好。 = The shoes the man bought last time were good quality.
+T 没说 | 女的经常在网上买衣服。 = The woman often buys clothes online.
+O | 女的在网上买了一件外套。 = The woman bought a jacket online. | 男的问外套质量怎么样。 = The man asks about the quality. | 男的说他的鞋穿了一个星期就破了。 = He says his shoes broke after a week.
+N 2 | 这么贵！你为什么不在商店买？ = So expensive! Why did you not buy it in a shop? | 我也有一件。 = I have one too. | 网上不能买衣服。 = You cannot buy clothes online.
+I 5 | 女的觉得在网上买东西应该怎么样？ = What does the woman think you should do when buying online? | 先看看别人的看法 | 只买便宜的东西 | 不要买鞋 | 一次多买一些
+
+== p4-checkup
+T 对 3 | 男的体重增加了五公斤。 = The man has put on five kilos.
+T 错 1 | 男的不去健身房，是因为健身房太远。 = The man stopped going to the gym because it is too far.
+T 没说 | 男的每天晚上十点下班。 = The man finishes work at ten every night.
+O | 男的去体检。 = The man has a check-up. | 女的问他体检的结果。 = The woman asks him about the result. | 男的决定从今天开始散步。 = He decides to start walking from today.
+N 3 | 医生说我很健康，不用运动。 = The doctor said I am healthy and need not exercise. | 我还没去体检。 = I have not had the check-up yet. | 我每天都去健身房。 = I go to the gym every day.
+I 1,3 | 男的为什么胖了？ = Why has the man put on weight? | 工作太忙，没时间运动 | 他每天吃太多水果 | 他生病了 | 他睡得太多
+
+== p4-meeting
+T 对 3 | 会议还在三楼的会议室。 = The meeting is still in the third-floor meeting room.
+T 错 3 | 会议还是上午九点开。 = The meeting is still at nine in the morning.
+T 没说 | 经理不能参加明天的会议。 = The manager cannot come to tomorrow's meeting.
+O | 男的问明天的会议还开不开。 = The man asks if tomorrow's meeting is still on. | 女的说会议推迟到下星期三。 = The woman says the meeting is moved to next Wednesday. | 女的让男的打印调查结果。 = She asks him to print the survey results.
+N 3 | 还是上午九点，但是地点改了。 = Still nine in the morning, but the place has changed. | 会议已经开完了。 = The meeting is already over. | 我不知道会议的时间。 = I do not know the time of the meeting.
+I 0,5 | 男的和女的最可能是什么关系？ = What are they most likely to each other? | 同事 | 老师和学生 | 医生和病人 | 邻居
+
+== p4-misunderstanding
+T 对 4 | 男的那天在飞机上。 = The man was on a plane that day.
+T 错 3 | 男的忘了小明的生日。 = The man forgot Xiaoming's birthday.
+T 没说 | 男的给小明买了生日礼物。 = The man bought Xiaoming a birthday present.
+O | 小明过生日。 = Xiaoming has his birthday. | 小明以为男的忘了他的生日。 = Xiaoming thinks the man forgot his birthday. | 男的跟小明道歉。 = The man apologises to Xiaoming.
+N 5 | 那他为什么还在生气？ = Then why is he still angry? | 你那天为什么关机？ = Why was your phone off that day? | 你忘了他的生日吗？ = Did you forget his birthday?
+I 1,6 | 男的和小明现在的关系怎么样？ = How are the man and Xiaoming getting on now? | 已经和好了 | 还在生气 | 不再是朋友了 | 还没见面
+
+== p4-scholarship
+T 对 1 | 女的拿到了奖学金。 = The woman got a scholarship.
+T 错 5 | 奖学金能付全部的学费。 = The scholarship covers all the fees.
+T 没说 | 女的学校在中国南方。 = The woman's university is in the south of China.
+O | 女的申请了大学。 = The woman applied to a university. | 女的拿到了奖学金。 = She got a scholarship. | 女的打算打工赚剩下的学费。 = She plans to work part-time for the rest of the fees.
+N 3 | 我学数学，我将来想当医生。 = I am studying maths; I want to be a doctor. | 我还没申请。 = I have not applied yet. | 学费太贵了，我不去了。 = The fees are too high; I am not going.
+I 3,5 | 女的是一个怎么样的人？ = What kind of person is the woman? | 很努力 | 很懒 | 不喜欢学习 | 很着急
+
+== p4-plastic
+T 对 3 | 超市的袋子要几毛钱。 = The supermarket's bags cost a few mao.
+T 错 4 | 女的觉得问题是袋子太贵。 = The woman thinks the problem is that bags are expensive.
+T 没说 | 女的每次去超市都带三个袋子。 = The woman takes three bags to the supermarket every time.
+O | 男的忘记带袋子了。 = The man forgot to bring a bag. | 男的在超市买了袋子。 = He bought a bag at the supermarket. | 男的说以后把袋子放在车里。 = He says he will keep bags in the car.
+N 4 | 对，几毛钱也是钱，太贵了。 = Right, a few mao is still money; too expensive. | 那你再买十个吧。 = Then you should buy ten more. | 超市今天不开门。 = The supermarket does not open today.
+I 2,4 | 女的为什么不想用超市的袋子？ = Why does the woman not want supermarket bags? | 为了保护环境 | 为了省钱 | 因为袋子不好看 | 因为袋子太小
+
+== p4-forest
+T 对 3 | 周末最冷的时候是零下三摄氏度。 = At its coldest the weekend will be 3 degrees below 0.
+T 错 1 | 新闻说周末会很热。 = The news says the weekend will be hot.
+T 没说 | 森林公园离他们家很远。 = The forest park is far from their home.
+O | 男的说周末去森林公园。 = The man suggests going to the forest park. | 女的说周末要降温。 = The woman says it will get colder. | 他们决定星期六早上八点出发。 = They decide to leave at eight on Saturday morning.
+N 4 | 那我们别去了，在家看电视吧。 = Then let us not go, and watch TV at home. | 我不喜欢森林。 = I do not like forests. | 周末不会下雪。 = It will not snow at the weekend.
+I 4,5 | 女的最后同意去吗？ = Does the woman agree to go in the end? | 同意 | 不同意 | 还没决定 | 她要一个人去
+
+== p4-signal
+T 对 2 | 女的已经试过关机再开机了。 = The woman has already tried turning it off and on.
+T 错 0 | 女的手机还能上网。 = The woman's phone can still go online.
+T 没说 | 女的手机是去年买的。 = The woman bought her phone last year.
+O | 女的手机突然没有信号了。 = Suddenly her phone has no signal. | 男的让她关机再开机。 = The man tells her to turn it off and on. | 男的说可以去修理店看看。 = He says she can go to a repair shop.
+N 3 | 那就好了，你的手机没问题。 = Then it is fine; nothing is wrong with your phone. | 你再试一次，一定行。 = Try once more; it will work. | 我也没有信号。 = I have no signal either.
+I 5 | 男的是什么意思？ = What does the man mean? | 修理贵的话，换新的更好 | 新手机都很贵 | 修理店不好 | 手机不用修理
+
+== p4-lost-wallet
+T 对 3 | 男的下午三点左右上的车。 = The man got in at about three in the afternoon.
+T 错 5 | 男的记得车的号码。 = The man remembers the car's number.
+T 没说 | 司机已经找到钱包了。 = The driver has already found the wallet.
+O | 男的在火车站上了出租车。 = The man gets in a taxi at the railway station. | 男的在医院门口下了车。 = He gets out at the hospital entrance. | 男的给出租车公司打电话。 = He phones the taxi company.
+N 3 | 我不记得了。 = I do not remember. | 大概晚上十点在机场上的车。 = About ten at night, at the airport. | 我没坐出租车。 = I did not take a taxi.
+I 0,8 | 女的最可能是做什么的？ = What does the woman most likely do? | 在出租车公司工作 | 出租车司机 | 医院的医生 | 银行的服务员
+
+== p4-cooking
+T 对 3 | 做菜的材料是老师准备的。 = The teacher prepares the ingredients.
+T 错 7 | 女的一开始饺子包得很好看。 = At first the woman's dumplings looked very nice.
+T 没说 | 做菜班里有十个学生。 = There are ten students in the cooking class.
+O | 女的学了做西红柿鸡蛋汤。 = The woman learned tomato and egg soup. | 女的学包饺子。 = She learns to make dumplings. | 老师教了她一个好办法。 = The teacher taught her a good trick.
+N 6 | 不难，我第一次就包得很好。 = Not hard; mine were good the first time. | 我不想学了。 = I do not want to learn any more. | 我没吃过饺子。 = I have never eaten dumplings.
+I 8,9 | 这个周末男的最可能做什么？ = What will the man most likely do this weekend? | 去女的家吃饺子 | 去上做菜班 | 请女的吃饭 | 去买西红柿
+
+== p4-library
+T 对 1 | 星期一到星期五图书馆早上八点开门。 = On weekdays the library opens at eight in the morning.
+T 错 5 | 每个人最多可以借十本书。 = Everyone can borrow at most ten books.
+T 没说 | 图书馆二楼有电脑。 = There are computers on the second floor.
+O | 下个星期一开始改开门时间。 = The opening times change from next Monday. | 三楼这个月在修理。 = The third floor is being repaired this month. | 想安静学习的同学去二楼。 = Students who want quiet go to the second floor.
+N 4 | 三楼下个月才能进去。 = You can only go to the third floor next month. | 图书馆周末不开门。 = The library does not open at weekends. | 借书要花钱。 = It costs money to borrow books.
+I 0,7 | 说话的人最可能是谁？ = Who is the speaker most likely? | 图书馆的工作人员 | 学生 | 医生 | 书店的服务员
+I 1 | 以前星期一到星期五图书馆几点关门？ = What time did the library use to close on weekdays? | 晚上九点 | 晚上十点 | 晚上十一点 | 下午五点
+
+== p4-gift
+T 对 6 | 女的妈妈喜欢种花。 = The woman's mum likes growing flowers.
+T 错 4 | 女的妈妈喜欢用复杂的东西。 = The woman's mum likes complicated gadgets.
+T 没说 | 女的妈妈今年六十岁了。 = The woman's mum turns sixty this year.
+O | 女的去年送了一条裙子。 = Last year the woman gave a skirt. | 男的说送一个新手机。 = The man suggests a new phone. | 女的决定送书，再请妈妈吃饭。 = She decides on books and a meal out.
+N 4 | 好主意，她一定喜欢新手机。 = Good idea; she will love a new phone. | 她不喜欢裙子。 = She does not like skirts. | 我已经买好礼物了。 = I have already bought a present.
+I 9 | 男的觉得送礼物最重要的是什么？ = What does the man think matters most in a present? | 用心 | 贵 | 大 | 新
+
+== p4-doctor
+T 对 4 | 男的吃辣的东西的时候有点儿疼。 = It hurts a little when the man eats spicy food.
+T 错 7 | 医生说男的需要打针。 = The doctor says the man needs an injection.
+T 没说 | 男的已经吃了一些药。 = The man has already taken some medicine.
+O | 男的开始咳嗽。 = The man starts coughing. | 男的昨天晚上开始发烧。 = He gets a fever last night. | 男的去看医生。 = He goes to see the doctor.
+N 5 | 问题很大，你要马上住院。 = It is serious; you must go into hospital now. | 你应该多吃辣的东西。 = You should eat more spicy food. | 你明天再来吧。 = Come back tomorrow.
+I 8,9 | 医生觉得男的明天去上班怎么样？ = What does the doctor think about him going to work tomorrow? | 最好别去 | 一定要去 | 可以去，不用休息 | 上午去，下午休息
+
+== p4-train-late
+T 对 3 | 前面在下大雪。 = It is snowing heavily up ahead.
+T 错 2 | 男的上个月坐这趟火车也晚了四十分钟。 = The man's train last month was also forty minutes late.
+T 没说 | 女的父母住在北方的一个小城市。 = The woman's parents live in a small city in the north.
+O | 男的上个月坐火车，晚了半个小时。 = Last month the man's train was half an hour late. | 广播说今天的火车要晚到四十分钟。 = Today the announcement says the train is forty minutes late. | 男的给同事打电话。 = The man phones a colleague.
+N 5 | 那你别参加会议了，回家吧。 = Then you should not go to the meeting; go home. | 你坐飞机去吧。 = Take a plane. | 会议不重要。 = The meeting is not important.
+I 4,5 | 男的为什么着急？ = Why is the man worried? | 怕赶不上会议 | 怕家里人担心 | 他没带厚衣服 | 他没买到票
+I 7,9 | 女的心情怎么样？ = How does the woman feel? | 不着急，晚一点儿没关系 | 很着急 | 很生气 | 很难过
+
+== p4-dog
+T 对 2 | 儿子说他会每天带狗出去。 = The son says he will take the dog out every day.
+T 错 6 | 楼下的邻居不喜欢狗。 = The neighbours downstairs do not like dogs.
+T 没说 | 儿子今年十岁。 = The son is ten this year.
+O | 女的跟男的说儿子想养狗。 = The woman tells the man their son wants a dog. | 他们说好儿子做不到就不能玩手机。 = They agree he loses his phone if he does not keep his word. | 他们周末带儿子去看狗。 = They take him to see dogs at the weekend.
+N 3 | 好，那我们明天就去买。 = Fine, let us buy one tomorrow. | 我也想养一只猫。 = I want a cat too. | 儿子不喜欢狗。 = Our son does not like dogs.
+I 0,8 | 男的和女的最可能是什么关系？ = What are they most likely to each other? | 夫妻 | 同事 | 邻居 | 老师和学生
+I 1,3 | 男的一开始对养狗是什么态度？ = What was the man's attitude to getting a dog at first? | 有些担心 | 非常高兴 | 一点儿也不关心 | 马上同意
+
+== p4-first-day
+T 对 4 | 中午十二点到一点是吃饭和休息的时间。 = Twelve to one is lunch and rest time.
+T 错 6 | 公司吃饭的地方在三楼。 = The canteen is on the third floor.
+T 没说 | 小张在这家公司工作了五年。 = Xiao Zhang has worked here for five years.
+O | 经理带女的看她的座位。 = The manager shows her desk. | 女的问几点上班。 = She asks the working hours. | 经理说这个月先跟小张学习。 = He says she will learn from Xiao Zhang this month.
+N 3 | 我已经在这儿工作很多年了。 = I have worked here for many years. | 我不需要电脑。 = I do not need a computer. | 我明天不来了。 = I am not coming tomorrow.
+I 1,2 | 女的现在心情怎么样？ = How does the woman feel? | 有点儿紧张 | 很生气 | 很累 | 很难过
+
+== p4-rain-plan
+T 对 5 | 男的上个月去过动物园。 = The man went to the zoo last month.
+T 错 9 | 他们要买上午的电影票。 = They will buy morning film tickets.
+T 没说 | 男的妹妹也和他们一起去看电影。 = The man's sister will go to the film with them.
+O | 女的说星期六有大雨。 = The woman says it will rain heavily on Saturday. | 他们决定去看电影。 = They decide to see a film. | 女的去网上买票。 = She buys tickets online.
+N 3 | 星期天天气很好，我们去爬山吧。 = Sunday will be fine; let us climb. | 下雨也可以爬山。 = We can climb in the rain. | 我不想去。 = I do not want to go.
+I 3,8 | 他们最后打算做什么？ = What do they decide to do in the end? | 看电影，吃饺子 | 去爬山 | 去动物园 | 在家休息
+
+== p4-learning-chinese
+T 对 4 | 男的现在差不多能听懂服务员说的话。 = The man can now understand almost everything the waiter says.
+T 错 5 | 男的觉得说汉语最难。 = The man finds speaking Chinese the hardest.
+T 没说 | 男的已经找到工作了。 = The man has already found a job.
+O | 男的来中国的时候只会说“你好”和“谢谢”。 = When he arrived he could only say hello and thanks. | 男的每天跟饭馆的服务员聊天。 = He chats with the restaurant waiter every day. | 男的能看懂简单的中文报纸。 = He can read simple Chinese newspapers.
+N 2 | 后来我发现，学语言最好的办法是少说多看。 = Later I found the best way is to talk less and read more. | 后来我回国了。 = Later I went home. | 后来我不学了。 = Later I stopped learning.
+I 2,7 | 男的想告诉大家什么？ = What does the man want to tell people? | 学汉语只要坚持就不难 | 汉字不用学 | 学汉语一定要去中国 | 服务员说话太快
+
+== p4-bank
+T 对 3 | 办卡大概要十五分钟。 = Getting a card takes about fifteen minutes.
+T 错 4 | 女的已经租到房子了。 = The woman has already rented a flat.
+T 没说 | 她的学校离银行很近。 = Her school is close to the bank.
+O | 女的把护照给男的。 = The woman gives the man her passport. | 女的在表上写名字和地址。 = She writes her name and address on the form. | 女的想一个六位的密码。 = She thinks of a six-digit password.
+N 7 | 不可以，只能在银行用。 = No, only at the bank. | 我没有手机。 = I do not have a phone. | 请明天再来。 = Please come back tomorrow.
+I 1,9 | 男的最可能是谁？ = Who is the man most likely? | 银行的工作人员 | 女的同学 | 警察 | 学校的老师
+
+== p4-sports-day
+T 对 2 | 每个人最多参加两项比赛。 = Everyone takes part in two events at most.
+T 错 5 | 如果下雨，比赛就不举行了。 = If it rains, the competition does not go ahead.
+T 没说 | 去年的比赛是下雨天举行的。 = Last year's competition was held in the rain.
+O | 同学们这个星期三以前报名。 = Students sign up before this Wednesday. | 比赛那天七点半以前到学校。 = On the day they arrive before half past seven. | 比赛早上八点开始。 = The competition starts at eight in the morning.
+N 6 | 比赛最重要的是第一名。 = What matters most is coming first. | 比赛改到明天了。 = The competition is moved to tomorrow. | 请大家别带水。 = Please do not bring water.
+I 0,7 | 说话的人最可能是谁？ = Who is the speaker most likely? | 老师 | 医生 | 学生的家长 | 运动员
+
+== p4-hometown
+T 对 3 | 现在许多年轻人回老家工作。 = Now many young people go back home to work.
+T 错 3 | 大家的收入和十年前差不多。 = People earn about the same as ten years ago.
+T 没说 | 女的打算以后回老家工作。 = The woman plans to work in her home town later.
+O | 老家修了高速公路和火车站。 = The home town got a motorway and a station. | 交通变得方便了。 = Getting there became easier. | 来参观的人多了。 = More visitors come.
+N 5 | 不方便，还是要走路去。 = Not convenient; you still have to walk. | 我不知道，我好久没回去了。 = I do not know; I have not been back in ages. | 那儿没有人了。 = No one lives there now.
+I 1,6 | 女的觉得老家的变化怎么样？ = How does the woman feel about the changes back home? | 很好 | 不好 | 没有变化 | 太快了，不习惯
+
+== p4-newjob
+T 对 3 | 男的去那家公司是为了学技术。 = The man is going to that company to learn skills.
+T 错 2 | 那家公司的工资很高。 = That company pays very well.
+T 没说 | 男的以前的工作是做老师。 = The man used to be a teacher.
+O | 女的问选工作首先考虑什么。 = The woman asks what comes first when choosing a job. | 女的说那儿离他家很远。 = She says it is far from his home. | 男的说他已经想好了。 = He says he has made up his mind.
+N 5 | 太远了，我不去了。 = Too far; I am not going. | 我打算搬到公司旁边。 = I plan to move next to the office. | 我开车只要十分钟。 = I only need ten minutes by car.
+I 5,7 | 男的对这份工作的态度怎么样？ = What is the man's attitude to this job? | 很想去 | 不太想去 | 还在考虑 | 觉得工资太低，不去了
+
+== p4-keys
+T 对 2 | 女的今天早上差点儿迟到。 = The woman was nearly late this morning.
+T 错 6 | 同事已经下班回家了。 = The colleague has already gone home.
+T 没说 | 她的同事明天把钥匙送过来。 = Her colleague will bring the keys over tomorrow.
+O | 女的早上着急出门。 = The woman leaves in a hurry in the morning. | 女的到家发现钥匙没了。 = She gets home and finds she does not have her keys. | 女的给同事打电话。 = She phones her colleague.
+N 6 | 那我明天再去拿吧。 = Then I will get them tomorrow. | 钥匙在我的包里。 = The keys are in my bag. | 我不认识她。 = I do not know her.
+I 0,1 | 男的说“又”，说明了什么？ = What does the man's 又 show? | 女的以前也忘过钥匙 | 女的经常加班 | 女的家很远 | 女的经常迟到
+
+== p4-market
+T 对 3 | 女的买了五种饺子。 = The woman bought five kinds of dumplings.
+T 错 1 | 女的每个周末都去那个市场。 = The woman goes to that market every weekend.
+T 没说 | 市场的东西比超市便宜。 = The market is cheaper than the supermarket.
+O | 女的在市场买了饺子。 = The woman buys dumplings at the market. | 女的买花。 = She buys flowers. | 女的认识了几个新朋友。 = She makes some new friends.
+N 3 | 我最喜欢那儿的衣服。 = I like the clothes there best. | 我不喜欢那个市场。 = I do not like that market. | 那儿人太少了。 = There are too few people there.
+I 5,6 | 女的觉得那个市场怎么样？ = What does the woman think of the market? | 很好，让人感动 | 人太多，不喜欢去 | 东西很贵 | 卖东西的人不热情
+
+== p4-dumplings
+T 对 3 | 女的做了一大碗汤。 = The woman made a big bowl of soup.
+T 错 6 | 冰箱里已经没有菜了。 = There is no food left in the fridge.
+T 没说 | 妹妹明天还要加班。 = The sister has to work late again tomorrow.
+O | 女的做了饺子和汤。 = The woman makes dumplings and soup. | 妹妹把饺子吃光了。 = Her sister eats all the dumplings. | 男的说冰箱里有的是菜。 = The man says there is plenty in the fridge.
+N 6 | 那我们出去吃吧，家里什么都没有了。 = Then let us eat out; there is nothing at home. | 你妹妹应该少吃。 = Your sister should eat less. | 我不饿。 = I am not hungry.
+I 5,6 | 他们接下来最可能做什么？ = What will they most likely do next? | 再做一顿饭 | 出去吃饭 | 去超市买菜 | 去找妹妹
+
+== p4-race
+T 对 2 | 下雨的话，比赛也会按时举行。 = If it rains the race will still go ahead on time.
+T 错 3 | 男的经常跑五公里。 = The man often runs five kilometres.
+T 没说 | 女的去年的比赛得了第一名。 = The woman won last year's race.
+O | 女的去年每天早上去操场练习。 = Last year the woman trained at the sports ground every morning. | 男的报名参加比赛。 = The man signs up. | 男的明天开始练习。 = He starts training tomorrow.
+N 3 | 下雨的话我就不参加了。 = If it rains I will not take part. | 我已经跑过很多次了。 = I have run it many times. | 比赛在下个星期。 = The race is next week.
+I 3,6 | 男的接下来最可能做什么？ = What will the man most likely do next? | 每天练习跑步 | 不参加比赛 | 去买新鞋 | 去问老师
+
+== p4-teacher
+T 对 2 | 老师一字一句地帮他们改作文。 = The teacher corrects their essays word by word.
+T 错 3 | 新老师一点儿也不严格。 = The new teacher is not strict at all.
+T 没说 | 新老师以前在别的学校教书。 = The new teacher used to teach at another school.
+O | 男的问新老师怎么样。 = The man asks what the new teacher is like. | 女的说老师很严格。 = She says the teacher is strict. | 男的说他确实是一个好老师。 = He says he really is a good teacher.
+N 3 | 他不严格，从来不改作文。 = He is not strict; he never marks essays. | 他是我们的数学老师。 = He is our maths teacher. | 他很年轻。 = He is young.
+I 1,6 | 女的对新老师满意吗？ = Is the woman happy with the new teacher? | 很满意 | 不太满意 | 还不了解 | 很生气
+
+== p4-grandpa
+T 对 3 | 张爷爷去年生了一场病。 = Grandpa Zhang was ill last year.
+T 错 5 | 张爷爷听了医生的话，少吃肉了。 = Grandpa Zhang listened to the doctor and eats less meat.
+T 没说 | 张爷爷每天早上去公园跑步。 = Grandpa Zhang runs in the park every morning.
+O | 张爷爷生了一场病。 = Grandpa Zhang falls ill. | 张爷爷不吸烟了。 = He stops smoking. | 邻居们都给他相同的建议。 = The neighbours all give him the same advice.
+N 2 | 很难过，他从来不跟邻居说话。 = Very sad; he never talks to the neighbours. | 他跟儿子一起住。 = He lives with his son. | 他已经搬走了。 = He has already moved away.
+I 5,7 | 张爷爷是一个怎么样的人？ = What is Grandpa Zhang like? | 很快乐，但是不愿意听别人的建议 | 很难过，不爱说话 | 很听医生的话 | 很喜欢运动

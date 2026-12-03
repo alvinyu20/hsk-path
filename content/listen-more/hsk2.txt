@@ -1,0 +1,123 @@
+# pending
+# More question types for the HSK 2 listening passages (tools/listen_more.py says the format).
+
+== p2-family
+T 对 3 | 奶奶比爷爷小两岁。 = Grandma is two years younger than Grandpa.
+T 错 1 | 小明家有四口人。 = There are four people in Xiaoming's family.
+T 没说 | 奶奶每天也去跑步。 = Grandma also goes running every day.
+O | 女的问他家有几口人。 = The woman asks how many people are in his family. | 女的问爷爷奶奶多大了。 = She asks how old his grandparents are. | 女的问他们身体好不好。 = She asks if they are healthy.
+N 5 | 不太好，爷爷经常生病。 = Not very good. Grandpa is often ill. | 爷爷七十岁，奶奶也七十岁。 = Grandpa is seventy, and Grandma is seventy too. | 晚上我也去跑步。 = I go running in the evening too.
+I 5 | 小明的爷爷身体为什么这么好？ = Why is Xiaoming's grandpa so healthy? | 他每天运动 | 他每天休息 | 他每天看医生 | 他每天吃很多
+
+== p2-way
+T 对 3 | 走路五分钟就到地铁站。 = It is five minutes' walk to the metro station.
+T 错 1 | 地铁站要往右走。 = You turn right for the metro station.
+T 没说 | 商场里有很多人。 = There are a lot of people in the shopping centre.
+O | 男的问地铁站在哪儿。 = The man asks where the metro station is. | 女的说往前走，再往左走。 = The woman says go straight, then left. | 女的说地铁站旁边有一个商场。 = She says there is a shopping centre next to the station.
+N 3 | 很远，你要坐出租车去。 = It is far; you need to take a taxi. | 不远，走路一个小时就到了。 = Not far; it is an hour's walk. | 我也不知道。 = I do not know either.
+I 0,5 | 男的和女的认识吗？ = Do the man and woman know each other? | 不认识 | 认识，是同学 | 认识，是朋友 | 认识，是家人
+
+== p2-gift
+T 对 2 | 女的妈妈喜欢白色。 = The woman's mum likes white.
+T 错 6 | 女的最后买了红色的衣服。 = In the end the woman bought red clothes.
+T 没说 | 女的妈妈今年五十岁。 = The woman's mum is fifty this year.
+O | 女的说要给妈妈买衣服。 = The woman says she wants to buy her mum clothes. | 男的给她看一件白色的。 = The man shows her a white one. | 女的买了一件小一点儿的。 = The woman buys a smaller one.
+N 4 | 很好，我就要这件。 = Great, I will take this one. | 我妈妈不喜欢白色。 = My mum does not like white. | 太小了，有大一点儿的吗？ = Too small; is there a bigger one?
+I 0,1 | 男的最可能是谁？ = Who is the man most likely? | 卖衣服的 | 女的哥哥 | 女的爸爸 | 医生
+
+== p2-doctor
+T 对 0 | 男的眼睛有点儿疼。 = The man's eyes hurt a little.
+T 错 2 | 男的今天早上开始头疼。 = The man's headache started this morning.
+T 没说 | 医生给了男的一些药。 = The doctor gave the man some medicine.
+O | 男的在电脑前面工作了十个小时。 = The man worked at the computer for ten hours. | 男的开始头疼。 = The man's head starts to hurt. | 男的去看医生。 = The man goes to see the doctor.
+N 3 | 你没事，明天可以多工作。 = You are fine; you can work more tomorrow. | 你要多看电脑。 = You should look at the computer more. | 我也头疼。 = I have a headache too.
+I 2,3 | 医生觉得男的为什么头疼？ = Why does the doctor think the man has a headache? | 他太累了 | 他睡得太多了 | 他吃得太少了 | 他跑步跑得太多了
+
+== p2-sports
+T 对 3 | 男的小时候学过游泳。 = The man learned to swim as a child.
+T 错 2 | 女的很喜欢打篮球。 = The woman really likes basketball.
+T 没说 | 女的游泳游得非常好。 = The woman swims very well.
+O | 男的说他经常打篮球。 = The man says he often plays basketball. | 女的说想一起去游泳。 = The woman suggests going swimming together. | 他们说好上午十点见。 = They agree to meet at ten in the morning.
+N 4 | 那我们一起去打篮球吧！ = Then let us go and play basketball together! | 你游得不好，我不跟你去。 = You swim badly, I will not go with you. | 我星期天要工作。 = I have to work on Sunday.
+I 4,5,6 | 这个星期天他们要做什么？ = What will they do this Sunday? | 一起去游泳 | 一起打篮球 | 一起去学校上课 | 一起去跑步
+
+== p2-airport
+T 对 2 | 现在是十点。 = It is ten o'clock now.
+T 错 3 | 去机场要两个小时。 = It takes two hours to get to the airport.
+T 没说 | 女的要去外国。 = The woman is going abroad.
+O | 女的说她要去机场。 = The woman says she is going to the airport. | 男的问她坐几点的飞机。 = The man asks what time her flight is. | 男的说路上车不多。 = The man says there is not much traffic.
+N 3 | 要三个小时，你会晚的。 = It takes three hours; you will be late. | 我不知道机场在哪儿。 = I do not know where the airport is. | 我也坐十二点的飞机。 = I am on the twelve o'clock flight too.
+I 0,1 | 男的最可能是做什么的？ = What does the man most likely do? | 开出租车的 | 医生 | 老师 | 卖手机的
+
+== p2-hotel
+T 对 3 | 房间一天四百块，有早饭。 = The room is 400 kuai a day, with breakfast.
+T 错 5 | 男的房间在三楼。 = The man's room is on the third floor.
+T 没说 | 男的明天早上要坐飞机。 = The man is catching a flight tomorrow morning.
+O | 男的问还有没有房间。 = The man asks if there are rooms. | 男的问一天多少钱。 = He asks how much it is a day. | 男的问房间里能不能上网。 = He asks if he can go online in the room.
+N 5 | 不可以，房间里不能上网。 = No, you cannot go online in the room. | 可以。您的房间在十楼。 = Yes. Your room is on the tenth floor. | 没有房间了。 = There are no rooms left.
+I 0,1 | 他们最可能在哪儿？ = Where are they most likely? | 酒店 | 医院 | 机场 | 学校
+
+== p2-exam
+T 对 3 | 男的不会第三题。 = The man cannot do question three.
+T 错 4 | 他们明天早上在教室见。 = They meet in the classroom tomorrow morning.
+T 没说 | 女的考试考得很好。 = The woman did well in the exam.
+O | 女的问他准备好了没有。 = The woman asks if he is ready or not. | 男的说第三题和第五题他不会。 = He says he cannot do questions three and five. | 女的说今天晚上教他。 = She says she will teach him tonight.
+N 2 | 你都准备好了，今天别学习了。 = You are all ready; do not study today. | 我也有很多题不懂。 = I do not understand a lot of the questions either. | 我们明天去玩吧。 = Let us go out tomorrow.
+I 2,4 | 女的怎么样？ = What is the woman like? | 对同学很好 | 不喜欢学习 | 很累 | 不想考试
+
+== p2-late
+T 对 1 | 女的还在路上。 = The woman is still on the way.
+T 错 3 | 女的半个小时就到。 = The woman will be there in half an hour.
+T 没说 | 他们看的是一个外国电影。 = The film they are seeing is a foreign film.
+O | 男的给女的打电话。 = The man phones the woman. | 女的说十分钟就到。 = The woman says she will be there in ten minutes. | 男的在电影院门口等她。 = The man waits for her at the cinema entrance.
+N 4 | 你快跑！电影已经开始了。 = You need to run! The film has already started. | 你别来了，我回家了。 = Do not come, I am going home. | 我也在公交车上。 = I am on the bus too.
+I 0,1 | 女的为什么还没到？ = Why has the woman not arrived yet? | 路上车太多了 | 她起床起晚了 | 她不知道电影院在哪儿 | 她生病了
+
+== p2-phones
+T 对 1 | 贵的手机比便宜的快。 = The expensive phone is faster than the cheap one.
+T 错 4 | 女的买了贵的手机。 = The woman bought the expensive phone.
+T 没说 | 女的手机是红色的。 = The woman's phone is red.
+O | 女的问哪个手机好。 = The woman asks which phone is better. | 男的说这个比那个贵五百块。 = The man says this one is 500 kuai more. | 女的说她只打电话和上网。 = The woman says she only makes calls and goes online.
+N 3 | 那你买贵的吧，贵的好。 = Then you should buy the expensive one; it is good. | 我没有手机。 = I do not have a phone. | 那个手机不能打电话。 = That phone cannot make calls.
+I 2,3 | 男的为什么让她买便宜的？ = Why does the man tell her to buy the cheap one? | 她只打电话和上网 | 便宜的比贵的快 | 贵的不好看 | 她没有钱
+
+== p2-class
+T 对 1 | 女的今天生病了，没去上课。 = The woman was ill today and did not go to class.
+T 错 4 | 下个星期五考试。 = The exam is next Friday.
+T 没说 | 女的明天去医院。 = The woman is going to the hospital tomorrow.
+O | 女的生病了，在家休息。 = The woman was ill and rested at home. | 男的问她为什么没来上课。 = The man asks why she did not come to class. | 男的告诉她下个星期一考试。 = The man tells her the exam is next Monday.
+N 4 | 老师说下个星期没有课。 = The teacher said there is no class next week. | 老师说明天没有课。 = The teacher said there is no class tomorrow. | 我也生病了。 = I was ill too.
+I 0,4 | 男的和女的最可能是什么人？ = Who are the man and woman most likely? | 同学 | 卖东西的和买东西的 | 老师和学生 | 爸爸和女儿
+
+== p2-coffee
+T 对 1 | 女的晚上喝了咖啡就睡不着。 = If the woman drinks coffee in the evening, she cannot sleep.
+T 错 4 | 男的早上吃了很多东西。 = The man ate a lot this morning.
+T 没说 | 男的每天都喝咖啡。 = The man drinks coffee every day.
+O | 男的问她喝咖啡还是奶茶。 = The man asks if she drinks coffee or milk tea. | 女的说晚上不喝咖啡。 = She says she does not drink coffee in the evening. | 男的说要一个面包。 = He says he wants a bread roll.
+N 3 | 那我也不喝了。 = Then I will not have anything either. | 好，我喝咖啡。 = Okay, I will have coffee. | 我们回家吧。 = Let us go home.
+I 0,1 | 现在最可能是什么时候？ = What time is it most likely? | 晚上 | 早上 | 中午 | 上午
+I 4 | 男的为什么要吃面包？ = Why does the man want bread? | 他早上没吃饭 | 他不喜欢喝咖啡 | 面包很便宜 | 女的想吃面包
+
+== p2-newflat
+T 对 1 | 男的走路去学校。 = The man walks to school.
+T 错 3 | 男的房间比他哥哥的大。 = The man's room is bigger than his brother's.
+T 没说 | 男的跟哥哥住在一起。 = The man lives with his brother.
+O | 女的问男的住在哪儿。 = The woman asks where he lives. | 女的问房间里有什么。 = She asks what is in the room. | 男的说最喜欢那个大床。 = He says he likes the big bed best.
+N 2 | 真远！你每天怎么去学校？ = So far! How do you get to school every day? | 你住在学校里吗？ = Do you live at school? | 我不喜欢走路。 = I do not like walking.
+I 5,7 | 男的觉得他的房间怎么样？ = What does the man think of his room? | 很舒服 | 太小了 | 太贵了 | 离学校太远
+
+== p2-trip
+T 对 1 | 女的是跟妈妈一起去的。 = She went with her mum.
+T 错 3 | 她们是坐火车去的。 = They went by train.
+T 没说 | 女的明年还想去。 = The woman wants to go again next year.
+O | 她们坐飞机到了那儿。 = They flew there. | 她们一到就去吃饭了。 = As soon as they arrived, they went to eat. | 她们十二点回到酒店。 = They got back to the hotel at twelve.
+N 6 | 人不多，我们玩得很高兴。 = Not many people; we had a great time. | 我们没有去玩。 = We did not go out. | 你什么时候去的？ = When did you go?
+I 7 | 她们在那儿玩得怎么样？ = How did they enjoy it there? | 很高兴 | 不太好 | 很累，不想玩 | 没吃什么东西
+
+== p2-present
+T 对 3 | 小明唱歌唱得比男的好。 = Xiaoming sings better than the man.
+T 错 2 | 小明不喜欢运动。 = Xiaoming does not like sport.
+T 没说 | 男的送给小明一本书。 = The man gives Xiaoming a book.
+O | 女的说想送小明一本书。 = The woman says she wants to give Xiaoming a book. | 男的请女的帮忙。 = The man asks the woman for help. | 他们一起去商店。 = They go to the shop together.
+N 2 | 他不喜欢唱歌，也不喜欢运动。 = He does not like singing or sport. | 我不知道，你问他吧。 = I do not know, you ask him. | 我明天没时间。 = I do not have time tomorrow.
+I 4,5 | 明天男的最可能去哪儿？ = Where will the man most likely go tomorrow? | 女的家 | 学校 | 饭店 | 医院

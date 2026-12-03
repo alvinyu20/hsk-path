@@ -654,11 +654,20 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   check((await page.locator('.spk-card').count()) === 11, 'speaking lists 11 places to pick from (bad-day versions are reached from their place)');
   await page.locator('.spk-card').first().click();
   check((await page.locator('.chat.staged .stage').count()) === 1 && (await page.locator('.scn').count()) === 11, 'picking a place opens its scene and the list of 11 scripts');
-  for (let i = 0; i < 4; i++) await page.locator('button', { hasText: 'I said it' }).click();
+  // Play a Part: rate each of her lines (Got it), say yours, then answer the questions at the end (when the scene has them)
+  const spRun = async () => {
+    for (let i = 0; i < 12; i++) {
+      if (await page.locator('.sp-rates').count()) { await page.locator('.sp-rates .btn.pri').click(); await page.waitForTimeout(40); continue; }
+      if (await page.locator('.sp-q').count()) { await page.evaluate(() => { const S = window.shanlu.state; if (!S.sq.checked) window.shanlu.spQPick(S.sq.ord[S.sq.qi].indexOf(0)); }); await page.waitForTimeout(40); await page.locator('.sp-q .psg-ansb .btn.pri').click(); await page.waitForTimeout(40); continue; }
+      if (await page.locator('button', { hasText: 'I said it' }).count()) { await page.locator('button', { hasText: 'I said it' }).click(); await page.waitForTimeout(40); continue; }
+      break;
+    }
+  };
+  await spRun();
   check((await text()).includes('Conversation complete'), 'the first speaking script completes');
   await page.locator('.scn').nth(1).click();
   check((await page.locator('.chat-t').innerText()).includes('Introduce yourself'), 'choosing another script opens it');
-  for (let i = 0; i < 4; i++) await page.locator('button', { hasText: 'I said it' }).click();
+  await spRun();
   check((await text()).includes('Conversation complete'), 'the second speaking script completes');
   check((await page.locator('.scn.done').count()) >= 2, 'finished scripts are marked done');
   await shot('11-speak');
@@ -666,6 +675,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   // listen only: hide characters, pinyin and English
   await page.locator('.scn').nth(2).click();
   const firstAi = await page.evaluate(() => window.HSK1_SPEAK.scenarios[2].ai.map(x => x.zh));
+  await page.locator('.sp-rates .btn.pri').click(); await page.waitForTimeout(40);   // Play a Part: the text shows once you say you caught it
   const chat0 = await page.locator('.msgs').innerText();
   check(chat0.includes(firstAi[0]), 'speaking shows the characters by default');
   for (const b of ['Characters', 'Pinyin', 'English']) await page.locator('.chat-h .seg2 button', { hasText: b }).click();

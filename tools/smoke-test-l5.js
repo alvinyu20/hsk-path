@@ -196,8 +196,8 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
   check((await page.locator('.subnav button', { hasText: 'Talk with AI' }).count()) === 1 && (await page.locator('.subnav button.on', { hasText: 'Speaking' }).count()) === 1, 'Speak has Speaking and Talk with AI in its strip at HSK 5');
   check((await text()).includes('Return a faulty product') && (await text()).includes('Sign a work contract') && await page.evaluate(() => window.HSK5_SPEAK.scenarios.length === 19 && window.HSK5_SPEAK.scenarios.filter(s => !s.bad).length === 17 && window.HSK5_SPEAK.phrases.length === 8), 'the seventeen HSK 5 scripts (and two bad-day versions) and eight phrases are listed');
   await page.locator('.spk-card').first().click();
-  await page.locator('button', { hasText: 'I said it' }).first().click();
-  check((await text()).includes('我可以帮您做什么'), 'an HSK 5 script plays: the first line of the first scenario shows after "I said it"');
+  await page.locator('.sp-rates .btn.pri').first().click();   // Play a Part: her line shows once you say you caught it
+  check((await text()).includes('我可以帮您做什么'), 'an HSK 5 script plays: the first line of the first scenario shows after Got it');
 
   // ---- the level exam
   await nav('Level exam');

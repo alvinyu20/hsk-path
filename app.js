@@ -383,7 +383,7 @@
   const wStarted = (S, zh) => !!(S.ws[zh] && S.ws[zh].see.s > 0) || !!(S.lrn || {})[zh] || !!(S.wlearned || {})[zh];
   const stopState = (S, st) => {   // 'done' | 'part' | 'new'
     const home = STOP_BY[st.id]; if (home && home.lv <= LVL.placed()) return 'done';   // a level the person tested out of (the level check): its stops are behind them
-    if (st.k === 's') return S.sres[st.s] ? 'done' : 'new';
+    if (st.k === 's') return sDone(S.sres, st.s) ? 'done' : 'new';
     if (st.k === 'l') return psgRes(st.l) ? 'done' : 'new';
     if (st.k === 'g') { const i = LESSON_AT[st.g]; const best = i === undefined ? 0 : (S.gres[LESSONS[i].id] || 0); return best >= 80 ? 'done' : best > 0 ? 'part' : 'new'; }
     const ws = stopWords(st); const n = ws.filter(z => wStarted(S, z)).length;
@@ -402,7 +402,24 @@
   // 'psg.<id>' = { b: best right answers, n: times finished } (it travels with the person, like the other Path receipts).
   const PSG_BY = {};
   Object.keys(window.SHANLU_PASSAGES || {}).forEach(n => (window.SHANLU_PASSAGES[n] || []).forEach(p => { PSG_BY[p.id] = p; }));
-  const PSG_COIN = 10, PSG_BONUS = 10, PSG_AGAIN = 2;   // first time: 10 per right answer and 10 more when all are right; after that 2 per right answer
+  const PSG_COIN = 6, PSG_BONUS = 10, PSG_AGAIN = 2;   // first time: 6 per right answer and 10 more when all are right; after that 2 per right answer
+  // One try at a passage (2 Dec): up to 3 of its detail questions, 1 "what's going on", 2 true / false / not said, 1 who said it, putting events
+  // in order, 1 missing word to type and 1 grammar pattern to pick by ear, in that order; "what comes next" happens during the first listen.
+  // Each try draws again, so a retry is not the same set. Kinds whose content is still waiting for review are simply absent from the data.
+  const psgBuild = (p) => {
+    const take = (arr, n) => shuffle((arr || []).slice()).slice(0, n);
+    const mc = take(p.qs.map((q, i) => i), 3).sort((a, b) => a - b).map(i => ({ t:'mc', k:'q', q:p.qs[i] }));
+    const out = mc.concat(take(p.infer, 1).map(q => ({ t:'mc', k:'infer', q })), take(p.tf, 2).map(q => ({ t:'tf', q })), take(p.who, 1).map(w => ({ t:'who', line:w.line })),
+      (p.order || []).length >= 3 ? [{ t:'order' }] : [], take(p.fill, 1).map(f => ({ t:'fill', f })), take(p.gram, 1).map(g => ({ t:'gram', g })));
+    return out.map(it => {
+      if (it.t === 'mc' || it.t === 'gram') it.ord = shuffle([0, 1, 2, 3]);
+      if (it.t === 'order') { const n = p.order.length; let o = shuffle(Array.from({ length:n }, (x, i) => i)); if (o.every((v, i) => v === i)) o = o.slice(1).concat(o[0]); it.ord = o; }
+      return it;
+    });
+  };
+  const psgQN = (p) => Math.min(3, p.qs.length) + Math.min(1, (p.infer || []).length) + Math.min(2, (p.tf || []).length) + ((p.who || []).length ? 1 : 0) + ((p.order || []).length >= 3 ? 1 : 0) + ((p.fill || []).length ? 1 : 0) + ((p.gram || []).length ? 1 : 0) + (p.next ? 1 : 0);   // questions in one try
+  const psgBestT = (id) => { const r = psgRes(id); return r ? r.b + ' of ' + (r.k || PSG_BY[id].qs.length) : ''; };
+  const psgItemLines = (p, it) => it.t === 'mc' || it.t === 'tf' ? [].concat(it.q.line == null ? [] : it.q.line) : it.t === 'who' ? [it.line] : it.t === 'fill' ? [it.f.line] : it.t === 'gram' ? [it.g.line] : [];
   // passage speed (its own setting, saved as the person pref 'psgSpeed'; absolute, not a multiple of the voice speed in Settings).
   // Speed rungs (0.8×, 1×, 1.25×, 1.5×): get every question right after hearing it only at a speed or faster, and that rung (and the ones
   // below it) is cleared for good. The first clear of 1.25× and of 1.5× pays coins, once per passage (RUNG_COIN.psg).
@@ -463,7 +480,11 @@
   // My words: Cards or List, remembered (person pref 'wview'); until chosen, phones start on the List (Cards fit about 6 words on a phone screen)
   const wViewDefault = () => { try { return window.matchMedia && window.matchMedia('(max-width: 600px)').matches ? 'list' : 'cards'; } catch (e) { return 'cards'; } };
   const wPage = () => (prefGet('wview', wViewDefault()) === 'list' ? 100 : 40);   // My words shows this many at a time (the compact list shows more)
-  const psgRes = (id) => prefGet('psg.' + id, null);
+  // Start listening and speaking over (Settings > Data, 2 Dec): pref lsreset holds the time; passage results (prefs psg.<id>) and scene
+  // receipts (sres: true or the time it was done) from before it no longer count on the Path. Coins and achievements stay.
+  const lsReset = () => prefGet('lsreset', 0) || 0;
+  const psgRes = (id) => { const e = PERSON.prefs['psg.' + id]; return e && e.v && (e.at || 0) > lsReset() ? e.v : null; };
+  const sDone = (sres, id) => { const v = (sres || {})[id]; return !!v && (v === true ? 1 : Number(v) || 0) > lsReset(); };
   const PATH_U = {}, STOP_BY = {};
   PATH_LVLS.forEach(n => {
     PATH_U[n] = PATH[n].units.map(u => ({ id:u.id, title:u.title, blurb:u.blurb, stops:u.stops.map(st => (st.k === 'w' ? Object.assign({}, st, { w:plainWords(st.w) }) : st)).filter(st => (st.k === 'w' ? stopWords(st).length > 0 : st.k === 's' ? SCEN_AT[st.s] !== undefined : st.k === 'l' ? !!PSG_BY[st.l] : LESSON_AT[st.g] !== undefined)) })).filter(u => u.stops.length);
@@ -763,7 +784,7 @@
       pyView:'list', pyLs:0, pyAns:{}, pyGain:'', pyIni:'b', pyInfo:null, typOpen:false, typIn:'', qmode:'test', qi:0, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false, wrListen:false,
       gdone:false, grdone:false, tdone:false, ldone:false, spokeToday:false, webCredited:false,
       plv:0, pstop:'', pu:{}, pl:null, plNote:'', plAlt:'', acctEdit:false,
-      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false,
+      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sq:null,
       woff:0, wsort:'weak', wfilter:'all', wdelta:{}, wrated:{}, gfq:0, gfpick:null, shround:0, shbusy:false, shrec:'idle', shurl:'', shnote:'',
       wmode:'topic', wmist:false, wtmenu:false, wgopen:null, wtq:'', whub:0, wtopic:0, wcover:'all', wpeek:{}, jyPlay:'', jyPlayStamp:false, wopptab:'all', wlearned:{}, wreveal:{}, wex:{}, wexn:{}, exams:[], exm:null, aiDays:{}, syncKeys:prefGet('syncKeys', false) === true, aiVoiceOnly:AICFG.voiceOnly !== false, handsFree:AICFG.handsFree === true, lsnLvl:lsnLvl(), lsnAuto:lsnAuto(), lsnNote:'', memOn:memOn(), memFacts:memFacts().slice(), aiTyping:false, ttsMode:ttsModeNow(), ttsVoice:ttsVoiceNow(), ttsNote:'', ttsBusy:false, aiOn:aiReadyNow(), aiProvider:aiProviderNow(), aiModel:AICFG.model || 'claude-haiku-5-5', aiTab:aiProviderNow(), aliOn:!!aliCfg().key, aliKeyInput:'', aliWsInput:aliCfg().ws || '', aliModelInput:aliCfg().model || 'qwen-flash', aliNote:'', aliTesting:false, aiTesting:false, syncTesting:false, frTesting:false, asrMode:asrModeNow(), asrBusy:false, aiKeyInput:'', aiNote:'', aiMode:!HAS_SCRIPTS, aim:[], aiBusy:false, aiErr:'', aiInput:'', aiListen:false, aiAlts:[], aiScn:-1, syncOn:!!SYNCCFG.token, syncAt:SYNCCFG.at || 0, syncInput:'', syncBusy:false, syncMsg:'', syncBad:false,
       lmode:'dict', dclip:0, drecent:[], dplays:0, drate:1, dmin:0, drung:null, gm:{ view:'hub' }, dtyped:'', dchecked:false, dmarks:[], dreveal:0, mtyped:'', mchecked:false, mbusy:false, mres:null, merr:'', mpeek:0, mmix:false, mbest:{},
@@ -5218,20 +5239,64 @@
       if (S.sturn >= total) return;
       const t = S.sturn + 1;
       const pick = alt === true && sc.you[S.sturn].alt ? 1 : 0;   // a turn with a choice: which of the two lines you said
+      if (S.srate[S.sturn] === undefined) return;   // Play a Part: her line is rated (Got it / Partly / Lost) before your turn
       const patch = { sturn:t, salt:Object.assign({}, S.salt, { [sc.id]:Object.assign({}, (S.salt || {})[sc.id], { [S.sturn]:pick }) }) };
-      if (t >= total) {
-        const sres = Object.assign({}, S.sres); sres[sc.id] = true;
-        patch.sdone = true; patch.sres = sres; patch.xp = S.xp + 10; patch.dayXp = S.dayXp + 10;
-        patch.dayMin = S.dayMin + (S.spokeToday ? 0 : 6); patch.spokeToday = true;
-      }
       this.setState(patch);
       // Mingming's next line plays by itself (this runs inside your tap, so the browser allows the sound); after a choice, her answer to it
       if (t < sc.ai.length) this.say(scnLine(sc.ai[t], pick).zh, 'ai' + t);
     };
+    // Play a Part (2 Dec): Mingming's newest line is heard, not read. You say how much you caught (g got it / p partly / l lost), then it shows.
+    // After her last line come the questions about what she said (sc.qs, when reviewed), then the summary and the receipt (sres).
+    spRate = (r) => {
+      const S = this.state; const sc = SCEN[S.sidx] || NO_SC; const k = S.sturn;
+      if (S.srate[k] !== undefined || S.sdone || S.sq) return;
+      const srate = Object.assign({}, S.srate, { [k]:r });
+      if (k < sc.you.length) { this.setState({ srate }); return; }
+      if ((sc.qs || []).length) { this.setState({ srate, sq:{ qi:0, pick:null, checked:false, ans:[], ord:sc.qs.map(() => shuffle([0, 1, 2, 3])) } }); return; }
+      this.spFinish({ srate });
+    };
+    spSlow = () => { const S = this.state; const sc = SCEN[S.sidx] || NO_SC; const k = S.sturn; const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); if (l) this.say(l.zh, 'ai' + k, 0.7); };
+    spQPick = (k) => {
+      const S = this.state; const q = S.sq; const sc = SCEN[S.sidx] || NO_SC; if (!q || q.checked) return;
+      const ok = q.ord[q.qi][k] === 0; SFX.play(ok ? 'ok' : 'bad');
+      this.setState({ sq:Object.assign({}, q, { pick:k, checked:true, ans:q.ans.concat([ok]) }) });
+      if (!ok) this.nbLog();
+    };
+    spQHear = () => { const S = this.state; const q = S.sq; const sc = SCEN[S.sidx] || NO_SC; if (!q) return; const ln = sc.qs[q.qi].line; this.ttsUnlock(); this.speakLines(ln.map(i => ({ text:sc.ai[i].zh, pitch:1.25 })), 'spq', 1); };   // each line is its own recording
+    spQNext = () => {
+      const S = this.state; const q = S.sq; const sc = SCEN[S.sidx] || NO_SC; if (!q || !q.checked) return;
+      if (q.qi + 1 < sc.qs.length) { this.setState({ sq:Object.assign({}, q, { qi:q.qi + 1, pick:null, checked:false }) }); return; }
+      this.spFinish({ sq:Object.assign({}, q, { done:true }) });
+    };
+    spFinish = (extra) => {
+      const S = this.state; const sc = SCEN[S.sidx] || NO_SC;
+      const sres = Object.assign({}, S.sres); sres[sc.id] = Date.now();
+      const right = ((extra.sq || S.sq || {}).ans || []).filter(Boolean).length;
+      const gain = 10 + right * 2;
+      this.setState(Object.assign({}, extra, { sdone:true, sres, xp:S.xp + gain, dayXp:S.dayXp + gain, sgain:gain, dayMin:S.dayMin + (S.spokeToday ? 0 : 6), spokeToday:true }));
+    };
+    spQVals = (S, sc) => {
+      const q = S.sq; const qs = sc.qs || [];
+      const out = { spInQ:false, spQOpts:[], spQLines:[] };
+      const rated = Object.keys(S.srate || {}).map(Number).filter(k => k <= sc.you.length).sort((a, b) => a - b);
+      const lost = rated.filter(k => S.srate[k] !== 'g');
+      const got = rated.filter(k => S.srate[k] === 'g').length;
+      Object.assign(out, {
+        spSumShow:S.sdone, spSumText:'You caught ' + got + ' of ' + rated.length + ' of her lines the first time' + (q && q.done ? ', and got ' + q.ans.filter(Boolean).length + ' of ' + q.ans.length + ' questions right' : '') + '. +' + (S.sgain || 10) + ' coins.',
+        spLost:lost.map(k => { const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); return { zh:l.zh, py:l.py, en:l.en, tag:{ p:'Partly', l:'Lost it' }[S.srate[k]], pc:S.playing === 'sl' + k ? 'on' : '', play:() => this.say(l.zh, 'sl' + k) }; }),
+        spHasLost:S.sdone && lost.length > 0, spNoLost:S.sdone && !lost.length && rated.length > 0
+      });
+      if (!q || q.done || !qs.length) return out;
+      const it = qs[q.qi]; const ord = q.ord[q.qi]; const ok = q.checked && ord[q.pick] === 0;
+      return Object.assign(out, { spInQ:true, spQStep:'Question ' + (q.qi + 1) + ' of ' + qs.length + ': what did she say?', spQzh:it.zh, spQpy:it.py, spQen:it.en,
+        spQOpts:ord.map((oi, k) => ({ k:k + 1, zh:it.opts[oi].zh, py:it.opts[oi].py, pick:() => this.spQPick(k), cls:q.checked ? (oi === 0 ? 'right' : k === q.pick ? 'wrong' : '') : '' })),
+        spQChecked:q.checked, spQCls:ok ? 'right' : 'wrong', spQVerdict:ok ? 'Right! She said:' : 'Not quite. The answer is ' + it.opts[0].zh + '. She said:',
+        spQLines:it.line.map(i => sc.ai[i]), spQHear:this.spQHear, spQNext:this.spQNext, spQNextText:q.qi + 1 < qs.length ? 'Next question' : 'Finish' });
+    };
     // the opening line of a script plays as soon as it opens (always called from a tap)
     sayOpen = (i) => { const sc = SCEN[i]; if (sc && sc.ai && sc.ai.length) this.say(sc.ai[0].zh, 'ai0'); };
-    resetSpeak = () => { this.setState({ sturn:0, sdone:false }); this.sayOpen(this.state.sidx); };
-    pickScenario = (i) => { this.setState({ sidx:i, sturn:0, sdone:false, sview:'chat' }); this.sayOpen(i); try { window.scrollTo(0, 0); } catch (e) {} };
+    resetSpeak = () => { this.setState({ sturn:0, sdone:false, srate:{}, sq:null }); this.sayOpen(this.state.sidx); };
+    pickScenario = (i) => { this.setState({ sidx:i, sturn:0, sdone:false, srate:{}, sq:null, sview:'chat' }); this.sayOpen(i); try { window.scrollTo(0, 0); } catch (e) {} };
     // Good day / Bad day: the same place, the other version (from the start)
     pickDay = (bad) => { const sc = SCEN[this.state.sidx] || NO_SC; const base = sc.bad ? SCEN_AT[sc.bad] : this.state.sidx; const i = bad ? BAD_OF[SCEN[base].id] : base; if (i === undefined || i === this.state.sidx) return; this.pickScenario(i); };
     spBack = () => { this.setState({ sview:'pick' }); try { window.scrollTo(0, 0); } catch (e) {} };
@@ -5276,7 +5341,7 @@
       const S = this.state; const hit = STOP_BY[id]; if (!hit) return;
       const st = hit.st;
       if (st.k === 'g') { this.setState({ pstop:'', plNote:'', plAlt:'', ggopen:null, gq:'', glesson:LESSON_AT[st.g] }); this.go('grammar'); return; }
-      if (st.k === 's') { this.setState({ pstop:'', plNote:'', plAlt:'', aiMode:false, sidx:SCEN_AT[st.s], sturn:0, sdone:false, sview:'chat' }); this.go('speak'); this.sayOpen(SCEN_AT[st.s]); return; }
+      if (st.k === 's') { this.setState({ pstop:'', plNote:'', plAlt:'', aiMode:false, sidx:SCEN_AT[st.s], sturn:0, sdone:false, srate:{}, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(SCEN_AT[st.s]); return; }
       if (st.k === 'l') { this.setState({ pstop:'', plNote:'', plAlt:'' }); this.psgOpen(st.l); return; }
       const words = stopWords(st);
       const fresh = words.filter(z => !wStarted(S, z)); const known = words.filter(z => wStarted(S, z));
@@ -5760,16 +5825,19 @@
     psgOpen = (id, from) => {   // from: 'listen' when opened from the Listening lab's list (Back then returns there), else the Path
       const p = PSG_BY[id]; if (!p) return;
       this.stopNative();
-      this.setState({ psg:{ id, from:from === 'listen' ? 'listen' : 'path', stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], ord:p.qs.map(() => shuffle([0, 1, 2, 3])), py:false, en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
+      const nx = p.next ? { at:p.next.at, ord:shuffle([0, 1, 2, 3]), pick:null, done:false, start:false } : null;   // "What comes next?": the first listen stops before line at
+      this.setState({ psg:{ id, from:from === 'listen' ? 'listen' : 'path', stage:'intro', played:false, qi:0, pick:null, checked:false, ans:[], list:psgBuild(p), nx, otk:[], typed:'', py:false, en:false, gain:0, right:0, t0:Date.now(), minRate:0 } });
       this.go('passage');
     };
     psgPlay = () => {
       const S = this.state; const g = S.psg; const p = g && PSG_BY[g.id]; if (!p) return;
       const r = psgSpeed();
-      this.ttsUnlock(); this.speakLines(this.psgLines(p), 'psg', r);
+      const nxOpen = g.nx && !g.nx.done;   // the first listen stops before the line to guess
+      this.ttsUnlock(); this.speakLines(nxOpen ? p.lines.slice(0, g.nx.at).map(l => ({ text:l.zh, pitch:l.s === '男' ? 0.8 : 1.25 })) : this.psgLines(p), 'psg', r);
       // the slowest speed heard before the questions decides the fast-ear challenge
       const minRate = g.stage === 'intro' ? (g.minRate ? Math.min(g.minRate, r) : r) : g.minRate;
       const nz = g.stage === 'intro' && nzScene() ? Math.max(g.nz || 0, nzLevel()) : (g.nz || 0);   // D1: the loudest room it was heard in before the questions
+      if (nxOpen) { this.setState({ psg:Object.assign({}, g, { nx:Object.assign({}, g.nx, { start:true }), minRate, nz }) }); return; }
       if (!g.played || minRate !== g.minRate || nz !== (g.nz || 0)) this.setState({ psg:Object.assign({}, g, { played:true, minRate, nz }) });
     };
     psgSetSpeed = (r) => {
@@ -5783,28 +5851,60 @@
       this.setState(g ? { psg:Object.assign({}, g, { minRate }) } : {});
     };
     psgSpeedStep = () => { const i = PSG_SPEEDS.indexOf(psgSpeed()); this.psgSetSpeed(PSG_SPEEDS[(i + 1) % PSG_SPEEDS.length]); };
-    psgAsk = () => { const g = this.state.psg; if (g && g.played) { this.stopNative(); this.setState({ psg:Object.assign({}, g, { stage:'qs' }) }); } };
+    psgAsk = () => { const g = this.state.psg; if (g && g.played && (!g.nx || g.nx.done)) { this.stopNative(); this.setState({ psg:Object.assign({}, g, { stage:'qs', qi:0, pick:null, checked:false, otk:[], typed:'' }) }); } };
+    // What comes next? (during the first listen): pick the next line, then hear the rest
+    psgNxGo = () => { const g = this.state.psg; if (g && g.nx && g.nx.start && !g.nx.done) { this.stopNative(); this.setState({ psg:Object.assign({}, g, { stage:'next' }) }); } };
+    psgNxPick = (k) => {
+      const g = this.state.psg; if (!g || !g.nx || g.nx.pick !== null) return;
+      const ok = g.nx.ord[k] === 0; SFX.play(ok ? 'ok' : 'bad');
+      this.setState({ psg:Object.assign({}, g, { nx:Object.assign({}, g.nx, { pick:k, ok }) }) });
+      if (!ok) this.nbLog();
+    };
+    psgNxRest = () => {
+      const g = this.state.psg; const p = g && PSG_BY[g.id]; if (!p || !g.nx || g.nx.pick === null) return;
+      this.ttsUnlock(); this.speakLines(p.lines.slice(g.nx.at).map(l => ({ text:l.zh, pitch:l.s === '男' ? 0.8 : 1.25 })), 'psg', psgSpeed());
+      this.setState({ psg:Object.assign({}, g, { stage:'intro', played:true, nx:Object.assign({}, g.nx, { done:true }) }) });
+    };
+    psgCur = () => { const g = this.state.psg; return g && g.list ? g.list[Math.min(g.qi, g.list.length - 1)] : null; };
+    // the right answer's index among the shown options, for the kinds you answer with a tap
+    psgRight = (it) => it.t === 'mc' || it.t === 'gram' ? it.ord.indexOf(0) : it.t === 'tf' ? ['对', '错', '没说'].indexOf(it.q.a) : it.t === 'who' ? (PSG_BY[this.state.psg.id].lines[it.line].s === '男' ? 0 : 1) : -1;
+    psgDone1 = (ok, extra) => {
+      const g = this.state.psg; SFX.play(ok ? 'ok' : 'bad');
+      this.setState({ psg:Object.assign({}, g, extra || {}, { checked:true, ans:g.ans.concat([ok]) }) });
+      if (!ok) this.nbLog();
+    };
     psgPick = (k) => {
-      const S = this.state; const g = S.psg; const p = g && PSG_BY[g.id]; if (!p || g.checked) return;
-      const ok = g.ord[g.qi][k] === 0;
-      SFX.play(ok ? 'ok' : 'bad');
-      this.setState({ psg:Object.assign({}, g, { pick:k, checked:true, ans:g.ans.concat([ok]) }) });
+      const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.stage !== 'qs') return;
+      if (it.t === 'order' || it.t === 'fill') return;
+      const n = it.t === 'tf' ? 3 : it.t === 'who' ? 2 : 4; if (k < 0 || k >= n) return;
+      this.psgDone1(k === this.psgRight(it), { pick:k });
+    };
+    // put the events in order: tap to add, tap a placed one to take it back
+    psgOTap = (i) => { const g = this.state.psg; if (!g || g.checked) return; const o = g.otk.indexOf(i) >= 0 ? g.otk.filter(x => x !== i) : g.otk.concat([i]); this.setState({ psg:Object.assign({}, g, { otk:o }) }); };
+    psgOCheck = () => { const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.otk.length !== it.ord.length) return; this.psgDone1(g.otk.every((x, j) => it.ord[x] === j)); };
+    psgType = (v) => { const g = this.state.psg; if (g && !g.checked) this.setState({ psg:Object.assign({}, g, { typed:v }) }); };
+    psgFillCheck = () => {
+      const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || it.t !== 'fill' || !String(g.typed || '').trim()) return;
+      const t = String(g.typed).trim(); this.psgDone1(t === it.f.w || toneless(t) === toneless(it.f.py));
     };
     psgHearLine = () => {
-      const g = this.state.psg; const p = g && PSG_BY[g.id]; if (!p) return; this.ttsUnlock(); this.speakLines(this.psgLines(p, p.qs[g.qi].line), 'psgl', psgSpeed());
+      const g = this.state.psg; const p = g && PSG_BY[g.id]; const it = this.psgCur(); if (!p || !it) return;
+      this.ttsUnlock(); this.speakLines(this.psgLines(p, psgItemLines(p, it)), 'psgl', psgSpeed());
       if (!g.checked && g.minRate && psgSpeed() < g.minRate) this.setState({ psg:Object.assign({}, g, { minRate:psgSpeed() }) });   // a slower replay before answering counts for the rung
     };
     psgNext = () => {
       const S = this.state; const g = S.psg; const p = g && PSG_BY[g.id]; if (!p || !g.checked) return;
-      if (g.qi + 1 < p.qs.length) { this.setState({ psg:Object.assign({}, g, { qi:g.qi + 1, pick:null, checked:false }) }); return; }
-      const right = g.ans.filter(Boolean).length, n = p.qs.length; const prev = psgRes(p.id);
+      if (g.qi + 1 < g.list.length) { this.setState({ psg:Object.assign({}, g, { qi:g.qi + 1, pick:null, checked:false, otk:[], typed:'' }) }); return; }
+      const all = g.ans.concat(g.nx ? [!!g.nx.ok] : []);
+      const right = all.filter(Boolean).length, n = all.length; const prev = psgRes(p.id);
       const was = psgRung(prev), now = right === n ? Math.max(was, rungOf(g.minRate || 0)) : was;   // speed rungs: all right after hearing it only at that speed or faster
       const rungGain = rungPay('psg', was, now);
       const gain = (prev ? right * PSG_AGAIN : right * PSG_COIN + (right === n ? PSG_BONUS : 0)) + rungGain;   // the first time pays most, so a passage is not a coin farm
-      prefSet('psg.' + p.id, Object.assign({ b:Math.max(prev ? prev.b : 0, right), n:(prev ? prev.n : 0) + 1 }, now ? { r:now } : {}, now >= 1.25 ? { f:1 } : {}));
+      const better = !prev || right / n >= (prev.b || 0) / (prev.k || p.qs.length);
+      prefSet('psg.' + p.id, Object.assign({ b:better ? right : prev.b, k:better ? n : (prev.k || p.qs.length), n:(prev ? prev.n : 0) + 1 }, now ? { r:now } : {}, now >= 1.25 ? { f:1 } : {}));
       if (right === n) SFX.play('ok');
       if (right === n && (g.nz || 0) >= 2) this.nzWin();
-      this.setState({ psg:Object.assign({}, g, { stage:'done', right, gain, first:!prev, rungUp:now > was ? now : 0, rungGain }), xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(2, Math.round((Date.now() - g.t0) / 60000)) });
+      this.setState({ psg:Object.assign({}, g, { stage:'done', right, total:n, gain, first:!prev, rungUp:now > was ? now : 0, rungGain }), xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(2, Math.round((Date.now() - g.t0) / 60000)) });
     };
     psgAgain = () => { const g = this.state.psg; if (g) this.psgOpen(g.id, g.from); };
     psgBack = () => { const g = this.state.psg; this.stopNative(); if (g && g.from === 'listen') { this.setState({ lmode:'psg' }); this.go('listen'); } else this.go('path'); };
@@ -5818,7 +5918,7 @@
         const rows = [];
         (all[n] || []).forEach(p => {
           const r = psgRes(p.id); if (!r) { if (LVLS.indexOf(n) >= 0) left++; return; }
-          heard++; const k = p.qs.length; const rg = psgRung(r);
+          heard++; const k = r.k || p.qs.length; const rg = psgRung(r);
           rows.push({ t:p.title, d:'Best ' + r.b + ' of ' + k + ' right' + (r.n > 1 ? ' · heard ' + r.n + ' times' : '') + (rg ? ' · ' + rungX(rg) + ' rung' : ''),
             miss:r.b < k, missT:(k - r.b) + ' missed', all:r.b >= k, fn:() => this.psgOpen(p.id, 'listen') });
         });
@@ -5844,31 +5944,76 @@
     };
     psgVals = (S) => {
       const g = S.psg; const p = g && PSG_BY[g.id];
-      const out = { isPassage:false, psgIntro:false, psgIsQ:false, psgIsDone:false, psgOpts:[], psgLines:[], psgChecked:false, psgRg:{ show:false, steps:[] } };
+      const out = { isPassage:false, psgIntro:false, psgIsQ:false, psgIsNext:false, psgIsDone:false, psgOpts:[], psgNxOpts:[], psgLines:[], psgChecked:false, psgRg:{ show:false, steps:[] }, psgOPicked:[], psgOBank:[], psgAnsLines:[] };
       if (S.screen !== 'passage' || !p) return out;
-      const n = p.qs.length; const q = p.qs[Math.min(g.qi, n - 1)]; const ord = g.ord[Math.min(g.qi, n - 1)];
-      const who = (s) => (s === '男' ? '男' : '女');
-      const ansLines = [].concat(q.line).map(i => p.lines[i]).filter(Boolean); if (!ansLines.length) ansLines.push(p.lines[0]);
-      const okNow = g.checked && ord[g.pick] === 0;
+      const list = g.list || []; const n = list.length + (g.nx ? 1 : 0);
+      const it = list[Math.min(g.qi, list.length - 1)] || { t:'mc', q:p.qs[0], ord:[0, 1, 2, 3] };
+      const who = (sx) => (sx === '男' ? '男' : '女');
+      const lineRow = (i) => { const l = p.lines[i]; return { who:who(l.s), zh:l.zh, py:l.py, segs:this.gsSegs(l.zh, 'l', p.id, 'line.' + i) }; };
+      const nxOpen = !!(g.nx && !g.nx.done);
+      // the question on screen, by kind
+      const KIND = { mc:it.k === 'infer' ? "What's going on?" : 'Question', tf:'True, false or not said?', who:'Who said it?', order:'Put them in order', fill:'Fill in the missing word', gram:'Grammar by ear' };
+      let qzh = '', qpy = '', qen = '', opts = [], verdict = '', lines = psgItemLines(p, it), extraAns = '';
+      const right = this.psgRight(it);
+      const optCls = (k) => g.checked ? (k === right ? 'right' : k === g.pick ? 'wrong' : '') : '';
+      if (it.t === 'mc') {
+        qzh = it.q.zh; qpy = it.q.py; qen = it.q.en;
+        opts = it.ord.map((oi, k) => ({ k:k + 1, zh:it.q.opts[oi].zh, py:it.q.opts[oi].py, pick:() => this.psgPick(k), cls:optCls(k) }));
+        verdict = g.checked && g.pick === right ? 'Right! You heard it here:' : 'Not quite. The answer is ' + it.q.opts[0].zh + '. You can hear it here:';
+      } else if (it.t === 'tf') {
+        qzh = it.q.zh; qpy = it.q.py; qen = it.q.en;
+        opts = [['对', 'True'], ['错', 'False'], ['没说', 'Not said']].map((x, k) => ({ k:k + 1, zh:x[0], py:x[1], pick:() => this.psgPick(k), cls:optCls(k) }));
+        const why = it.q.a === '没说' ? 'The conversation never says this.' : it.q.a === '对' ? 'It is true. You can hear it here:' : 'It is false. You can hear it here:';
+        verdict = (g.checked && g.pick === right ? 'Right! ' : 'Not quite. ') + why;
+      } else if (it.t === 'who') {
+        const l = p.lines[it.line]; qzh = l.zh; qpy = l.py; qen = l.en;
+        opts = [['男的', 'the man'], ['女的', 'the woman']].map((x, k) => ({ k:k + 1, zh:x[0], py:x[1], pick:() => this.psgPick(k), cls:optCls(k) }));
+        verdict = (g.checked && g.pick === right ? 'Right! ' : 'Not quite. ') + (l.s === '男' ? 'The man' : 'The woman') + ' said it:';
+      } else if (it.t === 'gram') {
+        qzh = ''; qen = 'Play the line and pick the grammar pattern you hear in it.';
+        opts = it.ord.map((oi, k) => ({ k:k + 1, zh:it.g.labels[oi], py:'', pick:() => this.psgPick(k), cls:optCls(k) + ' gopt' }));
+        verdict = (g.checked && g.pick === right ? 'Right! ' : 'Not quite. ') + 'The pattern is ' + it.g.labels[0] + ':';
+      } else if (it.t === 'fill') {
+        const l = p.lines[it.f.line]; const blank = '＿'.repeat(Math.max(2, it.f.w.length));
+        qzh = l.zh.slice(0, it.f.at) + blank + l.zh.slice(it.f.at + it.f.w.length); qpy = ''; qen = 'Play the line, then type the missing word in pinyin (tones are optional).';
+        verdict = (g.checked && g.ans[g.ans.length - 1] ? 'Right! ' : 'Not quite. ') + 'The word is ' + it.f.w + ' (' + it.f.py + '):';
+      } else if (it.t === 'order') {
+        qzh = ''; qen = 'Tap them in the order they happen.';
+        verdict = (g.checked && g.ans[g.ans.length - 1] ? 'Right! ' : 'Not quite. ') + 'This is the order:';
+        extraAns = p.order.map((o, i) => (i + 1) + '. ' + o.zh).join('  ');
+      }
+      const okNow = g.checked && !!g.ans[g.ans.length - 1];
+      // what comes next (during the first listen)
+      const nxRight = g.nx ? g.nx.ord.indexOf(0) : -1;
+      const nxOpts = g.nx ? g.nx.ord.map((oi, k) => { const o = oi === 0 ? p.lines[g.nx.at] : p.next.opts[oi - 1]; return { k:k + 1, zh:o.zh, py:o.py, pick:() => this.psgNxPick(k), cls:g.nx.pick === null ? '' : k === nxRight ? 'right' : k === g.nx.pick ? 'wrong' : '' }; }) : [];
+      const nxWho = g.nx ? (p.lines[g.nx.at].s === '男' ? 'the man (男)' : 'the woman (女)') : '';
       Object.assign(out, {
         isPassage:true, psgBack:this.psgBack, psgBackTo:g.from === 'listen' ? 'Listening' : 'Path', psgBackBtn:g.from === 'listen' ? 'Back to the list' : 'Back to the Path', psgKick:'Listening · HSK ' + p.lv, psgTitle:p.title, psgScene:p.scene, psgQn:n,
-        psgStep:g.stage === 'qs' ? 'Question ' + (g.qi + 1) + ' of ' + n : g.stage === 'done' ? 'Done' : p.lines.length + ' lines',
-        psgIntro:g.stage === 'intro', psgIsQ:g.stage === 'qs', psgIsDone:g.stage === 'done',
-        psgPlay:this.psgPlay, psgPlayCls:(g.stage === 'intro' && !g.played ? 'pri' : '') + (S.playing === 'psg' ? ' on' : ''),
-        psgPlayText:S.playing === 'psg' ? 'Playing…' : g.played ? 'Play the conversation again' : 'Play the conversation',
+        psgStep:g.stage === 'qs' ? 'Question ' + (g.qi + 1 + (g.nx ? 1 : 0)) + ' of ' + n : g.stage === 'done' ? 'Done' : g.stage === 'next' ? 'Question 1 of ' + n : p.lines.length + ' lines',
+        psgIntro:g.stage === 'intro', psgIsQ:g.stage === 'qs', psgIsNext:g.stage === 'next', psgIsDone:g.stage === 'done',
+        psgPlay:this.psgPlay, psgPlayCls:(g.stage === 'intro' && !g.played && !(g.nx && g.nx.start) ? 'pri' : '') + (S.playing === 'psg' ? ' on' : ''),
+        psgPlayText:S.playing === 'psg' ? 'Playing…' : nxOpen ? (g.nx.start ? 'Play the start again' : 'Play the start') : g.played ? 'Play the conversation again' : 'Play the conversation',
+        psgNxOpen:nxOpen && g.stage === 'intro', psgNoNx:!(nxOpen && g.stage === 'intro'), psgNxGo:this.psgNxGo, psgNxOff:!(g.nx && g.nx.start),
+        psgHowText:g.nx ? 'Listen first: there is no text yet. The conversation stops partway and you guess what comes next, then you hear the rest and answer ' + (n - 1) + ' questions.' : 'Listen first: there is no text yet. Then answer ' + n + ' questions. You can play it again as often as you like.',
+        psgNxWho:nxWho, psgNxOpts:nxOpts, psgNxPicked:!!(g.nx && g.nx.pick !== null), psgNxCls:g.nx && g.nx.ok ? 'right' : 'wrong',
+        psgNxVerdict:g.nx && g.nx.pick !== null ? (g.nx.ok ? 'Right! That is what comes next.' : 'Not quite. This is what comes next:') : '', psgNxLine:g.nx ? lineRow(g.nx.at) : { who:'', zh:'', py:'', segs:[] }, psgNxRest:this.psgNxRest,
         psgAsk:this.psgAsk, psgAskOff:!g.played,
         psgSpeeds:PSG_SPEEDS.map(r => ({ label:rungX(r), cls:r === psgSpeed() ? 'on' : '', pressed:r === psgSpeed() ? 'true' : 'false', fn:() => this.psgSetSpeed(r) })),
         psgRg:this.rungView('psg', psgRung(psgRes(p.id)), g.stage === 'intro', g.played ? g.minRate : 0),
         psgShowPy:!!g.py, psgShowEn:!!g.en, psgTogPy:() => this.psgTog('py'), psgTogEn:() => this.psgTog('en'),
         psgPyBtn:g.py ? 'Hide pinyin' : 'Show pinyin', psgEnBtn:g.en ? 'Hide English' : 'Show English',
-        psgQzh:q.zh, psgQpy:q.py, psgQen:q.en,
-        psgOpts:ord.map((oi, k) => ({ k:k + 1, zh:q.opts[oi].zh, py:q.opts[oi].py, pick:() => this.psgPick(k),
-          cls:g.checked ? (oi === 0 ? 'right' : k === g.pick ? 'wrong' : '') : '' })),
-        psgChecked:g.stage === 'qs' && g.checked, psgAnsCls:okNow ? 'right' : 'wrong', psgVerdict:okNow ? 'Right! You heard it here:' : 'Not quite. The answer is ' + q.opts[0].zh + '. You can hear it here:',
-        psgAnsLines:ansLines.map(l => ({ who:who(l.s), zh:l.zh, py:l.py, segs:this.gsSegs(l.zh, 'l', p.id, 'line.' + p.lines.indexOf(l)) })), psgHearLine:this.psgHearLine, psgHearText:ansLines.length > 1 ? 'Hear those lines' : 'Hear that line',
-        psgNext:this.psgNext, psgNextText:g.qi + 1 < n ? 'Next question' : 'See how you did',
-        psgScore:(g.right || 0) + ' of ' + n + ' right',
-        psgScoreSub:(g.gain ? '+' + g.gain + ' coins' + ([g.first && g.right === n ? 'all right: +' + PSG_BONUS : '', g.rungGain ? rungX(g.rungUp) + ' rung: +' + g.rungGain : ''].filter(Boolean).map(x => ' (' + x + ')').join('')) : 'No coins this time')
+        psgQKind:KIND[it.t], psgQzh:qzh, psgHasQzh:!!qzh, psgQpy:qpy, psgQen:qen, psgEnAlways:it.t === 'gram' || it.t === 'fill' || it.t === 'order',
+        psgHasOpts:it.t === 'mc' || it.t === 'tf' || it.t === 'who' || it.t === 'gram', psgOpts:opts,
+        psgIsOrder:it.t === 'order', psgIsFill:it.t === 'fill', psgCanHear:(it.t === 'fill' || it.t === 'gram') && !g.checked,
+        psgOPicked:it.t === 'order' ? g.otk.map(i => ({ zh:p.order[it.ord[i]].zh, py:p.order[it.ord[i]].py, fn:() => this.psgOTap(i) })) : [],
+        psgOBank:it.t === 'order' ? it.ord.map((oi, i) => ({ zh:p.order[oi].zh, py:p.order[oi].py, cls:g.otk.indexOf(i) >= 0 ? 'used' : '', fn:() => this.psgOTap(i) })) : [],
+        psgONone:it.t === 'order' && !g.otk.length, psgOCheck:this.psgOCheck, psgOOff:it.t !== 'order' || g.otk.length !== it.ord.length || g.checked,
+        psgTyped:g.typed || '', psgOnType:(e) => this.psgType(e.target.value), psgFillCheck:this.psgFillCheck, psgFillOff:!String(g.typed || '').trim() || g.checked,
+        psgChecked:g.stage === 'qs' && g.checked, psgAnsCls:okNow ? 'right' : 'wrong', psgVerdict:verdict, psgExtraAns:extraAns, psgHasExtra:!!extraAns,
+        psgAnsLines:lines.map(lineRow), psgHearLine:this.psgHearLine, psgHearText:lines.length > 1 ? 'Hear those lines' : 'Hear that line', psgHasHear:lines.length > 0,
+        psgNext:this.psgNext, psgNextText:g.qi + 1 < list.length ? 'Next question' : 'See how you did',
+        psgScore:(g.right || 0) + ' of ' + (g.total || n) + ' right',
+        psgScoreSub:(g.gain ? '+' + g.gain + ' coins' + ([g.first && g.right === g.total ? 'all right: +' + PSG_BONUS : '', g.rungGain ? rungX(g.rungUp) + ' rung: +' + g.rungGain : ''].filter(Boolean).map(x => ' (' + x + ')').join('')) : 'No coins this time')
           + (g.rungUp && !g.rungGain ? '. New speed rung: ' + rungX(g.rungUp) : ''),
         gsBtn:this.gsOn() ? 'Hide grammar' : 'Show grammar', gsTog:this.gsToggle,
         psgLines:p.lines.map((l, i) => ({ who:who(l.s), zh:l.zh, py:l.py, en:l.en, segs:this.gsSegs(l.zh, 'l', p.id, 'line.' + i), cls:p.qs.some(x => [].concat(x.line).indexOf(i) >= 0) ? 'ans' : '',
@@ -5920,7 +6065,7 @@
           const ws = stopWords(nxt.st); const state = stopState(S, nxt.st);
           out.pthHasNext = true; out.pthNextKick = 'Next on your path · Unit ' + (nxt.ui + 1) + ': ' + nxt.u.title;
           out.pthNextTitle = stopTitle(nxt.st);
-          out.pthNextSub = nxt.st.k === 'w' ? ws.length + ' words:' : nxt.st.k === 's' ? 'Say it out loud with Mingming, ' + (SCEN[SCEN_AT[nxt.st.s]].you.length) + ' turns' : nxt.st.k === 'l' ? 'Listen to a conversation, then answer ' + PSG_BY[nxt.st.l].qs.length + ' questions' : 'A grammar lesson, about 4 minutes';
+          out.pthNextSub = nxt.st.k === 'w' ? ws.length + ' words:' : nxt.st.k === 's' ? 'Say it out loud with Mingming, ' + (SCEN[SCEN_AT[nxt.st.s]].you.length) + ' turns' : nxt.st.k === 'l' ? 'Listen to a conversation, then answer ' + psgQN(PSG_BY[nxt.st.l]) + ' questions' : 'A grammar lesson, about 4 minutes';
           out.pthNextWords = nxt.st.k === 'w' ? ws.slice(0, 4).join(' · ') + (ws.length > 4 ? ' …' : '') : '';
           out.pthNextBtn = nxt.st.k === 'g' ? 'Open the lesson' : nxt.st.k === 's' ? 'Step into the scene' : nxt.st.k === 'l' ? 'Start listening' : state === 'part' ? 'Continue' : 'Start';
           out.pthNextGo = () => this.pathStart(nxt.st.id);
@@ -5963,7 +6108,7 @@
               return {
                 id:st.id, isW:st.k === 'w', isG:st.k === 'g', isS:st.k === 's', glyph:st.k === 'w' ? ws[0].charAt(0) : st.k === 's' ? '说' : st.k === 'l' ? '听' : '语', title:stopTitle(st),
                 sub:st.k === 'w' ? ws.slice(0, 3).join(' · ') + (ws.length > 3 ? ' …' : '') : st.k === 's' ? SCEN[SCEN_AT[st.s]].sub : st.k === 'l' ? 'Listening' : 'Grammar',
-                meta:st.k === 'l' ? (state === 'done' ? 'Heard it · ' + (psgRes(st.l) || {}).b + ' of ' + PSG_BY[st.l].qs.length + ' right' + (psgRung(psgRes(st.l)) ? ' · ' + rungX(psgRung(psgRes(st.l))) : '') : 'Listen · ' + PSG_BY[st.l].qs.length + ' questions') : st.k === 'w' ? ws.length + ' words' + (state === 'part' ? ' · ' + ws.filter(z => wStarted(S, z)).length + ' started' : '') : st.k === 's' ? (state === 'done' ? 'Said it' : 'Speak · ' + SCEN[SCEN_AT[st.s]].you.length + ' turns') : (state === 'done' ? 'Passed' : state === 'part' ? 'Best ' + (S.gres[st.g] || 0) + '%' : 'Lesson'),
+                meta:st.k === 'l' ? (state === 'done' ? 'Heard it · ' + psgBestT(st.l) + ' right' + (psgRung(psgRes(st.l)) ? ' · ' + rungX(psgRung(psgRes(st.l))) : '') : 'Listen · ' + psgQN(PSG_BY[st.l]) + ' questions') : st.k === 'w' ? ws.length + ' words' + (state === 'part' ? ' · ' + ws.filter(z => wStarted(S, z)).length + ' started' : '') : st.k === 's' ? (state === 'done' ? 'Said it' : 'Speak · ' + SCEN[SCEN_AT[st.s]].you.length + ' turns') : (state === 'done' ? 'Passed' : state === 'part' ? 'Best ' + (S.gres[st.g] || 0) + '%' : 'Lesson'),
                 cls:(state === 'done' ? 'done' : isCur ? 'cur' : state === 'part' ? 'part' : '') + (st.k === 'g' ? ' g' : st.k === 's' ? ' sp' : st.k === 'l' ? ' sp ls' : '') + (S.pstop === st.id ? ' sel' : ''),
                 state, isDone:state === 'done', isCur, nodeStyle:'left:' + x + '%',
                 labelStyle:x <= 50 ? 'left:calc(' + x + '% + 50px);width:calc(' + (100 - x) + '% - 58px);text-align:left' : 'right:calc(' + (100 - x) + '% + 50px);width:calc(' + x + '% - 58px);text-align:right',
@@ -5984,11 +6129,11 @@
             title:stopTitle(st), isW:st.k === 'w', isG:st.k === 'g', isS:st.k === 's', isDone:state === 'done',
             goalList:SC ? SC.goals.map(t => ({ t })) : [],
             words:ws.map(z => ({ zh:z, py:BANK[z].py, en:BANK[z].en, mark:wStarted(S, z) ? 'learned' : '', cls:wStarted(S, z) ? 'on' : '' })),
-            sub:PS ? PS.scene + ' Listen to the conversation (as often as you like), then answer ' + PS.qs.length + ' questions in Chinese. About 3 minutes.' : SC ? 'You say your lines out loud and Mingming answers. About 5 minutes. Nothing listens to you, so it is practice, not a test.' : L ? L.catBlurb || L.cat || '' : (state === 'done' ? 'You have met these words. Practise them again whenever you like.' : 'About ' + Math.max(3, Math.round(ws.filter(z => !wStarted(S, z)).length * 0.8 + 1)) + ' minutes. You meet the words, answer a few easy questions, then they join your Review.'),
+            sub:PS ? PS.scene + ' Listen to the conversation (as often as you like), then answer ' + psgQN(PS) + ' questions of different kinds. About 5 minutes.' : SC ? 'You say your lines out loud and Mingming answers. About 5 minutes. Nothing listens to you, so it is practice, not a test.' : L ? L.catBlurb || L.cat || '' : (state === 'done' ? 'You have met these words. Practise them again whenever you like.' : 'About ' + Math.max(3, Math.round(ws.filter(z => !wStarted(S, z)).length * 0.8 + 1)) + ' minutes. You meet the words, answer a few easy questions, then they join your Review.'),
             cta:st.k === 'l' ? (state === 'done' ? 'Listen again' : 'Start listening') : st.k === 's' ? (state === 'done' ? 'Say it again' : 'Step into the scene') : st.k === 'g' ? (state === 'done' ? 'Open the lesson again' : 'Open the lesson') : state === 'done' ? 'Practise again' : state === 'part' ? 'Continue' : 'Start',
             go:() => this.pathStart(st.id),
             hasNote:!!S.plNote, note:S.plNote, hasAlt:!!S.plAlt, altText:S.plAlt === 'review' ? 'Go to Review' : 'Open Settings',
-            hasBest:(!!L && (S.gres[L.id] || 0) > 0) || (!!PS && !!psgRes(PS.id)), best:L ? 'Best score so far: ' + (S.gres[L.id] || 0) + '%. You pass at 80%.' : PS && psgRes(PS.id) ? 'Best so far: ' + psgRes(PS.id).b + ' of ' + PS.qs.length + ' right.' + (psgRung(psgRes(PS.id)) ? ' Speed rung: ' + rungX(psgRung(psgRes(PS.id))) + '.' : '') : ''
+            hasBest:(!!L && (S.gres[L.id] || 0) > 0) || (!!PS && !!psgRes(PS.id)), best:L ? 'Best score so far: ' + (S.gres[L.id] || 0) + '%. You pass at 80%.' : PS && psgRes(PS.id) ? 'Best so far: ' + psgBestT(PS.id) + ' right.' + (psgRung(psgRes(PS.id)) ? ' Speed rung: ' + rungX(psgRung(psgRes(PS.id))) + '.' : '') : ''
           };
         }
       }
@@ -6837,7 +6982,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const testReady = BANK_KEYS.filter(zh => DIMS.some(k => S.ws[zh][k].s > 0)).length >= 3;
       const clipsTried = S.clipBest.filter(x => x > 0).length;
       const listenPct = HAS_LISTEN ? Math.round(S.clipBest.reduce((a, b) => a + b, 0) / CLIPS.length * 100) : 0;
-      const spkDone = SCEN_LIST.filter(o => S.sres[o.x.id]).length;
+      const spkDone = SCEN_LIST.filter(o => sDone(S.sres, o.x.id)).length;
       const spkPct = HAS_SCRIPTS ? Math.round(spkDone / SCEN_LIST.length * 100) : 0;
       const pctParts = [vocabPct, gramPct].concat(HAS_LISTEN ? [listenPct] : []).concat(HAS_SCRIPTS ? [spkPct] : []);
       const overall = Math.round(pctParts.reduce((a, b) => a + b, 0) / pctParts.length);
@@ -7006,7 +7151,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const C = 2 * Math.PI * 46;
       const ringDash = (Math.min(S.dayMin / S.mins, 1) * C).toFixed(1) + 'px ' + C.toFixed(1) + 'px';
       const nextLesson = Math.max(0, LESSONS.findIndex(L => (S.gres[L.id] || 0) < 80));
-      const nextScn = (SCEN_LIST.find(o => !S.sres[o.x.id]) || SCEN_LIST[0] || { i:0 }).i;
+      const nextScn = (SCEN_LIST.find(o => !sDone(S.sres, o.x.id)) || SCEN_LIST[0] || { i:0 }).i;
       const grvAllI = (() => { const greg = gptReg(); return Object.keys(greg).filter(id => gptOpen(S, id)).map(id => ({ due:gptDueNow(S, id) })); })();   // grammar points open to review (their lesson is passed)
       const grvOpenToday = grvAllI.length, grvDueToday = grvAllI.filter(i => i.due).length;
       // Today's plan: a step on the Path comes first every day, then the words and grammar points that are due. Everything else is a shortcut under "More ways to study".
@@ -7053,7 +7198,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const moreWays = [
         pathStep && pathAllDone ? { glyph:'路', label:'Another stop', sub:stopTitle(pathStep.st), tint:'t-jade', cls:'', fn:() => this.pathContinue(pathStep.st.id) } : null,
         HAS_LISTEN ? { glyph:'听', label:'Listening', sub:'Dictation drill', tint:'t-jade', cls:S.ldone ? 'done' : '', fn:() => this.go('listen') } : null,
-        HAS_SCRIPTS ? { glyph:'说', label:'Speak', sub:(SCEN[nextScn] || NO_SC).title, tint:'t-amber', cls:S.spokeToday ? 'done' : '', fn:() => { this.setState({ sidx:nextScn, sturn:0, sdone:false, sview:'chat' }); this.go('speak'); this.sayOpen(nextScn); } } : null,
+        HAS_SCRIPTS ? { glyph:'说', label:'Speak', sub:(SCEN[nextScn] || NO_SC).title, tint:'t-amber', cls:S.spokeToday ? 'done' : '', fn:() => { this.setState({ sidx:nextScn, sturn:0, sdone:false, srate:{}, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(nextScn); } } : null,
         { glyph:'语', label:'Grammar lesson', sub:LESSONS[nextLesson].title, tint:'t-seal', cls:'', fn:() => { this.setState({ ggopen:null, gq:'', glesson:nextLesson }); this.go('grammar'); } },
         gmDay ? { glyph:'辨', label:'Game of the day', sub:gmDay.sub, tint:'t-amber', cls:gmDay.done ? 'done' : '', fn:gmDay.go } : null,
         testReady ? { glyph:'测', label:'Test', sub:'Mixed questions', tint:'t-ink', cls:S.tdone ? 'done' : '', fn:() => this.go('testlobby') } : null,
@@ -7226,14 +7371,17 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       for (let k = 0; k <= turns; k++) {
         const aiL = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)), meL = k < turns ? scnLine(sc.you[k], scnPick(S, sc, k)) : null;   // after a choice, the line you chose and the answer to it
         const aiK = 'ai.' + k + (k > 0 && scnPick(S, sc, k - 1) && sc.ai[k] && sc.ai[k].alt ? '.alt' : ''), meK = 'you.' + k + (k < turns && scnPick(S, sc, k) && sc.you[k].alt ? '.alt' : '');
-        if (S.sturn >= k) msgs.push({ segs:this.gsSegs(aiL.zh, 's', sc.id, aiK), who:'ai', isAi:true, zh:aiL.zh, py:aiL.py, en:aiL.en, showZh:S.szh, showPy:S.spy, showEn:S.sen, quiet:listenOnly, quietText:'Listen to Mingming', hasNote:false, note:'', noteCls:'', pc:pc('ai' + k), play:() => this.say(aiL.zh, 'ai' + k) });
+        const hid = S.srate[k] === undefined;   // Play a Part: not rated yet, so only heard
+        const rk = { g:'Got it', p:'Partly', l:'Lost it' }[S.srate[k]] || '';
+        if (S.sturn >= k) msgs.push({ segs:this.gsSegs(aiL.zh, 's', sc.id, aiK), who:'ai' + (hid ? ' hid' : ''), isAi:true, zh:aiL.zh, py:aiL.py, en:aiL.en, showZh:S.szh && !hid, showPy:S.spy && !hid, showEn:S.sen && !hid, quiet:listenOnly || hid, quietText:hid ? 'Listen: no text until you say how much you caught' : 'Listen to Mingming', hasNote:!!rk && S.srate[k] !== 'g', note:rk, noteCls:'rate-' + S.srate[k], pc:pc('ai' + k), play:() => this.say(aiL.zh, 'ai' + k) });
         if (k < turns && S.sturn > k) msgs.push({ segs:this.gsSegs(meL.zh, 's', sc.id, meK), who:'me', isAi:false, zh:meL.zh, py:meL.py, en:meL.en, showZh:S.szh, showPy:S.spy, showEn:S.sen, quiet:listenOnly, quietText:'You said it', hasNote:false, note:'', noteCls:'', pc:'', play:() => {} });
       }
-      const canTalk = S.sturn < turns;
+      const spNeedRate = !S.sdone && !S.sq && S.srate[S.sturn] === undefined;   // Play a Part: rate her newest line first
+      const canTalk = S.sturn < turns && !spNeedRate;
       const target = sc.you[Math.min(S.sturn, turns - 1)];
       const goals = sc.goals.map((g, i) => ({ t:g, cls:S.sturn >= i + 1 ? 'ok' : '' }));
       const wchips = sc.words.map(x => ({ zh:x.zh, py:x.py, play:() => this.sayAi(x.zh, 'w' + x.zh) }));
-      const scenarios = SCEN_LIST.map(({ x, i }) => ({ glyph:x.glyph, title:x.title, sub:x.sub, state:S.sres[x.id] ? 'Done' : (i === S.sidx ? 'Now' : 'Open'), cls:(S.sres[x.id] ? 'done ' : '') + (i === S.sidx ? 'cur' : ''), fn:() => this.pickScenario(i) }));
+      const scenarios = SCEN_LIST.map(({ x, i }) => ({ glyph:x.glyph, title:x.title, sub:x.sub, state:sDone(S.sres, x.id) ? 'Done' : (i === S.sidx ? 'Now' : 'Open'), cls:(sDone(S.sres, x.id) ? 'done ' : '') + (i === S.sidx ? 'cur' : ''), fn:() => this.pickScenario(i) }));
 
       // word webs and word memory
       const webCount = Object.keys(S.wlearned).length;
@@ -7754,6 +7902,14 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         lvMsgGo:() => { const tgt = S.lvMsg === 99 ? 1 : S.lvMsg - 1; this.setState({ lvMsg:0 }); if (LV === tgt) this.go('exam'); else { try { localStorage.setItem('shanlu-level', String(tgt)); } catch (e) {} prefSet('level', tgt); window.location.reload(); } },
         lvMsgClose:() => this.setState({ lvMsg:0 }), lvMsgGoText:LV === (S.lvMsg === 99 ? 1 : S.lvMsg - 1) ? 'Go to the HSK ' + LV + ' exam' : 'Open HSK ' + (S.lvMsg === 99 ? 1 : S.lvMsg - 1),
         lvNote:'You are studying ' + LVN + '. Each level keeps its own progress on this device and its own copy when you sync. ' + (LVL.softLock() ? 'The lock is set to open: every level can be studied, and passing an exam only earns that level\'s seal.' : 'A level opens when you pass the exam of the level before it: at least ' + LVL.PASS_PCT + '% in listening and ' + LVL.PASS_PCT + '% in reading. You can sit each section on its own and retake it; your best result for each section counts. If you already know a level, check your level below to start higher (the check opens levels but earns no seal), or take the level exam. A lock on a button means it is not open yet.'),
+        ...(() => {   // Start Path listening and speaking over (2 Dec): one tap, then a confirm
+          const nP = Object.keys(PERSON.prefs).filter(k => /^psg\./.test(k) && psgRes(k.slice(4))).length;
+          const nS = SCEN_LIST.filter(o => sDone(S.sres, o.x.id)).length;
+          const at = lsReset();
+          return { lsrAsk:!!S.lsrAsk, lsrBtn:!S.lsrAsk, lsrGo:() => this.setState({ lsrAsk:true }), lsrNo:() => this.setState({ lsrAsk:false }),
+            lsrYes:() => { prefSet('lsreset', Date.now()); this.setState({ lsrAsk:false, sdone:false, sturn:0, srate:{}, sq:null, psg:null }); },
+            lsrText:'Clears your results for the listening conversations (' + nP + ' done) and speaking scenes (' + nS + ' done on this level) on every level\'s Path, on all your devices, so you can do them again. Coins and achievements stay.' + (at ? ' Last started over ' + new Date(at).toLocaleDateString() + '.' : '') };
+        })(),
         ...(() => { const sec = S.stOpen || ''; const o = {}; [['Rev', 'reviews'], ['Lvl', 'level'], ['Snd', 'sounds'], ['Erh', 'erhua'], ['Voi', 'voice'], ['Ai', 'ai'], ['Syn', 'sync'], ['Rem', 'remind'], ['Dat', 'data']].forEach(([c, id]) => { o['st' + c + 'Open'] = sec === id; o['st' + c + 'Cls'] = sec === id ? 'open' : ''; o['st' + c + 'Tog'] = () => this.setSec(sec === id ? '' : id); }); return o; })(),   // Settings: one row open at a time
         stLvlSum:LVN + ' · ' + (LVL.softLock() ? 'all levels open' : 'the next level opens with its exam'),
         stSndSum:prefGet('sound', true) !== false ? 'On' : 'Off',
@@ -7838,14 +7994,17 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
 
         // speak
         spPick:S.sview === 'pick', spChat:S.sview !== 'pick', spBack:this.spBack,
-        spCards:SCEN_LIST.map(({ x, i }) => { const im = scnArt(x); return { glyph:x.glyph, title:x.title, sub:x.sub + (BAD_OF[x.id] !== undefined ? ' · and a bad day' : ''), turns:x.you.length + ' lines to say', img:im ? 'background-color:' + im.c + ';background-image:url("' + im.u + '")' : '', state:S.sres[x.id] ? 'Done' : '', cls:S.sres[x.id] ? 'done' : '', fn:() => this.pickScenario(i), aria:x.title + (S.sres[x.id] ? ', done' : '') }; }),
-        spDoneText:SCEN_LIST.filter(o => S.sres[o.x.id]).length + ' of ' + SCEN_LIST.length + ' places visited',
+        spCards:SCEN_LIST.map(({ x, i }) => { const im = scnArt(x); return { glyph:x.glyph, title:x.title, sub:x.sub + (BAD_OF[x.id] !== undefined ? ' · and a bad day' : ''), turns:x.you.length + ' lines to say', img:im ? 'background-color:' + im.c + ';background-image:url("' + im.u + '")' : '', state:sDone(S.sres, x.id) ? 'Done' : '', cls:sDone(S.sres, x.id) ? 'done' : '', fn:() => this.pickScenario(i), aria:x.title + (S.sres[x.id] ? ', done' : '') }; }),
+        spDoneText:SCEN_LIST.filter(o => sDone(S.sres, o.x.id)).length + ' of ' + SCEN_LIST.length + ' places visited',
         stageStyle:scnArt(sc) ? '--sc:' + scnArt(sc).c + ';--scene:url("' + scnArt(sc).u + '")' : '', stageCls:scnArt(sc) ? 'staged' : '',
         // Good day / Bad day (E3), and a turn where you choose what to say
         spDayShow:!!sc.bad || BAD_OF[sc.id] !== undefined, spGoodCls:sc.bad ? '' : 'on', spBadCls:sc.bad ? 'on' : '', spGood:() => this.pickDay(false), spBad:() => this.pickDay(true),
         spChoice:canTalk && !!target.alt, spPlain:!(canTalk && target.alt), spOptA:target, spOptB:target.alt || target, spSayA:() => this.sayIt(false), spSayB:() => this.sayIt(true),
         aiStageStyle:aiSceneOf(S) ? '--sc:' + aiSceneOf(S).c + ';--scene:url("' + aiSceneOf(S).u + '")' : '', aiStageCls:aiSceneOf(S) ? 'staged' : '',
         aiSitLabel:S.aiScn >= 0 && SCEN[S.aiScn] ? SCEN[S.aiScn].title : 'Free chat', aiPickOpen:!!S.aiPick, aiPickToggle:() => this.setState({ aiPick:!this.state.aiPick }), aiPickClose:() => this.setState({ aiPick:false }), aiSitImg:scnImg(aiSceneOf(S)),
+        spShowPy:S.spy, spShowEn:S.sen, spQCls2:S.sq && !S.sq.done && !S.sdone ? 'sp-qmode' : '',
+        spNeedRate, spRateG:() => this.spRate('g'), spRateP:() => this.spRate('p'), spRateL:() => this.spRate('l'), spSlow:this.spSlow, spHearNow:() => { const k = S.sturn; const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); if (l) this.say(l.zh, 'ai' + k); },
+        ...this.spQVals(S, sc),
         msgs, typing:false, canTalk, sdone:S.sdone, target, goals, wchips, scenarios, chatGlyph:sc.glyph, chatTitle:sc.title, chatSub:sc.sub, turnsText:turns + ' turns',
         shint:S.shint, noHint:!S.shint, toggleHint:() => this.setState({ shint:!this.state.shint }),
         zhCls:S.szh ? 'on' : '', pyCls:S.spy ? 'on' : '', enCls:S.sen ? 'on' : '', listenOnly:!S.szh && !S.spy && !S.sen,
@@ -7914,7 +8073,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { prefSet, prefGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { scen:() => SCEN, prefSet, prefGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {
@@ -7950,6 +8109,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
     document.addEventListener('pointerup', up); document.addEventListener('pointercancel', up); }
   document.addEventListener('keydown', (e) => {
     const t = e.target; if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (t && t.classList && t.classList.contains('psg-fin') && e.key === 'Enter') { e.preventDefault(); app.psgFillCheck(); return; }   // a passage's missing word: Enter checks it
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     const S = app.state;
     if (S.screen === 'review') {
@@ -7963,6 +8123,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (e.key === 'p' || e.key === 'P') { e.preventDefault(); app.psgPlay(); }
       else if (e.key === 's' || e.key === 'S') { e.preventDefault(); app.psgSpeedStep(); }
       else if (g.stage === 'intro' && e.key === 'Enter' && g.played) { e.preventDefault(); app.psgAsk(); }
+      else if (g.stage === 'next' && /^[1-4]$/.test(e.key)) { e.preventDefault(); app.psgNxPick(Number(e.key) - 1); }
+      else if (g.stage === 'next' && g.nx && g.nx.pick !== null && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); app.psgNxRest(); }
       else if (g.stage === 'qs' && !g.checked && /^[1-4]$/.test(e.key)) { e.preventDefault(); app.psgPick(Number(e.key) - 1); }
       else if (g.stage === 'qs' && g.checked && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); app.psgNext(); }
       else if (g.stage === 'qs' && g.checked && (e.key === 'h' || e.key === 'H')) { e.preventDefault(); app.psgHearLine(); }

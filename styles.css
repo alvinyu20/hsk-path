@@ -4455,3 +4455,34 @@ button.gs:hover{background:rgba(192,57,43,.08)}
   .seg2.labtiles{grid-template-columns:repeat(4,minmax(0,1fr))}
   .seg2.labtiles button:last-child,.app.am .lab-main > .seg2.labtiles button:last-child{grid-column:1/-1;flex-direction:row;gap:8px;padding:6px 10px}
 }
+
+/* passage question kinds (2 Dec): order the events, type the missing word, grammar options */
+.psg-qk{margin:0 0 4px}
+.psg-oline{list-style:decimal;margin:8px 0;padding-left:22px;display:flex;flex-direction:column;gap:6px;min-height:44px}
+.psg-oline .psg-oph{list-style:none;margin-left:-22px;padding:10px 12px;border:2px dashed var(--line);border-radius:14px}
+.psg-obank{display:flex;flex-direction:column;gap:6px;margin:6px 0 10px}
+.psg-ot{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;padding:10px 12px;border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;background:var(--panel);color:var(--ink);font:inherit;cursor:pointer}
+.psg-ot .zh{font-size:19px}
+.psg-ot.on{border-color:var(--jade);background:var(--jade-soft)}
+.psg-ot.used{visibility:hidden;height:0;padding:0;border:0;margin:0}
+.psg-fill{display:flex;gap:8px;margin:10px 0}
+.psg-fill .psg-fin{flex:1;min-width:0;font-size:18px}
+.opt.gopt .zh{font-family:inherit;font-size:16px}
+.psg-hear{margin-top:4px}
+
+/* Play a Part (2 Dec): rate her line before it shows */
+.bub.ai.hid{border-style:dashed}
+.sp-ratel{display:flex;gap:8px;margin-top:8px}
+.sp-rates{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.sp-rates .btn{min-height:48px}
+.note.rate-p{color:var(--amber, #8A4300)}
+.note.rate-l{color:var(--seal)}
+.sp-qzh{font-size:22px;margin:4px 0}
+.sp-q .opts{margin-top:8px}
+.sp-wrap{flex:1 1 100%;min-width:0;display:flex;flex-direction:column}
+.app.am .dock .sp-wrap .hint{flex:0 0 auto}
+/* the questions at the end of Play a Part take the chat's place (on a phone the page does not scroll) */
+.chat.sp-qmode .msgs{display:none}
+.chat.sp-qmode .dock{flex:1 1 auto;min-height:0;overflow-y:auto;align-items:flex-start;border-top:0}
+.app.am .chat.sp-qmode .dock{flex:1 1 auto;flex-wrap:wrap}
+.st-lsr{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}

@@ -1,0 +1,68 @@
+# pending
+# Play a Part (2 Dec 2026): questions at the end about what the other person said (tools/listen_more.py says the format).
+
+== way
+Q 1 | 车站在哪儿？ = Where is the station? | 在学校旁边 | 在医院旁边 | 在商店里 | 在学校里
+Q 2 | 走路要多长时间？ = How long is the walk? | 十分钟 | 五分钟 | 二十分钟 | 一个小时
+Q 3 | 她说别往哪儿走？ = Which way does she say not to go? | 往右 | 往左 | 往前 | 往后
+
+== cafe2
+Q 1 | 她问你茶要热的还是什么？ = She asks if you want your tea hot or what? | 冷的 | 大的 | 红的 | 小的
+Q 2 | 这儿有什么吃的？ = What is there to eat? | 面 | 米饭 | 面包 | 鸡蛋
+Q 3 | 要给她多少钱？ = How much do you pay her? | 四十块 | 十四块 | 四块 | 四百块
+
+== pharmacy
+Q 2 | 这个药一天吃几次？ = How many times a day should you take this medicine? | 三次 | 两次 | 一次 | 四次
+Q 3 | 什么时候吃药？ = When should you take it? | 吃完饭 | 吃饭的时候 | 睡觉的时候 | 早上起床
+Q 2 | 她说你要多做什么？ = What does she say you should do more of? | 休息 | 运动 | 吃饭 | 喝茶
+
+== hobby
+Q 0 | 她第一个问题问你什么？ = What is her first question to you? | 你有什么爱好 | 你经常游泳吗 | 你喜欢足球吗 | 你几点起床
+Q 3 | 她也喜欢什么？ = What does she like too? | 足球 | 篮球 | 游泳 | 跳舞
+Q 3 | 她想跟你做什么？ = What does she want to do with you? | 一起踢足球 | 一起游泳 | 一起跳舞 | 一起打篮球
+
+== airport
+Q 2 | 她说路上怎么样？ = What does she say about the trip? | 不远，很快就到 | 很远，要两个小时 | 车很多 | 下雨了
+Q 4 | 要给她多少钱？ = How much do you pay her? | 一百块 | 十块 | 五十块 | 两百块
+Q 0 | 她最可能是做什么的？ = What does she most likely do? | 开出租车的 | 医生 | 老师 | 卖书的
+
+== birthday
+Q 1 | 她问你喝茶还是什么？ = She asks if you drink tea or what? | 咖啡 | 牛奶 | 水 | 红茶
+Q 3 | 你们几点去饭馆？ = What time are you going to the restaurant? | 晚上六点 | 下午六点 | 晚上七点 | 中午十二点
+Q 3 | 你们在哪儿见？ = Where are you meeting? | 车站旁边 | 学校门口 | 饭馆里 | 她家
+
+== exam
+Q 0 | 明天有什么考试？ = What exam is tomorrow? | 汉语考试 | 跑步考试 | 唱歌考试 | 没有考试
+Q 3 | 这个词是什么意思？ = What does this word mean? | 朋友 | 老师 | 同学 | 家人
+Q 2 | 她说可以做什么？ = What does she say she can do? | 教你 | 给你书 | 跟你考试 | 帮你写
+
+== trousers
+Q 1 | 她问你喜欢什么？ = What does she ask whether you like? | 什么颜色 | 什么时候 | 多大的 | 多少钱
+Q 3 | 小的那条多少钱？ = How much is the small pair? | 二百块 | 一百八十块 | 一百块 | 八十块
+Q 4 | 最后多少钱？ = How much is it in the end? | 一百八十块 | 二百块 | 一百块 | 八十块
+
+== bookshop
+Q 1 | 那本书多少钱？ = How much is that book? | 八十块 | 五十块 | 十八块 | 一百块
+Q 3 | 椅子在哪儿？ = Where are the chairs? | 那边 | 这边 | 门口 | 外面
+Q 0 | 她问你什么？ = What does she ask you? | 想买什么书 | 想看什么电影 | 想喝什么 | 想去哪儿
+
+== film
+Q 1 | 她想请你做什么？ = What does she want to invite you to do? | 看电影 | 吃饭 | 喝茶 | 买书
+Q 3 | 电影几点开始？ = What time does the film start? | 三点 | 两点半 | 三点半 | 两点
+Q 3 | 你们在哪儿见？ = Where are you meeting? | 电影院门口 | 学校门口 | 车站 | 饭馆
+Q 3 | 你们几点见面？ = What time are you meeting? | 两点半 | 三点 | 两点 | 三点半
+
+== cafe2-bad
+Q 1 | 为什么不能喝红茶？ = Why can you not have black tea? | 没有了 | 太贵了 | 不好喝 | 太热了
+Q 2 | 她给你的是什么？ = What did she give you? | 咖啡 | 绿茶 | 红茶 | 牛奶
+Q 4 | 那杯绿茶要多少钱？ = How much is the green tea? | 不要钱 | 十块 | 二十块 | 四十块
+
+== airport-bad
+Q 2 | 为什么走得很慢？ = Why are you going slowly? | 路上车太多了 | 下雨了 | 车坏了 | 路很远
+Q 3 | 你们可能几点到？ = What time might you arrive? | 两点半 | 三点 | 两点 | 三点半
+Q 4 | 最后她说什么？ = What does she say at the end? | 会开快一点 | 会开慢一点 | 不去机场了 | 你要坐地铁
+
+== classmate
+Q 0 | 她问你什么？ = What does she ask you? | 是什么时候来的 | 从哪儿来的 | 住在哪儿 | 几岁了
+Q 2 | 她觉得你汉语说得怎么样？ = What does she think of your spoken Chinese? | 很好 | 不太好 | 比她好 | 比你朋友好
+Q 4 | 明天她想跟你做什么？ = What does she want to do with you tomorrow? | 一起去运动 | 一起上课 | 一起吃饭 | 一起看电影

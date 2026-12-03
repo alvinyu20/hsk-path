@@ -194,8 +194,8 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   check((await page.locator('.subnav button', { hasText: 'Talk with AI' }).count()) === 1 && (await page.locator('.subnav button.on', { hasText: 'Speaking' }).count()) === 1, 'Speak has Speaking and Talk with AI in its strip at HSK 4');
   check((await text()).includes('Go to a job interview') && (await text()).includes('Cheer up a friend') && await page.evaluate(() => window.HSK4_SPEAK.scenarios.length === 16 && window.HSK4_SPEAK.scenarios.filter(s => !s.bad).length === 14 && window.HSK4_SPEAK.phrases.length === 8), 'the fourteen HSK 4 scripts (and two bad-day versions) and eight phrases are listed');
   await page.locator('.spk-card').first().click();
-  await page.locator('button', { hasText: 'I said it' }).first().click();
-  check((await text()).includes('请坐'), 'an HSK 4 script plays: the first line of the first scenario shows after "I said it"');
+  await page.locator('.sp-rates .btn.pri').first().click();   // Play a Part: her line shows once you say you caught it
+  check((await text()).includes('请坐'), 'an HSK 4 script plays: the first line of the first scenario shows after Got it');
   await nav('Level exam');
   const ex4 = await text();
   check(ex4.includes('HSK 4 mock exam') && ex4.includes('45 questions') && ex4.includes('40 questions') && ex4.includes('15 questions') && (await page.locator('button', { hasText: 'Start the full exam' }).count()) === 1 && (await page.locator('button', { hasText: 'Writing practice' }).count()) === 1,

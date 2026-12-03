@@ -493,3 +493,8 @@ Everything else counts as approved; the `pending` marks are gone and all of it i
   - Rejected (level claims by HSK 2.0): 用一天是一天 (HSK 4 point g4-94; 能 added), 无儿无女 (HSK 4 point g4-79), 就是…也 (HSK 4 point g4-76, correct "even if"; 他说 dropped so it reads smoothly), HSK 2 没有…那么 / 便宜多了 / 开着 (HSK 2 points g2-3, g2-2, g2-12).
   - Live 1 Dec (pending removed). Path: newstudent after 能, oldphone after 规定, roommate5 after 吵 (line now has 太吵了), freetickets after 火锅; oldphone borrows the meeting backdrop. Coverage still 100% at every level.
 - 365 grammar anchors (`content/grammar-anchors.tsv`) come from already reviewed lesson examples (352), Write it model answers (10) and first model answers (3); not sent for review.
+
+### 2 Dec 2026, new listening question kinds and Play a Part questions
+- Hand-written for all 108 passages (`content/listen-more/hsk1-5.txt`, pending): 3 true / false / not said statements, the events in order, 3 wrong next lines for "what comes next", 1 or 2 "what's going on" questions. 2 to 4 end questions for each of the 76 speaking scenes (`content/speak-more/hsk1-5.txt`, pending). Level, meaning, tie and lexicon checks pass (ties: 推迟到, 早上去 ×2 added to `segment-reviewed.tsv`); 男的的 avoided (DeepSeek found it awkward before).
+- Made from the reviewed lines and live at once: who said it, the missing word (typed in pinyin), grammar by ear (patterns from `grammar-spots.tsv`, 3 other points of the same level that the passage does not use).
+- Packs: `review/chinese-ai-new-items/listen-more-HSK*.md`. Waiting for the DeepSeek reply.

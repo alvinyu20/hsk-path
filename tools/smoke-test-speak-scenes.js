@@ -14,6 +14,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const errors = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto('http://127.0.0.1:' + server.address().port + '/'); await page.waitForSelector('.app');
   const text = () => page.locator('main').innerText();
+  const rate = async () => { const r = page.locator('.sp-rates .btn.pri'); if (await r.count()) { await r.first().click(); await page.waitForTimeout(60); } };   // Play a Part: say you caught her line
+  const said = async () => { await rate(); await page.locator('button', { hasText: 'I said it' }).click(); await page.waitForTimeout(80); if (await page.locator('.sp-rates').count() && !(await page.evaluate(() => window.shanlu.state.sturn >= window.HSK1_SPEAK.scenarios[window.shanlu.state.sidx].you.length))) await rate(); };
+  const finish = async () => { await rate(); for (let i = 0; i < 6 && await page.locator('.sp-q').count(); i++) { await page.evaluate(() => { const S = window.shanlu.state; window.shanlu.spQPick(S.sq.ord[S.sq.qi].indexOf(0)); }); await page.waitForTimeout(60); await page.locator('.sp-q .psg-ansb .btn.pri').click(); await page.waitForTimeout(60); } };
   const open = async (id) => { await page.evaluate((id) => { const a = window.shanlu; a.go('speak'); a.pickScenario(window.HSK1_SPEAK.scenarios.findIndex(s => s.id === id)); }, id); await page.waitForTimeout(100); };
   await page.evaluate(() => { window.shanlu.go('speak'); window.shanlu.setState({ sview:'pick' }); }); await page.waitForTimeout(100);
   const cards = await page.locator('.spk-card').allInnerTexts();
@@ -21,17 +24,17 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(/0 of 11 places visited/.test(await text()), 'the count is of places (bad-day versions are not counted on their own)');
   // a choice: say the second line; Mingming answers that one
   await open('fruit');
-  await page.locator('button', { hasText: 'I said it' }).click();
+  await said();
   check(await page.locator('.spk-opt').count() === 2 && /我要五个/.test(await text()) && /我要十个/.test(await text()), 'a turn with a choice shows both things you could say');
-  await page.locator('.spk-opt').nth(1).locator('button').click(); await page.waitForTimeout(100);
+  await page.locator('.spk-opt').nth(1).locator('button').click(); await page.waitForTimeout(100); await rate();
   let t = await text();
   check(/我要十个/.test(t) && /十个苹果，二十块钱/.test(t) && !/五个苹果，十块钱/.test(t), 'after choosing the second line, the chat shows it and Mingming answers it (ten apples, twenty yuan)');
   check(await page.locator('.spk-opt').count() === 0 && await page.locator('button', { hasText: 'I said it' }).count() === 1, 'the next turn is an ordinary one again');
-  await page.locator('button', { hasText: 'I said it' }).click(); await page.locator('button', { hasText: 'I said it' }).click(); await page.waitForTimeout(100);
+  await said(); await said(); await page.waitForTimeout(100); await finish();
   check(/Conversation complete/.test(await text()) && /再见/.test(await text()), 'the scene with a choice can be finished');
   // practise again and take the first line this time
   await page.locator('button', { hasText: 'Practice again' }).click();
-  await page.locator('button', { hasText: 'I said it' }).click(); await page.locator('.spk-opt').nth(0).locator('button').click(); await page.waitForTimeout(100);
+  await said(); await page.locator('.spk-opt').nth(0).locator('button').click(); await page.waitForTimeout(100); await rate();
   t = await text();
   check(/五个苹果，十块钱/.test(t) && !/二十块钱/.test(t), 'practising again, the first line gets its own answer (five apples, ten yuan)');
   // a bad day
@@ -39,7 +42,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(await page.locator('.spk-day button').count() === 2 && await page.locator('.spk-day button.on', { hasText: 'Good day' }).count() === 1, 'a place with a bad-day version offers Good day / Bad day');
   await page.locator('.spk-day button', { hasText: 'Bad day' }).click(); await page.waitForTimeout(100);
   check(await page.evaluate(() => window.HSK1_SPEAK.scenarios[window.shanlu.state.sidx].id) === 'cafe-bad' && await page.locator('.spk-day button.on', { hasText: 'Bad day' }).count() === 1, 'Bad day opens the bad-day version');
-  await page.locator('button', { hasText: 'I said it' }).click(); await page.waitForTimeout(100);
+  await said(); await page.waitForTimeout(100); await rate();
   check(/今天没有茶了/.test(await text()), 'on a bad day the café has no tea');
   await page.evaluate(() => window.shanlu.lateReady()); await page.waitForTimeout(100);
   const st = await page.evaluate(() => [document.querySelector('.stage').getAttribute('style') || '', window.SHANLU_SPEAK_SCENES.cafe.u]);

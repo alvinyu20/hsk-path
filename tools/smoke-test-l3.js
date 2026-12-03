@@ -194,8 +194,8 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   check((await page.locator('.subnav button', { hasText: 'Talk with AI' }).count()) === 1 && (await page.locator('.subnav button.on', { hasText: 'Speaking' }).count()) === 1, 'Speak has Speaking and Talk with AI in its strip at HSK 3');
   check((await text()).includes('Check in at a hotel') && (await text()).includes('Call a friend abroad') && await page.evaluate(() => window.HSK3_SPEAK.scenarios.length === 15 && window.HSK3_SPEAK.scenarios.filter(s => !s.bad).length === 13 && window.HSK3_SPEAK.phrases.length === 8), 'the thirteen HSK 3 scripts (and two bad-day versions) and eight phrases are listed');
   await page.locator('.spk-card').first().click();
-  await page.locator('button', { hasText: 'I said it' }).first().click();
-  check((await text()).includes('欢迎来到我们宾馆'), 'an HSK 3 script plays: the first line of the first scenario shows after "I said it"');
+  await page.locator('.sp-rates .btn.pri').first().click();   // Play a Part: her line shows once you say you caught it
+  check((await text()).includes('欢迎来到我们宾馆'), 'an HSK 3 script plays: the first line of the first scenario shows after Got it');
   await nav('Level exam');
   const ex3 = await text();
   check(ex3.includes('HSK 3 mock exam') && ex3.includes('40 questions') && ex3.includes('30 questions') && ex3.includes('10 questions') && (await page.locator('button', { hasText: 'Start the full exam' }).count()) === 1 && (await page.locator('button', { hasText: 'Writing practice' }).count()) === 1,

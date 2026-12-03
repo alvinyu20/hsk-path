@@ -1,0 +1,77 @@
+# pending
+# Play a Part (2 Dec 2026): questions at the end about what the other person said (tools/listen_more.py says the format).
+
+== hotel
+Q 2 | 你的房间在几楼？ = Which floor is your room on? | 八楼 | 一楼 | 六楼 | 三楼
+Q 3 | 早饭几点开始？ = What time does breakfast start? | 六点半 | 七点半 | 八点 | 六点
+Q 1 | 她让你给她什么？ = What does she ask you to give her? | 护照 | 钱 | 电话号码 | 行李
+
+== doctor
+Q 2 | 医生觉得你怎么了？ = What does the doctor think is wrong with you? | 可能感冒了 | 太累了 | 吃得太多了 | 没睡好
+Q 3 | 药一天吃几次？ = How many times a day should you take the medicine? | 三次 | 两次 | 一次 | 四次
+Q 4 | 医生说什么时候再来？ = When does the doctor say to come back? | 明天还发烧的话 | 下个星期 | 吃完药以后 | 不用再来了
+
+== weekend
+Q 1 | 她想周末做什么？ = What does she want to do at the weekend? | 爬山 | 看电影 | 游泳 | 买东西
+Q 2 | 她说在哪儿见面？ = Where does she suggest meeting? | 地铁站 | 山下 | 她家 | 公园门口
+Q 3 | 她让你带什么？ = What does she ask you to bring? | 吃的和喝的 | 地图 | 衣服 | 伞
+
+== moving
+Q 1 | 她问你新家附近怎么样？ = What does she ask you about the new place? | 方便不方便 | 安静不安静 | 大不大 | 贵不贵
+Q 3 | 她问你她需要做什么？ = What does she ask you if she should do? | 带东西 | 早点来 | 买菜 | 打电话
+Q 0 | 她听说了什么？ = What has she heard? | 你要搬家 | 你要结婚 | 你换工作了 | 你生病了
+
+== train
+Q 1 | 高铁本来几点出发？ = What time was the train meant to leave? | 十点二十 | 十点半 | 十点 | 十一点二十
+Q 1 | 今天要等多长时间？ = How long is the wait today? | 半个小时 | 一个小时 | 二十分钟 | 两个小时
+Q 3 | 她说怎么上去？ = How does she say to go up? | 坐电梯 | 走楼梯 | 坐出租车 | 走路
+
+== school
+Q 2 | 她让你每天做什么？ = What does she tell you to do every day? | 复习一点儿 | 做很多题 | 早点睡觉 | 去问老师
+Q 3 | 她说有什么好办法？ = What does she suggest? | 多练习，也可以问老师 | 多睡觉 | 多玩游戏 | 换一个学校
+Q 4 | 她相信什么？ = What does she believe? | 你的成绩一定能提高 | 数学很难 | 考试很容易 | 你不用复习
+
+== exchange
+Q 1 | 她问你什么？ = What does she ask you? | 这件有什么问题 | 你要什么颜色 | 你要几件 | 你在哪儿买的
+Q 2 | 她问你要不要什么？ = What does she ask if you want? | 大一点儿的 | 小一点儿的 | 便宜一点儿的 | 别的颜色的
+Q 3 | 她让你做什么？ = What does she let you do? | 试一下 | 先给钱 | 明天再来 | 去别的商店
+
+== abroad
+Q 1 | 她问你习惯了什么？ = What does she ask if you are used to? | 那里的天气 | 那里的饭 | 那里的工作 | 那里的人
+Q 2 | 她让你注意什么？ = What does she tell you to look after? | 身体 | 钱 | 工作 | 学习
+Q 3 | 她最近怎么样？ = How has she been lately? | 很忙，可是很开心 | 不忙，不开心 | 生病了 | 很累，不开心
+
+== money
+Q 1 | 她问你什么？ = What does she ask you? | 要换多少 | 要等多长时间 | 叫什么名字 | 从哪儿来
+Q 3 | 要等多长时间？ = How long is the wait? | 五分钟 | 十分钟 | 半个小时 | 一个小时
+Q 3 | 她让你在哪儿等？ = Where does she ask you to wait? | 在这儿坐一下 | 在门口 | 在外面 | 在二楼
+
+== missed
+Q 1 | 老师今天讲了第几课？ = Which lesson did the teacher cover today? | 第五课 | 第三课 | 第四课 | 第六课
+Q 3 | 作业什么时候以前要写完？ = When is the homework due? | 星期五以前 | 明天以前 | 星期一以前 | 下个星期
+Q 1 | 她说可以给你看什么？ = What does she say she can show you? | 她的作业 | 她的书 | 老师的电话 | 考试的题
+
+== library
+Q 1 | 历史书在几楼？ = Which floor are the history books on? | 二楼 | 一楼 | 三楼 | 五楼
+Q 2 | 每次最多可以借几本？ = How many books at most each time? | 五本 | 三本 | 十本 | 两本
+Q 3 | 一个月看不完的话，怎么办？ = What if you cannot finish in a month? | 在网上再借一个月 | 买下来 | 给图书馆打电话 | 不能再借了
+
+== hotel-bad
+Q 1 | 有什么问题？ = What is the problem? | 第三天没有房间了 | 没有你的名字 | 房间太贵了 | 宾馆要关门了
+Q 3 | 她说第三天你可以去哪儿？ = Where does she say you can go on the third day? | 旁边的宾馆 | 朋友家 | 机场 | 火车站
+Q 3 | 她说她会帮你做什么？ = What does she say she will do for you? | 打电话问问 | 给你钱 | 送你过去 | 帮你拿行李
+
+== train-bad
+Q 1 | 高铁为什么晚点？ = Why is the train late? | 下大雨 | 下大雪 | 车坏了 | 人太多
+Q 1 | 要等多长时间？ = How long is the wait? | 两个小时 | 半个小时 | 一个小时 | 三个小时
+Q 2 | 她让你换几点的高铁？ = Which train does she suggest you change to? | 十一点的 | 十点半的 | 十二点的 | 下午的
+
+== dinnerout
+Q 1 | 她想去哪家饭馆？ = Which restaurant does she want to go to? | 又便宜又好吃的 | 很贵的 | 离家近的 | 新开的
+Q 2 | 她为什么想快点走？ = Why does she want to hurry? | 那家饭馆六点就人很多 | 她很饿 | 天要下雨了 | 饭馆六点关门
+Q 3 | 她说点几个菜？ = How many dishes does she suggest? | 两三个 | 五六个 | 一个 | 十个
+
+== newterm
+Q 1 | 她说有问题应该怎么办？ = What does she say to do with questions? | 问老师 | 问同学 | 上网查 | 自己想
+Q 2 | 她问你认识谁吗？ = Whom does she ask if you know? | 穿白色衣服的高个子男生 | 新来的老师 | 穿黑色衣服的女生 | 她的哥哥
+Q 3 | 她觉得时间过得怎么样？ = How does she feel time is passing? | 很快 | 很慢 | 不知道 | 跟以前一样

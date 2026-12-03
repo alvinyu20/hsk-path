@@ -1,0 +1,96 @@
+# pending
+# Play a Part (2 Dec 2026): questions at the end about what the other person said (tools/listen_more.py says the format).
+
+== refund
+Q 2 | 她问你还留着什么？ = What does she ask if you still have? | 小票 | 手机的盒子 | 身份证 | 银行卡
+Q 3 | 她给了你哪两个办法？ = What two options does she give you? | 换一个新的，或者退钱 | 修理，或者换一个 | 退钱，或者打折 | 修理，或者送一个礼物
+Q 4 | 退钱以前你要做什么？ = What must you do before the refund? | 签名 | 付钱 | 打电话 | 等一个星期
+
+== clinic
+Q 2 | 医生觉得你怎么了？ = What does the doctor think is wrong with you? | 可能是感冒了 | 很严重 | 吃坏了东西 | 太累了
+Q 3 | 医生开了几天的药？ = How many days of medicine does the doctor prescribe? | 三天 | 五天 | 一天 | 一个星期
+Q 4 | 医生让你什么时候再来？ = When does the doctor tell you to come again? | 三天以后 | 明天 | 一个星期以后 | 不用再来
+
+== bank
+Q 1 | 她让你给她什么？ = What does she ask you for? | 身份证 | 护照 | 照片 | 银行卡
+Q 3 | 银行卡什么时候能拿到？ = When will you get the bank card? | 三天以后 | 今天 | 明天 | 一个星期以后
+Q 4 | 卡里的钱超过多少就不收费？ = Above what balance is there no fee? | 一百块 | 五百块 | 一千块 | 五十块
+
+== meeting
+Q 0 | 今天的会议讨论什么？ = What is today's meeting about? | 新产品的宣传方案 | 新同事 | 明年的工资 | 公司搬家
+Q 2 | 她担心什么？ = What is she worried about? | 成本太高 | 时间不够 | 顾客太少 | 产品质量
+Q 3 | 她最后同意怎么做？ = What does she agree to in the end? | 先试一下 | 马上多做一些 | 不做宣传 | 请更多有名的人
+
+== repair
+Q 1 | 她问你什么？ = What does she ask you? | 是什么时候开始坏的 | 你住在几楼 | 你的电话号码 | 空调是什么颜色的
+Q 3 | 师傅大概几点到？ = About what time will the repairman come? | 四点左右 | 三点 | 五点以后 | 明天上午
+Q 4 | 师傅到了以后会怎么做？ = What will the repairman do when he arrives? | 在楼下给你打电话 | 直接上楼敲门 | 发短信 | 找邻居
+
+== guide
+Q 1 | 上午去哪儿？ = Where are they going in the morning? | 参观古城 | 爬山 | 买东西 | 吃饭
+Q 2 | 山上的门票一个人多少钱？ = How much is the mountain ticket per person? | 五十块 | 十五块 | 一百块 | 免费
+Q 3 | 下午在哪儿集合？ = Where do they meet in the afternoon? | 山下的停车场 | 古城门口 | 饭馆 | 宾馆
+
+== volunteer
+Q 1 | 活动不包括什么？ = Which activity is not mentioned? | 打扫街道 | 照顾老人 | 教孩子学习 | 整理旧书
+Q 3 | 参加这个活动要不要钱？ = Does the activity cost money? | 不要钱 | 要一百块 | 要五十块 | 第一次不要钱
+Q 4 | 她说下次什么时候见？ = When does she say you will meet? | 下个星期六 | 明天 | 这个星期天 | 下个月
+
+== contract
+Q 1 | 试用期是多长时间？ = How long is the probation period? | 三个月 | 一个月 | 半年 | 一年
+Q 1 | 试用期的工资是多少？ = What is the pay during probation? | 正式工资的一半 | 跟正式工资一样 | 没有工资 | 正式工资的三分之一
+Q 4 | 她让你在哪儿签名？ = Where does she ask you to sign? | 最后一页 | 第一页 | 每一页 | 中间一页
+
+== lostphone
+Q 1 | 她问你在哪一站做什么？ = What does she ask you about the station? | 下的车 | 上的车 | 换的车 | 买的票
+Q 2 | 她问你手机的什么？ = What does she ask about your phone? | 颜色 | 价格 | 号码 | 大小
+Q 4 | 最后她说你以后要怎么样？ = What does she tell you at the end? | 小心一点儿 | 买个新手机 | 别坐地铁 | 早点回家
+
+== extension
+Q 2 | 教授问你什么？ = What does the professor ask you? | 你需要多长时间 | 你家里出了什么事 | 你的论文写了多少 | 你为什么不来上课
+Q 4 | 教授说有问题怎么办？ = What does the professor say to do if there is a problem? | 随时去找教授 | 给教授发信 | 问同学 | 上网查
+
+== results
+Q 1 | 你哪个部分丢了不少分？ = Which part did you lose a lot of marks on? | 写作 | 阅读 | 听力 | 口语
+Q 2 | 她建议你写作的时候先做什么？ = What does she suggest you do first when writing? | 先想好要写什么 | 先写最难的部分 | 先看参考书 | 先休息一下
+Q 3 | 她每个星期几下午有空？ = Which afternoon is she free each week? | 星期三 | 星期一 | 星期五 | 星期四
+
+== chores
+Q 1 | 她建议你们怎么打扫卫生？ = How does she suggest you share the cleaning? | 一人打扫一个星期 | 一起打扫 | 请人打扫 | 一人打扫一天
+Q 2 | 她说垃圾要怎么样？ = What does she say about the rubbish? | 每天都要扔 | 一个星期扔一次 | 放在门口 | 放在厨房
+Q 3 | 买垃圾桶的钱怎么办？ = Who pays for the bin? | 一人出一半 | 她出 | 你出 | 用公司的钱
+
+== bargain
+Q 1 | 那个包本来多少钱？ = What was the bag's first price? | 四百八十 | 四百五十 | 三百八十 | 三百
+Q 2 | 她说别的地方卖的是什么？ = What does she say about other stalls? | 假的 | 便宜的 | 新的 | 旧的
+Q 4 | 两个包最后一共多少钱？ = What do two bags cost in the end? | 七百二十 | 七百六十 | 九百 | 六百
+
+== bank-bad
+Q 2 | 办这个业务必须用什么？ = What is required for this service? | 身份证 | 护照 | 银行卡 | 照片
+Q 3 | 银行几点下班？ = When does the bank close? | 下午五点 | 下午六点 | 晚上八点 | 下午四点
+Q 4 | 她建议你下次来之前做什么？ = What does she suggest before you come next time? | 先打电话问清楚 | 早点来 | 带两个证件 | 先在网上填表
+
+== repair-bad
+Q 1 | 师傅最早什么时候能去？ = When can the repairman come at the earliest? | 明天下午 | 今天下午 | 明天上午 | 后天
+Q 2 | 她说会再问问什么？ = What does she say she will check? | 今天晚上能不能派人去 | 能不能换新的 | 经理在不在 | 要多少钱
+Q 3 | 换新空调的问题她要问谁？ = Whom does she need to ask about a new air conditioner? | 经理 | 师傅 | 房东 | 邻居
+
+== roommate5
+Q 0 | 她觉得你看上去怎么样？ = How does she think you look? | 很累 | 很高兴 | 很忙 | 生病了
+Q 3 | 她说你们以前的关系怎么样？ = What does she say about your relationship before? | 很好 | 不好 | 一般 | 不认识
+Q 4 | 她说要陪你做什么？ = What does she offer to do with you? | 找房子 | 去找那个朋友 | 买耳机 | 打游戏
+
+== mumworry
+Q 0 | 妈妈为什么不高兴？ = Why is Mum unhappy? | 你忙得连饭都不吃了 | 你考试没考好 | 你回家太晚 | 你不给她打电话
+Q 1 | 妈妈担心什么？ = What is Mum worried about? | 你的身体 | 你的工作 | 你的考试 | 你的朋友
+Q 3 | 妈妈让你先做什么？ = What does Mum tell you to do first? | 吃饭 | 工作 | 睡觉 | 考试
+
+== kidsparty
+Q 0 | 今天家里怎么样？ = What is it like at home today? | 很热闹 | 很安静 | 很乱 | 没有人
+Q 2 | 她说你弟弟刚才做了什么？ = What does she say your brother just did? | 把杯子打破了 | 把蛋糕吃完了 | 哭了 | 跑出去了
+Q 3 | 她想帮你做什么？ = What would she like to help you with? | 洗碗 | 做饭 | 打扫 | 买东西
+
+== freetickets
+Q 0 | 公司给了几张电影票？ = How many film tickets did the company give? | 两张 | 一张 | 三张 | 四张
+Q 1 | 很多人说那个电影怎么样？ = What do many people say about the film? | 不好看 | 很好看 | 太长了 | 很有意思
+Q 4 | 你们最后吃什么？ = What are you eating in the end? | 火锅 | 饺子 | 面条 | 米饭
