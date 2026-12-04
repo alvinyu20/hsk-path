@@ -1,4 +1,4 @@
-# Handoff: 30 Nov 2026
+# Handoff: 4 Dec 2026
 
 This is for the next agent working on Shanlu (this repo): what the project is, what's built, what's still open, and what Alvin has already decided.
 
@@ -6,7 +6,7 @@ This is for the next agent working on Shanlu (this repo): what the project is, w
 - **Adding a level (HSK 6 may be next):** follow `ADDING-A-LEVEL.md`.
 - The detailed history is in Alvin's claude.ai Project docs (`claude/session-*.md`, `claude/deepseek-review-*.md`, `claude/hsk5-progress.md`). You may not be able to read those; this file has what you need from them.
 
-**Latest commit:** ecf4c66 on `main` (30 Nov: Review fits a phone at full size, 25 Journey "dishes" moved to Culture, new scenes on the Path). CI was green on it.
+**Latest commit:** 418b18c on `main` (4 Dec: HSK 5 audio for the new dialogues). CI was green on e53cfd0, the last code commit. **Nothing is pending review and nothing is half-finished.**
 
 ---
 
@@ -21,58 +21,39 @@ This is for the next agent working on Shanlu (this repo): what the project is, w
 - **Checking:** there's no teacher. New content goes through review packs that Alvin pastes into DeepSeek or Qwen (often from his phone; send the packs as files); we verify each claim before applying it. CI runs the content checks on every push (all data rebuilt, every sentence checked), the unit and Worker tests, and about 48 browser smoke tests.
 
 ## 2. Where things stand
-- **Live** on GitHub Pages from `main`. **Nothing is half-finished.**
-- **Content:** HSK 1–5 are open and complete against the official lists: every word (300 / 197 / 491 / 990 / 1,579) with three example sentences, every grammar point on the official list, all text recorded. HSK 6 hasn't been started.
+- **Live** on GitHub Pages from `main`. No `pending` content anywhere; every text is recorded.
+- **Content:** HSK 1–5 are open and complete against the official lists: every word (300 / 197 / 491 / 990 / 1,579) with three example sentences, every grammar point, all text recorded. HSK 6 hasn't been started.
+  - **Path listening dialogues:** 26 / 30 / 34 / 64 / 62 at HSK 1–5 (doubled 3–4 Dec). Speaking scenes (Play a Part): 76. Listening lab clips: 48 / 54 / 60 / 66 / 72.
+  - **Path stops:** 120 / 110 / 174 / 304 / 415.
+  - **Grammar coverage:** the scenes and dialogues of each level use 100% of that level's grammar points (`python3 tools/report-grammar-coverage.py`). Keep it at 100% when adding or changing them.
 - **Sections:**
   - Today (Home): Today's plan and the mountain trail;
   - Learn: the Path (lessons), the Library and Games (Tell them apart, Measure words, Quick-fire numbers, Fast speech);
-  - Review: words, grammar, the Test (mock exam) and **Mistakes**;
-  - Talk: listening lab (tone trainer; Room and voices: background noise and four voices), speaking scenes and AI chat;
+  - Review: words (plus grammar anchor cards), grammar, the Test (mock exam) and **Mistakes**;
+  - Talk: listening lab (tone trainer, Room and voices, **Dialogues**: replay any Path dialogue you've done), speaking scenes (Play a Part) and AI chat;
   - Journey: Explore, Map, Passport, Souvenirs, Postcards, Food.
   - Everywhere: the **Ask** button (AI help about the screen or your last mistake).
 
-### Built 29–30 Nov (this round)
-- **Mock exams (C1):** HSK 3 +144 and HSK 4 +183 questions, every part now at 4 sittings. Reviewed by DeepSeek, with audio.
-- **Realistic listening (C8):** Alvin scored 100% on his first HSK 2 mock, so the listening got closer to the real papers.
-  - `build-exam.py` marks "easy" questions: the answer is said word for word and no wrong option is heard.
-  - A sitting has at most 40% easy questions (`pickMix`).
-  - 180 new questions that need working out or say a wrong option out loud: HSK 1 +10, 2 +30, 3 +20, 4 +30, 5 +90.
-  - The pass mark stays 80% (Alvin decided).
-- **Write it, improved (GR3):**
-  - Grammar review's Write it works without an AI ("check it myself").
-  - It has a Say it microphone.
-  - It gives situation prompts in place of English (506 for HSK 1–3, reviewed).
-- **Wrong answers show what you put** (Review, quiz screens, Path), also on phones.
-- **Path summit in All levels:** each level's mock exam is the last stop of that level's path, also when All levels is on.
-- **Unseen review round 3 (C6):** DeepSeek's replies for all five levels are applied (HSK 1 and 3 came back clean).
-- **QR code (N9):** Friends > Show QR code, to sign in on a new phone.
-- **Listening ladder (D1):**
-  - **Room and voices** in the listening lab and passages:
-    - café, street or metro noise at Light, Busy or Loud, made in the browser; the café chatter is the site's own recordings;
-    - Noisy room and Rush hour ear achievements;
-    - Mix voices plays lab clips in 4 voices: the usual woman, the exam man, and two new women (longanlingxin, longanfengyue).
-  - **Fast speech**, a new game: how 这个, 什么, 我们, 不知道, 不用 and others shrink in quick speech, each with a note and Slow/Fast buttons; a round plays a sentence fast and you pick the word.
-- **More content (C3, C4):**
-  - Tell them apart: 6 new sets at HSK 4 and 6 at HSK 5.
-  - 13 measure-word cards.
-  - Listening clips: 48 → 54 / 60 / 66 / 72 at HSK 2–5.
-  - 6 new speaking scenes: library, gym, travel agency, exam results, flatmate chores, haggling at a market.
-  - All of it reviewed by DeepSeek, recorded and placed on the Path.
-- **Review on a phone fits without scrolling:**
-  - Once a card is answered, it stops stretching.
-  - The prompt, kicker, hint, How to type pinyin and the mastery chip hide.
-  - Mark as tricky joins the answer box's links.
-  - Text is never shrunk (Alvin's call).
-  - `smoke-test-review-fit.js` checks it at the height of an iPhone Home Screen app (390×763).
-- **Say it hint:** when another word shares a card's English (快乐 / 高兴, 二 / 两), the card shows its example with the word blanked (生日＿＿！). This covers about a quarter of HSK 1 words.
-- **Pinyin fixes:**
-  - Light tones for 打算, 态度, 关系 and 道理, site-wide.
-  - The measure word 扇 reads shàn (一扇 yí shàn).
-- **Journey:** 25 non-food "dishes" are now Culture:
-  - crafts, flowers, animals, 玉树赛马节, 茶餐厅 and 小贩中心;
-  - the new `C(D)` line syntax keeps their stop ids, so saves and photos keep them.
+### Built 30 Nov – 4 Dec (this round)
+- **30 Nov evening:** Write it situations for HSK 4–5 (GR3 done), HSK 5 mock exam reading and writing +89 (C1 done for every level), full answer log to the Worker (B5, needs Alvin's Worker paste), drawing about 5× faster (B3).
+- **1 Dec, grammar:**
+  - **GR1 grammar anchors in Review:** one sentence per grammar point joins the word Review once its lesson has a score, at most 5 a day. **4 Dec: always "put the tiles in order"**; Alvin had the listen-and-say card (`gsay`) removed because it asked nothing of him. Anchors without tiles are left out.
+  - **GR2 grammar in the wild:** a Show grammar switch marks grammar points in dialogues and chats; tap one for its formula and lesson; lessons list where they appear.
+  - 24 dialogues and 10 scenes written so every level's practice uses every grammar point; the Path places a dialogue or scene after the last own-level grammar lesson it uses.
+- **2–3 Dec, listening and speaking:**
+  - **Dialogue question kinds:** a try draws up to 3 detail questions, "what's going on", 2 true / false / not said, who said it, put the events in order, grammar by ear, and "what comes next" (the first listen stops partway). The typed missing word was dropped (Alvin: it didn't train listening). Hand-written kinds live in `content/listen-more/hskN.txt`.
+  - **"What comes next" rule (from DeepSeek):** every wrong option must clash with something already heard (a stated fact, a question already answered, or the other speaker's line), never a reply that could also work.
+  - **Play a Part:** in speaking scenes you hear Mingming's line before you see it (Got it / Partly / Lost it), answer 2–4 questions at the end (`content/speak-more/hskN.txt`), and get a list of lines to hear again.
+  - **Talk > Listening > Dialogues:** replay the Path dialogues you've done, outside the Path.
+  - **Settings > Backups and storage > "Start Path listening and speaking over":** clears dialogue and scene results once (coins stay). Alvin wanted to redo HSK 1–2 with the new kinds.
+- **3–4 Dec, doubled the Path dialogues:** +108 dialogues (HSK 1 +13, 2 +15, 3 +17, 4 +32, 5 +31), each with 4 detail questions plus T / O / N / I. All reviewed by DeepSeek and recorded. Doubling meant Path dialogues only; scenes and lab clips were not doubled (Alvin's scope).
+- **3–4 Dec, phone layout (Alvin: "I don't want to scroll"):**
+  - Dialogue card: the back button is in the card's top row; speed, room and noise are drop-downs; Pinyin / English / Grammar are pills beside the question kind; **pinyin is on by default and remembered** (he likes it on); short options go two to a row; once answered, the play and room rows hide and the Next button scrolls into view.
+  - Play a Part questions: the scene picture, the good/bad day switch and the section tabs hide once the questions start; short options two to a row.
+  - **Safari bug found:** template tags inside a `<select>` are dropped by Safari, so the menus came out empty on his iPhone while Chromium tests passed. `tools/test-template.js` now guards it (see CLAUDE.md).
 
-### Built before 29 Nov (short)
+### Built before 30 Nov (short)
+- 29–30 Nov: mock exams for HSK 3–4 (C1), realistic listening (at most 40% easy questions a sitting, C8), Write it without an AI and with situations (GR3), wrong answers show what you put, the Path summit in All levels, unseen review round 3, the QR code (N9), Room and voices and Fast speech (D1), more Tell them apart / measure-word / clip / speaking content (C3, C4), Review fits a phone, the Say it hint, pinyin fixes, 25 Journey dishes moved to Culture.
 - 26–29 Nov: the travel moment (walk, train, plane, then the postcard), audio moved to Cloudflare R2, 24 more listening passages at HSK 4–5, Ask about this (AI help), the mistake notebook, tricky words and grammar with marks by hand, phone reminders (needs Alvin's setup in section 3), Your mix-ups plus 14 Tell them apart sets, the content check in CI, a full audio check of every recording.
 - 23–26 Nov: friends sync fix, lighter start-up (audio list 152 KB, pictures loaded after the first draw), coloured grammar examples (all 671), smarter wrong answers (look-alikes, families, tones, opposites), mock exam retakes that draw unseen questions first, 10 speaking scenes with choices plus 10 "bad day" versions, tone feedback (Say it), the postcard wall.
 - 21–23 Nov: first session = first Path stop (50 coins), the sounds course, the host box, quick sort ("I know a little"), Journey finds with arrival animations, Shanlu Air tiers, secret next region, souvenir sets, packed Journey save.
@@ -83,6 +64,8 @@ This is for the next agent working on Shanlu (this repo): what the project is, w
 1. **Paste the new `worker/worker.js`** into the Cloudflare dashboard. It has the Ask endpoints (shared answers, reports) and phone reminders. Until then the Ask sheet works without the shared cache and reports, and reminders can't be switched on.
 2. **Reminders:** make a VAPID key pair (`node tools/make-vapid-keys.js`, or the browser snippet in `worker/README.md`), add `VAPID_PUBLIC_KEY` and `VAPID_PRIVATE_KEY` as Worker secrets, and add a Cron Trigger `7 * * * *`.
 3. **GitHub secret `SHANLU_ADMIN_KEY`** (the Worker's admin key) for the weekly `AI reports` workflow.
+4. The Worker paste in item 1 also turns on the **full answer log (B5)**; until then the Friends page says the Worker needs updating.
+5. **Tap Settings > Backups and storage > "Start Path listening and speaking over"** once, if he hasn't yet (I can't reach his account from the sandbox).
 
 ---
 
@@ -91,22 +74,15 @@ Effort: **S** < 1 h, **M** = one session, **L** = several. 🟡 partly done.
 
 Alvin picks what comes next. **Don't start big items unprompted.** Ask which one, and ask one scoping question before visual work.
 
-### Content gaps (from the 28 Nov audit)
+### Content gaps
 | # | Item | Effort |
 |---|---|---|
-| C1 🟡 | **More mock exams:** HSK 3 and 4 are done, and HSK 5 listening was done through C8. **Left: HSK 5 reading and writing** (about 90 items: R1 +4 passages, R2 +20, R3 +40, W1 +20, W2 +4). | M |
 | C2 | **Free writing in the mock exam?** The real HSK 4–5 may have a picture sentence and short essays (handwritten). Check the 2025–26 format first; the AI could grade. | M |
 | C5 | **A native speaker spot-check** of a sample per level, if Alvin knows someone. Everything so far is AI-reviewed only. | — |
 | C7 | **HSK 6:** see `ADDING-A-LEVEL.md`. | L |
+| L1 | **More speaking scenes or lab clips?** The 3–4 Dec doubling covered Path dialogues only. Ask before doing it. | M–L |
 
-### Grammar ideas (discussed 27 Nov; Alvin said grammar is harder for him than vocab)
-| # | Item | Effort |
-|---|---|---|
-| GR1 | **One anchor sentence per grammar point in the daily word Review:** hear it and say it back, or rebuild it from tiles. Vocab sticks for Alvin, so grammar rides along. | M |
-| GR2 | **Spot it in the wild:** mark grammar points where they appear in passages, speaking scenes and examples; tap to see it in the lesson's colours; "seen in 6 places" on the lesson. | M |
-| GR3 🟡 | **Write it situations for HSK 4–5** (HSK 1–3 have them; the rest of Write it is done). New ones go through a `# pending` file and a DeepSeek pack (`make-review-gwrite-sit.py`). | S |
-
-Already built, don't re-propose: the grammar contrast game (it's Tell them apart) and Write it.
+Grammar GR1–GR3 are all done (anchors, grammar in the wild, Write it situations). Already built, don't re-propose: the grammar contrast game (it's Tell them apart), Write it, grammar anchors, Show grammar.
 
 ### Minigame ideas (brainstormed 27 Nov, none chosen yet)
 - **Word chain (接龙):** each word starts with the last character of the one before; against the clock or friends.
@@ -152,16 +128,14 @@ My top 3 were Word chain, Sentence snap and the daily puzzle. (The brainstorm al
 ### Speed and infrastructure
 | # | Item | Effort |
 |---|---|---|
-| B3 | **Render only the open screen:** every tap rebuilds every screen's values (`renderVals`). | M |
-| B5 | **Keep the full review log** in the Worker's D1 (only the newest 800 answers are kept). Unlocks D6. | M |
-| B6 | **Run tests in WebKit (Safari)** in CI, plus screenshot comparisons. | M |
+| B6 | **Run tests in WebKit (Safari)** in CI, plus screenshot comparisons. More urgent now: the 3 Dec drop-down bug only showed in Safari. WebKit could not be downloaded in the sandbox (network blocked); CI may manage it. | M |
 | B7 | **Split `app.js`** into ES modules. Low urgency. | L |
 
 ### Learning
 | # | Item | Effort |
 |---|---|---|
 | D5 | **Pinyin that fades:** hide pinyin on "what does it mean" after the first meeting, tap to peek. | S |
-| D6 | **Review schedule fitted to the person (FSRS).** Needs B5. | M–L |
+| D6 | **Review schedule fitted to the person (FSRS).** B5 is built; needs Alvin's Worker paste first so the log fills. | M–L |
 | E5 | **Older open items:** separate records for two-reading characters (还 / 行 / 得); same-meaning sweep round 2 (558 groups, ask first); Fill it beyond the classic pairs; spoken re-practice of mistakes; real time-on-task. | mixed |
 | Games | **Games follow-ups:** feed game misses into Review / Grammar review (Your mix-ups only replays them inside the game); recorded audio for Tell them apart and measure-word sentences (the browser voice reads them; Fast speech is recorded); time real play on a phone to check coin rates. | S–M |
 | D1+ | **Listening ladder, maybe later:** Common Voice clips (real people, CC0, unverified); more Fast speech sets. Tune the noise levels once Alvin has heard them on his phone. | S–M |
@@ -180,8 +154,8 @@ My top 3 were Word chain, Sentence snap and the daily puzzle. (The brainstorm al
 - Taken off the list by Alvin on 29 Nov: fewer first-visit screens (N3), travel all ready stops at once (J1), graded reading on postcards (D3), listening radio (F9). Don't re-propose.
 - The Fill it first-letter hint. Photos for the 387 dishes without one. An og:image share preview. An own domain.
 
-### Done since the 29 Nov handoff
-C1 (HSK 3–4), C3, C4, C6, C8, N9, D1 (noise, voices, Fast speech), GR3 (all but HSK 4–5 situations), the Review phone fit, the Say it hint, the Journey Dish → Culture fix.
+### Done since the 30 Nov handoff
+C1 (all levels), GR1, GR2, GR3, B3, B5 (needs the Worker paste), listening question kinds and Play a Part, Dialogues in the listening lab, the one-time listening/speaking start-over, doubled Path dialogues, phone layout of dialogues and Play a Part questions, grammar anchors as order cards only.
 
 ---
 
@@ -228,6 +202,8 @@ C1 (HSK 3–4), C3, C4, C6, C8, N9, D1 (noise, voices, Fast speech), GR3 (all bu
 - Exam pass mark: 80% (Alvin confirmed 29 Nov). Retakes are always allowed; the best result per section counts.
 - Journey kinds: a Dish must be something you eat or drink. Move a stop to another kind with `C(D)` so its id stays.
 - Month names are written as one word in pinyin (èryuè), site-wide.
+- **Listening and Review questions must ask something of him.** Dropped at his request, don't bring back: the typed missing word in dialogues (2 Dec) and the listen-and-say grammar card in Review (4 Dec).
+- "What comes next" wrong options must clash with something already heard (see section 2).
 - No teacher has read any content.
 
 **Audio:** all recorded in Qwen longanhuan (neutral, textbook style), stored in R2.
@@ -237,13 +213,15 @@ C1 (HSK 3–4), C3, C4, C6, C8, N9, D1 (noise, voices, Fast speech), GR3 (all bu
 - Work token-efficiently, without cutting corners on accuracy.
 - Update the handoff only when he asks.
 - For visual work, ask one scoping question first, then screenshot only the changed view.
-- Phone layouts: never shrink text to make things fit when there is empty space; remove what is no longer needed instead (his feedback on Review, 30 Nov).
+- Phone layouts: never shrink text to make things fit when there is empty space; remove what is no longer needed instead (his feedback on Review, 30 Nov). On 3 Dec he asked that dialogues and Play a Part need no scrolling on his phone; he likes pinyin on. He sends screenshots from the Home Screen app; test at 390×763.
 - **Always commit and push to `main`** (his standing rule): finished, checked work goes straight to `main` without asking. Run the smallest check that covers the change first, because a push deploys.
 - He often works from his phone: **send review packs as downloadable files** (he asked for files, not links, 29 Nov); other links he can tap (the audio check page) are fine, file paths are not.
 
 ---
 
 ## 7. Things to check on the real iPhone
+- **Dialogue drop-downs (speed, room, noise):** fixed 3 Dec after they showed empty in Safari; confirm they list their options and that tapping one doesn't zoom the page.
+- **Dialogue card and Play a Part questions:** does a question plus its answer and Next fit without scrolling? (Checked at 390×763 in Chromium only.)
 - **Say it (tone feedback):** does it accept tones said right, and does the microphone start? Only tested with Chromium's fake microphone and synthetic voices.
 - **Reminders** (after the section 3 setup): switching on from the Home Screen app, "Send a test", and the daily one arriving.
 - **The travel moment:** the walk, train and plane on a phone, tap-to-turn and hold-to-stamp on the postcard.
@@ -274,4 +252,6 @@ C1 (HSK 3–4), C3, C4, C6, C8, N9, D1 (noise, voices, Fast speech), GR3 (all bu
   - first visit: `onbStartPath`, `obGuideShow`; quick sort: `qsOpen` / `qsVals`;
   - Journey finds: `jyFinds` / `jyLand`; status tiers `FF_TIERS`; sets `SV_SETS`; toast holding `msBusy`; packed save `JY.pack` / `JY.unpack` (journey.js), `jyRead` / `jySave`;
   - wrong answers: `confusers(zh)`; exam retakes: `freshOrder` / `pickF` / `pickTFF`; tone feedback: `pitch.js`, `sayStart` / `sayJudge`.
+- **New dialogues (doubling, 3 Dec):** write them in `/tmp`-style working files, merge into `content/listening-passages.json` with `"pending": true` and the T / O / N / I blocks into `content/listen-more/hskN.txt`, check each level with `SHANLU_PENDING=1` (dump-sentences + check-content + check-ties + **check-lexicon on the whole level**: its errors don't name the passage, so a filter by passage id hides them, which is how 里边 reached CI). Pack: `python3 tools/make-review-new-passages.py <levels>`. Most HSK 4–5 drafting slips were words above level (报告, 退, 剪, 拔, 保姆, 投诉…): check the lists, not memory. HSK 5 waivers exist for 万 numbers, 年代, 百分之 and 去不了 in `check-waivers.tsv`.
+- **Lexicon:** adding a word to `content/lexicon-words.tsv` changes the pinyin engine, so run the full content check (`bash tools/check-all.sh ../hsk-dataset/complete.json --no-browser`) and commit everything it rebuilds (data files and the `review/chinese-ai/` packets), or CI fails on "a fresh build changed committed files".
 - **Questions waiting on a Chinese teacher:** is the 不 in A-not-A questions read bú or bu? And the 增 card.
