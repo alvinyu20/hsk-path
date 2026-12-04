@@ -506,7 +506,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--jade);outline-o
 @media (max-width:900px){
   .side{flex:1 1 100%;max-width:none;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px;border-right:0;border-bottom:1px solid var(--line);padding:12px 16px}
   .navs{flex-direction:row;flex-wrap:wrap}
-  .streak,.me{display:none}
+  .streak,button.me{display:none}
   .main{padding:20px 16px 48px}
 }
 @media (max-width:600px){
@@ -4523,3 +4523,52 @@ button.gs:hover{background:rgba(192,57,43,.08)}
   .app.scr-speak:has(.chat.sp-qmode) .subnav{display:none}
   .chat.sp-qmode .chat-h{padding-top:10px;padding-bottom:10px}
 }
+
+/* Say it for real (S1, Play a Part) and Take a role (S2), 4 Dec: your line as English, said out loud and checked */
+.spkx{gap:8px}
+.spk-box{display:flex;flex-direction:column;gap:6px}
+.spk-cue{display:flex;gap:10px;align-items:flex-start;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.spk-cue.off{opacity:.45}
+.spk-cue.mine{border-color:var(--ink)}
+.spk-k{flex:0 0 auto;font:700 14px/1 'Bricolage Grotesque',sans-serif;font-style:normal;width:24px;height:24px;border-radius:99px;display:grid;place-items:center;background:var(--panel2)}
+.spk-cm{min-width:0}
+.spk-en{font-size:18px;font-weight:600;line-height:1.3}
+.spk-cue .zh{font-size:22px;line-height:1.3}
+.spk-res{border-radius:12px;padding:8px 12px;background:var(--amber-soft)}
+.spk-res.right{background:var(--jade-soft)}
+.spk-res.wrong{background:color-mix(in srgb,var(--seal) 14%,transparent)}
+.spk-res .spk-line{font-size:22px;line-height:1.35;margin-top:2px}
+.spk-line .miss{color:var(--seal);text-decoration:underline wavy;text-underline-offset:4px}
+.spk-heard{font-size:14.5px;color:var(--muted);margin-top:2px}
+.spk-heard span{color:var(--ink)}
+.spk-err{margin:0;color:var(--seal);font-size:15px}
+.spk-nomic{margin:0;font-size:15px}
+.spk-btns{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px}
+.spk-btns .spk-skip{margin-right:auto}
+.spk-btns .spk-hint{margin-right:auto}
+.spk-btns .spk-hint + .spk-skip{margin-right:auto;margin-left:-8px}
+.spk-mic{display:inline-flex;align-items:center;gap:6px;min-height:48px}
+.spk-mic .ic{width:20px;height:20px}
+.spk-mic.rec{background:var(--seal);color:var(--on-seal);border-color:transparent;animation:spkpulse 1.2s ease-in-out infinite}
+@keyframes spkpulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--seal) 25%,transparent)}}
+.spk-next{min-height:48px;min-width:96px}
+.app.am .dock .spkx .hint{flex:0 0 auto}
+.app.am .spk-en{font-size:17px}
+.app.am .spk-cue{padding:6px 10px}
+.app.am .spk-cue .zh,.app.am .spk-res .spk-line{font-size:20px}
+/* Take a role: the dialogue list's mode switch, and the role screen in the lab */
+.lpsg-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}
+.lpsg-mode button{min-height:34px;padding:0 12px;font-size:14px}
+.role-chat{flex:1 1 auto}
+.role-chat .msgs{min-height:200px}
+.role-pick{display:flex;flex-direction:column;gap:8px}
+.role-pick p{margin:0}
+.role-who{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:10px 16px;min-height:56px;text-align:left}
+.role-who span{font-size:14px;color:var(--muted);font-weight:500}
+.role-sumt{margin:4px 0 0}
+.role-sum .spk-btns{margin-top:8px}
+.app.am .lab.role-on .labtiles{display:none}
+.app.am .lab.role-on .lab-main{overflow:hidden}
+.app.am .lab.role-on .role-chat{flex:1 1 auto;min-height:0}
+.spk-cue.off{display:none}
+.role-scene{margin:0;font-size:14.5px;text-align:center}

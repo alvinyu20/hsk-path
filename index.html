@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=e68b40df12 data/hsk3-words.js?v=75012fb646 data/hsk3-grammar.js?v=b49e190f08 data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=2c08eaa1d4 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=83118bfc91 data/hsk4-words.js?v=8092d12410 data/hsk4-grammar.js?v=721c933e56 data/hsk4-webs.js?v=3b1ebf51a4 data/hsk4-speak.js?v=f5a957fc86 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=9799c042fb data/hsk5-words.js?v=b77ce1d40c data/hsk5-grammar.js?v=0f59d606f8 data/hsk5-webs.js?v=66961c4c7d data/hsk5-speak.js?v=8eb6f63d69 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=8cc3a1f816 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=11fa930886">
-<meta name="shanlu-version" content="ae3ce0d919">
+<meta name="shanlu-version" content="0ee353bb4a">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=373dc1d8bd">
+<link rel="stylesheet" href="styles.css?v=c1c053756f">
 </head>
 <body>
 <div id="app"></div>
@@ -1693,7 +1693,7 @@
   </sc-if>
   <sc-if value="{{spChat}}" hint-placeholder-val="{{ true }}">
   <div class="speak">
-    <div class="banner">Play a part: Mingming's lines are heard first, not read. Say how much you caught, then her words show and you say your line out loud (nothing listens). Questions about what she said come at the end. For a free back-and-forth, use Talk with AI at the top.</div>
+    <div class="banner">Play a part: Mingming's lines are heard first, not read. Say how much you caught, then her words show and you say your line from the English and the site checks what it heard. Questions about what she said come at the end. For a free back-and-forth, use Talk with AI at the top.</div>
     <section class="chat {{stageCls}} {{spQCls2}}">
       <div class="chat-h">
         <button type="button" class="btn sm stage-back" data-on-click="{{spBack}}" aria-label="Back to all places"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Places</button>
@@ -1741,7 +1741,10 @@
           <sc-if value="{{spHasLost}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:10px 0 4px">Listen to these again:</p>
             <sc-for list="{{spLost}}" as="l" hint-placeholder-count="1"><div class="ex sp-lost"><div class="ex-m"><div lang="zh-Hans" class="zh">{{l.zh}}</div><div class="py">{{l.py}}</div><div>{{l.en}} <span class="muted">· {{l.tag}}</span></div></div><button class="spk {{l.pc}}" aria-label="Hear this line" data-on-click="{{l.play}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button></div></sc-for>
           </sc-if>
-          <sc-if value="{{spNoLost}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:8px 0 0">You caught every line. Next time, try it with the hint hidden.</p></sc-if>
+          <sc-if value="{{spNoLost}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:8px 0 0">You caught every one of her lines.</p></sc-if>
+          <sc-if value="{{spHasMine}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:10px 0 4px">Say these again:</p>
+            <sc-for list="{{spMine}}" as="l" hint-placeholder-count="1"><div class="ex sp-lost"><div class="ex-m"><div lang="zh-Hans" class="zh">{{l.zh}}</div><div class="py">{{l.py}}</div><div>{{l.en}} <span class="muted">· {{l.tag}}</span></div></div><button class="spk {{l.pc}}" aria-label="Hear this line" data-on-click="{{l.play}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button></div></sc-for>
+          </sc-if>
           </div>
         </div>
       </sc-if>
@@ -1772,37 +1775,38 @@
             </sc-if>
           </div>
         </div></sc-if>
-        <sc-if value="{{spChoice}}" hint-placeholder-val="{{ false }}">
-          <div class="hint spk-choice">
-            <div class="kick">Your turn: choose what to say</div>
-            <div class="spk-opt"><div lang="zh-Hans" class="zh">{{spOptA.zh}}</div><div class="py">{{spOptA.py}}</div><div class="en">{{spOptA.en}}</div>
-              <button type="button" class="btn pri" data-on-click="{{spSayA}}">I said this</button></div>
-            <div class="spk-opt"><div lang="zh-Hans" class="zh">{{spOptB.zh}}</div><div class="py">{{spOptB.py}}</div><div class="en">{{spOptB.en}}</div>
-              <button type="button" class="btn pri" data-on-click="{{spSayB}}">I said this</button></div>
-          </div>
-        </sc-if>
-        <sc-if value="{{spPlain}}" hint-placeholder-val="{{ true }}">
-        <sc-if value="{{canTalk}}" hint-placeholder-val="{{ true }}">
-          <div class="hint">
-            <sc-if value="{{shint}}" hint-placeholder-val="{{ true }}">
-              <div class="kick">Try saying</div>
-              <div lang="zh-Hans" class="zh">{{target.zh}}</div>
-              <div class="py">{{target.py}}</div>
-              <button class="btn" style="min-height:38px;padding:0 14px;margin-top:8px;font-size:14px" data-on-click="{{toggleHint}}">Hide hint</button>
+        <sc-if value="{{spkOn}}" hint-placeholder-val="{{ false }}"><div class="sp-wrap spkx">
+          <div class="hint spk-box">
+            <div class="kick">{{spkKick}}</div>
+            <sc-for list="{{spkCues}}" as="c" hint-placeholder-count="1">
+              <div class="spk-cue {{c.cls}}">
+                <sc-if value="{{c.hasK}}" hint-placeholder-val="{{ false }}"><i class="spk-k" aria-hidden="true">{{c.k}}</i></sc-if>
+                <div class="spk-cm"><div class="spk-en">{{c.en}}</div>
+                  <sc-if value="{{c.showZh}}" hint-placeholder-val="{{ false }}"><div lang="zh-Hans" class="zh">{{c.zh}}</div></sc-if>
+                  <sc-if value="{{c.showPy}}" hint-placeholder-val="{{ false }}"><div class="py">{{c.py}}</div></sc-if>
+                </div>
+              </div>
+            </sc-for>
+            <sc-if value="{{spkDone}}" hint-placeholder-val="{{ false }}">
+              <div class="spk-res {{spkResCls}}" aria-live="polite"><b>{{spkVerdict}}</b>
+                <div lang="zh-Hans" class="zh spk-line"><sc-for list="{{spkSegs}}" as="g" hint-placeholder-count="2"><span class="{{g.cls}}">{{g.t}}</span></sc-for></div>
+                <div class="py">{{spkPy}}</div>
+                <div class="spk-heard">I heard: <span lang="zh-Hans">{{spkHeard}}</span></div>
+              </div>
             </sc-if>
-            <sc-if value="{{noHint}}" hint-placeholder-val="{{ false }}">
-              <div class="kick">Your turn</div>
-              <div class="muted" style="margin:4px 0 8px">Answer in your own words.</div>
-              <button class="btn" style="min-height:38px;padding:0 14px;font-size:14px" data-on-click="{{toggleHint}}">Show hint</button>
-            </sc-if>
+            <sc-if value="{{spkNoMic}}" hint-placeholder-val="{{ false }}"><p class="muted spk-nomic">{{spkNoMicText}}</p></sc-if>
+            <sc-if value="{{spkHasErr}}" hint-placeholder-val="{{ false }}"><p class="spk-err" role="alert">{{spkErr}}</p></sc-if>
           </div>
-          <div class="micwrap">
-            <button class="btn pri big" data-on-click="{{sayIt}}">I said it</button>
+          <div class="spk-btns">
+            <sc-if value="{{spkHasHint}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn sm spk-hint" data-on-click="{{spkHint}}">{{spkHintText}}</button></sc-if>
+            <sc-if value="{{spkShowSkip}}" hint-placeholder-val="{{ true }}"><button type="button" class="linkbtn spk-skip" data-on-click="{{spkSkip}}">Skip</button></sc-if>
+            <sc-if value="{{spkDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn sm spk-hear" data-on-click="{{spkHear}}">Hear it</button></sc-if>
+            <sc-if value="{{spkCanSay}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn spk-mic {{spkSayCls}}" data-on-click="{{spkSay}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>{{spkSayText}}</button></sc-if>
+            <sc-if value="{{spkCanNext}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn spk-next {{spkNextCls}}" data-on-click="{{spkNext}}">Next</button></sc-if>
           </div>
-        </sc-if>
-        </sc-if>
+        </div></sc-if>
         <sc-if value="{{sdone}}" hint-placeholder-val="{{ false }}">
-          <div class="hint"><b>Conversation complete</b><div class="muted">Try it again with the hint hidden.</div></div>
+          <div class="hint"><b>Conversation complete</b><div class="muted">Practise it again: your lines start as English only each time.</div></div>
           <button class="btn pri" data-on-click="{{resetSpeak}}">
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4v5h-5"/></svg>
             Practice again
@@ -2856,7 +2860,7 @@
     <div style="margin-top:16px"><button class="btn pri" data-on-click="{{goHome}}">Back to home</button></div></section></div>
   </sc-if>
   <sc-if value="{{isListen}}" hint-placeholder-val="{{ false }}">
-  <div class="lab">
+  <div class="lab {{labRoleCls}}">
     <div class="lab-main">
       <div class="seg2 labtiles" role="group" aria-label="Lab mode">
         <button class="{{lDictCls}}" data-on-click="{{setDict}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">写</i><b>Dictation</b><span class="lt-d">Hear it, type what you heard.</span></button>
@@ -3148,9 +3152,80 @@
         </section>
       </sc-if>
 
+      <sc-if value="{{isRole}}" hint-placeholder-val="{{ false }}">
+        <section class="chat role-chat">
+          <div class="chat-h">
+            <button type="button" class="btn sm stage-back role-back" data-on-click="{{roleBack}}" aria-label="Back to the dialogues"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Dialogues</button>
+            <div class="chat-t"><b>Take a role</b><span>{{roleTitle}}</span></div>
+          </div>
+          <div class="msgs role-msgs">
+            <sc-if value="{{roleShowScene}}" hint-placeholder-val="{{ false }}"><p class="muted role-scene">{{roleScene}}</p></sc-if>
+            <sc-if value="{{rolePicking}}" hint-placeholder-val="{{ false }}"><div class="role-pick">
+              <p class="muted">{{roleScene}}</p>
+              <p>Who are you? The other speaker's lines play, and you say yours from the English. Each of your lines is checked.</p>
+              <sc-for list="{{roleWho}}" as="w" hint-placeholder-count="2"><button type="button" class="btn role-who" data-on-click="{{w.fn}}"><b>{{w.label}}</b><span>{{w.sub}}</span></button></sc-for>
+            </div></sc-if>
+            <sc-for list="{{roleMsgs}}" as="m" hint-placeholder-count="3">
+              <div class="mrow {{m.who}}">
+                <div class="bub {{m.who}}">
+                  <div><div lang="zh-Hans" class="zh">{{m.zh}}</div><div class="py">{{m.py}}</div><div class="en">{{m.en}}</div></div>
+                  <sc-if value="{{m.theirs}}" hint-placeholder-val="{{ true }}"><button class="spk {{m.pc}}" aria-label="Hear this line" data-on-click="{{m.play}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button></sc-if>
+                </div>
+                <sc-if value="{{m.hasNote}}" hint-placeholder-val="{{ false }}"><div class="note {{m.noteCls}}">{{m.note}}</div></sc-if>
+              </div>
+            </sc-for>
+          </div>
+          <div class="dock">
+        <sc-if value="{{spkOn}}" hint-placeholder-val="{{ false }}"><div class="sp-wrap spkx">
+          <div class="hint spk-box">
+            <div class="kick">{{spkKick}}</div>
+            <sc-for list="{{spkCues}}" as="c" hint-placeholder-count="1">
+              <div class="spk-cue {{c.cls}}">
+                <sc-if value="{{c.hasK}}" hint-placeholder-val="{{ false }}"><i class="spk-k" aria-hidden="true">{{c.k}}</i></sc-if>
+                <div class="spk-cm"><div class="spk-en">{{c.en}}</div>
+                  <sc-if value="{{c.showZh}}" hint-placeholder-val="{{ false }}"><div lang="zh-Hans" class="zh">{{c.zh}}</div></sc-if>
+                  <sc-if value="{{c.showPy}}" hint-placeholder-val="{{ false }}"><div class="py">{{c.py}}</div></sc-if>
+                </div>
+              </div>
+            </sc-for>
+            <sc-if value="{{spkDone}}" hint-placeholder-val="{{ false }}">
+              <div class="spk-res {{spkResCls}}" aria-live="polite"><b>{{spkVerdict}}</b>
+                <div lang="zh-Hans" class="zh spk-line"><sc-for list="{{spkSegs}}" as="g" hint-placeholder-count="2"><span class="{{g.cls}}">{{g.t}}</span></sc-for></div>
+                <div class="py">{{spkPy}}</div>
+                <div class="spk-heard">I heard: <span lang="zh-Hans">{{spkHeard}}</span></div>
+              </div>
+            </sc-if>
+            <sc-if value="{{spkNoMic}}" hint-placeholder-val="{{ false }}"><p class="muted spk-nomic">{{spkNoMicText}}</p></sc-if>
+            <sc-if value="{{spkHasErr}}" hint-placeholder-val="{{ false }}"><p class="spk-err" role="alert">{{spkErr}}</p></sc-if>
+          </div>
+          <div class="spk-btns">
+            <sc-if value="{{spkHasHint}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn sm spk-hint" data-on-click="{{spkHint}}">{{spkHintText}}</button></sc-if>
+            <sc-if value="{{spkShowSkip}}" hint-placeholder-val="{{ true }}"><button type="button" class="linkbtn spk-skip" data-on-click="{{spkSkip}}">Skip</button></sc-if>
+            <sc-if value="{{spkDone}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn sm spk-hear" data-on-click="{{spkHear}}">Hear it</button></sc-if>
+            <sc-if value="{{spkCanSay}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn spk-mic {{spkSayCls}}" data-on-click="{{spkSay}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>{{spkSayText}}</button></sc-if>
+            <sc-if value="{{spkCanNext}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn spk-next {{spkNextCls}}" data-on-click="{{spkNext}}">Next</button></sc-if>
+          </div>
+        </div></sc-if>
+            <sc-if value="{{roleDone}}" hint-placeholder-val="{{ false }}"><div class="sp-wrap role-sum">
+              <div class="hint"><div class="kick">Dialogue done</div><p class="role-sumt">{{roleSum}}</p>
+                <sc-if value="{{roleHasAgain}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:6px 0 4px">Say these again:</p>
+                  <sc-for list="{{roleAgainLines}}" as="l" hint-placeholder-count="1"><div class="ex sp-lost"><div class="ex-m"><div lang="zh-Hans" class="zh">{{l.zh}}</div><div class="py">{{l.py}}</div><div>{{l.en}}</div></div><button class="spk {{l.pc}}" aria-label="Hear this line" data-on-click="{{l.play}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button></div></sc-for>
+                </sc-if>
+                <sc-if value="{{roleAllRight}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:6px 0 0">Every line right.</p></sc-if>
+              </div>
+              <div class="spk-btns">
+                <button type="button" class="btn sm" data-on-click="{{roleBack}}">Dialogues</button>
+                <button type="button" class="btn sm" data-on-click="{{roleAgain}}">Again</button>
+                <sc-if value="{{roleCanSwap}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn pri" data-on-click="{{roleSwap}}">{{roleSwapText}}</button></sc-if>
+              </div>
+            </div></sc-if>
+          </div>
+        </section>
+      </sc-if>
       <sc-if value="{{isLPsg}}" hint-placeholder-val="{{ false }}">
         <section class="card lpsg">
-          <div class="kick">Dialogues from your Path</div>
+          <div class="lpsg-top"><div class="kick">Dialogues from your Path</div>
+            <div class="seg2 lpsg-mode" role="group" aria-label="What to do with a dialogue"><button type="button" class="{{lpsgQCls}}" data-on-click="{{lpsgSetQ}}">Answer questions</button><button type="button" class="{{lpsgRoleCls}}" data-on-click="{{lpsgSetRole}}">Take a role</button></div></div>
           <sc-if value="{{lpsgSome}}" hint-placeholder-val="{{ true }}"><p class="muted lpsg-sub">{{lpsgSub}}</p></sc-if>
           <sc-if value="{{lpsgNone}}" hint-placeholder-val="{{ false }}"><p class="muted lpsg-sub">Nothing here yet. The listening stops on your Path (a short conversation, then questions) show up here once you have done them.</p></sc-if>
           <sc-for list="{{lpsgGroups}}" as="g" hint-placeholder-count="1">
@@ -3800,7 +3875,8 @@
 <script defer src="data/games.js?v=39ad1d104a"></script>
 <script defer src="data/confusers.js?v=2d21e34783"></script>
 <script defer src="data/path.js?v=64ef43dcc8"></script>
+<script defer src="speakcheck.js?v=41b19f974f"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=cdacff3711"></script>
+<script defer src="app.js?v=d18ea26bf6"></script>
 </body>
 </html>

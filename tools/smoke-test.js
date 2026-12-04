@@ -659,7 +659,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
     for (let i = 0; i < 12; i++) {
       if (await page.locator('.sp-rates').count()) { await page.locator('.sp-rates .btn.pri').click(); await page.waitForTimeout(40); continue; }
       if (await page.locator('.sp-q').count()) { await page.evaluate(() => { const S = window.shanlu.state; if (!S.sq.checked) window.shanlu.spQPick(S.sq.ord[S.sq.qi].indexOf(0)); }); await page.waitForTimeout(40); await page.locator('.sp-q .psg-ansb .btn.pri').click(); await page.waitForTimeout(40); continue; }
-      if (await page.locator('button', { hasText: 'I said it' }).count()) { await page.locator('button', { hasText: 'I said it' }).click(); await page.waitForTimeout(40); continue; }
+      if (await page.locator('.spk-skip').count()) { await page.locator('.spk-skip').click(); await page.waitForTimeout(40); continue; }   // your line (S1): skipped here; smoke-test-say-real.js says it
       break;
     }
   };
@@ -682,7 +682,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   await page.waitForTimeout(60);
   const chat1 = await page.locator('.msgs').innerText();
   check(!chat1.includes(firstAi[0]) && chat1.includes('Listen to Mingming'), 'with everything hidden the chat shows no Chinese or English, only the sound button');
-  await page.locator('button', { hasText: 'I said it' }).click();
+  await page.locator('.spk-skip').click();
   await page.waitForTimeout(500);   // desktop audio waits a moment for the sound card to wake
   const lastSaid = await page.evaluate(() => window.__spoken[window.__spoken.length - 1]);
   check(lastSaid && lastSaid.text === firstAi[1], 'in listen-only mode Mingming\'s next line plays by itself');

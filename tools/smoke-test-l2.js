@@ -205,7 +205,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   check(scn.length === 11 && (await text()).includes('Ask the way') && (await text()).includes('Order at a café'), 'the eleven HSK 2 scripts are listed (bad-day versions apart)');
   await page.locator('.spk-card').first().click();
   await page.locator('.sp-rates .btn.pri').first().click();   // Play a Part: her line shows once you say you caught it
-  check((await text()).includes('请问，车站在哪') || (await text()).includes('请问，车站在哪里'), 'an HSK 2 script plays: the first line of the first scenario shows after Got it');
+  check((await text()).includes('Excuse me, where is the station?') && !(await page.locator('.spkx').innerText()).includes('车站'), 'an HSK 2 script plays: after Got it, your first line shows as English only (Say it for real)');
   await nav('Level exam');
   check((await text()).includes('HSK 2 mock exam') && (await text()).includes('35 questions') && (await page.locator('button', { hasText: 'Start the full exam' }).count()) === 1, 'the HSK 2 exam page offers the full exam (35 + 25 questions)');
   const draw = await page.evaluate(() => {

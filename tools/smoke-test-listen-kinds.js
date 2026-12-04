@@ -96,12 +96,12 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   });
   await page.waitForTimeout(150);
   const first = await page.evaluate(() => window.HSK1_SPEAK.scenarios.find(x => x.id === 'cafe').ai[0].zh);
-  check(!(await page.locator('.msgs').innerText()).includes(first) && await page.locator('.sp-rates .btn').count() === 3 && await page.locator('button', { hasText: 'I said it' }).count() === 0, 'her first line is only heard: no text, and your turn waits for Got it / Partly / Lost it');
+  check(!(await page.locator('.msgs').innerText()).includes(first) && await page.locator('.sp-rates .btn').count() === 3 && await page.locator('.spk-mic').count() === 0, 'her first line is only heard: no text, and your turn waits for Got it / Partly / Lost it');
   await page.locator('.sp-rates .btn', { hasText: 'Lost it' }).click();
-  check((await page.locator('.msgs').innerText()).includes(first) && /Lost it/.test(await page.locator('.msgs').innerText()) && await page.locator('button', { hasText: 'I said it' }).count() === 1, 'once rated, her line shows (marked Lost it) and it is your turn');
+  check((await page.locator('.msgs').innerText()).includes(first) && /Lost it/.test(await page.locator('.msgs').innerText()) && await page.locator('.spk-mic').count() === 1, 'once rated, her line shows (marked Lost it) and it is your turn');
   const n = await page.evaluate(() => window.HSK1_SPEAK.scenarios.find(x => x.id === 'cafe').you.length);
   for (let k = 0; k < n; k++) {
-    await page.locator('button', { hasText: 'I said it' }).click(); await page.waitForTimeout(40);
+    await page.locator('.spk-skip').click(); await page.waitForTimeout(40);   // skipping your line (S1) moves on too
     await page.locator('.sp-rates .btn.pri').click(); await page.waitForTimeout(40);
   }
   check(await page.locator('.sp-q').count() === 1 && /Question 1 of 2/i.test(await page.locator('.sp-q').innerText()) && await page.evaluate(() => !window.shanlu.state.sdone), 'after her last line come the questions about what she said, before the scene counts as done');
