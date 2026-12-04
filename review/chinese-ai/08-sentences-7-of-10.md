@@ -1,4 +1,4 @@
-# Sentences, batch 7 of 9 (220 sentences)
+# Sentences, batch 7 of 10 (220 sentences)
 
 Copy everything below the line.
 
@@ -126,115 +126,115 @@ Sentences (Chinese / English):
 106. 我在中国住了很多年了。  /  I have lived in China for many years.
 107. 我们明天见。  /  We will see each other tomorrow.
 108. 女的说男的怎么样？  /  What does the woman say about the man?
-109. 我想买一个杯子。  /  I want to buy a cup.
-110. 我七点起床。  /  I get up at seven.
-111. 她在学校学习汉语。  /  She studies Chinese at school.
-112. 天冷了。  /  It has turned cold.
-113. 你妈妈在家吗？  /  Is your mom at home?
-114. 我想喝一杯水。  /  I want to drink a glass of water.
-115. 他不在家，他在学校。  /  He is not at home; he is at school.
-116. 我有两个哥哥。  /  I have two older brothers.
-117. 你今天忙吗？  /  Are you busy today?
-118. 我们明天去商店。  /  We are going to the shop tomorrow.
-119. 他今年十八岁。  /  He is eighteen this year.
-120. 请你坐这里。  /  Please sit here.
-121. 我昨天没去学校。  /  I did not go to school yesterday.
-122. 你喜欢吃面包吗？  /  Do you like eating bread?
-123. 妈妈在做饭呢。  /  Mom is cooking.
-124. 这个杯子多少钱？  /  How much is this cup?
-125. 我哥哥会开车。  /  My older brother can drive.
-126. 你想在哪里吃饭？  /  Where do you want to eat?
-127. 他是我的老师，也是我的朋友。  /  He is my teacher, and also my friend.
-128. 我在商店买了两件衣服。  /  I bought two pieces of clothing at the shop.
-129. 你昨天晚上几点睡觉？  /  What time did you go to sleep last night?
-130. 今天太热了，我想喝水。  /  It is too hot today; I want to drink water.
-131. 请问，你是中国人吗？  /  Excuse me, are you Chinese?
-132. 我们都喜欢看电影。  /  We all like watching films.
-133. 弟弟正在看电视。  /  My younger brother is watching TV.
-134. 我喝茶。  /  I drink tea.
-135. 哥哥吃鸡蛋。  /  My older brother eats eggs.
-136. 我们学习汉语。  /  We study Chinese.
-137. 爸爸晚上在家工作。  /  Dad works at home in the evening.
-138. 妈妈中午在家做饭。  /  Mom cooks at home at noon.
-139. 妹妹看电视。  /  My younger sister watches TV.
-140. 我在家吃饭。  /  I eat at home.
-141. 他学习汉语。  /  He studies Chinese.
-142. 我看书。  /  I read a book.
-143. 我吃米饭。  /  I eat rice.
-144. 爸爸喝水。  /  Dad drinks water.
-145. 哥哥看电影。  /  My older brother watches a film.
-146. 我学汉语。  /  I study Chinese.
-147. 我们明天在家吃饭。  /  We eat at home tomorrow.
-148. 他明天下午去商店。  /  He goes to the shop tomorrow afternoon.
-149. 爸爸晚上在家看电视。  /  Dad watches TV at home in the evening.
-150. 他明天去商店。  /  He goes to the shop tomorrow.
-151. 她不是老师。  /  She is not a teacher.
-152. 他是我哥哥。  /  He is my older brother.
-153. 他很高兴。  /  He is very happy.
-154. 今天很热。  /  It is hot today.
-155. 这是我的手机。  /  This is my phone.
-156. 那是我妈妈的车。  /  That is my mom's car.
-157. 他是医生。  /  He is a doctor.
-158. 她不是我的同学。  /  She is not my classmate.
-159. 这个房间不大。  /  This room is not big.
-160. 这个菜太好吃了！  /  This dish is so tasty!
-161. 我妈妈很忙。  /  My mom is very busy.
-162. 这个苹果真好吃！  /  This apple is really tasty!
-163. 他家有点小。  /  His home is a bit small.
-164. 这个电影真好看！  /  This film is really good!
-165. 这个杯子太贵了！  /  This cup is too expensive!
-166. 我有点忙。  /  I am a bit busy.
-167. 这个房间有点冷。  /  This room is a bit cold.
-168. 这个包子有点贵。  /  This bun is a bit expensive.
-169. 他喜欢茶吗？  /  Does he like tea?
-170. 你想喝水吗？  /  Would you like some water?
-171. 他是你的老师吗？  /  Is he your teacher?
-172. 她是你的朋友吗？  /  Is she your friend?
-173. 你喝茶吗？  /  Do you drink tea?
-174. 你去什么学校？  /  Which school do you go to?
-175. 你在哪里学习？  /  Where do you study?
-176. 你有几个朋友？  /  How many friends do you have?
-177. 你们的老师是谁？  /  Who is your teacher?
-178. 你喝什么？  /  What do you drink?
-179. 你们几点上课？  /  What time do you have class?
-180. 你有几个孩子？  /  How many children do you have?
-181. 你们谁是学生？  /  Who among you is a student?
-182. 小明今天没上学。  /  Xiaoming did not go to school today.
-183. 我没有哥哥。  /  I don't have an older brother.
-184. 我不喝茶。  /  I don't drink tea.
-185. 我没有猫。  /  I don't have a cat.
-186. 他今天没来。  /  He did not come today.
-187. 不要在这里说话！  /  Don't talk here!
-188. 我没有手机。  /  I do not have a phone.
-189. 他昨天没去学校。  /  He did not go to school yesterday.
-190. 妈妈不在家。  /  Mom is not at home.
-191. 我没有钱。  /  I have no money.
-192. 不要说话！  /  Do not talk!
-193. 不要在这里看书。  /  Do not read here.
-194. 不要去。  /  Do not go.
-195. 不要吃这个！  /  Do not eat this!
-196. 不要在这里玩。  /  Do not play here.
-197. 不要给他钱。  /  Do not give him money.
-198. 不要喝水。  /  Do not drink water.
-199. 我没有手机。  /  I don't have a phone.
-200. 她有没有男朋友？  /  Does she have a boyfriend?
-201. 他有两个朋友。  /  He has two friends.
-202. 我没有姐姐。  /  I don't have an older sister.
-203. 你有手机吗？  /  Do you have a phone?
-204. 你有没有手机？  /  Do you have a phone?
-205. 她有一个女儿。  /  She has a daughter.
-206. 他有两只猫。  /  He has two cats.
-207. 我家有一只猫和一只狗。  /  My family has a cat and a dog.
-208. 你有没有时间？  /  Do you have time?
-209. 你有没有弟弟？  /  Do you have a younger brother?
-210. 我没有时间。  /  I have no time.
-211. 他们都是老师。  /  They are all teachers.
-212. 您是老师吗？  /  Are you a teacher?
-213. 这里有三个学生。  /  There are three students here.
-214. 她是我妹妹。  /  She is my younger sister.
-215. 你们是我的朋友。  /  You are my friends.
-216. 他们在学校学习汉语。  /  They study Chinese at school.
-217. 老师们都很忙。  /  The teachers are all busy.
-218. 这里有五个学生。  /  There are five students here.
-219. 我妈妈在家。  /  My mom is at home.
-220. 这是很好吃的米饭。  /  This is very tasty rice.
+109. 你好！我叫小雨，是新来的学生。  /  Hello! I am Xiaoyu, a new student.
+110. 你好，我叫小明。认识你很高兴！  /  Hello, I am Xiaoming. I am very happy to meet you!
+111. 认识你我也很高兴。你是这个学校的学生吗？  /  I am very happy to meet you too. Are you a student at this school?
+112. 不是，我是这里的汉语老师。  /  No, I am the Chinese teacher here.
+113. 您是老师！对不起，老师好！  /  You are a teacher! Sorry. Hello, teacher!
+114. 没关系。你的汉语很好！  /  That is all right. Your Chinese is very good!
+115. 男的叫什么名字？  /  What is the man's name?
+116. 女的是什么人？  /  Who is the woman?
+117. 男的觉得女的汉语怎么样？  /  What does the man think of the woman's Chinese?
+118. 女的叫小雨。  /  The woman is called Xiaoyu.
+119. 男的是这个学校的学生。  /  The man is a student at this school.
+120. 女的是中国人。  /  The woman is Chinese.
+121. 女的说了她的名字。  /  The woman says her name.
+122. 男的说他是老师。  /  The man says he is a teacher.
+123. 女的对男的说对不起。  /  The woman says sorry to the man.
+124. 我叫小雨。  /  I am called Xiaoyu.
+125. 认识你很高兴。  /  I am very happy to meet you.
+126. 你是这个学校的学生吗？  /  Are you a student at this school?
+127. 你好！请问您去哪里？  /  Hello! Where are you going, please?
+128. 我去大学。我下午三点上课。  /  I am going to the university. I have class at three in the afternoon.
+129. 现在两点，没问题。  /  It is two o'clock now; there is no problem.
+130. 去大学要多少钱？  /  How much is it to the university?
+131. 四十块钱。  /  Forty kuai.
+132. 好。给你五十块。  /  Okay. I give you fifty.
+133. 找您十块。谢谢您！  /  Here are ten kuai of change for you. Thank you!
+134. 女的去哪里？  /  Where is the woman going?
+135. 女的几点上课？  /  What time is the woman's class?
+136. 男的找了女的多少钱？  /  How much change does the man give the woman?
+137. 现在两点。  /  It is two o'clock now.
+138. 女的给了男的四十块。  /  The woman gave the man forty kuai.
+139. 女的和朋友去大学。  /  The woman goes to the university with a friend.
+140. 女的说去大学。  /  The woman says she is going to the university.
+141. 女的问要多少钱。  /  The woman asks how much it is.
+142. 女的给了男的五十块。  /  The woman gives the man fifty kuai.
+143. 男的找了女的十块。  /  The man gives her ten kuai of change.
+144. 我去大学。  /  I am going to the university.
+145. 给你五十块。  /  I give you fifty.
+146. 你来了！请坐。  /  You have come! Please sit down.
+147. 谢谢。你的家真漂亮！  /  Thank you. Your home is really beautiful!
+148. 谢谢。你想喝什么？有茶，有水，也有牛奶。  /  Thank you. What would you like to drink? There is tea, water, and milk too.
+149. 我喝茶吧。我不喝牛奶。  /  I will have tea. I do not drink milk.
+150. 好。这些苹果也很好吃，你吃一个吧。  /  Okay. These apples are tasty too; you have one.
+151. 谢谢！你爸爸妈妈不在家吗？  /  Thank you! Are your dad and mum not at home?
+152. 他们去商店了，下午回来。  /  They have gone to the shop and will come back in the afternoon.
+153. 男的请女的吃什么？  /  What does the man offer the woman to eat?
+154. 他的爸爸妈妈去哪里了？  /  Where have his dad and mum gone?
+155. 他们什么时候回来？  /  When will they come back?
+156. 女的不喝牛奶。  /  The woman does not drink milk.
+157. 他的爸爸妈妈在家。  /  His dad and mum are at home.
+158. 男的家很大。  /  The man's home is big.
+159. 女的来到男的家。  /  The woman comes to the man's home.
+160. 女的说要喝茶。  /  The woman says she will have tea.
+161. 男的请她吃苹果。  /  The man offers her an apple.
+162. 你喝牛奶吧。  /  You have milk.
+163. 你想喝什么？  /  What would you like to drink?
+164. 我家没有茶。  /  There is no tea in my home.
+165. 这是在哪里？  /  Where is this?
+166. 昨天是星期天，你做什么了？  /  Yesterday was Sunday. What did you do?
+167. 上午我在家睡觉，下午和朋友去看电影了。  /  In the morning I slept at home, and in the afternoon I went to a film with a friend.
+168. 什么电影？好看吗？  /  What film? Was it good?
+169. 一个中国电影，非常好看。你呢？  /  A Chinese film. It was very good. And you?
+170. 我在家做饭、看书。晚上我和妈妈去饭店吃了晚饭。  /  I cooked and read at home. In the evening my mum and I had dinner at a restaurant.
+171. 你们吃什么了？  /  What did you eat?
+172. 饺子，还有面条，都很好吃。  /  Dumplings, and noodles too. They were all tasty.
+173. 昨天星期几？  /  What day was yesterday?
+174. 男的上午做什么了？  /  What did the man do in the morning?
+175. 男的下午和谁去看电影了？  /  Who did the man go to the film with in the afternoon?
+176. 女的晚上和谁吃饭了？  /  Who did the woman have dinner with?
+177. 男的觉得那个电影很好看。  /  The man thinks the film was very good.
+178. 女的昨天下午去看电影了。  /  The woman went to a film yesterday afternoon.
+179. 那个电影是新的。  /  The film is a new one.
+180. 男的上午在家睡觉。  /  The man sleeps at home in the morning.
+181. 男的下午去看电影。  /  The man goes to a film in the afternoon.
+182. 女的晚上和妈妈去饭店。  /  The woman goes to a restaurant with her mum in the evening.
+183. 你晚上在家吃饭了吗？  /  Did you eat at home in the evening?
+184. 昨天是星期几？  /  What day was yesterday?
+185. 我下午在家睡觉了。  /  I slept at home in the afternoon.
+186. 他们今天说话，今天是星期几？  /  They are talking today. What day is it today?
+187. 你好，这个面包多少钱？  /  Hello, how much is this bread?
+188. 八块。今天早上做的，非常好吃。  /  Eight kuai. It was made this morning and is very tasty.
+189. 鸡蛋呢？  /  And the eggs?
+190. 鸡蛋十块钱十个。  /  Eggs are ten kuai for ten.
+191. 我要一个面包、二十个鸡蛋。  /  I want one bread and twenty eggs.
+192. 好，二十八块。  /  Okay, twenty-eight kuai.
+193. 这里有牛奶吗？  /  Is there milk here?
+194. 有，牛奶在那边。  /  Yes, the milk is over there.
+195. 面包多少钱？  /  How much is the bread?
+196. 女的要几个鸡蛋？  /  How many eggs does the woman want?
+197. 女的要给多少钱？  /  How much does the woman have to pay?
+198. 牛奶在哪里？  /  Where is the milk?
+199. 面包是今天早上做的。  /  The bread was made this morning.
+200. 女的要十个鸡蛋。  /  The woman wants ten eggs.
+201. 女的也买了牛奶。  /  The woman bought milk too.
+202. 女的问面包多少钱。  /  The woman asks how much the bread is.
+203. 女的问鸡蛋多少钱。  /  The woman asks how much the eggs are.
+204. 女的问有没有牛奶。  /  The woman asks if there is milk.
+205. 面包八块，你要几个？  /  Bread is eight kuai. How many do you want?
+206. 这里没有面包。  /  There is no bread here.
+207. 儿子，七点半了，你怎么还在睡觉？  /  Son, it is half past seven. Why are you still sleeping?
+208. 妈妈，今天星期六，我不上学。  /  Mum, today is Saturday. I do not go to school.
+209. 今天是星期五，不是星期六！  /  Today is Friday, not Saturday!
+210. 什么？我看看手机……对不起，今天是星期五。  /  What? I will look at my phone... Sorry, today is Friday.
+211. 你八点上课，现在起床吧。  /  Your class is at eight. Get up now.
+212. 好。我不吃早饭了。  /  Okay. I will not eat breakfast.
+213. 不吃早饭不好。你吃一个包子再去学校。  /  Not eating breakfast is not good. You eat a baozi, then go to school.
+214. 男的觉得今天星期几？  /  What day does the man think today is?
+215. 男的几点上课？  /  What time is the man's class?
+216. 妈妈要他吃什么？  /  What does Mum want him to eat?
+217. 男的八点上课。  /  The man's class is at eight.
+218. 今天是星期六。  /  Today is Saturday.
+219. 男的昨天晚上很晚睡觉。  /  The man went to bed very late last night.
+220. 妈妈说现在七点半了。  /  Mum says it is half past seven.

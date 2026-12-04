@@ -1,4 +1,4 @@
-# Sentences, batch 2 of 9 (220 sentences)
+# Sentences, batch 2 of 10 (220 sentences)
 
 Copy everything below the line.
 

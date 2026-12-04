@@ -6237,7 +6237,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "在商店里边",
-       "py": "Zài shāngdiàn lǐ biān"
+       "py": "Zài shāngdiàn lǐbian"
       },
       {
        "zh": "在饭店外边",

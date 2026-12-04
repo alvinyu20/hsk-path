@@ -3,6 +3,7 @@ window.SHANLU_LEXICON = {
 "前边": "qiánbian",
 "后边": "hòubian",
 "下边": "xiàbian",
+"里边": "lǐbian",
 "晴天": "qíngtiān",
 "阴天": "yīntiān",
 "后天": "hòutiān",
