@@ -588,7 +588,7 @@
     if (!room) return [];
     const top = Math.max.apply(null, LVLS); const reg = gptReg(); const due = [], fresh = [];
     Object.keys(reg).forEach(pid => {
-      const p = reg[pid]; if (!p.anc || p.level > top || !(gres[p.lesson] > 0)) return;
+      const p = reg[pid]; if (!p.anc || !(p.anc.tiles || []).length || p.level > top || !(gres[p.lesson] > 0)) return;
       const e = gan[pid]; if (!e) fresh.push(pid); else if ((e.d || 0) <= now && (e.t || 0) < d0) due.push([e.d || 0, pid]);
     });
     due.sort((a, b) => a[0] - b[0]);
@@ -3827,7 +3827,7 @@
     lapsed = {}; glapsed = {}; rvKey = null;   // glapsed: grammar points missed this page load (each counted once in pref glapse)
     // the card on top of the queue: which kind of card it is. Stable for a given card (a hash), so a re-render does not change it.
     rKind = (it) => {
-      if (isAnc(it)) { const p = ancPt(it); const e = (prefGet('gan', {}) || {})[String(it).slice(1)] || {}; return p && p.anc.tiles.length && (e.n || 0) % 2 === 0 ? 'gorder' : 'gsay'; }
+      if (isAnc(it)) { const p = ancPt(it); const e = (prefGet('gan', {}) || {})[String(it).slice(1)] || {}; return 'gorder'; }   // 4 Dec: always order the tiles; the listen-and-say card (gsay) asked nothing of you, so Alvin had it removed
       const S = this.state; const m = itemOf(it);
       if (m.t === 'l') { const e = S.lrn[m.zh] || { st:-1 }; return e.st < 0 ? 'intro' : e.st === 0 ? 'choice' : 'type'; }
       if (m.t === 'p') return 'type';

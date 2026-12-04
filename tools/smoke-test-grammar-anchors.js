@@ -1,6 +1,6 @@
 /* Browser test for GR1, grammar anchor cards in Review: once a grammar lesson has a score its points' anchor sentences join the daily Review,
  * at most 5 a day; a card is either "put it in order" (coloured tiles, the point in red) or "listen and say it" (checked by yourself, with
- * Got it at the Continue spot); answers go to the person pref gan and the point's own grammar memory; no word fields leak onto the card.
+ * Got it at the Continue spot; dropped 4 Dec, every anchor is now an order card); answers go to the person pref gan and the point's own grammar memory; no word fields leak onto the card.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-grammar-anchors.js */
 const path = require('path');
 const { chromium } = require('playwright');
@@ -51,20 +51,23 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(g1.p && g1.p.n === 1 && g1.p.i >= 1 && g1.p.d > Date.now() && g1.gpt, 'the answer is saved in gan (due in ' + (g1.p && g1.p.i) + ' day) and moves the point\'s grammar memory');
   check(g1.rq.length === 1 && g1.rq[0] === '你好', 'the queue moves on to the word card');
 
-  // a heard-and-said card (every second time it is shown)
+  // the second showing is an order card again (the listen-and-say card was dropped 4 Dec); a wrong order counts a miss and comes back later
   await page.evaluate((pid) => { const s = window.shanlu; s.lapsed = {}; s.rvKey = null; s.setState({ rq: ['@' + pid], rtotal: 1, rdone: 0, rstep: 1, rcomplete: false, qchecked: false, qchoice: null, qtyped: '', qfeed: '', qpicked: [] }); }, pid);
-  await page.waitForSelector('.rev .q-card .listen');
-  const showBox = await page.evaluate(() => { const b = [...document.querySelectorAll('.rev button')].find(x => x.offsetParent && x.textContent.trim() === 'Show it'); return b ? [b.getBoundingClientRect().left, b.getBoundingClientRect().top].map(Math.round) : null; });
-  check(!!showBox, 'a say-it card: play button and Show it');
-  await page.locator('.rev button', { hasText: /^Show it$/ }).click();
+  await page.waitForSelector('.rev .q-card');
+  const t2 = await page.evaluate(() => window.shanlu.quizQs[0].type); const sh2 = await page.locator('.rev button:visible', { hasText: /^Show it$/ }).count();
+  check(t2 === 'order' && !sh2, 'the second showing is an order card, not listen-and-say (' + t2 + ', ' + sh2 + ')');
+  const toks2 = (await page.evaluate(() => window.shanlu.quizQs[0].toks)).slice().reverse();
+  for (const t of toks2) {
+    const i = await page.evaluate((t) => { const q = window.shanlu.quizQs[0]; const S = window.shanlu.state; return q.tiles.findIndex((x, j) => x === t && S.qpicked.indexOf(j) < 0); }, t);
+    await page.evaluate((i) => window.shanlu.pick(i), i);
+  }
+  await page.locator('.rev button', { hasText: /^Check$/ }).click();
   await page.waitForSelector('.rev .fb');
-  const fb = await page.evaluate(() => { const go = document.querySelector('.rev .fb-go'); const r = go.getBoundingClientRect(); return { t: document.querySelector('.rev .fb-t').textContent, go: go.textContent.trim(), at: [r.left, r.top].map(Math.round), no: !!document.querySelector('.rev .gsay-no') }; });
-  check(fb.go === 'Got it' && fb.no && /say it/.test(fb.t), 'it shows the sentence with Got it and Not yet (' + JSON.stringify(fb) + ')');
-  check(showBox && Math.abs(showBox[0] - fb.at[0]) <= 1 && Math.abs(showBox[1] - fb.at[1]) <= 1, 'Got it is where Show it was');
-  await page.locator('.rev .gsay-no').click();
+  check(!(await page.evaluate(() => window.shanlu.state.qcorrect)), 'tiles in the wrong order are marked wrong');
+  await page.locator('.rev .fb-go').click();
   await page.waitForTimeout(300);
   const g2 = await page.evaluate((pid) => { const p = JSON.parse(localStorage.getItem('shanlu-person')).prefs.gan.v[pid]; return { p, rq: window.shanlu.state.rq }; }, pid);
-  check(g2.p.n === 2 && g2.p.l === 1 && g2.p.i === 0 && g2.rq.indexOf('@' + pid) >= 0, 'Not yet counts a miss and brings it back later in the session');
+  check(g2.p.n === 2 && g2.p.l === 1 && g2.p.i === 0 && g2.rq.indexOf('@' + pid) >= 0, 'a wrong order counts a miss and brings it back later in the session (' + JSON.stringify(g2) + ')');
 
   // the cap counts today's answers
   const left = await page.evaluate(() => { const G = window.HSK1_GRAMMAR; const gres = {}; G.lessons.forEach(l => { gres[l.id] = 90; }); return window.shanlu.testApi.ancQueue(gres).length; });
