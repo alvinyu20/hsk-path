@@ -4493,7 +4493,7 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .psg-ctl:empty{display:none}
 .psg-sel{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 4px 0 12px;border:1px solid var(--line);border-radius:99px;background:var(--bg)}
 .psg-sel .psg-spl{margin:0}
-.psg-sel select{border:0;background:transparent;color:var(--ink);font:600 15px 'Source Sans 3',sans-serif;padding:8px 6px;cursor:pointer;max-width:9.5em}
+.psg-sel select{border:0;background:transparent;color:var(--ink);font:600 16px 'Source Sans 3',sans-serif;padding:8px 6px;cursor:pointer;max-width:9.5em}
 .psg-sel:focus-within{border-color:var(--ink)}
 .psg-qhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px}
 .psg-qhead .kick{margin:0}

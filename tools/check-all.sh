@@ -36,6 +36,7 @@ echo "== 1b. sync merge and gist round-trip"
 last node tools/test-sync.js
 
 last node tools/test-ascent.js
+last node tools/test-template.js
 last node tools/test-topics.js
 last node tools/test-path.js
 last node tools/test-friends.js

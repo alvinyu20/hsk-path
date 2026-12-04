@@ -5995,6 +5995,8 @@
         psgAsk:this.psgAsk, psgAskOff:!g.played,
         psgSpeeds:PSG_SPEEDS.map(r => ({ v:String(r), label:rungX(r), sel:r === psgSpeed(), cls:r === psgSpeed() ? 'on' : '', pressed:r === psgSpeed() ? 'true' : 'false', fn:() => this.psgSetSpeed(r) })),
         psgSpeedSel:(e) => this.psgSetSpeed(Number(e.target.value)),
+        // the <select>s list their options in index.html (Safari drops template tags inside a <select>), so each option gets its own flag
+        ...Object.fromEntries(PSG_SPEEDS.map((r, i) => ['psgSp' + i, r === psgSpeed()])),
         psgRg:this.rungView('psg', psgRung(psgRes(p.id)), g.stage === 'intro', g.played ? g.minRate : 0),
         psgShowPy:!!g.py, psgShowEn:!!g.en, psgPyCls:g.py ? 'on' : '', psgPyOn:g.py ? 'true' : 'false', psgEnCls:g.en ? 'on' : '', psgEnOn:g.en ? 'true' : 'false', gsCls:this.gsOn() ? 'on' : '', gsOnS:this.gsOn() ? 'true' : 'false',
         psgOptsCls:opts.length && opts.every(o => [...String(o.zh)].length <= 4) ? 'two' : '', psgNxOptsCls:nxOpts.length && nxOpts.every(o => [...String(o.zh)].length <= 4) ? 'two' : '', psgTogPy:() => this.psgTog('py'), psgTogEn:() => this.psgTog('en'),
@@ -7611,6 +7613,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const nzS = nzScene(), nzL = nzLevel(), vmix = !!prefGet('vmix', false);
       const nzVals = {
         nzSel:(e) => this.noiseSet(e.target.value), nzLvSel:(e) => this.noiseSet(undefined, Number(e.target.value)),
+        ...Object.fromEntries(NZ_SCENES.map((x, i) => ['nzR' + i, x[0] === nzS])), ...Object.fromEntries(NZ_LEVELS.map((x, i) => ['nzL' + i, x[0] === nzL])),
         nzOpts:NZ_SCENES.map(x => ({ v:x[0], sel:x[0] === nzS, label:x[1], cls:x[0] === nzS ? 'on' : '', pressed:x[0] === nzS ? 'true' : 'false', fn:() => this.noiseSet(x[0]) })),
         nzOpen:!!S.nzOpen, nzOpenA:S.nzOpen ? 'true' : 'false', nzToggle:() => this.setState({ nzOpen:!this.state.nzOpen }),
         nzSum:(S.nzOpen ? '▾ ' : '▸ ') + 'Room and voices: ' + (nzS ? NZ_SCENES.find(x => x[0] === nzS)[1] + ' (' + NZ_LEVELS.find(x => x[0] === nzL)[1].toLowerCase() + ')' : 'quiet') + (vmix ? ', mixed voices' : ''),

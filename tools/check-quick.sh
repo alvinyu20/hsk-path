@@ -20,6 +20,7 @@ case "$MODE" in
     node tools/build-site.js --check
     last node tools/test-sync.js
     last node tools/test-secrets.js
+    last node tools/test-template.js
     last node tools/test-ascent.js
     last node tools/test-topics.js
     python3 tools/build-path.py --check | tail -n 1
