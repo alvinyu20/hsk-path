@@ -5261,6 +5261,7 @@
       const ok = q.ord[q.qi][k] === 0; SFX.play(ok ? 'ok' : 'bad');
       this.setState({ sq:Object.assign({}, q, { pick:k, checked:true, ans:q.ans.concat([ok]) }) });
       if (!ok) this.nbLog();
+      this.psgShowAns('.chat .psg-ansb');
     };
     spQHear = () => { const S = this.state; const q = S.sq; const sc = SCEN[S.sidx] || NO_SC; if (!q) return; const ln = sc.qs[q.qi].line; this.ttsUnlock(); this.speakLines(ln.map(i => ({ text:sc.ai[i].zh, pitch:1.25 })), 'spq', 1); };   // each line is its own recording
     spQNext = () => {
@@ -5277,7 +5278,7 @@
     };
     spQVals = (S, sc) => {
       const q = S.sq; const qs = sc.qs || [];
-      const out = { spInQ:false, spQOpts:[], spQLines:[] };
+      const out = { spInQ:false, spQOpts:[], spQOptsCls:'', spQLines:[] };
       const rated = Object.keys(S.srate || {}).map(Number).filter(k => k <= sc.you.length).sort((a, b) => a - b);
       const lost = rated.filter(k => S.srate[k] !== 'g');
       const got = rated.filter(k => S.srate[k] === 'g').length;
@@ -5289,6 +5290,7 @@
       if (!q || q.done || !qs.length) return out;
       const it = qs[q.qi]; const ord = q.ord[q.qi]; const ok = q.checked && ord[q.pick] === 0;
       return Object.assign(out, { spInQ:true, spQStep:'Question ' + (q.qi + 1) + ' of ' + qs.length + ': what did she say?', spQzh:it.zh, spQpy:it.py, spQen:it.en,
+        spQOptsCls:it.opts.every(o => [...String(o.zh)].length <= 4) ? 'two' : '',
         spQOpts:ord.map((oi, k) => ({ k:k + 1, zh:it.opts[oi].zh, py:it.opts[oi].py, pick:() => this.spQPick(k), cls:q.checked ? (oi === 0 ? 'right' : k === q.pick ? 'wrong' : '') : '' })),
         spQChecked:q.checked, spQCls:ok ? 'right' : 'wrong', spQVerdict:ok ? 'Right! She said:' : 'Not quite. The answer is ' + it.opts[0].zh + '. She said:',
         spQLines:it.line.map(i => sc.ai[i]), spQHear:this.spQHear, spQNext:this.spQNext, spQNextText:q.qi + 1 < qs.length ? 'Next question' : 'Finish' });
@@ -5876,7 +5878,7 @@
       this.psgShowAns();
     };
     // after an answer, bring the answer box and its Next button into view (phones: no scrolling by hand)
-    psgShowAns = () => setTimeout(() => { try { const el = document.querySelector('.psg-ans .psg-ansb'); if (el) el.scrollIntoView({ block:'nearest', behavior:'smooth' }); } catch (e) {} }, 60);
+    psgShowAns = (sel) => setTimeout(() => { try { const el = document.querySelector(typeof sel === 'string' ? sel : '.psg-ans .psg-ansb'); if (el) el.scrollIntoView({ block:'nearest', behavior:'smooth' }); } catch (e) {} }, 60);
     psgPick = (k) => {
       const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.stage !== 'qs') return;
       if (it.t === 'order') return;

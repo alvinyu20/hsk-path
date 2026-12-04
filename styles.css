@@ -4517,3 +4517,9 @@ button.gs:hover{background:rgba(192,57,43,.08)}
   .app.scr-passage .subnav{display:none}
   .psg-card.ckd .psg-play,.psg-card.ckd .psg-ctl,.psg-card.ckd .rung-box{display:none}
 }
+/* Play a Part questions (3 Dec): once the questions start the scene picture, the good/bad day switch and (on a phone) the section tabs go away, so a question and its answer fit without scrolling */
+.chat.sp-qmode .stage,.chat.sp-qmode .spk-day{display:none}
+@media (max-width:600px){
+  .app.scr-speak:has(.chat.sp-qmode) .subnav{display:none}
+  .chat.sp-qmode .chat-h{padding-top:10px;padding-bottom:10px}
+}
