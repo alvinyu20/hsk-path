@@ -342,7 +342,7 @@ I 1 | 女的愿意借车吗？ = Is the woman willing to lend the car? | 愿意 
 T 对 2 | 女的买了八天了。 = The woman bought it eight days ago.
 T 错 4 | 店里同意还钱。 = The shop agreed to give the money back.
 T 没说 | 那条裙子是红色的。 = The skirt is red.
-O | 女的在网上买了一条裙子。 = The woman buys a skirt online. | 女的发现颜色不一样。 = The woman finds the colour is different. | 女的跟店里联系。 = The woman contacts the shop.
+O | 女的在网上买了一条裙子。 = The woman buys a skirt online. | 女的发现颜色不一样。 = The woman finds the colour is different. | 女的去问店里。 = The woman asks the shop.
 N 3 | 那你今天就能把钱要回来。 = Then you can get your money back today. | 我已经买了八天了。 = I bought it eight days ago. | 七天以内都可以。 = You can within seven days.
 I 5,6 | 女的最后会怎么做？ = What will the woman do in the end? | 换一条别的颜色的 | 把钱要回来 | 自己留着穿 | 送给朋友
 == p4-hotelroom

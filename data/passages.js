@@ -36676,6 +36676,9449 @@ window.SHANLU_PASSAGES = {
      ]
     }
    ]
+  },
+  {
+   "id": "p4-delivery",
+   "lv": 4,
+   "title": "Sent next door",
+   "scene": "A woman calls the man who delivered her parcel.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "喂，你好。网上说我买的东西已经送到了，可是我还没有收到。",
+     "py": "Wèi, nǐ hǎo. Wǎngshàng shuō wǒ mǎi de dōngxi yǐjīng sòng dào le, kěshì wǒ hái méiyǒu shōudào.",
+     "en": "Hello. Online it says the thing I bought has been delivered, but I have not received it yet."
+    },
+    {
+     "s": "男",
+     "zh": "请问您的地址是？",
+     "py": "Qǐngwèn nín de dìzhǐ shì?",
+     "en": "What is your address, please?"
+    },
+    {
+     "s": "女",
+     "zh": "我住在三号楼五零二。",
+     "py": "Wǒ zhù zài sān hào lóu wǔ líng èr.",
+     "en": "I live in Building 3, number 5-0-2."
+    },
+    {
+     "s": "男",
+     "zh": "我查一下……不好意思，我可能把您的东西送到五零一了。",
+     "py": "Wǒ chá yíxià...... Bùhǎoyìsi, wǒ kěnéng bǎ nín de dōngxi sòng dào wǔ líng yī le.",
+     "en": "I will check... Sorry, I may have taken your things to 501."
+    },
+    {
+     "s": "女",
+     "zh": "五零一？那是我邻居家。",
+     "py": "Wǔ líng yī? Nà shì wǒ línjū jiā.",
+     "en": "501? That is my neighbour's."
+    },
+    {
+     "s": "男",
+     "zh": "真抱歉。我现在正好在附近，十分钟以后过去帮您拿回来。",
+     "py": "Zhēn bàoqiàn. Wǒ xiànzài zhènghǎo zài fùjìn, shí fēnzhōng yǐhòu guòqù bāng nín ná huílái.",
+     "en": "I am really sorry. I happen to be nearby now. I will come over in ten minutes and get it back for you."
+    },
+    {
+     "s": "女",
+     "zh": "不用了，我自己去邻居家问问吧。",
+     "py": "Búyòng le, wǒ zìjǐ qù línjū jiā wènwen ba.",
+     "en": "No need. I will go to my neighbour's and ask myself."
+    },
+    {
+     "s": "男",
+     "zh": "那太感谢您了。以后我一定注意。",
+     "py": "Nà tài gǎnxiè nín le. Yǐhòu wǒ yídìng zhùyì.",
+     "en": "Thank you so much. I will be careful from now on."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么打电话？",
+     "py": "Nǚ de wèishénme dǎ diànhuà?",
+     "en": "Why does the woman call?",
+     "opts": [
+      {
+       "zh": "她没收到买的东西",
+       "py": "Tā méi shōudào mǎi de dōngxi"
+      },
+      {
+       "zh": "她要换地址",
+       "py": "Tā yào huàn dìzhǐ"
+      },
+      {
+       "zh": "东西坏了",
+       "py": "Dōngxi huài le"
+      },
+      {
+       "zh": "她想再买一些",
+       "py": "Tā xiǎng zài mǎi yìxiē"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的住在几号？",
+     "py": "Nǚ de zhù zài jǐ hào?",
+     "en": "What is the woman's flat number?",
+     "opts": [
+      {
+       "zh": "五零二",
+       "py": "Wǔ líng èr"
+      },
+      {
+       "zh": "五零一",
+       "py": "Wǔ líng yī"
+      },
+      {
+       "zh": "三零二",
+       "py": "Sān líng èr"
+      },
+      {
+       "zh": "五零三",
+       "py": "Wǔ líng sān"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "东西被送到了哪儿？",
+     "py": "Dōngxi bèi sòng dào le nǎr?",
+     "en": "Where were the things taken?",
+     "opts": [
+      {
+       "zh": "邻居家",
+       "py": "Línjū jiā"
+      },
+      {
+       "zh": "楼下",
+       "py": "Lóuxià"
+      },
+      {
+       "zh": "小区门口",
+       "py": "Xiǎoqū ménkǒu"
+      },
+      {
+       "zh": "别的小区",
+       "py": "Biéde xiǎoqū"
+      }
+     ],
+     "line": [
+      3,
+      4
+     ]
+    },
+    {
+     "zh": "最后谁去拿东西？",
+     "py": "Zuìhòu shéi qù ná dōngxi?",
+     "en": "Who goes to get the things in the end?",
+     "opts": [
+      {
+       "zh": "女的自己",
+       "py": "Nǚ de zìjǐ"
+      },
+      {
+       "zh": "送东西的男的",
+       "py": "Sòng dōngxi de nán de"
+      },
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      },
+      {
+       "zh": "他们一起去",
+       "py": "Tāmen yìqǐ qù"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "地址",
+    "抱歉",
+    "正好",
+    "感谢"
+   ],
+   "tf": [
+    {
+     "zh": "男的现在在附近。",
+     "py": "Nán de xiànzài zài fùjìn.",
+     "en": "The man is nearby now.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "女的已经收到了东西。",
+     "py": "Nǚ de yǐjīng shōudào le dōngxi.",
+     "en": "The woman has received her things.",
+     "a": "错",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "女的在网上买的是衣服。",
+     "py": "Nǚ de zài wǎngshàng mǎi de shì yīfu.",
+     "en": "What the woman bought online is clothes.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的在网上买了东西。",
+     "py": "Nǚ de zài wǎngshàng mǎi le dōngxi.",
+     "en": "The woman buys something online."
+    },
+    {
+     "zh": "男的把东西送到了五零一。",
+     "py": "Nán de bǎ dōngxi sòng dào le wǔ líng yī.",
+     "en": "The man delivers it to 501."
+    },
+    {
+     "zh": "女的去邻居家问。",
+     "py": "Nǚ de qù línjū jiā wèn.",
+     "en": "The woman goes to ask at her neighbour's."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "请问您的地址是？",
+      "py": "Qǐngwèn nín de dìzhǐ shì?",
+      "en": "What is your address, please?"
+     },
+     {
+      "zh": "我还没有收到东西。",
+      "py": "Wǒ hái méiyǒu shōudào dōngxi.",
+      "en": "I have not received my things yet."
+     },
+     {
+      "zh": "您住在一号楼吧？",
+      "py": "Nín zhù zài yí hào lóu ba?",
+      "en": "You live in Building 1, right?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的是做什么工作的？",
+     "py": "Nán de shì zuò shénme gōngzuò de?",
+     "en": "What is the man's job?",
+     "opts": [
+      {
+       "zh": "给人送东西",
+       "py": "Gěi rén sòng dōngxi"
+      },
+      {
+       "zh": "在小区工作",
+       "py": "Zài xiǎoqū gōngzuò"
+      },
+      {
+       "zh": "在商店卖东西",
+       "py": "Zài shāngdiàn mài dōngxi"
+      },
+      {
+       "zh": "在银行工作",
+       "py": "Zài yínháng gōngzuò"
+      }
+     ],
+     "line": [
+      1,
+      3,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g3-40",
+     "opts": [
+      "g3-40",
+      "g3-34",
+      "g3-50",
+      "g3-55"
+     ],
+     "labels": [
+      "必须, 需要 and 不用",
+      "verb + 了 + duration",
+      "半",
+      "一会儿…，一会儿… (one moment … the next)"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g2-27",
+     "opts": [
+      "g2-27",
+      "g2-35",
+      "g2-28",
+      "g2-44"
+     ],
+     "labels": [
+      "来 / 去 after a verb (direction)",
+      "…的时候 (when …)",
+      "跟 / 一起 (with, together)",
+      "doubled adjectives (大大的, 慢慢地, 高高兴兴)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-chores",
+   "lv": 4,
+   "title": "Whose turn is it?",
+   "scene": "Two flatmates talk about cleaning.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "厨房又这么脏，昨天不是该你打扫吗？",
+     "py": "Chúfáng yòu zhème zāng, zuótiān bú shì gāi nǐ dǎsǎo ma?",
+     "en": "The kitchen is dirty again. Was it not your turn to clean yesterday?"
+    },
+    {
+     "s": "男",
+     "zh": "我昨天加班到十一点，回来累死了，就忘了。",
+     "py": "Wǒ zuótiān jiābān dào shíyī diǎn, huílái lèi sǐ le, jiù wàng le.",
+     "en": "I worked late until eleven yesterday. I was dead tired when I got back, so I forgot."
+    },
+    {
+     "s": "女",
+     "zh": "你上个星期也是这么说的。",
+     "py": "Nǐ shàng ge xīngqī yě shì zhème shuō de.",
+     "en": "You said the same thing last week."
+    },
+    {
+     "s": "男",
+     "zh": "对不起，我今天晚上一定打扫，而且这个星期的垃圾都由我来扔。",
+     "py": "Duìbuqǐ, wǒ jīntiān wǎnshang yídìng dǎsǎo, érqiě zhège xīngqī de lājī dōu yóu wǒ lái rēng.",
+     "en": "Sorry. I will clean this evening for sure, and I will take out all the rubbish this week."
+    },
+    {
+     "s": "女",
+     "zh": "好吧。我觉得我们应该写一个表，按照表上的安排做。",
+     "py": "Hǎo ba. Wǒ juéde wǒmen yīnggāi xiě yí ge biǎo, ànzhào biǎo shàng de ānpái zuò.",
+     "en": "All right. I think we should make a chart and do things as it says."
+    },
+    {
+     "s": "男",
+     "zh": "好主意。我们互相提醒，谁忘了就请对方吃饭。",
+     "py": "Hǎo zhǔyi. Wǒmen hùxiāng tíxǐng, shéi wàng le jiù qǐng duìfāng chī fàn.",
+     "en": "Good idea. We remind each other, and whoever forgets buys the other a meal."
+    },
+    {
+     "s": "女",
+     "zh": "这个办法不错！",
+     "py": "Zhège bànfǎ búcuò!",
+     "en": "That is a good idea!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "昨天应该谁打扫厨房？",
+     "py": "Zuótiān yīnggāi shéi dǎsǎo chúfáng?",
+     "en": "Whose turn was it to clean the kitchen yesterday?",
+     "opts": [
+      {
+       "zh": "男的",
+       "py": "Nán de"
+      },
+      {
+       "zh": "女的",
+       "py": "Nǚ de"
+      },
+      {
+       "zh": "他们两个人",
+       "py": "Tāmen liǎng ge rén"
+      },
+      {
+       "zh": "他们的邻居",
+       "py": "Tāmen de línjū"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的昨天为什么没打扫？",
+     "py": "Nán de zuótiān wèishénme méi dǎsǎo?",
+     "en": "Why did the man not clean yesterday?",
+     "opts": [
+      {
+       "zh": "他加班太累，忘了",
+       "py": "Tā jiābān tài lèi, wàng le"
+      },
+      {
+       "zh": "他生病了",
+       "py": "Tā shēngbìng le"
+      },
+      {
+       "zh": "他不在家",
+       "py": "Tā bú zài jiā"
+      },
+      {
+       "zh": "他觉得不该他打扫",
+       "py": "Tā juéde bù gāi tā dǎsǎo"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个星期的垃圾谁扔？",
+     "py": "Zhège xīngqī de lājī shéi rēng?",
+     "en": "Who takes out the rubbish this week?",
+     "opts": [
+      {
+       "zh": "男的",
+       "py": "Nán de"
+      },
+      {
+       "zh": "女的",
+       "py": "Nǚ de"
+      },
+      {
+       "zh": "两个人一起",
+       "py": "Liǎng ge rén yìqǐ"
+      },
+      {
+       "zh": "楼下的阿姨",
+       "py": "Lóuxià de āyí"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "谁忘了要做什么？",
+     "py": "Shéi wàng le yào zuò shénme?",
+     "en": "What does whoever forgets have to do?",
+     "opts": [
+      {
+       "zh": "请对方吃饭",
+       "py": "Qǐng duìfāng chī fàn"
+      },
+      {
+       "zh": "打扫一个星期",
+       "py": "Dǎsǎo yí ge xīngqī"
+      },
+      {
+       "zh": "给对方钱",
+       "py": "Gěi duìfāng qián"
+      },
+      {
+       "zh": "扔垃圾",
+       "py": "Rēng lājī"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "厨房",
+    "加班",
+    "死",
+    "垃圾",
+    "由",
+    "扔",
+    "表",
+    "按照",
+    "安排",
+    "主意",
+    "互相",
+    "提醒",
+    "对方"
+   ],
+   "tf": [
+    {
+     "zh": "男的上个星期也忘了打扫。",
+     "py": "Nán de shàng ge xīngqī yě wàng le dǎsǎo.",
+     "en": "The man forgot to clean last week too.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的昨天十点就回家了。",
+     "py": "Nán de zuótiān shí diǎn jiù huí jiā le.",
+     "en": "The man was home by ten yesterday.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "女的每天都做饭。",
+     "py": "Nǚ de měitiān dōu zuòfàn.",
+     "en": "The woman cooks every day.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的昨天加班到十一点。",
+     "py": "Nán de zuótiān jiābān dào shíyī diǎn.",
+     "en": "The man works late until eleven yesterday."
+    },
+    {
+     "zh": "女的发现厨房很脏。",
+     "py": "Nǚ de fāxiàn chúfáng hěn zāng.",
+     "en": "The woman finds the kitchen dirty."
+    },
+    {
+     "zh": "他们决定写一个表。",
+     "py": "Tāmen juédìng xiě yí ge biǎo.",
+     "en": "They decide to make a chart."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我昨天一点儿也不累。",
+      "py": "Wǒ zuótiān yìdiǎnr yě bú lèi.",
+      "en": "I was not tired at all yesterday."
+     },
+     {
+      "zh": "厨房又这么脏！",
+      "py": "Chúfáng yòu zhème zāng!",
+      "en": "The kitchen is dirty again!"
+     },
+     {
+      "zh": "昨天不是该你打扫吗？",
+      "py": "Zuótiān bú shì gāi nǐ dǎsǎo ma?",
+      "en": "Was it not your turn to clean yesterday?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "一起住的人",
+       "py": "Yìqǐ zhù de rén"
+      },
+      {
+       "zh": "老师和学生",
+       "py": "Lǎoshī hé xuésheng"
+      },
+      {
+       "zh": "经理和同事",
+       "py": "Jīnglǐ hé tóngshì"
+      },
+      {
+       "zh": "医生和病人",
+       "py": "Yīshēng hé bìngrén"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g4-53",
+     "opts": [
+      "g4-53",
+      "g4-10",
+      "g4-65",
+      "g4-50"
+     ],
+     "labels": [
+      "互相 and 共同",
+      "然而 and 不过",
+      "不是…，就是… (either … or)",
+      "所有, 各 and 一切"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g4-68",
+     "opts": [
+      "g4-68",
+      "g4-22",
+      "g4-4",
+      "g4-34"
+     ],
+     "labels": [
+      "adjective + 死了 / 得厉害 (累死了)",
+      "难道…吗",
+      "不管 / 无论…都…",
+      "也许, 恐怕, 估计 and 肯定"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-wedding",
+   "lv": 4,
+   "title": "How much to give?",
+   "scene": "Two colleagues talk about a wedding.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "小张下个月结婚，你收到他的邀请了吗？",
+     "py": "Xiǎo zhāng xià ge yuè jiéhūn, nǐ shōudào tā de yāoqǐng le ma?",
+     "en": "Xiao Zhang is getting married next month. Have you received his invitation?"
+    },
+    {
+     "s": "女",
+     "zh": "收到了。是星期六中午，我正好有空。",
+     "py": "Shōudào le. Shì xīngqīliù zhōngwǔ, wǒ zhènghǎo yǒukòng.",
+     "en": "Yes. It is on Saturday at noon, and I happen to be free."
+    },
+    {
+     "s": "男",
+     "zh": "你打算送什么？",
+     "py": "Nǐ dǎsuan sòng shénme?",
+     "en": "What are you planning to give?"
+    },
+    {
+     "s": "女",
+     "zh": "一般大家都送钱。我准备送五百，你觉得够吗？",
+     "py": "Yìbān dàjiā dōu sòng qián. Wǒ zhǔnbèi sòng wǔ bǎi, nǐ juéde gòu ma?",
+     "en": "Usually everyone gives money. I am planning to give 500. Do you think that is enough?"
+    },
+    {
+     "s": "男",
+     "zh": "够了。我跟他关系一般，我打算送三百。",
+     "py": "Gòu le. Wǒ gēn tā guānxi yìbān, wǒ dǎsuan sòng sān bǎi.",
+     "en": "It is enough. He and I are just ordinary friends; I am planning to give 300."
+    },
+    {
+     "s": "女",
+     "zh": "我跟他是一起进的公司，平时他帮了我不少忙。",
+     "py": "Wǒ gēn tā shì yìqǐ jìn de gōngsī, píngshí tā bāng le wǒ bù shǎo máng.",
+     "en": "He and I joined the company at the same time, and he has helped me a lot."
+    },
+    {
+     "s": "男",
+     "zh": "那你送得多一点儿也是应该的。到时候我们一起去吧？",
+     "py": "Nà nǐ sòng de duō yìdiǎnr yě shì yīnggāi de. Dào shíhou wǒmen yìqǐ qù ba?",
+     "en": "Then it is right that you give a bit more. Shall we go together on the day?"
+    },
+    {
+     "s": "女",
+     "zh": "好啊，我开车，顺便去接你。",
+     "py": "Hǎo a, wǒ kāichē, shùnbiàn qù jiē nǐ.",
+     "en": "Sure. I will drive and pick you up on the way."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "谁要结婚？",
+     "py": "Shéi yào jiéhūn?",
+     "en": "Who is getting married?",
+     "opts": [
+      {
+       "zh": "小张",
+       "py": "Xiǎo zhāng"
+      },
+      {
+       "zh": "男的",
+       "py": "Nán de"
+      },
+      {
+       "zh": "女的",
+       "py": "Nǚ de"
+      },
+      {
+       "zh": "他们的经理",
+       "py": "Tāmen de jīnglǐ"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的准备送多少钱？",
+     "py": "Nǚ de zhǔnbèi sòng duōshǎo qián?",
+     "en": "How much is the woman planning to give?",
+     "opts": [
+      {
+       "zh": "五百",
+       "py": "Wǔ bǎi"
+      },
+      {
+       "zh": "三百",
+       "py": "Sān bǎi"
+      },
+      {
+       "zh": "八百",
+       "py": "Bā bǎi"
+      },
+      {
+       "zh": "一千",
+       "py": "Yì qiān"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的为什么送得多一点儿？",
+     "py": "Nǚ de wèishénme sòng de duō yìdiǎnr?",
+     "en": "Why does the woman give a bit more?",
+     "opts": [
+      {
+       "zh": "小张平时帮了她很多忙",
+       "py": "Xiǎo zhāng píngshí bāng le tā hěn duō máng"
+      },
+      {
+       "zh": "她的钱比较多",
+       "py": "Tā de qián bǐjiào duō"
+      },
+      {
+       "zh": "她是小张的姐姐",
+       "py": "Tā shì xiǎo zhāng de jiějie"
+      },
+      {
+       "zh": "她觉得三百太少",
+       "py": "Tā juéde sān bǎi tài shǎo"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "他们怎么去？",
+     "py": "Tāmen zěnme qù?",
+     "en": "How will they go?",
+     "opts": [
+      {
+       "zh": "女的开车去接男的",
+       "py": "Nǚ de kāichē qù jiē nán de"
+      },
+      {
+       "zh": "男的开车",
+       "py": "Nán de kāichē"
+      },
+      {
+       "zh": "坐地铁",
+       "py": "Zuò dìtiě"
+      },
+      {
+       "zh": "打车",
+       "py": "Dǎchē"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "邀请",
+    "正好",
+    "够",
+    "顺便"
+   ],
+   "tf": [
+    {
+     "zh": "女的和小张是一起进的公司。",
+     "py": "Nǚ de hé xiǎo zhāng shì yìqǐ jìn de gōngsī.",
+     "en": "The woman and Xiao Zhang joined the company at the same time.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "男的和小张关系很好。",
+     "py": "Nán de hé xiǎo zhāng guānxi hěn hǎo.",
+     "en": "The man and Xiao Zhang are close.",
+     "a": "错",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "小张的妻子也是他们的同事。",
+     "py": "Xiǎo zhāng de qīzi yě shì tāmen de tóngshì.",
+     "en": "Xiao Zhang's wife is also their colleague.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的和小张进了公司。",
+     "py": "Nǚ de hé xiǎo zhāng jìn le gōngsī.",
+     "en": "The woman and Xiao Zhang join the company."
+    },
+    {
+     "zh": "他们收到了小张的邀请。",
+     "py": "Tāmen shōudào le xiǎo zhāng de yāoqǐng.",
+     "en": "They receive Xiao Zhang's invitation."
+    },
+    {
+     "zh": "女的开车去接男的。",
+     "py": "Nǚ de kāichē qù jiē nán de.",
+     "en": "The woman drives to pick up the man."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "你收到他的邀请了吗？",
+      "py": "Nǐ shōudào tā de yāoqǐng le ma?",
+      "en": "Have you received his invitation?"
+     },
+     {
+      "zh": "我准备送五百。",
+      "py": "Wǒ zhǔnbèi sòng wǔ bǎi.",
+      "en": "I am planning to give 500."
+     },
+     {
+      "zh": "小张是谁？",
+      "py": "Xiǎo zhāng shì shéi?",
+      "en": "Who is Xiao Zhang?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么只送三百？",
+     "py": "Nán de wèishénme zhǐ sòng sān bǎi?",
+     "en": "Why does the man give only 300?",
+     "opts": [
+      {
+       "zh": "他跟小张关系一般",
+       "py": "Tā gēn xiǎo zhāng guānxi yìbān"
+      },
+      {
+       "zh": "他没有钱",
+       "py": "Tā méiyǒu qián"
+      },
+      {
+       "zh": "他不想去",
+       "py": "Tā bù xiǎng qù"
+      },
+      {
+       "zh": "女的让他送三百",
+       "py": "Nǚ de ràng tā sòng sān bǎi"
+      }
+     ],
+     "line": [
+      4,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 0
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g1-neg",
+     "opts": [
+      "g1-neg",
+      "g1-liang",
+      "g1-hui",
+      "g1-dui"
+     ],
+     "labels": [
+      "不 and 没 (saying no)",
+      "二 and 两",
+      "会: know how to",
+      "对: toward, to someone"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g1-dou",
+     "opts": [
+      "g1-dou",
+      "g1-he",
+      "g1-hen",
+      "g1-yao"
+     ],
+     "labels": [
+      "都: all",
+      "和: and",
+      "很, 太, 真 with adjectives",
+      "要: want, would like"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-password",
+   "lv": 4,
+   "title": "The password",
+   "scene": "A man has forgotten his bank card password.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "完了，我把银行卡的密码忘了！",
+     "py": "Wán le, wǒ bǎ yínhángkǎ de mìmǎ wàng le!",
+     "en": "Oh no, I have forgotten my bank card password!"
+    },
+    {
+     "s": "女",
+     "zh": "你试过生日吗？很多人用生日做密码。",
+     "py": "Nǐ shì guò shēngrì ma? Hěn duō rén yòng shēngrì zuò mìmǎ.",
+     "en": "Have you tried your birthday? A lot of people use their birthday as a password."
+    },
+    {
+     "s": "男",
+     "zh": "试了，不对。已经错了三次了，再错一次，这张卡就不能用了。",
+     "py": "Shì le, bú duì. Yǐjīng cuò le sān cì le, zài cuò yí cì, zhè zhāng kǎ jiù bù néng yòng le.",
+     "en": "I did; it is wrong. I have got it wrong three times already. One more and this card cannot be used."
+    },
+    {
+     "s": "女",
+     "zh": "那你千万别再试了。带上护照去银行，重新办一个密码吧。",
+     "py": "Nà nǐ qiānwàn bié zài shì le. Dài shàng hùzhào qù yínháng, chóngxīn bàn yí ge mìmǎ ba.",
+     "en": "Then you must not try again. Take your passport to the bank and get a new password."
+    },
+    {
+     "s": "男",
+     "zh": "银行几点关门？",
+     "py": "Yínháng jǐ diǎn guān mén?",
+     "en": "What time does the bank close?"
+    },
+    {
+     "s": "女",
+     "zh": "一般五点。现在四点二十，你赶快去，应该来得及。",
+     "py": "Yìbān wǔ diǎn. Xiànzài sì diǎn èrshí, nǐ gǎnkuài qù, yīnggāi láidejí.",
+     "en": "Usually five. It is 4:20 now. If you hurry, you should make it."
+    },
+    {
+     "s": "男",
+     "zh": "好，我马上走。以后我要换一个容易记的密码。",
+     "py": "Hǎo, wǒ mǎshàng zǒu. Yǐhòu wǒ yào huàn yí ge róngyì jì de mìmǎ.",
+     "en": "Okay, I will go right away. From now on I will use a password that is easy to remember."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的忘了什么？",
+     "py": "Nán de wàng le shénme?",
+     "en": "What has the man forgotten?",
+     "opts": [
+      {
+       "zh": "银行卡的密码",
+       "py": "Yínhángkǎ de mìmǎ"
+      },
+      {
+       "zh": "他的护照",
+       "py": "Tā de hùzhào"
+      },
+      {
+       "zh": "他的手机",
+       "py": "Tā de shǒujī"
+      },
+      {
+       "zh": "银行的地址",
+       "py": "Yínháng de dìzhǐ"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的已经错了几次？",
+     "py": "Nán de yǐjīng cuò le jǐ cì?",
+     "en": "How many times has the man got it wrong?",
+     "opts": [
+      {
+       "zh": "三次",
+       "py": "Sān cì"
+      },
+      {
+       "zh": "两次",
+       "py": "Liǎng cì"
+      },
+      {
+       "zh": "一次",
+       "py": "Yí cì"
+      },
+      {
+       "zh": "四次",
+       "py": "Sì cì"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的让男的带什么去银行？",
+     "py": "Nǚ de ràng nán de dài shénme qù yínháng?",
+     "en": "What does the woman tell the man to take to the bank?",
+     "opts": [
+      {
+       "zh": "护照",
+       "py": "Hùzhào"
+      },
+      {
+       "zh": "照片",
+       "py": "Zhàopiàn"
+      },
+      {
+       "zh": "生日",
+       "py": "Shēngrì"
+      },
+      {
+       "zh": "手机",
+       "py": "Shǒujī"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "银行一般几点关门？",
+     "py": "Yínháng yìbān jǐ diǎn guān mén?",
+     "en": "What time does the bank usually close?",
+     "opts": [
+      {
+       "zh": "五点",
+       "py": "Wǔ diǎn"
+      },
+      {
+       "zh": "四点二十",
+       "py": "Sì diǎn èrshí"
+      },
+      {
+       "zh": "六点",
+       "py": "Liù diǎn"
+      },
+      {
+       "zh": "四点",
+       "py": "Sì diǎn"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "密码",
+    "千万",
+    "重新",
+    "赶快",
+    "来得及"
+   ],
+   "tf": [
+    {
+     "zh": "男的用生日试过了。",
+     "py": "Nán de yòng shēngrì shì guo le.",
+     "en": "The man tried his birthday.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "现在已经五点了。",
+     "py": "Xiànzài yǐjīng wǔ diǎn le.",
+     "en": "It is already five o'clock.",
+     "a": "错",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "这张卡里有很多钱。",
+     "py": "Zhè zhāng kǎ lǐ yǒu hěn duō qián.",
+     "en": "There is a lot of money on this card.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的忘了密码。",
+     "py": "Nán de wàng le mìmǎ.",
+     "en": "The man forgets his password."
+    },
+    {
+     "zh": "男的试了生日。",
+     "py": "Nán de shì le shēngrì.",
+     "en": "The man tries his birthday."
+    },
+    {
+     "zh": "男的去银行。",
+     "py": "Nán de qù yínháng.",
+     "en": "The man goes to the bank."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "你试过生日吗？",
+      "py": "Nǐ shì guò shēngrì ma?",
+      "en": "Have you tried your birthday?"
+     },
+     {
+      "zh": "密码是你的生日，对吗？",
+      "py": "Mìmǎ shì nǐ de shēngrì, duì ma?",
+      "en": "The password is your birthday, right?"
+     },
+     {
+      "zh": "我把银行卡的密码忘了。",
+      "py": "Wǒ bǎ yínhángkǎ de mìmǎ wàng le.",
+      "en": "I have forgotten my bank card password."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的为什么让男的赶快去？",
+     "py": "Nǚ de wèishénme ràng nán de gǎnkuài qù?",
+     "en": "Why does the woman tell the man to hurry?",
+     "opts": [
+      {
+       "zh": "银行快关门了",
+       "py": "Yínháng kuài guān mén le"
+      },
+      {
+       "zh": "银行人很多",
+       "py": "Yínháng rén hěn duō"
+      },
+      {
+       "zh": "卡要被别人用了",
+       "py": "Kǎ yào bèi biérén yòng le"
+      },
+      {
+       "zh": "她要用钱",
+       "py": "Tā yào yòng qián"
+      }
+     ],
+     "line": [
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 0
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g4-59",
+     "opts": [
+      "g4-59",
+      "g4-72",
+      "g4-39",
+      "g4-38"
+     ],
+     "labels": [
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
+      "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
+      "多么",
+      "稍微 and 有点儿"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g4-35",
+     "opts": [
+      "g4-35",
+      "g4-81",
+      "g4-77",
+      "g4-52"
+     ],
+     "labels": [
+      "千万 and 无法",
+      "有的是 (plenty of)",
+      "不…也… (我不睡觉也要写完)",
+      "有的…有的…"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-deposit",
+   "lv": 4,
+   "title": "Moving out",
+   "scene": "A tenant hands the flat back to the owner.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "马先生，房子我已经打扫干净了，您检查一下吧。",
+     "py": "Mǎ xiānsheng, fángzi wǒ yǐjīng dǎsǎo gānjìng le, nín jiǎnchá yíxià ba.",
+     "en": "Mr Ma, I have cleaned the flat. You check it."
+    },
+    {
+     "s": "男",
+     "zh": "好。客厅、房间都很干净……这个桌子怎么有点儿坏了？",
+     "py": "Hǎo. Kètīng, fángjiān dōu hěn gānjìng...... Zhège zhuōzi zěnme yǒudiǎnr huài le?",
+     "en": "Okay. The living room and the rooms are both clean... Why is this table a bit broken?"
+    },
+    {
+     "s": "女",
+     "zh": "我搬进来的时候它就是这样的，我当时拍了照片。",
+     "py": "Wǒ bān jìnlái de shíhou tā jiùshì zhèyàng de, wǒ dāngshí pāi le zhàopiàn.",
+     "en": "It was like that when I moved in. I took photos at the time."
+    },
+    {
+     "s": "男",
+     "zh": "是吗？我看看……还真是。对不起，是我记错了。",
+     "py": "Shì ma? Wǒ kànkan...... Hái zhēn shì. Duìbuqǐ, shì wǒ jì cuò le.",
+     "en": "Really? Let me see... It is true. Sorry, I remembered it wrong."
+    },
+    {
+     "s": "女",
+     "zh": "没关系。那我交的三千块钱，什么时候能还给我？",
+     "py": "Méiguānxi. Nà wǒ jiāo de sān qiān kuài qián, shénme shíhou néng huángěi wǒ?",
+     "en": "That is all right. When can the 3,000 kuai I paid come back to me?"
+    },
+    {
+     "s": "男",
+     "zh": "我现在就给你。另外，水电费还有一百二十块，我从里面减掉。",
+     "py": "Wǒ xiànzài jiù gěi nǐ. Lìngwài, shuǐ diàn fèi hái yǒu yì bǎi èrshí kuài, wǒ cóng lǐmiàn jiǎn diào.",
+     "en": "I will give it to you now. Also, there are 120 kuai of water and electricity, which I will take out of it."
+    },
+    {
+     "s": "女",
+     "zh": "好的，那就是两千八百八十块。",
+     "py": "Hǎo de, nà jiùshì liǎng qiān bā bǎi bāshí kuài.",
+     "en": "Okay, so that is 2,880 kuai."
+    },
+    {
+     "s": "男",
+     "zh": "对。这一年你把房子收拾得很干净，谢谢你。",
+     "py": "Duì. Zhè yì nián nǐ bǎ fángzi shōushi de hěn gānjìng, xièxie nǐ.",
+     "en": "Right. You kept the flat very clean over the year. Thank you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的发现什么有问题？",
+     "py": "Nán de fāxiàn shénme yǒu wèntí?",
+     "en": "What does the man find a problem with?",
+     "opts": [
+      {
+       "zh": "桌子",
+       "py": "Zhuōzi"
+      },
+      {
+       "zh": "客厅",
+       "py": "Kètīng"
+      },
+      {
+       "zh": "房间",
+       "py": "Fángjiān"
+      },
+      {
+       "zh": "照片",
+       "py": "Zhàopiàn"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "桌子是什么时候坏的？",
+     "py": "Zhuōzi shì shénme shíhou huài de?",
+     "en": "When did the table get broken?",
+     "opts": [
+      {
+       "zh": "女的搬进来以前",
+       "py": "Nǚ de bān jìnlái yǐqián"
+      },
+      {
+       "zh": "女的搬走以前",
+       "py": "Nǚ de bān zǒu yǐqián"
+      },
+      {
+       "zh": "昨天",
+       "py": "Zuótiān"
+      },
+      {
+       "zh": "上个月",
+       "py": "Shàng ge yuè"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的最后给女的多少钱？",
+     "py": "Nán de zuìhòu gěi nǚ de duōshǎo qián?",
+     "en": "How much does the man give the woman in the end?",
+     "opts": [
+      {
+       "zh": "两千八百八十块",
+       "py": "Liǎng qiān bā bǎi bāshí kuài"
+      },
+      {
+       "zh": "三千块",
+       "py": "Sān qiān kuài"
+      },
+      {
+       "zh": "一百二十块",
+       "py": "Yì bǎi èrshí kuài"
+      },
+      {
+       "zh": "三千一百二十块",
+       "py": "Sān qiān yì bǎi èrshí kuài"
+      }
+     ],
+     "line": 6
+    },
+    {
+     "zh": "男的觉得女的怎么样？",
+     "py": "Nán de juéde nǚ de zěnmeyàng?",
+     "en": "What does the man think of the woman?",
+     "opts": [
+      {
+       "zh": "把房子收拾得很干净",
+       "py": "Bǎ fángzi shōushi de hěn gānjìng"
+      },
+      {
+       "zh": "把桌子弄坏了",
+       "py": "Bǎ zhuōzi nòng huài le"
+      },
+      {
+       "zh": "房子没打扫干净",
+       "py": "Fángzi méi dǎsǎo gānjìng"
+      },
+      {
+       "zh": "不应该照照片",
+       "py": "Bù yīnggāi zhào zhàopiàn"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "客厅",
+    "就是",
+    "当时",
+    "拍",
+    "交",
+    "另外",
+    "费",
+    "减",
+    "掉",
+    "收拾"
+   ],
+   "tf": [
+    {
+     "zh": "女的在这儿住了一年。",
+     "py": "Nǚ de zài zhèr zhù le yì nián.",
+     "en": "The woman has lived here for a year.",
+     "a": "对",
+     "line": [
+      7
+     ]
+    },
+    {
+     "zh": "男的一开始就知道桌子以前就坏了。",
+     "py": "Nán de yì kāishǐ jiù zhīdào zhuōzi yǐqián jiù huài le.",
+     "en": "The man knew from the start that the table was already broken.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的要搬到别的城市。",
+     "py": "Nǚ de yào bān dào biéde chéngshì.",
+     "en": "The woman is moving to another city.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的搬进来的时候拍了照片。",
+     "py": "Nǚ de bān jìnlái de shíhou pāi le zhàopiàn.",
+     "en": "The woman takes photos when she moves in."
+    },
+    {
+     "zh": "女的把房子打扫干净了。",
+     "py": "Nǚ de bǎ fángzi dǎsǎo gānjìng le.",
+     "en": "The woman cleans the flat."
+    },
+    {
+     "zh": "男的检查房子。",
+     "py": "Nán de jiǎnchá fángzi.",
+     "en": "The man checks the flat."
+    },
+    {
+     "zh": "男的把钱给女的。",
+     "py": "Nán de bǎ qián gěi nǚ de.",
+     "en": "The man gives the woman the money."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我搬进来的时候它就是这样的。",
+      "py": "Wǒ bān jìnlái de shíhou tā jiùshì zhèyàng de.",
+      "en": "It was like that when I moved in."
+     },
+     {
+      "zh": "房子还没打扫干净，你再打扫一下。",
+      "py": "Fángzi hái méi dǎsǎo gānjìng, nǐ zài dǎsǎo yíxià.",
+      "en": "The flat is not clean yet; you clean it again."
+     },
+     {
+      "zh": "您检查一下吧。",
+      "py": "Nín jiǎnchá yíxià ba.",
+      "en": "You check it."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "房东和住房子的人",
+       "py": "Fángdōng hé zhù fángzi de rén"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      }
+     ],
+     "line": [
+      0,
+      4
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g4-38",
+     "opts": [
+      "g4-38",
+      "g4-32",
+      "g4-67",
+      "g4-80"
+     ],
+     "labels": [
+      "稍微 and 有点儿",
+      "至少, 左右 and 大约",
+      "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)",
+      "有A有B (有说有笑)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g4-54",
+     "opts": [
+      "g4-54",
+      "g4-87",
+      "g4-33",
+      "g4-61"
+     ],
+     "labels": [
+      "之前, 之后, 之间 and 当时",
+      "再也不 / 再也没 (never again)",
+      "尤其 and 其中",
+      "number + 来 (about: 三十来个)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-lift",
+   "lv": 4,
+   "title": "The lift is broken again",
+   "scene": "Two neighbours have to take the stairs.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "电梯又坏了！我住十八楼，走上去要累死了。",
+     "py": "Diàntī yòu huài le! Wǒ zhù shíbā lóu, zǒu shàngqù yào lèi sǐ le.",
+     "en": "The lift is broken again! I live on the 18th floor. Walking up will kill me."
+    },
+    {
+     "s": "女",
+     "zh": "我住十二楼，也差不多。楼下的通知说，下午才能修好。",
+     "py": "Wǒ zhù shí'èr lóu, yě chàbuduō. Lóuxià de tōngzhī shuō, xiàwǔ cái néng xiū hǎo.",
+     "en": "I live on the 12th; it is about the same. The notice downstairs says it will not be fixed until the afternoon."
+    },
+    {
+     "s": "男",
+     "zh": "这个月已经坏了三次了，难道就不能换一个新的吗？",
+     "py": "Zhège yuè yǐjīng huài le sān cì le, nándào jiù bù néng huàn yí ge xīn de ma?",
+     "en": "It has broken down three times this month already. Can they not just put in a new one?"
+    },
+    {
+     "s": "女",
+     "zh": "听说换电梯要花很多钱，大家正在讨论。",
+     "py": "Tīngshuō huàn diàntī yào huā hěn duō qián, dàjiā zhèngzài tǎolùn.",
+     "en": "I hear a new lift costs a lot of money. People are discussing it."
+    },
+    {
+     "s": "男",
+     "zh": "我买了这么多东西，怎么拿上去啊？",
+     "py": "Wǒ mǎi le zhème duō dōngxi, zěnme ná shàngqù a?",
+     "en": "I have bought so many things. How am I going to carry them up?"
+    },
+    {
+     "s": "女",
+     "zh": "我帮你拿一些吧，我也要上去。",
+     "py": "Wǒ bāng nǐ ná yìxiē ba, wǒ yě yào shàngqù.",
+     "en": "I will carry some for you. I am going up too."
+    },
+    {
+     "s": "男",
+     "zh": "太谢谢你了！到了十二楼你就别送了，剩下的我自己来。",
+     "py": "Tài xièxie nǐ le! Dào le shí'èr lóu nǐ jiù bié sòng le, shèng xià de wǒ zìjǐ lái.",
+     "en": "Thank you so much! When we get to the 12th floor, you stop there; I will do the rest myself."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的住几楼？",
+     "py": "Nán de zhù jǐ lóu?",
+     "en": "Which floor does the man live on?",
+     "opts": [
+      {
+       "zh": "十八楼",
+       "py": "Shíbā lóu"
+      },
+      {
+       "zh": "十二楼",
+       "py": "Shí'èr lóu"
+      },
+      {
+       "zh": "八楼",
+       "py": "Bā lóu"
+      },
+      {
+       "zh": "二十楼",
+       "py": "Èrshí lóu"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "电梯什么时候能修好？",
+     "py": "Diàntī shénme shíhou néng xiū hǎo?",
+     "en": "When will the lift be fixed?",
+     "opts": [
+      {
+       "zh": "下午",
+       "py": "Xiàwǔ"
+      },
+      {
+       "zh": "上午",
+       "py": "Shàngwǔ"
+      },
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      },
+      {
+       "zh": "晚上",
+       "py": "Wǎnshang"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个月电梯坏了几次？",
+     "py": "Zhège yuè diàntī huài le jǐ cì?",
+     "en": "How many times has the lift broken down this month?",
+     "opts": [
+      {
+       "zh": "三次",
+       "py": "Sān cì"
+      },
+      {
+       "zh": "两次",
+       "py": "Liǎng cì"
+      },
+      {
+       "zh": "一次",
+       "py": "Yí cì"
+      },
+      {
+       "zh": "十二次",
+       "py": "Shí'èr cì"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的帮男的做什么？",
+     "py": "Nǚ de bāng nán de zuò shénme?",
+     "en": "What does the woman help the man with?",
+     "opts": [
+      {
+       "zh": "拿东西",
+       "py": "Ná dōngxi"
+      },
+      {
+       "zh": "修电梯",
+       "py": "Xiū diàntī"
+      },
+      {
+       "zh": "买东西",
+       "py": "Mǎi dōngxi"
+      },
+      {
+       "zh": "打电话",
+       "py": "Dǎ diànhuà"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "死",
+    "通知",
+    "修",
+    "难道",
+    "讨论",
+    "剩"
+   ],
+   "tf": [
+    {
+     "zh": "女的住得比男的低。",
+     "py": "Nǚ de zhù de bǐ nán de dī.",
+     "en": "The woman lives lower down than the man.",
+     "a": "对",
+     "line": [
+      0,
+      1
+     ]
+    },
+    {
+     "zh": "电梯上午就能修好。",
+     "py": "Diàntī shàngwǔ jiù néng xiū hǎo.",
+     "en": "The lift will be fixed in the morning.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "男的买的都是水果。",
+     "py": "Nán de mǎi de dōu shì shuǐguǒ.",
+     "en": "Everything the man bought is fruit.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "电梯坏了。",
+     "py": "Diàntī huài le.",
+     "en": "The lift breaks down."
+    },
+    {
+     "zh": "他们一起走楼梯上去。",
+     "py": "Tāmen yìqǐ zǒu lóutī shàngqù.",
+     "en": "They walk up the stairs together."
+    },
+    {
+     "zh": "女的到了十二楼。",
+     "py": "Nǚ de dào le shí'èr lóu.",
+     "en": "The woman reaches the 12th floor."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "我住十二楼，也差不多。",
+      "py": "Wǒ zhù shí'èr lóu, yě chàbuduō.",
+      "en": "I live on the 12th; it is about the same."
+     },
+     {
+      "zh": "电梯好了，我们坐电梯上去吧。",
+      "py": "Diàntī hǎo le, wǒmen zuò diàntī shàngqù ba.",
+      "en": "The lift is working; let us take it up."
+     },
+     {
+      "zh": "我住二楼，不用走很多。",
+      "py": "Wǒ zhù èr lóu, búyòng zǒu hěn duō.",
+      "en": "I live on the 2nd floor, so I do not have far to walk."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的对电梯怎么样？",
+     "py": "Nán de duì diàntī zěnmeyàng?",
+     "en": "How does the man feel about the lift?",
+     "opts": [
+      {
+       "zh": "很不满意",
+       "py": "Hěn bù mǎnyì"
+      },
+      {
+       "zh": "很满意",
+       "py": "Hěn mǎnyì"
+      },
+      {
+       "zh": "不关心",
+       "py": "Bù guānxīn"
+      },
+      {
+       "zh": "想自己修",
+       "py": "Xiǎng zìjǐ xiū"
+      }
+     ],
+     "line": [
+      2
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 0
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g4-22",
+     "opts": [
+      "g4-22",
+      "g4-17",
+      "g4-70",
+      "g4-45"
+     ],
+     "labels": [
+      "难道…吗",
+      "同时",
+      "double negatives for emphasis (没有人不喜欢)",
+      "按照 and 作为"
+     ]
+    },
+    {
+     "line": 0,
+     "pid": "g4-68",
+     "opts": [
+      "g4-68",
+      "g4-28",
+      "g4-25",
+      "g4-15"
+     ],
+     "labels": [
+      "adjective + 死了 / 得厉害 (累死了)",
+      "并 + 不 / 没",
+      "原来 and 本来",
+      "另外 and 此外"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-haircut",
+   "lv": 4,
+   "title": "Short hair",
+   "scene": "A man notices his colleague's new haircut.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你去理发了？头发短了很多。",
+     "py": "Nǐ qù lǐfà le? Tóufa duǎn le hěn duō.",
+     "en": "Have you had a haircut? Your hair is much shorter."
+    },
+    {
+     "s": "女",
+     "zh": "对，昨天刚去的。怎么样？",
+     "py": "Duì, zuótiān gāng qù de. Zěnmeyàng?",
+     "en": "Yes, I only went yesterday. What do you think?"
+    },
+    {
+     "s": "男",
+     "zh": "挺好看的，看起来比以前年轻多了。",
+     "py": "Tǐng hǎokàn de, kàn qǐlái bǐ yǐqián niánqīng duō le.",
+     "en": "It looks nice. You look much younger than before."
+    },
+    {
+     "s": "女",
+     "zh": "真的吗？我本来只想短一点儿，没想到会这么短。",
+     "py": "Zhēn de ma? Wǒ běnlái zhǐ xiǎng duǎn yìdiǎnr, méi xiǎng dào huì zhème duǎn.",
+     "en": "Really? I only wanted it a little shorter. I did not expect it to be this short."
+    },
+    {
+     "s": "男",
+     "zh": "短头发夏天凉快，而且洗起来也方便。",
+     "py": "Duǎn tóufa xiàtiān liángkuai, érqiě xǐ qǐlái yě fāngbiàn.",
+     "en": "Short hair is cool in summer, and it is easy to wash too."
+    },
+    {
+     "s": "女",
+     "zh": "那倒是。就是我妈妈说我像个男孩子。",
+     "py": "Nà dào shì. Jiùshì wǒ māma shuō wǒ xiàng ge nán háizi.",
+     "en": "That is true. It is just that my mum says I look like a boy."
+    },
+    {
+     "s": "男",
+     "zh": "别听她的，我觉得很适合你。",
+     "py": "Bié tīng tā de, wǒ juéde hěn shìhé nǐ.",
+     "en": "Do not listen to her. I think it suits you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的什么时候去理发的？",
+     "py": "Nǚ de shénme shíhou qù lǐfà de?",
+     "en": "When did the woman get her hair cut?",
+     "opts": [
+      {
+       "zh": "昨天",
+       "py": "Zuótiān"
+      },
+      {
+       "zh": "今天",
+       "py": "Jīntiān"
+      },
+      {
+       "zh": "上个星期",
+       "py": "Shàng ge xīngqī"
+      },
+      {
+       "zh": "前天",
+       "py": "Qiántiān"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得女的看起来怎么样？",
+     "py": "Nán de juéde nǚ de kàn qǐlái zěnmeyàng?",
+     "en": "What does the man think she looks like?",
+     "opts": [
+      {
+       "zh": "比以前年轻",
+       "py": "Bǐ yǐqián niánqīng"
+      },
+      {
+       "zh": "比以前老",
+       "py": "Bǐ yǐqián lǎo"
+      },
+      {
+       "zh": "跟以前一样",
+       "py": "Gēn yǐqián yíyàng"
+      },
+      {
+       "zh": "像个男孩子",
+       "py": "Xiàng ge nán háizi"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的本来想怎么样？",
+     "py": "Nǚ de běnlái xiǎng zěnmeyàng?",
+     "en": "What did the woman want at first?",
+     "opts": [
+      {
+       "zh": "只短一点儿",
+       "py": "Zhǐ duǎn yìdiǎnr"
+      },
+      {
+       "zh": "短很多",
+       "py": "Duǎn hěn duō"
+      },
+      {
+       "zh": "不理发",
+       "py": "Bù lǐfà"
+      },
+      {
+       "zh": "换个颜色",
+       "py": "Huàn ge yánsè"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "谁说女的像男孩子？",
+     "py": "Shéi shuō nǚ de xiàng nán háizi?",
+     "en": "Who says she looks like a boy?",
+     "opts": [
+      {
+       "zh": "她妈妈",
+       "py": "Tā māma"
+      },
+      {
+       "zh": "男的",
+       "py": "Nán de"
+      },
+      {
+       "zh": "理发的师傅",
+       "py": "Lǐfà de shīfu"
+      },
+      {
+       "zh": "她的朋友",
+       "py": "Tā de péngyou"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "理发",
+    "本来",
+    "倒",
+    "就是",
+    "适合"
+   ],
+   "tf": [
+    {
+     "zh": "头发比女的想的短。",
+     "py": "Tóufa bǐ nǚ de xiǎng de duǎn.",
+     "en": "The hair is shorter than the woman wanted.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的觉得短头发不适合女的。",
+     "py": "Nán de juéde duǎn tóufa bú shìhé nǚ de.",
+     "en": "The man thinks short hair does not suit the woman.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "女的花了一百块理发。",
+     "py": "Nǚ de huā le yì bǎi kuài lǐfà.",
+     "en": "The woman spent 100 kuai on the haircut.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的去理发。",
+     "py": "Nǚ de qù lǐfà.",
+     "en": "The woman goes for a haircut."
+    },
+    {
+     "zh": "头发变得很短。",
+     "py": "Tóufa biàn de hěn duǎn.",
+     "en": "The hair becomes very short."
+    },
+    {
+     "zh": "男的说很好看。",
+     "py": "Nán de shuō hěn hǎokàn.",
+     "en": "The man says it looks nice."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我还没去，明天去。",
+      "py": "Wǒ hái méi qù, míngtiān qù.",
+      "en": "I have not been yet; I am going tomorrow."
+     },
+     {
+      "zh": "你看起来比以前老了。",
+      "py": "Nǐ kàn qǐlái bǐ yǐqián lǎo le.",
+      "en": "You look older than before."
+     },
+     {
+      "zh": "你去理发了？",
+      "py": "Nǐ qù lǐfà le?",
+      "en": "Have you had a haircut?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的对新头发满意吗？",
+     "py": "Nǚ de duì xīn tóufa mǎnyì ma?",
+     "en": "Is the woman happy with her new hair?",
+     "opts": [
+      {
+       "zh": "还可以，但是有点儿担心",
+       "py": "Hái kěyǐ, dànshì yǒudiǎnr dānxīn"
+      },
+      {
+       "zh": "很满意，一点儿也不担心",
+       "py": "Hěn mǎnyì, yìdiǎnr yě bù dānxīn"
+      },
+      {
+       "zh": "很不满意",
+       "py": "Hěn bù mǎnyì"
+      },
+      {
+       "zh": "她还没看",
+       "py": "Tā hái méi kàn"
+      }
+     ],
+     "line": [
+      3,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 0
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 3,
+     "pid": "g4-25",
+     "opts": [
+      "g4-25",
+      "g4-81",
+      "g4-1",
+      "g4-23"
+     ],
+     "labels": [
+      "原来 and 本来",
+      "有的是 (plenty of)",
+      "连…也 / 都…",
+      "到底 and 究竟"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g4-40",
+     "opts": [
+      "g4-40",
+      "g4-31",
+      "g4-90",
+      "g4-7"
+     ],
+     "labels": [
+      "却 and 倒",
+      "差点儿",
+      "X是X，Y是Y (他是他，我是我)",
+      "否则"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-traffic",
+   "lv": 4,
+   "title": "Ten minutes late",
+   "scene": "A man arrives late for a meeting.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你怎么现在才到？会议都开始十分钟了。",
+     "py": "Nǐ zěnme xiànzài cái dào? Huìyì dōu kāishǐ shí fēnzhōng le.",
+     "en": "Why are you only getting here now? The meeting started ten minutes ago."
+    },
+    {
+     "s": "男",
+     "zh": "别提了，路上堵车很厉害，一个小时才走了几公里。",
+     "py": "Bié tí le, lùshang dǔchē hěn lìhai, yí ge xiǎoshí cái zǒu le jǐ gōnglǐ.",
+     "en": "Do not ask. The traffic was terrible. In an hour I only went a few kilometres."
+    },
+    {
+     "s": "女",
+     "zh": "你怎么不坐地铁？",
+     "py": "Nǐ zěnme bú zuò dìtiě?",
+     "en": "Why did you not take the metro?"
+    },
+    {
+     "s": "男",
+     "zh": "本来想坐的，可是我要先去另一家公司拿一些材料。",
+     "py": "Běnlái xiǎng zuò de, kěshì wǒ yào xiān qù lìng yì jiā gōngsī ná yìxiē cáiliào.",
+     "en": "I was going to, but first I had to pick up some documents from another company."
+    },
+    {
+     "s": "女",
+     "zh": "材料拿到了吗？经理正等着呢。",
+     "py": "Cáiliào ná dào le ma? Jīnglǐ zhèng děng zhe ne.",
+     "en": "Did you get the documents? The manager is waiting."
+    },
+    {
+     "s": "男",
+     "zh": "拿到了，差点儿忘在出租车上，还好司机叫住了我。",
+     "py": "Ná dào le, chàdiǎnr wàng zài chūzū chēshang, hái hǎo sījī jiào zhù le wǒ.",
+     "en": "I got them. I nearly left them in the taxi, but luckily the driver called me back."
+    },
+    {
+     "s": "女",
+     "zh": "那你赶紧进去吧，我帮你跟经理解释一下。",
+     "py": "Nà nǐ gǎnjǐn jìnqù ba, wǒ bāng nǐ gēn jīnglǐ jiěshì yíxià.",
+     "en": "Then hurry in. I will explain to the manager for you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "会议开始多长时间了？",
+     "py": "Huìyì kāishǐ duō cháng shíjiān le?",
+     "en": "How long ago did the meeting start?",
+     "opts": [
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "二十分钟",
+       "py": "Èrshí fēnzhōng"
+      },
+      {
+       "zh": "还没开始",
+       "py": "Hái méi kāishǐ"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的为什么来晚了？",
+     "py": "Nán de wèishénme lái wǎn le?",
+     "en": "Why is the man late?",
+     "opts": [
+      {
+       "zh": "路上堵车",
+       "py": "Lùshang dǔchē"
+      },
+      {
+       "zh": "他起床晚了",
+       "py": "Tā qǐchuáng wǎn le"
+      },
+      {
+       "zh": "他坐错地铁了",
+       "py": "Tā zuò cuò dìtiě le"
+      },
+      {
+       "zh": "他忘了开会",
+       "py": "Tā wàng le kāihuì"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的先去了哪儿？",
+     "py": "Nán de xiān qù le nǎr?",
+     "en": "Where did the man go first?",
+     "opts": [
+      {
+       "zh": "另一家公司",
+       "py": "Lìng yì jiā gōngsī"
+      },
+      {
+       "zh": "地铁站",
+       "py": "Dìtiězhàn"
+      },
+      {
+       "zh": "银行",
+       "py": "Yínháng"
+      },
+      {
+       "zh": "经理家",
+       "py": "Jīnglǐ jiā"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "材料差点儿忘在哪儿？",
+     "py": "Cáiliào chàdiǎnr wàng zài nǎr?",
+     "en": "Where did he nearly leave the documents?",
+     "opts": [
+      {
+       "zh": "出租车上",
+       "py": "Chūzū chēshang"
+      },
+      {
+       "zh": "地铁上",
+       "py": "Dìtiě shàng"
+      },
+      {
+       "zh": "另一家公司",
+       "py": "Lìng yì jiā gōngsī"
+      },
+      {
+       "zh": "家里",
+       "py": "Jiā lǐ"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "提",
+    "堵车",
+    "厉害",
+    "公里",
+    "本来",
+    "另",
+    "材料",
+    "差点儿",
+    "出租",
+    "赶紧",
+    "解释"
+   ],
+   "tf": [
+    {
+     "zh": "司机叫住了男的。",
+     "py": "Sījī jiào zhù le nán de.",
+     "en": "The driver called the man back.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "男的是坐地铁来的。",
+     "py": "Nán de shì zuò dìtiě lái de.",
+     "en": "The man came by metro.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "经理很生气。",
+     "py": "Jīnglǐ hěn shēngqì.",
+     "en": "The manager is very angry.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的去另一家公司拿材料。",
+     "py": "Nán de qù lìng yì jiā gōngsī ná cáiliào.",
+     "en": "The man goes to another company for the documents."
+    },
+    {
+     "zh": "男的坐出租车，路上堵车。",
+     "py": "Nán de zuò chūzūchē, lùshang dǔchē.",
+     "en": "The man takes a taxi and gets stuck in traffic."
+    },
+    {
+     "zh": "男的差点儿把材料忘在车上。",
+     "py": "Nán de chàdiǎnr bǎ cáiliào wàng zài chēshang.",
+     "en": "The man nearly leaves the documents in the car."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我是坐地铁来的。",
+      "py": "Wǒ shì zuò dìtiě lái de.",
+      "en": "I came by metro."
+     },
+     {
+      "zh": "会议都开始十分钟了。",
+      "py": "Huìyì dōu kāishǐ shí fēnzhōng le.",
+      "en": "The meeting started ten minutes ago."
+     },
+     {
+      "zh": "路上一点儿也没堵车。",
+      "py": "Lùshang yìdiǎnr yě méi dǔchē.",
+      "en": "There was no traffic jam at all."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "司机和客人",
+       "py": "Sījī hé kèrén"
+      },
+      {
+       "zh": "老师和学生",
+       "py": "Lǎoshī hé xuésheng"
+      }
+     ],
+     "line": [
+      0,
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g4-21",
+     "opts": [
+      "g4-21",
+      "g4-33",
+      "g4-9",
+      "g4-54"
+     ],
+     "labels": [
+      "赶快 and 赶紧",
+      "尤其 and 其中",
+      "于是",
+      "之前, 之后, 之间 and 当时"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g4-31",
+     "opts": [
+      "g4-31",
+      "g4-42",
+      "g4-55",
+      "g4-57"
+     ],
+     "labels": [
+      "差点儿",
+      "对于 and 对…来说",
+      "从此 and 接着",
+      "说明, 表示 and 成为"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-diet",
+   "lv": 4,
+   "title": "Eight kilos lighter",
+   "scene": "A woman asks a friend how he lost weight.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你最近瘦了不少啊，是怎么瘦下来的？",
+     "py": "Nǐ zuìjìn shòu le bù shǎo a, shì zěnme shòu xiàlái de?",
+     "en": "You have lost a lot of weight lately. How did you do it?"
+    },
+    {
+     "s": "男",
+     "zh": "主要是少吃多运动。晚饭我只吃一点儿水果和菜。",
+     "py": "Zhǔyào shì shǎo chī duō yùndòng. Wǎnfàn wǒ zhǐ chī yìdiǎnr shuǐguǒ hé cài.",
+     "en": "Mainly eating less and exercising more. For dinner I only eat a little fruit and vegetables."
+    },
+    {
+     "s": "女",
+     "zh": "只吃水果和菜？不会饿吗？",
+     "py": "Zhǐ chī shuǐguǒ hé cài? Bú huì è ma?",
+     "en": "Only fruit and vegetables? Do you not get hungry?"
+    },
+    {
+     "s": "男",
+     "zh": "刚开始饿得睡不着，后来就慢慢习惯了。",
+     "py": "Gāng kāishǐ è de shuì bù zháo, hòulái jiù mànmàn xíguàn le.",
+     "en": "At first I was so hungry I could not sleep, but then I slowly got used to it."
+    },
+    {
+     "s": "女",
+     "zh": "运动呢？你每天做什么运动？",
+     "py": "Yùndòng ne? Nǐ měitiān zuò shénme yùndòng?",
+     "en": "And exercise? What do you do every day?"
+    },
+    {
+     "s": "男",
+     "zh": "每天至少跑步四十分钟，周末去游泳。坚持了三个月，瘦了八公斤。",
+     "py": "Měitiān zhìshǎo pǎobù sìshí fēnzhōng, zhōumò qù yóuyǒng. Jiānchí le sān ge yuè, shòu le bā gōngjīn.",
+     "en": "I run for at least forty minutes every day and swim at weekends. I kept it up for three months and lost eight kilos."
+    },
+    {
+     "s": "女",
+     "zh": "太厉害了！我也想瘦一点儿，可是总是坚持不下去。",
+     "py": "Tài lìhai le! Wǒ yě xiǎng shòu yìdiǎnr, kěshì zǒngshì jiānchí bú xiàqù.",
+     "en": "Amazing! I want to lose weight too, but I never keep it up."
+    },
+    {
+     "s": "男",
+     "zh": "我们一起跑吧，两个人比较容易坚持。",
+     "py": "Wǒmen yìqǐ pǎo ba, liǎng ge rén bǐjiào róngyì jiānchí.",
+     "en": "Let us run together. It is easier to keep going with two."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的晚饭吃什么？",
+     "py": "Nán de wǎnfàn chī shénme?",
+     "en": "What does the man eat for dinner?",
+     "opts": [
+      {
+       "zh": "一点儿水果和菜",
+       "py": "Yìdiǎnr shuǐguǒ hé cài"
+      },
+      {
+       "zh": "米饭和肉",
+       "py": "Mǐfàn hé ròu"
+      },
+      {
+       "zh": "什么也不吃",
+       "py": "Shénme yě bù chī"
+      },
+      {
+       "zh": "面条",
+       "py": "Miàntiáo"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的每天至少跑多长时间？",
+     "py": "Nán de měitiān zhìshǎo pǎo duō cháng shíjiān?",
+     "en": "How long does the man run every day at least?",
+     "opts": [
+      {
+       "zh": "四十分钟",
+       "py": "Sìshí fēnzhōng"
+      },
+      {
+       "zh": "三十分钟",
+       "py": "Sānshí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "二十分钟",
+       "py": "Èrshí fēnzhōng"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的坚持了多长时间？",
+     "py": "Nán de jiānchí le duō cháng shíjiān?",
+     "en": "How long has the man kept it up?",
+     "opts": [
+      {
+       "zh": "三个月",
+       "py": "Sān ge yuè"
+      },
+      {
+       "zh": "八个月",
+       "py": "Bā ge yuè"
+      },
+      {
+       "zh": "一个月",
+       "py": "Yí ge yuè"
+      },
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的瘦了多少？",
+     "py": "Nán de shòu le duōshǎo?",
+     "en": "How much weight has the man lost?",
+     "opts": [
+      {
+       "zh": "八公斤",
+       "py": "Bā gōngjīn"
+      },
+      {
+       "zh": "三公斤",
+       "py": "Sān gōngjīn"
+      },
+      {
+       "zh": "四公斤",
+       "py": "Sì gōngjīn"
+      },
+      {
+       "zh": "十公斤",
+       "py": "Shí gōngjīn"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "至少",
+    "厉害"
+   ],
+   "tf": [
+    {
+     "zh": "男的周末去游泳。",
+     "py": "Nán de zhōumò qù yóuyǒng.",
+     "en": "The man swims at weekends.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "男的一开始就不觉得饿。",
+     "py": "Nán de yì kāishǐ jiù bù juéde è.",
+     "en": "The man did not feel hungry from the start.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的今天跑步了。",
+     "py": "Nǚ de jīntiān pǎobù le.",
+     "en": "The woman went running today.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的开始少吃多运动。",
+     "py": "Nán de kāishǐ shǎo chī duō yùndòng.",
+     "en": "The man starts eating less and exercising more."
+    },
+    {
+     "zh": "男的饿得睡不着。",
+     "py": "Nán de è de shuì bù zháo.",
+     "en": "The man is so hungry he does not sleep."
+    },
+    {
+     "zh": "男的慢慢习惯了。",
+     "py": "Nán de mànmàn xíguàn le.",
+     "en": "The man slowly gets used to it."
+    },
+    {
+     "zh": "男的瘦了八公斤。",
+     "py": "Nán de shòu le bā gōngjīn.",
+     "en": "The man loses eight kilos."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我晚饭吃很多米饭。",
+      "py": "Wǒ wǎnfàn chī hěn duō mǐfàn.",
+      "en": "I eat a lot of rice for dinner."
+     },
+     {
+      "zh": "你最近瘦了不少啊。",
+      "py": "Nǐ zuìjìn shòu le bù shǎo a.",
+      "en": "You have lost a lot of weight lately."
+     },
+     {
+      "zh": "只吃水果和菜？不会饿吗？",
+      "py": "Zhǐ chī shuǐguǒ hé cài? Bú huì è ma?",
+      "en": "Only fruit and vegetables? Do you not get hungry?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的最后想做什么？",
+     "py": "Nán de zuìhòu xiǎng zuò shénme?",
+     "en": "What does the man suggest at the end?",
+     "opts": [
+      {
+       "zh": "跟女的一起跑步",
+       "py": "Gēn nǚ de yìqǐ pǎobù"
+      },
+      {
+       "zh": "不再运动",
+       "py": "Bú zài yùndòng"
+      },
+      {
+       "zh": "去游泳",
+       "py": "Qù yóuyǒng"
+      },
+      {
+       "zh": "请女的吃饭",
+       "py": "Qǐng nǚ de chī fàn"
+      }
+     ],
+     "line": [
+      7
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g4-32",
+     "opts": [
+      "g4-32",
+      "g4-8",
+      "g4-86",
+      "g4-49"
+     ],
+     "labels": [
+      "至少, 左右 and 大约",
+      "由于…因此…",
+      "verb + 得了 / 不了 (can manage or not)",
+      "任何 and 随便"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g1-ne",
+     "opts": [
+      "g1-ne",
+      "g1-di",
+      "g1-de",
+      "g1-loc"
+     ],
+     "labels": [
+      "呢: and you? where is it?",
+      "第 (ordinal numbers)",
+      "的: belonging and describing",
+      "Positions: 上, 里, 外边 and where things are"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-concert",
+   "lv": 4,
+   "title": "Sold out in ten minutes",
+   "scene": "A woman tries to get concert tickets.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "怎么办？音乐会的票竟然卖完了！",
+     "py": "Zěnmebàn? Yīnyuèhuì de piào jìngrán mài wán le!",
+     "en": "What shall I do? The concert tickets have actually sold out!"
+    },
+    {
+     "s": "男",
+     "zh": "不会吧？昨天才开始卖。",
+     "py": "Bú huì ba? Zuótiān cái kāishǐ mài.",
+     "en": "Surely not? They only went on sale yesterday."
+    },
+    {
+     "s": "女",
+     "zh": "网上说，开始卖票不到十分钟就全部卖完了。",
+     "py": "Wǎngshàng shuō, kāishǐ mài piào bú dào shí fēnzhōng jiù quánbù mài wán le.",
+     "en": "Online it says they were all gone in not even ten minutes."
+    },
+    {
+     "s": "男",
+     "zh": "这个歌手这么受欢迎啊。",
+     "py": "Zhège gēshǒu zhème shòu huānyíng a.",
+     "en": "This singer is that popular!"
+    },
+    {
+     "s": "女",
+     "zh": "是啊，我等了两年，他才来我们这儿。",
+     "py": "Shì a, wǒ děng le liǎng nián, tā cái lái wǒmen zhèr.",
+     "en": "Yes. I waited two years for him to come to us here."
+    },
+    {
+     "s": "男",
+     "zh": "别难过。我有个朋友在那儿工作，我帮你问问有没有多的票。",
+     "py": "Bié nánguò. Wǒ yǒu ge péngyou zài nàr gōngzuò, wǒ bāng nǐ wènwen yǒu méiyǒu duō de piào.",
+     "en": "Do not be sad. I have a friend who works there. I will ask him if there are any spare tickets."
+    },
+    {
+     "s": "女",
+     "zh": "真的吗？要是能买到，多贵我都愿意。",
+     "py": "Zhēn de ma? Yàoshi néng mǎi dào, duō guì wǒ dōu yuànyì.",
+     "en": "Really? If I can get one, I will pay any price."
+    },
+    {
+     "s": "男",
+     "zh": "我只能帮你问问，不一定有啊。",
+     "py": "Wǒ zhǐnéng bāng nǐ wènwen, bù yídìng yǒu a.",
+     "en": "I can only ask for you. There may not be any."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "什么卖完了？",
+     "py": "Shénme mài wán le?",
+     "en": "What has sold out?",
+     "opts": [
+      {
+       "zh": "音乐会的票",
+       "py": "Yīnyuèhuì de piào"
+      },
+      {
+       "zh": "电影票",
+       "py": "Diànyǐng piào"
+      },
+      {
+       "zh": "火车票",
+       "py": "Huǒ chēpiào"
+      },
+      {
+       "zh": "那个歌手的书",
+       "py": "Nàge gēshǒu de shū"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "票是什么时候开始卖的？",
+     "py": "Piào shì shénme shíhou kāishǐ mài de?",
+     "en": "When did the tickets go on sale?",
+     "opts": [
+      {
+       "zh": "昨天",
+       "py": "Zuótiān"
+      },
+      {
+       "zh": "今天",
+       "py": "Jīntiān"
+      },
+      {
+       "zh": "前天",
+       "py": "Qiántiān"
+      },
+      {
+       "zh": "两年前",
+       "py": "Liǎng nián qián"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "票多长时间就卖完了？",
+     "py": "Piào duō cháng shíjiān jiù mài wán le?",
+     "en": "How quickly did the tickets sell out?",
+     "opts": [
+      {
+       "zh": "不到十分钟",
+       "py": "Bú dào shí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "一天",
+       "py": "Yì tiān"
+      },
+      {
+       "zh": "两天",
+       "py": "Liǎng tiān"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的要帮女的做什么？",
+     "py": "Nán de yào bāng nǚ de zuò shénme?",
+     "en": "What will the man do for the woman?",
+     "opts": [
+      {
+       "zh": "问朋友有没有多的票",
+       "py": "Wèn péngyou yǒu méiyǒu duō de piào"
+      },
+      {
+       "zh": "给她买票",
+       "py": "Gěi tā mǎi piào"
+      },
+      {
+       "zh": "带她去看",
+       "py": "Dài tā qù kàn"
+      },
+      {
+       "zh": "给她钱",
+       "py": "Gěi tā qián"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "竟然",
+    "全部",
+    "歌手",
+    "要是"
+   ],
+   "tf": [
+    {
+     "zh": "女的等了两年。",
+     "py": "Nǚ de děng le liǎng nián.",
+     "en": "The woman waited two years.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "男的已经帮女的买到票了。",
+     "py": "Nán de yǐjīng bāng nǚ de mǎi dào piào le.",
+     "en": "The man has already got a ticket for the woman.",
+     "a": "错",
+     "line": [
+      7
+     ]
+    },
+    {
+     "zh": "音乐会在下个星期六。",
+     "py": "Yīnyuèhuì zài xià ge xīngqīliù.",
+     "en": "The concert is next Saturday.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "票开始在网上卖。",
+     "py": "Piào kāishǐ zài wǎngshàng mài.",
+     "en": "The tickets go on sale online."
+    },
+    {
+     "zh": "不到十分钟票就卖完了。",
+     "py": "Bú dào shí fēnzhōng piào jiù mài wán le.",
+     "en": "They sell out in not even ten minutes."
+    },
+    {
+     "zh": "男的说帮女的问朋友。",
+     "py": "Nán de shuō bāng nǚ de wèn péngyou.",
+     "en": "The man says he will ask his friend for her."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "票还有很多，你别担心。",
+      "py": "Piào hái yǒu hěn duō, nǐ bié dānxīn.",
+      "en": "There are lots of tickets left; you should not worry."
+     },
+     {
+      "zh": "昨天才开始卖。",
+      "py": "Zuótiān cái kāishǐ mài.",
+      "en": "They only went on sale yesterday."
+     },
+     {
+      "zh": "票是今天开始卖的吧？",
+      "py": "Piào shì jīntiān kāishǐ mài de ba?",
+      "en": "They went on sale today, right?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的为什么那么想去？",
+     "py": "Nǚ de wèishénme nàme xiǎng qù?",
+     "en": "Why does the woman want to go so much?",
+     "opts": [
+      {
+       "zh": "她很喜欢那个歌手",
+       "py": "Tā hěn xǐhuan nàge gēshǒu"
+      },
+      {
+       "zh": "票很便宜",
+       "py": "Piào hěn piányi"
+      },
+      {
+       "zh": "她朋友也去",
+       "py": "Tā péngyou yě qù"
+      },
+      {
+       "zh": "男的请她去",
+       "py": "Nán de qǐng tā qù"
+      }
+     ],
+     "line": [
+      4,
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g4-51",
+     "opts": [
+      "g4-51",
+      "g4-59",
+      "g4-23",
+      "g4-60"
+     ],
+     "labels": [
+      "许多, 大量, 部分, 全部 and 整个",
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
+      "到底 and 究竟",
+      "multiples with 倍 (两倍, 多了一倍)"
+     ]
+    },
+    {
+     "line": 0,
+     "pid": "g4-24",
+     "opts": [
+      "g4-24",
+      "g4-77",
+      "g4-26",
+      "g4-1"
+     ],
+     "labels": [
+      "竟然",
+      "不…也… (我不睡觉也要写完)",
+      "确实, 实在, 完全 and 十分",
+      "连…也 / 都…"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-borrowcar",
+   "lv": 4,
+   "title": "Borrowing a car",
+   "scene": "A man asks a friend to lend him her car.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "下个星期六我能借你的车用一天吗？我要帮妹妹搬家。",
+     "py": "Xià ge xīngqīliù wǒ néng jiè nǐ de chē yòng yì tiān ma? Wǒ yào bāng mèimei bānjiā.",
+     "en": "Can I borrow your car for a day next Saturday? I am helping my sister move."
+    },
+    {
+     "s": "女",
+     "zh": "没问题。不过车最近有点儿问题，空调不太凉。",
+     "py": "Méi wèntí. Búguò chē zuìjìn yǒudiǎnr wèntí, kōngtiáo bú tài liáng.",
+     "en": "No problem. But the car has had a small problem lately: the air conditioning is not very cold."
+    },
+    {
+     "s": "男",
+     "zh": "没关系，现在已经不太热了。",
+     "py": "Méiguānxi, xiànzài yǐjīng bú tài rè le.",
+     "en": "That does not matter. It is not that hot any more."
+    },
+    {
+     "s": "女",
+     "zh": "还有，油不多了，你出发以前记得去加油。",
+     "py": "Hái yǒu, yóu bù duō le, nǐ chūfā yǐqián jìde qù jiāyóu.",
+     "en": "Also, there is not much petrol. Remember to fill up before you set off."
+    },
+    {
+     "s": "男",
+     "zh": "当然。用完了我会把油加满再还给你。",
+     "py": "Dāngrán. Yòng wán le wǒ huì bǎ yóu jiā mǎn zài huángěi nǐ.",
+     "en": "Of course. When I have finished, I will fill it up before I give it back to you."
+    },
+    {
+     "s": "女",
+     "zh": "你妹妹搬到哪儿？远不远？",
+     "py": "Nǐ mèimei bān dào nǎr? Yuǎn bù yuǎn?",
+     "en": "Where is your sister moving to? Is it far?"
+    },
+    {
+     "s": "男",
+     "zh": "不远，从城东搬到城西，开车四十分钟左右。",
+     "py": "Bù yuǎn, cóng chéng dōng bān dào chéng xī, kāichē sìshí fēnzhōng zuǒyòu.",
+     "en": "Not far. From the east of the city to the west, about forty minutes by car."
+    },
+    {
+     "s": "女",
+     "zh": "那钥匙我星期五晚上给你送过去。",
+     "py": "Nà yàoshi wǒ xīngqīwǔ wǎnshang gěi nǐ sòng guòqù.",
+     "en": "Then I will bring the key over to you on Friday evening."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的为什么借车？",
+     "py": "Nán de wèishénme jiè chē?",
+     "en": "Why does the man borrow the car?",
+     "opts": [
+      {
+       "zh": "帮妹妹搬家",
+       "py": "Bāng mèimei bānjiā"
+      },
+      {
+       "zh": "去旅游",
+       "py": "Qù lǚyóu"
+      },
+      {
+       "zh": "去机场",
+       "py": "Qù jīchǎng"
+      },
+      {
+       "zh": "他的车坏了",
+       "py": "Tā de chē huài le"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "车有什么问题？",
+     "py": "Chē yǒu shénme wèntí?",
+     "en": "What is wrong with the car?",
+     "opts": [
+      {
+       "zh": "空调不太凉",
+       "py": "Kōngtiáo bú tài liáng"
+      },
+      {
+       "zh": "不能开",
+       "py": "Bù néng kāi"
+      },
+      {
+       "zh": "太旧了",
+       "py": "Tài jiù le"
+      },
+      {
+       "zh": "门坏了",
+       "py": "Mén huài le"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的还车以前要做什么？",
+     "py": "Nán de hái chē yǐqián yào zuò shénme?",
+     "en": "What will the man do before he gives the car back?",
+     "opts": [
+      {
+       "zh": "把油加满",
+       "py": "Bǎ yóu jiā mǎn"
+      },
+      {
+       "zh": "把车洗干净",
+       "py": "Bǎ chē xǐ gānjìng"
+      },
+      {
+       "zh": "修空调",
+       "py": "Xiū kōngtiáo"
+      },
+      {
+       "zh": "给女的打电话",
+       "py": "Gěi nǚ de dǎ diànhuà"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的什么时候给男的钥匙？",
+     "py": "Nǚ de shénme shíhou gěi nán de yàoshi?",
+     "en": "When will the woman give the man the key?",
+     "opts": [
+      {
+       "zh": "星期五晚上",
+       "py": "Xīngqīwǔ wǎnshang"
+      },
+      {
+       "zh": "星期六早上",
+       "py": "Xīngqīliù zǎoshang"
+      },
+      {
+       "zh": "星期天",
+       "py": "Xīngqītiān"
+      },
+      {
+       "zh": "现在",
+       "py": "Xiànzài"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "不过",
+    "凉",
+    "油",
+    "加油",
+    "满",
+    "城",
+    "左右",
+    "钥匙"
+   ],
+   "tf": [
+    {
+     "zh": "男的要借一天。",
+     "py": "Nán de yào jiè yì tiān.",
+     "en": "The man wants to borrow it for one day.",
+     "a": "对",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "车里的油很多。",
+     "py": "Chē lǐ de yóu hěn duō.",
+     "en": "There is a lot of petrol in the car.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "妹妹的新家离男的家很近。",
+     "py": "Mèimei de xīn jiā lí nán de jiā hěn jìn.",
+     "en": "His sister's new home is close to the man's.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的星期五晚上送钥匙。",
+     "py": "Nǚ de xīngqīwǔ wǎnshang sòng yàoshi.",
+     "en": "The woman brings the key on Friday evening."
+    },
+    {
+     "zh": "男的出发以前去加油。",
+     "py": "Nán de chūfā yǐqián qù jiāyóu.",
+     "en": "The man fills up before setting off."
+    },
+    {
+     "zh": "男的帮妹妹搬家。",
+     "py": "Nán de bāng mèimei bānjiā.",
+     "en": "The man helps his sister move."
+    },
+    {
+     "zh": "男的把油加满，还车。",
+     "py": "Nán de bǎ yóu jiā mǎn, hái chē.",
+     "en": "The man fills the tank and returns the car."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我要帮妹妹搬家。",
+      "py": "Wǒ yào bāng mèimei bānjiā.",
+      "en": "I am helping my sister move."
+     },
+     {
+      "zh": "那你别借了，我的车不能开。",
+      "py": "Nà nǐ bié jiè le, wǒ de chē bù néng kāi.",
+      "en": "Then you should not borrow it; my car does not work."
+     },
+     {
+      "zh": "现在天气还很热。",
+      "py": "Xiànzài tiānqì hái hěn rè.",
+      "en": "The weather is still very hot now."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的愿意借车吗？",
+     "py": "Nǚ de yuànyì jiè chē ma?",
+     "en": "Is the woman willing to lend the car?",
+     "opts": [
+      {
+       "zh": "愿意",
+       "py": "Yuànyì"
+      },
+      {
+       "zh": "不愿意",
+       "py": "Bú yuànyì"
+      },
+      {
+       "zh": "要男的给钱",
+       "py": "Yào nán de gěi qián"
+      },
+      {
+       "zh": "要跟男的一起去",
+       "py": "Yào gēn nán de yìqǐ qù"
+      }
+     ],
+     "line": [
+      1
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 4
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g4-32",
+     "opts": [
+      "g4-32",
+      "g4-48",
+      "g4-91",
+      "g4-23"
+     ],
+     "labels": [
+      "至少, 左右 and 大约",
+      "一…就…",
+      "X也得X，不X也得X (like it or not)",
+      "到底 and 究竟"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g4-38",
+     "opts": [
+      "g4-38",
+      "g4-78",
+      "g4-59",
+      "g4-43"
+     ],
+     "labels": [
+      "稍微 and 有点儿",
+      "一A一B (一字一句, 一前一后)",
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
+      "通过"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-return",
+   "lv": 4,
+   "title": "Not the colour in the photo",
+   "scene": "A woman cannot return a skirt she bought online.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "这条裙子是在网上买的，穿上以后发现颜色跟照片上的不一样。",
+     "py": "Zhè tiáo qúnzi shì zài wǎngshàng mǎi de, chuān shàng yǐhòu fāxiàn yánsè gēn zhàopiàn shàng de bù yíyàng.",
+     "en": "I bought this skirt online. After putting it on, I found the colour is not the same as in the photo."
+    },
+    {
+     "s": "男",
+     "zh": "那你可以让他们把钱还给你，七天以内都可以。",
+     "py": "Nà nǐ kěyǐ ràng tāmen bǎ qián huángěi nǐ, qī tiān yǐnèi dōu kěyǐ.",
+     "en": "Then you can get them to give your money back. You can within seven days."
+    },
+    {
+     "s": "女",
+     "zh": "我已经买了八天了。",
+     "py": "Wǒ yǐjīng mǎi le bā tiān le.",
+     "en": "I bought it eight days ago."
+    },
+    {
+     "s": "男",
+     "zh": "那就麻烦了。你先问问店里，跟他们说一下。",
+     "py": "Nà jiù máfan le. Nǐ xiān wènwen diàn lǐ, gēn tāmen shuō yíxià.",
+     "en": "That is a problem. You ask the shop first and tell them about it."
+    },
+    {
+     "s": "女",
+     "zh": "我联系了，他们说可以换，但是不能还钱。",
+     "py": "Wǒ liánxì le, tāmen shuō kěyǐ huàn, dànshì bù néng huánqián.",
+     "en": "I did. They said I can change it, but they will not give the money back."
+    },
+    {
+     "s": "男",
+     "zh": "换一条也行啊，换个别的颜色。",
+     "py": "Huàn yì tiáo yě xíng a, huàn ge biéde yánsè.",
+     "en": "Changing it is fine too. Change it for another colour."
+    },
+    {
+     "s": "女",
+     "zh": "只好这样了。下次买衣服，我还是去商店试了再买。",
+     "py": "Zhǐhǎo zhèyàng le. Xiàcì mǎi yīfu, wǒ háishi qù shāngdiàn shì le zài mǎi.",
+     "en": "I will have to. Next time I buy clothes, I will go to a shop and try them on before I buy."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么不满意？",
+     "py": "Nǚ de wèishénme bù mǎnyì?",
+     "en": "Why is the woman unhappy?",
+     "opts": [
+      {
+       "zh": "颜色跟照片上的不一样",
+       "py": "Yánsè gēn zhàopiàn shàng de bù yíyàng"
+      },
+      {
+       "zh": "裙子太大",
+       "py": "Qúnzi tài dà"
+      },
+      {
+       "zh": "裙子太贵",
+       "py": "Qúnzi tài guì"
+      },
+      {
+       "zh": "裙子坏了",
+       "py": "Qúnzi huài le"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "买了多少天以内可以把钱要回来？",
+     "py": "Mǎi le duōshǎo tiān yǐnèi kěyǐ bǎ qián yào huílái?",
+     "en": "Within how many days can you get your money back?",
+     "opts": [
+      {
+       "zh": "七天",
+       "py": "Qī tiān"
+      },
+      {
+       "zh": "八天",
+       "py": "Bā tiān"
+      },
+      {
+       "zh": "十天",
+       "py": "Shí tiān"
+      },
+      {
+       "zh": "三天",
+       "py": "Sān tiān"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "店里怎么说？",
+     "py": "Diàn lǐ zěnme shuō?",
+     "en": "What did the shop say?",
+     "opts": [
+      {
+       "zh": "可以换，不能还钱",
+       "py": "Kěyǐ huàn, bù néng huánqián"
+      },
+      {
+       "zh": "可以还钱",
+       "py": "Kěyǐ huánqián"
+      },
+      {
+       "zh": "不能换也不能还钱",
+       "py": "Bù néng huàn yě bù néng huánqián"
+      },
+      {
+       "zh": "让她再买一条",
+       "py": "Ràng tā zài mǎi yì tiáo"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的下次打算怎么买衣服？",
+     "py": "Nǚ de xiàcì dǎsuan zěnme mǎi yīfu?",
+     "en": "How will the woman buy clothes next time?",
+     "opts": [
+      {
+       "zh": "去商店试了再买",
+       "py": "Qù shāngdiàn shì le zài mǎi"
+      },
+      {
+       "zh": "还在网上买",
+       "py": "Hái zài wǎngshàng mǎi"
+      },
+      {
+       "zh": "让男的帮她买",
+       "py": "Ràng nán de bāng tā mǎi"
+      },
+      {
+       "zh": "不买衣服了",
+       "py": "Bù mǎi yīfu le"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "以内",
+    "麻烦",
+    "联系",
+    "只好"
+   ],
+   "tf": [
+    {
+     "zh": "女的买了八天了。",
+     "py": "Nǚ de mǎi le bā tiān le.",
+     "en": "The woman bought it eight days ago.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "店里同意还钱。",
+     "py": "Diàn lǐ tóngyì huánqián.",
+     "en": "The shop agreed to give the money back.",
+     "a": "错",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "那条裙子是红色的。",
+     "py": "Nà tiáo qúnzi shì hóngsè de.",
+     "en": "The skirt is red.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的在网上买了一条裙子。",
+     "py": "Nǚ de zài wǎngshàng mǎi le yì tiáo qúnzi.",
+     "en": "The woman buys a skirt online."
+    },
+    {
+     "zh": "女的发现颜色不一样。",
+     "py": "Nǚ de fāxiàn yánsè bù yíyàng.",
+     "en": "The woman finds the colour is different."
+    },
+    {
+     "zh": "女的去问店里。",
+     "py": "Nǚ de qù wèn diàn lǐ.",
+     "en": "The woman asks the shop."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "那你今天就能把钱要回来。",
+      "py": "Nà nǐ jīntiān jiù néng bǎ qián yào huílái.",
+      "en": "Then you can get your money back today."
+     },
+     {
+      "zh": "我已经买了八天了。",
+      "py": "Wǒ yǐjīng mǎi le bā tiān le.",
+      "en": "I bought it eight days ago."
+     },
+     {
+      "zh": "七天以内都可以。",
+      "py": "Qī tiān yǐnèi dōu kěyǐ.",
+      "en": "You can within seven days."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的最后会怎么做？",
+     "py": "Nǚ de zuìhòu huì zěnme zuò?",
+     "en": "What will the woman do in the end?",
+     "opts": [
+      {
+       "zh": "换一条别的颜色的",
+       "py": "Huàn yì tiáo biéde yánsè de"
+      },
+      {
+       "zh": "把钱要回来",
+       "py": "Bǎ qián yào huílái"
+      },
+      {
+       "zh": "自己留着穿",
+       "py": "Zìjǐ liú zhe chuān"
+      },
+      {
+       "zh": "送给朋友",
+       "py": "Sòng gěi péngyou"
+      }
+     ],
+     "line": [
+      5,
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g4-19",
+     "opts": [
+      "g4-19",
+      "g4-91",
+      "g4-94",
+      "g4-69"
+     ],
+     "labels": [
+      "不得不 and 只好",
+      "X也得X，不X也得X (like it or not)",
+      "verb + 一X是一X (过一天是一天)",
+      "question words for emphasis (谁不认识他？)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g2-14",
+     "opts": [
+      "g2-14",
+      "g2-4",
+      "g2-6",
+      "g2-26"
+     ],
+     "labels": [
+      "已经…了 (already)",
+      "最 (most)",
+      "离 (distance between two places)",
+      "完 / 错 / 懂 (result complements)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-hotelroom",
+   "lv": 4,
+   "title": "Next to the lift",
+   "scene": "A hotel guest cannot sleep.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "喂，你好，我是八零六的客人。我的房间旁边就是电梯，声音很大，我睡不着。",
+     "py": "Wèi, nǐ hǎo, wǒ shì bā líng liù de kèrén. Wǒ de fángjiān pángbiān jiùshì diàntī, shēngyīn hěn dà, wǒ shuì bù zháo.",
+     "en": "Hello, I am the guest in 8-0-6. My room is right next to the lift. It is very loud, and I cannot sleep."
+    },
+    {
+     "s": "女",
+     "zh": "非常抱歉。我帮您查一下有没有别的房间。",
+     "py": "Fēicháng bàoqiàn. Wǒ bāng nín chá yíxià yǒu méiyǒu biéde fángjiān.",
+     "en": "I am very sorry. I will check for you whether there are other rooms."
+    },
+    {
+     "s": "男",
+     "zh": "最好安静一点儿的，我明天早上还要开会。",
+     "py": "Zuìhǎo ānjìng yìdiǎnr de, wǒ míngtiān zǎoshang hái yào kāihuì.",
+     "en": "A quieter one, if possible. I have a meeting tomorrow morning."
+    },
+    {
+     "s": "女",
+     "zh": "十二层有一个房间，在最里边，应该很安静。",
+     "py": "Shí'èr céng yǒu yí ge fángjiān, zài zuì lǐbian, yīnggāi hěn ānjìng.",
+     "en": "There is a room on the 12th floor at the far end. It should be very quiet."
+    },
+    {
+     "s": "男",
+     "zh": "价格一样吗？",
+     "py": "Jiàgé yíyàng ma?",
+     "en": "Is the price the same?"
+    },
+    {
+     "s": "女",
+     "zh": "一样的。不过那个房间稍微小一点儿，可以吗？",
+     "py": "Yíyàng de. Búguò nàge fángjiān shāowēi xiǎo yìdiǎnr, kěyǐ ma?",
+     "en": "The same. But that room is slightly smaller. Is that all right?"
+    },
+    {
+     "s": "男",
+     "zh": "没关系，能睡好就行。我现在就搬过去。",
+     "py": "Méiguānxi, néng shuì hǎo jiù xíng. Wǒ xiànzài jiù bān guòqù.",
+     "en": "That does not matter, as long as I can sleep well. I will move over now."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的住几号房间？",
+     "py": "Nán de zhù jǐ hào fángjiān?",
+     "en": "Which room is the man in?",
+     "opts": [
+      {
+       "zh": "八零六",
+       "py": "Bā líng liù"
+      },
+      {
+       "zh": "六零八",
+       "py": "Liù líng bā"
+      },
+      {
+       "zh": "八零八",
+       "py": "Bā líng bā"
+      },
+      {
+       "zh": "一二零六",
+       "py": "Yí èr líng liù"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的为什么睡不着？",
+     "py": "Nán de wèishénme shuì bù zháo?",
+     "en": "Why can the man not sleep?",
+     "opts": [
+      {
+       "zh": "房间在电梯旁边，声音很大",
+       "py": "Fángjiān zài diàntī pángbiān, shēngyīn hěn dà"
+      },
+      {
+       "zh": "房间太热",
+       "py": "Fángjiān tài rè"
+      },
+      {
+       "zh": "床太小",
+       "py": "Chuáng tài xiǎo"
+      },
+      {
+       "zh": "他明天要开会",
+       "py": "Tā míngtiān yào kāihuì"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "新房间在几层？",
+     "py": "Xīn fángjiān zài jǐ céng?",
+     "en": "Which floor is the new room on?",
+     "opts": [
+      {
+       "zh": "十二层",
+       "py": "Shí'èr céng"
+      },
+      {
+       "zh": "八层",
+       "py": "Bā céng"
+      },
+      {
+       "zh": "六层",
+       "py": "Liù céng"
+      },
+      {
+       "zh": "十层",
+       "py": "Shí céng"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "新房间跟原来的比怎么样？",
+     "py": "Xīn fángjiān gēn yuánlái de bǐ zěnmeyàng?",
+     "en": "How is the new room compared with the old one?",
+     "opts": [
+      {
+       "zh": "价格一样，小一点儿",
+       "py": "Jiàgé yíyàng, xiǎo yìdiǎnr"
+      },
+      {
+       "zh": "价格贵一点儿",
+       "py": "Jiàgé guì yìdiǎnr"
+      },
+      {
+       "zh": "大一点儿",
+       "py": "Dà yìdiǎnr"
+      },
+      {
+       "zh": "价格便宜一点儿",
+       "py": "Jiàgé piányi yìdiǎnr"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "就是",
+    "抱歉",
+    "价格",
+    "不过",
+    "稍微",
+    "原来"
+   ],
+   "tf": [
+    {
+     "zh": "男的明天早上要开会。",
+     "py": "Nán de míngtiān zǎoshang yào kāihuì.",
+     "en": "The man has a meeting tomorrow morning.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "新房间比原来的大。",
+     "py": "Xīn fángjiān bǐ yuánlái de dà.",
+     "en": "The new room is bigger than the old one.",
+     "a": "错",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "宾馆里客人很多。",
+     "py": "Bīnguǎn lǐ kèrén hěn duō.",
+     "en": "There are a lot of guests in the hotel.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的打电话说声音太大。",
+     "py": "Nán de dǎ diànhuà shuō shēngyīn tài dà.",
+     "en": "The man calls to say it is too loud."
+    },
+    {
+     "zh": "女的帮他找别的房间。",
+     "py": "Nǚ de bāng tā zhǎo biéde fángjiān.",
+     "en": "The woman finds him another room."
+    },
+    {
+     "zh": "男的搬到十二层。",
+     "py": "Nán de bān dào shí'èr céng.",
+     "en": "The man moves to the 12th floor."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我明天早上还要开会。",
+      "py": "Wǒ míngtiān zǎoshang hái yào kāihuì.",
+      "en": "I have a meeting tomorrow morning."
+     },
+     {
+      "zh": "电梯旁边很安静啊。",
+      "py": "Diàntī pángbiān hěn ānjìng a.",
+      "en": "It is very quiet next to the lift."
+     },
+     {
+      "zh": "您是哪个房间的客人？",
+      "py": "Nín shì nǎge fángjiān de kèrén?",
+      "en": "Which room are you in?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的现在在哪儿？",
+     "py": "Nán de xiànzài zài nǎr?",
+     "en": "Where is the man now?",
+     "opts": [
+      {
+       "zh": "宾馆",
+       "py": "Bīnguǎn"
+      },
+      {
+       "zh": "医院",
+       "py": "Yīyuàn"
+      },
+      {
+       "zh": "公司",
+       "py": "Gōngsī"
+      },
+      {
+       "zh": "机场",
+       "py": "Jīchǎng"
+      }
+     ],
+     "line": [
+      0,
+      1
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g4-10",
+     "opts": [
+      "g4-10",
+      "g4-98",
+      "g4-35",
+      "g4-69"
+     ],
+     "labels": [
+      "然而 and 不过",
+      "X就X吧 (fine, then)",
+      "千万 and 无法",
+      "question words for emphasis (谁不认识他？)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g1-yao",
+     "opts": [
+      "g1-yao",
+      "g1-give",
+      "g1-qword",
+      "g1-hui"
+     ],
+     "labels": [
+      "要: want, would like",
+      "Giving and asking: 给 and 问",
+      "Question words: 什么, 谁, 哪儿, 几, 多少",
+      "会: know how to"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-luggage",
+   "lv": 4,
+   "title": "My case did not come out",
+   "scene": "A passenger at the airport cannot find her case.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，我等了半个多小时，我的箱子还没出来。",
+     "py": "Nǐ hǎo, wǒ děng le bàn ge duō xiǎoshí, wǒ de xiāngzi hái méi chūlái.",
+     "en": "Hello, I have waited over half an hour, and my case still has not come out."
+    },
+    {
+     "s": "男",
+     "zh": "请把您的机票给我看一下。",
+     "py": "Qǐng bǎ nín de jīpiào gěi wǒ kàn yíxià.",
+     "en": "Please show me your ticket."
+    },
+    {
+     "s": "女",
+     "zh": "给您。",
+     "py": "Gěi nín.",
+     "en": "Here you are."
+    },
+    {
+     "s": "男",
+     "zh": "我查了一下，您的箱子可能被放到别的航班上了。",
+     "py": "Wǒ chá le yíxià, nín de xiāngzi kěnéng bèi fàng dào biéde hángbān shàng le.",
+     "en": "I have checked. Your case may have been put on another flight."
+    },
+    {
+     "s": "女",
+     "zh": "那怎么办？里面有我明天开会要用的材料！",
+     "py": "Nà zěnmebàn? Lǐmiàn yǒu wǒ míngtiān kāihuì yào yòng de cáiliào!",
+     "en": "Then what shall I do? It has the documents I need for a meeting tomorrow!"
+    },
+    {
+     "s": "男",
+     "zh": "别着急，下一个航班晚上八点到。箱子一到，我们就给您送到宾馆。",
+     "py": "Bié zháojí, xià yí ge hángbān wǎnshang bā diǎn dào. Xiāngzi yí dào, wǒmen jiù gěi nín sòng dào bīnguǎn.",
+     "en": "Do not worry. The next flight gets in at eight this evening. As soon as the case arrives, we will take it to your hotel."
+    },
+    {
+     "s": "女",
+     "zh": "那今天晚上我需要的东西怎么办？",
+     "py": "Nà jīntiān wǎnshang wǒ xūyào de dōngxi zěnmebàn?",
+     "en": "Then what about the things I need this evening?"
+    },
+    {
+     "s": "男",
+     "zh": "您可以先买一些，我们会把钱还给您。",
+     "py": "Nín kěyǐ xiān mǎi yìxiē, wǒmen huì bǎ qián huángěi nín.",
+     "en": "You can buy some first, and we will pay you back."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的等了多长时间？",
+     "py": "Nǚ de děng le duō cháng shíjiān?",
+     "en": "How long has the woman waited?",
+     "opts": [
+      {
+       "zh": "半个多小时",
+       "py": "Bàn ge duō xiǎoshí"
+      },
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      },
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "八个小时",
+       "py": "Bā ge xiǎoshí"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "箱子可能在哪儿？",
+     "py": "Xiāngzi kěnéng zài nǎr?",
+     "en": "Where might the case be?",
+     "opts": [
+      {
+       "zh": "别的航班上",
+       "py": "Biéde hángbān shàng"
+      },
+      {
+       "zh": "宾馆里",
+       "py": "Bīnguǎn lǐ"
+      },
+      {
+       "zh": "出租车上",
+       "py": "Chūzū chēshang"
+      },
+      {
+       "zh": "机场外面",
+       "py": "Jīchǎng wàimiàn"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "箱子什么时候能到？",
+     "py": "Xiāngzi shénme shíhou néng dào?",
+     "en": "When can the case arrive?",
+     "opts": [
+      {
+       "zh": "晚上八点",
+       "py": "Wǎnshang bā diǎn"
+      },
+      {
+       "zh": "明天早上",
+       "py": "Míngtiān zǎoshang"
+      },
+      {
+       "zh": "下午两点",
+       "py": "Xiàwǔ liǎng diǎn"
+      },
+      {
+       "zh": "不知道",
+       "py": "Bù zhīdào"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "女的为什么着急？",
+     "py": "Nǚ de wèishénme zháojí?",
+     "en": "Why is the woman anxious?",
+     "opts": [
+      {
+       "zh": "箱子里有开会用的材料",
+       "py": "Xiāngzi lǐ yǒu kāihuì yòng de cáiliào"
+      },
+      {
+       "zh": "她要赶飞机",
+       "py": "Tā yào gǎn fēijī"
+      },
+      {
+       "zh": "箱子里有很多钱",
+       "py": "Xiāngzi lǐ yǒu hěn duō qián"
+      },
+      {
+       "zh": "她明天要回国",
+       "py": "Tā míngtiān yào huí guó"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "航班",
+    "材料"
+   ],
+   "tf": [
+    {
+     "zh": "箱子到了会送到宾馆。",
+     "py": "Xiāngzi dào le huì sòng dào bīnguǎn.",
+     "en": "The case will be taken to the hotel when it arrives.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "箱子已经找到了，在机场里。",
+     "py": "Xiāngzi yǐjīng zhǎo dào le, zài jīchǎng lǐ.",
+     "en": "The case has been found; it is in the airport.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的住的宾馆离机场很远。",
+     "py": "Nǚ de zhù de bīnguǎn lí jīchǎng hěn yuǎn.",
+     "en": "The woman's hotel is far from the airport.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "箱子被放到了别的航班上。",
+     "py": "Xiāngzi bèi fàng dào le biéde hángbān shàng.",
+     "en": "The case is put on another flight."
+    },
+    {
+     "zh": "女的等了半个多小时。",
+     "py": "Nǚ de děng le bàn ge duō xiǎoshí.",
+     "en": "The woman waits over half an hour."
+    },
+    {
+     "zh": "晚上八点箱子到了。",
+     "py": "Wǎnshang bā diǎn xiāngzi dào le.",
+     "en": "The case arrives at eight in the evening."
+    },
+    {
+     "zh": "箱子被送到宾馆。",
+     "py": "Xiāngzi bèi sòng dào bīnguǎn.",
+     "en": "The case is taken to the hotel."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "我的箱子已经出来了。",
+      "py": "Wǒ de xiāngzi yǐjīng chūlái le.",
+      "en": "My case has come out."
+     },
+     {
+      "zh": "请把您的机票给我看一下。",
+      "py": "Qǐng bǎ nín de jīpiào gěi wǒ kàn yíxià.",
+      "en": "Please show me your ticket."
+     },
+     {
+      "zh": "太好了，箱子找到了。",
+      "py": "Tài hǎo le, xiāngzi zhǎo dào le.",
+      "en": "Great, the case has been found."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的这次来做什么？",
+     "py": "Nǚ de zhè cì lái zuò shénme?",
+     "en": "What is the woman here for this time?",
+     "opts": [
+      {
+       "zh": "开会",
+       "py": "Kāihuì"
+      },
+      {
+       "zh": "旅游",
+       "py": "Lǚyóu"
+      },
+      {
+       "zh": "看朋友",
+       "py": "Kàn péngyou"
+      },
+      {
+       "zh": "买东西",
+       "py": "Mǎi dōngxi"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g4-48",
+     "opts": [
+      "g4-48",
+      "g4-35",
+      "g4-97",
+      "g4-95"
+     ],
+     "labels": [
+      "一…就…",
+      "千万 and 无法",
+      "说什么也得X (whatever happens)",
+      "你X你的 (go ahead, don't mind me)"
+     ]
+    },
+    {
+     "line": 7,
+     "pid": "g2-41",
+     "opts": [
+      "g2-41",
+      "g2-13",
+      "g2-31c",
+      "g2-34"
+     ],
+     "labels": [
+      "verb + 给 + person (送给, 拿给)",
+      "快要 / 就要 / 要…了 (about to)",
+      "准备 (plan to, get ready to)",
+      "多 + adjective questions (多大, 多高, 多远)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-exchange",
+   "lv": 4,
+   "title": "Half Chinese, half English",
+   "scene": "Two students arrange to practise languages together.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，你就是在网上找人练习汉语的那个留学生吧？",
+     "py": "Nǐ hǎo, nǐ jiùshì zài wǎngshàng zhǎo rén liànxí Hànyǔ de nàge liúxuéshēng ba?",
+     "en": "Hello, you are the international student who was looking online for someone to practise Chinese with, right?"
+    },
+    {
+     "s": "男",
+     "zh": "对，是我。你想练习外语？",
+     "py": "Duì, shì wǒ. Nǐ xiǎng liànxí wàiyǔ?",
+     "en": "Yes, that is me. You want to practise a foreign language?"
+    },
+    {
+     "s": "女",
+     "zh": "是的，我明年要去国外读书，口语一直不太好。",
+     "py": "Shì de, wǒ míngnián yào qù guówài dúshū, kǒuyǔ yìzhí bú tài hǎo.",
+     "en": "Yes. I am going abroad to study next year, and my speaking has never been very good."
+    },
+    {
+     "s": "男",
+     "zh": "我的汉语听力还可以，但是说得不够好。",
+     "py": "Wǒ de Hànyǔ tīnglì hái kěyǐ, dànshì shuō de búgòu hǎo.",
+     "en": "My Chinese listening is all right, but my speaking is not good enough."
+    },
+    {
+     "s": "女",
+     "zh": "那我们每次一个小时，前半个小时说汉语，后半个小时说外语，怎么样？",
+     "py": "Nà wǒmen měi cì yí ge xiǎoshí, qián bàn ge xiǎoshí shuō Hànyǔ, hòu bàn ge xiǎoshí shuō wàiyǔ, zěnmeyàng?",
+     "en": "Then how about we do an hour each time: Chinese for the first half hour and your language for the second?"
+    },
+    {
+     "s": "男",
+     "zh": "好主意。一个星期见两次可以吗？",
+     "py": "Hǎo zhǔyi. Yí ge xīngqī jiàn liǎng cì kěyǐ ma?",
+     "en": "Good idea. Can we meet twice a week?"
+    },
+    {
+     "s": "女",
+     "zh": "可以。星期二和星期四下午我都没课。",
+     "py": "Kěyǐ. Xīngqī'èr hé xīngqīsì xiàwǔ wǒ dōu méi kè.",
+     "en": "Yes. I have no classes on Tuesday and Thursday afternoons."
+    },
+    {
+     "s": "男",
+     "zh": "那就这样定了。我们在学校的咖啡店见吧。",
+     "py": "Nà jiù zhèyàng dìng le. Wǒmen zài xuéxiào de kāfēi diàn jiàn ba.",
+     "en": "Then that is settled. Let us meet in the school café."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么要练外语？",
+     "py": "Nǚ de wèishénme yào liàn wàiyǔ?",
+     "en": "Why does the woman want to practise a foreign language?",
+     "opts": [
+      {
+       "zh": "明年要去国外读书",
+       "py": "Míngnián yào qù guówài dúshū"
+      },
+      {
+       "zh": "她要找工作",
+       "py": "Tā yào zhǎo gōngzuò"
+      },
+      {
+       "zh": "她喜欢外国电影",
+       "py": "Tā xǐhuan wàiguó diànyǐng"
+      },
+      {
+       "zh": "她是外语老师",
+       "py": "Tā shì wàiyǔ lǎoshī"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的什么不够好？",
+     "py": "Nán de shénme búgòu hǎo?",
+     "en": "What is the man not good enough at?",
+     "opts": [
+      {
+       "zh": "说汉语",
+       "py": "Shuō Hànyǔ"
+      },
+      {
+       "zh": "听汉语",
+       "py": "Tīng Hànyǔ"
+      },
+      {
+       "zh": "写汉字",
+       "py": "Xiě hànzì"
+      },
+      {
+       "zh": "读汉语",
+       "py": "Dú Hànyǔ"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "每次前半个小时说什么？",
+     "py": "Měi cì qián bàn ge xiǎoshí shuō shénme?",
+     "en": "What do they speak in the first half hour?",
+     "opts": [
+      {
+       "zh": "汉语",
+       "py": "Hànyǔ"
+      },
+      {
+       "zh": "外语",
+       "py": "Wàiyǔ"
+      },
+      {
+       "zh": "他们自己决定",
+       "py": "Tāmen zìjǐ juédìng"
+      },
+      {
+       "zh": "他们不说话",
+       "py": "Tāmen bù shuōhuà"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们一个星期见几次？",
+     "py": "Tāmen yí ge xīngqī jiàn jǐ cì?",
+     "en": "How many times a week will they meet?",
+     "opts": [
+      {
+       "zh": "两次",
+       "py": "Liǎng cì"
+      },
+      {
+       "zh": "一次",
+       "py": "Yí cì"
+      },
+      {
+       "zh": "三次",
+       "py": "Sān cì"
+      },
+      {
+       "zh": "四次",
+       "py": "Sì cì"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "就是",
+    "口语",
+    "听力",
+    "不够",
+    "主意",
+    "定"
+   ],
+   "tf": [
+    {
+     "zh": "女的星期二下午没课。",
+     "py": "Nǚ de xīngqī'èr xiàwǔ méi kè.",
+     "en": "The woman has no class on Tuesday afternoon.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "男的汉语说得非常好。",
+     "py": "Nán de Hànyǔ shuō de fēicháng hǎo.",
+     "en": "The man speaks Chinese very well.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的要去的大学很有名。",
+     "py": "Nǚ de yào qù de dàxué hěn yǒumíng.",
+     "en": "The university the woman is going to is famous.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的在网上找人练习汉语。",
+     "py": "Nán de zài wǎngshàng zhǎo rén liànxí Hànyǔ.",
+     "en": "The man looks online for someone to practise Chinese with."
+    },
+    {
+     "zh": "他们决定一个星期见两次。",
+     "py": "Tāmen juédìng yí ge xīngqī jiàn liǎng cì.",
+     "en": "They decide to meet twice a week."
+    },
+    {
+     "zh": "他们在学校的咖啡店见面。",
+     "py": "Tāmen zài xuéxiào de kāfēi diàn jiànmiàn.",
+     "en": "They meet in the school café."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我明年要去国外读书。",
+      "py": "Wǒ míngnián yào qù guówài dúshū.",
+      "en": "I am going abroad to study next year."
+     },
+     {
+      "zh": "我不想教你外语。",
+      "py": "Wǒ bù xiǎng jiāo nǐ wàiyǔ.",
+      "en": "I do not want to teach you my language."
+     },
+     {
+      "zh": "你就是那个留学生吧？",
+      "py": "Nǐ jiùshì nàge liúxuéshēng ba?",
+      "en": "You are that international student, right?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "刚认识的人",
+       "py": "Gāng rènshi de rén"
+      },
+      {
+       "zh": "老朋友",
+       "py": "Lǎopéngyou"
+      },
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "老师和学生",
+       "py": "Lǎoshī hé xuésheng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 0,
+     "pid": "g1-zai",
+     "opts": [
+      "g1-zai",
+      "g1-le1",
+      "g1-ne",
+      "g1-yixia"
+     ],
+     "labels": [
+      "在: where something happens",
+      "了 after a verb: it is done",
+      "呢: and you? where is it?",
+      "一下 (a little, just a moment)"
+     ]
+    },
+    {
+     "line": 7,
+     "pid": "g2-15",
+     "opts": [
+      "g2-15",
+      "g2-37",
+      "g2-6",
+      "g2-9"
+     ],
+     "labels": [
+      "就 (as early as, then)",
+      "一…就… (as soon as)",
+      "离 (distance between two places)",
+      "到 + place (arrive, go to)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-appointment",
+   "lv": 4,
+   "title": "Saturday morning",
+   "scene": "A man calls a hospital about his eyes.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你好，我眼睛不舒服，想看医生。明天上午还能挂号吗？",
+     "py": "Nǐ hǎo, wǒ yǎnjing bù shūfu, xiǎng kàn yīshēng. Míngtiān shàngwǔ hái néng guà hào ma?",
+     "en": "Hello, my eyes do not feel well and I would like to see a doctor. Can I still book for tomorrow morning?"
+    },
+    {
+     "s": "女",
+     "zh": "明天上午的号已经满了，下午三点以后还有。",
+     "py": "Míngtiān shàngwǔ de hào yǐjīng mǎn le, xiàwǔ sān diǎn yǐhòu hái yǒu.",
+     "en": "Tomorrow morning is full. There are still places after three in the afternoon."
+    },
+    {
+     "s": "男",
+     "zh": "下午我要上班……星期六有医生吗？",
+     "py": "Xiàwǔ wǒ yào shàngbān...... Xīngqīliù yǒu yīshēng ma?",
+     "en": "I work in the afternoon... Are there doctors on Saturday?"
+    },
+    {
+     "s": "女",
+     "zh": "星期六上午有，不过只有一位医生，人会比较多。",
+     "py": "Xīngqīliù shàngwǔ yǒu, búguò zhǐyǒu yí wèi yīshēng, rén huì bǐjiào duō.",
+     "en": "Saturday morning, yes, but there is only one doctor, so it will be quite busy."
+    },
+    {
+     "s": "男",
+     "zh": "那我就挂星期六上午的吧。需要带什么吗？",
+     "py": "Nà wǒ jiù guà xīngqīliù shàngwǔ de ba. Xūyào dài shénme ma?",
+     "en": "Then I will book Saturday morning. Do I need to bring anything?"
+    },
+    {
+     "s": "女",
+     "zh": "带上身份证和以前的检查结果就可以。最好早一点儿来，八点开始看病。",
+     "py": "Dài shàng shēnfènzhèng hé yǐqián de jiǎnchá jiéguǒ jiù kěyǐ. Zuìhǎo zǎo yìdiǎnr lái, bā diǎn kāishǐ kànbìng.",
+     "en": "Just bring your ID card and any earlier test results. You had better come early; the doctor starts at eight."
+    },
+    {
+     "s": "男",
+     "zh": "我的眼睛最近总是又干又疼，看电脑时间长了就看不清楚。",
+     "py": "Wǒ de yǎnjing zuìjìn zǒngshì yòu gàn yòu téng, kàn diànnǎo shíjiān cháng le jiù kàn bù qīngchu.",
+     "en": "Lately my eyes are always dry and sore. After a long time at the computer I cannot see clearly."
+    },
+    {
+     "s": "女",
+     "zh": "这种情况很常见，医生会给你详细检查的。",
+     "py": "Zhè zhǒng qíngkuàng hěn chángjiàn, yīshēng huì gěi nǐ xiángxì jiǎnchá de.",
+     "en": "That is very common. The doctor will examine you carefully."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的为什么不挂明天下午的号？",
+     "py": "Nán de wèishénme bú guà míngtiān xiàwǔ de hào?",
+     "en": "Why does the man not book tomorrow afternoon?",
+     "opts": [
+      {
+       "zh": "下午要上班",
+       "py": "Xiàwǔ yào shàngbān"
+      },
+      {
+       "zh": "明天下午没有医生",
+       "py": "Míngtiān xiàwǔ méiyǒu yīshēng"
+      },
+      {
+       "zh": "他要考试",
+       "py": "Tā yào kǎoshì"
+      },
+      {
+       "zh": "太贵了",
+       "py": "Tài guì le"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的挂了什么时候的号？",
+     "py": "Nán de guà le shénme shíhou de hào?",
+     "en": "When does the man book?",
+     "opts": [
+      {
+       "zh": "星期六上午",
+       "py": "Xīngqīliù shàngwǔ"
+      },
+      {
+       "zh": "明天上午",
+       "py": "Míngtiān shàngwǔ"
+      },
+      {
+       "zh": "明天下午",
+       "py": "Míngtiān xiàwǔ"
+      },
+      {
+       "zh": "星期六下午",
+       "py": "Xīngqīliù xiàwǔ"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的让男的带什么？",
+     "py": "Nǚ de ràng nán de dài shénme?",
+     "en": "What does the woman tell the man to bring?",
+     "opts": [
+      {
+       "zh": "身份证和以前的检查结果",
+       "py": "Shēnfènzhèng hé yǐqián de jiǎnchá jiéguǒ"
+      },
+      {
+       "zh": "钱和照片",
+       "py": "Qián hé zhàopiàn"
+      },
+      {
+       "zh": "他的电脑",
+       "py": "Tā de diànnǎo"
+      },
+      {
+       "zh": "什么也不用带",
+       "py": "Shénme yě búyòng dài"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的眼睛怎么了？",
+     "py": "Nán de yǎnjing zěnme le?",
+     "en": "What is wrong with the man's eyes?",
+     "opts": [
+      {
+       "zh": "又干又疼",
+       "py": "Yòu gàn yòu téng"
+      },
+      {
+       "zh": "很红",
+       "py": "Hěn hóng"
+      },
+      {
+       "zh": "看不见了",
+       "py": "Kàn bújiàn le"
+      },
+      {
+       "zh": "很累",
+       "py": "Hěn lèi"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "挂",
+    "满",
+    "不过",
+    "身份证",
+    "结果",
+    "情况",
+    "详细"
+   ],
+   "tf": [
+    {
+     "zh": "星期六上午只有一位医生。",
+     "py": "Xīngqīliù shàngwǔ zhǐyǒu yí wèi yīshēng.",
+     "en": "There is only one doctor on Saturday morning.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "明天上午还能挂号。",
+     "py": "Míngtiān shàngwǔ hái néng guà hào.",
+     "en": "Tomorrow morning can still be booked.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "男的戴眼镜。",
+     "py": "Nán de dài yǎnjìng.",
+     "en": "The man wears glasses.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的打电话想挂号。",
+     "py": "Nán de dǎ diànhuà xiǎng guà hào.",
+     "en": "The man calls to book."
+    },
+    {
+     "zh": "男的挂了星期六上午的号。",
+     "py": "Nán de guà le xīngqīliù shàngwǔ de hào.",
+     "en": "The man books Saturday morning."
+    },
+    {
+     "zh": "星期六八点医生开始看病。",
+     "py": "Xīngqīliù bā diǎn yīshēng kāishǐ kànbìng.",
+     "en": "On Saturday the doctor starts at eight."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "明天上午的号已经满了。",
+      "py": "Míngtiān shàngwǔ de hào yǐjīng mǎn le.",
+      "en": "Tomorrow morning is full."
+     },
+     {
+      "zh": "那我挂明天上午的吧。",
+      "py": "Nà wǒ guà míngtiān shàngwǔ de ba.",
+      "en": "Then I will book tomorrow morning."
+     },
+     {
+      "zh": "星期六有医生吗？",
+      "py": "Xīngqīliù yǒu yīshēng ma?",
+      "en": "Are there doctors on Saturday?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的眼睛不舒服，可能是因为什么？",
+     "py": "Nán de yǎnjing bù shūfu, kěnéng shì yīnwèi shénme?",
+     "en": "Why might the man's eyes not feel well?",
+     "opts": [
+      {
+       "zh": "看电脑的时间太长",
+       "py": "Kàn diànnǎo de shíjiān tài cháng"
+      },
+      {
+       "zh": "睡得太多",
+       "py": "Shuì de tài duō"
+      },
+      {
+       "zh": "吃得太辣",
+       "py": "Chī de tài là"
+      },
+      {
+       "zh": "运动太少",
+       "py": "Yùndòng tài shǎo"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 7
+    }
+   ],
+   "gram": [
+    {
+     "line": 3,
+     "pid": "g4-10",
+     "opts": [
+      "g4-10",
+      "g4-66",
+      "g4-99",
+      "g4-75"
+     ],
+     "labels": [
+      "然而 and 不过",
+      "passive with 叫 / 让 (自行车让朋友借走了)",
+      "X是X，就是 / 可是… (便宜是便宜，就是…)",
+      "拿…来说 (take … for example)"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g3-25",
+     "opts": [
+      "g3-25",
+      "g3-29",
+      "g3-26",
+      "g3-34"
+     ],
+     "labels": [
+      "总是, 总 and 老",
+      "比 + 更 / 还 and 比 + adjective + 多了",
+      "常, 常常, 平时 and 一般",
+      "verb + 了 + duration"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-umbrella",
+   "lv": 4,
+   "title": "Two umbrellas",
+   "scene": "A colleague lends a woman an umbrella.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "外面突然下这么大的雨，我没带伞，怎么办？",
+     "py": "Wàimiàn tūrán xià zhème dà de yǔ, wǒ méi dài sǎn, zěnmebàn?",
+     "en": "It is suddenly pouring outside, and I did not bring an umbrella. What shall I do?"
+    },
+    {
+     "s": "男",
+     "zh": "我这儿有两把伞，借你一把吧。",
+     "py": "Wǒ zhèr yǒu liǎng bǎ sǎn, jiè nǐ yì bǎ ba.",
+     "en": "I have two umbrellas here. You borrow one."
+    },
+    {
+     "s": "女",
+     "zh": "太好了！我明天一定还给你。",
+     "py": "Tài hǎo le! Wǒ míngtiān yídìng huángěi nǐ.",
+     "en": "Great! I will be sure to give it back to you tomorrow."
+    },
+    {
+     "s": "男",
+     "zh": "不着急。不过这把伞有点儿旧了，打开的时候要小心。",
+     "py": "Bù zháojí. Búguò zhè bǎ sǎn yǒudiǎnr jiù le, dǎkāi de shíhou yào xiǎoxīn.",
+     "en": "No hurry. But this umbrella is a bit old, so be careful when you open it."
+    },
+    {
+     "s": "女",
+     "zh": "没事，能用就行。你怎么有两把？",
+     "py": "Méishì, néng yòng jiù xíng. Nǐ zěnme yǒu liǎng bǎ?",
+     "en": "That is fine, as long as it works. Why do you have two?"
+    },
+    {
+     "s": "男",
+     "zh": "上次也是下雨，我忘了带，只好在楼下的超市又买了一把。",
+     "py": "Shàngcì yě shì xiàyǔ, wǒ wàng le dài, zhǐhǎo zài lóuxià de chāoshì yòu mǎi le yì bǎ.",
+     "en": "Last time it rained I forgot mine too, so I had to buy another one at the supermarket downstairs."
+    },
+    {
+     "s": "女",
+     "zh": "原来是这样。手机上说明天还有雨，你千万别忘了带伞回家。",
+     "py": "Yuánlái shì zhèyàng. Shǒujī shàng shuō míngtiān hái yǒu yǔ, nǐ qiānwàn bié wàng le dài sǎn huí jiā.",
+     "en": "So that is why. My phone says it will rain tomorrow too. You must not forget to take an umbrella home."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么着急？",
+     "py": "Nǚ de wèishénme zháojí?",
+     "en": "Why is the woman anxious?",
+     "opts": [
+      {
+       "zh": "下大雨，她没带伞",
+       "py": "Xià dà yǔ, tā méi dài sǎn"
+      },
+      {
+       "zh": "她要迟到了",
+       "py": "Tā yào chídào le"
+      },
+      {
+       "zh": "她的伞坏了",
+       "py": "Tā de sǎn huài le"
+      },
+      {
+       "zh": "她忘了带钥匙",
+       "py": "Tā wàng le dài yàoshi"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的有几把伞？",
+     "py": "Nán de yǒu jǐ bǎ sǎn?",
+     "en": "How many umbrellas does the man have?",
+     "opts": [
+      {
+       "zh": "两把",
+       "py": "Liǎng bǎ"
+      },
+      {
+       "zh": "一把",
+       "py": "Yì bǎ"
+      },
+      {
+       "zh": "三把",
+       "py": "Sān bǎ"
+      },
+      {
+       "zh": "没有伞",
+       "py": "Méiyǒu sǎn"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的什么时候还伞？",
+     "py": "Nǚ de shénme shíhou hái sǎn?",
+     "en": "When will the woman give the umbrella back?",
+     "opts": [
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      },
+      {
+       "zh": "今天晚上",
+       "py": "Jīntiān wǎnshang"
+      },
+      {
+       "zh": "下个星期",
+       "py": "Xià ge xīngqī"
+      },
+      {
+       "zh": "不用还",
+       "py": "Búyòng hái"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的为什么有两把伞？",
+     "py": "Nán de wèishénme yǒu liǎng bǎ sǎn?",
+     "en": "Why does the man have two umbrellas?",
+     "opts": [
+      {
+       "zh": "上次下雨又买了一把",
+       "py": "Shàngcì xiàyǔ yòu mǎi le yì bǎ"
+      },
+      {
+       "zh": "他喜欢买伞",
+       "py": "Tā xǐhuan mǎi sǎn"
+      },
+      {
+       "zh": "一把是同事的",
+       "py": "Yì bǎ shì tóngshì de"
+      },
+      {
+       "zh": "公司给的",
+       "py": "Gōngsī gěi de"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "不过",
+    "只好",
+    "原来",
+    "千万"
+   ],
+   "tf": [
+    {
+     "zh": "明天还会下雨。",
+     "py": "Míngtiān hái huì xiàyǔ.",
+     "en": "It will rain tomorrow too.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "男的借给女的那把伞是新的。",
+     "py": "Nán de jiè gěi nǚ de nà bǎ sǎn shì xīn de.",
+     "en": "The umbrella the man lends the woman is new.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的家离公司很近。",
+     "py": "Nán de jiā lí gōngsī hěn jìn.",
+     "en": "The man's home is close to the office.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "上次下雨男的没带伞。",
+     "py": "Shàngcì xiàyǔ nán de méi dài sǎn.",
+     "en": "Last time it rained the man had no umbrella."
+    },
+    {
+     "zh": "男的在超市又买了一把伞。",
+     "py": "Nán de zài chāoshì yòu mǎi le yì bǎ sǎn.",
+     "en": "The man buys another umbrella at the supermarket."
+    },
+    {
+     "zh": "男的借给女的一把伞。",
+     "py": "Nán de jiè gěi nǚ de yì bǎ sǎn.",
+     "en": "The man lends the woman an umbrella."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我只有一把伞，不能借你。",
+      "py": "Wǒ zhǐyǒu yì bǎ sǎn, bù néng jiè nǐ.",
+      "en": "I have only one umbrella; I cannot lend you one."
+     },
+     {
+      "zh": "我明天一定还给你。",
+      "py": "Wǒ míngtiān yídìng huángěi nǐ.",
+      "en": "I will be sure to give it back to you tomorrow."
+     },
+     {
+      "zh": "外面没下雨啊。",
+      "py": "Wàimiàn méi xiàyǔ a.",
+      "en": "It is not raining outside."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们最可能在哪儿？",
+     "py": "Tāmen zuì kěnéng zài nǎr?",
+     "en": "Where are they most likely to be?",
+     "opts": [
+      {
+       "zh": "公司",
+       "py": "Gōngsī"
+      },
+      {
+       "zh": "超市",
+       "py": "Chāoshì"
+      },
+      {
+       "zh": "家里",
+       "py": "Jiā lǐ"
+      },
+      {
+       "zh": "公园",
+       "py": "Gōngyuán"
+      }
+     ],
+     "line": [
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g4-25",
+     "opts": [
+      "g4-25",
+      "g4-24",
+      "g4-79",
+      "g4-60"
+     ],
+     "labels": [
+      "原来 and 本来",
+      "竟然",
+      "无A无B (无儿无女)",
+      "multiples with 倍 (两倍, 多了一倍)"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g4-38",
+     "opts": [
+      "g4-38",
+      "g4-73",
+      "g4-71",
+      "g4-36"
+     ],
+     "labels": [
+      "稍微 and 有点儿",
+      "在…方面 (when it comes to)",
+      "够…的 (really, quite)",
+      "仍然 and 仍"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-praise",
+   "lv": 4,
+   "title": "The manager liked it",
+   "scene": "Two colleagues talk after a meeting.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "今天开会的时候，经理表扬了你写的材料，说写得很有水平。",
+     "py": "Jīntiān kāihuì de shíhou, jīnglǐ biǎoyáng le nǐ xiě de cáiliào, shuō xiě de hěn yǒu shuǐpíng.",
+     "en": "In today's meeting the manager praised what you wrote. He said it was very well written."
+    },
+    {
+     "s": "女",
+     "zh": "真的吗？我写了一个星期，改了好几遍。",
+     "py": "Zhēn de ma? Wǒ xiě le yí ge xīngqī, gǎi le hǎo jǐ biàn.",
+     "en": "Really? I spent a week writing it and changed it several times."
+    },
+    {
+     "s": "男",
+     "zh": "所以你上个星期每天都加班啊。",
+     "py": "Suǒyǐ nǐ shàng ge xīngqī měitiān dōu jiābān a.",
+     "en": "So that is why you worked late every day last week."
+    },
+    {
+     "s": "女",
+     "zh": "是啊。不过里面有一些数字是小马帮我查的，我要谢谢他。",
+     "py": "Shì a. Búguò lǐmiàn yǒu yìxiē shùzì shì xiǎo mǎ bāng wǒ chá de, wǒ yào xièxie tā.",
+     "en": "Yes. But Xiao Ma looked up some of the numbers in it for me. I want to thank him."
+    },
+    {
+     "s": "男",
+     "zh": "经理还说，下个月想让你去参加一个重要的会议。",
+     "py": "Jīnglǐ hái shuō, xià ge yuè xiǎng ràng nǐ qù cānjiā yí ge zhòngyào de huìyì.",
+     "en": "The manager also said he would like you to go to an important meeting next month."
+    },
+    {
+     "s": "女",
+     "zh": "我担心自己经验不够。",
+     "py": "Wǒ dānxīn zìjǐ jīngyàn búgòu.",
+     "en": "I am worried I do not have enough experience."
+    },
+    {
+     "s": "男",
+     "zh": "别担心，通过这次的材料，大家都看到了你的能力。",
+     "py": "Bié dānxīn, tōngguò zhè cì de cáiliào, dàjiā dōu kàn dào le nǐ de nénglì.",
+     "en": "Do not worry. Through this piece of work everyone has seen what you can do."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "经理表扬了女的什么？",
+     "py": "Jīnglǐ biǎoyáng le nǚ de shénme?",
+     "en": "What did the manager praise the woman for?",
+     "opts": [
+      {
+       "zh": "材料写得好",
+       "py": "Cáiliào xiě de hǎo"
+      },
+      {
+       "zh": "每天加班",
+       "py": "Měitiān jiābān"
+      },
+      {
+       "zh": "开会说得好",
+       "py": "Kāihuì shuō de hǎo"
+      },
+      {
+       "zh": "帮了小马",
+       "py": "Bāng le xiǎo mǎ"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的写材料用了多长时间？",
+     "py": "Nǚ de xiě cáiliào yòng le duō cháng shíjiān?",
+     "en": "How long did the woman spend writing it?",
+     "opts": [
+      {
+       "zh": "一个星期",
+       "py": "Yí ge xīngqī"
+      },
+      {
+       "zh": "一个月",
+       "py": "Yí ge yuè"
+      },
+      {
+       "zh": "三天",
+       "py": "Sān tiān"
+      },
+      {
+       "zh": "两个星期",
+       "py": "Liǎng ge xīngqī"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "谁帮女的查了数字？",
+     "py": "Shéi bāng nǚ de chá le shùzì?",
+     "en": "Who looked up the numbers for the woman?",
+     "opts": [
+      {
+       "zh": "小马",
+       "py": "Xiǎo mǎ"
+      },
+      {
+       "zh": "男的",
+       "py": "Nán de"
+      },
+      {
+       "zh": "经理",
+       "py": "Jīnglǐ"
+      },
+      {
+       "zh": "她自己",
+       "py": "Tā zìjǐ"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的为什么担心？",
+     "py": "Nǚ de wèishénme dānxīn?",
+     "en": "Why is the woman worried?",
+     "opts": [
+      {
+       "zh": "怕经验不够",
+       "py": "Pà jīngyàn búgòu"
+      },
+      {
+       "zh": "怕材料写错了",
+       "py": "Pà cáiliào xiě cuò le"
+      },
+      {
+       "zh": "怕经理生气",
+       "py": "Pà jīnglǐ shēngqì"
+      },
+      {
+       "zh": "怕要加班",
+       "py": "Pà yào jiābān"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "表扬",
+    "材料",
+    "改",
+    "加班",
+    "不过",
+    "数字",
+    "经验",
+    "不够",
+    "通过",
+    "能力"
+   ],
+   "tf": [
+    {
+     "zh": "女的上个星期每天都加班。",
+     "py": "Nǚ de shàng ge xīngqī měitiān dōu jiābān.",
+     "en": "The woman worked late every day last week.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "材料是女的一个人完成的。",
+     "py": "Cáiliào shì nǚ de yí ge rén wánchéng de.",
+     "en": "The woman did it all by herself.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的在这家公司工作了三年。",
+     "py": "Nǚ de zài zhè jiā gōngsī gōngzuò le sān nián.",
+     "en": "The woman has worked at this company for three years.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的写了一个星期。",
+     "py": "Nǚ de xiě le yí ge xīngqī.",
+     "en": "The woman spends a week writing."
+    },
+    {
+     "zh": "经理在会上表扬了她写的材料。",
+     "py": "Jīnglǐ zài huì shàng biǎoyáng le tā xiě de cáiliào.",
+     "en": "The manager praises her work in the meeting."
+    },
+    {
+     "zh": "女的下个月去参加会议。",
+     "py": "Nǚ de xià ge yuè qù cānjiā huìyì.",
+     "en": "The woman goes to the meeting next month."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我只写了一天。",
+      "py": "Wǒ zhǐ xiě le yì tiān.",
+      "en": "I only spent a day on it."
+     },
+     {
+      "zh": "经理表扬了你写的材料。",
+      "py": "Jīnglǐ biǎoyáng le nǐ xiě de cáiliào.",
+      "en": "The manager praised what you wrote."
+     },
+     {
+      "zh": "我上个星期没加班。",
+      "py": "Wǒ shàng ge xīngqī méi jiābān.",
+      "en": "I did not work late last week."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的觉得女的怎么样？",
+     "py": "Nán de juéde nǚ de zěnmeyàng?",
+     "en": "What does the man think of the woman?",
+     "opts": [
+      {
+       "zh": "很有能力",
+       "py": "Hěn yǒu nénglì"
+      },
+      {
+       "zh": "经验很多",
+       "py": "Jīngyàn hěn duō"
+      },
+      {
+       "zh": "写得太慢",
+       "py": "Xiě de tài màn"
+      },
+      {
+       "zh": "不应该去开会",
+       "py": "Bù yīnggāi qù kāihuì"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g4-43",
+     "opts": [
+      "g4-43",
+      "g4-38",
+      "g4-31",
+      "g4-29"
+     ],
+     "labels": [
+      "通过",
+      "稍微 and 有点儿",
+      "差点儿",
+      "往往"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g4-10",
+     "opts": [
+      "g4-10",
+      "g4-50",
+      "g4-21",
+      "g4-19"
+     ],
+     "labels": [
+      "然而 and 不过",
+      "所有, 各 and 一切",
+      "赶快 and 赶紧",
+      "不得不 and 只好"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-catsit",
+   "lv": 4,
+   "title": "Look after my cat",
+   "scene": "A woman asks a neighbour for help while she is away.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我下个星期要出差五天，能不能请你帮我照顾一下我的猫？",
+     "py": "Wǒ xià ge xīngqī yào chūchāi wǔ tiān, néng bù néng qǐng nǐ bāng wǒ zhàogù yíxià wǒ de māo?",
+     "en": "I am going on a five-day work trip next week. Could I ask you to look after my cat?"
+    },
+    {
+     "s": "男",
+     "zh": "当然可以。要怎么照顾？",
+     "py": "Dāngrán kěyǐ. Yào zěnme zhàogù?",
+     "en": "Of course. How should I look after it?"
+    },
+    {
+     "s": "女",
+     "zh": "每天给它一些吃的，再加一点儿水就行。它很安静，不会给你找麻烦。",
+     "py": "Měitiān gěi tā yìxiē chī de, zài jiā yìdiǎnr shuǐ jiù xíng. Tā hěn ānjìng, bú huì gěi nǐ zhǎo máfan.",
+     "en": "Just give it some food and a little water every day. It is very quiet and will not cause you any trouble."
+    },
+    {
+     "s": "男",
+     "zh": "好。你家的钥匙呢？",
+     "py": "Hǎo. Nǐ jiā de yàoshi ne?",
+     "en": "Okay. What about your key?"
+    },
+    {
+     "s": "女",
+     "zh": "我走之前把钥匙给你。另外，如果有我的东西送来，麻烦你帮我收一下。",
+     "py": "Wǒ zǒu zhīqián bǎ yàoshi gěi nǐ. Lìngwài, rúguǒ yǒu wǒ de dōngxi sòng lái, máfan nǐ bāng wǒ shōu yíxià.",
+     "en": "I will give you the key before I go. Also, if anything is delivered for me, I would trouble you to take it in."
+    },
+    {
+     "s": "男",
+     "zh": "没问题。你去哪儿出差？",
+     "py": "Méi wèntí. Nǐ qù nǎr chūchāi?",
+     "en": "No problem. Where are you going for work?"
+    },
+    {
+     "s": "女",
+     "zh": "去南方的一个城市，那儿有一个很重要的会议。",
+     "py": "Qù nánfāng de yí ge chéngshì, nàr yǒu yí ge hěn zhòngyào de huìyì.",
+     "en": "A city in the south. There is a very important meeting there."
+    },
+    {
+     "s": "男",
+     "zh": "放心吧，你回来的时候，它一定还好好的。",
+     "py": "Fàngxīn ba, nǐ huílái de shíhou, tā yídìng hái hǎohǎo de.",
+     "en": "Relax. When you come back, it will be fine."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的要出差几天？",
+     "py": "Nǚ de yào chūchāi jǐ tiān?",
+     "en": "How many days will the woman be away?",
+     "opts": [
+      {
+       "zh": "五天",
+       "py": "Wǔ tiān"
+      },
+      {
+       "zh": "两天",
+       "py": "Liǎng tiān"
+      },
+      {
+       "zh": "一个星期",
+       "py": "Yí ge xīngqī"
+      },
+      {
+       "zh": "十天",
+       "py": "Shí tiān"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "要怎么给猫吃东西？",
+     "py": "Yào zěnme gěi māo chī dōngxi?",
+     "en": "How should the cat be fed?",
+     "opts": [
+      {
+       "zh": "每天给一些吃的和水",
+       "py": "Měitiān gěi yìxiē chī de hé shuǐ"
+      },
+      {
+       "zh": "两天给一次",
+       "py": "Liǎng tiān gěi yí cì"
+      },
+      {
+       "zh": "一个星期给一次",
+       "py": "Yí ge xīngqī gěi yí cì"
+      },
+      {
+       "zh": "不用给",
+       "py": "Búyòng gěi"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的什么时候把钥匙给男的？",
+     "py": "Nǚ de shénme shíhou bǎ yàoshi gěi nán de?",
+     "en": "When will the woman give the man the key?",
+     "opts": [
+      {
+       "zh": "走之前",
+       "py": "Zǒu zhīqián"
+      },
+      {
+       "zh": "回来以后",
+       "py": "Huílái yǐhòu"
+      },
+      {
+       "zh": "现在",
+       "py": "Xiànzài"
+      },
+      {
+       "zh": "下个星期五",
+       "py": "Xià ge xīngqīwǔ"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的还请男的帮什么忙？",
+     "py": "Nǚ de hái qǐng nán de bāng shénme máng?",
+     "en": "What else does the woman ask the man to do?",
+     "opts": [
+      {
+       "zh": "收送来的东西",
+       "py": "Shōu sòng lái de dōngxi"
+      },
+      {
+       "zh": "照顾花",
+       "py": "Zhàogù huā"
+      },
+      {
+       "zh": "打扫房间",
+       "py": "Dǎsǎo fángjiān"
+      },
+      {
+       "zh": "交水电费",
+       "py": "Jiāo shuǐ diàn fèi"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "出差",
+    "麻烦",
+    "钥匙",
+    "之前",
+    "另外",
+    "好好"
+   ],
+   "tf": [
+    {
+     "zh": "女的去南方出差。",
+     "py": "Nǚ de qù nánfāng chūchāi.",
+     "en": "The woman is going south for work.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "猫两天吃一次东西就行。",
+     "py": "Māo liǎng tiān chī yí cì dōngxi jiù xíng.",
+     "en": "The cat only needs food every two days.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的也养了一只猫。",
+     "py": "Nán de yě yǎng le yì zhī māo.",
+     "en": "The man has a cat too.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的把钥匙给男的。",
+     "py": "Nǚ de bǎ yàoshi gěi nán de.",
+     "en": "The woman gives the man the key."
+    },
+    {
+     "zh": "女的去南方出差。",
+     "py": "Nǚ de qù nánfāng chūchāi.",
+     "en": "The woman goes south for work."
+    },
+    {
+     "zh": "男的每天给猫吃的。",
+     "py": "Nán de měitiān gěi māo chī de.",
+     "en": "The man feeds the cat every day."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我下个星期要出差五天。",
+      "py": "Wǒ xià ge xīngqī yào chūchāi wǔ tiān.",
+      "en": "I am going away for work for five days next week."
+     },
+     {
+      "zh": "对不起，我没时间帮你。",
+      "py": "Duìbuqǐ, wǒ méi shíjiān bāng nǐ.",
+      "en": "Sorry, I have no time to help you."
+     },
+     {
+      "zh": "要怎么照顾？",
+      "py": "Yào zěnme zhàogù?",
+      "en": "How should I look after them?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们最可能是什么关系？",
+     "py": "Tāmen zuì kěnéng shì shénme guānxi?",
+     "en": "What is their most likely relationship?",
+     "opts": [
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "一起住的人",
+       "py": "Yìqǐ zhù de rén"
+      },
+      {
+       "zh": "医生和病人",
+       "py": "Yīshēng hé bìngrén"
+      }
+     ],
+     "line": [
+      3,
+      4
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g4-15",
+     "opts": [
+      "g4-15",
+      "g4-60",
+      "g4-17",
+      "g4-51"
+     ],
+     "labels": [
+      "另外 and 此外",
+      "multiples with 倍 (两倍, 多了一倍)",
+      "同时",
+      "许多, 大量, 部分, 全部 and 整个"
+     ]
+    },
+    {
+     "line": 7,
+     "pid": "g1-ba",
+     "opts": [
+      "g1-ba",
+      "g1-loc",
+      "g1-prog",
+      "g1-le2"
+     ],
+     "labels": [
+      "吧: suggesting, guessing",
+      "Positions: 上, 里, 外边 and where things are",
+      "在, 正在 and 呢: happening now",
+      "了 at the end: something has changed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-overtime",
+   "lv": 4,
+   "title": "Working late again",
+   "scene": "A woman calls her husband at eight in the evening.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你今天又要加班吗？都八点了。",
+     "py": "Nǐ jīntiān yòu yào jiābān ma? Dōu bā diǎn le.",
+     "en": "Are you working late again today? It is already eight o'clock."
+    },
+    {
+     "s": "男",
+     "zh": "是啊，明天要交一份材料，还有一部分没写完。",
+     "py": "Shì a, míngtiān yào jiāo yí fèn cáiliào, hái yǒu yí bùfen méi xiě wán.",
+     "en": "Yes. I have to hand in some documents tomorrow, and part of it is still not finished."
+    },
+    {
+     "s": "女",
+     "zh": "这个月你几乎每天都加班，身体受得了吗？",
+     "py": "Zhège yuè nǐ jīhū měitiān dōu jiābān, shēntǐ shòu de liǎo ma?",
+     "en": "You have worked late almost every day this month. Can your body take it?"
+    },
+    {
+     "s": "男",
+     "zh": "没办法，公司最近特别忙。等忙完这个月就好了。",
+     "py": "Méi bànfǎ, gōngsī zuìjìn tèbié máng. Děng máng wán zhège yuè jiù hǎo le.",
+     "en": "I have no choice. The company is especially busy lately. Once this month is over it will be fine."
+    },
+    {
+     "s": "女",
+     "zh": "那你吃晚饭了吗？",
+     "py": "Nà nǐ chī wǎnfàn le ma?",
+     "en": "Then have you had dinner?"
+    },
+    {
+     "s": "男",
+     "zh": "还没呢，一会儿随便吃一点儿面包吧。",
+     "py": "Hái méi ne, yíhuìr suíbiàn chī yìdiǎnr miànbāo ba.",
+     "en": "Not yet. I will just eat some bread in a while."
+    },
+    {
+     "s": "女",
+     "zh": "那怎么行？我给你送饭过去吧。",
+     "py": "Nà zěnme xíng? Wǒ gěi nǐ sòng fàn guòqù ba.",
+     "en": "How is that all right? I will bring you some food."
+    },
+    {
+     "s": "男",
+     "zh": "不用了，太远了。我十点以前一定回家。",
+     "py": "Búyòng le, tài yuǎn le. Wǒ shí diǎn yǐqián yídìng huí jiā.",
+     "en": "There is no need; it is too far. I will be home before ten for sure."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的为什么加班？",
+     "py": "Nán de wèishénme jiābān?",
+     "en": "Why is the man working late?",
+     "opts": [
+      {
+       "zh": "明天要交材料",
+       "py": "Míngtiān yào jiāo cáiliào"
+      },
+      {
+       "zh": "经理让他加班",
+       "py": "Jīnglǐ ràng tā jiābān"
+      },
+      {
+       "zh": "他想多赚钱",
+       "py": "Tā xiǎng duō zhuàn qián"
+      },
+      {
+       "zh": "他白天迟到了",
+       "py": "Tā báitiān chídào le"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个月男的加班多不多？",
+     "py": "Zhège yuè nán de jiābān duō bù duō?",
+     "en": "Has the man worked late a lot this month?",
+     "opts": [
+      {
+       "zh": "几乎每天都加班",
+       "py": "Jīhū měitiān dōu jiābān"
+      },
+      {
+       "zh": "只加了一两次",
+       "py": "Zhǐ jiā le yì liǎng cì"
+      },
+      {
+       "zh": "每个周末加班",
+       "py": "Měi ge zhōumò jiābān"
+      },
+      {
+       "zh": "从来不加班",
+       "py": "Cónglái bù jiābān"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的晚饭打算吃什么？",
+     "py": "Nán de wǎnfàn dǎsuan chī shénme?",
+     "en": "What does the man plan to have for dinner?",
+     "opts": [
+      {
+       "zh": "面包",
+       "py": "Miànbāo"
+      },
+      {
+       "zh": "女的做的饭",
+       "py": "Nǚ de zuò de fàn"
+      },
+      {
+       "zh": "面条",
+       "py": "Miàntiáo"
+      },
+      {
+       "zh": "他不吃",
+       "py": "Tā bù chī"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的说几点以前回家？",
+     "py": "Nán de shuō jǐ diǎn yǐqián huí jiā?",
+     "en": "Before what time does the man say he will be home?",
+     "opts": [
+      {
+       "zh": "十点",
+       "py": "Shí diǎn"
+      },
+      {
+       "zh": "八点",
+       "py": "Bā diǎn"
+      },
+      {
+       "zh": "九点",
+       "py": "Jiǔ diǎn"
+      },
+      {
+       "zh": "十一点",
+       "py": "Shíyī diǎn"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "加班",
+    "交",
+    "份",
+    "材料",
+    "部分",
+    "随便"
+   ],
+   "tf": [
+    {
+     "zh": "现在八点了。",
+     "py": "Xiànzài bā diǎn le.",
+     "en": "It is eight o'clock now.",
+     "a": "对",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "男的已经吃过晚饭了。",
+     "py": "Nán de yǐjīng chī guo wǎnfàn le.",
+     "en": "The man has already had dinner.",
+     "a": "错",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "男的每天开车上班。",
+     "py": "Nán de měitiān kāichē shàngbān.",
+     "en": "The man drives to work every day.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的这个月几乎每天加班。",
+     "py": "Nán de zhège yuè jīhū měitiān jiābān.",
+     "en": "The man works late almost every day this month."
+    },
+    {
+     "zh": "女的给男的打电话。",
+     "py": "Nǚ de gěi nán de dǎ diànhuà.",
+     "en": "The woman calls the man."
+    },
+    {
+     "zh": "男的十点以前回家。",
+     "py": "Nán de shí diǎn yǐqián huí jiā.",
+     "en": "The man gets home before ten."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我今天不加班，马上回家。",
+      "py": "Wǒ jīntiān bù jiābān, mǎshàng huí jiā.",
+      "en": "I am not working late today; I am coming home now."
+     },
+     {
+      "zh": "你今天又要加班吗？",
+      "py": "Nǐ jīntiān yòu yào jiābān ma?",
+      "en": "Are you working late again today?"
+     },
+     {
+      "zh": "这个月我只加了一次班。",
+      "py": "Zhège yuè wǒ zhǐ jiā le yí cì bān.",
+      "en": "I have only worked late once this month."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的对男的怎么样？",
+     "py": "Nǚ de duì nán de zěnmeyàng?",
+     "en": "How does the woman feel about the man?",
+     "opts": [
+      {
+       "zh": "很关心他",
+       "py": "Hěn guānxīn tā"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      },
+      {
+       "zh": "不关心他",
+       "py": "Bù guānxīn tā"
+      },
+      {
+       "zh": "想让他换工作",
+       "py": "Xiǎng ràng tā huàn gōngzuò"
+      }
+     ],
+     "line": [
+      2,
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g4-49",
+     "opts": [
+      "g4-49",
+      "g4-53",
+      "g4-39",
+      "g4-85"
+     ],
+     "labels": [
+      "任何 and 随便",
+      "互相 and 共同",
+      "多么",
+      "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g4-51",
+     "opts": [
+      "g4-51",
+      "g4-6",
+      "g4-66",
+      "g4-27"
+     ],
+     "labels": [
+      "许多, 大量, 部分, 全部 and 整个",
+      "既然…就…",
+      "passive with 叫 / 让 (自行车让朋友借走了)",
+      "从来 + 不 / 没"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-sofa",
+   "lv": 4,
+   "title": "Twice the price",
+   "scene": "A couple choose a sofa in a shop.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看这个沙发怎么样？颜色很适合我们家的客厅。",
+     "py": "Nǐ kàn zhège shāfā zěnmeyàng? Yánsè hěn shìhé wǒmen jiā de kètīng.",
+     "en": "What do you think of this sofa? The colour suits our living room."
+    },
+    {
+     "s": "男",
+     "zh": "好看是好看，可是太大了，我们的客厅放不下。",
+     "py": "Hǎokàn shì hǎokàn, kěshì tài dà le, wǒmen de kètīng fàng bú xià.",
+     "en": "It is nice, but it is too big. It will not fit in our living room."
+    },
+    {
+     "s": "女",
+     "zh": "那边那个小一点儿的呢？",
+     "py": "Nàbiān nàge xiǎo yìdiǎnr de ne?",
+     "en": "What about the smaller one over there?"
+    },
+    {
+     "s": "男",
+     "zh": "大小正合适，不过价格比这个贵了一倍。",
+     "py": "Dàxiǎo zhèng héshì, búguò jiàgé bǐ zhège guì le yí bèi.",
+     "en": "The size is just right, but the price is twice as much as this one."
+    },
+    {
+     "s": "女",
+     "zh": "我问问……他们说这个周末买可以打折。",
+     "py": "Wǒ wènwen...... Tāmen shuō zhège zhōumò mǎi kěyǐ dǎzhé.",
+     "en": "Let me ask... They say if we buy it this weekend, there is a discount."
+    },
+    {
+     "s": "男",
+     "zh": "打折以后也比这个贵不少。",
+     "py": "Dǎzhé yǐhòu yě bǐ zhège guì bù shǎo.",
+     "en": "Even with the discount it is a lot more expensive than this one."
+    },
+    {
+     "s": "女",
+     "zh": "可是质量好，至少能用十年。",
+     "py": "Kěshì zhìliàng hǎo, zhìshǎo néng yòng shí nián.",
+     "en": "But the quality is good. It will last at least ten years."
+    },
+    {
+     "s": "男",
+     "zh": "你说得也对。那我们周末再来买吧。",
+     "py": "Nǐ shuō de yě duì. Nà wǒmen zhōumò zài lái mǎi ba.",
+     "en": "You are right too. Then let us come back and buy it at the weekend."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "第一个沙发有什么问题？",
+     "py": "Dì yī ge shāfā yǒu shénme wèntí?",
+     "en": "What is wrong with the first sofa?",
+     "opts": [
+      {
+       "zh": "太大了",
+       "py": "Tài dà le"
+      },
+      {
+       "zh": "太贵了",
+       "py": "Tài guì le"
+      },
+      {
+       "zh": "颜色不好",
+       "py": "Yánsè bù hǎo"
+      },
+      {
+       "zh": "质量不好",
+       "py": "Zhìliàng bù hǎo"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "小一点儿的沙发价格怎么样？",
+     "py": "Xiǎo yìdiǎnr de shāfā jiàgé zěnmeyàng?",
+     "en": "How is the price of the smaller sofa?",
+     "opts": [
+      {
+       "zh": "贵了一倍",
+       "py": "Guì le yí bèi"
+      },
+      {
+       "zh": "便宜一半",
+       "py": "Piányi yíbàn"
+      },
+      {
+       "zh": "一样",
+       "py": "Yíyàng"
+      },
+      {
+       "zh": "贵一点儿",
+       "py": "Guì yìdiǎnr"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "什么时候买可以打折？",
+     "py": "Shénme shíhou mǎi kěyǐ dǎzhé?",
+     "en": "When can they get a discount?",
+     "opts": [
+      {
+       "zh": "这个周末",
+       "py": "Zhège zhōumò"
+      },
+      {
+       "zh": "今天",
+       "py": "Jīntiān"
+      },
+      {
+       "zh": "下个月",
+       "py": "Xià ge yuè"
+      },
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们打算什么时候买？",
+     "py": "Tāmen dǎsuan shénme shíhou mǎi?",
+     "en": "When are they planning to buy it?",
+     "opts": [
+      {
+       "zh": "周末",
+       "py": "Zhōumò"
+      },
+      {
+       "zh": "今天",
+       "py": "Jīntiān"
+      },
+      {
+       "zh": "下个月",
+       "py": "Xià ge yuè"
+      },
+      {
+       "zh": "不买了",
+       "py": "Bù mǎi le"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "适合",
+    "客厅",
+    "不过",
+    "价格",
+    "倍",
+    "打折",
+    "质量",
+    "至少"
+   ],
+   "tf": [
+    {
+     "zh": "小一点儿的沙发质量很好。",
+     "py": "Xiǎo yìdiǎnr de shāfā zhìliàng hěn hǎo.",
+     "en": "The smaller sofa is good quality.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "他们今天就买了沙发。",
+     "py": "Tāmen jīntiān jiù mǎi le shāfā.",
+     "en": "They bought the sofa today.",
+     "a": "错",
+     "line": [
+      7
+     ]
+    },
+    {
+     "zh": "他们刚搬了新家。",
+     "py": "Tāmen gāng bān le xīn jiā.",
+     "en": "They have just moved house.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "他们看了第一个沙发。",
+     "py": "Tāmen kàn le dì yī ge shāfā.",
+     "en": "They look at the first sofa."
+    },
+    {
+     "zh": "女的问了打折的事。",
+     "py": "Nǚ de wèn le dǎzhé de shì.",
+     "en": "The woman asks about a discount."
+    },
+    {
+     "zh": "他们周末来买沙发。",
+     "py": "Tāmen zhōumò lái mǎi shāfā.",
+     "en": "They come back at the weekend to buy the sofa."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "你看这个沙发怎么样？",
+      "py": "Nǐ kàn zhège shāfā zěnmeyàng?",
+      "en": "What do you think of this sofa?"
+     },
+     {
+      "zh": "我们的客厅很大，放得下。",
+      "py": "Wǒmen de kètīng hěn dà, fàng de xià.",
+      "en": "Our living room is big; it will fit."
+     },
+     {
+      "zh": "那边没有沙发啊。",
+      "py": "Nàbiān méiyǒu shāfā a.",
+      "en": "There is no sofa over there."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么同意了？",
+     "py": "Nán de wèishénme tóngyì le?",
+     "en": "Why does the man agree?",
+     "opts": [
+      {
+       "zh": "女的说得对",
+       "py": "Nǚ de shuō de duì"
+      },
+      {
+       "zh": "沙发便宜了",
+       "py": "Shāfā piányi le"
+      },
+      {
+       "zh": "他喜欢那个颜色",
+       "py": "Tā xǐhuan nàge yánsè"
+      },
+      {
+       "zh": "他不想再找了",
+       "py": "Tā bù xiǎng zài zhǎo le"
+      }
+     ],
+     "line": [
+      6,
+      7
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 3,
+     "pid": "g4-10",
+     "opts": [
+      "g4-10",
+      "g4-70",
+      "g4-71",
+      "g4-91"
+     ],
+     "labels": [
+      "然而 and 不过",
+      "double negatives for emphasis (没有人不喜欢)",
+      "够…的 (really, quite)",
+      "X也得X，不X也得X (like it or not)"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g4-32",
+     "opts": [
+      "g4-32",
+      "g4-63",
+      "g4-62",
+      "g4-85"
+     ],
+     "labels": [
+      "至少, 左右 and 大约",
+      "不仅 / 不光…，还 / 而且… (not only … but also)",
+      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)",
+      "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-graduate",
+   "lv": 4,
+   "title": "Work or study?",
+   "scene": "Two students talk about what to do after graduating.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "马上就要毕业了，你找到工作了吗？",
+     "py": "Mǎshàng jiù yào bìyè le, nǐ zhǎo dào gōngzuò le ma?",
+     "en": "We are about to graduate. Have you found a job?"
+    },
+    {
+     "s": "女",
+     "zh": "还没有。我在考虑是先工作还是继续读研究生。",
+     "py": "Hái méiyǒu. Wǒ zài kǎolǜ shì xiān gōngzuò háishi jìxù dú yánjiūshēng.",
+     "en": "Not yet. I am thinking about whether to work first or carry on with graduate study."
+    },
+    {
+     "s": "男",
+     "zh": "我觉得先工作几年比较好，多一些经验。",
+     "py": "Wǒ juéde xiān gōngzuò jǐ nián bǐjiào hǎo, duō yìxiē jīngyàn.",
+     "en": "I think it is better to work a few years first and get more experience."
+    },
+    {
+     "s": "女",
+     "zh": "可是我父母希望我读研究生，他们说读完研究生更好找工作。",
+     "py": "Kěshì wǒ fùmǔ xīwàng wǒ dú yánjiūshēng, tāmen shuō dú wán yánjiūshēng gèng hǎo zhǎo gōngzuò.",
+     "en": "But my parents hope I will do graduate study. They say it is easier to find work after that."
+    },
+    {
+     "s": "男",
+     "zh": "那你自己呢？",
+     "py": "Nà nǐ zìjǐ ne?",
+     "en": "And what about you?"
+    },
+    {
+     "s": "女",
+     "zh": "说真的，我对研究不太感兴趣，我更想早一点儿自己赚钱。",
+     "py": "Shuō zhēn de, wǒ duì yánjiū bú tài gǎnxìngqù, wǒ gèng xiǎng zǎo yìdiǎnr zìjǐ zhuàn qián.",
+     "en": "To be honest, I am not very interested in research. I would rather earn my own money sooner."
+    },
+    {
+     "s": "男",
+     "zh": "那就跟父母好好谈谈，最后还是要你自己决定。",
+     "py": "Nà jiù gēn fùmǔ hǎohǎo tántan, zuìhòu háishi yào nǐ zìjǐ juédìng.",
+     "en": "Then have a good talk with your parents. In the end it is your decision."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的找到工作了吗？",
+     "py": "Nǚ de zhǎo dào gōngzuò le ma?",
+     "en": "Has the woman found a job?",
+     "opts": [
+      {
+       "zh": "还没有",
+       "py": "Hái méiyǒu"
+      },
+      {
+       "zh": "找到了",
+       "py": "Zhǎo dào le"
+      },
+      {
+       "zh": "她不想找",
+       "py": "Tā bù xiǎng zhǎo"
+      },
+      {
+       "zh": "快找到了",
+       "py": "Kuài zhǎo dào le"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得女的应该怎么做？",
+     "py": "Nán de juéde nǚ de yīnggāi zěnme zuò?",
+     "en": "What does the man think the woman should do?",
+     "opts": [
+      {
+       "zh": "先工作几年",
+       "py": "Xiān gōngzuò jǐ nián"
+      },
+      {
+       "zh": "读研究生",
+       "py": "Dú yánjiūshēng"
+      },
+      {
+       "zh": "出国",
+       "py": "Chūguó"
+      },
+      {
+       "zh": "听父母的",
+       "py": "Tīng fùmǔ de"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的父母希望她做什么？",
+     "py": "Nǚ de fùmǔ xīwàng tā zuò shénme?",
+     "en": "What do the woman's parents hope she will do?",
+     "opts": [
+      {
+       "zh": "读研究生",
+       "py": "Dú yánjiūshēng"
+      },
+      {
+       "zh": "先工作",
+       "py": "Xiān gōngzuò"
+      },
+      {
+       "zh": "回家",
+       "py": "Huí jiā"
+      },
+      {
+       "zh": "出国",
+       "py": "Chūguó"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的自己更想做什么？",
+     "py": "Nǚ de zìjǐ gèng xiǎng zuò shénme?",
+     "en": "What would the woman herself rather do?",
+     "opts": [
+      {
+       "zh": "早一点儿自己赚钱",
+       "py": "Zǎo yìdiǎnr zìjǐ zhuàn qián"
+      },
+      {
+       "zh": "读研究生",
+       "py": "Dú yánjiūshēng"
+      },
+      {
+       "zh": "出国旅游",
+       "py": "Chūguó lǚyóu"
+      },
+      {
+       "zh": "当老师",
+       "py": "Dāng lǎoshī"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "毕业",
+    "考虑",
+    "继续",
+    "研究生",
+    "经验",
+    "父母",
+    "研究",
+    "赚",
+    "好好",
+    "谈"
+   ],
+   "tf": [
+    {
+     "zh": "他们快要毕业了。",
+     "py": "Tāmen kuàiyào bìyè le.",
+     "en": "They are about to graduate.",
+     "a": "对",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "女的对研究很感兴趣。",
+     "py": "Nǚ de duì yánjiū hěn gǎnxìngqù.",
+     "en": "The woman is very interested in research.",
+     "a": "错",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "男的已经找到工作了。",
+     "py": "Nán de yǐjīng zhǎo dào gōngzuò le.",
+     "en": "The man has already found a job.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的问女的找到工作了吗。",
+     "py": "Nán de wèn nǚ de zhǎo dào gōngzuò le ma.",
+     "en": "The man asks if the woman has found a job."
+    },
+    {
+     "zh": "女的说父母希望她读研究生。",
+     "py": "Nǚ de shuō fùmǔ xīwàng tā dú yánjiūshēng.",
+     "en": "The woman says her parents want her to do graduate study."
+    },
+    {
+     "zh": "男的让她跟父母好好谈谈。",
+     "py": "Nán de ràng tā gēn fùmǔ hǎohǎo tántan.",
+     "en": "The man tells her to have a good talk with her parents."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "你找到工作了吗？",
+      "py": "Nǐ zhǎo dào gōngzuò le ma?",
+      "en": "Have you found a job?"
+     },
+     {
+      "zh": "我父母希望我读研究生。",
+      "py": "Wǒ fùmǔ xīwàng wǒ dú yánjiūshēng.",
+      "en": "My parents hope I will do graduate study."
+     },
+     {
+      "zh": "那你就先工作吧，你父母也同意。",
+      "py": "Nà nǐ jiù xiān gōngzuò ba, nǐ fùmǔ yě tóngyì.",
+      "en": "Then work first; your parents agree too."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的最可能先做什么？",
+     "py": "Nǚ de zuì kěnéng xiān zuò shénme?",
+     "en": "What is the woman most likely to do first?",
+     "opts": [
+      {
+       "zh": "跟父母谈谈",
+       "py": "Gēn fùmǔ tántan"
+      },
+      {
+       "zh": "马上出国",
+       "py": "Mǎshàng chūguó"
+      },
+      {
+       "zh": "去当老师",
+       "py": "Qù dāng lǎoshī"
+      },
+      {
+       "zh": "去读研究生",
+       "py": "Qù dú yánjiūshēng"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g4-37",
+     "opts": [
+      "g4-37",
+      "g4-54",
+      "g4-1",
+      "g4-9"
+     ],
+     "labels": [
+      "重新, 继续 and 最终",
+      "之前, 之后, 之间 and 当时",
+      "连…也 / 都…",
+      "于是"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g1-xiang",
+     "opts": [
+      "g1-xiang",
+      "g1-qword",
+      "g1-youdianr",
+      "g1-give"
+     ],
+     "labels": [
+      "想: want to",
+      "Question words: 什么, 谁, 哪儿, 几, 多少",
+      "有点儿 (a bit, and not in a good way)",
+      "Giving and asking: 给 and 问"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-driving",
+   "lv": 4,
+   "title": "Too nervous to park",
+   "scene": "A woman talks about her driving test.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "听说你在学开车？学得怎么样了？",
+     "py": "Tīngshuō nǐ zài xué kāichē? Xué de zěnmeyàng le?",
+     "en": "I hear you are learning to drive? How is it going?"
+    },
+    {
+     "s": "女",
+     "zh": "别提了，昨天的考试又没有通过。",
+     "py": "Bié tí le, zuótiān de kǎoshì yòu méiyǒu tōngguò.",
+     "en": "Do not ask. I failed the test again yesterday."
+    },
+    {
+     "s": "男",
+     "zh": "怎么回事？是哪儿出问题了？",
+     "py": "Zěnme huí shì? Shì nǎr chū wèntí le?",
+     "en": "What happened? What went wrong?"
+    },
+    {
+     "s": "女",
+     "zh": "停车的时候太紧张，停了好几次都没停好。",
+     "py": "Tíngchē de shíhou tài jǐnzhāng, tíng le hǎo jǐ cì dōu méi tíng hǎo.",
+     "en": "When I was parking I was too nervous. I tried several times and still did not park properly."
+    },
+    {
+     "s": "男",
+     "zh": "刚开始学的人往往都这样，多练习就好了。",
+     "py": "Gāng kāishǐ xué de rén wǎngwǎng dōu zhèyàng, duō liànxí jiù hǎo le.",
+     "en": "People who are just learning are often like that. More practice and you will be fine."
+    },
+    {
+     "s": "女",
+     "zh": "我已经练了两个月了。老师说我开得没问题，就是心里太紧张。",
+     "py": "Wǒ yǐjīng liàn le liǎng ge yuè le. Lǎoshī shuō wǒ kāi de méi wèntí, jiùshì xīnlǐ tài jǐnzhāng.",
+     "en": "I have practised for two months already. My teacher says there is no problem with my driving; I am just too nervous."
+    },
+    {
+     "s": "男",
+     "zh": "那下次考试以前好好休息，别想太多。",
+     "py": "Nà xiàcì kǎoshì yǐqián hǎohǎo xiūxi, bié xiǎng tài duō.",
+     "en": "Then rest well before the next test, and do not think about it too much."
+    },
+    {
+     "s": "女",
+     "zh": "下次考试在两个星期以后，希望能顺利通过。",
+     "py": "Xiàcì kǎoshì zài liǎng ge xīngqī yǐhòu, xīwàng néng shùnlì tōngguò.",
+     "en": "The next test is in two weeks. I hope I can pass it smoothly."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的昨天考试怎么样？",
+     "py": "Nǚ de zuótiān kǎoshì zěnmeyàng?",
+     "en": "How did the woman's test go yesterday?",
+     "opts": [
+      {
+       "zh": "没通过",
+       "py": "Méi tōngguò"
+      },
+      {
+       "zh": "通过了",
+       "py": "Tōngguò le"
+      },
+      {
+       "zh": "她没去考",
+       "py": "Tā méi qù kǎo"
+      },
+      {
+       "zh": "考得很好",
+       "py": "Kǎo de hěn hǎo"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的什么时候出了问题？",
+     "py": "Nǚ de shénme shíhou chū le wèntí?",
+     "en": "When did the woman have a problem?",
+     "opts": [
+      {
+       "zh": "停车的时候",
+       "py": "Tíngchē de shíhou"
+      },
+      {
+       "zh": "开得太快的时候",
+       "py": "Kāi de tài kuài de shíhou"
+      },
+      {
+       "zh": "下雨的时候",
+       "py": "Xiàyǔ de shíhou"
+      },
+      {
+       "zh": "晚上开车的时候",
+       "py": "Wǎnshang kāichē de shíhou"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的学了多长时间了？",
+     "py": "Nǚ de xué le duō cháng shíjiān le?",
+     "en": "How long has the woman been learning?",
+     "opts": [
+      {
+       "zh": "两个月",
+       "py": "Liǎng ge yuè"
+      },
+      {
+       "zh": "两个星期",
+       "py": "Liǎng ge xīngqī"
+      },
+      {
+       "zh": "一个月",
+       "py": "Yí ge yuè"
+      },
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "下次考试是什么时候？",
+     "py": "Xiàcì kǎoshì shì shénme shíhou?",
+     "en": "When is the next test?",
+     "opts": [
+      {
+       "zh": "两个星期以后",
+       "py": "Liǎng ge xīngqī yǐhòu"
+      },
+      {
+       "zh": "两个月以后",
+       "py": "Liǎng ge yuè yǐhòu"
+      },
+      {
+       "zh": "下个星期",
+       "py": "Xià ge xīngqī"
+      },
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "提",
+    "通过",
+    "停车",
+    "紧张",
+    "停",
+    "往往",
+    "就是",
+    "好好",
+    "顺利"
+   ],
+   "tf": [
+    {
+     "zh": "女的不是第一次考试。",
+     "py": "Nǚ de bú shì dì yī cì kǎoshì.",
+     "en": "It was not the woman's first test.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "老师说她开车开得不好。",
+     "py": "Lǎoshī shuō tā kāichē kāi de bù hǎo.",
+     "en": "Her teacher says her driving is not good.",
+     "a": "错",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "女的买了新车。",
+     "py": "Nǚ de mǎi le xīn chē.",
+     "en": "The woman has bought a new car.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的学了两个月开车。",
+     "py": "Nǚ de xué le liǎng ge yuè kāichē.",
+     "en": "The woman learns to drive for two months."
+    },
+    {
+     "zh": "女的昨天考试没通过。",
+     "py": "Nǚ de zuótiān kǎoshì méi tōngguò.",
+     "en": "The woman does not pass her test yesterday."
+    },
+    {
+     "zh": "女的两个星期以后再考。",
+     "py": "Nǚ de liǎng ge xīngqī yǐhòu zài kǎo.",
+     "en": "The woman takes it again in two weeks."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我昨天通过了！",
+      "py": "Wǒ zuótiān tōngguò le!",
+      "en": "I passed yesterday!"
+     },
+     {
+      "zh": "你学得怎么样了？",
+      "py": "Nǐ xué de zěnmeyàng le?",
+      "en": "How is your learning going?"
+     },
+     {
+      "zh": "我还没开始学。",
+      "py": "Wǒ hái méi kāishǐ xué.",
+      "en": "I have not started learning yet."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的最大的问题是什么？",
+     "py": "Nǚ de zuì dà de wèntí shì shénme?",
+     "en": "What is the woman's biggest problem?",
+     "opts": [
+      {
+       "zh": "太紧张",
+       "py": "Tài jǐnzhāng"
+      },
+      {
+       "zh": "开得不好",
+       "py": "Kāi de bù hǎo"
+      },
+      {
+       "zh": "不认识路",
+       "py": "Bú rènshi lù"
+      },
+      {
+       "zh": "练得太少",
+       "py": "Liàn de tài shǎo"
+      }
+     ],
+     "line": [
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 4
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g4-29",
+     "opts": [
+      "g4-29",
+      "g4-30",
+      "g4-7",
+      "g4-1"
+     ],
+     "labels": [
+      "往往",
+      "偶尔, 不断 and 老是",
+      "否则",
+      "连…也 / 都…"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g4-43",
+     "opts": [
+      "g4-43",
+      "g4-4",
+      "g4-49",
+      "g4-77"
+     ],
+     "labels": [
+      "通过",
+      "不管 / 无论…都…",
+      "任何 and 随便",
+      "不…也… (我不睡觉也要写完)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-beach",
+   "lv": 4,
+   "title": "Thirty-five degrees",
+   "scene": "A couple plan a trip to the sea.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "手机上说周末气温很高，非常热，我们还去海边吗？",
+     "py": "Shǒujī shàng shuō zhōumò qìwēn hěn gāo, fēicháng rè, wǒmen hái qù hǎibiān ma?",
+     "en": "My phone says it will be very hot at the weekend. Are we still going to the sea?"
+    },
+    {
+     "s": "男",
+     "zh": "去啊，正好可以游泳。",
+     "py": "Qù a, zhènghǎo kěyǐ yóuyǒng.",
+     "en": "Of course. It is perfect for swimming."
+    },
+    {
+     "s": "女",
+     "zh": "可是太阳太大了，上次回来以后，我的脸疼了好几天。",
+     "py": "Kěshì tàiyáng tài dà le, shàngcì huílái yǐhòu, wǒ de liǎn téng le hǎo jǐ tiān.",
+     "en": "But the sun is too strong. Last time, after we came back, my face hurt for days."
+    },
+    {
+     "s": "男",
+     "zh": "那我们早上就去，中午最热的时候在宾馆休息，下午四点以后再去海边。",
+     "py": "Nà wǒmen zǎoshang jiù qù, zhōngwǔ zuì rè de shíhou zài bīnguǎn xiūxi, xiàwǔ sì diǎn yǐhòu zài qù hǎibiān.",
+     "en": "Then let us go in the morning, rest at the hotel at noon when it is hottest, and go back to the sea after four in the afternoon."
+    },
+    {
+     "s": "女",
+     "zh": "这个办法不错。我再带上帽子。",
+     "py": "Zhège bànfǎ búcuò. Wǒ zài dài shàng màozi.",
+     "en": "That is a good plan. I will take a hat too."
+    },
+    {
+     "s": "男",
+     "zh": "天这么热，一定要多喝水。",
+     "py": "Tiān zhème rè, yídìng yào duō hē shuǐ.",
+     "en": "In this heat we must drink a lot of water."
+    },
+    {
+     "s": "女",
+     "zh": "对了，手机上还说，星期天下午可能会下大雨。",
+     "py": "Duì le, shǒujī shàng hái shuō, xīngqītiān xiàwǔ kěnéng huì xià dà yǔ.",
+     "en": "Oh, my phone also says it may rain heavily on Sunday afternoon."
+    },
+    {
+     "s": "男",
+     "zh": "那我们星期天上午就回来。",
+     "py": "Nà wǒmen xīngqītiān shàngwǔ jiù huílái.",
+     "en": "Then we will come back on Sunday morning."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "周末天气怎么样？",
+     "py": "Zhōumò tiānqì zěnmeyàng?",
+     "en": "What will the weather be like at the weekend?",
+     "opts": [
+      {
+       "zh": "非常热",
+       "py": "Fēicháng rè"
+      },
+      {
+       "zh": "很冷",
+       "py": "Hěn lěng"
+      },
+      {
+       "zh": "下大雨",
+       "py": "Xià dà yǔ"
+      },
+      {
+       "zh": "很凉快",
+       "py": "Hěn liángkuai"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的上次去海边怎么了？",
+     "py": "Nǚ de shàngcì qù hǎibiān zěnme le?",
+     "en": "What happened to the woman last time at the sea?",
+     "opts": [
+      {
+       "zh": "脸疼了好几天",
+       "py": "Liǎn téng le hǎo jǐ tiān"
+      },
+      {
+       "zh": "生病了",
+       "py": "Shēngbìng le"
+      },
+      {
+       "zh": "丢了东西",
+       "py": "Diū le dōngxi"
+      },
+      {
+       "zh": "没游泳",
+       "py": "Méi yóuyǒng"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "中午他们打算做什么？",
+     "py": "Zhōngwǔ tāmen dǎsuan zuò shénme?",
+     "en": "What do they plan to do at noon?",
+     "opts": [
+      {
+       "zh": "在宾馆休息",
+       "py": "Zài bīnguǎn xiūxi"
+      },
+      {
+       "zh": "游泳",
+       "py": "Yóuyǒng"
+      },
+      {
+       "zh": "吃饭",
+       "py": "Chī fàn"
+      },
+      {
+       "zh": "回家",
+       "py": "Huí jiā"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "他们什么时候回来？",
+     "py": "Tāmen shénme shíhou huílái?",
+     "en": "When will they come back?",
+     "opts": [
+      {
+       "zh": "星期天上午",
+       "py": "Xīngqītiān shàngwǔ"
+      },
+      {
+       "zh": "星期天下午",
+       "py": "Xīngqītiān xiàwǔ"
+      },
+      {
+       "zh": "星期六晚上",
+       "py": "Xīngqīliù wǎnshang"
+      },
+      {
+       "zh": "星期一",
+       "py": "Xīngqīyī"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "气温",
+    "正好",
+    "帽子"
+   ],
+   "tf": [
+    {
+     "zh": "星期天下午可能会下大雨。",
+     "py": "Xīngqītiān xiàwǔ kěnéng huì xià dà yǔ.",
+     "en": "It may rain heavily on Sunday afternoon.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "他们打算中午去游泳。",
+     "py": "Tāmen dǎsuan zhōngwǔ qù yóuyǒng.",
+     "en": "They plan to swim at noon.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "他们开车去海边。",
+     "py": "Tāmen kāichē qù hǎibiān.",
+     "en": "They are driving to the sea.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "他们早上就去海边。",
+     "py": "Tāmen zǎoshang jiù qù hǎibiān.",
+     "en": "They go to the sea in the morning."
+    },
+    {
+     "zh": "中午在宾馆休息。",
+     "py": "Zhōngwǔ zài bīnguǎn xiūxi.",
+     "en": "They rest at the hotel at noon."
+    },
+    {
+     "zh": "下午四点以后再去海边。",
+     "py": "Xiàwǔ sì diǎn yǐhòu zài qù hǎibiān.",
+     "en": "They go back to the sea after four in the afternoon."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "周末很凉快，不用担心。",
+      "py": "Zhōumò hěn liángkuai, búyòng dānxīn.",
+      "en": "It will be cool at the weekend; do not worry."
+     },
+     {
+      "zh": "去啊，正好可以游泳。",
+      "py": "Qù a, zhènghǎo kěyǐ yóuyǒng.",
+      "en": "Of course; it is perfect for swimming."
+     },
+     {
+      "zh": "上次你的脸一点儿也没疼。",
+      "py": "Shàngcì nǐ de liǎn yìdiǎnr yě méi téng.",
+      "en": "Last time your face did not hurt at all."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的为什么不太想去？",
+     "py": "Nǚ de wèishénme bú tài xiǎng qù?",
+     "en": "Why is the woman not keen to go?",
+     "opts": [
+      {
+       "zh": "怕太阳太大",
+       "py": "Pà tàiyáng tài dà"
+      },
+      {
+       "zh": "不会游泳",
+       "py": "Bú huì yóuyǒng"
+      },
+      {
+       "zh": "海边太远",
+       "py": "Hǎibiān tài yuǎn"
+      },
+      {
+       "zh": "没有时间",
+       "py": "Méiyǒu shíjiān"
+      }
+     ],
+     "line": [
+      2
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g3-36",
+     "opts": [
+      "g3-36",
+      "g3-34",
+      "g3-51",
+      "g3-74"
+     ],
+     "labels": [
+      "以前 and 以后",
+      "verb + 了 + duration",
+      "approximate numbers (两三个, 七八个), 以上 and 以下",
+      "results 到, 住, 走 (买到, 记住, 拿走)"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g1-keyi",
+     "opts": [
+      "g1-keyi",
+      "g1-neng",
+      "g1-yixie",
+      "g1-he"
+     ],
+     "labels": [
+      "可以: may",
+      "能: be able to",
+      "一点儿, 一些 and 有的",
+      "和: and"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-lastbus",
+   "lv": 4,
+   "title": "Five minutes too late",
+   "scene": "A man misses the last bus after a dinner.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "完了，最后一班车十一点就走了，我来晚了五分钟。",
+     "py": "Wán le, zuìhòu yì bān chē shíyī diǎn jiù zǒu le, wǒ lái wǎn le wǔ fēnzhōng.",
+     "en": "Oh no, the last bus left at eleven. I am five minutes late."
+    },
+    {
+     "s": "女",
+     "zh": "那你怎么回去？",
+     "py": "Nà nǐ zěnme huíqù?",
+     "en": "Then how will you get back?"
+    },
+    {
+     "s": "男",
+     "zh": "只好打车了。从这儿到我家，打车要一百多块。",
+     "py": "Zhǐhǎo dǎchē le. Cóng zhèr dào wǒ jiā, dǎchē yào yì bǎi duō kuài.",
+     "en": "I will have to take a taxi. From here to my place a taxi costs over 100 kuai."
+    },
+    {
+     "s": "女",
+     "zh": "这么贵！要不你今天晚上住我这儿吧，客厅有沙发。",
+     "py": "Zhème guì! Yào bù nǐ jīntiān wǎnshang zhù wǒ zhèr ba, kètīng yǒu shāfā.",
+     "en": "So expensive! You stay at my place tonight. There is a sofa in the living room."
+    },
+    {
+     "s": "男",
+     "zh": "那太麻烦你了。",
+     "py": "Nà tài máfan nǐ le.",
+     "en": "That is too much trouble for you."
+    },
+    {
+     "s": "女",
+     "zh": "有什么麻烦的？我们是老同学了。明天早上我们一起去公司。",
+     "py": "Yǒu shénme máfan de? Wǒmen shì lǎo tóngxué le. Míngtiān zǎoshang wǒmen yìqǐ qù gōngsī.",
+     "en": "What trouble? We are old classmates. Tomorrow morning we will go to the office together."
+    },
+    {
+     "s": "男",
+     "zh": "那好吧。早知道今天就不喝这么多了。",
+     "py": "Nà hǎo ba. Zǎo zhīdào jīntiān jiù bù hē zhème duō le.",
+     "en": "All right then. If I had known, I would not have had so much to drink today."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "最后一班车几点走的？",
+     "py": "Zuìhòu yì bān chē jǐ diǎn zǒu de?",
+     "en": "What time did the last bus leave?",
+     "opts": [
+      {
+       "zh": "十一点",
+       "py": "Shíyī diǎn"
+      },
+      {
+       "zh": "十点五十五",
+       "py": "Shí diǎn wǔshíwǔ"
+      },
+      {
+       "zh": "十一点五分",
+       "py": "Shíyī diǎn wǔ fēn"
+      },
+      {
+       "zh": "十二点",
+       "py": "Shí'èr diǎn"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "打车回家要多少钱？",
+     "py": "Dǎchē huí jiā yào duōshǎo qián?",
+     "en": "How much is a taxi home?",
+     "opts": [
+      {
+       "zh": "一百多块",
+       "py": "Yì bǎi duō kuài"
+      },
+      {
+       "zh": "五十块",
+       "py": "Wǔshí kuài"
+      },
+      {
+       "zh": "两百块",
+       "py": "Liǎng bǎi kuài"
+      },
+      {
+       "zh": "十几块",
+       "py": "Shí jǐ kuài"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的今天晚上住在哪儿？",
+     "py": "Nán de jīntiān wǎnshang zhù zài nǎr?",
+     "en": "Where will the man sleep tonight?",
+     "opts": [
+      {
+       "zh": "女的家",
+       "py": "Nǚ de jiā"
+      },
+      {
+       "zh": "自己家",
+       "py": "Zìjǐ jiā"
+      },
+      {
+       "zh": "宾馆",
+       "py": "Bīnguǎn"
+      },
+      {
+       "zh": "公司",
+       "py": "Gōngsī"
+      }
+     ],
+     "line": [
+      3,
+      6
+     ]
+    },
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "老同学",
+       "py": "Lǎo tóngxué"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      },
+      {
+       "zh": "兄妹",
+       "py": "Xiōng mèi"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "只好",
+    "客厅",
+    "麻烦"
+   ],
+   "tf": [
+    {
+     "zh": "男的晚了五分钟。",
+     "py": "Nán de wǎn le wǔ fēnzhōng.",
+     "en": "The man is five minutes late.",
+     "a": "对",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "男的最后打车回家了。",
+     "py": "Nán de zuìhòu dǎchē huí jiā le.",
+     "en": "The man took a taxi home in the end.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "女的家离公司很远。",
+     "py": "Nǚ de jiā lí gōngsī hěn yuǎn.",
+     "en": "The woman's home is far from the office.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的喝了很多。",
+     "py": "Nán de hē le hěn duō.",
+     "en": "The man drinks a lot."
+    },
+    {
+     "zh": "最后一班车走了。",
+     "py": "Zuìhòu yì bān chē zǒu le.",
+     "en": "The last bus leaves."
+    },
+    {
+     "zh": "男的住在女的家。",
+     "py": "Nán de zhù zài nǚ de jiā.",
+     "en": "The man stays at the woman's place."
+    },
+    {
+     "zh": "他们一起去公司。",
+     "py": "Tāmen yìqǐ qù gōngsī.",
+     "en": "They go to the office together."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "那你怎么回去？",
+      "py": "Nà nǐ zěnme huíqù?",
+      "en": "Then how will you get back?"
+     },
+     {
+      "zh": "最后一班车还没走。",
+      "py": "Zuìhòu yì bān chē hái méi zǒu.",
+      "en": "The last bus has not left yet."
+     },
+     {
+      "zh": "打车只要十块钱。",
+      "py": "Dǎchē zhǐyào shí kuài qián.",
+      "en": "A taxi is only ten kuai."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的为什么让男的住在她那儿？",
+     "py": "Nǚ de wèishénme ràng nán de zhù zài tā nàr?",
+     "en": "Why does the woman invite the man to stay at her place?",
+     "opts": [
+      {
+       "zh": "打车太贵了",
+       "py": "Dǎchē tài guì le"
+      },
+      {
+       "zh": "她怕一个人在家",
+       "py": "Tā pà yí ge rén zài jiā"
+      },
+      {
+       "zh": "她家很大",
+       "py": "Tā jiā hěn dà"
+      },
+      {
+       "zh": "她明天要早起",
+       "py": "Tā míngtiān yào zǎo qǐ"
+      }
+     ],
+     "line": [
+      2,
+      3
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g4-19",
+     "opts": [
+      "g4-19",
+      "g4-39",
+      "g4-64",
+      "g4-5"
+     ],
+     "labels": [
+      "不得不 and 只好",
+      "多么",
+      "一方面…，另一方面… (on the one hand … on the other)",
+      "要是…就…"
+     ]
+    },
+    {
+     "line": 0,
+     "pid": "g3-21",
+     "opts": [
+      "g3-21",
+      "g3-72",
+      "g3-16",
+      "g3-27"
+     ],
+     "labels": [
+      "才 and 就",
+      "对…来说 (for someone)",
+      "又…又…",
+      "更, 比较, 挺, 特别 and 极了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-aircon",
+   "lv": 4,
+   "title": "No cold air",
+   "scene": "A woman calls a repairman about her air conditioner.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "喂，师傅吗？我家的空调坏了，不出冷风了。",
+     "py": "Wèi, shīfu ma? Wǒ jiā de kōngtiáo huài le, bù chū lěng fēng le.",
+     "en": "Hello, is that the repairman? My air conditioner is broken. It does not blow cold air any more."
+    },
+    {
+     "s": "男",
+     "zh": "您的空调用了几年了？",
+     "py": "Nín de kōngtiáo yòng le jǐ nián le?",
+     "en": "How many years have you had it?"
+    },
+    {
+     "s": "女",
+     "zh": "大概五六年了。上个月还好好的，这两天突然不凉了。",
+     "py": "Dàgài wǔ liù nián le. Shàng ge yuè hái hǎohǎo de, zhè liǎng tiān tūrán bù liáng le.",
+     "en": "About five or six years. It was fine last month, but these last two days it suddenly stopped being cold."
+    },
+    {
+     "s": "男",
+     "zh": "可能是里面的东西坏了，要去看看才知道。",
+     "py": "Kěnéng shì lǐmiàn de dōngxi huài le, yào qù kànkan cái zhīdào.",
+     "en": "Maybe something inside is broken. I need to look to know."
+    },
+    {
+     "s": "女",
+     "zh": "您今天能来吗？天气太热了，晚上热得睡不着。",
+     "py": "Nín jīntiān néng lái ma? Tiānqì tài rè le, wǎnshang rè de shuì bù zháo.",
+     "en": "Can you come today? It is so hot that I cannot sleep at night."
+    },
+    {
+     "s": "男",
+     "zh": "今天的安排都满了，最早明天上午十点。",
+     "py": "Jīntiān de ānpái dōu mǎn le, zuì zǎo míngtiān shàngwǔ shí diǎn.",
+     "en": "Today is fully booked. The earliest is ten tomorrow morning."
+    },
+    {
+     "s": "女",
+     "zh": "好吧，那就明天上午。修一下大概要多少钱？",
+     "py": "Hǎo ba, nà jiù míngtiān shàngwǔ. Xiū yíxià dàgài yào duōshǎo qián?",
+     "en": "All right, tomorrow morning then. About how much will the repair cost?"
+    },
+    {
+     "s": "男",
+     "zh": "要看是什么问题，一般在两百到五百之间。",
+     "py": "Yào kàn shì shénme wèntí, yìbān zài liǎng bǎi dào wǔ bǎi zhījiān.",
+     "en": "It depends on the problem. Usually between 200 and 500."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "空调怎么了？",
+     "py": "Kōngtiáo zěnme le?",
+     "en": "What is wrong with the air conditioner?",
+     "opts": [
+      {
+       "zh": "不出冷风了",
+       "py": "Bù chū lěng fēng le"
+      },
+      {
+       "zh": "声音太大",
+       "py": "Shēngyīn tài dà"
+      },
+      {
+       "zh": "关不上",
+       "py": "Guān bú shàng"
+      },
+      {
+       "zh": "太旧了，不能用",
+       "py": "Tài jiù le, bù néng yòng"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "空调用了多长时间了？",
+     "py": "Kōngtiáo yòng le duō cháng shíjiān le?",
+     "en": "How long has the air conditioner been used?",
+     "opts": [
+      {
+       "zh": "五六年",
+       "py": "Wǔ liù nián"
+      },
+      {
+       "zh": "一两年",
+       "py": "Yì liǎng nián"
+      },
+      {
+       "zh": "十年",
+       "py": "Shí nián"
+      },
+      {
+       "zh": "一个月",
+       "py": "Yí ge yuè"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "师傅什么时候来？",
+     "py": "Shīfu shénme shíhou lái?",
+     "en": "When will the repairman come?",
+     "opts": [
+      {
+       "zh": "明天上午十点",
+       "py": "Míngtiān shàngwǔ shí diǎn"
+      },
+      {
+       "zh": "今天下午",
+       "py": "Jīntiān xiàwǔ"
+      },
+      {
+       "zh": "今天晚上",
+       "py": "Jīntiān wǎnshang"
+      },
+      {
+       "zh": "明天下午",
+       "py": "Míngtiān xiàwǔ"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "修空调一般要多少钱？",
+     "py": "Xiū kōngtiáo yìbān yào duōshǎo qián?",
+     "en": "Usually how much does the repair cost?",
+     "opts": [
+      {
+       "zh": "两百到五百",
+       "py": "Liǎng bǎi dào wǔ bǎi"
+      },
+      {
+       "zh": "一百到两百",
+       "py": "Yì bǎi dào liǎng bǎi"
+      },
+      {
+       "zh": "五百以上",
+       "py": "Wǔ bǎi yǐshàng"
+      },
+      {
+       "zh": "不要钱",
+       "py": "Búyào qián"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "师傅",
+    "好好",
+    "凉",
+    "安排",
+    "满",
+    "修",
+    "之间"
+   ],
+   "tf": [
+    {
+     "zh": "女的晚上睡不着。",
+     "py": "Nǚ de wǎnshang shuì bù zháo.",
+     "en": "The woman cannot sleep at night.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "空调上个月就坏了。",
+     "py": "Kōngtiáo shàng ge yuè jiù huài le.",
+     "en": "The air conditioner broke last month.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的家住在一楼。",
+     "py": "Nǚ de jiā zhù zài yì lóu.",
+     "en": "The woman lives on the ground floor.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "空调用了五六年。",
+     "py": "Kōngtiáo yòng le wǔ liù nián.",
+     "en": "The air conditioner is used for five or six years."
+    },
+    {
+     "zh": "这两天空调突然不凉了。",
+     "py": "Zhè liǎng tiān kōngtiáo tūrán bù liáng le.",
+     "en": "These last two days it suddenly stops being cold."
+    },
+    {
+     "zh": "师傅明天上午来修。",
+     "py": "Shīfu míngtiān shàngwǔ lái xiū.",
+     "en": "The repairman comes tomorrow morning."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "我家的空调用了五六年了。",
+      "py": "Wǒ jiā de kōngtiáo yòng le wǔ liù nián le.",
+      "en": "I have had my air conditioner for five or six years."
+     },
+     {
+      "zh": "今天的安排都满了。",
+      "py": "Jīntiān de ānpái dōu mǎn le.",
+      "en": "Today is fully booked."
+     },
+     {
+      "zh": "我家的空调很好，不用修了。",
+      "py": "Wǒ jiā de kōngtiáo hěn hǎo, búyòng xiū le.",
+      "en": "My air conditioner is fine; it does not need fixing."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的是做什么的？",
+     "py": "Nán de shì zuò shénme de?",
+     "en": "What does the man do?",
+     "opts": [
+      {
+       "zh": "修空调的",
+       "py": "Xiū kōngtiáo de"
+      },
+      {
+       "zh": "卖空调的",
+       "py": "Mài kōngtiáo de"
+      },
+      {
+       "zh": "房东",
+       "py": "Fángdōng"
+      },
+      {
+       "zh": "医生",
+       "py": "Yīshēng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 7,
+     "pid": "g4-54",
+     "opts": [
+      "g4-54",
+      "g4-64",
+      "g4-81",
+      "g4-42"
+     ],
+     "labels": [
+      "之前, 之后, 之间 and 当时",
+      "一方面…，另一方面… (on the one hand … on the other)",
+      "有的是 (plenty of)",
+      "对于 and 对…来说"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g1-qword",
+     "opts": [
+      "g1-qword",
+      "g1-youdianr",
+      "g1-buyao",
+      "g1-de"
+     ],
+     "labels": [
+      "Question words: 什么, 谁, 哪儿, 几, 多少",
+      "有点儿 (a bit, and not in a good way)",
+      "不要 (do not)",
+      "的: belonging and describing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-sonphone",
+   "lv": 4,
+   "title": "Too much time on the phone",
+   "scene": "Parents talk about their son.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "儿子最近每天玩手机玩到很晚，成绩也下降了。",
+     "py": "Érzi zuìjìn měitiān wán shǒujī wán dào hěn wǎn, chéngjì yě xiàjiàng le.",
+     "en": "Our son has been on his phone until late every night lately, and his grades have dropped."
+    },
+    {
+     "s": "男",
+     "zh": "我也发现了。可是直接把手机拿走，他肯定会生气。",
+     "py": "Wǒ yě fāxiàn le. Kěshì zhíjiē bǎ shǒujī ná zǒu, tā kěndìng huì shēngqì.",
+     "en": "I have noticed too. But if we just take the phone away, he will certainly get angry."
+    },
+    {
+     "s": "女",
+     "zh": "那怎么办？总不能一直这样下去吧。",
+     "py": "Nà zěnmebàn? Zǒng bù néng yìzhí zhèyàng xiàqù ba.",
+     "en": "Then what shall we do? It cannot go on like this."
+    },
+    {
+     "s": "男",
+     "zh": "我们跟他商量一下，规定每天最多玩一个小时。",
+     "py": "Wǒmen gēn tā shāngliang yíxià, guīdìng měitiān zuì duō wán yí ge xiǎoshí.",
+     "en": "Let us talk it over with him and set a rule: an hour a day at most."
+    },
+    {
+     "s": "女",
+     "zh": "还有，晚上十点以后，手机放在客厅，不能带进房间。",
+     "py": "Hái yǒu, wǎnshang shí diǎn yǐhòu, shǒujī fàng zài kètīng, bù néng dài jìn fángjiān.",
+     "en": "Also, after ten at night the phone stays in the living room. He cannot take it into his room."
+    },
+    {
+     "s": "男",
+     "zh": "好。而且我们自己也要少玩手机。",
+     "py": "Hǎo. Érqiě wǒmen zìjǐ yě yào shǎo wán shǒujī.",
+     "en": "Okay. And we should use our phones less ourselves."
+    },
+    {
+     "s": "女",
+     "zh": "你说得对。吃饭的时候大家都别看手机。",
+     "py": "Nǐ shuō de duì. Chī fàn de shíhou dàjiā dōu bié kàn shǒujī.",
+     "en": "You are right. At meals nobody looks at their phone."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "儿子最近怎么了？",
+     "py": "Érzi zuìjìn zěnme le?",
+     "en": "What is wrong with their son lately?",
+     "opts": [
+      {
+       "zh": "玩手机太晚，成绩下降了",
+       "py": "Wán shǒujī tài wǎn, chéngjì xiàjiàng le"
+      },
+      {
+       "zh": "生病了",
+       "py": "Shēngbìng le"
+      },
+      {
+       "zh": "不想上学",
+       "py": "Bù xiǎng shàngxué"
+      },
+      {
+       "zh": "不想吃饭",
+       "py": "Bù xiǎng chī fàn"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的为什么不想直接拿走手机？",
+     "py": "Nán de wèishénme bù xiǎng zhíjiē ná zǒu shǒujī?",
+     "en": "Why does the man not want to just take the phone away?",
+     "opts": [
+      {
+       "zh": "儿子会生气",
+       "py": "Érzi huì shēngqì"
+      },
+      {
+       "zh": "手机太贵",
+       "py": "Shǒujī tài guì"
+      },
+      {
+       "zh": "儿子要用手机学习",
+       "py": "Érzi yào yòng shǒujī xuéxí"
+      },
+      {
+       "zh": "他自己要用",
+       "py": "Tā zìjǐ yào yòng"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "每天最多玩多长时间？",
+     "py": "Měitiān zuì duō wán duō cháng shíjiān?",
+     "en": "How long a day at most?",
+     "opts": [
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      },
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "晚上十点以后手机放在哪儿？",
+     "py": "Wǎnshang shí diǎn yǐhòu shǒujī fàng zài nǎr?",
+     "en": "Where does the phone go after ten at night?",
+     "opts": [
+      {
+       "zh": "客厅",
+       "py": "Kètīng"
+      },
+      {
+       "zh": "儿子的房间",
+       "py": "Érzi de fángjiān"
+      },
+      {
+       "zh": "爸爸那儿",
+       "py": "Bàba nàr"
+      },
+      {
+       "zh": "学校",
+       "py": "Xuéxiào"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "下降",
+    "直接",
+    "肯定",
+    "商量",
+    "规定",
+    "客厅"
+   ],
+   "tf": [
+    {
+     "zh": "他们打算跟儿子商量。",
+     "py": "Tāmen dǎsuan gēn érzi shāngliang.",
+     "en": "They plan to talk it over with their son.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "吃饭的时候可以看手机。",
+     "py": "Chī fàn de shíhou kěyǐ kàn shǒujī.",
+     "en": "Phones are allowed at meals.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "儿子今年十五岁。",
+     "py": "Érzi jīnnián shíwǔ suì.",
+     "en": "The son is fifteen this year.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "儿子每天玩手机玩到很晚。",
+     "py": "Érzi měitiān wán shǒujī wán dào hěn wǎn.",
+     "en": "The son is on his phone until late every night."
+    },
+    {
+     "zh": "儿子的成绩下降了。",
+     "py": "Érzi de chéngjì xiàjiàng le.",
+     "en": "The son's grades drop."
+    },
+    {
+     "zh": "他们决定跟儿子商量。",
+     "py": "Tāmen juédìng gēn érzi shāngliang.",
+     "en": "They decide to talk it over with their son."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "儿子的成绩提高了不少。",
+      "py": "Érzi de chéngjì tígāo le bù shǎo.",
+      "en": "Our son's grades have gone up a lot."
+     },
+     {
+      "zh": "我没发现他玩手机。",
+      "py": "Wǒ méi fāxiàn tā wán shǒujī.",
+      "en": "I have not noticed him using his phone."
+     },
+     {
+      "zh": "儿子最近每天玩手机玩到很晚。",
+      "py": "Érzi zuìjìn měitiān wán shǒujī wán dào hěn wǎn.",
+      "en": "Our son has been on his phone until late every night."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么人？",
+     "py": "Tāmen shì shénme rén?",
+     "en": "Who are they?",
+     "opts": [
+      {
+       "zh": "儿子的爸爸妈妈",
+       "py": "Érzi de bàba māma"
+      },
+      {
+       "zh": "儿子的老师",
+       "py": "Érzi de lǎoshī"
+      },
+      {
+       "zh": "儿子的同学",
+       "py": "Érzi de tóngxué"
+      },
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g4-34",
+     "opts": [
+      "g4-34",
+      "g4-93",
+      "g4-45",
+      "g4-99"
+     ],
+     "labels": [
+      "也许, 恐怕, 估计 and 肯定",
+      "还 + noun + 呢 (call that a …?)",
+      "按照 and 作为",
+      "X是X，就是 / 可是… (便宜是便宜，就是…)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g3-24",
+     "opts": [
+      "g3-24",
+      "g3-64",
+      "g3-45",
+      "g3-46"
+     ],
+     "labels": [
+      "一直",
+      "一个一个, 一天一天 (one by one)",
+      "终于 and 几乎",
+      "突然, 马上 and 一定"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-parttime",
+   "lv": 4,
+   "title": "Weekends at the café",
+   "scene": "A student talks about his part-time job.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你每个周末都在咖啡店打工？",
+     "py": "Nǐ měi ge zhōumò dōu zài kāfēi diàn dǎgōng?",
+     "en": "You work at a café every weekend?"
+    },
+    {
+     "s": "男",
+     "zh": "对，已经做了半年了。一个小时二十五块，一个月能赚一千多。",
+     "py": "Duì, yǐjīng zuò le bànnián le. Yí ge xiǎoshí èrshíwǔ kuài, yí ge yuè néng zhuàn yì qiān duō.",
+     "en": "Yes, for half a year now. It is 25 kuai an hour, so I can earn over 1,000 a month."
+    },
+    {
+     "s": "女",
+     "zh": "不影响学习吗？",
+     "py": "Bù yǐngxiǎng xuéxí ma?",
+     "en": "Does it not affect your studies?"
+    },
+    {
+     "s": "男",
+     "zh": "还好，我只有星期六和星期天去，平时还是好好学习。",
+     "py": "Hái hǎo, wǒ zhǐyǒu xīngqīliù hé xīngqītiān qù, píngshí háishi hǎohǎo xuéxí.",
+     "en": "It is all right. I only go on Saturdays and Sundays; during the week I still study hard."
+    },
+    {
+     "s": "女",
+     "zh": "在咖啡店工作有意思吗？",
+     "py": "Zài kāfēi diàn gōngzuò yǒuyìsi ma?",
+     "en": "Is working in a café interesting?"
+    },
+    {
+     "s": "男",
+     "zh": "挺有意思的，能认识很多人，还学会了做咖啡。",
+     "py": "Tǐng yǒuyìsi de, néng rènshi hěn duō rén, hái xuéhuì le zuò kāfēi.",
+     "en": "Quite interesting. I meet a lot of people, and I have learned to make coffee."
+    },
+    {
+     "s": "女",
+     "zh": "我也想找一份这样的工作，你们店还要人吗？",
+     "py": "Wǒ yě xiǎng zhǎo yí fèn zhèyàng de gōngzuò, nǐmen diàn hái yào rén ma?",
+     "en": "I would like to find a job like that too. Does your café need anyone?"
+    },
+    {
+     "s": "男",
+     "zh": "店里正好在找人，我帮你问问经理。",
+     "py": "Diàn lǐ zhènghǎo zài zhǎo rén, wǒ bāng nǐ wènwen jīnglǐ.",
+     "en": "The café happens to be looking for people. I will ask the manager for you."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的打工多长时间了？",
+     "py": "Nán de dǎgōng duō cháng shíjiān le?",
+     "en": "How long has the man been working there?",
+     "opts": [
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      },
+      {
+       "zh": "三个月",
+       "py": "Sān ge yuè"
+      },
+      {
+       "zh": "两年",
+       "py": "Liǎng nián"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "一个小时多少钱？",
+     "py": "Yí ge xiǎoshí duōshǎo qián?",
+     "en": "How much is it an hour?",
+     "opts": [
+      {
+       "zh": "二十五块",
+       "py": "Èrshíwǔ kuài"
+      },
+      {
+       "zh": "十五块",
+       "py": "Shíwǔ kuài"
+      },
+      {
+       "zh": "五十块",
+       "py": "Wǔshí kuài"
+      },
+      {
+       "zh": "一千块",
+       "py": "Yì qiān kuài"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的什么时候去打工？",
+     "py": "Nán de shénme shíhou qù dǎgōng?",
+     "en": "When does the man go to work?",
+     "opts": [
+      {
+       "zh": "星期六和星期天",
+       "py": "Xīngqīliù hé xīngqītiān"
+      },
+      {
+       "zh": "每天晚上",
+       "py": "Měitiān wǎnshang"
+      },
+      {
+       "zh": "星期一到星期五",
+       "py": "Xīngqīyī dào xīngqīwǔ"
+      },
+      {
+       "zh": "只有星期六",
+       "py": "Zhǐyǒu xīngqīliù"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的学会了什么？",
+     "py": "Nán de xuéhuì le shénme?",
+     "en": "What has the man learned?",
+     "opts": [
+      {
+       "zh": "做咖啡",
+       "py": "Zuò kāfēi"
+      },
+      {
+       "zh": "做蛋糕",
+       "py": "Zuò dàngāo"
+      },
+      {
+       "zh": "说外语",
+       "py": "Shuō wàiyǔ"
+      },
+      {
+       "zh": "当经理",
+       "py": "Dāng jīnglǐ"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "打工",
+    "赚",
+    "好好",
+    "份",
+    "正好"
+   ],
+   "tf": [
+    {
+     "zh": "男的一个月能赚一千多。",
+     "py": "Nán de yí ge yuè néng zhuàn yì qiān duō.",
+     "en": "The man can earn over 1,000 a month.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "男的每天都去咖啡店。",
+     "py": "Nán de měitiān dōu qù kāfēi diàn.",
+     "en": "The man goes to the café every day.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的以前也在咖啡店工作过。",
+     "py": "Nǚ de yǐqián yě zài kāfēi diàn gōngzuò guo.",
+     "en": "The woman has worked in a café before.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的开始在咖啡店打工。",
+     "py": "Nán de kāishǐ zài kāfēi diàn dǎgōng.",
+     "en": "The man starts working at the café."
+    },
+    {
+     "zh": "男的学会了做咖啡。",
+     "py": "Nán de xuéhuì le zuò kāfēi.",
+     "en": "The man learns to make coffee."
+    },
+    {
+     "zh": "男的帮女的问经理。",
+     "py": "Nán de bāng nǚ de wèn jīnglǐ.",
+     "en": "The man asks the manager for the woman."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "不影响学习吗？",
+      "py": "Bù yǐngxiǎng xuéxí ma?",
+      "en": "Does it not affect your studies?"
+     },
+     {
+      "zh": "我每天都去，没时间学习了。",
+      "py": "Wǒ měitiān dōu qù, méi shíjiān xuéxí le.",
+      "en": "I go every day; I have no time to study."
+     },
+     {
+      "zh": "我还没开始打工。",
+      "py": "Wǒ hái méi kāishǐ dǎgōng.",
+      "en": "I have not started working yet."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的为什么问店里还要不要人？",
+     "py": "Nǚ de wèishénme wèn diàn lǐ hái yào búyào rén?",
+     "en": "Why does the woman ask if the café needs anyone?",
+     "opts": [
+      {
+       "zh": "她也想打工",
+       "py": "Tā yě xiǎng dǎgōng"
+      },
+      {
+       "zh": "她想去喝咖啡",
+       "py": "Tā xiǎng qù hē kāfēi"
+      },
+      {
+       "zh": "她是经理",
+       "py": "Tā shì jīnglǐ"
+      },
+      {
+       "zh": "她想买那个店",
+       "py": "Tā xiǎng mǎi nàge diàn"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g1-pron",
+     "opts": [
+      "g1-pron",
+      "g1-keyi",
+      "g1-qword",
+      "g1-di"
+     ],
+     "labels": [
+      "Pronouns and 们",
+      "可以: may",
+      "Question words: 什么, 谁, 哪儿, 几, 多少",
+      "第 (ordinal numbers)"
+     ]
+    },
+    {
+     "line": 7,
+     "pid": "g2-36",
+     "opts": [
+      "g2-36",
+      "g2-30",
+      "g2-45",
+      "g2-20"
+     ],
+     "labels": [
+      "doubled verbs (看看, 想想, 走走)",
+      "什么 / 谁 / 哪儿 + 都 (everything, everyone)",
+      "多 + adjective + 啊 (how …!)",
+      "得 (how well, degree complement)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-lostdog",
+   "lv": 4,
+   "title": "A small white dog",
+   "scene": "A woman asks a man if he has seen her dog.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看见一只白色的小狗了吗？是我家的，刚才跑出去了。",
+     "py": "Nǐ kànjiàn yì zhī báisè de xiǎo gǒu le ma? Shì wǒ jiā de, gāngcái pǎo chūqù le.",
+     "en": "Have you seen a small white dog? It is from my home. It ran out just now."
+    },
+    {
+     "s": "男",
+     "zh": "白色的？大概多大？",
+     "py": "Báisè de? Dàgài duō dà?",
+     "en": "White? About how big?"
+    },
+    {
+     "s": "女",
+     "zh": "不太大，身上穿着一件红色的衣服。",
+     "py": "Bú tài dà, shēn shàng chuān zhe yí jiàn hóngsè de yīfu.",
+     "en": "Not very big. It is wearing a red coat."
+    },
+    {
+     "s": "男",
+     "zh": "我十分钟前好像在公园门口看到过一只，正在跟几个孩子玩。",
+     "py": "Wǒ shí fēnzhōng qián hǎoxiàng zài gōngyuán ménkǒu kàn dào guo yì zhī, zhèngzài gēn jǐ ge háizi wán.",
+     "en": "About ten minutes ago I think I saw one at the park gate. It was playing with some children."
+    },
+    {
+     "s": "女",
+     "zh": "太好了！公园往哪边走？",
+     "py": "Tài hǎo le! Gōngyuán wǎng nǎ biān zǒu?",
+     "en": "Great! Which way is the park?"
+    },
+    {
+     "s": "男",
+     "zh": "往前走，到第二个路口往左走。",
+     "py": "Wǎng qián zǒu, dào dì èr ge lùkǒu wǎng zuǒ zǒu.",
+     "en": "Go straight ahead and turn left at the second crossing."
+    },
+    {
+     "s": "女",
+     "zh": "谢谢您！要是您再看到它，麻烦给我打个电话。",
+     "py": "Xièxie nín! Yàoshi nín zài kàn dào tā, máfan gěi wǒ dǎ ge diànhuà.",
+     "en": "Thank you! If you see it again, I would trouble you to give me a call."
+    },
+    {
+     "s": "男",
+     "zh": "好，你留个电话吧。",
+     "py": "Hǎo, nǐ liú ge diànhuà ba.",
+     "en": "Okay. You leave me your number."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的在找什么？",
+     "py": "Nǚ de zài zhǎo shénme?",
+     "en": "What is the woman looking for?",
+     "opts": [
+      {
+       "zh": "一只白色的小狗",
+       "py": "Yì zhī báisè de xiǎo gǒu"
+      },
+      {
+       "zh": "一只黑色的猫",
+       "py": "Yì zhī hēisè de māo"
+      },
+      {
+       "zh": "她的孩子",
+       "py": "Tā de háizi"
+      },
+      {
+       "zh": "一件红色的衣服",
+       "py": "Yí jiàn hóngsè de yīfu"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "小狗身上穿着什么？",
+     "py": "Xiǎo gǒu shēn shàng chuān zhe shénme?",
+     "en": "What is the dog wearing?",
+     "opts": [
+      {
+       "zh": "红色的衣服",
+       "py": "Hóngsè de yīfu"
+      },
+      {
+       "zh": "白色的衣服",
+       "py": "Báisè de yīfu"
+      },
+      {
+       "zh": "什么也没穿",
+       "py": "Shénme yě méi chuān"
+      },
+      {
+       "zh": "蓝色的衣服",
+       "py": "Lánsè de yīfu"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的在哪儿看到过一只小狗？",
+     "py": "Nán de zài nǎr kàn dào guo yì zhī xiǎo gǒu?",
+     "en": "Where did the man see a small dog?",
+     "opts": [
+      {
+       "zh": "公园门口",
+       "py": "Gōngyuán ménkǒu"
+      },
+      {
+       "zh": "路口",
+       "py": "Lùkǒu"
+      },
+      {
+       "zh": "超市里",
+       "py": "Chāoshì lǐ"
+      },
+      {
+       "zh": "女的家门口",
+       "py": "Nǚ de jiā ménkǒu"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "去公园怎么走？",
+     "py": "Qù gōngyuán zěnme zǒu?",
+     "en": "How do you get to the park?",
+     "opts": [
+      {
+       "zh": "到第二个路口往左走",
+       "py": "Dào dì èr ge lùkǒu wǎng zuǒ zǒu"
+      },
+      {
+       "zh": "到第一个路口往左走",
+       "py": "Dào dì yī ge lùkǒu wǎng zuǒ zǒu"
+      },
+      {
+       "zh": "到第二个路口往右走",
+       "py": "Dào dì èr ge lùkǒu wǎng yòu zǒu"
+      },
+      {
+       "zh": "一直往前走",
+       "py": "Yìzhí wǎng qián zǒu"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "身",
+    "要是",
+    "麻烦",
+    "留"
+   ],
+   "tf": [
+    {
+     "zh": "那只小狗在跟孩子玩。",
+     "py": "Nà zhī xiǎo gǒu zài gēn háizi wán.",
+     "en": "The dog was playing with children.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的看到小狗跑进了超市。",
+     "py": "Nán de kàn dào xiǎo gǒu pǎo jìn le chāoshì.",
+     "en": "The man saw the dog run into a supermarket.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "小狗三岁了。",
+     "py": "Xiǎo gǒu sān suì le.",
+     "en": "The dog is three years old.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "小狗跑出去了。",
+     "py": "Xiǎo gǒu pǎo chūqù le.",
+     "en": "The dog runs out."
+    },
+    {
+     "zh": "小狗在公园门口跟孩子玩。",
+     "py": "Xiǎo gǒu zài gōngyuán ménkǒu gēn háizi wán.",
+     "en": "The dog plays with children at the park gate."
+    },
+    {
+     "zh": "女的去公园找小狗。",
+     "py": "Nǚ de qù gōngyuán zhǎo xiǎo gǒu.",
+     "en": "The woman goes to the park to look for it."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "是我家的，刚才跑出去了。",
+      "py": "Shì wǒ jiā de, gāngcái pǎo chūqù le.",
+      "en": "It is from my home; it ran out just now."
+     },
+     {
+      "zh": "黑色的？我没看见。",
+      "py": "Hēisè de? Wǒ méi kànjiàn.",
+      "en": "Black? I have not seen it."
+     },
+     {
+      "zh": "它没穿衣服吧？",
+      "py": "Tā méi chuān yīfu ba?",
+      "en": "It is not wearing anything, is it?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的开始的时候心情怎么样？",
+     "py": "Nǚ de kāishǐ de shíhou xīnqíng zěnmeyàng?",
+     "en": "How does the woman feel at the start?",
+     "opts": [
+      {
+       "zh": "很着急",
+       "py": "Hěn zháojí"
+      },
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      },
+      {
+       "zh": "很轻松",
+       "py": "Hěn qīngsōng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g4-5",
+     "opts": [
+      "g4-5",
+      "g4-15",
+      "g4-95",
+      "g4-40"
+     ],
+     "labels": [
+      "要是…就…",
+      "另外 and 此外",
+      "你X你的 (go ahead, don't mind me)",
+      "却 and 倒"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g1-di",
+     "opts": [
+      "g1-di",
+      "g1-yixia",
+      "g1-neng",
+      "g1-youdianr"
+     ],
+     "labels": [
+      "第 (ordinal numbers)",
+      "一下 (a little, just a moment)",
+      "能: be able to",
+      "有点儿 (a bit, and not in a good way)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-fishrecipe",
+   "lv": 4,
+   "title": "Dad's fish",
+   "scene": "A daughter calls her father for a recipe.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "爸爸，您做的鱼怎么那么好吃？我想做给朋友吃。",
+     "py": "Bàba, nín zuò de yú zěnme nàme hǎochī? Wǒ xiǎng zuò gěi péngyou chī.",
+     "en": "Dad, how is your fish so tasty? I want to cook it for my friends."
+    },
+    {
+     "s": "男",
+     "zh": "其实不难。先把鱼洗干净，然后放一点儿盐，等十分钟。",
+     "py": "Qíshí bù nán. Xiān bǎ yú xǐ gānjìng, ránhòu fàng yìdiǎnr yán, děng shí fēnzhōng.",
+     "en": "It is not hard really. First wash the fish clean, then add a little salt and wait ten minutes."
+    },
+    {
+     "s": "女",
+     "zh": "然后呢？",
+     "py": "Ránhòu ne?",
+     "en": "And then?"
+    },
+    {
+     "s": "男",
+     "zh": "然后把油热一下。油热了以后，再把鱼放进去。",
+     "py": "Ránhòu bǎ yóu rè yíxià. Yóu rè le yǐhòu, zài bǎ yú fàng jìnqù.",
+     "en": "Then heat the oil. When the oil is hot, put the fish in."
+    },
+    {
+     "s": "女",
+     "zh": "要做多长时间？",
+     "py": "Yào zuò duō cháng shíjiān?",
+     "en": "How long does it cook?"
+    },
+    {
+     "s": "男",
+     "zh": "每边五分钟左右。千万别着急，火不要太大。",
+     "py": "Měi biān wǔ fēnzhōng zuǒyòu. Qiānwàn bié zháojí, huǒ búyào tài dà.",
+     "en": "About 5 minutes each side. Do not rush, and the heat should not be too high."
+    },
+    {
+     "s": "女",
+     "zh": "好，我都记下来了。要是做得不好吃怎么办？",
+     "py": "Hǎo, wǒ dōu jì xiàlái le. Yàoshi zuò de bù hǎochī zěnmebàn?",
+     "en": "Okay, I have written it all down. What if it does not taste good?"
+    },
+    {
+     "s": "男",
+     "zh": "那就请他们去饭馆吃吧！",
+     "py": "Nà jiù qǐng tāmen qù fànguǎn chī ba!",
+     "en": "Then take them to a restaurant!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的想做什么菜？",
+     "py": "Nǚ de xiǎng zuò shénme cài?",
+     "en": "What dish does the woman want to make?",
+     "opts": [
+      {
+       "zh": "鱼",
+       "py": "Yú"
+      },
+      {
+       "zh": "肉",
+       "py": "Ròu"
+      },
+      {
+       "zh": "鸡",
+       "py": "Jī"
+      },
+      {
+       "zh": "面条",
+       "py": "Miàntiáo"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "第一步要做什么？",
+     "py": "Dì yī bù yào zuò shénme?",
+     "en": "What is the first step?",
+     "opts": [
+      {
+       "zh": "把鱼洗干净",
+       "py": "Bǎ yú xǐ gānjìng"
+      },
+      {
+       "zh": "放盐",
+       "py": "Fàng yán"
+      },
+      {
+       "zh": "把油热了",
+       "py": "Bǎ yóu rè le"
+      },
+      {
+       "zh": "把鱼放进油里",
+       "py": "Bǎ yú fàng jìn yóu lǐ"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "放盐以后要等多长时间？",
+     "py": "Fàng yán yǐhòu yào děng duō cháng shíjiān?",
+     "en": "How long do you wait after adding salt?",
+     "opts": [
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      },
+      {
+       "zh": "五分钟",
+       "py": "Wǔ fēnzhōng"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "每边要做多长时间？",
+     "py": "Měi biān yào zuò duō cháng shíjiān?",
+     "en": "How long does each side cook?",
+     "opts": [
+      {
+       "zh": "五分钟左右",
+       "py": "Wǔ fēnzhōng zuǒyòu"
+      },
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      },
+      {
+       "zh": "两分钟",
+       "py": "Liǎng fēnzhōng"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "盐",
+    "油",
+    "左右",
+    "千万",
+    "火",
+    "要是",
+    "步"
+   ],
+   "tf": [
+    {
+     "zh": "女的把方法都记下来了。",
+     "py": "Nǚ de bǎ fāngfǎ dōu jì xiàlái le.",
+     "en": "The woman has written the method down.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "爸爸说做鱼很难。",
+     "py": "Bàba shuō zuò yú hěn nán.",
+     "en": "Dad says cooking fish is hard.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "朋友们明天来女的家。",
+     "py": "Péngyoumen míngtiān lái nǚ de jiā.",
+     "en": "The friends are coming to the woman's home tomorrow.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "把鱼洗干净。",
+     "py": "Bǎ yú xǐ gānjìng.",
+     "en": "Wash the fish."
+    },
+    {
+     "zh": "放一点儿盐。",
+     "py": "Fàng yìdiǎnr yán.",
+     "en": "Add a little salt."
+    },
+    {
+     "zh": "把鱼放进热油里。",
+     "py": "Bǎ yú fàng jìn rè yóu lǐ.",
+     "en": "Put the fish in the hot oil."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "先把鱼洗干净。",
+      "py": "Xiān bǎ yú xǐ gānjìng.",
+      "en": "First wash the fish."
+     },
+     {
+      "zh": "然后呢？",
+      "py": "Ránhòu ne?",
+      "en": "And then?"
+     },
+     {
+      "zh": "做鱼太难了，你别做了。",
+      "py": "Zuò yú tài nán le, nǐ bié zuò le.",
+      "en": "Fish is too hard to cook; you should not do it."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "爸爸和女儿",
+       "py": "Bàba hé nǚ'ér"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "朋友",
+       "py": "Péngyou"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g4-5",
+     "opts": [
+      "g4-5",
+      "g4-1",
+      "g4-12",
+      "g4-53"
+     ],
+     "labels": [
+      "要是…就…",
+      "连…也 / 都…",
+      "既…又…",
+      "互相 and 共同"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g4-35",
+     "opts": [
+      "g4-35",
+      "g4-33",
+      "g4-6",
+      "g4-50"
+     ],
+     "labels": [
+      "千万 and 无法",
+      "尤其 and 其中",
+      "既然…就…",
+      "所有, 各 and 一切"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-bookclub",
+   "lv": 4,
+   "title": "Keep reading",
+   "scene": "Two members of a book club talk about this month's novel.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我们读书会这个月读的那本小说，你看完了吗？",
+     "py": "Wǒmen dúshū huì zhège yuè dú de nà běn xiǎoshuō, nǐ kàn wán le ma?",
+     "en": "Have you finished the novel our book club is reading this month?"
+    },
+    {
+     "s": "男",
+     "zh": "才看了一半。说真的，前面有点儿无聊，我差点儿就不看了。",
+     "py": "Cái kàn le yíbàn. Shuō zhēn de, qiánmiàn yǒudiǎnr wúliáo, wǒ chàdiǎnr jiù bú kàn le.",
+     "en": "I have only read half. Honestly, the beginning is a bit boring. I nearly stopped reading."
+    },
+    {
+     "s": "女",
+     "zh": "坚持看下去吧，后面越来越精彩。",
+     "py": "Jiānchí kàn xiàqù ba, hòumian yuè lái yuè jīngcǎi.",
+     "en": "Keep reading. It gets more and more exciting later on."
+    },
+    {
+     "s": "男",
+     "zh": "真的吗？那我今天晚上继续看。",
+     "py": "Zhēn de ma? Nà wǒ jīntiān wǎnshang jìxù kàn.",
+     "en": "Really? Then I will keep reading this evening."
+    },
+    {
+     "s": "女",
+     "zh": "这次的作者很有名，二十多个国家的人都在看他的书。",
+     "py": "Zhè cì de zuòzhě hěn yǒumíng, èrshí duō ge guójiā de rén dōu zài kàn tā de shū.",
+     "en": "This author is very famous. People in over twenty countries read his books."
+    },
+    {
+     "s": "男",
+     "zh": "所以那么多人说好。我们什么时候讨论？",
+     "py": "Suǒyǐ nàme duō rén shuō hǎo. Wǒmen shénme shíhou tǎolùn?",
+     "en": "So that is why so many people say it is good. When are we discussing it?"
+    },
+    {
+     "s": "女",
+     "zh": "下个星期五晚上七点，在学校图书馆二楼。",
+     "py": "Xià ge xīngqīwǔ wǎnshang qī diǎn, zài xuéxiào túshūguǎn èr lóu.",
+     "en": "Next Friday at seven in the evening, on the second floor of the school library."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的看了多少了？",
+     "py": "Nán de kàn le duōshǎo le?",
+     "en": "How much has the man read?",
+     "opts": [
+      {
+       "zh": "一半",
+       "py": "Yíbàn"
+      },
+      {
+       "zh": "看完了",
+       "py": "Kàn wán le"
+      },
+      {
+       "zh": "一点儿也没看",
+       "py": "Yìdiǎnr yě méi kàn"
+      },
+      {
+       "zh": "三分之一",
+       "py": "Sān fēn zhī yī"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得前面怎么样？",
+     "py": "Nán de juéde qiánmiàn zěnmeyàng?",
+     "en": "What does the man think of the beginning?",
+     "opts": [
+      {
+       "zh": "有点儿无聊",
+       "py": "Yǒudiǎnr wúliáo"
+      },
+      {
+       "zh": "很精彩",
+       "py": "Hěn jīngcǎi"
+      },
+      {
+       "zh": "太难了",
+       "py": "Tài nán le"
+      },
+      {
+       "zh": "太短了",
+       "py": "Tài duǎn le"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "多少个国家的人在看那个作者的书？",
+     "py": "Duōshǎo ge guójiā de rén zài kàn nàge zuòzhě de shū?",
+     "en": "In how many countries do people read the author's books?",
+     "opts": [
+      {
+       "zh": "二十多个",
+       "py": "Èrshí duō ge"
+      },
+      {
+       "zh": "十几个",
+       "py": "Shí jǐ ge"
+      },
+      {
+       "zh": "两个",
+       "py": "Liǎng ge"
+      },
+      {
+       "zh": "一百多个",
+       "py": "Yì bǎi duō ge"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们什么时候讨论？",
+     "py": "Tāmen shénme shíhou tǎolùn?",
+     "en": "When will they discuss it?",
+     "opts": [
+      {
+       "zh": "下个星期五晚上七点",
+       "py": "Xià ge xīngqīwǔ wǎnshang qī diǎn"
+      },
+      {
+       "zh": "这个星期五晚上",
+       "py": "Zhège xīngqīwǔ wǎnshang"
+      },
+      {
+       "zh": "下个星期六上午",
+       "py": "Xià ge xīngqīliù shàngwǔ"
+      },
+      {
+       "zh": "下个星期五下午",
+       "py": "Xià ge xīngqīwǔ xiàwǔ"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "小说",
+    "无聊",
+    "差点儿",
+    "精彩",
+    "继续",
+    "作者",
+    "讨论"
+   ],
+   "tf": [
+    {
+     "zh": "女的觉得后面越来越精彩。",
+     "py": "Nǚ de juéde hòumian yuè lái yuè jīngcǎi.",
+     "en": "The woman thinks it gets more and more exciting.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "他们在咖啡店讨论。",
+     "py": "Tāmen zài kāfēi diàn tǎolùn.",
+     "en": "They will discuss it in a café.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "男的读过那个作者别的书。",
+     "py": "Nán de dú guo nàge zuòzhě biéde shū.",
+     "en": "The man has read other books by that author.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的开始看那本小说。",
+     "py": "Nán de kāishǐ kàn nà běn xiǎoshuō.",
+     "en": "The man starts reading the novel."
+    },
+    {
+     "zh": "男的今天晚上继续看。",
+     "py": "Nán de jīntiān wǎnshang jìxù kàn.",
+     "en": "The man keeps reading this evening."
+    },
+    {
+     "zh": "他们下个星期五讨论。",
+     "py": "Tāmen xià ge xīngqīwǔ tǎolùn.",
+     "en": "They discuss it next Friday."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我已经看完了。",
+      "py": "Wǒ yǐjīng kàn wán le.",
+      "en": "I have already finished it."
+     },
+     {
+      "zh": "后面越来越精彩。",
+      "py": "Hòumian yuè lái yuè jīngcǎi.",
+      "en": "It gets more and more exciting later on."
+     },
+     {
+      "zh": "前面很精彩，后面很无聊。",
+      "py": "Qiánmiàn hěn jīngcǎi, hòumian hěn wúliáo.",
+      "en": "The beginning is exciting and the end is boring."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的想让男的做什么？",
+     "py": "Nǚ de xiǎng ràng nán de zuò shénme?",
+     "en": "What does the woman want the man to do?",
+     "opts": [
+      {
+       "zh": "把书看完",
+       "py": "Bǎ shū kàn wán"
+      },
+      {
+       "zh": "别看了",
+       "py": "Bié kàn le"
+      },
+      {
+       "zh": "买一本新书",
+       "py": "Mǎi yì běn xīn shū"
+      },
+      {
+       "zh": "写一本书",
+       "py": "Xiě yì běn shū"
+      }
+     ],
+     "line": [
+      2
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 3,
+     "pid": "g4-37",
+     "opts": [
+      "g4-37",
+      "g4-54",
+      "g4-83",
+      "g4-22"
+     ],
+     "labels": [
+      "重新, 继续 and 最终",
+      "之前, 之后, 之间 and 当时",
+      "不怎么 + verb / adjective (not much)",
+      "难道…吗"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g4-38",
+     "opts": [
+      "g4-38",
+      "g4-46",
+      "g4-14",
+      "g4-98"
+     ],
+     "labels": [
+      "稍微 and 有点儿",
+      "与…相比",
+      "首先…其次…",
+      "X就X吧 (fine, then)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-printer",
+   "lv": 4,
+   "title": "Stuck paper",
+   "scene": "A woman's documents will not print.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "打印机又出问题了，我的材料打不出来。",
+     "py": "Dǎyìnjī yòu chū wèntí le, wǒ de cáiliào dǎ bù chūlái.",
+     "en": "The printer is playing up again. My documents will not print."
+    },
+    {
+     "s": "男",
+     "zh": "是不是没纸了？",
+     "py": "Shì bú shì méi zhǐ le?",
+     "en": "Is there no paper left?"
+    },
+    {
+     "s": "女",
+     "zh": "纸还有很多，我刚加的。",
+     "py": "Zhǐ hái yǒu hěn duō, wǒ gāng jiā de.",
+     "en": "There is still plenty of paper. I just put some in."
+    },
+    {
+     "s": "男",
+     "zh": "那可能是里面有纸卡住了。我来看看……真的，有一张纸在里面。",
+     "py": "Nà kěnéng shì lǐmiàn yǒu zhǐ kǎ zhù le. Wǒ lái kànkan...... Zhēn de, yǒu yì zhāng zhǐ zài lǐmiàn.",
+     "en": "Then maybe some paper is stuck inside. Let me look... Yes, there is a sheet in there."
+    },
+    {
+     "s": "女",
+     "zh": "能拿出来吗？我十分钟以后开会要用这些材料。",
+     "py": "Néng ná chūlái ma? Wǒ shí fēnzhōng yǐhòu kāihuì yào yòng zhèxiē cáiliào.",
+     "en": "Can you get it out? I need these documents for a meeting in ten minutes."
+    },
+    {
+     "s": "男",
+     "zh": "好了，拿出来了。你再试试。",
+     "py": "Hǎo le, ná chūlái le. Nǐ zài shìshi.",
+     "en": "There, it is out. You try again."
+    },
+    {
+     "s": "女",
+     "zh": "太好了，能打了！你怎么什么都会？",
+     "py": "Tài hǎo le, néng dǎ le! Nǐ zěnme shénme dōu huì?",
+     "en": "Great, it is printing! How do you know how to do everything?"
+    },
+    {
+     "s": "男",
+     "zh": "这台打印机经常这样，我已经弄过好几次了。",
+     "py": "Zhè tái dǎyìnjī jīngcháng zhèyàng, wǒ yǐjīng nòng guo hǎo jǐ cì le.",
+     "en": "This printer often does this. I have already dealt with it several times."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么着急？",
+     "py": "Nǚ de wèishénme zháojí?",
+     "en": "Why is the woman in a hurry?",
+     "opts": [
+      {
+       "zh": "十分钟以后要开会",
+       "py": "Shí fēnzhōng yǐhòu yào kāihuì"
+      },
+      {
+       "zh": "她要下班了",
+       "py": "Tā yào xiàbān le"
+      },
+      {
+       "zh": "打印机是她弄坏的",
+       "py": "Dǎyìnjī shì tā nòng huài de"
+      },
+      {
+       "zh": "经理在等她",
+       "py": "Jīnglǐ zài děng tā"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "打印机有什么问题？",
+     "py": "Dǎyìnjī yǒu shénme wèntí?",
+     "en": "What is wrong with the printer?",
+     "opts": [
+      {
+       "zh": "里面有一张纸",
+       "py": "Lǐmiàn yǒu yì zhāng zhǐ"
+      },
+      {
+       "zh": "没纸了",
+       "py": "Méi zhǐ le"
+      },
+      {
+       "zh": "没电了",
+       "py": "Méi diàn le"
+      },
+      {
+       "zh": "坏了，不能修",
+       "py": "Huài le, bù néng xiū"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的以前弄过这台打印机吗？",
+     "py": "Nán de yǐqián nòng guo zhè tái dǎyìnjī ma?",
+     "en": "Has the man dealt with this printer before?",
+     "opts": [
+      {
+       "zh": "弄过好几次",
+       "py": "Nòng guo hǎo jǐ cì"
+      },
+      {
+       "zh": "没弄过",
+       "py": "Méi nòng guo"
+      },
+      {
+       "zh": "弄过一次",
+       "py": "Nòng guo yí cì"
+      },
+      {
+       "zh": "他不会弄",
+       "py": "Tā bú huì nòng"
+      }
+     ],
+     "line": 7
+    },
+    {
+     "zh": "最后材料打出来了吗？",
+     "py": "Zuìhòu cáiliào dǎ chūlái le ma?",
+     "en": "Did the documents print in the end?",
+     "opts": [
+      {
+       "zh": "打出来了",
+       "py": "Dǎ chūlái le"
+      },
+      {
+       "zh": "没打出来",
+       "py": "Méi dǎ chūlái"
+      },
+      {
+       "zh": "打出来一半",
+       "py": "Dǎ chūlái yíbàn"
+      },
+      {
+       "zh": "不知道",
+       "py": "Bù zhīdào"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "打印机",
+    "材料",
+    "台",
+    "弄"
+   ],
+   "tf": [
+    {
+     "zh": "女的十分钟以后要开会。",
+     "py": "Nǚ de shí fēnzhōng yǐhòu yào kāihuì.",
+     "en": "The woman has a meeting in ten minutes.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "打印机里没纸了。",
+     "py": "Dǎyìnjī lǐ méi zhǐ le.",
+     "en": "There is no paper left in the printer.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的是公司的经理。",
+     "py": "Nán de shì gōngsī de jīnglǐ.",
+     "en": "The man is the company's manager.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的给打印机加了纸。",
+     "py": "Nǚ de gěi dǎyìnjī jiā le zhǐ.",
+     "en": "The woman puts paper in the printer."
+    },
+    {
+     "zh": "男的把里面的纸拿出来。",
+     "py": "Nán de bǎ lǐmiàn de zhǐ ná chūlái.",
+     "en": "The man takes the sheet out."
+    },
+    {
+     "zh": "材料打出来了。",
+     "py": "Cáiliào dǎ chūlái le.",
+     "en": "The documents print."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "是不是没纸了？",
+      "py": "Shì bú shì méi zhǐ le?",
+      "en": "Is there no paper left?"
+     },
+     {
+      "zh": "那你再加一点儿纸吧。",
+      "py": "Nà nǐ zài jiā yìdiǎnr zhǐ ba.",
+      "en": "Then you put some more paper in."
+     },
+     {
+      "zh": "我刚加的纸。",
+      "py": "Wǒ gāng jiā de zhǐ.",
+      "en": "I just put paper in."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的觉得男的怎么样？",
+     "py": "Nǚ de juéde nán de zěnmeyàng?",
+     "en": "What does the woman think of the man?",
+     "opts": [
+      {
+       "zh": "什么都会",
+       "py": "Shénme dōu huì"
+      },
+      {
+       "zh": "什么都不会",
+       "py": "Shénme dōu bú huì"
+      },
+      {
+       "zh": "太慢了",
+       "py": "Tài màn le"
+      },
+      {
+       "zh": "不爱帮忙",
+       "py": "Bú ài bāngmáng"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g1-yao",
+     "opts": [
+      "g1-yao",
+      "g1-pron",
+      "g1-ne",
+      "g1-youdianr"
+     ],
+     "labels": [
+      "要: want, would like",
+      "Pronouns and 们",
+      "呢: and you? where is it?",
+      "有点儿 (a bit, and not in a good way)"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g2-36",
+     "opts": [
+      "g2-36",
+      "g2-19",
+      "g2-7",
+      "g2-6"
+     ],
+     "labels": [
+      "doubled verbs (看看, 想想, 走走)",
+      "还是 (A or B?)",
+      "从…到… (from … to …)",
+      "离 (distance between two places)"
+     ]
+    }
+   ]
   }
  ],
  "5": [
@@ -46450,6 +55893,9076 @@ window.SHANLU_PASSAGES = {
       "彼此",
       "是否",
       "够…的"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-renovation",
+   "lv": 5,
+   "title": "Drilling on a Sunday",
+   "scene": "A woman complains to her neighbour about building work.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "不好意思，打扰一下。您家是在装修吧？",
+     "py": "Bùhǎoyìsi, dǎrǎo yíxià. Nín jiā shì zài zhuāngxiū ba?",
+     "en": "Sorry to bother you. You are having your flat done up, right?"
+    },
+    {
+     "s": "男",
+     "zh": "是的，已经快一个月了，真不好意思，影响大家休息了。",
+     "py": "Shì de, yǐjīng kuài yí ge yuè le, zhēn bùhǎoyìsi, yǐngxiǎng dàjiā xiūxi le.",
+     "en": "Yes, it has been almost a month. I am really sorry for disturbing everyone's rest."
+    },
+    {
+     "s": "女",
+     "zh": "平时白天吵一点儿我们能理解，可是今天是星期天，早上七点就开始了。",
+     "py": "Píngshí báitiān chǎo yìdiǎnr wǒmen néng lǐjiě, kěshì jīntiān shì xīngqītiān, zǎoshang qī diǎn jiù kāishǐ le.",
+     "en": "We understand some noise on weekdays, but today is Sunday and it started at seven in the morning."
+    },
+    {
+     "s": "男",
+     "zh": "真对不起，工人可能是想早一点儿干完。我马上跟他们说。",
+     "py": "Zhēn duìbuqǐ, gōngrén kěnéng shì xiǎng zǎo yìdiǎnr gàn wán. Wǒ mǎshàng gēn tāmen shuō.",
+     "en": "I am really sorry. The workers probably want to finish early. I will talk to them right away."
+    },
+    {
+     "s": "女",
+     "zh": "按照小区的规定，周末是不能装修的。",
+     "py": "Ànzhào xiǎoqū de guīdìng, zhōumò shì bù néng zhuāngxiū de.",
+     "en": "Under the estate's rules, building work is not allowed at weekends."
+    },
+    {
+     "s": "男",
+     "zh": "这个我还真不知道。那从今天起，周末都停下来，工作日也九点以后再开始。",
+     "py": "Zhège wǒ hái zhēn bù zhīdào. Nà cóng jīntiān qǐ, zhōumò dōu tíng xiàlái, gōngzuòrì yě jiǔ diǎn yǐhòu zài kāishǐ.",
+     "en": "I really did not know that. Then from today, all work stops at weekends, and on weekdays it will not start until after nine."
+    },
+    {
+     "s": "女",
+     "zh": "那太好了。我孩子正在准备考试，需要安静的环境。",
+     "py": "Nà tài hǎo le. Wǒ háizi zhèngzài zhǔnbèi kǎoshì, xūyào ānjìng de huánjìng.",
+     "en": "That would be great. My child is preparing for exams and needs a quiet place."
+    },
+    {
+     "s": "男",
+     "zh": "明白。估计再过两个星期就能做完，请您再等一等。",
+     "py": "Míngbai. Gūjì zài guo liǎng ge xīngqī jiù néng zuò wán, qǐng nín zài děng yi děng.",
+     "en": "I understand. It should be finished in about two more weeks. Would you please wait a little longer."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的家装修多长时间了？",
+     "py": "Nán de jiā zhuāngxiū duō cháng shíjiān le?",
+     "en": "How long has the man's flat been under work?",
+     "opts": [
+      {
+       "zh": "快一个月了",
+       "py": "Kuài yí ge yuè le"
+      },
+      {
+       "zh": "两个星期",
+       "py": "Liǎng ge xīngqī"
+      },
+      {
+       "zh": "一个星期",
+       "py": "Yí ge xīngqī"
+      },
+      {
+       "zh": "两个月",
+       "py": "Liǎng ge yuè"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "今天早上几点开始的？",
+     "py": "Jīntiān zǎoshang jǐ diǎn kāishǐ de?",
+     "en": "What time did it start this morning?",
+     "opts": [
+      {
+       "zh": "七点",
+       "py": "Qī diǎn"
+      },
+      {
+       "zh": "九点",
+       "py": "Jiǔ diǎn"
+      },
+      {
+       "zh": "八点",
+       "py": "Bā diǎn"
+      },
+      {
+       "zh": "六点",
+       "py": "Liù diǎn"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "按照小区的规定，什么时候不能装修？",
+     "py": "Ànzhào xiǎoqū de guīdìng, shénme shíhou bù néng zhuāngxiū?",
+     "en": "Under the estate's rules, when is building work not allowed?",
+     "opts": [
+      {
+       "zh": "周末",
+       "py": "Zhōumò"
+      },
+      {
+       "zh": "工作日",
+       "py": "Gōngzuòrì"
+      },
+      {
+       "zh": "晚上",
+       "py": "Wǎnshang"
+      },
+      {
+       "zh": "中午",
+       "py": "Zhōngwǔ"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的为什么需要安静？",
+     "py": "Nǚ de wèishénme xūyào ānjìng?",
+     "en": "Why does the woman need quiet?",
+     "opts": [
+      {
+       "zh": "孩子在准备考试",
+       "py": "Háizi zài zhǔnbèi kǎoshì"
+      },
+      {
+       "zh": "她晚上上班",
+       "py": "Tā wǎnshang shàngbān"
+      },
+      {
+       "zh": "她生病了",
+       "py": "Tā shēngbìng le"
+      },
+      {
+       "zh": "她家有老人",
+       "py": "Tā jiā yǒu lǎorén"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "装修",
+    "吵"
+   ],
+   "tf": [
+    {
+     "zh": "小区规定周末不能装修。",
+     "py": "Xiǎoqū guīdìng zhōumò bù néng zhuāngxiū.",
+     "en": "The estate's rules say no building work at weekends.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "男的家刚开始装修。",
+     "py": "Nán de jiā gāng kāishǐ zhuāngxiū.",
+     "en": "The man's flat has only just started being done up.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "女的家在男的家楼下。",
+     "py": "Nǚ de jiā zài nán de jiā lóuxià.",
+     "en": "The woman lives below the man.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的家开始装修。",
+     "py": "Nán de jiā kāishǐ zhuāngxiū.",
+     "en": "Work starts on the man's flat."
+    },
+    {
+     "zh": "今天早上七点工人开始干活。",
+     "py": "Jīntiān zǎoshang qī diǎn gōngrén kāishǐ gàn huó.",
+     "en": "This morning the workers start at seven."
+    },
+    {
+     "zh": "女的来找男的。",
+     "py": "Nǚ de lái zhǎo nán de.",
+     "en": "The woman comes to see the man."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "您家是在装修吧？",
+      "py": "Nín jiā shì zài zhuāngxiū ba?",
+      "en": "You are having your flat done up, right?"
+     },
+     {
+      "zh": "今天是星期一，我们可以装修。",
+      "py": "Jīntiān shì xīngqīyī, wǒmen kěyǐ zhuāngxiū.",
+      "en": "Today is Monday; we are allowed to do building work."
+     },
+     {
+      "zh": "我们家没有装修啊。",
+      "py": "Wǒmen jiā méiyǒu zhuāngxiū a.",
+      "en": "We are not having any work done."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的对女的态度怎么样？",
+     "py": "Nán de duì nǚ de tàidu zěnmeyàng?",
+     "en": "How does the man treat the woman?",
+     "opts": [
+      {
+       "zh": "很客气",
+       "py": "Hěn kèqi"
+      },
+      {
+       "zh": "很不高兴",
+       "py": "Hěn bù gāoxìng"
+      },
+      {
+       "zh": "不在乎",
+       "py": "Bú zàihu"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      }
+     ],
+     "line": [
+      7
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g5-64",
+     "opts": [
+      "g5-64",
+      "g5-93",
+      "g5-9",
+      "g5-46"
+     ],
+     "labels": [
+      "起来, 下去, 下来 and 上",
+      "X着也是X着 (闲着也是闲着)",
+      "以…为…",
+      "难以"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g1-measure",
+     "opts": [
+      "g1-measure",
+      "g1-keyi",
+      "g1-de",
+      "g1-youdianr"
+     ],
+     "labels": [
+      "这, 那 and measure words",
+      "可以: may",
+      "的: belonging and describing",
+      "有点儿 (a bit, and not in a good way)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-promotion",
+   "lv": 5,
+   "title": "A promotion far away",
+   "scene": "A man tells his wife about a job offer.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "今天经理找我谈话，说想让我去南方的分公司当部门经理。",
+     "py": "Jīntiān jīnglǐ zhǎo wǒ tánhuà, shuō xiǎng ràng wǒ qù nánfāng de fēn gōngsī dāng bùmén jīnglǐ.",
+     "en": "Today the manager had a talk with me. He wants me to go to the branch in the south as a department manager."
+    },
+    {
+     "s": "女",
+     "zh": "这是好事啊！工资会提高吗？",
+     "py": "Zhè shì hǎoshì a! Gōngzī huì tígāo ma?",
+     "en": "That is good news! Will your pay go up?"
+    },
+    {
+     "s": "男",
+     "zh": "会，比现在多百分之三十。但是要去三年，最快明年春天就得过去。",
+     "py": "Huì, bǐ xiànzài duō bǎi fēn zhī sānshí. Dànshì yào qù sān nián, zuì kuài míngnián chūntiān jiù děi guòqù.",
+     "en": "Yes, 30% more than now. But it is for three years, and I would have to go in spring next year at the earliest."
+    },
+    {
+     "s": "女",
+     "zh": "三年？那孩子怎么办？他刚上小学，我们总不能让他换学校吧。",
+     "py": "Sān nián? Nà háizi zěnmebàn? Tā gāng shàng xiǎoxué, wǒmen zǒng bù néng ràng tā huàn xuéxiào ba.",
+     "en": "Three years? What about our son? He has just started primary school; we cannot make him change schools."
+    },
+    {
+     "s": "男",
+     "zh": "我也是这么想的。所以我还没答应，说要跟家里商量一下。",
+     "py": "Wǒ yě shì zhème xiǎng de. Suǒyǐ wǒ hái méi dāying, shuō yào gēn jiā lǐ shāngliang yíxià.",
+     "en": "That is what I thought too. So I have not said yes yet. I said I need to talk it over with the family."
+    },
+    {
+     "s": "女",
+     "zh": "要不你先一个人去，我们周末去看你，或者你每个月回来一次？",
+     "py": "Yàobù nǐ xiān yí ge rén qù, wǒmen zhōumò qù kàn nǐ, huòzhě nǐ měi ge yuè huílái yí cì?",
+     "en": "Or you go alone first, and we visit you at weekends, or you come back once a month?"
+    },
+    {
+     "s": "男",
+     "zh": "这样太辛苦了。不过机会难得，我再考虑考虑，下周告诉经理我的决定。",
+     "py": "Zhèyàng tài xīnkǔ le. Búguò jīhuì nándé, wǒ zài kǎolǜ kǎolǜ, xià zhōu gàosu jīnglǐ wǒ de juédìng.",
+     "en": "That would be very tiring. But a chance like this is rare. I will think about it more and tell the manager my decision next week."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "经理想让男的做什么？",
+     "py": "Jīnglǐ xiǎng ràng nán de zuò shénme?",
+     "en": "What does the manager want the man to do?",
+     "opts": [
+      {
+       "zh": "去南方的分公司当部门经理",
+       "py": "Qù nánfāng de fēn gōngsī dāng bùmén jīnglǐ"
+      },
+      {
+       "zh": "去国外学习",
+       "py": "Qù guówài xuéxí"
+      },
+      {
+       "zh": "换一个部门",
+       "py": "Huàn yí ge bùmén"
+      },
+      {
+       "zh": "当公司的总经理",
+       "py": "Dāng gōngsī de zǒngjīnglǐ"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "新工作的工资比现在多多少？",
+     "py": "Xīn gōngzuò de gōngzī bǐ xiànzài duō duōshǎo?",
+     "en": "How much more is the pay in the new job?",
+     "opts": [
+      {
+       "zh": "百分之三十",
+       "py": "Bǎi fēn zhī sānshí"
+      },
+      {
+       "zh": "百分之十",
+       "py": "Bǎi fēn zhī shí"
+      },
+      {
+       "zh": "一倍",
+       "py": "Yí bèi"
+      },
+      {
+       "zh": "一样",
+       "py": "Yíyàng"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的担心什么？",
+     "py": "Nǚ de dānxīn shénme?",
+     "en": "What is the woman worried about?",
+     "opts": [
+      {
+       "zh": "孩子要换学校",
+       "py": "Háizi yào huàn xuéxiào"
+      },
+      {
+       "zh": "男的工资太低",
+       "py": "Nán de gōngzī tài dī"
+      },
+      {
+       "zh": "南方太热",
+       "py": "Nánfāng tài rè"
+      },
+      {
+       "zh": "男的太累",
+       "py": "Nán de tài lèi"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的什么时候告诉经理他的决定？",
+     "py": "Nán de shénme shíhou gàosu jīnglǐ tā de juédìng?",
+     "en": "When will the man tell the manager his decision?",
+     "opts": [
+      {
+       "zh": "下周",
+       "py": "Xià zhōu"
+      },
+      {
+       "zh": "明天",
+       "py": "Míngtiān"
+      },
+      {
+       "zh": "明年春天",
+       "py": "Míngnián chūntiān"
+      },
+      {
+       "zh": "这个周末",
+       "py": "Zhège zhōumò"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "谈话",
+    "要不",
+    "难得"
+   ],
+   "tf": [
+    {
+     "zh": "男的还没答应经理。",
+     "py": "Nán de hái méi dāying jīnglǐ.",
+     "en": "The man has not said yes to the manager yet.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "新工作只要去一年。",
+     "py": "Xīn gōngzuò zhǐyào qù yì nián.",
+     "en": "The new job is only for one year.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的以前去过南方。",
+     "py": "Nán de yǐqián qù guo nánfāng.",
+     "en": "The man has been to the south before.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "经理找男的谈话。",
+     "py": "Jīnglǐ zhǎo nán de tánhuà.",
+     "en": "The manager talks to the man."
+    },
+    {
+     "zh": "男的跟妻子商量。",
+     "py": "Nán de gēn qīzi shāngliang.",
+     "en": "The man talks it over with his wife."
+    },
+    {
+     "zh": "男的下周告诉经理他的决定。",
+     "py": "Nán de xià zhōu gàosu jīnglǐ tā de juédìng.",
+     "en": "The man tells the manager his decision next week."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "工资会提高吗？",
+      "py": "Gōngzī huì tígāo ma?",
+      "en": "Will the pay go up?"
+     },
+     {
+      "zh": "去五年？那太长了。",
+      "py": "Qù wǔ nián? Nà tài cháng le.",
+      "en": "Five years? That is too long."
+     },
+     {
+      "zh": "比现在少百分之三十？",
+      "py": "Bǐ xiànzài shǎo bǎi fēn zhī sānshí?",
+      "en": "30% less than now?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的现在怎么想？",
+     "py": "Nán de xiànzài zěnme xiǎng?",
+     "en": "What is the man thinking now?",
+     "opts": [
+      {
+       "zh": "还在犹豫",
+       "py": "Hái zài yóuyù"
+      },
+      {
+       "zh": "已经决定去了",
+       "py": "Yǐjīng juédìng qù le"
+      },
+      {
+       "zh": "决定不去了",
+       "py": "Juédìng bú qù le"
+      },
+      {
+       "zh": "让女的决定",
+       "py": "Ràng nǚ de juédìng"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g5-11",
+     "opts": [
+      "g5-11",
+      "g5-54",
+      "g5-46",
+      "g5-77"
+     ],
+     "labels": [
+      "不然 and 要不",
+      "有A有B",
+      "难以",
+      "是否"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g3-25",
+     "opts": [
+      "g3-25",
+      "g3-51",
+      "g3-9",
+      "g3-69"
+     ],
+     "labels": [
+      "总是, 总 and 老",
+      "approximate numbers (两三个, 七八个), 以上 and 以下",
+      "为了 + purpose",
+      "不怎么样 (not great)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-allergy",
+   "lv": 5,
+   "title": "No peanuts, please",
+   "scene": "A woman orders at a restaurant.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "服务员，我对花生过敏，这几个菜里有没有放花生？",
+     "py": "Fúwùyuán, wǒ duì huāshēng guòmǐn, zhè jǐ ge cài lǐ yǒu méiyǒu fàng huāshēng?",
+     "en": "Excuse me, I am allergic to peanuts. Do any of these dishes have peanuts in them?"
+    },
+    {
+     "s": "男",
+     "zh": "这个炒鸡肉里有花生，其他几个都没有。",
+     "py": "Zhège chǎo jī ròu lǐ yǒu huāshēng, qítā jǐ ge dōu méiyǒu.",
+     "en": "This stir-fried chicken has peanuts. The others do not."
+    },
+    {
+     "s": "女",
+     "zh": "那炒鸡肉能不能不放花生？",
+     "py": "Nà chǎo jī ròu néng bù néng bú fàng huāshēng?",
+     "en": "Then can the chicken be made without peanuts?"
+    },
+    {
+     "s": "男",
+     "zh": "可以是可以，不过用的可能是同一口锅，我不敢保证一点儿都没有。",
+     "py": "Kěyǐ shì kěyǐ, búguò yòng de kěnéng shì tóngyī kǒu guō, wǒ bù gǎn bǎozhèng yìdiǎnr dōu méiyǒu.",
+     "en": "It can, but it may be cooked in the same pan, so I cannot promise there is none at all."
+    },
+    {
+     "s": "女",
+     "zh": "那就算了，我换一个菜吧。这个西红柿炒鸡蛋呢？",
+     "py": "Nà jiù suàn le, wǒ huàn yí ge cài ba. Zhège xīhóngshì chǎo jīdàn ne?",
+     "en": "Then forget it; I will change dish. What about the tomato and egg?"
+    },
+    {
+     "s": "男",
+     "zh": "这个完全没有花生，而且是我们店卖得最好的菜。",
+     "py": "Zhège wánquán méiyǒu huāshēng, érqiě shì wǒmen diàn mài de zuìhǎo de cài.",
+     "en": "That has no peanuts at all, and it is our best-selling dish."
+    },
+    {
+     "s": "女",
+     "zh": "好，就要这个。另外，麻烦你跟厨房说一声，我的菜里千万别放花生。",
+     "py": "Hǎo, jiù yào zhège. Lìngwài, máfan nǐ gēn chúfáng shuō yì shēng, wǒ de cài lǐ qiānwàn bié fàng huāshēng.",
+     "en": "Good, I will have that. Also, I would trouble you to tell the kitchen: do not put any peanuts in my food."
+    },
+    {
+     "s": "男",
+     "zh": "放心，我会在单子上写清楚的。",
+     "py": "Fàngxīn, wǒ huì zài dān zi shàng xiě qīngchu de.",
+     "en": "Relax. I will write it clearly on the order."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的对什么过敏？",
+     "py": "Nǚ de duì shénme guòmǐn?",
+     "en": "What is the woman allergic to?",
+     "opts": [
+      {
+       "zh": "花生",
+       "py": "Huāshēng"
+      },
+      {
+       "zh": "鱼",
+       "py": "Yú"
+      },
+      {
+       "zh": "肉",
+       "py": "Ròu"
+      },
+      {
+       "zh": "油",
+       "py": "Yóu"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "哪个菜里有花生？",
+     "py": "Nǎge cài lǐ yǒu huāshēng?",
+     "en": "Which dish has peanuts?",
+     "opts": [
+      {
+       "zh": "炒鸡肉",
+       "py": "Chǎo jī ròu"
+      },
+      {
+       "zh": "西红柿炒鸡蛋",
+       "py": "Xīhóngshì chǎo jīdàn"
+      },
+      {
+       "zh": "每个菜都有",
+       "py": "Měi ge cài dōu yǒu"
+      },
+      {
+       "zh": "一个也没有",
+       "py": "Yí ge yě méiyǒu"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的为什么不敢保证炒鸡肉里一点儿花生都没有？",
+     "py": "Nán de wèishénme bù gǎn bǎozhèng chǎo jī ròu lǐ yìdiǎnr huāshēng dōu méiyǒu?",
+     "en": "Why does the man not dare promise there will be no peanuts at all?",
+     "opts": [
+      {
+       "zh": "用的可能是同一口锅",
+       "py": "Yòng de kěnéng shì tóngyī kǒu guō"
+      },
+      {
+       "zh": "厨师不同意",
+       "py": "Chúshī bù tóngyì"
+      },
+      {
+       "zh": "花生已经放进去了",
+       "py": "Huāshēng yǐjīng fàng jìnqù le"
+      },
+      {
+       "zh": "店里太忙",
+       "py": "Diàn lǐ tài máng"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的最后点了什么？",
+     "py": "Nǚ de zuìhòu diǎn le shénme?",
+     "en": "What does the woman order in the end?",
+     "opts": [
+      {
+       "zh": "西红柿炒鸡蛋",
+       "py": "Xīhóngshì chǎo jīdàn"
+      },
+      {
+       "zh": "炒鸡肉",
+       "py": "Chǎo jī ròu"
+      },
+      {
+       "zh": "两个都点了",
+       "py": "Liǎng ge dōu diǎn le"
+      },
+      {
+       "zh": "什么也没点",
+       "py": "Shénme yě méi diǎn"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "过敏",
+    "炒",
+    "同一",
+    "锅",
+    "单"
+   ],
+   "tf": [
+    {
+     "zh": "西红柿炒鸡蛋里完全没有花生。",
+     "py": "Xīhóngshì chǎo jīdàn lǐ wánquán méiyǒu huāshēng.",
+     "en": "The tomato and egg has no peanuts at all.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "男的保证炒鸡肉里一点儿花生都没有。",
+     "py": "Nán de bǎozhèng chǎo jī ròu lǐ yìdiǎnr huāshēng dōu méiyǒu.",
+     "en": "The man promises the chicken will have no peanuts at all.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的是一个人来吃饭的。",
+     "py": "Nǚ de shì yí ge rén lái chī fàn de.",
+     "en": "The woman is eating alone.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的说她对花生过敏。",
+     "py": "Nǚ de shuō tā duì huāshēng guòmǐn.",
+     "en": "The woman says she is allergic to peanuts."
+    },
+    {
+     "zh": "女的换了一个菜。",
+     "py": "Nǚ de huàn le yí ge cài.",
+     "en": "The woman changes dish."
+    },
+    {
+     "zh": "男的在单子上写清楚。",
+     "py": "Nán de zài dān zi shàng xiě qīngchu.",
+     "en": "The man writes it clearly on the order."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "炒鸡肉里有花生。",
+      "py": "Chǎo jī ròu lǐ yǒu huāshēng.",
+      "en": "The chicken has peanuts."
+     },
+     {
+      "zh": "我对花生过敏。",
+      "py": "Wǒ duì huāshēng guòmǐn.",
+      "en": "I am allergic to peanuts."
+     },
+     {
+      "zh": "我们店的菜都没有花生。",
+      "py": "Wǒmen diàn de cài dōu méiyǒu huāshēng.",
+      "en": "Our dishes do not have peanuts."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的最后怎么样？",
+     "py": "Nǚ de zuìhòu zěnmeyàng?",
+     "en": "How does the woman feel at the end?",
+     "opts": [
+      {
+       "zh": "比较放心了",
+       "py": "Bǐjiào fàngxīn le"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      },
+      {
+       "zh": "不想吃了",
+       "py": "Bù xiǎng chī le"
+      },
+      {
+       "zh": "要换一家饭店",
+       "py": "Yào huàn yì jiā fàndiàn"
+      }
+     ],
+     "line": [
+      6,
+      7
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g5-81",
+     "opts": [
+      "g5-81",
+      "g5-25",
+      "g5-21",
+      "g5-14"
+     ],
+     "labels": [
+      "不…不… (不尝不知道, 不见不散)",
+      "由",
+      "凭 and 凭借",
+      "居然"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g3-5",
+     "opts": [
+      "g3-5",
+      "g3-30",
+      "g3-50",
+      "g3-14"
+     ],
+     "labels": [
+      "而且, 可是 and 然后",
+      "难 and 容易 + verb",
+      "半",
+      "先…再 / 然后…"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-grandmapay",
+   "lv": 5,
+   "title": "Paying with a phone",
+   "scene": "A grandson teaches his grandma to pay with her phone.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "小明，现在买菜都用手机付钱，我老是弄不明白，你再教我一遍。",
+     "py": "Xiǎomíng, xiànzài mǎi cài dōu yòng shǒujī fù qián, wǒ lǎoshì nòng bù míngbai, nǐ zài jiāo wǒ yí biàn.",
+     "en": "Xiaoming, everyone pays with their phone at the market now. I never get it. You teach me once more."
+    },
+    {
+     "s": "男",
+     "zh": "好。您先打开这个软件，点一下这里的“扫一扫”。",
+     "py": "Hǎo. Nín xiān dǎkāi zhège ruǎnjiàn, diǎn yíxià zhèlǐ de \"sǎo yì sǎo\".",
+     "en": "Okay. You first open this app and tap Scan here."
+    },
+    {
+     "s": "女",
+     "zh": "然后对着卖菜的人的那个方块拍一下？",
+     "py": "Ránhòu duì zhe mài cài de rén de nàge fāng kuài pāi yíxià?",
+     "en": "Then point it at the seller's little square?"
+    },
+    {
+     "s": "男",
+     "zh": "对，那叫二维码。扫完以后输入要付多少钱，再输入密码就行了。",
+     "py": "Duì, nà jiào èrwéimǎ. Sǎo wán yǐhòu shūrù yào fù duōshǎo qián, zài shūrù mìmǎ jiù xíng le.",
+     "en": "Yes, that is called a QR code. After scanning, enter the amount, then your password, and that is it."
+    },
+    {
+     "s": "女",
+     "zh": "要是我输错了钱数怎么办？",
+     "py": "Yàoshi wǒ shū cuò le qián shù zěnmebàn?",
+     "en": "What if I enter the wrong amount?"
+    },
+    {
+     "s": "男",
+     "zh": "付钱以前会让您再确认一次，看清楚了再按。万一付错了，可以让对方退给您。",
+     "py": "Fù qián yǐqián huì ràng nín zài quèrèn yí cì, kàn qīngchu le zài àn. Wànyī fù cuò le, kěyǐ ràng duìfāng tuì gěi nín.",
+     "en": "It asks you to confirm before paying, so look carefully before you press. If you do pay wrongly, you can ask them to pay you back."
+    },
+    {
+     "s": "女",
+     "zh": "哎，现在的东西越来越复杂了。我还是觉得用现金方便。",
+     "py": "Āi, xiànzài de dōngxi yuè lái yuè fùzá le. Wǒ háishi juéde yòng xiànjīn fāngbiàn.",
+     "en": "Oh, things are getting more and more complicated. I still find cash easier."
+    },
+    {
+     "s": "男",
+     "zh": "多用几次就熟练了。这样出门不用带钱包，也不怕找不开零钱。",
+     "py": "Duō yòng jǐ cì jiù shúliàn le. Zhèyàng chūmén búyòng dài qiánbāo, yě bú pà zhǎo bù kāi língqián.",
+     "en": "Use it a few more times and you will get the hang of it. This way you do not need a wallet when you go out, and you need not worry about change."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "奶奶想学什么？",
+     "py": "Nǎinai xiǎng xué shénme?",
+     "en": "What does Grandma want to learn?",
+     "opts": [
+      {
+       "zh": "用手机付钱",
+       "py": "Yòng shǒujī fù qián"
+      },
+      {
+       "zh": "用手机打电话",
+       "py": "Yòng shǒujī dǎ diànhuà"
+      },
+      {
+       "zh": "在网上买菜",
+       "py": "Zài wǎngshàng mǎi cài"
+      },
+      {
+       "zh": "用手机拍照",
+       "py": "Yòng shǒujī pāizhào"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "扫完以后先做什么？",
+     "py": "Sǎo wán yǐhòu xiān zuò shénme?",
+     "en": "What do you do first after scanning?",
+     "opts": [
+      {
+       "zh": "输入要付多少钱",
+       "py": "Shūrù yào fù duōshǎo qián"
+      },
+      {
+       "zh": "输入密码",
+       "py": "Shūrù mìmǎ"
+      },
+      {
+       "zh": "按确认",
+       "py": "Àn quèrèn"
+      },
+      {
+       "zh": "给卖菜的人看手机",
+       "py": "Gěi mài cài de rén kàn shǒujī"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "要是付错了钱怎么办？",
+     "py": "Yàoshi fù cuò le qián zěnmebàn?",
+     "en": "What if you pay the wrong amount?",
+     "opts": [
+      {
+       "zh": "让对方退给您",
+       "py": "Ràng duìfāng tuì gěi nín"
+      },
+      {
+       "zh": "再付一次",
+       "py": "Zài fù yí cì"
+      },
+      {
+       "zh": "去银行",
+       "py": "Qù yínháng"
+      },
+      {
+       "zh": "打电话给孙子",
+       "py": "Dǎ diànhuà gěi sūnzi"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "奶奶觉得用什么比较方便？",
+     "py": "Nǎinai juéde yòng shénme bǐjiào fāngbiàn?",
+     "en": "What does Grandma find easier?",
+     "opts": [
+      {
+       "zh": "现金",
+       "py": "Xiànjīn"
+      },
+      {
+       "zh": "手机",
+       "py": "Shǒujī"
+      },
+      {
+       "zh": "银行卡",
+       "py": "Yínhángkǎ"
+      },
+      {
+       "zh": "都不方便",
+       "py": "Dōu bù fāngbiàn"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "软件",
+    "方",
+    "二维码",
+    "输入",
+    "确认",
+    "万一",
+    "退",
+    "哎",
+    "熟练"
+   ],
+   "tf": [
+    {
+     "zh": "付钱以前要再确认一次。",
+     "py": "Fù qián yǐqián yào zài quèrèn yí cì.",
+     "en": "You confirm once more before paying.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "奶奶以前从来没学过。",
+     "py": "Nǎinai yǐqián cónglái méi xué guo.",
+     "en": "Grandma has never been taught before.",
+     "a": "错",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "奶奶每天去买菜。",
+     "py": "Nǎinai měitiān qù mǎi cài.",
+     "en": "Grandma goes to the market every day.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "打开软件。",
+     "py": "Dǎkāi ruǎnjiàn.",
+     "en": "Open the app."
+    },
+    {
+     "zh": "扫二维码。",
+     "py": "Sǎo èrwéimǎ.",
+     "en": "Scan the QR code."
+    },
+    {
+     "zh": "输入要付多少钱。",
+     "py": "Shūrù yào fù duōshǎo qián.",
+     "en": "Enter how much to pay."
+    },
+    {
+     "zh": "输入密码。",
+     "py": "Shūrù mìmǎ.",
+     "en": "Enter the password."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "您先打开这个软件。",
+      "py": "Nín xiān dǎkāi zhège ruǎnjiàn.",
+      "en": "You first open this app."
+     },
+     {
+      "zh": "不对，二维码不用扫。",
+      "py": "Bú duì, èrwéimǎ búyòng sǎo.",
+      "en": "No, you do not scan the QR code."
+     },
+     {
+      "zh": "你再教我一遍。",
+      "py": "Nǐ zài jiāo wǒ yí biàn.",
+      "en": "You teach me once more."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的和女的是什么关系？",
+     "py": "Nán de hé nǚ de shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "孙子和奶奶",
+       "py": "Sūnzi hé nǎinai"
+      },
+      {
+       "zh": "儿子和妈妈",
+       "py": "Érzi hé māma"
+      },
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "老师和学生",
+       "py": "Lǎoshī hé xuésheng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g5-82",
+     "opts": [
+      "g5-82",
+      "g5-13",
+      "g5-47",
+      "g5-90"
+     ],
+     "labels": [
+      "被 / 叫 / 让 … 给 + verb (被他给洗坏了)",
+      "果然",
+      "尽量 and 尽力",
+      "用不着 (no need to)"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g1-le1",
+     "opts": [
+      "g1-le1",
+      "g1-qword",
+      "g1-qing",
+      "g1-zai"
+     ],
+     "labels": [
+      "了 after a verb: it is done",
+      "Question words: 什么, 谁, 哪儿, 几, 多少",
+      "请 and 喂",
+      "在: where something happens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-trainer",
+   "lv": 5,
+   "title": "A personal trainer",
+   "scene": "A man talks to a gym trainer.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "我在这儿练了半年，体重一直没什么变化，你帮我看看问题在哪儿。",
+     "py": "Wǒ zài zhèr liàn le bànnián, tǐzhòng yìzhí méi shénme biànhuà, nǐ bāng wǒ kànkan wèntí zài nǎr.",
+     "en": "I have been training here for half a year and my weight has hardly changed. You help me see where the problem is."
+    },
+    {
+     "s": "女",
+     "zh": "你一般每次练多长时间？主要做什么？",
+     "py": "Nǐ yìbān měi cì liàn duō cháng shíjiān? Zhǔyào zuò shénme?",
+     "en": "How long do you usually train each time? What do you mostly do?"
+    },
+    {
+     "s": "男",
+     "zh": "每次一个半小时，大部分时间都在跑步。",
+     "py": "Měi cì yí ge bàn xiǎoshí, dàbùfen shíjiān dōu zài pǎobù.",
+     "en": "An hour and a half each time, mostly running."
+    },
+    {
+     "s": "女",
+     "zh": "光跑步效果有限。你得加一些力量训练，肌肉多了，用掉的热量也多。",
+     "py": "Guāng pǎobù xiàoguǒ yǒuxiàn. Nǐ děi jiā yìxiē lìliàng xùnliàn, jīròu duō le, yòng diào de rèliàng yě duō.",
+     "en": "Running alone has limited effect. You need to add some strength training. More muscle burns more energy."
+    },
+    {
+     "s": "男",
+     "zh": "那饮食方面有什么要注意的吗？",
+     "py": "Nà yǐnshí fāngmiàn yǒu shénme yào zhùyì de ma?",
+     "en": "Is there anything I should watch in my diet?"
+    },
+    {
+     "s": "女",
+     "zh": "少吃油炸食品和甜的东西，晚上八点以后尽量别吃东西。",
+     "py": "Shǎo chī yóu zhá shípǐn hé tián de dōngxi, wǎnshang bā diǎn yǐhòu jǐnliàng bié chī dōngxi.",
+     "en": "Eat less fried food and sweet things, and try not to eat anything after eight in the evening."
+    },
+    {
+     "s": "男",
+     "zh": "我经常加班到很晚，回家总想吃一点儿东西。",
+     "py": "Wǒ jīngcháng jiābān dào hěn wǎn, huí jiā zǒng xiǎng chī yìdiǎnr dōngxi.",
+     "en": "I often work late, and when I get home I always want something to eat."
+    },
+    {
+     "s": "女",
+     "zh": "实在饿的话，可以喝杯牛奶或者吃个水果。坚持两个月，肯定能看到效果。",
+     "py": "Shízài è dehuà, kěyǐ hē bēi niúnǎi huòzhě chī ge shuǐguǒ. Jiānchí liǎng ge yuè, kěndìng néng kàn dào xiàoguǒ.",
+     "en": "If you are really hungry, have a glass of milk or a piece of fruit. Keep it up for two months and you will definitely see results."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的练了多长时间了？",
+     "py": "Nán de liàn le duō cháng shíjiān le?",
+     "en": "How long has the man been training?",
+     "opts": [
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      },
+      {
+       "zh": "两个月",
+       "py": "Liǎng ge yuè"
+      },
+      {
+       "zh": "一个半小时",
+       "py": "Yí ge bàn xiǎoshí"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的每次主要做什么？",
+     "py": "Nán de měi cì zhǔyào zuò shénme?",
+     "en": "What does the man mostly do each time?",
+     "opts": [
+      {
+       "zh": "跑步",
+       "py": "Pǎobù"
+      },
+      {
+       "zh": "游泳",
+       "py": "Yóuyǒng"
+      },
+      {
+       "zh": "力量训练",
+       "py": "Lìliàng xùnliàn"
+      },
+      {
+       "zh": "打球",
+       "py": "Dǎ qiú"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的建议男的加什么？",
+     "py": "Nǚ de jiànyì nán de jiā shénme?",
+     "en": "What does the woman suggest he add?",
+     "opts": [
+      {
+       "zh": "力量训练",
+       "py": "Lìliàng xùnliàn"
+      },
+      {
+       "zh": "跑步",
+       "py": "Pǎobù"
+      },
+      {
+       "zh": "游泳",
+       "py": "Yóuyǒng"
+      },
+      {
+       "zh": "晚饭",
+       "py": "Wǎnfàn"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "晚上饿的时候可以吃什么？",
+     "py": "Wǎnshang è de shíhou kěyǐ chī shénme?",
+     "en": "What can he have when hungry in the evening?",
+     "opts": [
+      {
+       "zh": "牛奶或者水果",
+       "py": "Niúnǎi huòzhě shuǐguǒ"
+      },
+      {
+       "zh": "面包",
+       "py": "Miànbāo"
+      },
+      {
+       "zh": "甜的东西",
+       "py": "Tián de dōngxi"
+      },
+      {
+       "zh": "油炸食品",
+       "py": "Yóu zhá shípǐn"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "有限",
+    "力量",
+    "训练",
+    "肌肉",
+    "热量",
+    "饮食",
+    "炸",
+    "尽量"
+   ],
+   "tf": [
+    {
+     "zh": "男的经常加班到很晚。",
+     "py": "Nán de jīngcháng jiābān dào hěn wǎn.",
+     "en": "The man often works late.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "女的觉得光跑步效果很好。",
+     "py": "Nǚ de juéde guāng pǎobù xiàoguǒ hěn hǎo.",
+     "en": "The woman thinks running alone works very well.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的每天都来练。",
+     "py": "Nán de měitiān dōu lái liàn.",
+     "en": "The man comes to train every day.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的在这儿练了半年。",
+     "py": "Nán de zài zhèr liàn le bànnián.",
+     "en": "The man trains here for half a year."
+    },
+    {
+     "zh": "女的建议他加力量训练。",
+     "py": "Nǚ de jiànyì tā jiā lìliàng xùnliàn.",
+     "en": "The woman suggests he add strength training."
+    },
+    {
+     "zh": "坚持两个月看效果。",
+     "py": "Jiānchí liǎng ge yuè kàn xiàoguǒ.",
+     "en": "He keeps it up for two months to see results."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "你一般每次练多长时间？",
+      "py": "Nǐ yìbān měi cì liàn duō cháng shíjiān?",
+      "en": "How long do you usually train each time?"
+     },
+     {
+      "zh": "你跑得太少了，每天跑三个小时吧。",
+      "py": "Nǐ pǎo de tài shǎo le, měitiān pǎo sān ge xiǎoshí ba.",
+      "en": "You run too little; run three hours a day."
+     },
+     {
+      "zh": "我主要是跑步。",
+      "py": "Wǒ zhǔyào shì pǎobù.",
+      "en": "I mostly run."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么来找女的？",
+     "py": "Nán de wèishénme lái zhǎo nǚ de?",
+     "en": "Why does the man come to the woman?",
+     "opts": [
+      {
+       "zh": "体重没什么变化",
+       "py": "Tǐzhòng méi shénme biànhuà"
+      },
+      {
+       "zh": "他受伤了",
+       "py": "Tā shòushāng le"
+      },
+      {
+       "zh": "他想当教练",
+       "py": "Tā xiǎng dāng jiàoliàn"
+      },
+      {
+       "zh": "他想换健身房",
+       "py": "Tā xiǎng huàn jiànshēnfáng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 7
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g5-47",
+     "opts": [
+      "g5-47",
+      "g5-38",
+      "g5-29",
+      "g5-95"
+     ],
+     "labels": [
+      "尽量 and 尽力",
+      "始终",
+      "如此",
+      "真有你的 (you're amazing)"
+     ]
+    },
+    {
+     "line": 7,
+     "pid": "g3-13",
+     "opts": [
+      "g3-13",
+      "g3-46",
+      "g3-69",
+      "g3-27"
+     ],
+     "labels": [
+      "或者 (or in a statement) and 还是 (or in a question)",
+      "突然, 马上 and 一定",
+      "不怎么样 (not great)",
+      "更, 比较, 挺, 特别 and 极了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-fine",
+   "lv": 5,
+   "title": "Too fast",
+   "scene": "A man tells a colleague about a fine.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "真让人头疼，今天收到通知，开车开得太快，被罚了两百块。",
+     "py": "Zhēn ràng rén tóu téng, jīntiān shōudào tōngzhī, kāichē kāi de tài kuài, bèi fá le liǎng bǎi kuài.",
+     "en": "What a headache. I got a notice today: I was fined 200 kuai for driving too fast."
+    },
+    {
+     "s": "女",
+     "zh": "你在哪儿开得太快了？",
+     "py": "Nǐ zài nǎr kāi de tài kuài le?",
+     "en": "Where were you driving too fast?"
+    },
+    {
+     "s": "男",
+     "zh": "就是上周去机场接人的那条路，最快只能开八十，我开到了九十五。",
+     "py": "Jiùshì shàngzhōu qù jīchǎng jiē rén de nà tiáo lù, zuì kuài zhǐnéng kāi bāshí, wǒ kāi dào le jiǔshíwǔ.",
+     "en": "On the road to the airport last week, when I went to pick someone up. The most you can do is 80, and I was doing 95."
+    },
+    {
+     "s": "女",
+     "zh": "那条路上有好几个拍照的设备，很多人都在那儿被拍过。",
+     "py": "Nà tiáo lùshang yǒu hǎo jǐ ge pāizhào de shèbèi, hěn duō rén dōu zài nàr bèi pāi guo.",
+     "en": "There are several cameras on that road. A lot of people have been caught there."
+    },
+    {
+     "s": "男",
+     "zh": "我当时急着赶时间，飞机快到了，一点儿也没注意。",
+     "py": "Wǒ dāngshí jí zhe gǎn shíjiān, fēijī kuài dào le, yìdiǎnr yě méi zhùyì.",
+     "en": "I was in a hurry at the time; the plane was about to land, and I did not notice at all."
+    },
+    {
+     "s": "女",
+     "zh": "再急也要注意安全啊，罚钱是小事，出了事故就麻烦了。",
+     "py": "Zài jí yě yào zhùyì ānquán a, fá qián shì xiǎo shì, chū le shìgù jiù máfan le.",
+     "en": "However much of a hurry you are in, you have to be careful. A fine is a small thing; an accident would be serious."
+    },
+    {
+     "s": "男",
+     "zh": "你说得对，以后晚一点儿也没关系，我再也不开那么快了。",
+     "py": "Nǐ shuō de duì, yǐhòu wǎn yìdiǎnr yě méiguānxi, wǒ zài yě bù kāi nàme kuài le.",
+     "en": "You are right. From now on it does not matter if I am a bit late; I will never drive that fast again."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的被罚了多少钱？",
+     "py": "Nán de bèi fá le duōshǎo qián?",
+     "en": "How much was the man fined?",
+     "opts": [
+      {
+       "zh": "两百块",
+       "py": "Liǎng bǎi kuài"
+      },
+      {
+       "zh": "九十五块",
+       "py": "Jiǔshíwǔ kuài"
+      },
+      {
+       "zh": "八十块",
+       "py": "Bāshí kuài"
+      },
+      {
+       "zh": "三百块",
+       "py": "Sān bǎi kuài"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "那条路最快能开多少？",
+     "py": "Nà tiáo lù zuì kuài néng kāi duōshǎo?",
+     "en": "What is the most you can do on that road?",
+     "opts": [
+      {
+       "zh": "八十",
+       "py": "Bāshí"
+      },
+      {
+       "zh": "九十五",
+       "py": "Jiǔshíwǔ"
+      },
+      {
+       "zh": "六十",
+       "py": "Liùshí"
+      },
+      {
+       "zh": "一百",
+       "py": "Yì bǎi"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的那天为什么开得快？",
+     "py": "Nán de nà tiān wèishénme kāi de kuài?",
+     "en": "Why was the man driving fast that day?",
+     "opts": [
+      {
+       "zh": "要去机场接人，赶时间",
+       "py": "Yào qù jīchǎng jiē rén, gǎn shíjiān"
+      },
+      {
+       "zh": "要去上班",
+       "py": "Yào qù shàngbān"
+      },
+      {
+       "zh": "路上没有车",
+       "py": "Lùshang méiyǒu chē"
+      },
+      {
+       "zh": "他的车坏了",
+       "py": "Tā de chē huài le"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的觉得什么最重要？",
+     "py": "Nǚ de juéde shénme zuì zhòngyào?",
+     "en": "What does the woman think matters most?",
+     "opts": [
+      {
+       "zh": "安全",
+       "py": "Ānquán"
+      },
+      {
+       "zh": "时间",
+       "py": "Shíjiān"
+      },
+      {
+       "zh": "钱",
+       "py": "Qián"
+      },
+      {
+       "zh": "工作",
+       "py": "Gōngzuò"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "罚",
+    "设备",
+    "事故"
+   ],
+   "tf": [
+    {
+     "zh": "那条路上有好几个拍照的设备。",
+     "py": "Nà tiáo lùshang yǒu hǎo jǐ ge pāizhào de shèbèi.",
+     "en": "There are several cameras on that road.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的开到了一百。",
+     "py": "Nán de kāi dào le yì bǎi.",
+     "en": "The man was doing 100.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的接的是他妈妈。",
+     "py": "Nán de jiē de shì tā māma.",
+     "en": "The person the man picked up was his mother.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的去机场接人。",
+     "py": "Nán de qù jīchǎng jiē rén.",
+     "en": "The man goes to the airport to pick someone up."
+    },
+    {
+     "zh": "男的开得太快，被拍了。",
+     "py": "Nán de kāi de tài kuài, bèi pāi le.",
+     "en": "The man drives too fast and is caught."
+    },
+    {
+     "zh": "男的今天收到通知。",
+     "py": "Nán de jīntiān shōudào tōngzhī.",
+     "en": "The man gets the notice today."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "你在哪儿开得太快了？",
+      "py": "Nǐ zài nǎr kāi de tài kuài le?",
+      "en": "Where were you driving too fast?"
+     },
+     {
+      "zh": "那条路最快能开一百二十。",
+      "py": "Nà tiáo lù zuì kuài néng kāi yì bǎi èrshí.",
+      "en": "You can do 120 on that road."
+     },
+     {
+      "zh": "那条路最快能开一百，你没开快啊。",
+      "py": "Nà tiáo lù zuì kuài néng kāi yì bǎi, nǐ méi kāi kuài a.",
+      "en": "You can do 100 on that road; you were not too fast."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的以后会怎么做？",
+     "py": "Nán de yǐhòu huì zěnme zuò?",
+     "en": "What will the man do from now on?",
+     "opts": [
+      {
+       "zh": "开慢一点儿",
+       "py": "Kāi màn yìdiǎnr"
+      },
+      {
+       "zh": "不开车了",
+       "py": "Bù kāichē le"
+      },
+      {
+       "zh": "换一条路",
+       "py": "Huàn yì tiáo lù"
+      },
+      {
+       "zh": "开得更快",
+       "py": "Kāi de gèng kuài"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g5-49",
+     "opts": [
+      "g5-49",
+      "g5-14",
+      "g5-75",
+      "g5-5"
+     ],
+     "labels": [
+      "再也不 / 没",
+      "居然",
+      "本",
+      "加上 and 以及"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g5-6",
+     "opts": [
+      "g5-6",
+      "g5-60",
+      "g5-62",
+      "g5-45"
+     ],
+     "labels": [
+      "再…也…",
+      "不得了",
+      "V得 + clause",
+      "根本"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-buyrent",
+   "lv": 5,
+   "title": "Buy or keep renting?",
+   "scene": "A couple talk about buying a flat.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我们租房子已经五年了，要不要考虑买一套？",
+     "py": "Wǒmen zū fángzi yǐjīng wǔ nián le, yào búyào kǎolǜ mǎi yí tào?",
+     "en": "We have been renting for five years. Should we think about buying a flat?"
+    },
+    {
+     "s": "男",
+     "zh": "我也想过。可是首付至少要一百万，我们现在的存款只有六十多万。",
+     "py": "Wǒ yě xiǎng guò. Kěshì shǒu fù zhìshǎo yào yì bǎi wàn, wǒmen xiànzài de cúnkuǎn zhǐyǒu liùshí duō wàn.",
+     "en": "I have thought about it too. But the down payment is at least 1,000,000, and we only have a bit over 600,000 saved."
+    },
+    {
+     "s": "女",
+     "zh": "我爸爸妈妈说可以借我们三十万。",
+     "py": "Wǒ bàba māma shuō kěyǐ jiè wǒmen sānshí wàn.",
+     "en": "My parents say they can lend us 300,000."
+    },
+    {
+     "s": "男",
+     "zh": "那也还差一些。而且以后每个月都要花一万多，压力太大了。",
+     "py": "Nà yě hái chà yìxiē. Érqiě yǐhòu měi ge yuè dōu yào huā yí wàn duō, yālì tài dà le.",
+     "en": "That is still a little short. And after that we would have to spend over 10,000 every month. That is too much pressure."
+    },
+    {
+     "s": "女",
+     "zh": "可是租房子也很贵啊，房租每年都在涨，而且房东随时可能让我们搬走。",
+     "py": "Kěshì zū fángzi yě hěn guì a, fángzū měinián dōu zài zhǎng, érqiě fángdōng suíshí kěnéng ràng wǒmen bān zǒu.",
+     "en": "But renting is expensive too. The rent goes up every year, and the owner could tell us to move out at any time."
+    },
+    {
+     "s": "男",
+     "zh": "这倒是。要不我们看看远一点儿的地方，价格会便宜不少。",
+     "py": "Zhè dào shì. Yàobù wǒmen kànkan yuǎn yìdiǎnr de dìfang, jiàgé huì piányi bù shǎo.",
+     "en": "That is true. Maybe we look further out. Prices will be a lot lower."
+    },
+    {
+     "s": "女",
+     "zh": "远一点儿也行，只要交通方便，离地铁站近就好。",
+     "py": "Yuǎn yìdiǎnr yě xíng, zhǐyào jiāotōng fāngbiàn, lí dìtiězhàn jìn jiù hǎo.",
+     "en": "Further out is fine, as long as transport is easy and it is near a metro station."
+    },
+    {
+     "s": "男",
+     "zh": "好，这个周末我们去看几套。",
+     "py": "Hǎo, zhège zhōumò wǒmen qù kàn jǐ tào.",
+     "en": "Okay, this weekend we will go and see a few."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们租房子多长时间了？",
+     "py": "Tāmen zū fángzi duō cháng shíjiān le?",
+     "en": "How long have they been renting?",
+     "opts": [
+      {
+       "zh": "五年",
+       "py": "Wǔ nián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      },
+      {
+       "zh": "三年",
+       "py": "Sān nián"
+      },
+      {
+       "zh": "十年",
+       "py": "Shí nián"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "首付至少要多少钱？",
+     "py": "Shǒu fù zhìshǎo yào duōshǎo qián?",
+     "en": "How much is the down payment at least?",
+     "opts": [
+      {
+       "zh": "一百万",
+       "py": "Yì bǎi wàn"
+      },
+      {
+       "zh": "六十万",
+       "py": "Liùshí wàn"
+      },
+      {
+       "zh": "三十万",
+       "py": "Sānshí wàn"
+      },
+      {
+       "zh": "一万",
+       "py": "Yí wàn"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的爸爸妈妈可以借给他们多少钱？",
+     "py": "Nǚ de bàba māma kěyǐ jiè gěi tāmen duōshǎo qián?",
+     "en": "How much can the woman's parents lend them?",
+     "opts": [
+      {
+       "zh": "三十万",
+       "py": "Sānshí wàn"
+      },
+      {
+       "zh": "六十万",
+       "py": "Liùshí wàn"
+      },
+      {
+       "zh": "一百万",
+       "py": "Yì bǎi wàn"
+      },
+      {
+       "zh": "十万",
+       "py": "Shí wàn"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的对房子有什么要求？",
+     "py": "Nǚ de duì fángzi yǒu shénme yāoqiú?",
+     "en": "What does the woman want in a flat?",
+     "opts": [
+      {
+       "zh": "交通方便，离地铁站近",
+       "py": "Jiāotōng fāngbiàn, lí dìtiězhàn jìn"
+      },
+      {
+       "zh": "一定要在市中心",
+       "py": "Yídìng yào zài shì zhōngxīn"
+      },
+      {
+       "zh": "要很大",
+       "py": "Yào hěn dà"
+      },
+      {
+       "zh": "要离她父母家近",
+       "py": "Yào lí tā fùmǔ jiā jìn"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "套",
+    "存款",
+    "涨",
+    "随时",
+    "要不"
+   ],
+   "tf": [
+    {
+     "zh": "房租每年都在涨。",
+     "py": "Fángzū měinián dōu zài zhǎng.",
+     "en": "The rent goes up every year.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "他们的存款已经够首付了。",
+     "py": "Tāmen de cúnkuǎn yǐjīng gòu shǒu fù le.",
+     "en": "Their savings are already enough for the down payment.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "他们有一个孩子。",
+     "py": "Tāmen yǒu yí ge háizi.",
+     "en": "They have a child.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "他们租房子租了五年。",
+     "py": "Tāmen zū fángzi zū le wǔ nián.",
+     "en": "They rent for five years."
+    },
+    {
+     "zh": "他们决定看远一点儿的地方。",
+     "py": "Tāmen juédìng kàn yuǎn yìdiǎnr de dìfang.",
+     "en": "They decide to look further out."
+    },
+    {
+     "zh": "这个周末去看房子。",
+     "py": "Zhège zhōumò qù kàn fángzi.",
+     "en": "They go to see flats this weekend."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我们租房子已经五年了。",
+      "py": "Wǒmen zū fángzi yǐjīng wǔ nián le.",
+      "en": "We have been renting for five years."
+     },
+     {
+      "zh": "那就够了，我们下个月就买。",
+      "py": "Nà jiù gòu le, wǒmen xià ge yuè jiù mǎi.",
+      "en": "Then that is enough; we will buy next month."
+     },
+     {
+      "zh": "首付只要三十万。",
+      "py": "Shǒu fù zhǐyào sānshí wàn.",
+      "en": "The down payment is only 300,000."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的对买房子是什么态度？",
+     "py": "Nán de duì mǎi fángzi shì shénme tàidu?",
+     "en": "What is the man's attitude to buying?",
+     "opts": [
+      {
+       "zh": "担心压力太大",
+       "py": "Dānxīn yālì tài dà"
+      },
+      {
+       "zh": "非常想马上买",
+       "py": "Fēicháng xiǎng mǎshàng mǎi"
+      },
+      {
+       "zh": "一点儿也不想买",
+       "py": "Yìdiǎnr yě bù xiǎng mǎi"
+      },
+      {
+       "zh": "让女的父母买",
+       "py": "Ràng nǚ de fùmǔ mǎi"
+      }
+     ],
+     "line": [
+      3,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g5-11",
+     "opts": [
+      "g5-11",
+      "g5-9",
+      "g5-19",
+      "g5-84"
+     ],
+     "labels": [
+      "不然 and 要不",
+      "以…为…",
+      "由此 and 总之",
+      "把 + thing 1 + verb + thing 2 (把钱都买了衣服)"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g1-ye",
+     "opts": [
+      "g1-ye",
+      "g1-qing",
+      "g1-de",
+      "g1-neng"
+     ],
+     "labels": [
+      "也: also",
+      "请 and 喂",
+      "的: belonging and describing",
+      "能: be able to"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-vet",
+   "lv": 5,
+   "title": "The cat will not eat",
+   "scene": "A woman takes her cat to the vet.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "医生，我的猫这两天不怎么吃东西，老是躺着不动。",
+     "py": "Yīshēng, wǒ de māo zhè liǎng tiān bù zěnme chī dōngxi, lǎoshì tǎng zhe bú dòng.",
+     "en": "Doctor, my cat has hardly eaten these last two days and keeps lying there without moving."
+    },
+    {
+     "s": "男",
+     "zh": "它最近吃过什么特别的东西吗？",
+     "py": "Tā zuìjìn chī guo shénme tèbié de dōngxi ma?",
+     "en": "Has it eaten anything unusual lately?"
+    },
+    {
+     "s": "女",
+     "zh": "前天我朋友来家里，给它吃了一些鱼，不知道鱼是不是新鲜。",
+     "py": "Qiántiān wǒ péngyou lái jiā lǐ, gěi tā chī le yìxiē yú, bù zhīdào yú shì bú shì xīnxiān.",
+     "en": "The day before yesterday a friend came over and gave it some fish. I do not know whether the fish was fresh."
+    },
+    {
+     "s": "男",
+     "zh": "我先给它检查一下……嘴里没有问题，肚子有点儿硬。我建议拍一张片子看看。",
+     "py": "Wǒ xiān gěi tā jiǎnchá yíxià...... Zuǐ lǐ méiyǒu wèntí, dùzi yǒudiǎnr yìng. Wǒ jiànyì pāi yì zhāng piānzi kànkan.",
+     "en": "Let me examine it first... Nothing wrong in its mouth, but its belly is a bit hard. I suggest an X-ray."
+    },
+    {
+     "s": "女",
+     "zh": "拍片子要多长时间？",
+     "py": "Pāi piānzi yào duō cháng shíjiān?",
+     "en": "How long does an X-ray take?"
+    },
+    {
+     "s": "男",
+     "zh": "半个小时左右就有结果。您先在外面等一下。",
+     "py": "Bàn ge xiǎoshí zuǒyòu jiù yǒu jiéguǒ. Nín xiān zài wàimiàn děng yíxià.",
+     "en": "The result will be ready in about half an hour. You wait outside for now."
+    },
+    {
+     "s": "女",
+     "zh": "好的。医生，它不会有什么危险吧？",
+     "py": "Hǎo de. Yīshēng, tā bú huì yǒu shénme wēixiǎn ba?",
+     "en": "Okay. Doctor, it is not in any danger, is it?"
+    },
+    {
+     "s": "男",
+     "zh": "别太担心，发现得比较早，一般问题都不大。",
+     "py": "Bié tài dānxīn, fāxiàn de bǐjiào zǎo, yìbān wèntí dōu bú dà.",
+     "en": "Do not worry too much. You noticed early, so it is usually not serious."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "猫怎么了？",
+     "py": "Māo zěnme le?",
+     "en": "What is wrong with the cat?",
+     "opts": [
+      {
+       "zh": "不怎么吃东西，老是躺着",
+       "py": "Bù zěnme chī dōngxi, lǎoshì tǎng zhe"
+      },
+      {
+       "zh": "一直叫",
+       "py": "Yìzhí jiào"
+      },
+      {
+       "zh": "跑出去了",
+       "py": "Pǎo chūqù le"
+      },
+      {
+       "zh": "吃得太多",
+       "py": "Chī de tài duō"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "猫前天吃了什么？",
+     "py": "Māo qiántiān chī le shénme?",
+     "en": "What did the cat eat the day before yesterday?",
+     "opts": [
+      {
+       "zh": "鱼",
+       "py": "Yú"
+      },
+      {
+       "zh": "肉",
+       "py": "Ròu"
+      },
+      {
+       "zh": "鸡蛋",
+       "py": "Jīdàn"
+      },
+      {
+       "zh": "米饭",
+       "py": "Mǐfàn"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "医生发现什么问题？",
+     "py": "Yīshēng fāxiàn shénme wèntí?",
+     "en": "What does the vet find?",
+     "opts": [
+      {
+       "zh": "肚子有点儿硬",
+       "py": "Dùzi yǒudiǎnr yìng"
+      },
+      {
+       "zh": "嘴里有问题",
+       "py": "Zuǐ lǐ yǒu wèntí"
+      },
+      {
+       "zh": "发烧了",
+       "py": "Fāshāo le"
+      },
+      {
+       "zh": "腿受伤了",
+       "py": "Tuǐ shòushāng le"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "多长时间能有结果？",
+     "py": "Duō cháng shíjiān néng yǒu jiéguǒ?",
+     "en": "How long until the result?",
+     "opts": [
+      {
+       "zh": "半个小时左右",
+       "py": "Bàn ge xiǎoshí zuǒyòu"
+      },
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "一天",
+       "py": "Yì tiān"
+      },
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "硬"
+   ],
+   "tf": [
+    {
+     "zh": "女的朋友前天给猫吃了鱼。",
+     "py": "Nǚ de péngyou qiántiān gěi māo chī le yú.",
+     "en": "The woman's friend gave the cat fish the day before yesterday.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "猫的嘴里有问题。",
+     "py": "Māo de zuǐ lǐ yǒu wèntí.",
+     "en": "There is something wrong in the cat's mouth.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "猫已经五岁了。",
+     "py": "Māo yǐjīng wǔ suì le.",
+     "en": "The cat is five years old.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "朋友给猫吃了鱼。",
+     "py": "Péngyou gěi māo chī le yú.",
+     "en": "A friend gives the cat fish."
+    },
+    {
+     "zh": "猫不怎么吃东西了。",
+     "py": "Māo bù zěnme chī dōngxi le.",
+     "en": "The cat stops eating much."
+    },
+    {
+     "zh": "医生给猫检查。",
+     "py": "Yīshēng gěi māo jiǎnchá.",
+     "en": "The vet examines the cat."
+    },
+    {
+     "zh": "给猫拍片子。",
+     "py": "Gěi māo pāi piānzi.",
+     "en": "The cat has an X-ray."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "它最近吃过什么特别的东西吗？",
+      "py": "Tā zuìjìn chī guo shénme tèbié de dōngxi ma?",
+      "en": "Has it eaten anything unusual lately?"
+     },
+     {
+      "zh": "我的猫这两天不怎么吃东西。",
+      "py": "Wǒ de māo zhè liǎng tiān bù zěnme chī dōngxi.",
+      "en": "My cat has hardly eaten these two days."
+     },
+     {
+      "zh": "你的猫很好，没有问题。",
+      "py": "Nǐ de māo hěn hǎo, méiyǒu wèntí.",
+      "en": "Your cat is fine; nothing is wrong."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的现在心情怎么样？",
+     "py": "Nǚ de xiànzài xīnqíng zěnmeyàng?",
+     "en": "How does the woman feel now?",
+     "opts": [
+      {
+       "zh": "很担心",
+       "py": "Hěn dānxīn"
+      },
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      },
+      {
+       "zh": "很轻松",
+       "py": "Hěn qīngsōng"
+      }
+     ],
+     "line": [
+      0,
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 7,
+     "pid": "g2-20",
+     "opts": [
+      "g2-20",
+      "g2-28",
+      "g2-13",
+      "g2-49"
+     ],
+     "labels": [
+      "得 (how well, degree complement)",
+      "跟 / 一起 (with, together)",
+      "快要 / 就要 / 要…了 (about to)",
+      "什么的 (and so on)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g1-neg",
+     "opts": [
+      "g1-neg",
+      "g1-hai",
+      "g1-pron",
+      "g1-prog"
+     ],
+     "labels": [
+      "不 and 没 (saying no)",
+      "还: still, also",
+      "Pronouns and 们",
+      "在, 正在 and 呢: happening now"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-teamtrip",
+   "lv": 5,
+   "title": "Where should we go?",
+   "scene": "Two colleagues plan a company trip.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "公司这次组织旅游，让我们部门自己决定去哪儿，你有什么想法？",
+     "py": "Gōngsī zhè cì zǔzhī lǚyóu, ràng wǒmen bùmén zìjǐ juédìng qù nǎr, nǐ yǒu shénme xiǎngfǎ?",
+     "en": "The company is organising a trip and our department gets to decide where. What ideas do you have?"
+    },
+    {
+     "s": "男",
+     "zh": "我觉得去海边不错，大家平时坐办公室，正好可以放松一下。",
+     "py": "Wǒ juéde qù hǎibiān búcuò, dàjiā píngshí zuò bàngōngshì, zhènghǎo kěyǐ fàngsōng yíxià.",
+     "en": "I think the seaside would be good. Everyone sits in the office all day, so it is a chance to relax."
+    },
+    {
+     "s": "女",
+     "zh": "可是部门里有几个人带孩子，海边对小孩子不太安全。",
+     "py": "Kěshì bùmén lǐ yǒu jǐ ge rén dài háizi, hǎibiān duì xiǎo háizi bú tài ānquán.",
+     "en": "But a few people in the department are bringing children, and the sea is not very safe for small kids."
+    },
+    {
+     "s": "男",
+     "zh": "那去山里怎么样？可以爬山，还能吃当地的特色菜。",
+     "py": "Nà qù shān lǐ zěnmeyàng? Kěyǐ pá shān, hái néng chī dāngdì de tèsè cài.",
+     "en": "Then how about the mountains? We can climb, and eat local specialities too."
+    },
+    {
+     "s": "女",
+     "zh": "爬山对年纪大的同事来说可能太累了。",
+     "py": "Pá shān duì niánjì dà de tóngshì lái shuō kěnéng tài lèi le.",
+     "en": "Climbing might be too tiring for our older colleagues."
+    },
+    {
+     "s": "男",
+     "zh": "这也不行那也不行，那就让大家投票吧。",
+     "py": "Zhè yě bùxíng nà yě bùxíng, nà jiù ràng dàjiā tóu piào ba.",
+     "en": "If nothing works, then let us have everyone vote."
+    },
+    {
+     "s": "女",
+     "zh": "好主意。我做一个问卷，把海边、山里和老城都放进去，今天下班前发给大家。",
+     "py": "Hǎo zhǔyi. Wǒ zuò yí ge wènjuàn, bǎ hǎibiān, shān lǐ hé lǎo chéng dōu fàng jìnqù, jīntiān xiàbān qián fā gěi dàjiā.",
+     "en": "Good idea. I will make a questionnaire with the seaside, the mountains and the old part of a city in it, and send it to everyone before work ends today."
+    },
+    {
+     "s": "男",
+     "zh": "记得写上时间和费用，大家好比较。",
+     "py": "Jìde xiě shàng shíjiān hé fèiyong, dàjiā hǎo bǐjiào.",
+     "en": "Remember to put in the dates and costs, so it is easy for people to compare."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "这次旅游由谁决定去哪儿？",
+     "py": "Zhè cì lǚyóu yóu shéi juédìng qù nǎr?",
+     "en": "Who decides where to go on the trip?",
+     "opts": [
+      {
+       "zh": "他们部门自己",
+       "py": "Tāmen bùmén zìjǐ"
+      },
+      {
+       "zh": "公司经理",
+       "py": "Gōngsī jīnglǐ"
+      },
+      {
+       "zh": "旅行社",
+       "py": "Lǚxíngshè"
+      },
+      {
+       "zh": "男的一个人",
+       "py": "Nán de yí ge rén"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的为什么觉得海边不合适？",
+     "py": "Nǚ de wèishénme juéde hǎibiān bù héshì?",
+     "en": "Why does the woman think the seaside is not suitable?",
+     "opts": [
+      {
+       "zh": "对小孩子不太安全",
+       "py": "Duì xiǎo háizi bú tài ānquán"
+      },
+      {
+       "zh": "太远",
+       "py": "Tài yuǎn"
+      },
+      {
+       "zh": "太贵",
+       "py": "Tài guì"
+      },
+      {
+       "zh": "天气太冷",
+       "py": "Tiānqì tài lěng"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的为什么觉得爬山不合适？",
+     "py": "Nǚ de wèishénme juéde pá shān bù héshì?",
+     "en": "Why does the woman think climbing is not suitable?",
+     "opts": [
+      {
+       "zh": "年纪大的同事会太累",
+       "py": "Niánjì dà de tóngshì huì tài lèi"
+      },
+      {
+       "zh": "山里不安全",
+       "py": "Shān lǐ bù ānquán"
+      },
+      {
+       "zh": "没有好吃的",
+       "py": "Méiyǒu hǎochī de"
+      },
+      {
+       "zh": "孩子不喜欢",
+       "py": "Háizi bù xǐhuan"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "最后他们打算怎么决定？",
+     "py": "Zuìhòu tāmen dǎsuan zěnme juédìng?",
+     "en": "How do they plan to decide in the end?",
+     "opts": [
+      {
+       "zh": "让大家投票",
+       "py": "Ràng dàjiā tóu piào"
+      },
+      {
+       "zh": "经理决定",
+       "py": "Jīnglǐ juédìng"
+      },
+      {
+       "zh": "女的决定",
+       "py": "Nǚ de juédìng"
+      },
+      {
+       "zh": "去海边",
+       "py": "Qù hǎibiān"
+      }
+     ],
+     "line": [
+      5,
+      6
+     ]
+    }
+   ],
+   "words": [
+    "组织",
+    "当地",
+    "特色",
+    "年纪",
+    "投",
+    "问卷"
+   ],
+   "tf": [
+    {
+     "zh": "部门里有人带孩子。",
+     "py": "Bùmén lǐ yǒu rén dài háizi.",
+     "en": "Some people in the department are bringing children.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的已经把问卷发给大家了。",
+     "py": "Nǚ de yǐjīng bǎ wènjuàn fā gěi dàjiā le.",
+     "en": "The woman has already sent everyone the questionnaire.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "公司给每个人一千块。",
+     "py": "Gōngsī gěi měi ge rén yì qiān kuài.",
+     "en": "The company gives everyone 1,000 kuai.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的说去海边。",
+     "py": "Nán de shuō qù hǎibiān.",
+     "en": "The man suggests the seaside."
+    },
+    {
+     "zh": "男的说去山里。",
+     "py": "Nán de shuō qù shān lǐ.",
+     "en": "The man suggests the mountains."
+    },
+    {
+     "zh": "女的做一个问卷。",
+     "py": "Nǚ de zuò yí ge wènjuàn.",
+     "en": "The woman makes a questionnaire."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我觉得去海边不错。",
+      "py": "Wǒ juéde qù hǎibiān búcuò.",
+      "en": "I think the seaside would be good."
+     },
+     {
+      "zh": "部门里没有人带孩子。",
+      "py": "Bùmén lǐ méiyǒu rén dài háizi.",
+      "en": "Nobody in the department is bringing children."
+     },
+     {
+      "zh": "海边对小孩子很安全。",
+      "py": "Hǎibiān duì xiǎo háizi hěn ānquán.",
+      "en": "The sea is very safe for small children."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "同学",
+       "py": "Tóngxué"
+      },
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g1-measure",
+     "opts": [
+      "g1-measure",
+      "g1-shi",
+      "g1-yao",
+      "g1-xiang"
+     ],
+     "labels": [
+      "这, 那 and measure words",
+      "是: A is B",
+      "要: want, would like",
+      "想: want to"
+     ]
+    },
+    {
+     "line": 0,
+     "pid": "g2-25",
+     "opts": [
+      "g2-25",
+      "g2-28",
+      "g2-36",
+      "g2-17"
+     ],
+     "labels": [
+      "次 (counting actions)",
+      "跟 / 一起 (with, together)",
+      "doubled verbs (看看, 想想, 走走)",
+      "因为…所以…"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-ebook",
+   "lv": 5,
+   "title": "Paper or screen?",
+   "scene": "Two friends talk about reading.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你怎么还在看纸的书？现在用手机看电子书多方便。",
+     "py": "Nǐ zěnme hái zài kàn zhǐ de shū? Xiànzài yòng shǒujī kàn diànzǐshū duō fāngbiàn.",
+     "en": "Why are you still reading paper books? Reading e-books on a phone is so convenient now."
+    },
+    {
+     "s": "女",
+     "zh": "电子书方便是方便，可是看久了眼睛受不了。",
+     "py": "Diànzǐshū fāngbiàn shì fāngbiàn, kěshì kàn jiǔ le yǎnjing shòubuliǎo.",
+     "en": "E-books are convenient, but my eyes cannot take it for long."
+    },
+    {
+     "s": "男",
+     "zh": "那你可以把字调大一点儿，看一会儿就休息一下。",
+     "py": "Nà nǐ kěyǐ bǎ zì tiáo dà yìdiǎnr, kàn yíhuìr jiù xiūxi yíxià.",
+     "en": "Then you can make the words bigger, and rest after reading for a while."
+    },
+    {
+     "s": "女",
+     "zh": "我还是喜欢纸的感觉，看到哪儿就在哪儿做个记号，看起来很清楚。",
+     "py": "Wǒ háishi xǐhuan zhǐ de gǎnjué, kàn dào nǎr jiù zài nǎr zuò ge jìhao, kàn qǐlái hěn qīngchu.",
+     "en": "I still like the feel of paper. I mark where I got to, and it is easy to see."
+    },
+    {
+     "s": "男",
+     "zh": "可是纸的书又重又占地方，你家的书架都快放不下了。",
+     "py": "Kěshì zhǐ de shū yòu zhòng yòu zhàn dìfang, nǐ jiā de shūjià dōu kuài fàng bú xià le.",
+     "en": "But paper books are heavy and take up space. Your bookshelves are almost too full to fit any more."
+    },
+    {
+     "s": "女",
+     "zh": "这倒是事实。我打算把看过的书整理一下，有些捐给学校的图书馆。",
+     "py": "Zhè dào shì shìshí. Wǒ dǎsuan bǎ kàn guo de shū zhěnglǐ yíxià, yǒuxiē juān gěi xuéxiào de túshūguǎn.",
+     "en": "That is true. I plan to sort out the books I have read and give some to the school library."
+    },
+    {
+     "s": "男",
+     "zh": "这个想法好，书放着也是浪费，给更多的人看才有意义。",
+     "py": "Zhège xiǎngfǎ hǎo, shū fàng zhe yě shì làngfèi, gěi gèng duō de rén kàn cái yǒu yìyì.",
+     "en": "That is a good idea. Books just sitting there are a waste; it means more if more people read them."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的觉得电子书怎么样？",
+     "py": "Nán de juéde diànzǐshū zěnmeyàng?",
+     "en": "What does the man think of e-books?",
+     "opts": [
+      {
+       "zh": "很方便",
+       "py": "Hěn fāngbiàn"
+      },
+      {
+       "zh": "对眼睛不好",
+       "py": "Duì yǎnjing bù hǎo"
+      },
+      {
+       "zh": "太贵",
+       "py": "Tài guì"
+      },
+      {
+       "zh": "不能做记号",
+       "py": "Bù néng zuò jìhao"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的为什么不喜欢电子书？",
+     "py": "Nǚ de wèishénme bù xǐhuan diànzǐshū?",
+     "en": "Why does the woman not like e-books?",
+     "opts": [
+      {
+       "zh": "看久了眼睛受不了",
+       "py": "Kàn jiǔ le yǎnjing shòubuliǎo"
+      },
+      {
+       "zh": "太贵",
+       "py": "Tài guì"
+      },
+      {
+       "zh": "不方便",
+       "py": "Bù fāngbiàn"
+      },
+      {
+       "zh": "没有好书",
+       "py": "Méiyǒu hǎo shū"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "纸的书有什么问题？",
+     "py": "Zhǐ de shū yǒu shénme wèntí?",
+     "en": "What is the problem with paper books?",
+     "opts": [
+      {
+       "zh": "又重又占地方",
+       "py": "Yòu zhòng yòu zhàn dìfang"
+      },
+      {
+       "zh": "对眼睛不好",
+       "py": "Duì yǎnjing bù hǎo"
+      },
+      {
+       "zh": "太便宜",
+       "py": "Tài piányi"
+      },
+      {
+       "zh": "不能做记号",
+       "py": "Bù néng zuò jìhao"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的打算把一些书怎么样？",
+     "py": "Nǚ de dǎsuan bǎ yìxiē shū zěnmeyàng?",
+     "en": "What does the woman plan to do with some books?",
+     "opts": [
+      {
+       "zh": "捐给学校的图书馆",
+       "py": "Juān gěi xuéxiào de túshūguǎn"
+      },
+      {
+       "zh": "卖掉",
+       "py": "Mài diào"
+      },
+      {
+       "zh": "送给男的",
+       "py": "Sòng gěi nán de"
+      },
+      {
+       "zh": "扔掉",
+       "py": "Rēng diào"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "调",
+    "占",
+    "书架",
+    "事实",
+    "捐",
+    "意义"
+   ],
+   "tf": [
+    {
+     "zh": "女的家的书架快放不下了。",
+     "py": "Nǚ de jiā de shūjià kuài fàng bú xià le.",
+     "en": "The woman's bookshelves are almost too full to fit any more.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "女的看电子书看多久都没问题。",
+     "py": "Nǚ de kàn diànzǐshū kàn duō jiǔ dōu méi wèntí.",
+     "en": "The woman has no problem reading e-books for a long time.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "男的每天看两个小时书。",
+     "py": "Nán de měitiān kàn liǎng ge xiǎoshí shū.",
+     "en": "The man reads two hours a day.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的问女的为什么还看纸的书。",
+     "py": "Nán de wèn nǚ de wèishénme hái kàn zhǐ de shū.",
+     "en": "The man asks why she still reads paper books."
+    },
+    {
+     "zh": "女的说电子书看久了眼睛受不了。",
+     "py": "Nǚ de shuō diànzǐshū kàn jiǔ le yǎnjing shòubuliǎo.",
+     "en": "The woman says her eyes cannot take e-books for long."
+    },
+    {
+     "zh": "女的说要把书捐给图书馆。",
+     "py": "Nǚ de shuō yào bǎ shū juān gěi túshūguǎn.",
+     "en": "The woman says she will give books to the library."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "电子书对眼睛很好。",
+      "py": "Diànzǐshū duì yǎnjing hěn hǎo.",
+      "en": "E-books are good for the eyes."
+     },
+     {
+      "zh": "你怎么还在看纸的书？",
+      "py": "Nǐ zěnme hái zài kàn zhǐ de shū?",
+      "en": "Why are you still reading paper books?"
+     },
+     {
+      "zh": "我的眼睛看多久都没问题。",
+      "py": "Wǒ de yǎnjing kàn duō jiǔ dōu méi wèntí.",
+      "en": "My eyes have no problem however long I read."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的觉得捐书怎么样？",
+     "py": "Nán de juéde juān shū zěnmeyàng?",
+     "en": "What does the man think of giving the books away?",
+     "opts": [
+      {
+       "zh": "很有意义",
+       "py": "Hěn yǒu yìyì"
+      },
+      {
+       "zh": "很浪费",
+       "py": "Hěn làngfèi"
+      },
+      {
+       "zh": "太麻烦",
+       "py": "Tài máfan"
+      },
+      {
+       "zh": "没有必要",
+       "py": "Méiyǒu bìyào"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-63",
+     "opts": [
+      "g5-63",
+      "g5-75",
+      "g5-4",
+      "g5-1"
+     ],
+     "labels": [
+      "得了 and 不了",
+      "本",
+      "…也好，…也好",
+      "一旦…就…"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g5-93",
+     "opts": [
+      "g5-93",
+      "g5-10",
+      "g5-65",
+      "g5-11"
+     ],
+     "labels": [
+      "X着也是X着 (闲着也是闲着)",
+      "反而",
+      "有着",
+      "不然 and 要不"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-piano",
+   "lv": 5,
+   "title": "Piano lessons",
+   "scene": "Two parents talk about their children's classes.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你女儿学钢琴学了几年了？",
+     "py": "Nǐ nǚ'ér xué gāngqín xué le jǐ nián le?",
+     "en": "How many years has your daughter been learning the piano?"
+    },
+    {
+     "s": "男",
+     "zh": "三年了。最近她说什么都不想去了，每次练琴都要我催好几遍。",
+     "py": "Sān nián le. Zuìjìn tā shuō shénme dōu bù xiǎng qù le, měi cì liàn qín dōu yào wǒ cuī hǎo jǐ biàn.",
+     "en": "Three years. Lately she says she does not want to go at all, and every time she practises I have to remind her several times."
+    },
+    {
+     "s": "女",
+     "zh": "是不是觉得太难了？很多孩子到了这个阶段都这样。",
+     "py": "Shì bú shì juéde tài nán le? Hěn duō háizi dào le zhège jiēduàn dōu zhèyàng.",
+     "en": "Maybe she finds it too hard? A lot of children are like that at this stage."
+    },
+    {
+     "s": "男",
+     "zh": "她说她更喜欢画画。可是我们已经花了那么多钱，就这么放弃太可惜了。",
+     "py": "Tā shuō tā gèng xǐhuan huàhua. Kěshì wǒmen yǐjīng huā le nàme duō qián, jiù zhème fàngqì tài kěxī le.",
+     "en": "She says she prefers drawing. But we have spent so much money; giving up just like that would be a shame."
+    },
+    {
+     "s": "女",
+     "zh": "我觉得兴趣最重要。让她必须学，她也学不好，反而会讨厌音乐。",
+     "py": "Wǒ juéde xìngqù zuì zhòngyào. Ràng tā bìxū xué, tā yě xué bù hǎo, fǎn'ér huì tǎoyàn yīnyuè.",
+     "en": "I think interest matters most. If you make her learn, she will not learn well, and she may even end up hating music."
+    },
+    {
+     "s": "男",
+     "zh": "你说的也有道理。要不让她钢琴和画画都学，钢琴每周少练一点儿？",
+     "py": "Nǐ shuō de yě yǒu dàoli. Yàobú ràng tā gāngqín hé huàhua dōu xué, gāngqín měi zhōu shǎo liàn yìdiǎnr?",
+     "en": "You have a point. Maybe let her do both, with a bit less piano practice each week?"
+    },
+    {
+     "s": "女",
+     "zh": "可以先试试，最重要的是问问孩子自己的想法。",
+     "py": "Kěyǐ xiān shìshi, zuì zhòngyào de shì wènwen háizi zìjǐ de xiǎngfǎ.",
+     "en": "You can try that first. The most important thing is to ask what she herself wants."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女儿学钢琴学了几年了？",
+     "py": "Nǚ'ér xué gāngqín xué le jǐ nián le?",
+     "en": "How long has the daughter been learning piano?",
+     "opts": [
+      {
+       "zh": "三年",
+       "py": "Sān nián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      },
+      {
+       "zh": "五年",
+       "py": "Wǔ nián"
+      },
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女儿更喜欢什么？",
+     "py": "Nǚ'ér gèng xǐhuan shénme?",
+     "en": "What does the daughter prefer?",
+     "opts": [
+      {
+       "zh": "画画",
+       "py": "Huàhua"
+      },
+      {
+       "zh": "唱歌",
+       "py": "Chàng gē"
+      },
+      {
+       "zh": "跳舞",
+       "py": "Tiàowǔ"
+      },
+      {
+       "zh": "弹钢琴",
+       "py": "Tán gāngqín"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的为什么不想让女儿放弃？",
+     "py": "Nán de wèishénme bù xiǎng ràng nǚ'ér fàngqì?",
+     "en": "Why does the man not want his daughter to give up?",
+     "opts": [
+      {
+       "zh": "已经花了很多钱",
+       "py": "Yǐjīng huā le hěn duō qián"
+      },
+      {
+       "zh": "女儿弹得很好",
+       "py": "Nǚ'ér tán de hěn hǎo"
+      },
+      {
+       "zh": "老师不同意",
+       "py": "Lǎoshī bù tóngyì"
+      },
+      {
+       "zh": "女儿要比赛",
+       "py": "Nǚ'ér yào bǐsài"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的觉得什么最重要？",
+     "py": "Nǚ de juéde shénme zuì zhòngyào?",
+     "en": "What does the woman think matters most?",
+     "opts": [
+      {
+       "zh": "孩子的兴趣",
+       "py": "Háizi de xìngqù"
+      },
+      {
+       "zh": "花的钱",
+       "py": "Huā de qián"
+      },
+      {
+       "zh": "老师的意见",
+       "py": "Lǎoshī de yìjiàn"
+      },
+      {
+       "zh": "考试成绩",
+       "py": "Kǎoshì chéngjì"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "催",
+    "阶段",
+    "反而",
+    "道理",
+    "要不"
+   ],
+   "tf": [
+    {
+     "zh": "女儿最近不想去学钢琴了。",
+     "py": "Nǚ'ér zuìjìn bù xiǎng qù xué gāngqín le.",
+     "en": "The daughter does not want to go to piano lately.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "男的觉得应该马上让女儿放弃。",
+     "py": "Nán de juéde yīnggāi mǎshàng ràng nǚ'ér fàngqì.",
+     "en": "The man thinks his daughter should give up at once.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女儿钢琴弹得很好。",
+     "py": "Nǚ'ér gāngqín tán de hěn hǎo.",
+     "en": "The daughter plays the piano well.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女儿学了三年钢琴。",
+     "py": "Nǚ'ér xué le sān nián gāngqín.",
+     "en": "The daughter learns piano for three years."
+    },
+    {
+     "zh": "女儿说她更喜欢画画。",
+     "py": "Nǚ'ér shuō tā gèng xǐhuan huàhua.",
+     "en": "The daughter says she prefers drawing."
+    },
+    {
+     "zh": "男的想让女儿钢琴和画画都学。",
+     "py": "Nán de xiǎng ràng nǚ'ér gāngqín hé huàhua dōu xué.",
+     "en": "The man thinks of letting her do both piano and drawing."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我女儿学了五年了。",
+      "py": "Wǒ nǚ'ér xué le wǔ nián le.",
+      "en": "My daughter has been learning for five years."
+     },
+     {
+      "zh": "你女儿学钢琴学了几年了？",
+      "py": "Nǐ nǚ'ér xué gāngqín xué le jǐ nián le?",
+      "en": "How long has your daughter been learning piano?"
+     },
+     {
+      "zh": "她很喜欢钢琴，每天都想练。",
+      "py": "Tā hěn xǐhuan gāngqín, měitiān dōu xiǎng liàn.",
+      "en": "She loves the piano and wants to practise every day."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的建议男的先做什么？",
+     "py": "Nǚ de jiànyì nán de xiān zuò shénme?",
+     "en": "What does the woman suggest the man do first?",
+     "opts": [
+      {
+       "zh": "问问孩子自己的想法",
+       "py": "Wènwen háizi zìjǐ de xiǎngfǎ"
+      },
+      {
+       "zh": "给孩子换老师",
+       "py": "Gěi háizi huàn lǎoshī"
+      },
+      {
+       "zh": "不让孩子画画",
+       "py": "Bú ràng háizi huàhua"
+      },
+      {
+       "zh": "多花一些钱",
+       "py": "Duō huā yìxiē qián"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g5-10",
+     "opts": [
+      "g5-10",
+      "g5-93",
+      "g5-29",
+      "g5-89"
+     ],
+     "labels": [
+      "反而",
+      "X着也是X着 (闲着也是闲着)",
+      "如此",
+      "A + adjective + B + amount (他高我一头)"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g5-11",
+     "opts": [
+      "g5-11",
+      "g5-26",
+      "g5-9",
+      "g5-18"
+     ],
+     "labels": [
+      "不然 and 要不",
+      "所 + verb + 的",
+      "以…为…",
+      "在…看来"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-fake",
+   "lv": 5,
+   "title": "Too cheap to be true",
+   "scene": "A woman finds the bag she bought online is fake.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看我在网上买的这个包，是不是有点儿不对？",
+     "py": "Nǐ kàn wǒ zài wǎngshàng mǎi de zhège bāo, shì bú shì yǒudiǎnr bú duì?",
+     "en": "Look at this bag I bought online. Is something not right about it?"
+    },
+    {
+     "s": "男",
+     "zh": "我看看……上面的字不太清楚，摸起来也很硬。",
+     "py": "Wǒ kànkan...... Shàngmiàn de zì bú tài qīngchu, mō qǐlái yě hěn yìng.",
+     "en": "Let me see... The words on it are not very clear, and it feels very hard."
+    },
+    {
+     "s": "女",
+     "zh": "我就觉得奇怪，比商场便宜了一半多。",
+     "py": "Wǒ jiù juéde qíguài, bǐ shāngchǎng piányi le yíbàn duō.",
+     "en": "I thought it was strange. It was over half the price of the shopping centre."
+    },
+    {
+     "s": "男",
+     "zh": "价格低得这么奇怪，很可能是假的。你跟店里联系了吗？",
+     "py": "Jiàgé dī de zhème qíguài, hěn kěnéng shì jiǎ de. Nǐ gēn diàn lǐ liánxì le ma?",
+     "en": "A price that low is strange; it is almost certainly fake. Have you contacted the shop?"
+    },
+    {
+     "s": "女",
+     "zh": "联系了，他们说是真的，不同意退。",
+     "py": "Liánxì le, tāmen shuō shì zhēn de, bù tóngyì tuì.",
+     "en": "I did. They say it is real and will not take it back."
+    },
+    {
+     "s": "男",
+     "zh": "那你可以向网站反映，把照片和你们在网上说的话都保存好，作为证据。",
+     "py": "Nà nǐ kěyǐ xiàng wǎngzhàn fǎnyìng, bǎ zhàopiàn hé nǐmen zài wǎngshàng shuō dehuà dōu bǎocún hǎo, zuòwéi zhèngjù.",
+     "en": "Then you can report it to the website. Keep the photos and what you said to each other online as evidence."
+    },
+    {
+     "s": "女",
+     "zh": "好，我今天就去反映。以后再也不只看价格了。",
+     "py": "Hǎo, wǒ jīntiān jiù qù fǎnyìng. Yǐhòu zài yě bù zhǐ kàn jiàgé le.",
+     "en": "Okay, I will report it today. From now on I will never look only at the price."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的买的是什么？",
+     "py": "Nǚ de mǎi de shì shénme?",
+     "en": "What did the woman buy?",
+     "opts": [
+      {
+       "zh": "包",
+       "py": "Bāo"
+      },
+      {
+       "zh": "衣服",
+       "py": "Yīfu"
+      },
+      {
+       "zh": "鞋",
+       "py": "Xié"
+      },
+      {
+       "zh": "手表",
+       "py": "Shǒubiǎo"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的发现什么不对？",
+     "py": "Nán de fāxiàn shénme bú duì?",
+     "en": "What does the man find wrong?",
+     "opts": [
+      {
+       "zh": "字不清楚，摸起来很硬",
+       "py": "Zì bù qīngchu, mō qǐlái hěn yìng"
+      },
+      {
+       "zh": "颜色不对",
+       "py": "Yánsè bú duì"
+      },
+      {
+       "zh": "太小了",
+       "py": "Tài xiǎo le"
+      },
+      {
+       "zh": "有一个洞",
+       "py": "Yǒu yí ge dòng"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "这个包比商场便宜多少？",
+     "py": "Zhège bāo bǐ shāngchǎng piányi duōshǎo?",
+     "en": "How much cheaper than the shopping centre was the bag?",
+     "opts": [
+      {
+       "zh": "一半多",
+       "py": "Yíbàn duō"
+      },
+      {
+       "zh": "一点儿",
+       "py": "Yìdiǎnr"
+      },
+      {
+       "zh": "一样",
+       "py": "Yíyàng"
+      },
+      {
+       "zh": "一倍",
+       "py": "Yí bèi"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的建议女的怎么做？",
+     "py": "Nán de jiànyì nǚ de zěnme zuò?",
+     "en": "What does the man suggest?",
+     "opts": [
+      {
+       "zh": "向网站反映，保存证据",
+       "py": "Xiàng wǎngzhàn fǎnyìng, bǎocún zhèngjù"
+      },
+      {
+       "zh": "再买一个",
+       "py": "Zài mǎi yí ge"
+      },
+      {
+       "zh": "去商场换",
+       "py": "Qù shāngchǎng huàn"
+      },
+      {
+       "zh": "自己留着用",
+       "py": "Zìjǐ liú zhe yòng"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "摸",
+    "硬",
+    "退",
+    "反映",
+    "保存",
+    "证据"
+   ],
+   "tf": [
+    {
+     "zh": "店里不同意退。",
+     "py": "Diàn lǐ bù tóngyì tuì.",
+     "en": "The shop will not take it back.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "这个包比商场贵。",
+     "py": "Zhège bāo bǐ shāngchǎng guì.",
+     "en": "The bag cost more than in the shopping centre.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的在网上买过很多东西。",
+     "py": "Nǚ de zài wǎngshàng mǎi guo hěn duō dōngxi.",
+     "en": "The woman has bought many things online.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的在网上买了一个包。",
+     "py": "Nǚ de zài wǎngshàng mǎi le yí ge bāo.",
+     "en": "The woman buys a bag online."
+    },
+    {
+     "zh": "女的跟店里联系。",
+     "py": "Nǚ de gēn diàn lǐ liánxì.",
+     "en": "The woman contacts the shop."
+    },
+    {
+     "zh": "女的向网站反映。",
+     "py": "Nǚ de xiàng wǎngzhàn fǎnyìng.",
+     "en": "The woman reports it to the website."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我就觉得奇怪。",
+      "py": "Wǒ jiù juéde qíguài.",
+      "en": "I thought it was strange."
+     },
+     {
+      "zh": "这么贵，一定是真的。",
+      "py": "Zhème guì, yídìng shì zhēn de.",
+      "en": "It is so expensive, it must be real."
+     },
+     {
+      "zh": "你看我在网上买的这个包。",
+      "py": "Nǐ kàn wǒ zài wǎngshàng mǎi de zhège bāo.",
+      "en": "Look at this bag I bought online."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的以后买东西会怎么样？",
+     "py": "Nǚ de yǐhòu mǎi dōngxi huì zěnmeyàng?",
+     "en": "How will the woman shop from now on?",
+     "opts": [
+      {
+       "zh": "不再只看价格便宜",
+       "py": "Bú zài zhǐ kàn jiàgé piányi"
+      },
+      {
+       "zh": "只在网上买",
+       "py": "Zhǐ zài wǎngshàng mǎi"
+      },
+      {
+       "zh": "买得更多",
+       "py": "Mǎi de gèng duō"
+      },
+      {
+       "zh": "不买包了",
+       "py": "Bù mǎi bāo le"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-64",
+     "opts": [
+      "g5-64",
+      "g5-94",
+      "g5-62",
+      "g5-47"
+     ],
+     "labels": [
+      "起来, 下去, 下来 and 上",
+      "不管怎么说 (anyway)",
+      "V得 + clause",
+      "尽量 and 尽力"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g5-49",
+     "opts": [
+      "g5-49",
+      "g5-41",
+      "g5-44",
+      "g5-80"
+     ],
+     "labels": [
+      "再也不 / 没",
+      "随后, 此后 and 此时",
+      "绝对",
+      "不是…，还 / 还要… (not enough on its own)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-hospitalqueue",
+   "lv": 5,
+   "title": "Book online",
+   "scene": "A man complains about waiting at the hospital.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "今天去医院看病，从早上七点排队，十一点才看上，医生跟我说了不到五分钟。",
+     "py": "Jīntiān qù yīyuàn kànbìng, cóng zǎoshang qī diǎn páiduì, shíyī diǎn cái kàn shàng, yīshēng gēn wǒ shuō le bú dào wǔ fēnzhōng.",
+     "en": "I went to the hospital today. I queued from seven in the morning and was not seen until eleven, and the doctor talked to me for less than five minutes."
+    },
+    {
+     "s": "女",
+     "zh": "你没有在网上预约吗？现在大部分医院都可以提前预约，按时间去就行。",
+     "py": "Nǐ méiyǒu zài wǎngshàng yùyuē ma? Xiànzài dàbùfen yīyuàn dōu kěyǐ tíqián yùyuē, àn shíjiān qù jiù xíng.",
+     "en": "Did you not book online? Most hospitals let you book ahead now; you just go at your time."
+    },
+    {
+     "s": "男",
+     "zh": "我不知道还有这个办法。怎么预约？",
+     "py": "Wǒ bù zhīdào hái yǒu zhège bànfǎ. Zěnme yùyuē?",
+     "en": "I did not know about this way. How do you book?"
+    },
+    {
+     "s": "女",
+     "zh": "上医院的网站，选好医生，再选一个时间段就可以了。",
+     "py": "Shàng yīyuàn de wǎngzhàn, xuǎn hǎo yīshēng, zài xuǎn yí ge shíjiān duàn jiù kěyǐ le.",
+     "en": "Go on the hospital's website, choose the doctor, then pick a time slot."
+    },
+    {
+     "s": "男",
+     "zh": "那要是临时有事去不了呢？",
+     "py": "Nà yàoshi línshí yǒu shì qù bù liǎo ne?",
+     "en": "What if something comes up and I am not able to go?"
+    },
+    {
+     "s": "女",
+     "zh": "提前一天取消就行，不过一个月里取消超过三次，就会被限制预约。",
+     "py": "Tíqián yì tiān qǔxiāo jiù xíng, búguò yí ge yuè lǐ qǔxiāo chāoguò sān cì, jiù huì bèi xiànzhì yùyuē.",
+     "en": "Just cancel a day ahead. But if you cancel more than three times in a month, you will not be able to book for a while."
+    },
+    {
+     "s": "男",
+     "zh": "原来这么方便，早知道就不用白白等四个小时了。",
+     "py": "Yuánlái zhème fāngbiàn, zǎo zhīdào jiù búyòng bái bái děng sì ge xiǎoshí le.",
+     "en": "So it is that easy. If I had known, I would not have wasted four hours waiting."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的等了多长时间？",
+     "py": "Nán de děng le duō cháng shíjiān?",
+     "en": "How long did the man wait?",
+     "opts": [
+      {
+       "zh": "四个小时",
+       "py": "Sì ge xiǎoshí"
+      },
+      {
+       "zh": "五分钟",
+       "py": "Wǔ fēnzhōng"
+      },
+      {
+       "zh": "七个小时",
+       "py": "Qī ge xiǎoshí"
+      },
+      {
+       "zh": "十一个小时",
+       "py": "Shíyī ge xiǎoshí"
+      }
+     ],
+     "line": [
+      0,
+      6
+     ]
+    },
+    {
+     "zh": "医生跟男的说了多长时间？",
+     "py": "Yīshēng gēn nán de shuō le duō cháng shíjiān?",
+     "en": "How long did the doctor talk to the man?",
+     "opts": [
+      {
+       "zh": "不到五分钟",
+       "py": "Bú dào wǔ fēnzhōng"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      },
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "预约以后去不了，应该怎么做？",
+     "py": "Yùyuē yǐhòu qù bù liǎo, yīnggāi zěnme zuò?",
+     "en": "What should you do if you are not able to go after booking?",
+     "opts": [
+      {
+       "zh": "提前一天取消",
+       "py": "Tíqián yì tiān qǔxiāo"
+      },
+      {
+       "zh": "直接不去",
+       "py": "Zhíjiē bú qù"
+      },
+      {
+       "zh": "打电话给医生",
+       "py": "Dǎ diànhuà gěi yīshēng"
+      },
+      {
+       "zh": "再预约一次",
+       "py": "Zài yùyuē yí cì"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "一个月里取消超过几次会被限制？",
+     "py": "Yí ge yuè lǐ qǔxiāo chāoguò jǐ cì huì bèi xiànzhì?",
+     "en": "More than how many cancellations a month leads to limits?",
+     "opts": [
+      {
+       "zh": "三次",
+       "py": "Sān cì"
+      },
+      {
+       "zh": "一次",
+       "py": "Yí cì"
+      },
+      {
+       "zh": "五次",
+       "py": "Wǔ cì"
+      },
+      {
+       "zh": "十次",
+       "py": "Shí cì"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "预约",
+    "临时",
+    "限制",
+    "白"
+   ],
+   "tf": [
+    {
+     "zh": "大部分医院都可以提前预约。",
+     "py": "Dàbùfen yīyuàn dōu kěyǐ tíqián yùyuē.",
+     "en": "Most hospitals let you book ahead.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "男的到了医院马上就看上了。",
+     "py": "Nán de dào le yīyuàn mǎshàng jiù kàn shàng le.",
+     "en": "The man was seen as soon as he got to the hospital.",
+     "a": "错",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "男的得了感冒。",
+     "py": "Nán de de le gǎnmào.",
+     "en": "The man has a cold.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的早上七点开始排队。",
+     "py": "Nán de zǎoshang qī diǎn kāishǐ páiduì.",
+     "en": "The man starts queuing at seven in the morning."
+    },
+    {
+     "zh": "男的十一点看上病。",
+     "py": "Nán de shíyī diǎn kàn shàng bìng.",
+     "en": "The man is seen at eleven."
+    },
+    {
+     "zh": "女的教他怎么预约。",
+     "py": "Nǚ de jiāo tā zěnme yùyuē.",
+     "en": "The woman shows him how to book."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我早上七点就去排队了。",
+      "py": "Wǒ zǎoshang qī diǎn jiù qù páiduì le.",
+      "en": "I went to queue at seven in the morning."
+     },
+     {
+      "zh": "现在医院都不能预约。",
+      "py": "Xiànzài yīyuàn dōu bù néng yùyuē.",
+      "en": "Hospitals do not take bookings now."
+     },
+     {
+      "zh": "你没有在网上预约吗？",
+      "py": "Nǐ méiyǒu zài wǎngshàng yùyuē ma?",
+      "en": "Did you not book online?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的现在觉得怎么样？",
+     "py": "Nán de xiànzài juéde zěnmeyàng?",
+     "en": "How does the man feel now?",
+     "opts": [
+      {
+       "zh": "后悔白等了四个小时",
+       "py": "Hòuhuǐ bái děng le sì ge xiǎoshí"
+      },
+      {
+       "zh": "很满意",
+       "py": "Hěn mǎnyì"
+      },
+      {
+       "zh": "很喜欢排队",
+       "py": "Hěn xǐhuan páiduì"
+      },
+      {
+       "zh": "不想再看病",
+       "py": "Bù xiǎng zài kànbìng"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 0
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g5-63",
+     "opts": [
+      "g5-63",
+      "g5-25",
+      "g5-57",
+      "g5-34"
+     ],
+     "labels": [
+      "得了 and 不了",
+      "由",
+      "看你…的",
+      "将要"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g3-2",
+     "opts": [
+      "g3-2",
+      "g3-42",
+      "g3-69",
+      "g3-4"
+     ],
+     "labels": [
+      "被 + doer + verb",
+      "只, 只是 and 只能",
+      "不怎么样 (not great)",
+      "不但…而且…"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-reunion",
+   "lv": 5,
+   "title": "Ten years later",
+   "scene": "Two old classmates meet at a reunion.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你是小张？天哪，十年没见，你变化太大了，我差点儿没认出来。",
+     "py": "Nǐ shì xiǎo zhāng? Tiān nǎ, shí nián méi jiàn, nǐ biànhuà tài dà le, wǒ chàdiǎnr méi rèn chūlái.",
+     "en": "Are you Xiao Zhang? Goodness, ten years! You have changed so much, I nearly did not recognise you."
+    },
+    {
+     "s": "男",
+     "zh": "是我！你倒是一点儿没变，还跟上学的时候一样。",
+     "py": "Shì wǒ! Nǐ dào shì yìdiǎnr méi biàn, hái gēn shàngxué de shíhou yíyàng.",
+     "en": "It is me! You have not changed at all; you look just like you did at school."
+    },
+    {
+     "s": "女",
+     "zh": "哪里，老了好多。你现在在哪儿工作？",
+     "py": "Nǎlǐ, lǎo le hǎoduō. Nǐ xiànzài zài nǎr gōngzuò?",
+     "en": "Oh, I have aged a lot. Where do you work now?"
+    },
+    {
+     "s": "男",
+     "zh": "毕业以后去了南方，在一家外国公司干了几年，去年自己开了个小公司。",
+     "py": "Bìyè yǐhòu qù le nánfāng, zài yì jiā wàiguó gōngsī gàn le jǐ nián, qùnián zìjǐ kāi le ge xiǎo gōngsī.",
+     "en": "After graduating I went south and worked at a foreign company for a few years. Last year I started a small company of my own."
+    },
+    {
+     "s": "女",
+     "zh": "真厉害！当时班里数你最不爱学习，没想到你现在最成功。",
+     "py": "Zhēn lìhai! Dāngshí bān lǐ shù nǐ zuì bú ài xuéxí, méi xiǎng dào nǐ xiànzài zuì chénggōng.",
+     "en": "Amazing! Back then you liked studying the least in our class. I never thought you would be the most successful."
+    },
+    {
+     "s": "男",
+     "zh": "别取笑我了。你呢？听说你当了老师？",
+     "py": "Bié qǔ xiào wǒ le. Nǐ ne? Tīngshuō nǐ dāng le lǎoshī?",
+     "en": "Stop teasing me. What about you? I heard you became a teacher?"
+    },
+    {
+     "s": "女",
+     "zh": "对，在我们以前的中学教语文，现在还是高老师的同事呢。",
+     "py": "Duì, zài wǒmen yǐqián de zhōngxué jiāo yǔwén, xiànzài háishi gāo lǎoshī de tóngshì ne.",
+     "en": "Yes. I teach Chinese at our old secondary school. I am even Teacher Gao's colleague now."
+    },
+    {
+     "s": "男",
+     "zh": "是吗？那今天一定要跟高老师好好喝一杯。",
+     "py": "Shì ma? Nà jīntiān yídìng yào gēn gāo lǎoshī hǎohǎo hē yì bēi.",
+     "en": "Really? Then today I must have a good drink with Teacher Gao."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们多长时间没见了？",
+     "py": "Tāmen duō cháng shíjiān méi jiàn le?",
+     "en": "How long have they not seen each other?",
+     "opts": [
+      {
+       "zh": "十年",
+       "py": "Shí nián"
+      },
+      {
+       "zh": "五年",
+       "py": "Wǔ nián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      },
+      {
+       "zh": "二十年",
+       "py": "Èrshí nián"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的去年做了什么？",
+     "py": "Nán de qùnián zuò le shénme?",
+     "en": "What did the man do last year?",
+     "opts": [
+      {
+       "zh": "自己开了一个公司",
+       "py": "Zìjǐ kāi le yí ge gōngsī"
+      },
+      {
+       "zh": "去了南方",
+       "py": "Qù le nánfāng"
+      },
+      {
+       "zh": "结婚了",
+       "py": "Jiéhūn le"
+      },
+      {
+       "zh": "当了老师",
+       "py": "Dāng le lǎoshī"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "上学的时候男的怎么样？",
+     "py": "Shàngxué de shíhou nán de zěnmeyàng?",
+     "en": "What was the man like at school?",
+     "opts": [
+      {
+       "zh": "最不爱学习",
+       "py": "Zuì bú ài xuéxí"
+      },
+      {
+       "zh": "最爱学习",
+       "py": "Zuì ài xuéxí"
+      },
+      {
+       "zh": "成绩最好",
+       "py": "Chéngjì zuìhǎo"
+      },
+      {
+       "zh": "最有名",
+       "py": "Zuì yǒumíng"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的现在做什么工作？",
+     "py": "Nǚ de xiànzài zuò shénme gōngzuò?",
+     "en": "What does the woman do now?",
+     "opts": [
+      {
+       "zh": "中学老师",
+       "py": "Zhōngxué lǎoshī"
+      },
+      {
+       "zh": "公司经理",
+       "py": "Gōngsī jīnglǐ"
+      },
+      {
+       "zh": "医生",
+       "py": "Yīshēng"
+      },
+      {
+       "zh": "在外国公司工作",
+       "py": "Zài wàiguó gōngsī gōngzuò"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "认",
+    "语文"
+   ],
+   "tf": [
+    {
+     "zh": "女的在以前的中学教语文。",
+     "py": "Nǚ de zài yǐqián de zhōngxué jiāo yǔwén.",
+     "en": "The woman teaches Chinese at their old secondary school.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "男的一直在那家外国公司工作。",
+     "py": "Nán de yìzhí zài nà jiā wàiguó gōngsī gōngzuò.",
+     "en": "The man has always worked at that foreign company.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的结婚了。",
+     "py": "Nán de jiéhūn le.",
+     "en": "The man is married.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的毕业以后去了南方。",
+     "py": "Nán de bìyè yǐhòu qù le nánfāng.",
+     "en": "The man goes south after graduating."
+    },
+    {
+     "zh": "男的在外国公司干了几年。",
+     "py": "Nán de zài wàiguó gōngsī gàn le jǐ nián.",
+     "en": "The man works at a foreign company for a few years."
+    },
+    {
+     "zh": "男的去年自己开了公司。",
+     "py": "Nán de qùnián zìjǐ kāi le gōngsī.",
+     "en": "The man starts his own company last year."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "你倒是一点儿没变。",
+      "py": "Nǐ dào shì yìdiǎnr méi biàn.",
+      "en": "You have not changed at all."
+     },
+     {
+      "zh": "我不是小张，你认错人了。",
+      "py": "Wǒ bú shì xiǎo zhāng, nǐ rèn cuò rén le.",
+      "en": "I am not Xiao Zhang; you have the wrong person."
+     },
+     {
+      "zh": "你现在在哪儿工作？",
+      "py": "Nǐ xiànzài zài nǎr gōngzuò?",
+      "en": "Where do you work now?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "老同学",
+       "py": "Lǎo tóngxué"
+      },
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "老师和学生",
+       "py": "Lǎoshī hé xuésheng"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g1-yixie",
+     "opts": [
+      "g1-yixie",
+      "g1-give",
+      "g1-dui",
+      "g1-prog"
+     ],
+     "labels": [
+      "一点儿, 一些 and 有的",
+      "Giving and asking: 给 and 问",
+      "对: toward, to someone",
+      "在, 正在 and 呢: happening now"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g1-de",
+     "opts": [
+      "g1-de",
+      "g1-yixia",
+      "g1-buyao",
+      "g1-prog"
+     ],
+     "labels": [
+      "的: belonging and describing",
+      "一下 (a little, just a moment)",
+      "不要 (do not)",
+      "在, 正在 and 呢: happening now"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-rentrise",
+   "lv": 5,
+   "title": "The rent is going up",
+   "scene": "A tenant talks to the owner on the phone.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "喂，小马，跟你商量一件事。合同下个月到期，再签的话，房租要涨五百。",
+     "py": "Wèi, xiǎo mǎ, gēn nǐ shāngliang yí jiàn shì. Hétóng xià ge yuè dàoqī, zài qiān dehuà, fángzū yào zhǎng wǔ bǎi.",
+     "en": "Hello, Xiao Ma, I need to talk something over with you. The contract ends next month. If you renew, the rent goes up 500."
+    },
+    {
+     "s": "女",
+     "zh": "五百？一下子涨这么多，我有点儿接受不了。",
+     "py": "Wǔ bǎi? Yíxiàzi zhǎng zhème duō, wǒ yǒudiǎnr jiē shòubuliǎo.",
+     "en": "500? Such a big rise all at once is something I cannot really accept."
+    },
+    {
+     "s": "男",
+     "zh": "附近的房子都涨了，我这已经算少的了。",
+     "py": "Fùjìn de fángzi dōu zhǎng le, wǒ zhè yǐjīng suàn shǎo de le.",
+     "en": "Everything nearby has gone up. Mine is already on the low side."
+    },
+    {
+     "s": "女",
+     "zh": "我在这儿住了三年，从来没晚交过房租，房子也一直保持得很干净。",
+     "py": "Wǒ zài zhèr zhù le sān nián, cónglái méi wǎn jiāo guo fángzū, fángzi yě yìzhí bǎochí de hěn gānjìng.",
+     "en": "I have lived here for three years, never been late with the rent, and always kept the flat clean."
+    },
+    {
+     "s": "男",
+     "zh": "这个我知道，我对你很满意。",
+     "py": "Zhège wǒ zhīdào, wǒ duì nǐ hěn mǎnyì.",
+     "en": "I know that. I am very happy with you."
+    },
+    {
+     "s": "女",
+     "zh": "那能不能少涨一点儿？比如涨三百，我再签两年。",
+     "py": "Nà néng bù néng shǎo zhǎng yìdiǎnr? Bǐrú zhǎng sān bǎi, wǒ zài qiān liǎng nián.",
+     "en": "Then could you raise it a bit less? Say 300 more, and I will sign for two more years."
+    },
+    {
+     "s": "男",
+     "zh": "签两年的话……行，就按你说的办。",
+     "py": "Qiān liǎng nián dehuà...... Xíng, jiù àn nǐ shuō de bàn.",
+     "en": "For two years... All right, we will do as you say."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "合同什么时候到期？",
+     "py": "Hétóng shénme shíhou dàoqī?",
+     "en": "When does the contract end?",
+     "opts": [
+      {
+       "zh": "下个月",
+       "py": "Xià ge yuè"
+      },
+      {
+       "zh": "这个月",
+       "py": "Zhège yuè"
+      },
+      {
+       "zh": "两年以后",
+       "py": "Liǎng nián yǐhòu"
+      },
+      {
+       "zh": "三年以后",
+       "py": "Sān nián yǐhòu"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的一开始说房租要涨多少？",
+     "py": "Nán de yì kāishǐ shuō fángzū yào zhǎng duōshǎo?",
+     "en": "How much did the owner first say the rent would rise?",
+     "opts": [
+      {
+       "zh": "五百",
+       "py": "Wǔ bǎi"
+      },
+      {
+       "zh": "三百",
+       "py": "Sān bǎi"
+      },
+      {
+       "zh": "两百",
+       "py": "Liǎng bǎi"
+      },
+      {
+       "zh": "八百",
+       "py": "Bā bǎi"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的在这儿住了多长时间？",
+     "py": "Nǚ de zài zhèr zhù le duō cháng shíjiān?",
+     "en": "How long has the woman lived here?",
+     "opts": [
+      {
+       "zh": "三年",
+       "py": "Sān nián"
+      },
+      {
+       "zh": "两年",
+       "py": "Liǎng nián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      },
+      {
+       "zh": "五年",
+       "py": "Wǔ nián"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "最后房租涨多少？",
+     "py": "Zuìhòu fángzū zhǎng duōshǎo?",
+     "en": "How much does the rent rise in the end?",
+     "opts": [
+      {
+       "zh": "三百",
+       "py": "Sān bǎi"
+      },
+      {
+       "zh": "五百",
+       "py": "Wǔ bǎi"
+      },
+      {
+       "zh": "两百",
+       "py": "Liǎng bǎi"
+      },
+      {
+       "zh": "不涨",
+       "py": "Bù zhǎng"
+      }
+     ],
+     "line": [
+      5,
+      6
+     ]
+    }
+   ],
+   "words": [
+    "合同",
+    "到期",
+    "签",
+    "涨",
+    "保持"
+   ],
+   "tf": [
+    {
+     "zh": "女的从来没晚交过房租。",
+     "py": "Nǚ de cónglái méi wǎn jiāo guo fángzū.",
+     "en": "The woman has never been late with the rent.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的不同意少涨。",
+     "py": "Nán de bù tóngyì shǎo zhǎng.",
+     "en": "The owner will not take a smaller rise.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "女的一个人住。",
+     "py": "Nǚ de yí ge rén zhù.",
+     "en": "The woman lives alone.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的在这儿住了三年。",
+     "py": "Nǚ de zài zhèr zhù le sān nián.",
+     "en": "The woman lives here for three years."
+    },
+    {
+     "zh": "合同下个月到期。",
+     "py": "Hétóng xià ge yuè dàoqī.",
+     "en": "The contract ends next month."
+    },
+    {
+     "zh": "女的再签两年。",
+     "py": "Nǚ de zài qiān liǎng nián.",
+     "en": "The woman signs for two more years."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "附近的房子都涨了。",
+      "py": "Fùjìn de fángzi dōu zhǎng le.",
+      "en": "Everything nearby has gone up."
+     },
+     {
+      "zh": "涨五百没问题，我马上签。",
+      "py": "Zhǎng wǔ bǎi méi wèntí, wǒ mǎshàng qiān.",
+      "en": "500 more is no problem; I will sign now."
+     },
+     {
+      "zh": "合同明年才到期。",
+      "py": "Hétóng míngnián cái dàoqī.",
+      "en": "The contract does not end until next year."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么同意少涨？",
+     "py": "Nán de wèishénme tóngyì shǎo zhǎng?",
+     "en": "Why does the owner agree to a smaller rise?",
+     "opts": [
+      {
+       "zh": "女的再签两年",
+       "py": "Nǚ de zài qiān liǎng nián"
+      },
+      {
+       "zh": "附近房子不涨了",
+       "py": "Fùjìn fángzi bù zhǎng le"
+      },
+      {
+       "zh": "女的给他送了礼物",
+       "py": "Nǚ de gěi tā sòng le lǐwù"
+      },
+      {
+       "zh": "他觉得涨太多不好意思",
+       "py": "Tā juéde zhǎng tài duō bùhǎoyìsi"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 4
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-63",
+     "opts": [
+      "g5-63",
+      "g5-82",
+      "g5-84",
+      "g5-46"
+     ],
+     "labels": [
+      "得了 and 不了",
+      "被 / 叫 / 让 … 给 + verb (被他给洗坏了)",
+      "把 + thing 1 + verb + thing 2 (把钱都买了衣服)",
+      "难以"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g5-61",
+     "opts": [
+      "g5-61",
+      "g5-55",
+      "g5-27",
+      "g5-19"
+     ],
+     "labels": [
+      "极了 and 得很",
+      "X也不是，Y也不是",
+      "令, 使 and 让",
+      "由此 and 总之"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-exhibition",
+   "lv": 5,
+   "title": "Photos of the old city",
+   "scene": "Two friends at a photo exhibition.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "这些照片都是一位老人拍的，记录了这座城市五十年的变化。",
+     "py": "Zhèxiē zhàopiàn dōu shì yí wèi lǎorén pāi de, jìlù le zhè zuò chéngshì wǔshí nián de biànhuà.",
+     "en": "These photos were all taken by one old man. They record fifty years of change in this city."
+    },
+    {
+     "s": "男",
+     "zh": "你看这张，是七十年代的火车站，跟现在比简直认不出来。",
+     "py": "Nǐ kàn zhè zhāng, shì qīshí niándài de huǒchēzhàn, gēn xiànzài bǐ jiǎnzhí rèn bù chūlái.",
+     "en": "Look at this one: the railway station in the 1970s. Compared with now, you would hardly recognise it."
+    },
+    {
+     "s": "女",
+     "zh": "那时候街上都是自行车，几乎看不到汽车。",
+     "py": "Nà shíhou jiē shàng dōu shì zìxíngchē, jīhū kàn bú dào qìchē.",
+     "en": "Back then the streets were full of bikes; you hardly saw a car."
+    },
+    {
+     "s": "男",
+     "zh": "这张很有意思，同一个路口，左边是八十年代的，右边是去年拍的。",
+     "py": "Zhè zhāng hěn yǒuyìsi, tóngyī ge lùkǒu, zuǒbian shì bāshí niándài de, yòubian shì qùnián pāi de.",
+     "en": "This one is interesting: the same crossing, the 1980s on the left and last year on the right."
+    },
+    {
+     "s": "女",
+     "zh": "前后一对比，变化真是太大了。不过我还是更喜欢老照片里那种安静的感觉。",
+     "py": "Qiánhòu yí duìbǐ, biànhuà zhēn shì tài dà le. Búguò wǒ háishi gèng xǐhuan lǎo zhàopiàn lǐ nà zhǒng ānjìng de gǎnjué.",
+     "en": "Side by side, the change is huge. But I still prefer the quiet feeling of the old photos."
+    },
+    {
+     "s": "男",
+     "zh": "展览到月底结束，我想带我爸爸妈妈也来看看，他们肯定有很多回忆。",
+     "py": "Zhǎnlǎn dào yuèdǐ jiéshù, wǒ xiǎng dài wǒ bàba māma yě lái kànkan, tāmen kěndìng yǒu hěn duō huíyì.",
+     "en": "The exhibition ends at the end of the month. I want to bring my parents too; they will surely have lots of memories."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "这些照片是谁拍的？",
+     "py": "Zhèxiē zhàopiàn shì shéi pāi de?",
+     "en": "Who took the photos?",
+     "opts": [
+      {
+       "zh": "一位老人",
+       "py": "Yí wèi lǎorén"
+      },
+      {
+       "zh": "男的",
+       "py": "Nán de"
+      },
+      {
+       "zh": "女的",
+       "py": "Nǚ de"
+      },
+      {
+       "zh": "很多人",
+       "py": "Hěn duō rén"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "照片记录了多长时间的变化？",
+     "py": "Zhàopiàn jìlù le duō cháng shíjiān de biànhuà?",
+     "en": "How many years of change do the photos record?",
+     "opts": [
+      {
+       "zh": "五十年",
+       "py": "Wǔshí nián"
+      },
+      {
+       "zh": "七十年",
+       "py": "Qīshí nián"
+      },
+      {
+       "zh": "八十年",
+       "py": "Bāshí nián"
+      },
+      {
+       "zh": "十年",
+       "py": "Shí nián"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "七十年代的街上怎么样？",
+     "py": "Qīshí niándài de jiē shàng zěnmeyàng?",
+     "en": "What were the streets like in the 1970s?",
+     "opts": [
+      {
+       "zh": "都是自行车",
+       "py": "Dōu shì zìxíngchē"
+      },
+      {
+       "zh": "都是汽车",
+       "py": "Dōu shì qìchē"
+      },
+      {
+       "zh": "人很少",
+       "py": "Rén hěn shǎo"
+      },
+      {
+       "zh": "很安静",
+       "py": "Hěn ānjìng"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的想带谁来看？",
+     "py": "Nán de xiǎng dài shéi lái kàn?",
+     "en": "Who does the man want to bring?",
+     "opts": [
+      {
+       "zh": "他爸爸妈妈",
+       "py": "Tā bàba māma"
+      },
+      {
+       "zh": "他的孩子",
+       "py": "Tā de háizi"
+      },
+      {
+       "zh": "他的同事",
+       "py": "Tā de tóngshì"
+      },
+      {
+       "zh": "女的",
+       "py": "Nǚ de"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "记录",
+    "年代",
+    "简直",
+    "认",
+    "同一",
+    "对比",
+    "展览"
+   ],
+   "tf": [
+    {
+     "zh": "七十年代街上几乎看不到汽车。",
+     "py": "Qīshí niándài jiē shàng jīhū kàn bú dào qìchē.",
+     "en": "In the 1970s there were hardly any cars on the streets.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的更喜欢现在的照片。",
+     "py": "Nǚ de gèng xǐhuan xiànzài de zhàopiàn.",
+     "en": "The woman prefers the recent photos.",
+     "a": "错",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "看展览不要门票。",
+     "py": "Kàn zhǎnlǎn búyào ménpiào.",
+     "en": "The exhibition does not need a ticket.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "一位老人拍了五十年照片。",
+     "py": "Yí wèi lǎorén pāi le wǔshí nián zhàopiàn.",
+     "en": "An old man takes photos for fifty years."
+    },
+    {
+     "zh": "他们来看展览。",
+     "py": "Tāmen lái kàn zhǎnlǎn.",
+     "en": "They come to the exhibition."
+    },
+    {
+     "zh": "男的想带爸爸妈妈来看。",
+     "py": "Nán de xiǎng dài bàba māma lái kàn.",
+     "en": "The man wants to bring his parents."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "那时候街上都是汽车。",
+      "py": "Nà shíhou jiē shàng dōu shì qìchē.",
+      "en": "Back then the streets were full of cars."
+     },
+     {
+      "zh": "这些照片都是一位老人拍的。",
+      "py": "Zhèxiē zhàopiàn dōu shì yí wèi lǎorén pāi de.",
+      "en": "These photos were all taken by one old man."
+     },
+     {
+      "zh": "这张照片里一辆自行车也没有。",
+      "py": "Zhè zhāng zhàopiàn lǐ yí liàng zìxíngchē yě méiyǒu.",
+      "en": "There is not a single bike in this photo."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么想带父母来看？",
+     "py": "Nán de wèishénme xiǎng dài fùmǔ lái kàn?",
+     "en": "Why does the man want to bring his parents?",
+     "opts": [
+      {
+       "zh": "他们肯定有很多回忆",
+       "py": "Tāmen kěndìng yǒu hěn duō huíyì"
+      },
+      {
+       "zh": "他们喜欢拍照",
+       "py": "Tāmen xǐhuan pāizhào"
+      },
+      {
+       "zh": "他们以前在火车站工作",
+       "py": "Tāmen yǐqián zài huǒchēzhàn gōngzuò"
+      },
+      {
+       "zh": "门票很便宜",
+       "py": "Ménpiào hěn piányi"
+      }
+     ],
+     "line": [
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-43",
+     "opts": [
+      "g5-43",
+      "g5-68",
+      "g5-37",
+      "g5-97"
+     ],
+     "labels": [
+      "简直",
+      "来了 / 丢了 + something",
+      "渐渐, 逐渐 and 逐步",
+      "X来X去，都是 / 还是… (想来想去)"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g4-10",
+     "opts": [
+      "g4-10",
+      "g4-65",
+      "g4-40",
+      "g4-63"
+     ],
+     "labels": [
+      "然而 and 不过",
+      "不是…，就是… (either … or)",
+      "却 and 倒",
+      "不仅 / 不光…，还 / 而且… (not only … but also)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-countryside",
+   "lv": 5,
+   "title": "A year of teaching",
+   "scene": "A woman tells a friend she will teach in a village.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我报名去山区当老师，明年去西部的一个小学教一年书。",
+     "py": "Wǒ bàomíng qù shānqū dāng lǎoshī, míngnián qù xībù de yí ge xiǎoxué jiāo yì nián shū.",
+     "en": "I have signed up to teach in the mountains. Next year I am going to teach for a year at a primary school in the west."
+    },
+    {
+     "s": "男",
+     "zh": "一年？那儿条件应该很艰苦吧？",
+     "py": "Yì nián? Nàr tiáojiàn yīnggāi hěn jiānkǔ ba?",
+     "en": "A year? The conditions there must be very hard, surely?"
+    },
+    {
+     "s": "女",
+     "zh": "听说学校只有四个老师，有的孩子每天要走一个多小时山路来上学。",
+     "py": "Tīngshuō xuéxiào zhǐyǒu sì ge lǎoshī, yǒude háizi měitiān yào zǒu yí ge duō xiǎoshí shānlù lái shàngxué.",
+     "en": "I hear the school has only four teachers, and some children walk over an hour on mountain paths to school every day."
+    },
+    {
+     "s": "男",
+     "zh": "你父母同意吗？",
+     "py": "Nǐ fùmǔ tóngyì ma?",
+     "en": "Do your parents agree?"
+    },
+    {
+     "s": "女",
+     "zh": "一开始反对，后来看我真的很想去，也就支持了。",
+     "py": "Yì kāishǐ fǎnduì, hòulái kàn wǒ zhēn de hěn xiǎng qù, yě jiù zhīchí le.",
+     "en": "They were against it at first, but when they saw I really wanted to go, they came round."
+    },
+    {
+     "s": "男",
+     "zh": "那你的工作怎么办？",
+     "py": "Nà nǐ de gōngzuò zěnmebàn?",
+     "en": "What about your job?"
+    },
+    {
+     "s": "女",
+     "zh": "公司同意我离开一年，回来还能继续干。",
+     "py": "Gōngsī tóngyì wǒ líkāi yì nián, huílái hái néng jìxù gàn.",
+     "en": "The company has agreed to let me leave for a year, and I can carry on when I come back."
+    },
+    {
+     "s": "男",
+     "zh": "你真了不起。需要什么书或者笔和本子，告诉我，我帮你寄过去。",
+     "py": "Nǐ zhēn liǎobuqǐ. Xūyào shénme shū huòzhě bǐ hé běnzi, gàosu wǒ, wǒ bāng nǐ jì guòqù.",
+     "en": "You are amazing. If you need books or pens and notebooks, tell me and I will send them."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的要去做什么？",
+     "py": "Nǚ de yào qù zuò shénme?",
+     "en": "What is the woman going to do?",
+     "opts": [
+      {
+       "zh": "去山区的小学教书",
+       "py": "Qù shānqū de xiǎoxué jiāo shū"
+      },
+      {
+       "zh": "去西部旅游",
+       "py": "Qù xībù lǚyóu"
+      },
+      {
+       "zh": "去上大学",
+       "py": "Qù shàng dàxué"
+      },
+      {
+       "zh": "去山里工作一个月",
+       "py": "Qù shān lǐ gōngzuò yí ge yuè"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "那个学校有几个老师？",
+     "py": "Nàge xuéxiào yǒu jǐ ge lǎoshī?",
+     "en": "How many teachers does the school have?",
+     "opts": [
+      {
+       "zh": "四个",
+       "py": "Sì ge"
+      },
+      {
+       "zh": "一个",
+       "py": "Yí ge"
+      },
+      {
+       "zh": "十个",
+       "py": "Shí ge"
+      },
+      {
+       "zh": "两个",
+       "py": "Liǎng ge"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的父母一开始怎么样？",
+     "py": "Nǚ de fùmǔ yì kāishǐ zěnmeyàng?",
+     "en": "How did her parents react at first?",
+     "opts": [
+      {
+       "zh": "反对",
+       "py": "Fǎnduì"
+      },
+      {
+       "zh": "支持",
+       "py": "Zhīchí"
+      },
+      {
+       "zh": "不关心",
+       "py": "Bù guānxīn"
+      },
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "她的工作怎么办？",
+     "py": "Tā de gōngzuò zěnmebàn?",
+     "en": "What happens with her job?",
+     "opts": [
+      {
+       "zh": "公司让她回来以后继续干",
+       "py": "Gōngsī ràng tā huílái yǐhòu jìxù gàn"
+      },
+      {
+       "zh": "她辞职了",
+       "py": "Tā cízhí le"
+      },
+      {
+       "zh": "她在山里也工作",
+       "py": "Tā zài shān lǐ yě gōngzuò"
+      },
+      {
+       "zh": "她换了工作",
+       "py": "Tā huàn le gōngzuò"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "山区",
+    "艰苦",
+    "了不起"
+   ],
+   "tf": [
+    {
+     "zh": "有的孩子每天要走一个多小时山路上学。",
+     "py": "Yǒude háizi měitiān yào zǒu yí ge duō xiǎoshí shānlù shàngxué.",
+     "en": "Some children walk over an hour on mountain paths to school every day.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的父母一开始就支持她。",
+     "py": "Nǚ de fùmǔ yì kāishǐ jiù zhīchí tā.",
+     "en": "The woman's parents supported her from the start.",
+     "a": "错",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "女的以前当过老师。",
+     "py": "Nǚ de yǐqián dāng guo lǎoshī.",
+     "en": "The woman has been a teacher before.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的报名去山区当老师。",
+     "py": "Nǚ de bàomíng qù shānqū dāng lǎoshī.",
+     "en": "The woman signs up to teach in the mountains."
+    },
+    {
+     "zh": "女的父母一开始反对。",
+     "py": "Nǚ de fùmǔ yì kāishǐ fǎnduì.",
+     "en": "Her parents are against it at first."
+    },
+    {
+     "zh": "女的父母后来支持了。",
+     "py": "Nǚ de fùmǔ hòulái zhīchí le.",
+     "en": "Her parents come round later."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "那儿条件应该很艰苦吧？",
+      "py": "Nàr tiáojiàn yīnggāi hěn jiānkǔ ba?",
+      "en": "The conditions must be very hard, surely?"
+     },
+     {
+      "zh": "学校有很多老师。",
+      "py": "Xuéxiào yǒu hěn duō lǎoshī.",
+      "en": "The school has lots of teachers."
+     },
+     {
+      "zh": "我明年去西部教书。",
+      "py": "Wǒ míngnián qù xībù jiāo shū.",
+      "en": "I am going to teach in the west next year."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的对女的怎么样？",
+     "py": "Nán de duì nǚ de zěnmeyàng?",
+     "en": "How does the man feel about the woman?",
+     "opts": [
+      {
+       "zh": "觉得她很了不起",
+       "py": "Juéde tā hěn liǎobuqǐ"
+      },
+      {
+       "zh": "很担心，不让她去",
+       "py": "Hěn dānxīn, bú ràng tā qù"
+      },
+      {
+       "zh": "觉得她很傻",
+       "py": "Juéde tā hěn shǎ"
+      },
+      {
+       "zh": "不关心",
+       "py": "Bù guānxīn"
+      }
+     ],
+     "line": [
+      7
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 7
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 7,
+     "pid": "g3-13",
+     "opts": [
+      "g3-13",
+      "g3-48",
+      "g3-19",
+      "g3-49"
+     ],
+     "labels": [
+      "或者 (or in a statement) and 还是 (or in a question)",
+      "想 + question word + 就 + question word",
+      "越来越",
+      "一 + measure word + 也 / 都 + 不 / 没"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g1-ye",
+     "opts": [
+      "g1-ye",
+      "g1-pron",
+      "g1-le1",
+      "g1-loc"
+     ],
+     "labels": [
+      "也: also",
+      "Pronouns and 们",
+      "了 after a verb: it is done",
+      "Positions: 上, 里, 外边 and where things are"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-bikeshare",
+   "lv": 5,
+   "title": "Shared bikes",
+   "scene": "Two people talk about the bikes on the street.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "现在街上到处都是共享自行车，你骑过吗？",
+     "py": "Xiànzài jiē shàng dàochù dōu shì gòngxiǎng zìxíngchē, nǐ qí guo ma?",
+     "en": "Shared bikes are everywhere on the streets now. Have you ridden one?"
+    },
+    {
+     "s": "女",
+     "zh": "天天骑。从地铁站到公司有两公里，骑车十分钟就到了，一次才一块五。",
+     "py": "Tiāntiān qí. Cóng dìtiězhàn dào gōngsī yǒu liǎng gōnglǐ, qí chē shí fēnzhōng jiù dào le, yí cì cái yí kuài wǔ.",
+     "en": "Every day. It is two kilometres from the metro to my office; ten minutes by bike, and only 1.5 kuai a ride."
+    },
+    {
+     "s": "男",
+     "zh": "确实方便。不过我看有的人用完就随便一扔，人行道都被占了。",
+     "py": "Quèshí fāngbiàn. Búguò wǒ kàn yǒude rén yòng wán jiù suíbiàn yì rēng, rénxíngdào dōu bèi zhàn le.",
+     "en": "It is convenient. But I see some people just leave them anywhere, and the pavements are blocked."
+    },
+    {
+     "s": "女",
+     "zh": "是啊，有的车还被扔到河里。现在规定要停在指定的地方，否则要多交钱。",
+     "py": "Shì a, yǒude chē hái bèi rēng dào hé lǐ. Xiànzài guīdìng yào tíng zài zhǐ dìng de dìfang, fǒuzé yào duō jiāo qián.",
+     "en": "Yes, some even get thrown in the river. Now the rule is you must park in set places, or you pay extra."
+    },
+    {
+     "s": "男",
+     "zh": "这个办法好。我最担心的是安全，有的车不太好骑。",
+     "py": "Zhège bànfǎ hǎo. Wǒ zuì dānxīn de shì ānquán, yǒude chē bú tài hǎo qí.",
+     "en": "That is a good idea. My biggest worry is safety; some bikes are not easy to ride."
+    },
+    {
+     "s": "女",
+     "zh": "所以骑之前一定要先检查一下，发现坏了就在软件里告诉他们。",
+     "py": "Suǒyǐ qí zhīqián yídìng yào xiān jiǎnchá yíxià, fāxiàn huài le jiù zài ruǎnjiàn lǐ gàosu tāmen.",
+     "en": "So always check before you ride, and if it is broken, tell them in the app."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的多长时间骑一次？",
+     "py": "Nǚ de duō cháng shíjiān qí yí cì?",
+     "en": "How often does the woman ride?",
+     "opts": [
+      {
+       "zh": "每天",
+       "py": "Měitiān"
+      },
+      {
+       "zh": "每个周末",
+       "py": "Měi ge zhōumò"
+      },
+      {
+       "zh": "很少",
+       "py": "Hěn shǎo"
+      },
+      {
+       "zh": "从来不骑",
+       "py": "Cónglái bù qí"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "骑一次多少钱？",
+     "py": "Qí yí cì duōshǎo qián?",
+     "en": "How much is a ride?",
+     "opts": [
+      {
+       "zh": "一块五",
+       "py": "Yí kuài wǔ"
+      },
+      {
+       "zh": "两块",
+       "py": "Liǎng kuài"
+      },
+      {
+       "zh": "五毛",
+       "py": "Wǔ máo"
+      },
+      {
+       "zh": "十块",
+       "py": "Shí kuài"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "车没停在指定的地方会怎么样？",
+     "py": "Chē méi tíng zài zhǐ dìng de dìfang huì zěnmeyàng?",
+     "en": "What happens if a bike is not parked in a set place?",
+     "opts": [
+      {
+       "zh": "要多交钱",
+       "py": "Yào duō jiāo qián"
+      },
+      {
+       "zh": "车会被拿走",
+       "py": "Chē huì bèi ná zǒu"
+      },
+      {
+       "zh": "不能再骑",
+       "py": "Bù néng zài qí"
+      },
+      {
+       "zh": "没关系",
+       "py": "Méiguānxi"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的最担心什么？",
+     "py": "Nán de zuì dānxīn shénme?",
+     "en": "What worries the man most?",
+     "opts": [
+      {
+       "zh": "安全",
+       "py": "Ānquán"
+      },
+      {
+       "zh": "价格",
+       "py": "Jiàgé"
+      },
+      {
+       "zh": "车太少",
+       "py": "Chē tài shǎo"
+      },
+      {
+       "zh": "太远",
+       "py": "Tài yuǎn"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "共享",
+    "占",
+    "软件"
+   ],
+   "tf": [
+    {
+     "zh": "女的骑车去公司只要十分钟。",
+     "py": "Nǚ de qí chē qù gōngsī zhǐyào shí fēnzhōng.",
+     "en": "The woman's bike ride to work takes only ten minutes.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "现在车可以随便停。",
+     "py": "Xiànzài chē kěyǐ suíbiàn tíng.",
+     "en": "Now you can leave the bikes anywhere.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的家附近没有共享自行车。",
+     "py": "Nán de jiā fùjìn méiyǒu gòngxiǎng zìxíngchē.",
+     "en": "There are no shared bikes near the man's home.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的问女的骑过吗。",
+     "py": "Nán de wèn nǚ de qí guo ma.",
+     "en": "The man asks if she has ridden one."
+    },
+    {
+     "zh": "男的说有的人随便扔车。",
+     "py": "Nán de shuō yǒude rén suíbiàn rēng chē.",
+     "en": "The man says some people leave bikes anywhere."
+    },
+    {
+     "zh": "女的说骑之前要检查。",
+     "py": "Nǚ de shuō qí zhīqián yào jiǎnchá.",
+     "en": "The woman says to check before riding."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我从来没骑过。",
+      "py": "Wǒ cónglái méi qí guo.",
+      "en": "I have never ridden one."
+     },
+     {
+      "zh": "现在街上到处都是共享自行车。",
+      "py": "Xiànzài jiē shàng dàochù dōu shì gòngxiǎng zìxíngchē.",
+      "en": "Shared bikes are everywhere now."
+     },
+     {
+      "zh": "一次要十块钱。",
+      "py": "Yí cì yào shí kuài qián.",
+      "en": "A ride costs ten kuai."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "发现车坏了应该怎么做？",
+     "py": "Fāxiàn chē huài le yīnggāi zěnme zuò?",
+     "en": "What should you do if a bike is broken?",
+     "opts": [
+      {
+       "zh": "在软件里告诉他们",
+       "py": "Zài ruǎnjiàn lǐ gàosu tāmen"
+      },
+      {
+       "zh": "自己修",
+       "py": "Zìjǐ xiū"
+      },
+      {
+       "zh": "扔到河里",
+       "py": "Rēng dào hé lǐ"
+      },
+      {
+       "zh": "换一辆就行，不用管",
+       "py": "Huàn yí liàng jiù xíng, búyòng guǎn"
+      }
+     ],
+     "line": [
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 4
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 0,
+     "pid": "g1-dou",
+     "opts": [
+      "g1-dou",
+      "g1-buyao",
+      "g1-xiang",
+      "g1-keyi"
+     ],
+     "labels": [
+      "都: all",
+      "不要 (do not)",
+      "想: want to",
+      "可以: may"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g2-9",
+     "opts": [
+      "g2-9",
+      "g2-22",
+      "g2-12",
+      "g2-19"
+     ],
+     "labels": [
+      "到 + place (arrive, go to)",
+      "让 (let, ask, make)",
+      "着 (a state that continues)",
+      "还是 (A or B?)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-noodleshop",
+   "lv": 5,
+   "title": "An hour for noodles",
+   "scene": "Two friends queue at a famous noodle shop.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "已经排了四十分钟了，前面还有二十多个人，要不我们换一家吧？",
+     "py": "Yǐjīng pái le sìshí fēnzhōng le, qiánmiàn hái yǒu èrshí duō gèrén, yàobù wǒmen huàn yì jiā ba?",
+     "en": "We have queued forty minutes and there are still over twenty people ahead. Shall we try somewhere else?"
+    },
+    {
+     "s": "女",
+     "zh": "都等了这么久了，现在走太可惜了。这家面店开了三十多年，网上评价特别高。",
+     "py": "Dōu děng le zhème jiǔ le, xiànzài zǒu tài kěxī le. Zhè jiā miàn diàn kāi le sānshí duō nián, wǎngshàng píngjià tèbié gāo.",
+     "en": "We have waited so long; leaving now would be a waste. This noodle shop has been open over thirty years, and its reviews online are really high."
+    },
+    {
+     "s": "男",
+     "zh": "网上的评价不一定可信，有的是商家花钱请人写的。",
+     "py": "Wǎngshàng de píngjià bù yídìng kě xìn, yǒude shì shāngjiā huā qián qǐng rén xiě de.",
+     "en": "Online reviews are not always reliable. Some are paid for by the shop."
+    },
+    {
+     "s": "女",
+     "zh": "这家不一样，我同事去过好几次，说他们的牛肉面的汤是用牛肉煮了一夜的。",
+     "py": "Zhè jiā bù yíyàng, wǒ tóngshì qù guo hǎo jǐ cì, shuō tāmen de niú ròu miàn de tāng shì yòng niú ròu zhǔ le yí yè de.",
+     "en": "This one is different. My colleague has been several times and says their beef noodle broth is cooked from beef overnight."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那就再等等。听说他们每天只卖三百碗，卖完就关门？",
+     "py": "Hǎo ba, nà jiù zài děng děng. Tīngshuō tāmen měitiān zhǐ mài sān bǎi wǎn, mài wán jiù guān mén?",
+     "en": "All right, we will wait a bit more. I hear they only sell 300 bowls a day and close when they sell out?"
+    },
+    {
+     "s": "女",
+     "zh": "对，所以我们得赶在中午以前排到。",
+     "py": "Duì, suǒyǐ wǒmen děi gǎn zài zhōngwǔ yǐqián pái dào.",
+     "en": "Yes, so we need to get to the front before noon."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们排了多长时间了？",
+     "py": "Tāmen pái le duō cháng shíjiān le?",
+     "en": "How long have they queued?",
+     "opts": [
+      {
+       "zh": "四十分钟",
+       "py": "Sìshí fēnzhōng"
+      },
+      {
+       "zh": "二十分钟",
+       "py": "Èrshí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "三十分钟",
+       "py": "Sānshí fēnzhōng"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "这家面店开了多长时间了？",
+     "py": "Zhè jiā miàn diàn kāi le duō cháng shíjiān le?",
+     "en": "How long has the noodle shop been open?",
+     "opts": [
+      {
+       "zh": "三十多年",
+       "py": "Sānshí duō nián"
+      },
+      {
+       "zh": "二十多年",
+       "py": "Èrshí duō nián"
+      },
+      {
+       "zh": "四十年",
+       "py": "Sìshí nián"
+      },
+      {
+       "zh": "三年",
+       "py": "Sān nián"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "牛肉面的汤是怎么做的？",
+     "py": "Niú ròu miàn de tāng shì zěnme zuò de?",
+     "en": "How is the beef noodle broth made?",
+     "opts": [
+      {
+       "zh": "用牛肉煮了一夜",
+       "py": "Yòng niú ròu zhǔ le yí yè"
+      },
+      {
+       "zh": "用牛肉煮了一个小时",
+       "py": "Yòng niú ròu zhǔ le yí ge xiǎoshí"
+      },
+      {
+       "zh": "买别人做好的",
+       "py": "Mǎi biérén zuò hǎo de"
+      },
+      {
+       "zh": "用鸡肉做的",
+       "py": "Yòng jī ròu zuò de"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "这家店每天卖多少碗？",
+     "py": "Zhè jiā diàn měitiān mài duōshǎo wǎn?",
+     "en": "How many bowls does the shop sell a day?",
+     "opts": [
+      {
+       "zh": "三百碗",
+       "py": "Sān bǎi wǎn"
+      },
+      {
+       "zh": "二十碗",
+       "py": "Èrshí wǎn"
+      },
+      {
+       "zh": "一百碗",
+       "py": "Yì bǎi wǎn"
+      },
+      {
+       "zh": "一千碗",
+       "py": "Yì qiān wǎn"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "个人",
+    "要不",
+    "评价",
+    "商家",
+    "煮"
+   ],
+   "tf": [
+    {
+     "zh": "这家面店网上评价很高。",
+     "py": "Zhè jiā miàn diàn wǎngshàng píngjià hěn gāo.",
+     "en": "The noodle shop has high reviews online.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "他们前面只有几个人。",
+     "py": "Tāmen qiánmiàn zhǐyǒu jǐ ge rén.",
+     "en": "There are only a few people ahead of them.",
+     "a": "错",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "女的来过这家店。",
+     "py": "Nǚ de lái guo zhè jiā diàn.",
+     "en": "The woman has been to the shop before.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的想换一家。",
+     "py": "Nán de xiǎng huàn yì jiā.",
+     "en": "The man wants to go elsewhere."
+    },
+    {
+     "zh": "女的说同事去过好几次。",
+     "py": "Nǚ de shuō tóngshì qù guo hǎo jǐ cì.",
+     "en": "The woman says her colleague has been several times."
+    },
+    {
+     "zh": "他们决定再等等。",
+     "py": "Tāmen juédìng zài děng děng.",
+     "en": "They decide to wait a bit more."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我们才排了五分钟。",
+      "py": "Wǒmen cái pái le wǔ fēnzhōng.",
+      "en": "We have only queued five minutes."
+     },
+     {
+      "zh": "要不我们换一家吧？",
+      "py": "Yàobù wǒmen huàn yì jiā ba?",
+      "en": "Shall we try somewhere else?"
+     },
+     {
+      "zh": "这家面店刚开了一年。",
+      "py": "Zhè jiā miàn diàn gāng kāi le yì nián.",
+      "en": "The noodle shop only opened a year ago."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的一开始怎么样？",
+     "py": "Nán de yì kāishǐ zěnmeyàng?",
+     "en": "How does the man feel at first?",
+     "opts": [
+      {
+       "zh": "有点儿不想等了",
+       "py": "Yǒudiǎnr bù xiǎng děng le"
+      },
+      {
+       "zh": "非常有耐心",
+       "py": "Fēicháng yǒu nàixīn"
+      },
+      {
+       "zh": "已经吃过了",
+       "py": "Yǐjīng chī guo le"
+      },
+      {
+       "zh": "想去别的城市",
+       "py": "Xiǎng qù biéde chéngshì"
+      }
+     ],
+     "line": [
+      0,
+      2
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 0,
+     "pid": "g5-11",
+     "opts": [
+      "g5-11",
+      "g5-83",
+      "g5-49",
+      "g5-61"
+     ],
+     "labels": [
+      "不然 and 要不",
+      "把 + thing + 一 + verb (把书包一扔)",
+      "再也不 / 没",
+      "极了 and 得很"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g1-le1",
+     "opts": [
+      "g1-le1",
+      "g1-youdianr",
+      "g1-ne",
+      "g1-he"
+     ],
+     "labels": [
+      "了 after a verb: it is done",
+      "有点儿 (a bit, and not in a good way)",
+      "呢: and you? where is it?",
+      "和: and"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-powercut",
+   "lv": 5,
+   "title": "No power, no lift",
+   "scene": "A woman calls her husband during a power cut.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "喂，咱们小区停电了，你知道吗？",
+     "py": "Wèi, zánmen xiǎoqū tíng diàn le, nǐ zhīdào ma?",
+     "en": "Hello, there is a power cut on our estate. Did you know?"
+    },
+    {
+     "s": "男",
+     "zh": "不知道啊。什么时候停的？",
+     "py": "Bù zhīdào a. Shénme shíhou tíng de?",
+     "en": "No. When did it go off?"
+    },
+    {
+     "s": "女",
+     "zh": "下午两点多就停了，物业说是线路出了问题，正在抢修。",
+     "py": "Xiàwǔ liǎng diǎn duō jiù tíng le, wùyè shuō shì xiànlù chū le wèntí, zhèngzài qiǎng xiū.",
+     "en": "Just after two in the afternoon. The management says there is a problem with the wiring and they are rushing to fix it."
+    },
+    {
+     "s": "男",
+     "zh": "那冰箱里的东西怎么办？天这么热，肉很容易坏。",
+     "py": "Nà bīngxiāng lǐ de dōngxi zěnmebàn? Tiān zhème rè, ròu hěn róngyì huài.",
+     "en": "What about the food in the fridge? In this heat, meat goes off easily."
+    },
+    {
+     "s": "女",
+     "zh": "我已经把肉拿到我妈妈家了，她住的那座楼没停电。",
+     "py": "Wǒ yǐjīng bǎ ròu ná dào wǒ māma jiā le, tā zhù de nà zuò lóu méi tíng diàn.",
+     "en": "I have already taken the meat to my mum's; her building has not lost power."
+    },
+    {
+     "s": "男",
+     "zh": "还是你想得周到。估计什么时候能有电？",
+     "py": "Háishi nǐ xiǎng de zhōu dào. Gūjì shénme shíhou néng yǒu diàn?",
+     "en": "You think of everything. When do they think the power will be back?"
+    },
+    {
+     "s": "女",
+     "zh": "说是晚上八点以前。你要是下班早，别坐电梯，电梯也停了。",
+     "py": "Shuō shì wǎnshang bā diǎn yǐqián. Nǐ yàoshi xiàbān zǎo, bié zuò diàntī, diàntī yě tíng le.",
+     "en": "Before eight this evening, they say. If you get home early, do not take the lift; it is off too."
+    },
+    {
+     "s": "男",
+     "zh": "好，我们家在十六楼呢，我还是在外面吃完饭再回去吧。",
+     "py": "Hǎo, wǒmen jiā zài shíliù lóu ne, wǒ háishi zài wàimiàn chī wán fàn zài huíqù ba.",
+     "en": "Okay. We are on the 16th floor. I will eat out before I come home."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "什么时候开始停电的？",
+     "py": "Shénme shíhou kāishǐ tíng diàn de?",
+     "en": "When did the power go off?",
+     "opts": [
+      {
+       "zh": "下午两点多",
+       "py": "Xiàwǔ liǎng diǎn duō"
+      },
+      {
+       "zh": "早上八点",
+       "py": "Zǎoshang bā diǎn"
+      },
+      {
+       "zh": "晚上八点",
+       "py": "Wǎnshang bā diǎn"
+      },
+      {
+       "zh": "中午十二点",
+       "py": "Zhōngwǔ shí'èr diǎn"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "为什么停电？",
+     "py": "Wèishénme tíng diàn?",
+     "en": "Why is the power off?",
+     "opts": [
+      {
+       "zh": "线路出了问题",
+       "py": "Xiànlù chū le wèntí"
+      },
+      {
+       "zh": "天太热",
+       "py": "Tiān tài rè"
+      },
+      {
+       "zh": "没交电费",
+       "py": "Méi jiāo diàn fèi"
+      },
+      {
+       "zh": "下大雨",
+       "py": "Xià dà yǔ"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的把肉拿到了哪儿？",
+     "py": "Nǚ de bǎ ròu ná dào le nǎr?",
+     "en": "Where did the woman take the meat?",
+     "opts": [
+      {
+       "zh": "她妈妈家",
+       "py": "Tā māma jiā"
+      },
+      {
+       "zh": "邻居家",
+       "py": "Línjū jiā"
+      },
+      {
+       "zh": "公司",
+       "py": "Gōngsī"
+      },
+      {
+       "zh": "超市",
+       "py": "Chāoshì"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "男的打算怎么做？",
+     "py": "Nán de dǎsuan zěnme zuò?",
+     "en": "What does the man plan to do?",
+     "opts": [
+      {
+       "zh": "在外面吃完饭再回家",
+       "py": "Zài wàimiàn chī wán fàn zài huí jiā"
+      },
+      {
+       "zh": "马上回家",
+       "py": "Mǎshàng huí jiā"
+      },
+      {
+       "zh": "坐电梯上去",
+       "py": "Zuò diàntī shàngqù"
+      },
+      {
+       "zh": "去妈妈家吃饭",
+       "py": "Qù māma jiā chī fàn"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "物业",
+    "线路",
+    "抢"
+   ],
+   "tf": [
+    {
+     "zh": "电梯也停了。",
+     "py": "Diàntī yě tíng le.",
+     "en": "The lift is off too.",
+     "a": "对",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "停电是因为没交电费。",
+     "py": "Tíng diàn shì yīnwèi méi jiāo diàn fèi.",
+     "en": "The power is off because the bill was not paid.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的现在在公司。",
+     "py": "Nǚ de xiànzài zài gōngsī.",
+     "en": "The woman is at work now.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "下午两点多停电了。",
+     "py": "Xiàwǔ liǎng diǎn duō tíng diàn le.",
+     "en": "The power goes off just after two in the afternoon."
+    },
+    {
+     "zh": "女的把肉拿到她妈妈家。",
+     "py": "Nǚ de bǎ ròu ná dào tā māma jiā.",
+     "en": "The woman takes the meat to her mum's."
+    },
+    {
+     "zh": "男的在外面吃完饭再回家。",
+     "py": "Nán de zài wàimiàn chī wán fàn zài huí jiā.",
+     "en": "The man eats out before going home."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "停电了吗？我早就知道了。",
+      "py": "Tíng diàn le ma? Wǒ zǎo jiù zhīdào le.",
+      "en": "The power is off? I knew long ago."
+     },
+     {
+      "zh": "物业说正在抢修。",
+      "py": "Wùyè shuō zhèngzài qiǎng xiū.",
+      "en": "The management says they are fixing it."
+     },
+     {
+      "zh": "下午两点多就停了。",
+      "py": "Xiàwǔ liǎng diǎn duō jiù tíng le.",
+      "en": "It went off just after two in the afternoon."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "邻居",
+       "py": "Línjū"
+      },
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "儿子和妈妈",
+       "py": "Érzi hé māma"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g1-le1",
+     "opts": [
+      "g1-le1",
+      "g1-he",
+      "g1-youdianr",
+      "g1-de"
+     ],
+     "labels": [
+      "了 after a verb: it is done",
+      "和: and",
+      "有点儿 (a bit, and not in a good way)",
+      "的: belonging and describing"
+     ]
+    },
+    {
+     "line": 7,
+     "pid": "g2-42",
+     "opts": [
+      "g2-42",
+      "g2-49",
+      "g2-44",
+      "g2-11"
+     ],
+     "labels": [
+      "floors: 三楼, 几楼",
+      "什么的 (and so on)",
+      "doubled adjectives (大大的, 慢慢地, 高高兴兴)",
+      "过 (have done it before)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-dentist",
+   "lv": 5,
+   "title": "Three visits",
+   "scene": "A patient at the dentist.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "医生，我这颗牙一吃冷的热的就疼，晚上疼得睡不着。",
+     "py": "Yīshēng, wǒ zhè kē yá yì chī lěng de rè de jiù téng, wǎnshang téng de shuì bù zháo.",
+     "en": "Doctor, this tooth hurts whenever I eat anything cold or hot. At night it hurts so much that I cannot sleep."
+    },
+    {
+     "s": "女",
+     "zh": "张开嘴我看看……这颗牙坏得很厉害，里面已经有问题了。",
+     "py": "Zhāng kāi zuǐ wǒ kànkan...... Zhè kē yá huài de hěn lìhai, lǐmiàn yǐjīng yǒu wèntí le.",
+     "en": "Open your mouth and let me see... This tooth is badly damaged; there is already a problem inside."
+    },
+    {
+     "s": "男",
+     "zh": "还能治好吗？",
+     "py": "Hái néng zhì hǎo ma?",
+     "en": "Can it still be treated?"
+    },
+    {
+     "s": "女",
+     "zh": "能，不过要来三次，每次一个小时左右。第一次今天就可以开始。",
+     "py": "Néng, búguò yào lái sān cì, měi cì yí ge xiǎoshí zuǒyòu. Dì yī cì jīntiān jiù kěyǐ kāishǐ.",
+     "en": "Yes, but you need to come three times, about an hour each time. The first one can be done today."
+    },
+    {
+     "s": "男",
+     "zh": "治牙疼不疼？我从小就怕看牙。",
+     "py": "Zhì yá téng bù téng? Wǒ cóngxiǎo jiù pà kàn yá.",
+     "en": "Does it hurt to have a tooth treated? I have been scared of having my teeth looked at since I was little."
+    },
+    {
+     "s": "女",
+     "zh": "会先给你用药，基本感觉不到疼。不过做完以后两个小时内不能吃东西。",
+     "py": "Huì xiān gěi nǐ yòng yào, jīběn gǎnjué bú dào téng. Búguò zuò wán yǐhòu liǎng ge xiǎoshí nèi bù néng chī dōngxi.",
+     "en": "You will have medicine first, so you will hardly feel any pain. But you cannot eat for two hours afterwards."
+    },
+    {
+     "s": "男",
+     "zh": "那好吧，今天就开始。",
+     "py": "Nà hǎo ba, jīntiān jiù kāishǐ.",
+     "en": "All right then, let us start today."
+    },
+    {
+     "s": "女",
+     "zh": "以后少吃甜的，每天早晚认真刷牙，半年来检查一次。",
+     "py": "Yǐhòu shǎo chī tián de, měitiān zǎowǎn rènzhēn shuā yá, bànnián lái jiǎnchá yí cì.",
+     "en": "From now on eat fewer sweet things, brush your teeth carefully morning and evening, and come for a check-up every half year."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他的牙怎么了？",
+     "py": "Tā de yá zěnme le?",
+     "en": "What is wrong with his tooth?",
+     "opts": [
+      {
+       "zh": "吃冷的热的就疼",
+       "py": "Chī lěng de rè de jiù téng"
+      },
+      {
+       "zh": "掉了",
+       "py": "Diào le"
+      },
+      {
+       "zh": "太黄",
+       "py": "Tài huáng"
+      },
+      {
+       "zh": "长得不好看",
+       "py": "Zhǎng de bù hǎokàn"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "治这颗牙要来几次？",
+     "py": "Zhì zhè kē yá yào lái jǐ cì?",
+     "en": "How many visits will treating the tooth take?",
+     "opts": [
+      {
+       "zh": "三次",
+       "py": "Sān cì"
+      },
+      {
+       "zh": "一次",
+       "py": "Yí cì"
+      },
+      {
+       "zh": "两次",
+       "py": "Liǎng cì"
+      },
+      {
+       "zh": "五次",
+       "py": "Wǔ cì"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "做完以后多长时间内不能吃东西？",
+     "py": "Zuò wán yǐhòu duō cháng shíjiān nèi bù néng chī dōngxi?",
+     "en": "For how long after can he not eat?",
+     "opts": [
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "一天",
+       "py": "Yì tiān"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      },
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "医生让男的多长时间来检查一次？",
+     "py": "Yīshēng ràng nán de duō cháng shíjiān lái jiǎnchá yí cì?",
+     "en": "How often should he come for a check-up?",
+     "opts": [
+      {
+       "zh": "半年",
+       "py": "Bànnián"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      },
+      {
+       "zh": "一个月",
+       "py": "Yí ge yuè"
+      },
+      {
+       "zh": "两年",
+       "py": "Liǎng nián"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "颗",
+    "治",
+    "早晚"
+   ],
+   "tf": [
+    {
+     "zh": "男的从小就怕看牙。",
+     "py": "Nán de cóngxiǎo jiù pà kàn yá.",
+     "en": "The man has been scared of having his teeth looked at since he was little.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "男的决定下次再来治。",
+     "py": "Nán de juédìng xiàcì zài lái zhì.",
+     "en": "The man decides to come back for treatment another time.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "男的每天吃很多甜的。",
+     "py": "Nán de měitiān chī hěn duō tián de.",
+     "en": "The man eats a lot of sweet things every day.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "医生给男的检查。",
+     "py": "Yīshēng gěi nán de jiǎnchá.",
+     "en": "The dentist examines the man."
+    },
+    {
+     "zh": "医生先给他用药。",
+     "py": "Yīshēng xiān gěi tā yòng yào.",
+     "en": "The dentist gives him medicine first."
+    },
+    {
+     "zh": "医生给他治牙。",
+     "py": "Yīshēng gěi tā zhì yá.",
+     "en": "The dentist treats his tooth."
+    },
+    {
+     "zh": "两个小时以后才能吃东西。",
+     "py": "Liǎng ge xiǎoshí yǐhòu cái néng chī dōngxi.",
+     "en": "He can eat only after two hours."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "这颗牙一点儿问题也没有。",
+      "py": "Zhè kē yá yìdiǎnr wèntí yě méiyǒu.",
+      "en": "There is nothing wrong with this tooth."
+     },
+     {
+      "zh": "我晚上疼得睡不着。",
+      "py": "Wǒ wǎnshang téng de shuì bù zháo.",
+      "en": "At night it hurts so much that I cannot sleep."
+     },
+     {
+      "zh": "张开嘴我看看。",
+      "py": "Zhāng kāi zuǐ wǒ kànkan.",
+      "en": "Open your mouth and let me see."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们在哪儿？",
+     "py": "Tāmen zài nǎr?",
+     "en": "Where are they?",
+     "opts": [
+      {
+       "zh": "医院",
+       "py": "Yīyuàn"
+      },
+      {
+       "zh": "学校",
+       "py": "Xuéxiào"
+      },
+      {
+       "zh": "饭店",
+       "py": "Fàndiàn"
+      },
+      {
+       "zh": "公司",
+       "py": "Gōngsī"
+      }
+     ],
+     "line": [
+      1
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 0
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-61",
+     "opts": [
+      "g5-61",
+      "g5-30",
+      "g5-38",
+      "g5-54"
+     ],
+     "labels": [
+      "极了 and 得很",
+      "过于",
+      "始终",
+      "有A有B"
+     ]
+    },
+    {
+     "line": 0,
+     "pid": "g5-62",
+     "opts": [
+      "g5-62",
+      "g5-84",
+      "g5-13",
+      "g5-32"
+     ],
+     "labels": [
+      "V得 + clause",
+      "把 + thing 1 + verb + thing 2 (把钱都买了衣服)",
+      "果然",
+      "够…的"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-credit",
+   "lv": 5,
+   "title": "Whose idea was it?",
+   "scene": "A woman is upset with a colleague.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "气死我了！今天开会，小马说我的方案是他自己想出来的。",
+     "py": "Qì sǐ wǒ le! Jīntiān kāihuì, xiǎo mǎ shuō wǒ de fāng'àn shì tā zìjǐ xiǎng chūlái de.",
+     "en": "I am so angry! In today's meeting Xiao Ma said my plan was his own idea."
+    },
+    {
+     "s": "男",
+     "zh": "怎么回事？那个方案不是你一个人做的吗？",
+     "py": "Zěnme huí shì? Nàge fāng'àn bú shì nǐ yí ge rén zuò de ma?",
+     "en": "What happened? Did you not do that plan on your own?"
+    },
+    {
+     "s": "女",
+     "zh": "是啊，我上周发给他看，想听听他的意见，没想到他直接拿去给经理看了。",
+     "py": "Shì a, wǒ shàngzhōu fā gěi tā kàn, xiǎng tīngting tā de yìjiàn, méi xiǎng dào tā zhíjiē ná qù gěi jīnglǐ kàn le.",
+     "en": "Yes. Last week I sent it to him for his opinion. I never expected him to take it straight to the manager."
+    },
+    {
+     "s": "男",
+     "zh": "经理知道是你写的吗？",
+     "py": "Jīnglǐ zhīdào shì nǐ xiě de ma?",
+     "en": "Does the manager know you wrote it?"
+    },
+    {
+     "s": "女",
+     "zh": "不知道。我当时太吃惊了，什么都没说。",
+     "py": "Bù zhīdào. Wǒ dāngshí tài chījīng le, shénme dōu méi shuō.",
+     "en": "No. I was so shocked I did not say anything."
+    },
+    {
+     "s": "男",
+     "zh": "你手里有证据吗？比如发给他的邮件。",
+     "py": "Nǐ shǒu lǐ yǒu zhèngjù ma? Bǐrú fā gěi tā de yóujiàn.",
+     "en": "Do you have proof? For example, the email you sent him."
+    },
+    {
+     "s": "女",
+     "zh": "有，邮件里有时间，还有我最早写的几份材料。",
+     "py": "Yǒu, yóujiàn lǐ yǒu shíjiān, hái yǒu wǒ zuì zǎo xiě de jǐ fèn cáiliào.",
+     "en": "Yes. The email has the time on it, and I have the first few drafts I wrote."
+    },
+    {
+     "s": "男",
+     "zh": "那就好办了。别跟他吵，直接找经理把情况说清楚，让事实说话。",
+     "py": "Nà jiù hǎo bàn le. Bié gēn tā chǎo, zhíjiē zhǎo jīnglǐ bǎ qíngkuàng shuō qīngchu, ràng shìshí shuōhuà.",
+     "en": "Then it is easy. Do not argue with him. Go straight to the manager, explain the situation, and let the facts speak."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么生气？",
+     "py": "Nǚ de wèishénme shēngqì?",
+     "en": "Why is the woman angry?",
+     "opts": [
+      {
+       "zh": "小马说她的方案是他想出来的",
+       "py": "Xiǎo mǎ shuō tā de fāng'àn shì tā xiǎng chūlái de"
+      },
+      {
+       "zh": "经理批评了她",
+       "py": "Jīnglǐ pīpíng le tā"
+      },
+      {
+       "zh": "方案没通过",
+       "py": "Fāng'àn méi tōngguò"
+      },
+      {
+       "zh": "小马开会迟到了",
+       "py": "Xiǎo mǎ kāihuì chídào le"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的上周为什么把方案发给小马？",
+     "py": "Nǚ de shàngzhōu wèishénme bǎ fāng'àn fā gěi xiǎo mǎ?",
+     "en": "Why did the woman send the plan to Xiao Ma last week?",
+     "opts": [
+      {
+       "zh": "想听听他的意见",
+       "py": "Xiǎng tīngting tā de yìjiàn"
+      },
+      {
+       "zh": "让他给经理看",
+       "py": "Ràng tā gěi jīnglǐ kàn"
+      },
+      {
+       "zh": "让他修改",
+       "py": "Ràng tā xiūgǎi"
+      },
+      {
+       "zh": "发错了",
+       "py": "Fā cuò le"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的有什么证据？",
+     "py": "Nǚ de yǒu shénme zhèngjù?",
+     "en": "What proof does the woman have?",
+     "opts": [
+      {
+       "zh": "邮件和她最早写的几份材料",
+       "py": "Yóujiàn hé tā zuì zǎo xiě de jǐ fèn cáiliào"
+      },
+      {
+       "zh": "照片",
+       "py": "Zhàopiàn"
+      },
+      {
+       "zh": "别人的话",
+       "py": "Biérén dehuà"
+      },
+      {
+       "zh": "没有证据",
+       "py": "Méiyǒu zhèngjù"
+      }
+     ],
+     "line": 6
+    },
+    {
+     "zh": "男的建议女的怎么做？",
+     "py": "Nán de jiànyì nǚ de zěnme zuò?",
+     "en": "What does the man suggest?",
+     "opts": [
+      {
+       "zh": "找经理把情况说清楚",
+       "py": "Zhǎo jīnglǐ bǎ qíngkuàng shuō qīngchu"
+      },
+      {
+       "zh": "跟小马吵",
+       "py": "Gēn xiǎo mǎ chǎo"
+      },
+      {
+       "zh": "什么也不做",
+       "py": "Shénme yě bú zuò"
+      },
+      {
+       "zh": "换工作",
+       "py": "Huàn gōngzuò"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "方案",
+    "证据",
+    "吵",
+    "事实"
+   ],
+   "tf": [
+    {
+     "zh": "开会的时候女的什么都没说。",
+     "py": "Kāihuì de shíhou nǚ de shénme dōu méi shuō.",
+     "en": "The woman said nothing in the meeting.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "小马帮女的做了方案。",
+     "py": "Xiǎo mǎ bāng nǚ de zuò le fāng'àn.",
+     "en": "Xiao Ma helped the woman do the plan.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "小马是新来的同事。",
+     "py": "Xiǎo mǎ shì xīn lái de tóngshì.",
+     "en": "Xiao Ma is a new colleague.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的写了方案。",
+     "py": "Nǚ de xiě le fāng'àn.",
+     "en": "The woman writes the plan."
+    },
+    {
+     "zh": "女的把方案发给小马。",
+     "py": "Nǚ de bǎ fāng'àn fā gěi xiǎo mǎ.",
+     "en": "The woman sends it to Xiao Ma."
+    },
+    {
+     "zh": "小马拿去给经理看。",
+     "py": "Xiǎo mǎ ná qù gěi jīnglǐ kàn.",
+     "en": "Xiao Ma shows it to the manager."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "那个方案不是你一个人做的吗？",
+      "py": "Nàge fāng'àn bú shì nǐ yí ge rén zuò de ma?",
+      "en": "Did you not do that plan on your own?"
+     },
+     {
+      "zh": "小马说得对，那是他想出来的。",
+      "py": "Xiǎo mǎ shuō de duì, nà shì tā xiǎng chūlái de.",
+      "en": "Xiao Ma is right; it was his idea."
+     },
+     {
+      "zh": "我上周发给他看了。",
+      "py": "Wǒ shàngzhōu fā gěi tā kàn le.",
+      "en": "I sent it to him last week."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的现在心情怎么样？",
+     "py": "Nǚ de xiànzài xīnqíng zěnmeyàng?",
+     "en": "How does the woman feel now?",
+     "opts": [
+      {
+       "zh": "非常生气",
+       "py": "Fēicháng shēngqì"
+      },
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      },
+      {
+       "zh": "很轻松",
+       "py": "Hěn qīngsōng"
+      },
+      {
+       "zh": "很累，想休息",
+       "py": "Hěn lèi, xiǎng xiūxi"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g4-54",
+     "opts": [
+      "g4-54",
+      "g4-73",
+      "g4-93",
+      "g4-75"
+     ],
+     "labels": [
+      "之前, 之后, 之间 and 当时",
+      "在…方面 (when it comes to)",
+      "还 + noun + 呢 (call that a …?)",
+      "拿…来说 (take … for example)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g2-36",
+     "opts": [
+      "g2-36",
+      "g2-10",
+      "g2-38",
+      "g2-20"
+     ],
+     "labels": [
+      "doubled verbs (看看, 想想, 走走)",
+      "verb + 在 + place (住在, 站在)",
+      "还没…呢 (not yet)",
+      "得 (how well, degree complement)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-wrongdish",
+   "lv": 5,
+   "title": "That is not what we ordered",
+   "scene": "A diner calls the waiter over.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "服务员，这个菜好像不是我们点的。我们点的是不辣的鱼，这个是辣的。",
+     "py": "Fúwùyuán, zhège cài hǎoxiàng bú shì wǒmen diǎn de. Wǒmen diǎn de shì bú là de yú, zhège shì là de.",
+     "en": "Waiter, this does not seem to be what we ordered. We ordered fish that is not spicy; this is spicy."
+    },
+    {
+     "s": "女",
+     "zh": "不好意思，我查一下单子……确实是我们弄错了，这是旁边那张桌子点的菜。",
+     "py": "Bùhǎoyìsi, wǒ chá yíxià dān zi...... Quèshí shì wǒmen nòng cuò le, zhè shì pángbiān nà zhāng zhuōzi diǎn de cài.",
+     "en": "Sorry, let me check the order... It really was our mistake. This is for the table next to you."
+    },
+    {
+     "s": "男",
+     "zh": "我们已经等了快半个小时了，孩子都饿了。",
+     "py": "Wǒmen yǐjīng děng le kuài bàn ge xiǎoshí le, háizi dōu è le.",
+     "en": "We have been waiting almost half an hour, and the children are hungry."
+    },
+    {
+     "s": "女",
+     "zh": "实在抱歉。我马上让厨房先做你们的鱼，大概十分钟。",
+     "py": "Shízài bàoqiàn. Wǒ mǎshàng ràng chúfáng xiān zuò nǐmen de yú, dàgài shí fēnzhōng.",
+     "en": "I am really sorry. I will have the kitchen do your fish first; about ten minutes."
+    },
+    {
+     "s": "男",
+     "zh": "好吧。能先给孩子上一碗米饭吗？",
+     "py": "Hǎo ba. Néng xiān gěi háizi shàng yì wǎn mǐfàn ma?",
+     "en": "All right. Can you bring a bowl of rice for the children first?"
+    },
+    {
+     "s": "女",
+     "zh": "没问题，米饭马上就来。为了表示抱歉，今天送你们一些水果。",
+     "py": "Méi wèntí, mǐfàn mǎshàng jiù lái. Wèile biǎoshì bàoqiàn, jīntiān sòng nǐmen yìxiē shuǐguǒ.",
+     "en": "No problem, the rice is coming right away. To say sorry, we will give you some fruit today."
+    },
+    {
+     "s": "男",
+     "zh": "谢谢，你们服务态度还是不错的。",
+     "py": "Xièxie, nǐmen fúwù tàidu háishi búcuò de.",
+     "en": "Thanks. Your service is still good."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的点的是什么鱼？",
+     "py": "Nán de diǎn de shì shénme yú?",
+     "en": "What kind of fish did the man order?",
+     "opts": [
+      {
+       "zh": "不辣的鱼",
+       "py": "Bú là de yú"
+      },
+      {
+       "zh": "辣的鱼",
+       "py": "Là de yú"
+      },
+      {
+       "zh": "两个都点了",
+       "py": "Liǎng ge dōu diǎn le"
+      },
+      {
+       "zh": "他没点鱼",
+       "py": "Tā méi diǎn yú"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "上错的菜是谁的？",
+     "py": "Shàng cuò de cài shì shéi de?",
+     "en": "Whose dish was brought by mistake?",
+     "opts": [
+      {
+       "zh": "旁边那张桌子点的",
+       "py": "Pángbiān nà zhāng zhuōzi diǎn de"
+      },
+      {
+       "zh": "厨房的",
+       "py": "Chúfáng de"
+      },
+      {
+       "zh": "他们自己的",
+       "py": "Tāmen zìjǐ de"
+      },
+      {
+       "zh": "服务员的",
+       "py": "Fúwùyuán de"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "他们等了多长时间了？",
+     "py": "Tāmen děng le duō cháng shíjiān le?",
+     "en": "How long have they waited?",
+     "opts": [
+      {
+       "zh": "快半个小时",
+       "py": "Kuài bàn ge xiǎoshí"
+      },
+      {
+       "zh": "十分钟",
+       "py": "Shí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "五分钟",
+       "py": "Wǔ fēnzhōng"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "饭店送了他们什么？",
+     "py": "Fàndiàn sòng le tāmen shénme?",
+     "en": "What does the restaurant give them for free?",
+     "opts": [
+      {
+       "zh": "一些水果",
+       "py": "Yìxiē shuǐguǒ"
+      },
+      {
+       "zh": "一碗米饭",
+       "py": "Yì wǎn mǐfàn"
+      },
+      {
+       "zh": "一条鱼",
+       "py": "Yì tiáo yú"
+      },
+      {
+       "zh": "一个辣的菜",
+       "py": "Yí ge là de cài"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "单"
+   ],
+   "tf": [
+    {
+     "zh": "男的想先给孩子要一碗米饭。",
+     "py": "Nán de xiǎng xiān gěi háizi yào yì wǎn mǐfàn.",
+     "en": "The man wants a bowl of rice for the children first.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "饭店没有弄错。",
+     "py": "Fàndiàn méiyǒu nòng cuò.",
+     "en": "The restaurant made no mistake.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "他们点了四个菜。",
+     "py": "Tāmen diǎn le sì ge cài.",
+     "en": "They ordered four dishes.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "服务员上错了菜。",
+     "py": "Fúwùyuán shàng cuò le cài.",
+     "en": "The waiter brings the wrong dish."
+    },
+    {
+     "zh": "服务员先送来米饭。",
+     "py": "Fúwùyuán xiān sòng lái mǐfàn.",
+     "en": "The waiter brings the rice first."
+    },
+    {
+     "zh": "厨房做好不辣的鱼。",
+     "py": "Chúfáng zuò hǎo bú là de yú.",
+     "en": "The kitchen makes the fish that is not spicy."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我们点的是不辣的鱼。",
+      "py": "Wǒmen diǎn de shì bú là de yú.",
+      "en": "We ordered fish that is not spicy."
+     },
+     {
+      "zh": "这就是你们点的菜，没错。",
+      "py": "Zhè jiùshì nǐmen diǎn de cài, méi cuò.",
+      "en": "This is what you ordered; there is no mistake."
+     },
+     {
+      "zh": "我们已经等了快半个小时了。",
+      "py": "Wǒmen yǐjīng děng le kuài bàn ge xiǎoshí le.",
+      "en": "We have been waiting almost half an hour."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的最后觉得怎么样？",
+     "py": "Nán de zuìhòu juéde zěnmeyàng?",
+     "en": "How does the man feel in the end?",
+     "opts": [
+      {
+       "zh": "还算满意",
+       "py": "Hái suàn mǎnyì"
+      },
+      {
+       "zh": "非常生气",
+       "py": "Fēicháng shēngqì"
+      },
+      {
+       "zh": "要马上走",
+       "py": "Yào mǎshàng zǒu"
+      },
+      {
+       "zh": "不想付钱",
+       "py": "Bù xiǎng fù qián"
+      }
+     ],
+     "line": [
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 4
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 3,
+     "pid": "g3-44",
+     "opts": [
+      "g3-44",
+      "g3-33",
+      "g3-53",
+      "g3-71"
+     ],
+     "labels": [
+      "大概, 其实 and 当然",
+      "向 + direction or person",
+      "verb + object + verb again + time (打篮球打了一个下午)",
+      "在…上 / 在…中"
+     ]
+    },
+    {
+     "line": 0,
+     "pid": "g1-shi",
+     "opts": [
+      "g1-shi",
+      "g1-yao",
+      "g1-buyao",
+      "g1-liang"
+     ],
+     "labels": [
+      "是: A is B",
+      "要: want, would like",
+      "不要 (do not)",
+      "二 and 两"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-smoking",
+   "lv": 5,
+   "title": "Five or six a day",
+   "scene": "A woman talks to her husband about his smoking.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你昨天晚上又咳嗽了一夜，还是去医院检查一下吧。",
+     "py": "Nǐ zuótiān wǎnshang yòu késou le yí yè, háishi qù yīyuàn jiǎnchá yíxià ba.",
+     "en": "You were coughing all night again last night. You should go to the hospital for a check-up."
+    },
+    {
+     "s": "男",
+     "zh": "没事，就是有点儿感冒。",
+     "py": "Méishì, jiùshì yǒudiǎnr gǎnmào.",
+     "en": "It is nothing, just a bit of a cold."
+    },
+    {
+     "s": "女",
+     "zh": "感冒？都咳嗽一个多月了。我看就是抽烟抽的。",
+     "py": "Gǎnmào? Dōu késou yí ge duō yuè le. Wǒ kàn jiùshì chōu yān chōu de.",
+     "en": "What cold? You have been coughing for over a month. I think it is from smoking."
+    },
+    {
+     "s": "男",
+     "zh": "我已经少抽很多了，以前一天一包，现在一天才五六根。",
+     "py": "Wǒ yǐjīng shǎo chōu hěn duō le, yǐqián yì tiān yì bāo, xiànzài yì tiāncái wǔ liù gēn.",
+     "en": "I already smoke a lot less. I used to have a pack a day; now it is only five or six."
+    },
+    {
+     "s": "女",
+     "zh": "少抽也是抽。医生说了，对你这个年纪的人来说，最好一根都别抽。",
+     "py": "Shǎo chōu yě shì chōu. Yīshēng shuō le, duì nǐ zhège niánjì de rén lái shuō, zuìhǎo yì gēn dōu bié chōu.",
+     "en": "Smoking less is still smoking. The doctor said that for someone your age, it is best not to have a single one."
+    },
+    {
+     "s": "男",
+     "zh": "这么多年的习惯了，哪有那么容易改？",
+     "py": "Zhème duō nián de xíguàn le, nǎ yǒu nàme róngyì gǎi?",
+     "en": "It is a habit of so many years. How is it that easy to change?"
+    },
+    {
+     "s": "女",
+     "zh": "我买了一些糖，你想抽的时候就吃一块。儿子也说，只要你不抽了，周末就陪你去爬山。",
+     "py": "Wǒ mǎi le yìxiē táng, nǐ xiǎng chōu de shíhou jiù chī yí kuài. Érzi yě shuō, zhǐyào nǐ bù chōu le, zhōumò jiù péi nǐ qù pá shān.",
+     "en": "I bought some sweets; when you want to smoke, have one. Our son also says that as long as you stop, he will go climbing with you at weekends."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那我试试，从明天开始。",
+     "py": "Hǎo ba, nà wǒ shìshi, cóng míngtiān kāishǐ.",
+     "en": "All right, I will try, starting tomorrow."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的咳嗽多长时间了？",
+     "py": "Nán de késou duō cháng shíjiān le?",
+     "en": "How long has the man been coughing?",
+     "opts": [
+      {
+       "zh": "一个多月",
+       "py": "Yí ge duō yuè"
+      },
+      {
+       "zh": "一个星期",
+       "py": "Yí ge xīngqī"
+      },
+      {
+       "zh": "一夜",
+       "py": "Yí yè"
+      },
+      {
+       "zh": "一年",
+       "py": "Yì nián"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的以前一天抽多少？",
+     "py": "Nán de yǐqián yì tiān chōu duōshǎo?",
+     "en": "How much did the man smoke a day before?",
+     "opts": [
+      {
+       "zh": "一包",
+       "py": "Yì bāo"
+      },
+      {
+       "zh": "五六根",
+       "py": "Wǔ liù gēn"
+      },
+      {
+       "zh": "十根",
+       "py": "Shí gēn"
+      },
+      {
+       "zh": "两包",
+       "py": "Liǎng bāo"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的给男的买了什么？",
+     "py": "Nǚ de gěi nán de mǎi le shénme?",
+     "en": "What did the woman buy for the man?",
+     "opts": [
+      {
+       "zh": "糖",
+       "py": "Táng"
+      },
+      {
+       "zh": "药",
+       "py": "Yào"
+      },
+      {
+       "zh": "烟",
+       "py": "Yān"
+      },
+      {
+       "zh": "水果",
+       "py": "Shuǐguǒ"
+      }
+     ],
+     "line": 6
+    },
+    {
+     "zh": "儿子说男的不抽了，就怎么样？",
+     "py": "Érzi shuō nán de bù chōu le, jiù zěnmeyàng?",
+     "en": "What does their son say he will do if the man stops?",
+     "opts": [
+      {
+       "zh": "周末陪他去爬山",
+       "py": "Zhōumò péi tā qù pá shān"
+      },
+      {
+       "zh": "给他买礼物",
+       "py": "Gěi tā mǎi lǐwù"
+      },
+      {
+       "zh": "请他吃饭",
+       "py": "Qǐng tā chī fàn"
+      },
+      {
+       "zh": "陪他去医院",
+       "py": "Péi tā qù yīyuàn"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "抽",
+    "根",
+    "年纪"
+   ],
+   "tf": [
+    {
+     "zh": "男的现在一天抽五六根。",
+     "py": "Nán de xiànzài yì tiān chōu wǔ liù gēn.",
+     "en": "The man now smokes five or six a day.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的觉得自己咳嗽是因为抽烟。",
+     "py": "Nán de juéde zìjǐ késou shì yīnwèi chōu yān.",
+     "en": "The man thinks his cough is from smoking.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "男的在公司也抽烟。",
+     "py": "Nán de zài gōngsī yě chōu yān.",
+     "en": "The man smokes at work too.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的以前一天抽一包。",
+     "py": "Nán de yǐqián yì tiān chōu yì bāo.",
+     "en": "The man used to smoke a pack a day."
+    },
+    {
+     "zh": "男的现在一天抽五六根。",
+     "py": "Nán de xiànzài yì tiān chōu wǔ liù gēn.",
+     "en": "The man now smokes five or six a day."
+    },
+    {
+     "zh": "男的从明天开始不抽了。",
+     "py": "Nán de cóng míngtiān kāishǐ bù chōu le.",
+     "en": "The man stops from tomorrow."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我一根烟也不抽。",
+      "py": "Wǒ yì gēn yān yě bù chōu.",
+      "en": "I do not smoke a single cigarette."
+     },
+     {
+      "zh": "你昨天晚上又咳嗽了一夜。",
+      "py": "Nǐ zuótiān wǎnshang yòu késou le yí yè.",
+      "en": "You were coughing all night again last night."
+     },
+     {
+      "zh": "我才咳嗽了一天。",
+      "py": "Wǒ cái késou le yì tiān.",
+      "en": "I have only been coughing for a day."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的最后怎么样？",
+     "py": "Nán de zuìhòu zěnmeyàng?",
+     "en": "How does the man respond in the end?",
+     "opts": [
+      {
+       "zh": "同意试一试",
+       "py": "Tóngyì shì yi shì"
+      },
+      {
+       "zh": "还是不同意",
+       "py": "Háishi bù tóngyì"
+      },
+      {
+       "zh": "去医院了",
+       "py": "Qù yīyuàn le"
+      },
+      {
+       "zh": "生气了",
+       "py": "Shēngqì le"
+      }
+     ],
+     "line": [
+      7
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 3
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g3-41",
+     "opts": [
+      "g3-41",
+      "g3-70",
+      "g3-68",
+      "g3-34"
+     ],
+     "labels": [
+      "最好",
+      "从…起 (from … on)",
+      "不一会儿 (before long)",
+      "verb + 了 + duration"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g3-36",
+     "opts": [
+      "g3-36",
+      "g3-11",
+      "g3-19",
+      "g3-42"
+     ],
+     "labels": [
+      "以前 and 以后",
+      "关于 + topic",
+      "越来越",
+      "只, 只是 and 只能"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-flightcancel",
+   "lv": 5,
+   "title": "The flight is cancelled",
+   "scene": "A woman learns her flight has been cancelled.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，我的航班显示取消了，这是怎么回事？",
+     "py": "Nǐ hǎo, wǒ de hángbān xiǎnshì qǔxiāo le, zhè shì zěnme huí shì?",
+     "en": "Hello, my flight shows as cancelled. What is going on?"
+    },
+    {
+     "s": "男",
+     "zh": "很抱歉，由于目的地正在下大雪，机场关闭，今天所有去那儿的航班都取消了。",
+     "py": "Hěn bàoqiàn, yóuyú mùdìdì zhèngzài xià dà xuě, jīchǎng guānbì, jīntiān suǒyǒu qù nàr de hángbān dōu qǔxiāo le.",
+     "en": "I am very sorry. Because of heavy snow at your destination, the airport is closed, and all flights there today are cancelled."
+    },
+    {
+     "s": "女",
+     "zh": "那我怎么办？明天上午我有一个很重要的会。",
+     "py": "Nà wǒ zěnmebàn? Míngtiān shàngwǔ wǒ yǒu yí ge hěn zhòngyào de huì.",
+     "en": "Then what do I do? I have a very important meeting tomorrow morning."
+    },
+    {
+     "s": "男",
+     "zh": "您可以免费改到明天早上七点的航班，或者把钱全部退给您。",
+     "py": "Nín kěyǐ miǎnfèi gǎi dào míngtiān zǎoshang qī diǎn de hángbān, huòzhě bǎ qián quánbù tuì gěi nín.",
+     "en": "You can change to the seven o'clock flight tomorrow morning for free, or get all your money back."
+    },
+    {
+     "s": "女",
+     "zh": "明天七点的话，到那儿是几点？",
+     "py": "Míngtiān qī diǎn dehuà, dào nàr shì jǐ diǎn?",
+     "en": "If it is seven tomorrow, what time do I arrive?"
+    },
+    {
+     "s": "男",
+     "zh": "九点半左右。不过要看明天的天气情况，也可能继续晚点。",
+     "py": "Jiǔ diǎn bàn zuǒyòu. Búguò yào kàn míngtiān de tiānqì qíngkuàng, yě kěnéng jìxù wǎndiǎn.",
+     "en": "Around half past nine. But it depends on tomorrow's weather; it may still be late."
+    },
+    {
+     "s": "女",
+     "zh": "那不一定能赶上。坐高铁要多长时间？",
+     "py": "Nà bù yídìng néng gǎnshàng. Zuò gāotiě yào duō cháng shíjiān?",
+     "en": "Then I might not make it. How long by high-speed train?"
+    },
+    {
+     "s": "男",
+     "zh": "大概五个小时。今天晚上还有一班，十点到。",
+     "py": "Dàgài wǔ ge xiǎoshí. Jīntiān wǎnshang hái yǒu yì bān, shí diǎn dào.",
+     "en": "About five hours. There is one more this evening, arriving at ten."
+    },
+    {
+     "s": "女",
+     "zh": "那我还是把机票退了，坐今天晚上的高铁吧。",
+     "py": "Nà wǒ háishi bǎ jīpiào tuì le, zuò jīntiān wǎnshang de gāotiě ba.",
+     "en": "Then I will get my money back for the plane ticket and catch tonight's high-speed train."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "航班为什么取消了？",
+     "py": "Hángbān wèishénme qǔxiāo le?",
+     "en": "Why was the flight cancelled?",
+     "opts": [
+      {
+       "zh": "目的地下大雪，机场关闭",
+       "py": "Mùdì dìxià dà xuě, jīchǎng guānbì"
+      },
+      {
+       "zh": "飞机坏了",
+       "py": "Fēijī huài le"
+      },
+      {
+       "zh": "乘客太少",
+       "py": "Chéngkè tài shǎo"
+      },
+      {
+       "zh": "女的来晚了",
+       "py": "Nǚ de lái wǎn le"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "改了以后的航班几点起飞？",
+     "py": "Gǎi le yǐhòu de hángbān jǐ diǎn qǐfēi?",
+     "en": "What time does the changed flight leave?",
+     "opts": [
+      {
+       "zh": "明天早上七点",
+       "py": "Míngtiān zǎoshang qī diǎn"
+      },
+      {
+       "zh": "明天早上九点半",
+       "py": "Míngtiān zǎoshang jiǔ diǎn bàn"
+      },
+      {
+       "zh": "今天晚上十点",
+       "py": "Jīntiān wǎnshang shí diǎn"
+      },
+      {
+       "zh": "明天中午",
+       "py": "Míngtiān zhōngwǔ"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "坐高铁要多长时间？",
+     "py": "Zuò gāotiě yào duō cháng shíjiān?",
+     "en": "How long does the high-speed train take?",
+     "opts": [
+      {
+       "zh": "大概五个小时",
+       "py": "Dàgài wǔ ge xiǎoshí"
+      },
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "十个小时",
+       "py": "Shí ge xiǎoshí"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      }
+     ],
+     "line": 7
+    },
+    {
+     "zh": "女的最后决定怎么做？",
+     "py": "Nǚ de zuìhòu juédìng zěnme zuò?",
+     "en": "What does the woman decide in the end?",
+     "opts": [
+      {
+       "zh": "把机票退了，坐今天晚上的高铁",
+       "py": "Bǎ jīpiào tuì le, zuò jīntiān wǎnshang de gāotiě"
+      },
+      {
+       "zh": "改到明天早上的航班",
+       "py": "Gǎi dào míngtiān zǎoshang de hángbān"
+      },
+      {
+       "zh": "不去开会了",
+       "py": "Bú qù kāihuì le"
+      },
+      {
+       "zh": "等明天的天气",
+       "py": "Děng míngtiān de tiānqì"
+      }
+     ],
+     "line": 8
+    }
+   ],
+   "words": [
+    "显示",
+    "关闭",
+    "退"
+   ],
+   "tf": [
+    {
+     "zh": "今天去那儿的航班都取消了。",
+     "py": "Jīntiān qù nàr de hángbān dōu qǔxiāo le.",
+     "en": "All flights there today are cancelled.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "女的改到了明天的航班。",
+     "py": "Nǚ de gǎi dào le míngtiān de hángbān.",
+     "en": "The woman changed to tomorrow's flight.",
+     "a": "错",
+     "line": [
+      8
+     ]
+    },
+    {
+     "zh": "女的带了很多行李。",
+     "py": "Nǚ de dài le hěn duō xíngli.",
+     "en": "The woman has a lot of luggage.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "目的地正在下大雪。",
+     "py": "Mùdìdì zhèngzài xià dà xuě.",
+     "en": "It is snowing heavily at the destination."
+    },
+    {
+     "zh": "航班取消了。",
+     "py": "Hángbān qǔxiāo le.",
+     "en": "The flight is cancelled."
+    },
+    {
+     "zh": "女的把机票退了。",
+     "py": "Nǚ de bǎ jīpiào tuì le.",
+     "en": "The woman gets her money back for the ticket."
+    },
+    {
+     "zh": "女的坐晚上的高铁。",
+     "py": "Nǚ de zuò wǎnshang de gāotiě.",
+     "en": "The woman takes the evening high-speed train."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "由于下大雪，航班取消了。",
+      "py": "Yóuyú xià dà xuě, hángbān qǔxiāo le.",
+      "en": "Because of heavy snow, the flight is cancelled."
+     },
+     {
+      "zh": "您的航班没有取消。",
+      "py": "Nín de hángbān méiyǒu qǔxiāo.",
+      "en": "Your flight is not cancelled."
+     },
+     {
+      "zh": "明天上午我有一个很重要的会。",
+      "py": "Míngtiān shàngwǔ wǒ yǒu yí ge hěn zhòngyào de huì.",
+      "en": "I have a very important meeting tomorrow morning."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的为什么一定要今天走？",
+     "py": "Nǚ de wèishénme yídìng yào jīntiān zǒu?",
+     "en": "Why must the woman leave today?",
+     "opts": [
+      {
+       "zh": "明天上午有很重要的会",
+       "py": "Míngtiān shàngwǔ yǒu hěn zhòngyào de huì"
+      },
+      {
+       "zh": "想早一点儿回家",
+       "py": "Xiǎng zǎo yìdiǎnr huí jiā"
+      },
+      {
+       "zh": "机票太贵",
+       "py": "Jīpiào tài guì"
+      },
+      {
+       "zh": "喜欢坐高铁",
+       "py": "Xǐhuan zuò gāotiě"
+      }
+     ],
+     "line": [
+      2
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 5,
+     "pid": "g1-yao",
+     "opts": [
+      "g1-yao",
+      "g1-xiang",
+      "g1-pron",
+      "g1-loc"
+     ],
+     "labels": [
+      "要: want, would like",
+      "想: want to",
+      "Pronouns and 们",
+      "Positions: 上, 里, 外边 and where things are"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g1-measure",
+     "opts": [
+      "g1-measure",
+      "g1-di",
+      "g1-qing",
+      "g1-yixia"
+     ],
+     "labels": [
+      "这, 那 and measure words",
+      "第 (ordinal numbers)",
+      "请 and 喂",
+      "一下 (a little, just a moment)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-babycare",
+   "lv": 5,
+   "title": "Who will look after the baby?",
+   "scene": "A couple talk about going back to work.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "我的假期下个月就结束了，孩子谁来带呢？",
+     "py": "Wǒ de jiàqī xià ge yuè jiù jiéshù le, háizi shéi lái dài ne?",
+     "en": "My leave ends next month. Who is going to look after the baby?"
+    },
+    {
+     "s": "男",
+     "zh": "我妈妈说她可以过来帮忙，不过她得等我爸爸退休以后，那要到明年三月。",
+     "py": "Wǒ māma shuō tā kěyǐ guòlái bāngmáng, búguò tā děi děng wǒ bàba tuìxiū yǐhòu, nà yào dào míngnián sānyuè.",
+     "en": "My mum says she can come and help, but she has to wait until my dad retires, and that is not until March next year."
+    },
+    {
+     "s": "女",
+     "zh": "那中间这几个月怎么办？",
+     "py": "Nà zhōngjiān zhè jǐ ge yuè zěnmebàn?",
+     "en": "Then what about the months in between?"
+    },
+    {
+     "s": "男",
+     "zh": "要不请一个阿姨？我同事家请的那个阿姨挺好的，有经验，也很细心。",
+     "py": "Yàobù qǐng yí ge āyí? Wǒ tóngshì jiā qǐng de nàge āyí tǐng hǎo de, yǒu jīngyàn, yě hěn xìxīn.",
+     "en": "Shall we hire a nanny? The one my colleague's family has is very good: experienced and careful."
+    },
+    {
+     "s": "女",
+     "zh": "请阿姨一个月要七八千，差不多是我工资的一半了。",
+     "py": "Qǐng āyí yí ge yuè yào qī bā qiān, chàbuduō shì wǒ gōngzī de yíbàn le.",
+     "en": "A nanny costs 7,000 or 8,000 a month. That is almost half my salary."
+    },
+    {
+     "s": "男",
+     "zh": "也可以送到附近的幼儿园，不过孩子太小，我有点儿不放心。",
+     "py": "Yě kěyǐ sòng dào fùjìn de yòu'éryuán, búguò háizi tài xiǎo, wǒ yǒudiǎnr bú fàngxīn.",
+     "en": "We could also use the nursery nearby, but the baby is so small that I do not feel easy about it."
+    },
+    {
+     "s": "女",
+     "zh": "我问问公司能不能这几个月先在家工作，每周去两天。",
+     "py": "Wǒ wènwen gōngsī néng bù néng zhè jǐ ge yuè xiān zài jiā gōngzuò, měi zhōu qù liǎng tiān.",
+     "en": "I will ask the company if I can work from home for these few months and go in two days a week."
+    },
+    {
+     "s": "男",
+     "zh": "如果能这样就最好了。",
+     "py": "Rúguǒ néng zhèyàng jiù zuìhǎo le.",
+     "en": "If that works, that would be best."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的什么时候回去上班？",
+     "py": "Nǚ de shénme shíhou huíqù shàngbān?",
+     "en": "When does the woman go back to work?",
+     "opts": [
+      {
+       "zh": "下个月",
+       "py": "Xià ge yuè"
+      },
+      {
+       "zh": "明年三月",
+       "py": "Míngnián sānyuè"
+      },
+      {
+       "zh": "下个星期",
+       "py": "Xià ge xīngqī"
+      },
+      {
+       "zh": "两个月以后",
+       "py": "Liǎng ge yuè yǐhòu"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的妈妈什么时候能来帮忙？",
+     "py": "Nán de māma shénme shíhou néng lái bāngmáng?",
+     "en": "When can the man's mother come to help?",
+     "opts": [
+      {
+       "zh": "明年三月以后",
+       "py": "Míngnián sānyuè yǐhòu"
+      },
+      {
+       "zh": "下个月",
+       "py": "Xià ge yuè"
+      },
+      {
+       "zh": "现在",
+       "py": "Xiànzài"
+      },
+      {
+       "zh": "她不能来",
+       "py": "Tā bù néng lái"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "请阿姨一个月要多少钱？",
+     "py": "Qǐng āyí yí ge yuè yào duōshǎo qián?",
+     "en": "How much is a nanny a month?",
+     "opts": [
+      {
+       "zh": "七八千",
+       "py": "Qī bā qiān"
+      },
+      {
+       "zh": "三四千",
+       "py": "Sān sì qiān"
+      },
+      {
+       "zh": "一万多",
+       "py": "Yí wàn duō"
+      },
+      {
+       "zh": "两千",
+       "py": "Liǎng qiān"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的打算问公司什么？",
+     "py": "Nǚ de dǎsuan wèn gōngsī shénme?",
+     "en": "What will the woman ask her company?",
+     "opts": [
+      {
+       "zh": "能不能先在家工作",
+       "py": "Néng bù néng xiān zài jiā gōngzuò"
+      },
+      {
+       "zh": "能不能再休几个月",
+       "py": "Néng bù néng zài xiū jǐ ge yuè"
+      },
+      {
+       "zh": "能不能涨工资",
+       "py": "Néng bù néng zhǎng gōngzī"
+      },
+      {
+       "zh": "能不能带孩子上班",
+       "py": "Néng bù néng dài háizi shàngbān"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "退休",
+    "要不",
+    "幼儿园"
+   ],
+   "tf": [
+    {
+     "zh": "男的爸爸明年三月退休。",
+     "py": "Nán de bàba míngnián sānyuè tuìxiū.",
+     "en": "The man's father retires in March next year.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "请阿姨很便宜。",
+     "py": "Qǐng āyí hěn piányi.",
+     "en": "A nanny is cheap.",
+     "a": "错",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "他们的孩子是女孩儿。",
+     "py": "Tāmen de háizi shì nǚháir.",
+     "en": "Their baby is a girl.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的假期结束。",
+     "py": "Nǚ de jiàqī jiéshù.",
+     "en": "The woman's leave ends."
+    },
+    {
+     "zh": "男的爸爸退休。",
+     "py": "Nán de bàba tuìxiū.",
+     "en": "The man's father retires."
+    },
+    {
+     "zh": "男的妈妈来帮忙。",
+     "py": "Nán de māma lái bāngmáng.",
+     "en": "The man's mother comes to help."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我妈妈说她下个月就能过来。",
+      "py": "Wǒ māma shuō tā xià ge yuè jiù néng guòlái.",
+      "en": "My mum says she can come over next month."
+     },
+     {
+      "zh": "我的假期下个月就结束了。",
+      "py": "Wǒ de jiàqī xià ge yuè jiù jiéshù le.",
+      "en": "My leave ends next month."
+     },
+     {
+      "zh": "那中间这几个月怎么办？",
+      "py": "Nà zhōngjiān zhè jǐ ge yuè zěnmebàn?",
+      "en": "Then what about the months in between?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么不太想送幼儿园？",
+     "py": "Nán de wèishénme bú tài xiǎng sòng yòu'éryuán?",
+     "en": "Why does the man not really want to use the nursery?",
+     "opts": [
+      {
+       "zh": "孩子太小，不放心",
+       "py": "Háizi tài xiǎo, bú fàngxīn"
+      },
+      {
+       "zh": "太贵了",
+       "py": "Tài guì le"
+      },
+      {
+       "zh": "太远了",
+       "py": "Tài yuǎn le"
+      },
+      {
+       "zh": "幼儿园没有位子",
+       "py": "Yòu'éryuán méiyǒu wèizi"
+      }
+     ],
+     "line": [
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 3,
+     "pid": "g5-11",
+     "opts": [
+      "g5-11",
+      "g5-26",
+      "g5-66",
+      "g5-52"
+     ],
+     "labels": [
+      "不然 and 要不",
+      "所 + verb + 的",
+      "把 + noun + 当作 / 当成 / 看作 / 变成",
+      "A着A着"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g1-qing",
+     "opts": [
+      "g1-qing",
+      "g1-di",
+      "g1-hai",
+      "g1-dou"
+     ],
+     "labels": [
+      "请 and 喂",
+      "第 (ordinal numbers)",
+      "还: still, also",
+      "都: all"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-calligraphy",
+   "lv": 5,
+   "title": "Dad's new hobby",
+   "scene": "A woman tells a friend about her retired father.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你爸爸退休以后在家做什么？",
+     "py": "Nǐ bàba tuìxiū yǐhòu zài jiā zuò shénme?",
+     "en": "What does your dad do at home since he retired?"
+    },
+    {
+     "s": "女",
+     "zh": "刚退休那阵子，他每天在家看电视，一点儿精神都没有，我们都很担心。",
+     "py": "Gāng tuìxiū nà zhèn zi, tā měitiān zài jiā kàn diànshì, yìdiǎnr jīngshen dōu méiyǒu, wǒmen dōu hěn dānxīn.",
+     "en": "Just after he retired he watched TV at home all day and had no energy at all. We were all worried."
+    },
+    {
+     "s": "男",
+     "zh": "不少人退休后都这样，突然闲下来不习惯。",
+     "py": "Bù shǎo rén tuìxiū hòu dōu zhèyàng, tūrán xián xiàlái bù xíguàn.",
+     "en": "Lots of people are like that after retiring. They are not used to suddenly having nothing to do."
+    },
+    {
+     "s": "女",
+     "zh": "后来我给他报名参加了一个老年大学的书法班，没想到他特别感兴趣。",
+     "py": "Hòulái wǒ gěi tā bàomíng cānjiā le yí ge lǎonián dàxué de shūfǎ bān, méi xiǎng dào tā tèbié gǎnxìngqù.",
+     "en": "Then I signed him up for a calligraphy class at a university for older people. I did not expect him to love it so much."
+    },
+    {
+     "s": "男",
+     "zh": "书法可以让人静下心来，对身体也好。",
+     "py": "Shūfǎ kěyǐ ràng rén jìng xià xīn lái, duì shēntǐ yě hǎo.",
+     "en": "Calligraphy calms you down, and it is good for your health too."
+    },
+    {
+     "s": "女",
+     "zh": "是啊，他现在每天早上练两个小时，还交了很多朋友，身体也比以前好多了。",
+     "py": "Shì a, tā xiànzài měitiān zǎoshang liàn liǎng ge xiǎoshí, hái jiāo le hěn duō péngyou, shēntǐ yě bǐ yǐqián hǎoduō le.",
+     "en": "Yes. Now he practises two hours every morning and has made lots of friends. His health is much better than before too."
+    },
+    {
+     "s": "男",
+     "zh": "下次你让他给我写一幅字吧，我挂在客厅里。",
+     "py": "Xiàcì nǐ ràng tā gěi wǒ xiě yì fú zì ba, wǒ guà zài kètīng lǐ.",
+     "en": "Next time you ask him to write a piece for me. I will hang it in my living room."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "她爸爸刚退休的时候怎么样？",
+     "py": "Tā bàba gāng tuìxiū de shíhou zěnmeyàng?",
+     "en": "What was her father like just after retiring?",
+     "opts": [
+      {
+       "zh": "每天看电视，没有精神",
+       "py": "Měitiān kàn diànshì, méiyǒu jīngshen"
+      },
+      {
+       "zh": "每天出去旅游",
+       "py": "Měitiān chūqù lǚyóu"
+      },
+      {
+       "zh": "每天练书法",
+       "py": "Měitiān liàn shūfǎ"
+      },
+      {
+       "zh": "很忙",
+       "py": "Hěn máng"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的让爸爸参加了什么班？",
+     "py": "Nǚ de ràng bàba cānjiā le shénme bān?",
+     "en": "What class did the woman sign her father up for?",
+     "opts": [
+      {
+       "zh": "书法班",
+       "py": "Shūfǎ bān"
+      },
+      {
+       "zh": "画画班",
+       "py": "Huàhua bān"
+      },
+      {
+       "zh": "跳舞班",
+       "py": "Tiàowǔ bān"
+      },
+      {
+       "zh": "唱歌班",
+       "py": "Chàng gē bān"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "爸爸现在每天早上练多长时间？",
+     "py": "Bàba xiànzài měitiān zǎoshang liàn duō cháng shíjiān?",
+     "en": "How long does her father practise every morning now?",
+     "opts": [
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      },
+      {
+       "zh": "三个小时",
+       "py": "Sān ge xiǎoshí"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的想让女的爸爸做什么？",
+     "py": "Nán de xiǎng ràng nǚ de bàba zuò shénme?",
+     "en": "What does the man want her father to do?",
+     "opts": [
+      {
+       "zh": "给他写一幅字",
+       "py": "Gěi tā xiě yì fú zì"
+      },
+      {
+       "zh": "教他书法",
+       "py": "Jiāo tā shūfǎ"
+      },
+      {
+       "zh": "跟他一起去上课",
+       "py": "Gēn tā yìqǐ qù shàngkè"
+      },
+      {
+       "zh": "来他家做客",
+       "py": "Lái tā jiā zuòkè"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "退休",
+    "阵",
+    "精神",
+    "闲",
+    "书法",
+    "静"
+   ],
+   "tf": [
+    {
+     "zh": "女的爸爸交了不少朋友。",
+     "py": "Nǚ de bàba jiāo le bù shǎo péngyou.",
+     "en": "The woman's father has made a lot of friends.",
+     "a": "对",
+     "line": [
+      5
+     ]
+    },
+    {
+     "zh": "书法班是女的爸爸自己报名的。",
+     "py": "Shūfǎ bān shì nǚ de bàba zìjǐ bàomíng de.",
+     "en": "The woman's father signed up for the class himself.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的爸爸以前是老师。",
+     "py": "Nǚ de bàba yǐqián shì lǎoshī.",
+     "en": "The woman's father used to be a teacher.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的爸爸退休了。",
+     "py": "Nǚ de bàba tuìxiū le.",
+     "en": "The woman's father retires."
+    },
+    {
+     "zh": "他每天在家看电视。",
+     "py": "Tā měitiān zài jiā kàn diànshì.",
+     "en": "He watches TV at home every day."
+    },
+    {
+     "zh": "女的给他报名参加了书法班。",
+     "py": "Nǚ de gěi tā bàomíng cānjiā le shūfǎ bān.",
+     "en": "The woman signs him up for calligraphy."
+    },
+    {
+     "zh": "他每天早上练两个小时。",
+     "py": "Tā měitiān zǎoshang liàn liǎng ge xiǎoshí.",
+     "en": "He practises two hours every morning."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "他退休以后每天去旅游。",
+      "py": "Tā tuìxiū yǐhòu měitiān qù lǚyóu.",
+      "en": "Since retiring he travels every day."
+     },
+     {
+      "zh": "我们一点儿也不担心。",
+      "py": "Wǒmen yìdiǎnr yě bù dānxīn.",
+      "en": "We were not worried at all."
+     },
+     {
+      "zh": "你爸爸退休以后在家做什么？",
+      "py": "Nǐ bàba tuìxiū yǐhòu zài jiā zuò shénme?",
+      "en": "What does your dad do at home since retiring?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "现在女的爸爸怎么样？",
+     "py": "Xiànzài nǚ de bàba zěnmeyàng?",
+     "en": "How is the woman's father now?",
+     "opts": [
+      {
+       "zh": "比以前好多了",
+       "py": "Bǐ yǐqián hǎoduō le"
+      },
+      {
+       "zh": "还是没有精神",
+       "py": "Háishi méiyǒu jīngshen"
+      },
+      {
+       "zh": "每天看电视",
+       "py": "Měitiān kàn diànshì"
+      },
+      {
+       "zh": "身体不好",
+       "py": "Shēntǐ bù hǎo"
+      }
+     ],
+     "line": [
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g5-4",
+     "opts": [
+      "g5-4",
+      "g5-76",
+      "g5-39",
+      "g5-71"
+     ],
+     "labels": [
+      "…也好，…也好",
+      "之一",
+      "连续 and 持续",
+      "跟…相比"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g5-64",
+     "opts": [
+      "g5-64",
+      "g5-24",
+      "g5-11",
+      "g5-42"
+     ],
+     "labels": [
+      "起来, 下去, 下来 and 上",
+      "将",
+      "不然 and 要不",
+      "先后 and 陆续"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-movers",
+   "lv": 5,
+   "title": "Moving company",
+   "scene": "A woman books a moving company.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你好，我想预约搬家，下周六上午，从城东搬到城北。",
+     "py": "Nǐ hǎo, wǒ xiǎng yùyuē bānjiā, xià zhōu liù shàngwǔ, cóng chéng dōng bān dào chéng běi.",
+     "en": "Hello, I would like to book a move for next Saturday morning, from the east of the city to the north."
+    },
+    {
+     "s": "男",
+     "zh": "好的。请问您家有几个房间？东西多不多？",
+     "py": "Hǎo de. Qǐngwèn nín jiā yǒu jǐ ge fángjiān? Dōngxi duō bù duō?",
+     "en": "Okay. How many rooms does your flat have, please? Do you have much stuff?"
+    },
+    {
+     "s": "女",
+     "zh": "两个房间，家具不多，主要是书和衣服，大概三十个箱子。",
+     "py": "Liǎng ge fángjiān, jiājù bù duō, zhǔyào shì shū hé yīfu, dàgài sānshí ge xiāngzi.",
+     "en": "Two rooms. Not much furniture, mostly books and clothes, about thirty boxes."
+    },
+    {
+     "s": "男",
+     "zh": "有电梯吗？",
+     "py": "Yǒu diàntī ma?",
+     "en": "Is there a lift?"
+    },
+    {
+     "s": "女",
+     "zh": "旧家在六楼，没有电梯；新家有电梯。",
+     "py": "Jiù jiā zài liù lóu, méiyǒu diàntī; xīn jiā yǒu diàntī.",
+     "en": "The old place is on the sixth floor with no lift; the new place has one."
+    },
+    {
+     "s": "男",
+     "zh": "没电梯的话要多收两百块。一共是八百五十块，包括两个工人和一辆车。",
+     "py": "Méi diàntī dehuà yào duō shōu liǎng bǎi kuài. Yígòng shì bā bǎi wǔshí kuài, bāokuò liǎng ge gōngrén hé yí liàng chē.",
+     "en": "Without a lift there is an extra 200 kuai. That is 850 in total, including two workers and a van."
+    },
+    {
+     "s": "女",
+     "zh": "冰箱和洗衣机你们负责安装吗？",
+     "py": "Bīngxiāng hé xǐyījī nǐmen fùzé ānzhuāng ma?",
+     "en": "Do you take care of setting up the fridge and washing machine?"
+    },
+    {
+     "s": "男",
+     "zh": "搬没问题，安装的话要另外找师傅。",
+     "py": "Bān méi wèntí, ānzhuāng dehuà yào lìngwài zhǎo shīfu.",
+     "en": "Moving them is no problem, but for installing them you need to find someone else."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的什么时候搬家？",
+     "py": "Nǚ de shénme shíhou bānjiā?",
+     "en": "When is the woman moving?",
+     "opts": [
+      {
+       "zh": "下周六上午",
+       "py": "Xià zhōu liù shàngwǔ"
+      },
+      {
+       "zh": "这周六上午",
+       "py": "Zhè zhōu liù shàngwǔ"
+      },
+      {
+       "zh": "下周日",
+       "py": "Xià zhōu rì"
+      },
+      {
+       "zh": "下周六下午",
+       "py": "Xià zhōu liù xiàwǔ"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "她的东西主要是什么？",
+     "py": "Tā de dōngxi zhǔyào shì shénme?",
+     "en": "What are most of her things?",
+     "opts": [
+      {
+       "zh": "书和衣服",
+       "py": "Shū hé yīfu"
+      },
+      {
+       "zh": "家具",
+       "py": "Jiājù"
+      },
+      {
+       "zh": "电器",
+       "py": "Diànqì"
+      },
+      {
+       "zh": "箱子",
+       "py": "Xiāngzi"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "为什么要多收两百块？",
+     "py": "Wèishénme yào duō shōu liǎng bǎi kuài?",
+     "en": "Why is there an extra 200 kuai?",
+     "opts": [
+      {
+       "zh": "旧家没有电梯",
+       "py": "Jiù jiā méiyǒu diàntī"
+      },
+      {
+       "zh": "新家没有电梯",
+       "py": "Xīn jiā méiyǒu diàntī"
+      },
+      {
+       "zh": "东西太多",
+       "py": "Dōngxi tài duō"
+      },
+      {
+       "zh": "路太远",
+       "py": "Lù tài yuǎn"
+      }
+     ],
+     "line": [
+      4,
+      5
+     ]
+    },
+    {
+     "zh": "搬家一共多少钱？",
+     "py": "Bānjiā yígòng duōshǎo qián?",
+     "en": "How much does the move cost in total?",
+     "opts": [
+      {
+       "zh": "八百五",
+       "py": "Bā bǎi wǔ"
+      },
+      {
+       "zh": "两百",
+       "py": "Liǎng bǎi"
+      },
+      {
+       "zh": "六百五",
+       "py": "Liù bǎi wǔ"
+      },
+      {
+       "zh": "一千",
+       "py": "Yì qiān"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "预约",
+    "包括",
+    "安装"
+   ],
+   "tf": [
+    {
+     "zh": "新家有电梯。",
+     "py": "Xīn jiā yǒu diàntī.",
+     "en": "The new place has a lift.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "他们也负责安装冰箱和洗衣机。",
+     "py": "Tāmen yě fùzé ānzhuāng bīngxiāng hé xǐyījī.",
+     "en": "They also set up the fridge and washing machine.",
+     "a": "错",
+     "line": [
+      7
+     ]
+    },
+    {
+     "zh": "女的一个人住。",
+     "py": "Nǚ de yí ge rén zhù.",
+     "en": "The woman lives alone.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的预约搬家。",
+     "py": "Nǚ de yùyuē bānjiā.",
+     "en": "The woman books the move."
+    },
+    {
+     "zh": "工人从六楼把东西搬下来。",
+     "py": "Gōngrén cóng liù lóu bǎ dōngxi bān xiàlái.",
+     "en": "The workers carry things down from the sixth floor."
+    },
+    {
+     "zh": "东西被搬到城北的新家。",
+     "py": "Dōngxi bèi bān dào chéng běi de xīn jiā.",
+     "en": "Everything goes to the new place in the north."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "两个房间。",
+      "py": "Liǎng ge fángjiān.",
+      "en": "Two rooms."
+     },
+     {
+      "zh": "东西这么少，一个箱子就够了。",
+      "py": "Dōngxi zhème shǎo, yí ge xiāngzi jiù gòu le.",
+      "en": "With so little stuff, one box is enough."
+     },
+     {
+      "zh": "您家有几个房间？",
+      "py": "Nín jiā yǒu jǐ ge fángjiān?",
+      "en": "How many rooms does your flat have?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的是做什么的？",
+     "py": "Nán de shì zuò shénme de?",
+     "en": "What does the man do?",
+     "opts": [
+      {
+       "zh": "在搬家公司工作",
+       "py": "Zài bānjiā gōngsī gōngzuò"
+      },
+      {
+       "zh": "是房东",
+       "py": "Shì fángdōng"
+      },
+      {
+       "zh": "卖家具",
+       "py": "Mài jiājù"
+      },
+      {
+       "zh": "开出租车",
+       "py": "Kāi chūzūchē"
+      }
+     ],
+     "line": [
+      0,
+      1
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 4,
+     "pid": "g2-42",
+     "opts": [
+      "g2-42",
+      "g2-30",
+      "g2-8",
+      "g2-31b"
+     ],
+     "labels": [
+      "floors: 三楼, 几楼",
+      "什么 / 谁 / 哪儿 + 都 (everything, everyone)",
+      "往 (toward)",
+      "希望 (hope)"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g3-3",
+     "opts": [
+      "g3-3",
+      "g3-55",
+      "g3-11",
+      "g3-51"
+     ],
+     "labels": [
+      "如果…(的话)，就… (if)",
+      "一会儿…，一会儿… (one moment … the next)",
+      "关于 + topic",
+      "approximate numbers (两三个, 七八个), 以上 and 以下"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-resume",
+   "lv": 5,
+   "title": "One page is enough",
+   "scene": "A woman helps a friend with his CV.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "帮我看看简历吧，我投了二十多家公司，一个面试通知都没有收到。",
+     "py": "Bāng wǒ kànkan jiǎnlì ba, wǒ tóu le èrshí duō jiā gōngsī, yí ge miànshì tōngzhī dōu méiyǒu shōudào.",
+     "en": "Help me look at my CV. I have applied to over twenty companies and have not had a single interview."
+    },
+    {
+     "s": "女",
+     "zh": "我看看……你写了整整四页？招聘的人一般只看一会儿，太长了反而没人看。",
+     "py": "Wǒ kànkan...... Nǐ xiě le zhěngzhěng sì yè? Zhāopìn de rén yìbān zhǐ kàn yíhuìr, tài cháng le fǎn'ér méi rén kàn.",
+     "en": "Let me see... You wrote four whole pages? Recruiters usually only look for a short while; if it is too long, nobody reads it."
+    },
+    {
+     "s": "男",
+     "zh": "我是怕写少了，显得经验不够。",
+     "py": "Wǒ shì pà xiě shǎo le, xiǎnde jīngyàn búgòu.",
+     "en": "I was afraid that if I wrote less, I would not look experienced enough."
+    },
+    {
+     "s": "女",
+     "zh": "重要的不是多，而是跟这份工作有没有关系。你应聘的是市场方面的工作，大学时候参加的那些唱歌比赛就可以删掉。",
+     "py": "Zhòngyào de bú shì duō, ér shì gēn zhè fèn gōngzuò yǒu méiyǒu guānxi. Nǐ yìngpìn de shì shìchǎng fāngmiàn de gōngzuò, dàxué shíhou cānjiā de nàxiē chàng gē bǐsài jiù kěyǐ shān diào.",
+     "en": "What matters is not how much, but whether it relates to the job. You are applying for marketing jobs, so you can cut those university singing contests."
+    },
+    {
+     "s": "男",
+     "zh": "那我的实习经历要不要写详细一点儿？",
+     "py": "Nà wǒ de shíxí jīnglì yào búyào xiě xiángxì yìdiǎnr?",
+     "en": "Then should I write my internships in more detail?"
+    },
+    {
+     "s": "女",
+     "zh": "要，特别是你在那家广告公司做的活动，最好用数字说明结果，比如吸引了多少客户。",
+     "py": "Yào, tèbié shì nǐ zài nà jiā guǎnggào gōngsī zuò de huódòng, zuìhǎo yòng shùzì shuōmíng jiéguǒ, bǐrú xīyǐn le duōshǎo kèhù.",
+     "en": "Yes, especially the events you ran at that advertising company. It is best to show the results with numbers, like how many customers you attracted."
+    },
+    {
+     "s": "男",
+     "zh": "明白了。我今天晚上就改，改完再发给你看。",
+     "py": "Míngbai le. Wǒ jīntiān wǎnshang jiù gǎi, gǎi wán zài fā gěi nǐ kàn.",
+     "en": "Got it. I will revise it tonight and send it to you when it is done."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的投了多少家公司？",
+     "py": "Nán de tóu le duōshǎo jiā gōngsī?",
+     "en": "How many companies has the man applied to?",
+     "opts": [
+      {
+       "zh": "二十多家",
+       "py": "Èrshí duō jiā"
+      },
+      {
+       "zh": "四家",
+       "py": "Sì jiā"
+      },
+      {
+       "zh": "十家",
+       "py": "Shí jiā"
+      },
+      {
+       "zh": "一家",
+       "py": "Yì jiā"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "他的简历有几页？",
+     "py": "Tā de jiǎnlì yǒu jǐ yè?",
+     "en": "How many pages is his CV?",
+     "opts": [
+      {
+       "zh": "四页",
+       "py": "Sì yè"
+      },
+      {
+       "zh": "一页",
+       "py": "Yí yè"
+      },
+      {
+       "zh": "两页",
+       "py": "Liǎng yè"
+      },
+      {
+       "zh": "二十页",
+       "py": "Èrshí yè"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的想找什么工作？",
+     "py": "Nán de xiǎng zhǎo shénme gōngzuò?",
+     "en": "What kind of job is the man looking for?",
+     "opts": [
+      {
+       "zh": "市场工作",
+       "py": "Shìchǎng gōngzuò"
+      },
+      {
+       "zh": "唱歌",
+       "py": "Chàng gē"
+      },
+      {
+       "zh": "广告设计",
+       "py": "Guǎnggào shèjì"
+      },
+      {
+       "zh": "大学老师",
+       "py": "Dàxué lǎoshī"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的建议用什么说明结果？",
+     "py": "Nǚ de jiànyì yòng shénme shuōmíng jiéguǒ?",
+     "en": "What does the woman suggest using to show results?",
+     "opts": [
+      {
+       "zh": "数字",
+       "py": "Shùzì"
+      },
+      {
+       "zh": "照片",
+       "py": "Zhàopiàn"
+      },
+      {
+       "zh": "别人的话",
+       "py": "Biérén dehuà"
+      },
+      {
+       "zh": "比赛奖状",
+       "py": "Bǐsài jiǎng zhuàng"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "简历",
+    "投",
+    "整整",
+    "反而",
+    "显得",
+    "删",
+    "实习",
+    "客户"
+   ],
+   "tf": [
+    {
+     "zh": "男的一个面试通知都没有收到。",
+     "py": "Nán de yí ge miànshì tōngzhī dōu méiyǒu shōudào.",
+     "en": "The man has not had a single interview.",
+     "a": "对",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "女的觉得唱歌比赛一定要写上。",
+     "py": "Nǚ de juéde chàng gē bǐsài yídìng yào xiě shàng.",
+     "en": "The woman thinks the singing contests must stay in.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的大学学的是市场。",
+     "py": "Nán de dàxué xué de shì shìchǎng.",
+     "en": "The man studied marketing at university.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的投了二十多家公司。",
+     "py": "Nán de tóu le èrshí duō jiā gōngsī.",
+     "en": "The man applies to over twenty companies."
+    },
+    {
+     "zh": "女的帮他看简历。",
+     "py": "Nǚ de bāng tā kàn jiǎnlì.",
+     "en": "The woman looks at his CV."
+    },
+    {
+     "zh": "男的今天晚上改简历。",
+     "py": "Nán de jīntiān wǎnshang gǎi jiǎnlì.",
+     "en": "The man revises his CV this evening."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "你写得太少了，再多写几页。",
+      "py": "Nǐ xiě de tài shǎo le, zài duō xiě jǐ yè.",
+      "en": "You wrote too little; add a few more pages."
+     },
+     {
+      "zh": "我投了二十多家公司。",
+      "py": "Wǒ tóu le èrshí duō jiā gōngsī.",
+      "en": "I have applied to over twenty companies."
+     },
+     {
+      "zh": "你写了整整四页？",
+      "py": "Nǐ xiě le zhěngzhěng sì yè?",
+      "en": "You wrote four whole pages?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么请女的帮忙？",
+     "py": "Nán de wèishénme qǐng nǚ de bāngmáng?",
+     "en": "Why does the man ask the woman for help?",
+     "opts": [
+      {
+       "zh": "投了很多简历都没有面试",
+       "py": "Tóu le hěn duō jiǎnlì dōu méiyǒu miànshì"
+      },
+      {
+       "zh": "他不会写字",
+       "py": "Tā bú huì xiě zì"
+      },
+      {
+       "zh": "他想去女的公司",
+       "py": "Tā xiǎng qù nǚ de gōngsī"
+      },
+      {
+       "zh": "他的电脑坏了",
+       "py": "Tā de diànnǎo huài le"
+      }
+     ],
+     "line": [
+      0
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-10",
+     "opts": [
+      "g5-10",
+      "g5-68",
+      "g5-89",
+      "g5-34"
+     ],
+     "labels": [
+      "反而",
+      "来了 / 丢了 + something",
+      "A + adjective + B + amount (他高我一头)",
+      "将要"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g1-le2",
+     "opts": [
+      "g1-le2",
+      "g1-ye",
+      "g1-dui",
+      "g1-prog"
+     ],
+     "labels": [
+      "了 at the end: something has changed",
+      "也: also",
+      "对: toward, to someone",
+      "在, 正在 and 呢: happening now"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-midautumn",
+   "lv": 5,
+   "title": "Home for the festival",
+   "scene": "Two colleagues talk about the Mid-Autumn Festival.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "快过节了，你今年回老家吗？",
+     "py": "Kuài guòjié le, nǐ jīnnián huí lǎojiā ma?",
+     "en": "The festival is nearly here. Are you going home this year?"
+    },
+    {
+     "s": "男",
+     "zh": "回。去年因为加班没回去，我妈妈在电话里说了好久。",
+     "py": "Huí. Qùnián yīnwèi jiābān méi huíqù, wǒ māma zài diànhuà lǐ shuō le hǎojiǔ.",
+     "en": "Yes. Last year I did not go because of work, and my mum went on about it on the phone for ages."
+    },
+    {
+     "s": "女",
+     "zh": "车票买到了吗？节前的票特别难买。",
+     "py": "Chēpiào mǎi dào le ma? Jié qián de piào tèbié nán mǎi.",
+     "en": "Did you get a ticket? Tickets before the holiday are really hard to get."
+    },
+    {
+     "s": "男",
+     "zh": "抢了好几天才抢到，还没有座位，要站六个小时。",
+     "py": "Qiǎng le hǎo jǐ tiāncái qiǎng dào, hái méiyǒu zuòwèi, yào zhàn liù ge xiǎoshí.",
+     "en": "I tried for days before I got one, and there is no seat. Six hours on my feet."
+    },
+    {
+     "s": "女",
+     "zh": "太辛苦了！你可以跟公司申请提前一天走，那天的票可能好买一点儿。",
+     "py": "Tài xīnkǔ le! Nǐ kěyǐ gēn gōngsī shēnqǐng tíqián yì tiān zǒu, nà tiān de piào kěnéng hǎo mǎi yìdiǎnr.",
+     "en": "That is so tiring! You could ask the company to let you leave a day early; tickets might be easier that day."
+    },
+    {
+     "s": "男",
+     "zh": "好主意，我明天去问问经理。你呢？",
+     "py": "Hǎo zhǔyi, wǒ míngtiān qù wènwen jīnglǐ. Nǐ ne?",
+     "en": "Good idea. I will ask the manager tomorrow. What about you?"
+    },
+    {
+     "s": "女",
+     "zh": "我父母来这边过节，我们打算一家人在家一起吃饭，晚上一起看月亮。",
+     "py": "Wǒ fùmǔ lái zhèbiān guòjié, wǒmen dǎsuan yìjiārén zài jiā yìqǐ chī fàn, wǎnshang yìqǐ kàn yuèliang.",
+     "en": "My parents are coming here for the festival. We plan to have dinner at home as a family and look at the moon together in the evening."
+    },
+    {
+     "s": "男",
+     "zh": "真羡慕你，不用挤火车。",
+     "py": "Zhēn xiànmù nǐ, búyòng jǐ huǒchē.",
+     "en": "I envy you; you do not have to squeeze onto a train."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的去年为什么没回家？",
+     "py": "Nán de qùnián wèishénme méi huí jiā?",
+     "en": "Why did the man not go home last year?",
+     "opts": [
+      {
+       "zh": "因为加班",
+       "py": "Yīnwèi jiābān"
+      },
+      {
+       "zh": "因为没买到票",
+       "py": "Yīnwèi méi mǎi dào piào"
+      },
+      {
+       "zh": "因为生病了",
+       "py": "Yīnwèi shēngbìng le"
+      },
+      {
+       "zh": "因为他妈妈来了",
+       "py": "Yīnwèi tā māma lái le"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的买的票怎么样？",
+     "py": "Nán de mǎi de piào zěnmeyàng?",
+     "en": "What is the man's ticket like?",
+     "opts": [
+      {
+       "zh": "没有座位",
+       "py": "Méiyǒu zuòwèi"
+      },
+      {
+       "zh": "有座位",
+       "py": "Yǒu zuòwèi"
+      },
+      {
+       "zh": "可以睡觉",
+       "py": "Kěyǐ shuìjiào"
+      },
+      {
+       "zh": "是坐飞机",
+       "py": "Shì zuò fēijī"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的建议男的怎么做？",
+     "py": "Nǚ de jiànyì nán de zěnme zuò?",
+     "en": "What does the woman suggest?",
+     "opts": [
+      {
+       "zh": "申请提前一天走",
+       "py": "Shēnqǐng tíqián yì tiān zǒu"
+      },
+      {
+       "zh": "坐飞机回去",
+       "py": "Zuò fēijī huíqù"
+      },
+      {
+       "zh": "今年不回去",
+       "py": "Jīnnián bù huíqù"
+      },
+      {
+       "zh": "让他妈妈来",
+       "py": "Ràng tā māma lái"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "女的今年怎么过节？",
+     "py": "Nǚ de jīnnián zěnme guòjié?",
+     "en": "How will the woman spend the festival this year?",
+     "opts": [
+      {
+       "zh": "跟父母在家吃饭、看月亮",
+       "py": "Gēn fùmǔ zài jiā chī fàn, kàn yuèliang"
+      },
+      {
+       "zh": "回老家",
+       "py": "Huí lǎojiā"
+      },
+      {
+       "zh": "去旅游",
+       "py": "Qù lǚyóu"
+      },
+      {
+       "zh": "在公司加班",
+       "py": "Zài gōngsī jiābān"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "抢",
+    "挤"
+   ],
+   "tf": [
+    {
+     "zh": "男的买到的票没有座位。",
+     "py": "Nán de mǎi dào de piào méiyǒu zuòwèi.",
+     "en": "The man's ticket has no seat.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的今年回老家过节。",
+     "py": "Nǚ de jīnnián huí lǎojiā guòjié.",
+     "en": "The woman is going home for the festival this year.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "男的老家在南方。",
+     "py": "Nán de lǎojiā zài nánfāng.",
+     "en": "The man's home town is in the south.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的去年因为加班没回家。",
+     "py": "Nán de qùnián yīnwèi jiābān méi huí jiā.",
+     "en": "The man does not go home last year because of work."
+    },
+    {
+     "zh": "男的抢到了没有座位的票。",
+     "py": "Nán de qiǎng dào le méiyǒu zuòwèi de piào.",
+     "en": "The man gets a ticket with no seat."
+    },
+    {
+     "zh": "男的明天去问经理。",
+     "py": "Nán de míngtiān qù wèn jīnglǐ.",
+     "en": "The man asks the manager tomorrow."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "我今年不回去了。",
+      "py": "Wǒ jīnnián bù huíqù le.",
+      "en": "I am not going back this year."
+     },
+     {
+      "zh": "节前的票特别难买。",
+      "py": "Jié qián de piào tèbié nán mǎi.",
+      "en": "Tickets before the holiday are hard to get."
+     },
+     {
+      "zh": "车票买到了吗？",
+      "py": "Chēpiào mǎi dào le ma?",
+      "en": "Did you get a ticket?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么羡慕女的？",
+     "py": "Nán de wèishénme xiànmù nǚ de?",
+     "en": "Why does the man envy the woman?",
+     "opts": [
+      {
+       "zh": "她不用挤火车",
+       "py": "Tā búyòng jǐ huǒchē"
+      },
+      {
+       "zh": "她有很多假期",
+       "py": "Tā yǒu hěn duō jiàqī"
+      },
+      {
+       "zh": "她父母会做饭",
+       "py": "Tā fùmǔ huì zuòfàn"
+      },
+      {
+       "zh": "她买到了票",
+       "py": "Tā mǎi dào le piào"
+      }
+     ],
+     "line": [
+      7
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 3,
+     "pid": "g2-38",
+     "opts": [
+      "g2-38",
+      "g2-40",
+      "g2-30",
+      "g2-23"
+     ],
+     "labels": [
+      "还没…呢 (not yet)",
+      "叫 / 请 + someone + verb",
+      "什么 / 谁 / 哪儿 + 都 (everything, everyone)",
+      "每…都… (every)"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g1-keyi",
+     "opts": [
+      "g1-keyi",
+      "g1-di",
+      "g1-you",
+      "g1-neng"
+     ],
+     "labels": [
+      "可以: may",
+      "第 (ordinal numbers)",
+      "有: having something",
+      "能: be able to"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-carpool",
+   "lv": 5,
+   "title": "Sharing a ride",
+   "scene": "Two colleagues find out they live on the same estate.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "听说你也住在我们那个小区？",
+     "py": "Tīngshuō nǐ yě zhù zài wǒmen nàge xiǎoqū?",
+     "en": "I hear you live on our estate too?"
+    },
+    {
+     "s": "女",
+     "zh": "对，在五号楼。你每天怎么上班？",
+     "py": "Duì, zài wǔ hào lóu. Nǐ měitiān zěnme shàngbān?",
+     "en": "Yes, in Building 5. How do you get to work every day?"
+    },
+    {
+     "s": "男",
+     "zh": "开车，路上要四十分钟。你呢？",
+     "py": "Kāichē, lùshang yào sìshí fēnzhōng. Nǐ ne?",
+     "en": "I drive. It takes forty minutes. And you?"
+    },
+    {
+     "s": "女",
+     "zh": "坐地铁，中间要换两次车，差不多一个小时。",
+     "py": "Zuò dìtiě, zhōngjiān yào huàn liǎng cì chē, chàbuduō yí ge xiǎoshí.",
+     "en": "The metro. I change twice, and it takes about an hour."
+    },
+    {
+     "s": "男",
+     "zh": "那以后你坐我的车吧，我们正好一路。",
+     "py": "Nà yǐhòu nǐ zuò wǒ de chē ba, wǒmen zhènghǎo yílù.",
+     "en": "Then from now on you ride in my car. We go the same way anyway."
+    },
+    {
+     "s": "女",
+     "zh": "那多不好意思。这样吧，油钱我们一人一半。",
+     "py": "Nà duō bùhǎoyìsi. Zhèyàng ba, yóu qián wǒmen yì rén yíbàn.",
+     "en": "That is too kind. Let us do this: we split the petrol money half and half."
+    },
+    {
+     "s": "男",
+     "zh": "不用那么客气。你要是不好意思，偶尔请我喝杯咖啡就行。",
+     "py": "Búyòng nàme kèqi. Nǐ yàoshi bùhǎoyìsi, ǒu'ěr qǐng wǒ hē bēi kāfēi jiù xíng.",
+     "en": "No need to be so polite. If you feel bad, just buy me a coffee now and then."
+    },
+    {
+     "s": "女",
+     "zh": "好，那就这么说定了。明天早上八点我在小区门口等你。",
+     "py": "Hǎo, nà jiù zhème shuō dìng le. Míngtiān zǎoshang bā diǎn wǒ zài xiǎoqū ménkǒu děng nǐ.",
+     "en": "Okay, that is settled then. I will wait for you at the gate of the estate at eight tomorrow morning."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的住在几号楼？",
+     "py": "Nǚ de zhù zài jǐ hào lóu?",
+     "en": "Which building does the woman live in?",
+     "opts": [
+      {
+       "zh": "五号",
+       "py": "Wǔ hào"
+      },
+      {
+       "zh": "四号",
+       "py": "Sì hào"
+      },
+      {
+       "zh": "八号",
+       "py": "Bā hào"
+      },
+      {
+       "zh": "一号",
+       "py": "Yí hào"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的开车上班要多长时间？",
+     "py": "Nán de kāichē shàngbān yào duō cháng shíjiān?",
+     "en": "How long does the man's drive to work take?",
+     "opts": [
+      {
+       "zh": "四十分钟",
+       "py": "Sìshí fēnzhōng"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      },
+      {
+       "zh": "二十分钟",
+       "py": "Èrshí fēnzhōng"
+      },
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的坐地铁要换几次车？",
+     "py": "Nǚ de zuò dìtiě yào huàn jǐ cì chē?",
+     "en": "How many times does the woman change on the metro?",
+     "opts": [
+      {
+       "zh": "两次",
+       "py": "Liǎng cì"
+      },
+      {
+       "zh": "一次",
+       "py": "Yí cì"
+      },
+      {
+       "zh": "三次",
+       "py": "Sān cì"
+      },
+      {
+       "zh": "不用换",
+       "py": "Búyòng huàn"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "他们明天几点见？",
+     "py": "Tāmen míngtiān jǐ diǎn jiàn?",
+     "en": "What time will they meet tomorrow?",
+     "opts": [
+      {
+       "zh": "八点",
+       "py": "Bā diǎn"
+      },
+      {
+       "zh": "七点",
+       "py": "Qī diǎn"
+      },
+      {
+       "zh": "九点",
+       "py": "Jiǔ diǎn"
+      },
+      {
+       "zh": "八点半",
+       "py": "Bā diǎn bàn"
+      }
+     ],
+     "line": 7
+    }
+   ],
+   "words": [
+    "一路"
+   ],
+   "tf": [
+    {
+     "zh": "女的坐地铁上班差不多要一个小时。",
+     "py": "Nǚ de zuò dìtiě shàngbān chàbuduō yào yí ge xiǎoshí.",
+     "en": "The woman's metro ride to work takes about an hour.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的要女的给一半油钱。",
+     "py": "Nán de yào nǚ de gěi yíbàn yóu qián.",
+     "en": "The man wants the woman to pay half the petrol.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "那辆车是男的新买的。",
+     "py": "Nà liàng chē shì nán de xīn mǎi de.",
+     "en": "The man has just bought that car.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的知道女的也住在这个小区。",
+     "py": "Nán de zhīdào nǚ de yě zhù zài zhège xiǎoqū.",
+     "en": "The man learns she lives on the estate too."
+    },
+    {
+     "zh": "他们说好一起开车上班。",
+     "py": "Tāmen shuō hǎo yìqǐ kāichē shàngbān.",
+     "en": "They agree to drive to work together."
+    },
+    {
+     "zh": "明天早上在小区门口见。",
+     "py": "Míngtiān zǎoshang zài xiǎoqū ménkǒu jiàn.",
+     "en": "They meet at the gate tomorrow morning."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "你每天怎么上班？",
+      "py": "Nǐ měitiān zěnme shàngbān?",
+      "en": "How do you get to work every day?"
+     },
+     {
+      "zh": "我也是坐地铁上班。",
+      "py": "Wǒ yě shì zuò dìtiě shàngbān.",
+      "en": "I take the metro to work too."
+     },
+     {
+      "zh": "我住在五号楼。",
+      "py": "Wǒ zhù zài wǔ hào lóu.",
+      "en": "I live in Building 5."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的为什么让女的坐他的车？",
+     "py": "Nán de wèishénme ràng nǚ de zuò tā de chē?",
+     "en": "Why does the man offer the woman a ride in his car?",
+     "opts": [
+      {
+       "zh": "他们正好一路",
+       "py": "Tāmen zhènghǎo yílù"
+      },
+      {
+       "zh": "女的给他钱",
+       "py": "Nǚ de gěi tā qián"
+      },
+      {
+       "zh": "他想要一杯咖啡",
+       "py": "Tā xiǎng yào yì bēi kāfēi"
+      },
+      {
+       "zh": "地铁坏了",
+       "py": "Dìtiě huài le"
+      }
+     ],
+     "line": [
+      4
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 7
+    }
+   ],
+   "gram": [
+    {
+     "line": 6,
+     "pid": "g1-qing",
+     "opts": [
+      "g1-qing",
+      "g1-youdianr",
+      "g1-dui",
+      "g1-yixie"
+     ],
+     "labels": [
+      "请 and 喂",
+      "有点儿 (a bit, and not in a good way)",
+      "对: toward, to someone",
+      "一点儿, 一些 and 有的"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g2-25",
+     "opts": [
+      "g2-25",
+      "g2-23",
+      "g2-39",
+      "g2-31b"
+     ],
+     "labels": [
+      "次 (counting actions)",
+      "每…都… (every)",
+      "都…了 (already, so late)",
+      "希望 (hope)"
      ]
     }
    ]

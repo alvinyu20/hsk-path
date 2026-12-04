@@ -244,5 +244,9 @@ window.SHANLU_LEXICON = {
 "坏事": "huàishì",
 "照相机": "zhàoxiàngjī",
 "半路": "bànlù",
-"山路": "shānlù"
+"山路": "shānlù",
+"总经理": "zǒngjīnglǐ",
+"片子": "piānzi",
+"记号": "jìhao",
+"人行道": "rénxíngdào"
 };

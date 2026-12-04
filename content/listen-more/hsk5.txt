@@ -280,7 +280,7 @@ I 6,7 | 女的最后怎么样？ = How does the woman feel at the end? | 比较�
 T 对 5 | 付钱以前要再确认一次。 = You confirm once more before paying.
 T 错 0 | 奶奶以前从来没学过。 = Grandma has never been taught before.
 T 没说 | 奶奶每天去买菜。 = Grandma goes to the market every day.
-O | 打开软件。 = Open the app. | 扫二维码。 = Scan the QR code. | 输入钱数。 = Enter the amount. | 输入密码。 = Enter the password.
+O | 打开软件。 = Open the app. | 扫二维码。 = Scan the QR code. | 输入要付多少钱。 = Enter how much to pay. | 输入密码。 = Enter the password.
 N 3 | 您先打开这个软件。 = You first open this app. | 不对，二维码不用扫。 = No, you do not scan the QR code. | 你再教我一遍。 = You teach me once more.
 I 0 | 男的和女的是什么关系？ = What is their relationship? | 孙子和奶奶 | 儿子和妈妈 | 同事 | 老师和学生
 == p5-trainer
@@ -295,7 +295,7 @@ T 对 3 | 那条路上有好几个拍照的设备。 = There are several cameras
 T 错 2 | 男的开到了一百。 = The man was doing 100.
 T 没说 | 男的接的是他妈妈。 = The person the man picked up was his mother.
 O | 男的去机场接人。 = The man goes to the airport to pick someone up. | 男的开得太快，被拍了。 = The man drives too fast and is caught. | 男的今天收到通知。 = The man gets the notice today.
-N 3 | 你在哪儿开得太快了？ = Where were you driving too fast? | 那条路上没有拍照的设备。 = There are no cameras on that road. | 那条路最快能开一百，你没开快啊。 = You can do 100 on that road; you were not too fast.
+N 3 | 你在哪儿开得太快了？ = Where were you driving too fast? | 那条路最快能开一百二十。 = You can do 120 on that road. | 那条路最快能开一百，你没开快啊。 = You can do 100 on that road; you were not too fast.
 I 6 | 男的以后会怎么做？ = What will the man do from now on? | 开慢一点儿 | 不开车了 | 换一条路 | 开得更快
 == p5-buyrent
 T 对 4 | 房租每年都在涨。 = The rent goes up every year.
@@ -308,7 +308,7 @@ I 3,5 | 男的对买房子是什么态度？ = What is the man's attitude to buy
 T 对 2 | 女的朋友前天给猫吃了鱼。 = The woman's friend gave the cat fish the day before yesterday.
 T 错 3 | 猫的嘴里有问题。 = There is something wrong in the cat's mouth.
 T 没说 | 猫已经五岁了。 = The cat is five years old.
-O | 朋友给猫吃了鱼。 = A friend gives the cat fish. | 猫不怎么吃东西了。 = The cat stops eating much. | 医生给猫检查。 = The vet examines the cat. | 给猫照片子。 = The cat has an X-ray.
+O | 朋友给猫吃了鱼。 = A friend gives the cat fish. | 猫不怎么吃东西了。 = The cat stops eating much. | 医生给猫检查。 = The vet examines the cat. | 给猫拍片子。 = The cat has an X-ray.
 N 3 | 它最近吃过什么特别的东西吗？ = Has it eaten anything unusual lately? | 我的猫这两天不怎么吃东西。 = My cat has hardly eaten these two days. | 你的猫很好，没有问题。 = Your cat is fine; nothing is wrong.
 I 0,6 | 女的现在心情怎么样？ = How does the woman feel now? | 很担心 | 很高兴 | 很生气 | 很轻松
 == p5-teamtrip
@@ -323,7 +323,7 @@ T 对 4 | 女的家的书架快放不下了。 = The woman's bookshelves are alm
 T 错 1 | 女的看电子书看多久都没问题。 = The woman has no problem reading e-books for a long time.
 T 没说 | 男的每天看两个小时书。 = The man reads two hours a day.
 O | 男的问女的为什么还看纸的书。 = The man asks why she still reads paper books. | 女的说电子书看久了眼睛受不了。 = The woman says her eyes cannot take e-books for long. | 女的说要把书捐给图书馆。 = The woman says she will give books to the library.
-N 3 | 我不喜欢纸的书。 = I do not like paper books. | 你怎么还在看纸的书？ = Why are you still reading paper books? | 我的眼睛看多久都没问题。 = My eyes have no problem however long I read.
+N 3 | 电子书对眼睛很好。 = E-books are good for the eyes. | 你怎么还在看纸的书？ = Why are you still reading paper books? | 我的眼睛看多久都没问题。 = My eyes have no problem however long I read.
 I 6 | 男的觉得捐书怎么样？ = What does the man think of giving the books away? | 很有意义 | 很浪费 | 太麻烦 | 没有必要
 == p5-piano
 T 对 1 | 女儿最近不想去学钢琴了。 = The daughter does not want to go to piano lately.
@@ -351,14 +351,14 @@ T 对 6 | 女的在以前的中学教语文。 = The woman teaches Chinese at th
 T 错 3 | 男的一直在那家外国公司工作。 = The man has always worked at that foreign company.
 T 没说 | 男的结婚了。 = The man is married.
 O | 男的毕业以后去了南方。 = The man goes south after graduating. | 男的在外国公司干了几年。 = The man works at a foreign company for a few years. | 男的去年自己开了公司。 = The man starts his own company last year.
-N 3 | 你倒是一点儿没变。 = You have not changed at all. | 我现在还没工作。 = I do not have a job yet. | 你现在在哪儿工作？ = Where do you work now?
+N 3 | 你倒是一点儿没变。 = You have not changed at all. | 我不是小张，你认错人了。 = I am not Xiao Zhang; you have the wrong person. | 你现在在哪儿工作？ = Where do you work now?
 I 0 | 他们是什么关系？ = What is their relationship? | 老同学 | 同事 | 夫妻 | 老师和学生
 == p5-rentrise
 T 对 3 | 女的从来没晚交过房租。 = The woman has never been late with the rent.
 T 错 6 | 男的不同意少涨。 = The owner will not take a smaller rise.
 T 没说 | 女的一个人住。 = The woman lives alone.
 O | 女的在这儿住了三年。 = The woman lives here for three years. | 合同下个月到期。 = The contract ends next month. | 女的再签两年。 = The woman signs for two more years.
-N 3 | 附近的房子都涨了。 = Everything nearby has gone up. | 涨五百没问题，我马上签。 = 500 more is no problem; I will sign now. | 我刚搬来，还没住多久。 = I have only just moved in and have not lived here long.
+N 3 | 附近的房子都涨了。 = Everything nearby has gone up. | 涨五百没问题，我马上签。 = 500 more is no problem; I will sign now. | 合同明年才到期。 = The contract does not end until next year.
 I 6 | 男的为什么同意少涨？ = Why does the owner agree to a smaller rise? | 女的再签两年 | 附近房子不涨了 | 女的给他送了礼物 | 他觉得涨太多不好意思
 == p5-exhibition
 T 对 2 | 七十年代街上几乎看不到汽车。 = In the 1970s there were hardly any cars on the streets.
@@ -377,9 +377,9 @@ I 7 | 男的对女的怎么样？ = How does the man feel about the woman? | 觉
 == p5-bikeshare
 T 对 1 | 女的骑车去公司只要十分钟。 = The woman's bike ride to work takes only ten minutes.
 T 错 3 | 现在车可以随便停。 = Now you can leave the bikes anywhere.
-T 没说 | 男的家附近没有共享单车。 = There are no shared bikes near the man's home.
+T 没说 | 男的家附近没有共享自行车。 = There are no shared bikes near the man's home.
 O | 男的问女的骑过吗。 = The man asks if she has ridden one. | 男的说有的人随便扔车。 = The man says some people leave bikes anywhere. | 女的说骑之前要检查。 = The woman says to check before riding.
-N 3 | 我从来没骑过。 = I have never ridden one. | 现在街上到处都是共享单车。 = Shared bikes are everywhere now. | 一次要十块钱。 = A ride costs ten kuai.
+N 3 | 我从来没骑过。 = I have never ridden one. | 现在街上到处都是共享自行车。 = Shared bikes are everywhere now. | 一次要十块钱。 = A ride costs ten kuai.
 I 5 | 发现车坏了应该怎么做？ = What should you do if a bike is broken? | 在软件里告诉他们 | 自己修 | 扔到河里 | 换一辆就行，不用管
 == p5-noodleshop
 T 对 1 | 这家面店网上评价很高。 = The noodle shop has high reviews online.
@@ -392,7 +392,7 @@ I 0,2 | 男的一开始怎么样？ = How does the man feel at first? | 有点�
 T 对 6 | 电梯也停了。 = The lift is off too.
 T 错 2 | 停电是因为没交电费。 = The power is off because the bill was not paid.
 T 没说 | 女的现在在公司。 = The woman is at work now.
-O | 小区停电了。 = The estate loses power. | 女的把肉拿到她妈妈家。 = The woman takes the meat to her mum's. | 晚上八点就有电了。 = The power is back by eight in the evening.
+O | 下午两点多停电了。 = The power goes off just after two in the afternoon. | 女的把肉拿到她妈妈家。 = The woman takes the meat to her mum's. | 男的在外面吃完饭再回家。 = The man eats out before going home.
 N 3 | 停电了吗？我早就知道了。 = The power is off? I knew long ago. | 物业说正在抢修。 = The management says they are fixing it. | 下午两点多就停了。 = It went off just after two in the afternoon.
 I 0 | 他们是什么关系？ = What is their relationship? | 夫妻 | 邻居 | 同事 | 儿子和妈妈
 == p5-dentist
@@ -427,7 +427,7 @@ I 7 | 男的最后怎么样？ = How does the man respond in the end? | 同意�
 T 对 1 | 今天去那儿的航班都取消了。 = All flights there today are cancelled.
 T 错 8 | 女的改到了明天的航班。 = The woman changed to tomorrow's flight.
 T 没说 | 女的带了很多行李。 = The woman has a lot of luggage.
-O | 目的地下大雪。 = It snows heavily at the destination. | 航班取消了。 = The flight is cancelled. | 女的把机票退了。 = The woman gets her money back for the ticket. | 女的坐晚上的高铁。 = The woman takes the evening high-speed train.
+O | 目的地正在下大雪。 = It is snowing heavily at the destination. | 航班取消了。 = The flight is cancelled. | 女的把机票退了。 = The woman gets her money back for the ticket. | 女的坐晚上的高铁。 = The woman takes the evening high-speed train.
 N 3 | 由于下大雪，航班取消了。 = Because of heavy snow, the flight is cancelled. | 您的航班没有取消。 = Your flight is not cancelled. | 明天上午我有一个很重要的会。 = I have a very important meeting tomorrow morning.
 I 2 | 女的为什么一定要今天走？ = Why must the woman leave today? | 明天上午有很重要的会 | 想早一点儿回家 | 机票太贵 | 喜欢坐高铁
 == p5-babycare

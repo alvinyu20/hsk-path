@@ -10904,7 +10904,6 @@
    "level": 4,
    "title": "Sent next door",
    "scene": "A woman calls the man who delivered her parcel.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -11002,7 +11001,6 @@
    "level": 4,
    "title": "Whose turn is it?",
    "scene": "Two flatmates talk about cleaning.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -11092,7 +11090,6 @@
    "level": 4,
    "title": "How much to give?",
    "scene": "Two colleagues talk about a wedding.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -11187,7 +11184,6 @@
    "level": 4,
    "title": "The password",
    "scene": "A man has forgotten his bank card password.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -11277,7 +11273,6 @@
    "level": 4,
    "title": "Moving out",
    "scene": "A tenant hands the flat back to the owner.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -11316,8 +11311,8 @@
     },
     {
      "s": "男",
-     "zh": "对。这一年你把房子照顾得很好，谢谢你。",
-     "en": "Right. You took good care of the flat over the year. Thank you."
+     "zh": "对。这一年你把房子收拾得很干净，谢谢你。",
+     "en": "Right. You kept the flat very clean over the year. Thank you."
     }
    ],
    "qs": [
@@ -11358,7 +11353,7 @@
      "zh": "男的觉得女的怎么样？",
      "en": "What does the man think of the woman?",
      "opts": [
-      "把房子照顾得很好",
+      "把房子收拾得很干净",
       "把桌子弄坏了",
       "房子没打扫干净",
       "不应该照照片"
@@ -11372,7 +11367,6 @@
    "level": 4,
    "title": "The lift is broken again",
    "scene": "Two neighbours have to take the stairs.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -11462,7 +11456,6 @@
    "level": 4,
    "title": "Short hair",
    "scene": "A man notices his colleague's new haircut.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -11552,7 +11545,6 @@
    "level": 4,
    "title": "Ten minutes late",
    "scene": "A man arrives late for a meeting.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -11642,7 +11634,6 @@
    "level": 4,
    "title": "Eight kilos lighter",
    "scene": "A woman asks a friend how he lost weight.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -11661,7 +11652,7 @@
     },
     {
      "s": "男",
-     "zh": "刚开始的时候饿得睡不着，后来就慢慢习惯了。",
+     "zh": "刚开始饿得睡不着，后来就慢慢习惯了。",
      "en": "At first I was so hungry I could not sleep, but then I slowly got used to it."
     },
     {
@@ -11737,7 +11728,6 @@
    "level": 4,
    "title": "Sold out in ten minutes",
    "scene": "A woman tries to get concert tickets.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -11832,7 +11822,6 @@
    "level": 4,
    "title": "Borrowing a car",
    "scene": "A man asks a friend to lend him her car.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -11927,7 +11916,6 @@
    "level": 4,
    "title": "Not the colour in the photo",
    "scene": "A woman cannot return a skirt she bought online.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -11946,8 +11934,8 @@
     },
     {
      "s": "男",
-     "zh": "那就麻烦了。你先跟店里联系一下，说明一下情况。",
-     "en": "That is a problem. You contact the shop first and explain the situation."
+     "zh": "那就麻烦了。你先问问店里，跟他们说一下。",
+     "en": "That is a problem. You ask the shop first and tell them about it."
     },
     {
      "s": "女",
@@ -12017,7 +12005,6 @@
    "level": 4,
    "title": "Next to the lift",
    "scene": "A hotel guest cannot sleep.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -12107,7 +12094,6 @@
    "level": 4,
    "title": "My case did not come out",
    "scene": "A passenger at the airport cannot find her case.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -12202,7 +12188,6 @@
    "level": 4,
    "title": "Half Chinese, half English",
    "scene": "Two students arrange to practise languages together.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -12297,7 +12282,6 @@
    "level": 4,
    "title": "Saturday morning",
    "scene": "A man calls a hospital about his eyes.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -12392,7 +12376,6 @@
    "level": 4,
    "title": "Two umbrellas",
    "scene": "A colleague lends a woman an umbrella.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -12482,7 +12465,6 @@
    "level": 4,
    "title": "The manager liked it",
    "scene": "Two colleagues talk after a meeting.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -12501,8 +12483,8 @@
     },
     {
      "s": "女",
-     "zh": "是啊。不过里面有很多数是小马帮我查的，我要谢谢他。",
-     "en": "Yes. But Xiao Ma looked up a lot of the numbers in it for me. I want to thank him."
+     "zh": "是啊。不过里面有一些数字是小马帮我查的，我要谢谢他。",
+     "en": "Yes. But Xiao Ma looked up some of the numbers in it for me. I want to thank him."
     },
     {
      "s": "男",
@@ -12572,7 +12554,6 @@
    "level": 4,
    "title": "Look after my cat",
    "scene": "A woman asks a neighbour for help while she is away.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -12628,13 +12609,13 @@
      "line": 0
     },
     {
-     "zh": "要多长时间给猫吃一次东西？",
-     "en": "How often should the cat be fed?",
+     "zh": "要怎么给猫吃东西？",
+     "en": "How should the cat be fed?",
      "opts": [
-      "一天一次",
-      "两天一次",
-      "五天一次",
-      "一个星期一次"
+      "每天给一些吃的和水",
+      "两天给一次",
+      "一个星期给一次",
+      "不用给"
      ],
      "line": 2
     },
@@ -12667,7 +12648,6 @@
    "level": 4,
    "title": "Working late again",
    "scene": "A woman calls her husband at eight in the evening.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -12762,7 +12742,6 @@
    "level": 4,
    "title": "Twice the price",
    "scene": "A couple choose a sofa in a shop.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -12857,7 +12836,6 @@
    "level": 4,
    "title": "Work or study?",
    "scene": "Two students talk about what to do after graduating.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -12947,7 +12925,6 @@
    "level": 4,
    "title": "Too nervous to park",
    "scene": "A woman talks about her driving test.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -12956,7 +12933,7 @@
     },
     {
      "s": "女",
-     "zh": "别提了，昨天考试又没通过。",
+     "zh": "别提了，昨天的考试又没有通过。",
      "en": "Do not ask. I failed the test again yesterday."
     },
     {
@@ -13042,7 +13019,6 @@
    "level": 4,
    "title": "Thirty-five degrees",
    "scene": "A couple plan a trip to the sea.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13056,7 +13032,7 @@
     },
     {
      "s": "女",
-     "zh": "可是太阳太大了，上次去完回来，我的脸疼了好几天。",
+     "zh": "可是太阳太大了，上次回来以后，我的脸疼了好几天。",
      "en": "But the sun is too strong. Last time, after we came back, my face hurt for days."
     },
     {
@@ -13137,7 +13113,6 @@
    "level": 4,
    "title": "Five minutes too late",
    "scene": "A man misses the last bus after a dinner.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -13230,7 +13205,6 @@
    "level": 4,
    "title": "No cold air",
    "scene": "A woman calls a repairman about her air conditioner.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13325,7 +13299,6 @@
    "level": 4,
    "title": "Too much time on the phone",
    "scene": "Parents talk about their son.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13415,7 +13388,6 @@
    "level": 4,
    "title": "Weekends at the café",
    "scene": "A student talks about his part-time job.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13510,7 +13482,6 @@
    "level": 4,
    "title": "A small white dog",
    "scene": "A woman asks a man if he has seen her dog.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13605,7 +13576,6 @@
    "level": 4,
    "title": "Dad's fish",
    "scene": "A daughter calls her father for a recipe.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13700,7 +13670,6 @@
    "level": 4,
    "title": "Keep reading",
    "scene": "Two members of a book club talk about this month's novel.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13790,7 +13759,6 @@
    "level": 4,
    "title": "Stuck paper",
    "scene": "A woman's documents will not print.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -13804,8 +13772,8 @@
     },
     {
      "s": "女",
-     "zh": "纸是满的，我刚加的。",
-     "en": "It is full of paper. I just put some in."
+     "zh": "纸还有很多，我刚加的。",
+     "en": "There is still plenty of paper. I just put some in."
     },
     {
      "s": "男",
@@ -13814,7 +13782,7 @@
     },
     {
      "s": "女",
-     "zh": "能拿出来吗？我十分钟以后要用这些材料开会。",
+     "zh": "能拿出来吗？我十分钟以后开会要用这些材料。",
      "en": "Can you get it out? I need these documents for a meeting in ten minutes."
     },
     {
@@ -16998,7 +16966,6 @@
    "level": 5,
    "title": "Drilling on a Sunday",
    "scene": "A woman complains to her neighbour about building work.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -17007,8 +16974,8 @@
     },
     {
      "s": "男",
-     "zh": "是的，已经快一个月了，给大家带来麻烦了。",
-     "en": "Yes, it has been almost a month. It has caused everyone trouble."
+     "zh": "是的，已经快一个月了，真不好意思，影响大家休息了。",
+     "en": "Yes, it has been almost a month. I am really sorry for disturbing everyone's rest."
     },
     {
      "s": "女",
@@ -17093,7 +17060,6 @@
    "level": 5,
    "title": "A promotion far away",
    "scene": "A man tells his wife about a job offer.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -17183,7 +17149,6 @@
    "level": 5,
    "title": "No peanuts, please",
    "scene": "A woman orders at a restaurant.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -17202,8 +17167,8 @@
     },
     {
      "s": "男",
-     "zh": "可以是可以，不过做菜的锅可能是同一个，我不敢保证一点儿都没有。",
-     "en": "It can, but the cooking pan may be the same one, so I cannot promise there is none at all."
+     "zh": "可以是可以，不过用的可能是同一口锅，我不敢保证一点儿都没有。",
+     "en": "It can, but it may be cooked in the same pan, so I cannot promise there is none at all."
     },
     {
      "s": "女",
@@ -17253,7 +17218,7 @@
      "zh": "男的为什么不敢保证炒鸡肉里一点儿花生都没有？",
      "en": "Why does the man not dare promise there will be no peanuts at all?",
      "opts": [
-      "做菜的锅可能是同一个",
+      "用的可能是同一口锅",
       "厨师不同意",
       "花生已经放进去了",
       "店里太忙"
@@ -17278,7 +17243,6 @@
    "level": 5,
    "title": "Paying with a phone",
    "scene": "A grandson teaches his grandma to pay with her phone.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -17292,12 +17256,12 @@
     },
     {
      "s": "女",
-     "zh": "然后对着人家的那个方块拍一下？",
-     "en": "Then point it at their little square?"
+     "zh": "然后对着卖菜的人的那个方块拍一下？",
+     "en": "Then point it at the seller's little square?"
     },
     {
      "s": "男",
-     "zh": "对，那叫二维码。扫完以后输入要付的钱数，再输入密码就行了。",
+     "zh": "对，那叫二维码。扫完以后输入要付多少钱，再输入密码就行了。",
      "en": "Yes, that is called a QR code. After scanning, enter the amount, then your password, and that is it."
     },
     {
@@ -17337,10 +17301,10 @@
      "zh": "扫完以后先做什么？",
      "en": "What do you do first after scanning?",
      "opts": [
-      "输入要付的钱数",
+      "输入要付多少钱",
       "输入密码",
       "按确认",
-      "给人家看手机"
+      "给卖菜的人看手机"
      ],
      "line": 3
     },
@@ -17373,7 +17337,6 @@
    "level": 5,
    "title": "A personal trainer",
    "scene": "A man talks to a gym trainer.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -17468,7 +17431,6 @@
    "level": 5,
    "title": "Too fast",
    "scene": "A man tells a colleague about a fine.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -17558,7 +17520,6 @@
    "level": 5,
    "title": "Buy or keep renting?",
    "scene": "A couple talk about buying a flat.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -17642,7 +17603,7 @@
       "交通方便，离地铁站近",
       "一定要在市中心",
       "要很大",
-      "要便宜，远一点儿没关系"
+      "要离她父母家近"
      ],
      "line": 6
     }
@@ -17653,7 +17614,6 @@
    "level": 5,
    "title": "The cat will not eat",
    "scene": "A woman takes her cat to the vet.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -17672,12 +17632,12 @@
     },
     {
      "s": "男",
-     "zh": "我先给它检查一下……嘴里没有问题，肚子有点儿硬。我建议照一张片子看看。",
+     "zh": "我先给它检查一下……嘴里没有问题，肚子有点儿硬。我建议拍一张片子看看。",
      "en": "Let me examine it first... Nothing wrong in its mouth, but its belly is a bit hard. I suggest an X-ray."
     },
     {
      "s": "女",
-     "zh": "照片子要多长时间？",
+     "zh": "拍片子要多长时间？",
      "en": "How long does an X-ray take?"
     },
     {
@@ -17748,7 +17708,6 @@
    "level": 5,
    "title": "Where should we go?",
    "scene": "Two colleagues plan a company trip.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -17846,7 +17805,6 @@
    "level": 5,
    "title": "Paper or screen?",
    "scene": "Two friends talk about reading.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -17936,7 +17894,6 @@
    "level": 5,
    "title": "Piano lessons",
    "scene": "Two parents talk about their children's classes.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -18026,7 +17983,6 @@
    "level": 5,
    "title": "Too cheap to be true",
    "scene": "A woman finds the bag she bought online is fake.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -18116,7 +18072,6 @@
    "level": 5,
    "title": "Book online",
    "scene": "A man complains about waiting at the hospital.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -18209,7 +18164,6 @@
    "level": 5,
    "title": "Ten years later",
    "scene": "Two old classmates meet at a reunion.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -18304,7 +18258,6 @@
    "level": 5,
    "title": "The rent is going up",
    "scene": "A tenant talks to the owner on the phone.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -18397,7 +18350,6 @@
    "level": 5,
    "title": "Photos of the old city",
    "scene": "Two friends at a photo exhibition.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -18482,7 +18434,6 @@
    "level": 5,
    "title": "A year of teaching",
    "scene": "A woman tells a friend she will teach in a village.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -18577,11 +18528,10 @@
    "level": 5,
    "title": "Shared bikes",
    "scene": "Two people talk about the bikes on the street.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
-     "zh": "现在街上到处都是共享单车，你骑过吗？",
+     "zh": "现在街上到处都是共享自行车，你骑过吗？",
      "en": "Shared bikes are everywhere on the streets now. Have you ridden one?"
     },
     {
@@ -18662,7 +18612,6 @@
    "level": 5,
    "title": "An hour for noodles",
    "scene": "Two friends queue at a famous noodle shop.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -18681,7 +18630,7 @@
     },
     {
      "s": "女",
-     "zh": "这家不一样，我同事去过好几次，说他们的牛肉面汤是用牛肉煮了一夜的。",
+     "zh": "这家不一样，我同事去过好几次，说他们的牛肉面的汤是用牛肉煮了一夜的。",
      "en": "This one is different. My colleague has been several times and says their beef noodle broth is cooked from beef overnight."
     },
     {
@@ -18747,7 +18696,6 @@
    "level": 5,
    "title": "No power, no lift",
    "scene": "A woman calls her husband during a power cut.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -18776,12 +18724,12 @@
     },
     {
      "s": "男",
-     "zh": "还是你想得周到。估计什么时候能来电？",
+     "zh": "还是你想得周到。估计什么时候能有电？",
      "en": "You think of everything. When do they think the power will be back?"
     },
     {
      "s": "女",
-     "zh": "说是晚上八点以前。你下班要是早到，别坐电梯，电梯也停了。",
+     "zh": "说是晚上八点以前。你要是下班早，别坐电梯，电梯也停了。",
      "en": "Before eight this evening, they say. If you get home early, do not take the lift; it is off too."
     },
     {
@@ -18842,7 +18790,6 @@
    "level": 5,
    "title": "Three visits",
    "scene": "A patient at the dentist.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -18861,7 +18808,7 @@
     },
     {
      "s": "女",
-     "zh": "能，不过要来三次，每次一个小时左右。第一次今天就可以做。",
+     "zh": "能，不过要来三次，每次一个小时左右。第一次今天就可以开始。",
      "en": "Yes, but you need to come three times, about an hour each time. The first one can be done today."
     },
     {
@@ -18937,7 +18884,6 @@
    "level": 5,
    "title": "Whose idea was it?",
    "scene": "A woman is upset with a colleague.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -18971,7 +18917,7 @@
     },
     {
      "s": "女",
-     "zh": "有，邮件里有时间，还有我最早写的几份。",
+     "zh": "有，邮件里有时间，还有我最早写的几份材料。",
      "en": "Yes. The email has the time on it, and I have the first few drafts I wrote."
     },
     {
@@ -19007,7 +18953,7 @@
      "zh": "女的有什么证据？",
      "en": "What proof does the woman have?",
      "opts": [
-      "邮件和她最早写的几份",
+      "邮件和她最早写的几份材料",
       "照片",
       "别人的话",
       "没有证据"
@@ -19032,7 +18978,6 @@
    "level": 5,
    "title": "That is not what we ordered",
    "scene": "A diner calls the waiter over.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -19041,7 +18986,7 @@
     },
     {
      "s": "女",
-     "zh": "不好意思，我查一下单子……确实是我们弄错了，这是旁边那张桌子的。",
+     "zh": "不好意思，我查一下单子……确实是我们弄错了，这是旁边那张桌子点的菜。",
      "en": "Sorry, let me check the order... It really was our mistake. This is for the table next to you."
     },
     {
@@ -19086,7 +19031,7 @@
      "zh": "上错的菜是谁的？",
      "en": "Whose dish was brought by mistake?",
      "opts": [
-      "旁边那张桌子的",
+      "旁边那张桌子点的",
       "厨房的",
       "他们自己的",
       "服务员的"
@@ -19122,7 +19067,6 @@
    "level": 5,
    "title": "Five or six a day",
    "scene": "A woman talks to her husband about his smoking.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -19141,7 +19085,7 @@
     },
     {
      "s": "男",
-     "zh": "我已经少抽多了，以前一天一包，现在一天才五六根。",
+     "zh": "我已经少抽很多了，以前一天一包，现在一天才五六根。",
      "en": "I already smoke a lot less. I used to have a pack a day; now it is only five or six."
     },
     {
@@ -19217,7 +19161,6 @@
    "level": 5,
    "title": "The flight is cancelled",
    "scene": "A woman learns her flight has been cancelled.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -19226,7 +19169,7 @@
     },
     {
      "s": "男",
-     "zh": "很抱歉，由于目的地下大雪，机场关闭，今天所有去那儿的航班都取消了。",
+     "zh": "很抱歉，由于目的地正在下大雪，机场关闭，今天所有去那儿的航班都取消了。",
      "en": "I am very sorry. Because of heavy snow at your destination, the airport is closed, and all flights there today are cancelled."
     },
     {
@@ -19317,7 +19260,6 @@
    "level": 5,
    "title": "Who will look after the baby?",
    "scene": "A couple talk about going back to work.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -19347,7 +19289,7 @@
     {
      "s": "男",
      "zh": "也可以送到附近的幼儿园，不过孩子太小，我有点儿不放心。",
-     "en": "We could also use the nursery nearby, but the baby is so small, I am a bit uneasy about it and do not feel at ease."
+     "en": "We could also use the nursery nearby, but the baby is so small that I do not feel easy about it."
     },
     {
      "s": "女",
@@ -19412,7 +19354,6 @@
    "level": 5,
    "title": "Dad's new hobby",
    "scene": "A woman tells a friend about her retired father.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -19468,7 +19409,7 @@
      "opts": [
       "书法班",
       "画画班",
-      "太极班",
+      "跳舞班",
       "唱歌班"
      ],
      "line": 3
@@ -19502,7 +19443,6 @@
    "level": 5,
    "title": "Moving company",
    "scene": "A woman books a moving company.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -19600,7 +19540,6 @@
    "level": 5,
    "title": "One page is enough",
    "scene": "A woman helps a friend with his CV.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
@@ -19690,7 +19629,6 @@
    "level": 5,
    "title": "Home for the festival",
    "scene": "Two colleagues talk about the Mid-Autumn Festival.",
-   "pending": true,
    "lines": [
     {
      "s": "女",
@@ -19785,7 +19723,6 @@
    "level": 5,
    "title": "Sharing a ride",
    "scene": "Two colleagues find out they live on the same estate.",
-   "pending": true,
    "lines": [
     {
      "s": "男",
