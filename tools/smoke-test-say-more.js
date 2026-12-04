@@ -108,6 +108,14 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   mem = await page.evaluate((w) => window.shanlu.testApi.prefGet('ssay')[w], w2);
   check(mem.n === 1 && mem.i === 4 && (await S()).xp - xp2 === 5, 'right on the first try without a hint: good, back in 4 days, 5 coins');
   while ((await S()).rq.length && (await S()).rq[0][0] !== '%') await page.evaluate(() => window.shanlu.rAdvance());
+  const w4 = (await S()).rq[0].slice(1);
+  await page.evaluate(() => { window.SHANLU_SPK_FAKE = '换个说法'; window.SHANLU_SAYAI_FAKE = async (c, heard) => { window.__need = c.need; return { verdict: 'pass', line: 1, reason: 'Fine, just worded differently.' }; }; });
+  await page.locator('.rev-go').click(); await page.waitForTimeout(100);
+  mem = await page.evaluate((w) => window.shanlu.testApi.prefGet('ssay')[w], w4);
+  check(/said a different way/.test(await page.locator('.fb-t').innerText()) && /AI: Fine/.test(await page.locator('.fb').innerText()) && mem.i === 4 && (await page.evaluate(() => window.__need)) === w4, 'said another way: the AI (told the word it must use) can pass it, and it counts as right');
+  await page.evaluate(() => { delete window.SHANLU_SAYAI_FAKE; window.SHANLU_SPK_FAKE = (c) => c.targets[0].zh; });
+  await page.locator('.fb-go').click(); await page.waitForTimeout(80);
+  while ((await S()).rq.length && (await S()).rq[0][0] !== '%') await page.evaluate(() => window.shanlu.rAdvance());
   const w3 = (await S()).rq[0];
   await page.locator('.ss-skip').click(); await page.waitForTimeout(80);
   check((await S()).rq.indexOf(w3) < 0 && !(await page.evaluate((w) => window.shanlu.testApi.prefGet('ssay')[w], w3.slice(1))), 'Not now skips it without a grade');

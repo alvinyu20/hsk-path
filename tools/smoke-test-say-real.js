@@ -70,6 +70,31 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.locator('.spk-next').click(); await page.waitForTimeout(80); await rate();
   check(/十个苹果，二十块钱/.test(await page.locator('.msgs').innerText()), 'and Mingming answers the line you said');
 
+  // the AI's second opinion: only when the plain check is not Right; pass makes it Right, close lifts a Not quite, fix keeps it, an error says so
+  await page.evaluate(() => { const a = window.shanlu; window.__ai = []; window.SHANLU_SAYAI_FAKE = async (c, heard) => { window.__ai.push([c.prev, heard, c.targets.map(t => t.zh)]); const v = window.__aiv; if (v === 'err') throw new Error('test error'); return { verdict: v, line: 1, reason: v === 'pass' ? 'You used 要 instead of 想.' : 'Missing the drink.' }; };
+    a.pickScenario(window.HSK1_SPEAK.scenarios.findIndex(s => s.id === 'cafe')); });
+  await page.waitForTimeout(80); await rate();
+  const her0 = await page.evaluate(() => window.HSK1_SPEAK.scenarios.find(s => s.id === 'cafe').ai[0].zh);
+  await hearLine(0); await page.locator('.spk-mic').click(); await page.waitForTimeout(60);
+  check(await page.evaluate(() => window.__ai.length) === 0, 'a word-for-word line is Right without asking the AI');
+  await page.locator('.spk-mic').click(); await page.waitForTimeout(10);   // Try again, now said another way
+  await page.evaluate(() => { window.__aiv = 'pass'; window.SHANLU_SPK_FAKE = '我要喝一杯茶'; });
+  await page.locator('.spk-mic').click(); await page.waitForTimeout(80);
+  let res = await page.locator('.spk-res').innerText();
+  const ai0 = await page.evaluate(() => window.__ai[window.__ai.length - 1]);
+  check(/Right! You said it a different way/.test(res) && /AI: You used 要/.test(res) && await page.locator('.spk-line .miss').count() === 0 && ai0 && ai0[0] === her0 && ai0[1] === '我要喝一杯茶', 'said another way: the AI is asked (with her line before yours) and its pass makes it Right, with its note');
+  await page.evaluate(() => { window.__aiv = 'close'; window.SHANLU_SPK_FAKE = '我要'; }); await page.locator('.spk-mic').click(); await page.waitForTimeout(80);
+  check(/^Close/.test(await page.locator('.spk-res').innerText()), 'the AI\'s close lifts a Not quite to Close');
+  await page.evaluate(() => { window.__aiv = 'fix'; window.SHANLU_SPK_FAKE = '我不知道'; }); await page.locator('.spk-mic').click(); await page.waitForTimeout(80);
+  res = await page.locator('.spk-res').innerText();
+  check(/^Not quite/.test(res) && /AI: Missing the drink/.test(res), 'the AI\'s fix keeps Not quite and says why');
+  await page.evaluate(() => { window.__aiv = 'err'; }); await page.locator('.spk-mic').click(); await page.waitForTimeout(80);
+  check(/The AI could not check it \(test error\)/.test(await page.locator('.spk-res').innerText()), 'if the AI fails, it says so and keeps the word-for-word result');
+  await page.evaluate(() => { delete window.SHANLU_SAYAI_FAKE; });
+  await page.evaluate(() => { const a = window.shanlu; a.pickScenario(window.HSK1_SPEAK.scenarios.findIndex(s => s.id === 'fruit')); });
+  await page.waitForTimeout(80); await rate(); await hearLine(0); await page.locator('.spk-mic').click(); await page.locator('.spk-next').click(); await page.waitForTimeout(60); await rate();
+  await hearLine(1); await page.locator('.spk-mic').click(); await page.waitForTimeout(60); await page.locator('.spk-next').click(); await page.waitForTimeout(80); await rate();
+
   // a browser that cannot listen: the line shows and you go on yourself
   await page.evaluate(() => { delete window.SHANLU_SPK_FAKE; window.webkitSpeechRecognition = undefined; window.SpeechRecognition = undefined; });
   const relay = await page.evaluate(() => !!window.shanlu.state.aiOn);

@@ -1391,6 +1391,49 @@
   }
 
 
+  // ---------- Say it for real / Take a role / Say the sentence: the AI's second opinion (4 Dec) ----------
+  // speakcheck.js only compares characters with the line, so a right sentence said another way came out wrong. When it does not say Right
+  // and an AI is set up (own key or the shared AI), the AI judges what was heard: pass upgrades it to Right ("said a different way"), close can
+  // upgrade a Not quite, fix keeps the plain result but says why. It never makes a result worse.
+  const SAY_SYSTEM = [
+    'A learner of Mandarin (HSK 1 to 5) was asked to say a line out loud in Chinese. Reply with JSON only.',
+    'You get the English meaning of the line (one or two lines when the learner could choose), the model Chinese for each, sometimes what the other person had just said, and what a speech recogniser wrote down for what the learner said.',
+    'The recogniser may slip: characters that sound the same (他/她, 的/得, 在/再), missing or wrong punctuation, digits for numbers. Never count those against the learner.',
+    'Judge whether what the learner said is correct, natural Mandarin that says what the English says (and fits what the other person said, if given). It does NOT have to match the model: other wording, a synonym, a different but correct word order, adding or leaving out a polite word (请, 一下, 吧) or a subject that Chinese can drop are all fine.',
+    'If a required word is given, the sentence must use that word.',
+    '"pass": correct and means the same. "close": understandable and mostly right, but one word is wrong or missing, or there is one grammar slip. "fix": a different meaning, wrong grammar that changes or blocks the meaning, or most of it missing.',
+    'Do not be generous when a key word changes the meaning: 买 for 卖, 去 for 来, a missing 不 or 没, a statement for a question, the wrong time or number.',
+    'Format: {"verdict":"pass" or "close" or "fix","line":1 or 2 (which line it says),"reason":"one short sentence in plain English. For pass, say briefly how it differs from the model, or an empty string if it does not. For close or fix, say what was wrong without just repeating the model."}'
+  ].join('\n');
+  async function sayAiCheck(c, heard) {
+    if (typeof window.SHANLU_SAYAI_FAKE === 'function') return window.SHANLU_SAYAI_FAKE(c, heard);   // tests
+    const lines = c.targets.map((t, i) => (c.targets.length > 1 ? 'Line ' + (i + 1) + ': ' : '') + 'English: ' + t.en + '\n' + (c.targets.length > 1 ? 'Model ' + (i + 1) + ': ' : 'Model: ') + t.zh).join('\n');
+    const user = (c.prev ? 'The other person had just said: ' + c.prev + '\n' : '') + lines + (c.need ? '\nRequired word: ' + c.need : '') + '\nThe recogniser heard: ' + heard;
+    let text = '';
+    if (AICFG.key) {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 20000);
+      let res;
+      try {
+        res = await fetch('https://api.anthropic.com/v1/messages', { method:'POST', signal:ctl.signal,
+          headers:{ 'x-api-key':AICFG.key, 'anthropic-version':'2023-06-01', 'anthropic-dangerous-direct-browser-access':'true', 'content-type':'application/json' },
+          body:JSON.stringify({ model:'claude-sonnet-5-5', max_tokens:200, system:SAY_SYSTEM, messages:[{ role:'user', content:user }] }) });
+      } catch (e) { throw new Error('could not reach the AI'); } finally { clearTimeout(tm); }
+      if (!res.ok) throw new Error('the AI service answered ' + res.status);
+      const d = await res.json(); text = (d.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
+    } else if (aliUsable()) {
+      const body = { model:'qwen-plus', max_tokens:200, messages:[{ role:'system', content:SAY_SYSTEM }, { role:'user', content:user }], response_format:{ type:'json_object' } };
+      let data;
+      try { data = await aliPost(body, 'grammar'); }
+      catch (e) { if (e.status === 400 && /response_format|json/i.test(e.detail || '')) { delete body.response_format; data = await aliPost(body, 'grammar'); } else throw e; }
+      text = aiText(data);
+    } else throw new Error('no AI is set up');
+    const i = text.indexOf('{'), j = text.lastIndexOf('}');
+    if (i < 0 || j <= i) throw new Error('the reply was not in the expected format');
+    const o = JSON.parse(text.slice(i, j + 1));
+    const v = ['pass', 'close', 'fix'].indexOf(o.verdict) >= 0 ? o.verdict : 'fix';
+    return { verdict:v, line:o.line === 2 ? 2 : 1, reason:typeof o.reason === 'string' ? o.reason.slice(0, 240) : '' };
+  }
+
   // ---------- Listening lab, Meaning: hear a clip, say what it means in English, the AI checks it ----------
   const M_SYSTEM = [
     'A learner of Mandarin (HSK 1 to 5) heard a short Chinese sentence and typed what they think it means in English. Reply with JSON only.',
@@ -5418,33 +5461,47 @@
       if (S.screen === 'speak' && !S.aiMode && S.sview !== 'pick' && HAS_SCRIPTS) {
         const sc = SCEN[S.sidx] || NO_SC; const turns = sc.you.length;
         if (S.sdone || S.sq || S.sturn >= turns || S.srate[S.sturn] === undefined) return null;
-        const you = sc.you[S.sturn];
-        return { k:'s:' + sc.id + ':' + S.sturn, kind:'scene', targets:you.alt ? [scnLine(you, false), scnLine(you, true)] : [you], choice:!!you.alt };
+        const you = sc.you[S.sturn]; const her = sc.ai[S.sturn] ? scnLine(sc.ai[S.sturn], scnPick(S, sc, S.sturn - 1)) : null;
+        return { k:'s:' + sc.id + ':' + S.sturn, kind:'scene', targets:you.alt ? [scnLine(you, false), scnLine(you, true)] : [you], choice:!!you.alt, prev:her ? her.zh : '' };
       }
       if (S.screen === 'review' && S.rq.length && isSsay(S.rq[0]) && !S.rcomplete) {   // S4: a Say the sentence card in Review
         const q = this.quizQs[0]; if (!q || q.type !== 'ssay' || q.rit !== S.rq[0]) return null;
-        return { k:'v:' + S.rq[0] + ':' + S.rstep, kind:'rsay', targets:[q.ssay], choice:false };
+        return { k:'v:' + S.rq[0] + ':' + S.rstep, kind:'rsay', targets:[q.ssay], choice:false, need:ssayWord(S.rq[0]) };
       }
       if (S.screen === 'listen' && S.lmode === 'psg' && S.role && S.role.me && !S.role.done) {
         const p = PSG_BY[S.role.id]; const l = p && p.lines[S.role.i]; if (!l || l.s !== S.role.me) return null;
-        return { k:'r:' + p.id + ':' + S.role.me + ':' + S.role.i, kind:'role', targets:[l], choice:false };
+        const pl = S.role.i > 0 ? p.lines[S.role.i - 1] : null;
+        return { k:'r:' + p.id + ':' + S.role.me + ':' + S.role.i, kind:'role', targets:[l], choice:false, prev:pl && pl.s !== S.role.me ? pl.zh : '' };
       }
       return null;
     };
     spkNow = (ctx) => { const sp = this.state.spk; return sp && ctx && sp.k === ctx.k ? sp : { k:ctx ? ctx.k : '', st:'idle', hint:0, tries:0, heard:'', v:'', segs:[], i:0, err:'' }; };
     spkPut = (ctx, patch) => { if (!ctx) return; this.setState({ spk:Object.assign({}, this.spkNow(ctx), patch) }); };
     spkHint = () => { const ctx = this.spkCtx(); if (!ctx) return; const sp = this.spkNow(ctx); if (sp.st === 'done' || sp.hint >= 2) return; this.spkPut(ctx, { hint:sp.hint + 1 }); };
-    spkJudge = (ctx, text) => {
+    spkJudge = async (ctx, text) => {
       if (!ctx || !window.ShanluSpeak) return;
       const r = window.ShanluSpeak.best(text, ctx.targets.map(t => t.zh));
       const sp = this.spkNow(ctx);
-      this.spkPut(ctx, { st:'done', heard:r.heard, v:r.v, segs:r.segs, i:r.i, tries:sp.tries + 1, err:'' });
-      if (ctx.kind === 'rsay' && !this.state.qchecked) {   // S4: the first try is the grade (Try again is practice): right good (hard with a hint), close hard, else again
-        const S = this.state; const grade = r.v === 'right' ? (sp.hint ? 'hard' : 'good') : r.v === 'close' ? 'hard' : 'again';
-        const g = this.rGrade(S.rq[0], grade, 'v'); g.rate = grade; this.rLast = g;
-        this.setState({ qchecked:true, qcorrect:r.v === 'right', qfeed:'' });
+      let out = { v:r.v, segs:r.segs, i:r.i, ai:null, aiErr:'' };
+      if (r.v !== 'right' && r.heard && (aiReadyNow() || typeof window.SHANLU_SAYAI_FAKE === 'function')) {   // not word for word: ask the AI whether it is right anyway
+        this.spkPut(ctx, { st:'busy', heard:r.heard, err:'' });
+        try {
+          const a = await sayAiCheck(ctx, r.heard);
+          if (this.spkNow(ctx).k !== ctx.k) return;
+          const li = ctx.targets.length > 1 ? a.line - 1 : 0;
+          if (a.verdict === 'pass') out = { v:'right', segs:[{ t:ctx.targets[li].zh, miss:false }], i:li, ai:{ v:'pass', why:a.reason } };
+          else if (a.verdict === 'close' && r.v === 'miss') out = Object.assign(out, { v:'close', ai:{ v:'close', why:a.reason } });
+          else out.ai = { v:a.verdict, why:a.reason };
+        } catch (e) { if (this.spkNow(ctx).k !== ctx.k) return; out.aiErr = 'The AI could not check it (' + ((e && e.message) || 'an error') + '), so this is the word-for-word check only.'; }
       }
-      try { SFX.play(r.v === 'right' ? 'ok' : 'bad'); } catch (e) {}
+      this.spkPut(ctx, { st:'done', heard:r.heard, v:out.v, segs:out.segs, i:out.i, ai:out.ai, aiErr:out.aiErr, tries:sp.tries + 1, err:'' });
+      const rv = out.v;
+      if (ctx.kind === 'rsay' && !this.state.qchecked) {   // S4: the first try is the grade (Try again is practice): right good (hard with a hint), close hard, else again
+        const S = this.state; const grade = rv === 'right' ? (sp.hint ? 'hard' : 'good') : rv === 'close' ? 'hard' : 'again';
+        const g = this.rGrade(S.rq[0], grade, 'v'); g.rate = grade; this.rLast = g;
+        this.setState({ qchecked:true, qcorrect:rv === 'right', qfeed:'' });
+      }
+      try { SFX.play(rv === 'right' ? 'ok' : 'bad'); } catch (e) {}
     };
     spkSay = () => {
       const ctx = this.spkCtx(); if (!ctx) return;
@@ -5556,7 +5613,8 @@
         spkOn:true, spkKick:ctx.choice ? 'Your turn: say one of these in Chinese' : 'Your turn: say this in Chinese', spkCues:cues,
         spkDone:done, spkNotDone:!done, spkNoMic:nomic, spkRec:sp.st === 'rec', spkBusy:sp.st === 'busy',
         spkResCls:done ? (right ? 'right' : sp.v === 'close' ? 'close' : 'wrong') : '',
-        spkVerdict:!done ? '' : right ? (slip ? 'Right, nearly word for word.' : 'Right!') : sp.v === 'close' ? 'Close. The marked part was missing or different.' : 'Not quite. The marked part was missing or different.',
+        spkVerdict:!done ? '' : sp.ai && sp.ai.v === 'pass' ? 'Right! You said it a different way.' : right ? (slip ? 'Right, nearly word for word.' : 'Right!') : sp.v === 'close' ? 'Close. The marked part was missing or different.' : 'Not quite. The marked part was missing or different.',
+        spkHasWhy:done && !!((sp.ai && sp.ai.why) || sp.aiErr), spkWhy:sp.aiErr || (sp.ai && sp.ai.why ? 'AI: ' + sp.ai.why : ''),
         spkHeard:sp.heard, spkSegs:sp.segs.map(g => ({ t:g.t, cls:g.miss ? 'miss' : '' })), spkPy:t.py, spkEn:t.en, spkShowEn:ctx.choice,
         spkSayText:sp.st === 'rec' ? 'Listening… tap when done' : sp.st === 'busy' ? 'Checking…' : done ? 'Try again' : sp.tries ? 'Say it again' : 'Say it',
         spkSayCls:(sp.st === 'rec' ? 'rec ' : '') + (done ? '' : 'pri'), spkCanSay:!nomic,
@@ -8298,7 +8356,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         card, flip:this.flip, rflip:rflipV, flipCls:rflipV ? 'flip' : '', flipLabel:rflipV ? 'Flip the card back' : 'Show the answer',
         kbHint:S.rcomplete ? '' : rkind === 'flip' ? (S.rflip ? 'Keys: 1 Again · 2 Hard · 3 Good · 4 Easy · Space = Good · H hear word · S hear sentence' : 'Keys: Space show answer · 1 Again · 2 Hard · 3 Good · 4 Easy · P pinyin') : rkind === 'intro' ? 'Keys: Space or Enter = got it' : S.qchecked ? 'Keys: Space or Enter = continue' : rkind === 'type' ? 'Keys: type your answer, Enter to check' : rkind === 'audio' ? 'Keys: 1-4 to answer · P play again' : 'Keys: 1-4 to answer',
         rIsFlip:rkind === 'flip' || rkind === 'intro', rIsAuto:rAuto, rIsIntro:rkind === 'intro', rIsPlain:rkind === 'flip', rIntroDone:this.rIntroDone,
-        cardAnim:S.rstep % 2 === 0 ? 'ea' : 'eb', showAnswerBtn:!S.rflip && rkind === 'flip', rates, rateGrid:rates, qfeed:rkind === 'ssay' && S.spk && S.spk.st === 'done' ? 'I heard: ' + (S.spk.heard || '(nothing)') : S.qfeed, hasQfeed:rkind === 'ssay' ? !!(S.spk && S.spk.st === 'done') : !!S.qfeed, ssaySkip:this.ssaySkip, ssayAgain:this.spkSay, ssayAgainText:S.spk && S.spk.st === 'rec' ? 'Listening… tap when done' : S.spk && S.spk.st === 'busy' ? 'Checking…' : 'Try again', ssayHear:() => this.sayAi((this.quizQs[0] || {}).audio || '', 'q'),
+        cardAnim:S.rstep % 2 === 0 ? 'ea' : 'eb', showAnswerBtn:!S.rflip && rkind === 'flip', rates, rateGrid:rates, qfeed:rkind === 'ssay' && S.spk && S.spk.st === 'done' ? 'I heard: ' + (S.spk.heard || '(nothing)') + (S.spk.aiErr ? ' · ' + S.spk.aiErr : S.spk.ai && S.spk.ai.why ? ' · AI: ' + S.spk.ai.why : '') : S.qfeed, hasQfeed:rkind === 'ssay' ? !!(S.spk && S.spk.st === 'done') : !!S.qfeed, ssaySkip:this.ssaySkip, ssayAgain:this.spkSay, ssayAgainText:S.spk && S.spk.st === 'rec' ? 'Listening… tap when done' : S.spk && S.spk.st === 'busy' ? 'Checking…' : 'Try again', ssayHear:() => this.sayAi((this.quizQs[0] || {}).audio || '', 'q'),
         rpyShow:S.rpy && !rflipV && rkind === 'flip', toggleRpy:this.toggleRpy, pyBtnText:S.rpy ? 'Hide pinyin' : 'Show pinyin', quickNo:rates[0], quickYes:rates[2],
         playWord:() => this.sayAi(rw.zh, 'word'), playWordCls:pc('word') ? 'ink' : '',
         playEx:() => this.sayAi(rex.zh, 'ex'), playExCls:pc('ex') ? 'ink' : '',
@@ -8360,7 +8418,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         wrHear:() => this.sayAi(q0.model || '', 'wself'), wrHearCls:pc('wself'), wrYes:() => this.writeSelf(true), wrNo:() => this.writeSelf(false), wrNeed:q0.need ? 'It should use ' + q0.need.split('|').map(alt => alt.split('+').join(' and ')).join(' or ') + '.' : '', hasQerr:!!S.qerr, qerr:S.qerr || '', checkCls:(canCheck && !S.qbusy) ? '' : 'dis', checkAria:canCheck ? 'false' : 'true', check:this.check,
         qchecked:S.qchecked, qcorrect:S.qcorrect, qwrong:!S.qcorrect, fbCls:q0.type === 'ssay' && S.spk && S.spk.st === 'done' ? (S.spk.v === 'right' ? 'good' : 'bad') : S.qcorrect ? 'good' : 'bad', checkMicCls:q0.type === 'ssay' ? 'spk-mic' + ((S.spk || {}).st === 'rec' ? ' rec' : '') : '',
         ancNo:() => this.ancSelf(false), goLabel:q0.type === 'gsay' && S.qchecked ? 'Got it' : 'Continue',
-        fbTitle:q0.type === 'ssay' ? ((S.spk || {}).v === 'right' ? 'Right!' : (S.spk || {}).v === 'close' ? 'Close' : 'Not quite') : q0.type === 'gsay' ? 'Did you say it like this?' : S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
+        fbTitle:q0.type === 'ssay' ? ((S.spk || {}).v === 'right' ? (S.spk.ai && S.spk.ai.v === 'pass' ? 'Right, said a different way' : 'Right!') : (S.spk || {}).v === 'close' ? 'Close' : 'Not quite') : q0.type === 'gsay' ? 'Did you say it like this?' : S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
         next:this.next, nextLabel:S.qi + 1 >= total ? 'See results' : 'Continue',
         qcombo:S.qcombo, comboCls:S.qcombo >= 2 ? 'on' : '', exitQuiz:this.exitQuiz,
         resTitle, resSub, resScore:S.qscore + '/' + total, qbest:S.qbest, resGain,
