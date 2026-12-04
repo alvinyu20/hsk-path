@@ -90,7 +90,32 @@
     return out || Object.assign(judge(heard, ''), { i:0 });
   }
 
-  const api = { judge, best, numbers, readInt };
+  // S3: does a sentence use a grammar point? alts = the point's patterns from data/grammar-spots.js (pats): each a list of pieces (regular
+  // expressions), found in order in one sentence, each at most GAP characters after the last and never across 。！？；. This is looser than
+  // tools/grammar_spots.py (no word cutter here), so the AI chat asks the AI first and uses this only to confirm.
+  const GAP = 14, BREAK = /[。！？!?；;]/;
+  const RX = {};
+  const rx = (src) => { if (!(src in RX)) { try { RX[src] = new RegExp(src, 'g'); } catch (e) { RX[src] = null; } } return RX[src]; };
+  function gram(alts, text) {
+    const s = String(text || '');
+    return (alts || []).some(pieces => {
+      const r0 = rx(pieces[0]); if (!r0) return false;
+      r0.lastIndex = 0; let m;
+      while ((m = r0.exec(s))) {
+        if (m[0] === '') { r0.lastIndex++; continue; }
+        let at = m.index + m[0].length, ok = true;
+        for (let k = 1; k < pieces.length && ok; k++) {
+          const r = rx(pieces[k]); if (!r) { ok = false; break; }
+          r.lastIndex = at; const n = r.exec(s);
+          if (!n || n.index - at > GAP || BREAK.test(s.slice(at, n.index))) ok = false; else at = n.index + n[0].length;
+        }
+        if (ok) return true;
+      }
+      return false;
+    });
+  }
+
+  const api = { judge, best, numbers, readInt, gram };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.ShanluSpeak = api;
 })(typeof window !== 'undefined' ? window : this);

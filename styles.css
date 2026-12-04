@@ -4572,3 +4572,25 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .app.am .lab.role-on .role-chat{flex:1 1 auto;min-height:0}
 .spk-cue.off{display:none}
 .role-scene{margin:0;font-size:14.5px;text-align:center}
+/* S4 Say the sentence (Review): hints under the English, the mic in Check's spot, the line with what was missed in the answer box */
+.ss-hint{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.ss-hint .zh{font-size:22px}
+.ss-acts{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:2px}
+.rev-go.spk-mic{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.fb-l .ss-hear,.fb-l .ss-again{font-weight:600}
+/* S3 chat missions: what to use in your replies, ticked when the AI says you used it right */
+.mis{display:flex;align-items:center;gap:8px;padding:6px 14px;border-bottom:1px solid var(--line);min-width:0}
+.mis-h{flex:0 0 auto;display:flex;flex-direction:column;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.15}
+.mis-h b{font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink);white-space:nowrap}
+.mis-c{flex:1 1 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0;padding:2px 0}
+.mis-c::-webkit-scrollbar{display:none}
+.mis-chip{flex:0 0 auto;min-height:34px;padding:0 10px;border-radius:99px;border:1px dashed var(--line2,var(--line));background:var(--bg);font:inherit;font-size:14px;color:var(--ink);white-space:nowrap;cursor:pointer}
+.mis-chip.zh{font-size:17px}
+.mis-chip.g{font-size:13px}
+.mis-chip.open{border-style:solid;border-color:var(--ink)}
+.mis-chip.done{border-style:solid;border-color:transparent;background:var(--jade-soft)}
+.mis-chip.done::before{content:'✓ '}
+.mis-off{flex:0 0 auto;font-size:14px}
+.mis-d{padding:4px 14px 8px;font-size:14.5px;line-height:1.4;border-bottom:1px solid var(--line)}
+.mis-d .zh{font-size:18px}
+.mis-offrow{font-size:14px;justify-content:space-between}

@@ -7,7 +7,8 @@ window.SHANLU_GSPOTS = {
   l: { passage id: { 'line.3': [[point id, start, end, start, end, ...], ...] } },   # the pieces to underline, as character offsets
   s: { scene id:   { 'ai.0': [...], 'you.2': [...], 'you.2.alt': [...] } },
   at: { 'l:passage id' | 's:scene id': [level, title] },
-  seen: { point id: ['l:passage id', ...] }                                          # "Seen in N places" on a lesson (any level from the point's own on)
+  seen: { point id: ['l:passage id', ...] },                                         # "Seen in N places" on a lesson (any level from the point's own on)
+  pats: { point id: [[piece, piece, ...], ...] }                                     # the patterns themselves (~ dropped), for the AI chat missions (S3)
 }
 Only the points of the item's own level are underlined (the lower levels' grammar would cover every line: 是, 的, 很). The patterns are content/grammar-spots.tsv (tools/grammar_spots.py).
 """
@@ -35,6 +36,10 @@ for it in corpus(pending=PENDING):
             n += len(hits)
     if lines:
         out[it['kind']][it['id']] = lines
+# S3: the browser checks whether a learner's own sentence in the AI chat uses a mission's grammar point. It has no word cutter, so it matches
+# the pieces anywhere (looser than here); the AI's own judgement decides first. tools/test-grammar-spots-js.js checks they compile in JavaScript.
+import re as _re
+out['pats'] = {pid: [[_re.sub(r'(^|\|)~', r'\1', rx.pattern) for rx, loose in pieces] for pieces in alts] for pid, alts in sp.pats.items()}
 with open(os.path.join(ROOT, 'data', 'grammar-spots.js'), 'w', encoding='utf-8') as f:
     f.write('// Built by tools/build-grammar-spots.py from content/grammar-spots.tsv. Do not edit.\n')
     f.write('window.SHANLU_GSPOTS = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')

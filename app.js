@@ -595,6 +595,32 @@
     return due.map(x => x[1]).concat(fresh).slice(0, room).map(pid => '@' + pid);
   };
   const withAnc = (rq, anc) => { const q = rq.slice(); anc.forEach((a, i) => q.splice(Math.min(q.length, 3 + i * 4), 0, a)); return q; };   // spread out: after the 3rd card, then every 4th
+  // S4 (4 Dec): Say the sentence. A queue item '%<word>' gives the English of one of a Strong (or Mastered) word's recorded example sentences;
+  // you say the whole sentence in Chinese and it is checked (speakcheck.js, the same checker as Play a Part), then the recording plays.
+  // At most SSAY_DAY a day, and only where something can listen (Qwen through the shared AI or an own key, or the browser's recogniser).
+  // Its memory is the person pref ssay = { word: { d: due (ms), i: interval (days), n: times, l: misses, t: last answer } }; each time a
+  // different example of the word comes up (n mod the number of examples). The word's own memory (see / hear / prod) is not changed.
+  const SSAY_DAY = 5;
+  const isSsay = (it) => String(it).charAt(0) === '%';
+  const ssayWord = (it) => String(it).slice(1);
+  const isXtra = (it) => isAnc(it) || isSsay(it);   // a Review card that is not a word's own card
+  const ssayCan = () => window.SHANLU_SPK_FAKE != null || aliUsable() || !!(window.webkitSpeechRecognition || window.SpeechRecognition);
+  const ssayEx = (zh) => { const L = EXS[zh] || []; if (!L.length) return null; const e = ((prefGet('ssay', {}) || {})[zh]) || {}; return L[(e.n || 0) % L.length]; };
+  const xtraOk = (it) => (isAnc(it) ? !!ancPt(it) : !!(BANK[ssayWord(it)] && ssayEx(ssayWord(it))));
+  const ssayQueue = (ws) => {
+    if (!ssayCan()) return [];
+    const mem = prefGet('ssay', {}) || {}; const now = Date.now(), d0 = dayStartMs();
+    const room = Math.max(0, SSAY_DAY - Object.keys(mem).filter(k => ((mem[k] || {}).t || 0) >= d0).length);
+    if (!room) return [];
+    const due = [], fresh = []; const day = Math.floor(now / 864e5);
+    Object.keys(BANK).forEach(zh => {
+      const w = ws && ws[zh]; if (!w || !w.see || !(EXS[zh] || []).length) return;
+      const lv = levelOf(wMastery(w)); if (lv !== 'strong' && lv !== 'mastered') return;
+      const e = mem[zh]; if (!e) fresh.push([strHash(zh + day), zh]); else if ((e.d || 0) <= now && (e.t || 0) < d0) due.push([e.d || 0, zh]);
+    });
+    due.sort((a, b) => a[0] - b[0]); fresh.sort((a, b) => a[0] - b[0]);
+    return due.concat(fresh).slice(0, room).map(x => '%' + x[1]);
+  };
 
   // "Words in memory": every started word counts by its chance of being recalled right now, so the number rises when you learn and review
   // and falls when reviews slide. (XP points are still counted inside, only to keep the streak, but they are no longer shown.)
@@ -784,7 +810,7 @@
       pyView:'list', pyLs:0, pyAns:{}, pyGain:'', pyIni:'b', pyInfo:null, typOpen:false, typIn:'', qmode:'test', qi:0, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false, wrListen:false,
       gdone:false, grdone:false, tdone:false, ldone:false, spokeToday:false, webCredited:false,
       plv:0, pstop:'', pu:{}, pl:null, plNote:'', plAlt:'', acctEdit:false,
-      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false,
+      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, aiMisOpen:null,
       woff:0, wsort:'weak', wfilter:'all', wdelta:{}, wrated:{}, gfq:0, gfpick:null, shround:0, shbusy:false, shrec:'idle', shurl:'', shnote:'',
       wmode:'topic', wmist:false, wtmenu:false, wgopen:null, wtq:'', whub:0, wtopic:0, wcover:'all', wpeek:{}, jyPlay:'', jyPlayStamp:false, wopptab:'all', wlearned:{}, wreveal:{}, wex:{}, wexn:{}, exams:[], exm:null, aiDays:{}, syncKeys:prefGet('syncKeys', false) === true, aiVoiceOnly:AICFG.voiceOnly !== false, handsFree:AICFG.handsFree === true, lsnLvl:lsnLvl(), lsnAuto:lsnAuto(), lsnNote:'', memOn:memOn(), memFacts:memFacts().slice(), aiTyping:false, ttsMode:ttsModeNow(), ttsVoice:ttsVoiceNow(), ttsNote:'', ttsBusy:false, aiOn:aiReadyNow(), aiProvider:aiProviderNow(), aiModel:AICFG.model || 'claude-haiku-5-5', aiTab:aiProviderNow(), aliOn:!!aliCfg().key, aliKeyInput:'', aliWsInput:aliCfg().ws || '', aliModelInput:aliCfg().model || 'qwen-flash', aliNote:'', aliTesting:false, aiTesting:false, syncTesting:false, frTesting:false, asrMode:asrModeNow(), asrBusy:false, aiKeyInput:'', aiNote:'', aiMode:!HAS_SCRIPTS, aim:[], aiBusy:false, aiErr:'', aiInput:'', aiListen:false, aiAlts:[], aiScn:-1, syncOn:!!SYNCCFG.token, syncAt:SYNCCFG.at || 0, syncInput:'', syncBusy:false, syncMsg:'', syncBad:false,
       lmode:'dict', dclip:0, drecent:[], dplays:0, drate:1, dmin:0, drung:null, gm:{ view:'hub' }, dtyped:'', dchecked:false, dmarks:[], dreveal:0, mtyped:'', mchecked:false, mbusy:false, mres:null, merr:'', mpeek:0, mmix:false, mbest:{},
@@ -796,7 +822,7 @@
   function rollDay(s) {
     const t = ymd(new Date());
     if (s.day === t) return s.mem0 == null || s.pbase == null || s.dcN == null ? Object.assign({}, s, { mem0:s.mem0 == null ? memOf(s.ws).words : s.mem0, pbase:s.pbase == null ? pathDoneCount(s) : s.pbase, dcN:s.dcN == null ? dueCountsNow(s).n : s.dcN, dcPaid:!!s.dcPaid, dcAmt:s.dcAmt || 0 }) : s;
-    const rq = withAnc(buildQueue(s.ws, false), ancQueue(s.gres || {}));
+    const rq = withAnc(buildQueue(s.ws, false), ancQueue(s.gres || {}).concat(ssayQueue(s.ws)));
     return Object.assign({}, s, {
       mem0:memOf(s.ws).words, pbase:pathDoneCount(s), day:t, dayXp:0, dayMin:0, wlearned:{}, wrated:{}, wdelta:{}, wreveal:{}, webCredited:false,
       rcomplete:false, rdone:0, rxp:0, rq, rtotal:rq.length, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], rflip:false,
@@ -860,7 +886,7 @@
       if (Array.isArray(S.rq)) S.rq = S.rq.map(z => { const m = itemOf(z); return m.zh === f ? t + (m.t === 's' ? '' : '#' + m.t) : z; }).filter((z, i, arr) => arr.indexOf(z) === i);
     });
     // anything still pointing at a word that is not in this mode's list (the dropped twins) is left out of today's lists
-    if (Array.isArray(S.rq)) S.rq = S.rq.filter(z => isAnc(z) ? !!ancPt(z) : (BANK[itemOf(z).zh] && !staleNew(z, S.ws, S.lrn)));   // queue items are a word, or word#l / #p / #h for a new, typed or heard card
+    if (Array.isArray(S.rq)) S.rq = S.rq.filter(z => isXtra(z) ? xtraOk(z) : (BANK[itemOf(z).zh] && !staleNew(z, S.ws, S.lrn)));   // queue items are a word, or word#l / #p / #h for a new, typed or heard card
     if (S.lrn) S.lrn = lrnPrune(S.ws, S.lrn);   // a word that is already learned is not "learning" any more
     if (S.wlearned) Object.keys(S.wlearned).forEach(z => { if (!BANK[z]) delete S.wlearned[z]; });
     // words already added today (before this fix) still count towards the "learn new words" goal
@@ -929,7 +955,7 @@
     try { const rk = 'shanlu-gram-2026-11:' + KEY; if (!localStorage.getItem(rk)) { localStorage.setItem(rk, '1'); if (st.pbase != null) st.pbase = Math.min(st.pbase, pathDoneCount(st)); } } catch (e) {}
     try { const m = JSON.parse(localStorage.getItem('shanlu-placed-msg')); if (m && m.at) { localStorage.removeItem('shanlu-placed-msg'); st.pcNote = 'Level check done: you start at HSK ' + m.at + '. ' + (m.n ? m.n.toLocaleString('en-US') + ' words of ' + (m.top > 1 ? 'HSK 1 to ' + m.top : 'HSK 1') + ' come back in Review, about ' + m.perDay + ' a day from tomorrow, so any slips are caught.' : 'The levels before it are open.'); } } catch (e) {}
     // a saved Review queue can hold a word this view does not have (a word of a locked level, or one that was renamed): drawing it threw and froze the page
-    if (Array.isArray(st.rq)) { const n0 = st.rq.length; st.rq = st.rq.filter(z => isAnc(z) ? !!ancPt(z) : (BANK[itemOf(z).zh] && !staleNew(z, st.ws, st.lrn))); if (n0 && !st.rq.length) st.rcomplete = true; }
+    if (Array.isArray(st.rq)) { const n0 = st.rq.length; st.rq = st.rq.filter(z => isXtra(z) ? xtraOk(z) : (BANK[itemOf(z).zh] && !staleNew(z, st.ws, st.lrn))); if (n0 && !st.rq.length) st.rcomplete = true; }
     st.dclip = pickClip(st.clipBest, []);   // the Listening lab opens on a random clip, not always the first
     st.drecent = [st.dclip];
     return st;
@@ -1540,7 +1566,15 @@
     else out.lens = { exp:a.length, got:b.length };
     return out;
   };
-  const aiSystem = (scn) => {
+  // S3 (4 Dec): a chat can carry a mission, 2 grammar points and 4 words the learner wants to use in their own replies (aiMisPick)
+  const aiMisPrompt = (mis) => {
+    if (!mis || (!mis.g.length && !mis.w.length)) return '';
+    const items = mis.g.map((g, i) => 'G' + (i + 1) + ' = the grammar point "' + g.t + '" (for example: ' + g.ex + ')').concat(mis.w.map((w, i) => 'W' + (i + 1) + ' = the word ' + w.zh + ' (' + w.en + ')'));
+    return 'Practice mission: the learner wants to use these in their OWN replies during this chat: ' + items.join('; ') + '. ' +
+      'Steer the conversation so the learner gets natural chances to use them: now and then ask a question whose natural answer would use one of them (one at a time), and stay in the setting. Never tell the learner which one to use, never mention the mission, and do not ask a question the learner can answer by just copying your own words. ' +
+      'In the JSON also add "used":["<the labels (G1, G2, W1 ...) that the learner\'s latest message used correctly and naturally>"]; an empty list if none, or if the learner only greeted you.';
+  };
+  const aiSystem = (scn, mis) => {
     const known = KNOWN_LISTS;   // the lists the learner knows
     const nextN = 'HSK ' + (TOPL + 1);                        // the level the conversation may peek at
     const up = Object.keys(PV).length > 0;
@@ -1551,6 +1585,7 @@
       'If you need a word that is ' + (up ? 'on neither list' : 'not on the list') + ', say it another way with listed words. Never write pinyin in the Chinese. When you say your own name, say 我叫明明 (the standard way to give a name), not 我是明明. ' + LSN_LEVELS[lsnLvl() - 1].spec + ' Ask at most one simple question, so the learner can answer.',
       scn ? 'Role-play setting: ' + scn.title + '. Goals for the learner: ' + scn.goals.join('; ') + '. Stay in this setting and play the other person.' : 'Free chat: pick an everyday topic (food, family, school, weather, plans) and keep it simple.',
       'After each learner message, also judge it. Say "ok" if it is natural and understandable Mandarin. Say "fix" if it has a grammar, word choice or naturalness problem: then give the corrected sentence in Chinese (' + (up ? known + ' words, or a ' + nextN + ' word if it really helps' : known + ' words') + ') and a one-sentence reason in simple English. ' + (up ? 'Using a ' + nextN + ' word is never a mistake. ' : '') + 'Do not nitpick: only fix real problems. If the learner writes English, give "fix" with the Chinese they could say. The learner message may come from speech recognition and contain wrong characters: if it does not make sense, ask them to say it again as the reply.',
+      aiMisPrompt(mis),
       'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"],"suggest":{"zh":"<suggested learner reply>","en":"<English>"}}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
       'About "understood": it is about your PREVIOUS reply. Say true if the learner\'s message answers or reacts sensibly to it. Say false if the message shows they misheard or misunderstood it (an answer to a different question, or something unrelated), or if they ask you to repeat it. Say null if there was no previous reply or the learner only greeted you.',
       memOn() ? 'About "remember": if the learner just told you a lasting, everyday fact about themselves (a hobby, a food they like, a pet, a place, a plan, the kind of work they do), put it in "remember" as a short English phrase such as "learner likes hiking". At most one per reply, only what the learner actually said, never anything about health, money, politics, religion, documents or other sensitive matters. Otherwise use an empty list.' : 'Always use an empty list for "remember".',
@@ -1564,7 +1599,7 @@
     const o = JSON.parse(text.slice(i, j + 1));
     if (!o.reply || typeof o.reply.zh !== 'string') throw new Error('The reply was not in the expected format.');
     return { zh:o.reply.zh, en:o.reply.en || '', sug:o.suggest && typeof o.suggest.zh === 'string' && o.suggest.zh.trim() ? { zh:o.suggest.zh.trim(), en:o.suggest.en || '' } : null, fb:o.feedback && o.feedback.level === 'fix' ? { better:o.feedback.better || '', why:o.feedback.why || '' } : null,
-      understood:o.feedback && typeof o.feedback.understood === 'boolean' ? o.feedback.understood : null, remember:Array.isArray(o.remember) ? o.remember.filter(x => typeof x === 'string').slice(0, 2) : [] };
+      understood:o.feedback && typeof o.feedback.understood === 'boolean' ? o.feedback.understood : null, used:Array.isArray(o.used) ? o.used.filter(x => typeof x === 'string').slice(0, 8) : [], remember:Array.isArray(o.remember) ? o.remember.filter(x => typeof x === 'string').slice(0, 2) : [] };
   };
   // ---- the shared AI (friends server): status is kept on this device ({ on, used, limit, left, day, at }) so the AI features appear offline too ----
   const RELAY_KEY = 'shanlu-relay';
@@ -1637,9 +1672,10 @@
     const c = data && data.choices && data.choices[0] && data.choices[0].message ? data.choices[0].message.content : '';
     return Array.isArray(c) ? c.map(x => x.text || '').join('') : String(c || '');
   };
-  async function aiCall(history, scn) {
+  async function aiCall(history, scn, mis) {
+    if (typeof window.SHANLU_AI_FAKE === 'function') { const text = await window.SHANLU_AI_FAKE(history, aiSystem(scn, mis)); return { raw:text, parsed:aiParse(text) }; }   // tests: a made-up Mingming
     if (aiProviderNow() === 'alibaba') {
-      const body = { model:aliCfg().model || 'qwen-flash', max_tokens:600, messages:[{ role:'system', content:aiSystem(scn) }].concat(history), response_format:{ type:'json_object' } };
+      const body = { model:aliCfg().model || 'qwen-flash', max_tokens:600, messages:[{ role:'system', content:aiSystem(scn, mis) }].concat(history), response_format:{ type:'json_object' } };
       let data;
       try { data = await aliPost(body, 'chat'); }
       catch (e) { if (e.status === 400 && /response_format|json/i.test(e.detail || '')) { delete body.response_format; data = await aliPost(body, 'chat'); } else throw e; }
@@ -1650,7 +1686,7 @@
     try {
       res = await fetch('https://api.anthropic.com/v1/messages', { method:'POST',
         headers:{ 'x-api-key':AICFG.key, 'anthropic-version':'2023-06-01', 'anthropic-dangerous-direct-browser-access':'true', 'content-type':'application/json' },
-        body:JSON.stringify({ model:AICFG.model || 'claude-haiku-5-5', max_tokens:600, system:aiSystem(scn), messages:history }) });
+        body:JSON.stringify({ model:AICFG.model || 'claude-haiku-5-5', max_tokens:600, system:aiSystem(scn, mis), messages:history }) });
     } catch (e) { throw new Error('Could not reach the AI service. Check your connection.'); }
     if (res.status === 401) throw new Error('The API key was rejected. Check it in Settings.');
     if (res.status === 429) throw new Error('Too many requests right now. Wait a moment and try again.');
@@ -3059,7 +3095,20 @@
 
     // ----- talk with AI -----
     setAiMode = (on) => { this.setState({ aiMode:on }); if (on && this.state.aiOn && !this.state.aim.length) this.aiStart(this.state.aiScn); };
-    aiStart = (scnIdx) => { this.ttsUnlock(); this.setState({ aiScn:scnIdx, aim:[], aiErr:'', aiInput:'' }); this.aiAsk([{ role:'user', content:'(Start the conversation with a short greeting and your first question.)' }], scnIdx, []); };
+    aiStart = (scnIdx) => {
+      this.ttsUnlock();
+      const on = prefGet('aimis', true) !== false;
+      this.setState({ aiScn:scnIdx, aim:[], aiErr:'', aiInput:'', aiMis:null, aiMisOpen:null, aiBusy:true });
+      this.aiGsLoad(() => { if (this.state.aiScn !== scnIdx || this.state.aim.length) return; this.setState({ aiMis:on ? this.aiMisPick() : null }); this.aiGo(scnIdx); });
+    };
+    // the grammar patterns (data/grammar-spots.js) are loaded after the first draw; a mission needs them, so the chat waits for them (at most 4 s)
+    aiGsLoad = (go) => {
+      let done = false; const once = () => { if (!done) { done = true; go(); } };
+      if (window.SHANLU_GSPOTS || !window.ShanluData || !window.ShanluData.load) { once(); return; }
+      try { window.ShanluData.load(['data/grammar-spots.js'], once); } catch (e) { once(); return; }
+      setTimeout(once, 4000);
+    };
+    aiGo = (scnIdx) => { this.aiAsk([{ role:'user', content:'(Start the conversation with a short greeting and your first question.)' }], scnIdx, []); };
     // ---- "Ask about this": a sheet over any screen where you can ask the AI about what you see ----
     // The context is built from what the app knows (the question, your answer, the right one) or, on any other screen, from the page's text.
     // The first question about a screen is shared with the group (Worker /api/ai/ask, keyed by SHA-1 of the screen and the question); reports go to
@@ -3347,7 +3396,7 @@
     aiAsk = async (history, scnIdx, shown) => {
       this.setState({ aiBusy:true, aiErr:'' });
       try {
-        const out = await aiCall(history, scnIdx >= 0 ? AISCN[scnIdx] : null);
+        const out = await aiCall(history, scnIdx >= 0 ? AISCN[scnIdx] : null, this.state.aiMis);
         const p = out.parsed; const toks = segHsk(p.zh);
         let sug = null;
         if (p.sug) { const st = segHsk(p.sug.zh); if (!aiOutside(st).length && aiPinyin(st)) sug = { zh:p.sug.zh, en:p.sug.en, py:aiPinyin(st), open:false }; }   // only suggest what the site can show with pinyin
@@ -3357,14 +3406,47 @@
         let kept = '';
         if (last && last.who === 'me') {
           if (memOn()) (p.remember || []).forEach(f => { const t = cleanFact(f); if (t && !kept && !memFacts().some(x => x.t.toLowerCase() === t.toLowerCase())) { kept = t; memAdd(t); } });
-          next[next.length - 1] = Object.assign({}, last, { judged:true, fb:p.fb, mem:kept || undefined });   // the judgement is about the learner's last line
+          const mt = this.aiMisTick(last, p);
+          next[next.length - 1] = Object.assign({}, last, { judged:true, fb:p.fb, mem:kept || undefined, mis:mt.said.length ? mt.said : undefined });   // the judgement is about the learner's last line
           this.lsnJudge(next[next.length - 2], p.understood);
+          if (mt.patch) this.setState(mt.patch);
         }
         this.setState({ aim:next.concat([msg]), aiBusy:false, memFacts:memFacts().slice() });
         const n = next.length + 1;
         this.sayAi(p.zh, 'aim' + next.length, this.lsnRate(), () => this.aiHandsFree(n));
       } catch (e) { this.setState({ aiBusy:false, aiErr:(e && e.message) || 'Something went wrong.' }); }
     };
+    // ----- S3: missions in the AI chat. 2 grammar points (tricky first, then due, then the ones you write least well; only points whose lesson
+    // you passed and whose pattern the browser can confirm) and 4 words of this level you have learned (saying them is due first). Mingming
+    // steers towards them. A grammar point ticks when the AI says you used it right AND its pattern is in what you said; a word ticks when it is
+    // in what you said (and the AI's correction did not take it out). A reply you said after opening the suggested reply does not count.
+    // Coins: 5 a grammar point (it also counts as a right "write it" for that point, gptRecord 'w'), 2 a word, 10 more when all are done.
+    aiMisPick = () => {
+      const S = this.state; const reg = gptReg(); const P = (window.SHANLU_GSPOTS || {}).pats || {}; const sp = window.ShanluSpeak; const top = Math.max.apply(null, LVLS);
+      const gids = Object.keys(reg).filter(id => reg[id].level <= top && gptOpen(S, id) && P[id] && reg[id].anc && sp && sp.gram(P[id], reg[id].anc.zh));
+      const gs = gids.map(id => [(trickyG(id) ? 4 : 0) + (gptDueNow(S, id) ? 2 : 0) + (1 - gptInfo(S.gpt[id]).wm / 100) + Math.random() * 0.8, id]).sort((a, b) => b[0] - a[0]).slice(0, 2)
+        .map(x => { const r = reg[x[1]]; return { id:r.id, t:r.title, ex:r.anc.zh, py:r.anc.py || '', en:r.anc.en || '', ok:false }; });
+      const ws = Object.keys(BANK).filter(zh => S.ws[zh] && S.ws[zh].see && S.ws[zh].see.s > 0 && ['n', 'v', 'adj'].indexOf(BANK[zh].pos) >= 0)
+        .map(zh => { const pr = S.ws[zh].prod || { s:0 }; return [(pr.s <= 0 || dueIn(pr, 0) <= 0 ? 2 : 0) + (pr.s > 0 ? 1 - retr(pr) : 0.5) + Math.random() * 0.8, zh]; })
+        .sort((a, b) => b[0] - a[0]).slice(0, 4).map(x => ({ zh:x[1], py:BANK[x[1]].py, en:BANK[x[1]].en, ok:false }));
+      return gs.length || ws.length ? { g:gs, w:ws, paid:false } : null;
+    };
+    aiMisTick = (me, p) => {
+      const S = this.state; const mis = S.aiMis; const P = (window.SHANLU_GSPOTS || {}).pats || {}; const sp = window.ShanluSpeak;
+      if (!mis || !me || me.cmp || !sp) return { said:[], patch:null };   // me.cmp: the suggested reply was open for this turn
+      const used = (p.used || []).map(x => String(x).toUpperCase().trim());
+      const text = me.zh || ''; const better = p.fb && p.fb.better ? p.fb.better : '';
+      const said = []; let gain = 0;
+      const g = mis.g.map((x, i) => { if (x.ok || used.indexOf('G' + (i + 1)) < 0 || !sp.gram(P[x.id], text)) return x; said.push(x.t); gain += 5; this.gptRecord(x.id, 'w', true, 'good'); return Object.assign({}, x, { ok:true }); });
+      const w = mis.w.map(x => { if (x.ok || text.indexOf(x.zh) < 0 || (better && better.indexOf(x.zh) < 0)) return x; said.push(x.zh); gain += 2; return Object.assign({}, x, { ok:true }); });
+      if (!said.length) return { said, patch:null };
+      const all = g.every(x => x.ok) && w.every(x => x.ok); const bonus = all && !mis.paid ? 10 : 0;
+      const S2 = this.state; gain += bonus;
+      return { said, patch:{ aiMis:{ g, w, paid:mis.paid || all }, xp:S2.xp + gain, dayXp:S2.dayXp + gain } };
+    };
+    aiMisOff = () => { prefSet('aimis', false); this.setState({ aiMis:null, aiMisOpen:null }); };
+    aiMisOn = () => { prefSet('aimis', true); this.aiGsLoad(() => this.setState({ aiMis:this.aiMisPick(), aiMisOpen:null })); };   // from the next reply on, Mingming steers towards it
+    aiMisShow = (k) => { this.setState({ aiMisOpen:this.state.aiMisOpen === k ? null : k }); };
     aiSend = () => {
       const S = this.state; const text = (S.aiInput || '').trim();
       if (!text || S.aiBusy || !S.aiOn) return;
@@ -3827,6 +3909,7 @@
     lapsed = {}; glapsed = {}; rvKey = null;   // glapsed: grammar points missed this page load (each counted once in pref glapse)
     // the card on top of the queue: which kind of card it is. Stable for a given card (a hash), so a re-render does not change it.
     rKind = (it) => {
+      if (isSsay(it)) return 'ssay';
       if (isAnc(it)) { const p = ancPt(it); const e = (prefGet('gan', {}) || {})[String(it).slice(1)] || {}; return 'gorder'; }   // 4 Dec: always order the tiles; the listen-and-say card (gsay) asked nothing of you, so Alvin had it removed
       const S = this.state; const m = itemOf(it);
       if (m.t === 'l') { const e = S.lrn[m.zh] || { st:-1 }; return e.st < 0 ? 'intro' : e.st === 0 ? 'choice' : 'type'; }
@@ -3859,8 +3942,24 @@
       this.gptRecord(pid, 'r', r !== 'again', r);   // the grammar point's own memory (Grammar review) and its tricky count move too
       return { rlog:[], ws:S.ws, lrn:S.lrn, gain:{ again:0, hard:2, good:4, easy:5 }[r], again, at:0, done:true, from:0, to:0 };
     };
+    // S4 Say the sentence (see ssayQueue)
+    ssayQuestion = (it) => {
+      const zh = ssayWord(it); const ex = ssayEx(zh) || { zh:'', py:'', en:'' };
+      return { rv:true, rit:it, type:'ssay', kicker:'Say the sentence · ' + zh + ' ' + (BANK[zh] ? BANK[zh].py : ''), prompt:'Say this in Chinese', big:ex.en, bigCls:'en', reveal:ex.zh, py:ex.py, revealPy:ex.py, explain:ex.en, audio:ex.zh, ssay:{ zh:ex.zh, py:ex.py, en:ex.en },
+        reportUrl:report('Say the sentence card for ' + zh, ex.zh + ' (' + ex.py + ') ' + ex.en) };
+    };
+    ssayGrade = (it, r) => {
+      const S = this.state; const zh = ssayWord(it); const now = Date.now();
+      const mem = Object.assign({}, prefGet('ssay', {}) || {}); const e = Object.assign({ i:0, n:0, l:0 }, mem[zh] || {});
+      if (r === 'again') { e.l++; e.i = 0; e.d = now + 864e5; }   // tomorrow (a sentence said again at once would only be repeated from memory)
+      else { e.i = e.n === 0 || !e.i ? (r === 'hard' ? 2 : 4) : Math.max(1, Math.round(e.i * (r === 'hard' ? 1.3 : 2.2))); e.d = now + e.i * 864e5; }
+      e.n++; e.t = now; mem[zh] = e; prefSet('ssay', mem);
+      return { rlog:[], ws:S.ws, lrn:S.lrn, gain:{ again:0, hard:3, good:5, easy:5 }[r], again:false, at:0, done:true, from:0, to:0 };
+    };
+    ssaySkip = () => { if (this.spkStopRec) this.spkStopRec(true); this.rLast = null; this.setState({ spk:null }); this.rAdvance({ ws:this.state.ws, lrn:this.state.lrn, rlog:[], gain:0, done:false, again:false, at:0, from:0, to:0, rate:null }); };   // not now: no grade, it can come again
     ancSelf = (ok) => { const S = this.state; if (!S.rq.length || !isAnc(S.rq[0])) return; const g = this.ancGrade(S.rq[0], ok ? 'good' : 'again'); g.rate = ok ? 'good' : 'again'; this.rLast = null; this.rAdvance(g); };
     rQuestion = (it, kind) => {
+      if (isSsay(it)) return this.ssayQuestion(it);
       if (isAnc(it)) return this.ancQuestion(it, kind);
       const m = itemOf(it); const ex = pickEx(m.zh);
       let q;
@@ -3874,6 +3973,7 @@
     };
     // one answer: changes the word's memory (or its learning step) and the log; returns what the queue should do next
     rGrade = (it, r, kind) => {
+      if (isSsay(it)) return this.ssayGrade(it, r);
       if (isAnc(it)) return this.ancGrade(it, r);
       const S = this.state; const m = itemOf(it); const zh = m.zh;
       const patch = { rlog:[] }; let again = false, at = 0, done = true, gain = { again:0, hard:2, good:4, easy:5 }[r];
@@ -3913,9 +4013,9 @@
       const S = this.state;
       if (!S.rq.length) return;
       const it = S.rq[0];
-      const anc = isAnc(it);
+      const anc = isXtra(it);   // an anchor or Say the sentence card: no word's mastery to show
       g = g || this.rLast || { ws:S.ws, lrn:S.lrn, rlog:[], gain:0, done:true, again:false, at:0, from:anc ? 0 : wMastery(S.ws[itemOf(it).zh]), to:anc ? 0 : wMastery(S.ws[itemOf(it).zh]), rate:null };   // (no grade kept: just move on, never throw)
-      const q = S.rq.slice(1).filter(z => isAnc(z) ? !!ancPt(z) : (BANK[itemOf(z).zh] && !staleNew(z, g.ws, g.lrn || S.lrn)));
+      const q = S.rq.slice(1).filter(z => isXtra(z) ? xtraOk(z) : (BANK[itemOf(z).zh] && !staleNew(z, g.ws, g.lrn || S.lrn)));
       if (g.again) q.push(it); else if (g.at) q.splice(Math.min(g.at, q.length), 0, it);
       const counts = Object.assign({}, S.rcounts); const cr = g.rate || g.lrate; if (cr) counts[cr] = (counts[cr] || 0) + 1;
       const finished = q.length === 0;
@@ -3947,7 +4047,7 @@
       const g = this.rGrade(S.rq[0], r, kind); g.rate = itemOf(S.rq[0]).t === 'l' ? null : r; if (itemOf(S.rq[0]).t === 'l') g.lrate = r;   // a new word's answers count in the session score too (lrate), but not as a mastery change
       this.rLast = g;
       this.setState({ qchecked:true, qcorrect:ok, qfeed:feed });
-      if (!ok) this.nbLog();
+      if (!ok && q.type !== 'ssay') this.nbLog();
     };
     // stop part-way: what is answered is already saved card by card; the rest simply stays due. With some cards done you get the normal summary.
     endSession = () => {
@@ -3981,7 +4081,7 @@
       if (q.type === 'write' && !aiReadyNow()) return !S.qself;   // check yourself: an empty box just shows the model answer (you said it in your head or out loud)
       if (q.type === 'type' || q.type === 'cloze' || q.type === 'write') return this.norm(S.qtyped).length > 0 || (q.type === 'write' && S.qtyped.trim().length > 0);
       if (q.type === 'order') return S.qpicked.length === q.tiles.length;
-      if (q.type === 'gsay') return true;
+      if (q.type === 'gsay' || q.type === 'ssay') return true;
       return S.qchoice !== null;
     };
     check = () => {
@@ -3990,6 +4090,7 @@
       const q = this.curQ();
       if (q.type === 'write') { this.checkWrite(q); return; }
       if (q.type === 'gsay') { this.setState({ qchecked:true, qcorrect:true, qfeed:'' }); return; }   // shows the sentence; you say whether you got it
+      if (q.type === 'ssay') { this.spkSay(); return; }   // S4: record, then spkJudge grades it
       let ok = false, grade = 'again', feed = '';
       if (q.type === 'type' || q.type === 'cloze') { const r = checkTyped(q, S.qtyped); ok = !!r.ok; grade = ok ? 'good' : (r.grade || 'again'); feed = r.note || ''; }
       else if (q.type === 'listen' || q.type === 'mc') ok = S.qchoice === q.correct;
@@ -5320,6 +5421,10 @@
         const you = sc.you[S.sturn];
         return { k:'s:' + sc.id + ':' + S.sturn, kind:'scene', targets:you.alt ? [scnLine(you, false), scnLine(you, true)] : [you], choice:!!you.alt };
       }
+      if (S.screen === 'review' && S.rq.length && isSsay(S.rq[0]) && !S.rcomplete) {   // S4: a Say the sentence card in Review
+        const q = this.quizQs[0]; if (!q || q.type !== 'ssay' || q.rit !== S.rq[0]) return null;
+        return { k:'v:' + S.rq[0] + ':' + S.rstep, kind:'rsay', targets:[q.ssay], choice:false };
+      }
       if (S.screen === 'listen' && S.lmode === 'psg' && S.role && S.role.me && !S.role.done) {
         const p = PSG_BY[S.role.id]; const l = p && p.lines[S.role.i]; if (!l || l.s !== S.role.me) return null;
         return { k:'r:' + p.id + ':' + S.role.me + ':' + S.role.i, kind:'role', targets:[l], choice:false };
@@ -5334,6 +5439,11 @@
       const r = window.ShanluSpeak.best(text, ctx.targets.map(t => t.zh));
       const sp = this.spkNow(ctx);
       this.spkPut(ctx, { st:'done', heard:r.heard, v:r.v, segs:r.segs, i:r.i, tries:sp.tries + 1, err:'' });
+      if (ctx.kind === 'rsay' && !this.state.qchecked) {   // S4: the first try is the grade (Try again is practice): right good (hard with a hint), close hard, else again
+        const S = this.state; const grade = r.v === 'right' ? (sp.hint ? 'hard' : 'good') : r.v === 'close' ? 'hard' : 'again';
+        const g = this.rGrade(S.rq[0], grade, 'v'); g.rate = grade; this.rLast = g;
+        this.setState({ qchecked:true, qcorrect:r.v === 'right', qfeed:'' });
+      }
       try { SFX.play(r.v === 'right' ? 'ok' : 'bad'); } catch (e) {}
     };
     spkSay = () => {
@@ -6486,7 +6596,7 @@
     reviewMore = () => {
       const clean = lrnPrune(this.state.ws, this.state.lrn);
       if (Object.keys(clean).length !== Object.keys(this.state.lrn || {}).length) this.setState({ lrn:clean });   // drop "learning" entries of words that are already learned
-      const q = withAnc(buildQueue(this.state.ws, false, clean), ancQueue(this.state.gres || {}));
+      const q = withAnc(buildQueue(this.state.ws, false, clean), ancQueue(this.state.gres || {}).concat(ssayQueue(this.state.ws)));
       if (!q.length) return;
       this.lapsed = {}; this.rvKey = null;
       this.setState({ rq:q, rtotal:q.length, qpicked:[], rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
@@ -7006,7 +7116,7 @@
         who:m.who, isAi:m.who === 'ai', zh:m.zh, py:m.py, en:m.en,
         showZh:vo ? (m.who === 'me' || !!m.rev) : S.szh, showPy:vo ? (!!m.py && (m.who === 'me' || !!m.rev)) : S.spy && !!m.py, showEn:vo ? (!!m.rev && !!m.en && m.who === 'ai') : S.sen && !!m.en && m.who === 'ai',
         canReveal:vo && m.who === 'ai' && !m.rev, reveal:() => this.aiReveal(k), canSlow:vo && m.who === 'ai' && k === lastAiIdx, slower:() => this.aiSlower(k),
-        hasMem:!!m.mem, memText:m.mem || '',
+        hasMem:!!m.mem, memText:m.mem || '', hasMis:!!(m.mis && m.mis.length), misText:m.mis ? 'Mission: you used ' + m.mis.join(', ') : '',
         quiet:vo ? (m.who === 'ai' && !m.rev) : quiet, quietText:m.who === 'ai' ? 'Listen to Mingming' : 'You said it', pc:S.playing === 'aim' + k ? 'on' : '', play:() => this.aiPlay(k),
         hasOutside:m.outside.length > 0, outsideText:'Not in this site\'s ' + (TOPL <= 2 ? 'HSK 1 or HSK 2' : LV_NAMES.slice(0, -1).join(', ') + ' or ' + LV_NAMES[LV_NAMES.length - 1]) + ' lists, so no pinyin: ' + m.outside.join(' '),
         hasPv:!!(m.pv && m.pv.length), pvText:'HSK ' + (TOPL + 1) + ' preview: ' + (m.pv || []).map(p => p.t + ' ' + p.py + ' = ' + p.en).join('  ·  '),
@@ -7016,6 +7126,11 @@
         cmpBadDetail:m.cmp && !m.cmp.same ? (m.cmp.lens ? 'The suggestion has ' + m.cmp.lens.exp + ' characters and you had ' + m.cmp.lens.got + '.' : m.cmp.diffs.map(d => d.exp + (d.pe ? ' (' + d.pe + ')' : '') + ' → you: ' + d.got + (d.pg ? ' (' + d.pg + ')' : '') + (d.tone ? ' · same sound, different tone' : '')).join('  ·  ')) : ''
       }));
       const hasMic = S.asrMode === 'alibaba' ? !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && (window.AudioContext || window.webkitAudioContext)) : !!(window.webkitSpeechRecognition || window.SpeechRecognition);
+      const mis = S.aiMis;
+      const misChips = mis ? mis.g.map((g, i) => ({ k:'g' + i, t:g.t.length > 14 ? g.t.slice(0, 13) + '…' : g.t, cls:'g' + (g.ok ? ' done' : '') + (S.aiMisOpen === 'g' + i ? ' open' : ''), on:S.aiMisOpen === 'g' + i ? 'true' : 'false', fn:() => this.aiMisShow('g' + i) }))
+        .concat(mis.w.map((w, i) => ({ k:'w' + i, t:w.zh, cls:'w zh' + (w.ok ? ' done' : '') + (S.aiMisOpen === 'w' + i ? ' open' : ''), on:S.aiMisOpen === 'w' + i ? 'true' : 'false', fn:() => this.aiMisShow('w' + i) }))) : [];
+      const mo = mis && S.aiMisOpen ? (S.aiMisOpen[0] === 'g' ? mis.g[+S.aiMisOpen.slice(1)] : mis.w[+S.aiMisOpen.slice(1)]) : null;
+      const misN = mis ? mis.g.concat(mis.w).filter(x => x.ok).length : 0, misT = mis ? mis.g.length + mis.w.length : 0;
       const lastM = S.aim[S.aim.length - 1];
       const sg = lastM && lastM.who === 'ai' && lastM.sug && !S.aiBusy ? lastM.sug : null;
       return {
@@ -7045,6 +7160,8 @@
         hasAlts:S.aiAlts.length > 0, altList:S.aiAlts.map(t => ({ t, fn:() => this.aiPickAlt(t) })), sugShow:this.aiShowSug, sugUse:this.aiUseSug, sugPc:S.playing === 'sug' ? 'on' : '', sugPlay:() => sg && this.sayAi(sg.zh, 'sug'),
         scriptMode:!aiEff, aiModeOn:aiEff, scriptCls:aiEff ? '' : 'on', aiCls:aiEff ? 'on' : '', hasModeSwitch:HAS_SCRIPTS,
         setScript:() => this.setAiMode(false), setAi:() => this.setAiMode(true),
+        aiMisOn:!!mis, aiMisChips:misChips, aiMisCount:misN + ' of ' + misT, aiMisAll:!!mis && misN === misT, aiMisOff:this.aiMisOff, aiMisTurnOn:this.aiMisOn, aiMisOffShow:!mis && prefGet('aimis', true) === false && S.aim.length > 0,
+        aiMisHasOpen:!!mo, aiMisOpenZh:mo ? (mo.ex || mo.zh) : '', aiMisOpenPy:mo ? mo.py : '', aiMisOpenEn:mo ? (mo.t ? mo.t + (mo.en ? ' · ' + mo.en : '') : mo.en) : '', aiMisOpenTag:mo ? (mo.t ? 'Grammar · for example' : 'Word') + (mo.ok ? ' · used' : '') : '',
         aiNoKey:aiEff && !S.aiOn, aiReady:aiEff && S.aiOn, aiMsgs:msgs, aiBusy:S.aiBusy, aiErr:S.aiErr, hasAiErr:!!S.aiErr,
         aiInput:S.aiInput, onAiInput:(e) => this.setState({ aiInput:e.target.value }), onAiKey:(e) => { if (e.key === 'Enter') this.aiSend(); },
         aiSend:this.aiSend, aiMic:this.aiMic, aiHasMic:hasMic, aiNoMic:!hasMic, aiMicLabel:S.asrBusy ? 'Transcribing…' : (S.aiListen ? 'Listening… tap to stop' : 'Speak'), aiMicCls:S.aiListen ? 'on' : (vo ? 'pri' : ''),
@@ -7482,10 +7599,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
 
       // review
       const rit = S.rq.length ? S.rq[0] : bankKeys[0];
-      const ritAnc = isAnc(rit);
+      const ritAnc = isXtra(rit);
       const rzh = ritAnc ? bankKeys[0] : itemOf(rit).zh;   // (an anchor card has no word: the word fields below fill in harmlessly)
       const rkind = S.rq.length ? this.rKind(rit) : 'flip';
-      const rAuto = rkind === 'choice' || rkind === 'audio' || rkind === 'type' || rkind === 'gorder' || rkind === 'gsay';
+      const rAuto = rkind === 'choice' || rkind === 'audio' || rkind === 'type' || rkind === 'gorder' || rkind === 'gsay' || rkind === 'ssay';
       if (S.screen === 'review' && S.rq.length && rAuto) {   // an auto-checked card is a one-question quiz: the Review screen reuses the quiz card
         const key = rit + '|' + S.rstep;
         if (this.rvKey !== key || !this.quizQs[0] || !this.quizQs[0].rv) { this.rvKey = key; this.quizQs = [this.rQuestion(rit, rkind)]; }
@@ -7499,6 +7616,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
           if (rkind === 'intro') { autoKey = rit + '|' + S.rstep + '|i'; autoText = rzh; }
           else if (rkind === 'flip' && S.rflip) { autoKey = rit + '|' + S.rstep + '|b'; autoText = rzh; }
           else if ((rkind === 'audio' || rkind === 'gsay') && this.quizQs[0] && this.quizQs[0].audio) { autoKey = rit + '|' + S.rstep + '|a'; autoText = this.quizQs[0].audio; autoSlot = 'q'; }
+          else if (rkind === 'ssay' && S.qchecked && this.quizQs[0] && this.quizQs[0].audio) { autoKey = rit + '|' + S.rstep + '|s'; autoText = this.quizQs[0].audio; autoSlot = 'q'; }   // S4: once you have said it, hear how it goes
         }
         if (autoKey !== this.autoKey) {
           this.autoKey = autoKey;
@@ -7534,7 +7652,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const isOrder = q0.type === 'order';
       const isSpot = q0.type === 'spot';
       const q = {
-        kicker:q0.kicker, prompt:q0.prompt, big:q0.big || '', hasBig:!!q0.big, hasBigZh:!!q0.big && q0.type !== 'write', hasBigEn:!!q0.big && q0.type === 'write', bigCls:(q0.big || '').length > 3 ? 'sm' : '',
+        kicker:q0.kicker, prompt:q0.prompt, big:q0.big || '', hasBig:!!q0.big, hasBigZh:!!q0.big && q0.type !== 'write' && q0.type !== 'ssay', hasBigEn:!!q0.big && (q0.type === 'write' || q0.type === 'ssay'), isSsay:q0.type === 'ssay', notSsay:q0.type !== 'ssay', bigCls:(q0.big || '').length > 3 ? 'sm' : '',
         sub:q0.sub || '', hasSub:!!q0.sub, placeholder:q0.placeholder || '', bigZh:q0.bigCls !== 'en', bigEn:q0.bigCls === 'en', hasCue:!!q0.cueZh, cueZh:q0.cueZh || '', cueEn:q0.cueEn || '',
         isTyped:isTyped && !(S.qself && q0.type === 'write'), isPyType:q0.type === 'type' || q0.type === 'cloze', isListen, isChoice, isOrder, isSpot, isGsay:q0.type === 'gsay', notGsay:q0.type !== 'gsay', hasRevealEn:q0.type === 'gsay' || !!q0.anc, reveal:q0.reveal, explain:q0.explain, revealPy:q0.py || '', hasRevealPy:!!q0.py,
         reportUrl:q0.type === 'write'
@@ -8180,7 +8298,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         card, flip:this.flip, rflip:rflipV, flipCls:rflipV ? 'flip' : '', flipLabel:rflipV ? 'Flip the card back' : 'Show the answer',
         kbHint:S.rcomplete ? '' : rkind === 'flip' ? (S.rflip ? 'Keys: 1 Again · 2 Hard · 3 Good · 4 Easy · Space = Good · H hear word · S hear sentence' : 'Keys: Space show answer · 1 Again · 2 Hard · 3 Good · 4 Easy · P pinyin') : rkind === 'intro' ? 'Keys: Space or Enter = got it' : S.qchecked ? 'Keys: Space or Enter = continue' : rkind === 'type' ? 'Keys: type your answer, Enter to check' : rkind === 'audio' ? 'Keys: 1-4 to answer · P play again' : 'Keys: 1-4 to answer',
         rIsFlip:rkind === 'flip' || rkind === 'intro', rIsAuto:rAuto, rIsIntro:rkind === 'intro', rIsPlain:rkind === 'flip', rIntroDone:this.rIntroDone,
-        cardAnim:S.rstep % 2 === 0 ? 'ea' : 'eb', showAnswerBtn:!S.rflip && rkind === 'flip', rates, rateGrid:rates, qfeed:S.qfeed, hasQfeed:!!S.qfeed,
+        cardAnim:S.rstep % 2 === 0 ? 'ea' : 'eb', showAnswerBtn:!S.rflip && rkind === 'flip', rates, rateGrid:rates, qfeed:rkind === 'ssay' && S.spk && S.spk.st === 'done' ? 'I heard: ' + (S.spk.heard || '(nothing)') : S.qfeed, hasQfeed:rkind === 'ssay' ? !!(S.spk && S.spk.st === 'done') : !!S.qfeed, ssaySkip:this.ssaySkip, ssayAgain:this.spkSay, ssayAgainText:S.spk && S.spk.st === 'rec' ? 'Listening… tap when done' : S.spk && S.spk.st === 'busy' ? 'Checking…' : 'Try again', ssayHear:() => this.sayAi((this.quizQs[0] || {}).audio || '', 'q'),
         rpyShow:S.rpy && !rflipV && rkind === 'flip', toggleRpy:this.toggleRpy, pyBtnText:S.rpy ? 'Hide pinyin' : 'Show pinyin', quickNo:rates[0], quickYes:rates[2],
         playWord:() => this.sayAi(rw.zh, 'word'), playWordCls:pc('word') ? 'ink' : '',
         playEx:() => this.sayAi(rex.zh, 'ex'), playExCls:pc('ex') ? 'ink' : '',
@@ -8234,15 +8352,15 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         playQ:() => this.sayAi(q0.audio || '', 'q'), listenCls:pc('q'),
         // a wrong answer keeps what you put in view next to the right one (on phones the card above can be scrolled out of sight)
         fbMine:S.qchecked && !S.qcorrect ? this.quizYours(q0, q0.type === 'order' && /[\u3400-\u9fff]/.test((q0.tiles || []).join('')) ? '' : ' ') : '', hasFbMine:!!(S.qchecked && !S.qcorrect && this.quizYours(q0, '')),
-        showCheck:!S.qchecked && !S.qself, checkLabel:S.qbusy ? 'Checking…' : q0.type === 'gsay' ? 'Show it' : (q0.type === 'write' && !aiReadyNow() && !String(S.qtyped || '').trim()) ? 'Show the answer' : 'Check',
+        showCheck:!S.qchecked && !S.qself, checkLabel:S.qbusy ? 'Checking…' : q0.type === 'ssay' ? (((S.spk || {}).st === 'rec') ? 'Listening… tap when done' : ((S.spk || {}).st === 'busy') ? 'Checking…' : 'Say it') : q0.type === 'gsay' ? 'Show it' : (q0.type === 'write' && !aiReadyNow() && !String(S.qtyped || '').trim()) ? 'Show the answer' : 'Check',
         // Write it (GR3): Say it, check yourself (no AI, or the AI could not be reached), the situation's plain meaning after the answer
         wrIs:q0.type === 'write', wrMicShow:q0.type === 'write' && !S.qchecked && !S.qself && this.hasMicNow(), wrMic:this.wrMic, wrMicCls:S.wrListen ? 'on' : '', wrMicLabel:S.wrListen ? 'Listening… tap to stop' : (S.asrBusy && q0.type === 'write') ? 'Working it out…' : 'Say it',
         wrSelfNote:q0.type === 'write' && !S.qchecked && !S.qself && !aiReadyNow(), wrSelfOffer:q0.type === 'write' && !!S.qerr && !S.qchecked && !S.qself && aiReadyNow() && !!String(S.qtyped || '').trim(), wrSelfGo:this.writeSelfStart,
         qself:!!S.qself && q0.type === 'write', wrModel:q0.model || '', wrModelPy:q0.model ? aiPinyin(segHsk(q0.model)) : '', wrModelEn:q0.en || '', wrMine:String(S.qtyped || '').trim(), wrHasMine:!!String(S.qtyped || '').trim(),
         wrHear:() => this.sayAi(q0.model || '', 'wself'), wrHearCls:pc('wself'), wrYes:() => this.writeSelf(true), wrNo:() => this.writeSelf(false), wrNeed:q0.need ? 'It should use ' + q0.need.split('|').map(alt => alt.split('+').join(' and ')).join(' or ') + '.' : '', hasQerr:!!S.qerr, qerr:S.qerr || '', checkCls:(canCheck && !S.qbusy) ? '' : 'dis', checkAria:canCheck ? 'false' : 'true', check:this.check,
-        qchecked:S.qchecked, qcorrect:S.qcorrect, qwrong:!S.qcorrect, fbCls:S.qcorrect ? 'good' : 'bad',
+        qchecked:S.qchecked, qcorrect:S.qcorrect, qwrong:!S.qcorrect, fbCls:q0.type === 'ssay' && S.spk && S.spk.st === 'done' ? (S.spk.v === 'right' ? 'good' : 'bad') : S.qcorrect ? 'good' : 'bad', checkMicCls:q0.type === 'ssay' ? 'spk-mic' + ((S.spk || {}).st === 'rec' ? ' rec' : '') : '',
         ancNo:() => this.ancSelf(false), goLabel:q0.type === 'gsay' && S.qchecked ? 'Got it' : 'Continue',
-        fbTitle:q0.type === 'gsay' ? 'Did you say it like this?' : S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
+        fbTitle:q0.type === 'ssay' ? ((S.spk || {}).v === 'right' ? 'Right!' : (S.spk || {}).v === 'close' ? 'Close' : 'Not quite') : q0.type === 'gsay' ? 'Did you say it like this?' : S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
         next:this.next, nextLabel:S.qi + 1 >= total ? 'See results' : 'Continue',
         qcombo:S.qcombo, comboCls:S.qcombo >= 2 ? 'on' : '', exitQuiz:this.exitQuiz,
         resTitle, resSub, resScore:S.qscore + '/' + total, qbest:S.qbest, resGain,
