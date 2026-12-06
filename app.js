@@ -646,10 +646,14 @@
     let streak = 0;
     if (lastActive === today || lastActive === daysAgo(1)) for (let n = lastActive === today ? 0 : 1; active[daysAgo(n)]; n++) streak++;
     stores.forEach(st => { if ((st.lastActive === today || st.lastActive === daysAgo(1)) && (st.streak || 0) > streak) streak = st.streak; });
+    // H1: a gap your streak shields cover. The board (friends.js effectiveStreak) and the Worker (which keeps only the fields it knows) only
+    // know "studied today or yesterday", so a covered gap is reported as yesterday, with the streak as it stands.
+    let shownLast = lastActive;
+    if (!streak && lastActive && streakCovered(lastActive, today)) { stores.forEach(st => { if (st.lastActive === lastActive && (st.streak || 0) > streak) streak = st.streak; }); if (streak) shownLast = daysAgo(1); }
     let mem = 0;
     stores.filter(st => st.__n > 0 && st.ws).forEach(st => { try { mem += memOf(fillWs(st.ws)).words; } catch (e) {} });   // a saved copy keeps only started skills: fill the rest in first
     const levels = LVL.unlockedLevels ? LVL.unlockedLevels() : [LV];
-    const out = { asOf:today, last7, streak:Math.min(streak, 9999), lastActive, mem, levels, passed:levels.filter(n => LVL.levelPassed(n)) };
+    const out = { asOf:today, last7, streak:Math.min(streak, 9999), lastActive:shownLast, mem, levels, passed:levels.filter(n => LVL.levelPassed(n)) };
     try { const jy = jyShare(); if (jy) out.jy = jy; } catch (e) {}
     try { const av = String(prefGet('av', '') || ''); if (av && SOUV_BY[av]) out.av = av; } catch (e) {}   // your picture: friends see the same souvenir (an id, nothing else)
     return out;
@@ -664,6 +668,13 @@
   };
 
   // every saved progress (each level and All levels), as stored; used by the achievements for things that span levels
+  // H1 (6 Dec): streak shields. Every SHIELD_EVERY days in a row earns one, SHIELD_MAX held at most. When you come back after missed days
+  // and you hold enough shields for all of them, they are used up and the streak carries on (+1 for today); with too few, nothing is used and
+  // the streak starts again. Person pref shield = { n: held, used: [the days a shield covered], e: the streak length the last one was earned at }.
+  const SHIELD_EVERY = 7, SHIELD_MAX = 2;
+  const shieldGet = () => { const v = prefGet('shield', null) || {}; return { n:Math.max(0, Math.min(SHIELD_MAX, v.n || 0)), used:Array.isArray(v.used) ? v.used.slice(-30) : [], e:v.e || 0 }; };
+  const missedSince = (last, today) => (last ? Math.max(0, Math.round((Date.parse(today) - Date.parse(last)) / 864e5) - 1) : Infinity);   // days with no study between them
+  const streakCovered = (last, today) => missedSince(last, today) <= shieldGet().n;   // a gap the shields you hold would cover
   const readAllStores = () => {
     const keys = Object.keys(LVL.PROGRESS_KEYS || {}).map(n => ({ n:Number(n), key:LVL.PROGRESS_KEYS[n] })).concat([{ n:0, key:'shanlu-progress-v1-all' }]);
     return keys.map(k => { let st = null; try { st = JSON.parse(localStorage.getItem(k.key)); } catch (e) {} return st && typeof st === 'object' ? Object.assign({ __n:k.n, __key:k.key }, st) : null; }).filter(Boolean);
@@ -810,8 +821,8 @@
       pyView:'list', pyLs:0, pyAns:{}, pyGain:'', pyIni:'b', pyInfo:null, typOpen:false, typIn:'', qmode:'test', qi:0, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false, wrListen:false,
       gdone:false, grdone:false, tdone:false, ldone:false, spokeToday:false, webCredited:false,
       plv:0, pstop:'', pu:{}, pl:null, plNote:'', plAlt:'', acctEdit:false,
-      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, aiMisOpen:null,
-      woff:0, wsort:'weak', wfilter:'all', wdelta:{}, wrated:{}, gfq:0, gfpick:null, shround:0, shbusy:false, shrec:'idle', shurl:'', shnote:'',
+      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, aiMisOpen:null, spr:null,
+      woff:0, wsort:'weak', wfilter:'all', wdelta:{}, wrated:{}, gfq:0, gfpick:null, shround:0, shbusy:false, shrec:'idle', shurl:'', shnote:'', shcurve:null,
       wmode:'topic', wmist:false, wtmenu:false, wgopen:null, wtq:'', whub:0, wtopic:0, wcover:'all', wpeek:{}, jyPlay:'', jyPlayStamp:false, wopptab:'all', wlearned:{}, wreveal:{}, wex:{}, wexn:{}, exams:[], exm:null, aiDays:{}, syncKeys:prefGet('syncKeys', false) === true, aiVoiceOnly:AICFG.voiceOnly !== false, handsFree:AICFG.handsFree === true, lsnLvl:lsnLvl(), lsnAuto:lsnAuto(), lsnNote:'', memOn:memOn(), memFacts:memFacts().slice(), aiTyping:false, ttsMode:ttsModeNow(), ttsVoice:ttsVoiceNow(), ttsNote:'', ttsBusy:false, aiOn:aiReadyNow(), aiProvider:aiProviderNow(), aiModel:AICFG.model || 'claude-haiku-5-5', aiTab:aiProviderNow(), aliOn:!!aliCfg().key, aliKeyInput:'', aliWsInput:aliCfg().ws || '', aliModelInput:aliCfg().model || 'qwen-flash', aliNote:'', aliTesting:false, aiTesting:false, syncTesting:false, frTesting:false, asrMode:asrModeNow(), asrBusy:false, aiKeyInput:'', aiNote:'', aiMode:!HAS_SCRIPTS, aim:[], aiBusy:false, aiErr:'', aiInput:'', aiListen:false, aiAlts:[], aiScn:-1, syncOn:!!SYNCCFG.token, syncAt:SYNCCFG.at || 0, syncInput:'', syncBusy:false, syncMsg:'', syncBad:false,
       lmode:'dict', dclip:0, drecent:[], dplays:0, drate:1, dmin:0, drung:null, gm:{ view:'hub' }, dtyped:'', dchecked:false, dmarks:[], dreveal:0, mtyped:'', mchecked:false, mbusy:false, mres:null, merr:'', mpeek:0, mmix:false, mbest:{},
       tidx:null, tpick:null, tright:0, ttotal:0, tmode:'one', say:null, sayRight:0, sayTotal:0, t2idx:null, t2a:null, t2b:null, t2right:0, t2total:0,
@@ -1432,6 +1443,69 @@
     const o = JSON.parse(text.slice(i, j + 1));
     const v = ['pass', 'close', 'fix'].indexOf(o.verdict) >= 0 ? o.verdict : 'fix';
     return { verdict:v, line:o.line === 2 ? 2 : 1, reason:typeof o.reason === 'string' ? o.reason.slice(0, 240) : '' };
+  }
+
+  // ---------- P2 Fluency sprint (6 Dec): one topic, said three times in 90, 60 and 45 seconds ----------
+  // The rounds are recorded and written down by the recogniser (Qwen through the shared AI or an own key, cut into pieces of at most 25 s in
+  // pauses, ShanluSpeak.cuts; else the browser's own); the counts are Chinese characters a minute and different words (ShanluSpeak.counts).
+  // After the third round the AI gives one short note. History: person pref sprint = { runs:[{ d, t, c:[cpm x3], w:[words x3] }] (last 60), best }.
+  const SPRINT_SECS = [90, 60, 45];
+  const SPRINT_TOPICS = [
+    { id:'weekend', lv:1, en:'Your weekend', ideas:['Where did you go?', 'Who were you with?', 'What did you eat?'] },
+    { id:'family', lv:1, en:'Your family', ideas:['Who is in your family?', 'What do they do?', 'Where do they live?'] },
+    { id:'food', lv:1, en:'Food you like', ideas:['What do you like to eat?', 'What do you cook?', 'What don\'t you like?'] },
+    { id:'today', lv:1, en:'Your day today', ideas:['When did you get up?', 'What did you do?', 'What will you do tonight?'] },
+    { id:'home', lv:1, en:'Your home', ideas:['Where is it?', 'How many rooms?', 'What do you like about it?'] },
+    { id:'work', lv:1, en:'Your work or studies', ideas:['What do you do?', 'Where?', 'Do you like it?'] },
+    { id:'friend', lv:2, en:'A good friend', ideas:['How did you meet?', 'What are they like?', 'What do you do together?'] },
+    { id:'shop', lv:2, en:'Shopping', ideas:['Where do you shop?', 'What did you buy last?', 'Online or in a shop?'] },
+    { id:'weather', lv:2, en:'Weather and seasons', ideas:['What is the weather like now?', 'Your favourite season?', 'What do you do when it rains?'] },
+    { id:'hobby', lv:2, en:'Your hobbies', ideas:['What do you do in your free time?', 'Since when?', 'How often?'] },
+    { id:'phone', lv:2, en:'Your phone', ideas:['What do you use it for?', 'How many hours a day?', 'Which apps?'] },
+    { id:'trip', lv:3, en:'A trip you took', ideas:['Where and when?', 'How did you get there?', 'What was the best part?'] },
+    { id:'morning', lv:3, en:'Your morning routine', ideas:['What do you do first?', 'Breakfast?', 'How do you get to work?'] },
+    { id:'show', lv:3, en:'A film or show you like', ideas:['What is it about?', 'Why do you like it?', 'Who would you recommend it to?'] },
+    { id:'city', lv:3, en:'Your city', ideas:['What is it known for?', 'Good and bad points?', 'Where would you take a visitor?'] },
+    { id:'chinese', lv:3, en:'Learning Chinese', ideas:['Why are you learning it?', 'What is hard?', 'What helps you most?'] },
+    { id:'plans', lv:3, en:'Plans for next week', ideas:['What are you going to do?', 'With whom?', 'What are you looking forward to?'] },
+    { id:'sport', lv:3, en:'Sport and exercise', ideas:['What do you play or do?', 'How often?', 'Is it good for you?'] },
+    { id:'problem', lv:4, en:'A problem you solved', ideas:['What happened?', 'What did you do?', 'What did you learn?'] },
+    { id:'change', lv:4, en:'Something you want to change in your life', ideas:['What is it?', 'Why?', 'What is your first step?'] },
+    { id:'tech', lv:4, en:'Technology in daily life', ideas:['What do you use every day?', 'Good sides?', 'Bad sides?'] },
+    { id:'memory', lv:4, en:'A day you will never forget', ideas:['When was it?', 'What happened?', 'How did you feel?'] },
+    { id:'country', lv:5, en:'City or countryside?', ideas:['Where would you rather live?', 'Why?', 'What would you miss?'] },
+    { id:'advice', lv:5, en:'Advice for a new learner of Chinese', ideas:['What should they do first?', 'What should they avoid?', 'How much time a day?'] }
+  ];
+  const SPRINT_SYSTEM = [
+    'A learner of Mandarin (HSK 1 to 5) did a fluency exercise: they talked about one topic three times, for 90, 60 and 45 seconds. You get the topic and what a speech recogniser wrote down for each round.',
+    'The recogniser may slip (characters that sound the same, missing punctuation): never count those against the learner.',
+    'Give ONE short note that would help most next time: a mistake they repeated, a more natural way to say something they said, or a word or pattern that would let them say more. Include one short Chinese example with pinyin. Be honest and specific; no general praise.',
+    'Reply with JSON only: {"note":"one or two sentences in plain English, with the Chinese example"}'
+  ].join('\n');
+  async function sprintNoteAI(topic, texts) {
+    const user = 'Topic: ' + topic + '\n' + texts.map((t, i) => 'Round ' + (i + 1) + ' (' + SPRINT_SECS[i] + ' s): ' + (t || '(nothing heard)')).join('\n');
+    let text = '';
+    if (AICFG.key) {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 25000);
+      let res;
+      try {
+        res = await fetch('https://api.anthropic.com/v1/messages', { method:'POST', signal:ctl.signal,
+          headers:{ 'x-api-key':AICFG.key, 'anthropic-version':'2023-06-01', 'anthropic-dangerous-direct-browser-access':'true', 'content-type':'application/json' },
+          body:JSON.stringify({ model:'claude-sonnet-5-5', max_tokens:250, system:SPRINT_SYSTEM, messages:[{ role:'user', content:user }] }) });
+      } catch (e) { throw new Error('could not reach the AI'); } finally { clearTimeout(tm); }
+      if (!res.ok) throw new Error('the AI service answered ' + res.status);
+      const d = await res.json(); text = (d.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
+    } else if (aliUsable()) {
+      const body = { model:'qwen-plus', max_tokens:250, messages:[{ role:'system', content:SPRINT_SYSTEM }, { role:'user', content:user }], response_format:{ type:'json_object' } };
+      let data;
+      try { data = await aliPost(body, 'chat'); }
+      catch (e) { if (e.status === 400 && /response_format|json/i.test(e.detail || '')) { delete body.response_format; data = await aliPost(body, 'chat'); } else throw e; }
+      text = aiText(data);
+    } else throw new Error('no AI is set up');
+    const i = text.indexOf('{'), j = text.lastIndexOf('}');
+    if (i < 0 || j <= i) throw new Error('the reply was not in the expected format');
+    const o = JSON.parse(text.slice(i, j + 1));
+    return typeof o.note === 'string' ? o.note.slice(0, 400) : '';
   }
 
   // ---------- Listening lab, Meaning: hear a clip, say what it means in English, the AI checks it ----------
@@ -2376,7 +2450,17 @@
           const act = Object.assign({}, S.activity); act[t] = true;
           const keys = Object.keys(act).sort();
           while (keys.length > 60) delete act[keys.shift()];
-          patch = Object.assign({}, patch, { activity:act, streak:S.lastActive === daysAgo(1) ? S.streak + 1 : 1, lastActive:t });
+          // the streak goes by the person's last study day on any level (each level keeps its own copy), and shields cover missed days (H1)
+          let last = S.lastActive || '', base = S.streak || 0;
+          try { readAllStores().forEach(st => { if (st.lastActive && st.lastActive > last) { last = st.lastActive; base = st.streak || 0; } else if (st.lastActive && st.lastActive === last) base = Math.max(base, st.streak || 0); }); } catch (e) {}
+          let streak = 1; const sh = shieldGet(); let shCh = false, earned = false;
+          if (last === t) streak = Math.max(1, base);   // already studied today, on another level
+          else if (last === daysAgo(1)) streak = base + 1;
+          else if (last && base > 0) { const miss = missedSince(last, t); if (miss <= sh.n) { streak = base + 1; for (let k = miss; k >= 1; k--) sh.used.push(daysAgo(k)); sh.n -= miss; shCh = true; } }
+          if (last !== t && streak % SHIELD_EVERY === 0 && sh.e !== streak && sh.n < SHIELD_MAX) { sh.n++; sh.e = streak; shCh = earned = true; }
+          if (shCh) { sh.used = sh.used.slice(-30); prefSet('shield', sh); }
+          if (earned) { const n = sh.n; setTimeout(() => { this.setState({ msQueue:(this.state.msQueue || []).concat([{ icon:'🛡️', title:'Streak shield earned', desc:streak + ' days in a row. If you miss a day, a shield keeps your streak going (you hold ' + n + ').' }]) }); this.msArm(); }, 0); }
+          patch = Object.assign({}, patch, { activity:act, streak, lastActive:t });
         }
       }
       // enough XP for another Journey stop: the XP pill glows (see jyView) and a small note says so for a few seconds
@@ -2803,10 +2887,12 @@
       this.go(this.lastSub[id] || first);
     };
     go = (screen) => {
-      { const grp = { mistakes:'review', path:'learn', library:'learn', games:'learn', grammar:'learn', gtrack:'learn', pinyin:'learn', web:'learn', words:'learn', exam:'learn', review:'review', greview:'review', testlobby:'review', listen:'talk', speak:'talk', journey:'journey' }[screen]; if (grp) this.lastSub[grp] = ({ words:'library', grammar:'library', gtrack:'library', web:'library', pinyin:'library', exam:'path' })[screen] || screen; }
+      { const grp = { mistakes:'review', path:'learn', library:'learn', games:'learn', grammar:'learn', gtrack:'learn', pinyin:'learn', web:'learn', words:'learn', exam:'learn', review:'review', greview:'review', testlobby:'review', listen:'talk', speak:'talk', sprint:'talk', journey:'journey' }[screen]; if (grp) this.lastSub[grp] = ({ words:'library', grammar:'library', gtrack:'library', web:'library', pinyin:'library', exam:'path' })[screen] || screen; }
       { const sv = prefGet('sv', {}); if ((sv[screen] || 0) < 4) prefSet('sv', Object.assign({}, sv, { [screen]:(sv[screen] || 0) + 1 })); }   // how many times each page was opened: a page's one-line description fades after a few visits
       if (screen === 'guide' && !onbRead().g) this.onbSet({ g:Date.now() });
       if (screen === 'journey') { otherXp(true); this.jyEnsure(); this.friendsRefresh(false); }
+      if (screen !== 'sprint') this.sprAbort();   // leaving a sprint round part-way drops it
+      if (screen === 'sprint' && !this.state.spr) this.setState({ spr:this.sprFresh() });
       if ((screen === 'voice' || screen === 'speak') && FR && FR.identity()) this.relayCheck();
       this.setState(screen === 'path' ? { screen, pstop:'', plNote:'', plAlt:'' } : screen === 'review' && this.state.screen !== 'review' && !this.state.qchecked ? { screen, qpicked:[] } : { screen });   // (a grammar anchor card must not start with another screen's tiles picked) try { window.scrollTo(0, 0); } catch (e) {}
       if (screen === 'speak' && !HAS_SCRIPTS) { const S = this.state; if (S.aiOn && !S.aim.length && !S.aiBusy) this.aiStart(S.aiScn); }   // no scripts at this level: go straight to the AI conversation
@@ -5191,7 +5277,7 @@
     achMetrics() {
       const S = this.state; const today = ymd(new Date());
       const started = (w) => !!w && DIMS.some(k => w[k] && w[k].s > 0);
-      const m = { streak:(S.lastActive === today || S.lastActive === daysAgo(1)) ? S.streak : 0, words:memOf(S.ws).words, lessons:LESSONS.filter(L => (S.gres[L.id] || 0) >= 80).length,
+      const m = { streak:(S.lastActive === today || S.lastActive === daysAgo(1) || (S.lastActive && streakCovered(S.lastActive, today))) ? S.streak : 0, words:memOf(S.ws).words, lessons:LESSONS.filter(L => (S.gres[L.id] || 0) >= 80).length,
         gmastered:Object.keys(S.gpt || {}).filter(id => gptInfo(S.gpt[id]).mastered).length, exams:LVL.passedList(S.exams || []) ? 1 : 0, gwrote:0, topic:false, goalRun:0, lv:{}, ev:{}, frMembers:0, frLeader:false, jy:this.jyCounts(), pathStops:0, pathUnits:0, pathLevels:0, fullDay:false, pyDone:0, pyTotal:0, meanings:0, scenes:0, scenesAll:false, clips:0, hubs:0 };
       let words = 0, lessons = 0, gm = 0, scenesSaved = 0, clipsSaved = 0, hubsSaved = 0;
       for (let n = 1; n <= LVL.MAX_LEVEL; n++) {
@@ -5621,6 +5707,132 @@
         spkHasHint:!done && !nomic && sp.hint < 2, spkShowSkip:!done && !nomic && sp.st !== 'rec' && sp.st !== 'busy', spkCanNext:done || nomic, spkHintText:sp.hint === 0 ? 'Show pinyin' : 'Show the line',
         spkErr:sp.err, spkHasErr:!!sp.err, spkSay:this.spkSay, spkHint:this.spkHint, spkHear:this.spkHear, spkNext:() => this.spkNext(false), spkSkip:this.spkSkip,
         spkNextCls:done && right ? 'pri' : '', spkNoMicText:'This browser cannot listen. Say the line out loud, compare it with the line above, then go on.'
+      };
+    };
+
+    // ----- P2 Fluency sprint (see SPRINT_TOPICS) -----
+    sprFresh = (keepTopic, avoid) => {
+      const runs = ((prefGet('sprint', {}) || {}).runs) || [];
+      const recent = runs.slice(-5).map(r => r.t);
+      const fit = SPRINT_TOPICS.filter(t => t.lv <= TOPL);
+      const pool = fit.filter(t => recent.indexOf(t.id) < 0 && t.id !== avoid);
+      const L = pool.length ? pool : fit.filter(t => t.id !== avoid);
+      const t = keepTopic || (L[Math.floor(Math.random() * L.length)] || SPRINT_TOPICS[0]).id;
+      return { t, r:0, st:'idle', rounds:[], err:'', note:'', noteSt:'', left:SPRINT_SECS[0], gain:0, best:false };
+    };
+    sprNow = () => this.state.spr || this.sprFresh();
+    sprPut = (patch) => this.setState({ spr:Object.assign({}, this.sprNow(), patch) });
+    sprNewTopic = () => { const p = this.sprNow(); if (p.st !== 'idle' || p.r > 0) return; this.setState({ spr:this.sprFresh(null, p.t) }); };
+    sprAgain = (same) => { const p = this.sprNow(); this.setState({ spr:same ? this.sprFresh(p.t) : this.sprFresh(null, p.t) }); };
+    sprDone = () => { if (this.sprEnd) this.sprEnd(); };   // a tap: end the round early (the time so far counts)
+    sprAbort = () => { if (this.sprKill) this.sprKill(); };
+    sprStart = () => {
+      const p = this.sprNow(); if (p.st !== 'idle' || p.r >= 3) return;
+      this.ttsUnlock(); this.stopNative();
+      const secs = SPRINT_SECS[p.r];
+      const fake = window.SHANLU_SPRINT_FAKE;   // tests: what the recogniser writes down for round r
+      if (fake != null) { this.sprPut({ st:'rec', left:secs, err:'' }); this.sprEnd = () => { this.sprEnd = null; this.sprGot(typeof fake === 'function' ? fake(p.r) : String(fake), window.SHANLU_SPRINT_SECS || secs); }; this.sprKill = () => { this.sprEnd = null; this.sprPut({ st:'idle' }); }; return; }
+      if (aliUsable()) { this.sprRecord(secs); return; }
+      if (window.webkitSpeechRecognition || window.SpeechRecognition) { this.sprRecog(secs); return; }
+      this.sprPut({ err:'This browser cannot listen, so the sprint cannot count your words here. Try Chrome or Safari, or turn on the shared AI.' });
+    };
+    // the round's clock: ticks the time left and ends the round when it runs out
+    sprClock = (secs, end) => {
+      const t0 = Date.now();
+      const timer = setInterval(() => { const left = secs - (Date.now() - t0) / 1000; if (left <= 0) { clearInterval(timer); end(secs); } else this.sprPut({ left }); }, 250);
+      return { stop:() => clearInterval(timer), took:() => Math.min(secs, (Date.now() - t0) / 1000) };
+    };
+    sprRecord = async (secs) => {
+      let stream;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
+      catch (e) { this.sprPut({ err:'The microphone is blocked. Allow microphone access for this site in the browser.' }); return; }
+      let actx = null, node = null, done = false;
+      const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext; actx = new AC(); if (actx.resume) { try { await actx.resume(); } catch (e) {} }
+        const rate = actx.sampleRate; const src = actx.createMediaStreamSource(stream);
+        const parts = []; let total = 0;
+        node = actx.createScriptProcessor(4096, 1, 1);
+        node.onaudioprocess = (e) => { const d = e.inputBuffer.getChannelData(0); parts.push(new Float32Array(d)); total += d.length; };
+        const mute = actx.createGain(); mute.gain.value = 0; src.connect(node); node.connect(mute); mute.connect(actx.destination);
+        const finish = async (took) => {
+          if (done) return; done = true; clk.stop(); this.sprEnd = null; this.sprKill = null;
+          const pcm = new Float32Array(total); let o = 0; parts.forEach(x => { pcm.set(x, o); o += x.length; }); release();
+          this.sprPut({ st:'busy', left:0 });
+          try {
+            const p16 = to16k(pcm, rate); const texts = [];
+            for (const c of window.ShanluSpeak.cuts(p16, 16000, 25, 17)) { if (c[1] - c[0] < 16000 * 0.5) continue; texts.push(await aliTranscribe(wavBase64(p16.subarray(c[0], c[1]), 16000))); }
+            this.sprGot(texts.join(''), took);
+          } catch (e) { this.sprPut({ st:'idle', err:'The recording could not be written down (' + ((e && e.message) || 'an error') + '). Try the round again.' }); }
+        };
+        const clk = this.sprClock(secs, finish);
+        this.sprEnd = () => finish(clk.took());
+        this.sprKill = () => { if (done) return; done = true; clk.stop(); release(); this.sprEnd = null; this.sprKill = null; this.sprPut({ st:'idle', left:secs }); };
+        this.sprPut({ st:'rec', left:secs, err:'' });
+      } catch (e) { release(); this.sprPut({ st:'idle', err:'The microphone could not start.' }); }
+    };
+    // no Qwen: the browser's recogniser listens for the whole round (it is restarted if it stops at a pause)
+    sprRecog = (secs) => {
+      const SR = window.webkitSpeechRecognition || window.SpeechRecognition;
+      let said = '', live = '', done = false, r = null;
+      const mk = () => {
+        r = new SR(); r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true;
+        r.onresult = (e) => { live = ''; for (let i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) said += e.results[i][0].transcript; else live += e.results[i][0].transcript; } };
+        r.onerror = (ev) => { if (ev && (ev.error === 'not-allowed' || ev.error === 'service-not-allowed')) { kill(); this.sprPut({ err:'The microphone is blocked. Allow microphone access for this site in the browser.' }); } };
+        r.onend = () => { if (!done) { try { mk(); r.start(); } catch (e) {} } };
+      };
+      const finish = (took) => { if (done) return; done = true; clk.stop(); this.sprEnd = null; this.sprKill = null; try { r.stop(); } catch (e) {} setTimeout(() => this.sprGot(said + live, took), 700); };
+      const kill = () => { if (done) return; done = true; clk.stop(); this.sprEnd = null; this.sprKill = null; try { r.abort(); } catch (e) {} this.sprPut({ st:'idle', left:secs }); };
+      const clk = this.sprClock(secs, finish);
+      this.sprEnd = () => finish(clk.took()); this.sprKill = kill;
+      try { mk(); r.start(); this.sprPut({ st:'rec', left:secs, err:'' }); } catch (e) { kill(); this.sprPut({ err:'The microphone could not start.' }); }
+    };
+    sprGot = (text, took) => {
+      const p = this.sprNow(); const c = window.ShanluSpeak.counts(text);
+      if (!c.chars) { this.sprPut({ st:'idle', left:SPRINT_SECS[p.r], err:'I could not make out any Chinese in that round. Try it again.' }); return; }
+      const secs = Math.max(5, took);
+      const round = { secs:Math.round(secs), chars:c.chars, words:c.words, cpm:Math.round(c.chars / secs * 60), text:String(text || '').trim() };
+      const r = p.r + 1; const gain = 5 + (r === 3 ? 5 : 0);
+      const S = this.state;
+      this.setState({ spr:Object.assign({}, p, { rounds:p.rounds.concat([round]), r, st:r >= 3 ? 'done' : 'idle', left:r < 3 ? SPRINT_SECS[r] : 0, gain:p.gain + gain, err:'' }), xp:S.xp + gain, dayXp:S.dayXp + gain });
+      if (r >= 3) this.sprFinish();
+    };
+    sprFinish = () => {
+      const p = this.sprNow(); const t = SPRINT_TOPICS.find(x => x.id === p.t) || SPRINT_TOPICS[0];
+      const h = Object.assign({ runs:[], best:0 }, prefGet('sprint', {}) || {});
+      const top = Math.max.apply(null, p.rounds.map(x => x.cpm));
+      const runs = (h.runs || []).concat([{ d:ymd(new Date()), t:p.t, c:p.rounds.map(x => x.cpm), w:p.rounds.map(x => x.words) }]).slice(-60);
+      const isBest = top > (h.best || 0) && (h.runs || []).length > 0;
+      prefSet('sprint', { runs, best:Math.max(h.best || 0, top) });
+      this.sprPut({ best:isBest });
+      if (!(aiReadyNow() || typeof window.SHANLU_SPRINT_NOTE === 'function')) return;
+      this.sprPut({ noteSt:'busy' });
+      const ask = typeof window.SHANLU_SPRINT_NOTE === 'function' ? Promise.resolve(window.SHANLU_SPRINT_NOTE(t.en, p.rounds.map(x => x.text))) : sprintNoteAI(t.en, p.rounds.map(x => x.text));
+      ask.then(note => { if ((this.state.spr || {}).t === p.t && this.state.spr.r >= 3) this.sprPut({ note:note || '', noteSt:'done' }); })
+        .catch(e => { if ((this.state.spr || {}).r >= 3) this.sprPut({ noteSt:'err', note:'' }); });
+    };
+    sprVals = (S) => {
+      if (S.screen !== 'sprint') return { isSprint:false, sprIdeas:[], sprRounds:[] };
+      const p = S.spr || this.sprFresh(); const t = SPRINT_TOPICS.find(x => x.id === p.t) || SPRINT_TOPICS[0];
+      const done = p.r >= 3; const secs = SPRINT_SECS[Math.min(p.r, 2)];
+      const C = 2 * Math.PI * 44; const left = p.st === 'rec' ? Math.max(0, p.left) : secs;
+      const h = prefGet('sprint', {}) || {}; const runs = (h.runs || []).slice(-20);
+      const tops = runs.map(r => Math.max.apply(null, r.c));
+      const hi = Math.max(60, Math.max.apply(null, tops.concat([0])) * 1.15);
+      const pts = tops.map((v, i) => [10 + (tops.length > 1 ? i * 300 / (tops.length - 1) : 150), 110 - v / hi * 100]);
+      const path = pts.map((q, i) => (i ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('');
+      const growth = p.rounds.length >= 2 ? p.rounds[p.rounds.length - 1].cpm - p.rounds[0].cpm : 0;
+      return {
+        isSprint:true, sprTopic:t.en, sprIdeas:t.ideas.map(x => ({ t:x })), sprKick:done ? 'Fluency sprint · done' : 'Fluency sprint · round ' + (p.r + 1) + ' of 3 · ' + secs + ' seconds',
+        sprNotDone:!done, sprIdle:!done && p.st === 'idle', sprRec:p.st === 'rec', sprRecCls:p.st === 'rec' ? 'on' : '', sprBusy:p.st === 'busy', sprDoneAll:done, sprCanNew:p.r === 0 && p.st === 'idle',
+        sprLeft:String(Math.ceil(left)), sprDash:C.toFixed(1), sprOff:(C * (1 - left / secs)).toFixed(1), sprStartText:'Start round ' + (p.r + 1),
+        sprTip:p.r === 0 ? 'Talk about the topic for the whole time. Keep going even when it is not perfect: pauses and simple words are fine.' : 'Same topic again, in less time. Say the same things, faster and smoother.',
+        sprRounds:p.rounds.map((x, i) => ({ head:'Round ' + (i + 1) + ' · ' + x.secs + ' s', cpm:x.cpm + ' characters a minute', words:x.words + ' different words', text:x.text })),
+        sprHasRounds:p.rounds.length > 0,
+        sprSum:done ? (growth > 0 ? 'You got ' + growth + ' characters a minute faster from round 1 to round 3.' : 'Round 3 was not faster than round 1 this time. That happens; it gets easier with the same topic.') + ' +' + p.gain + ' coins.' : '',
+        sprBest:done && !!p.best, sprNoteBusy:p.noteSt === 'busy', sprHasNote:!!p.note, sprNote:p.note ? 'AI: ' + p.note : '', sprNoteErr:p.noteSt === 'err',
+        sprHasHist:tops.length >= 2, sprHistPath:path, sprHistDots:pts.map(q => ({ x:q[0].toFixed(1), y:q[1].toFixed(1) })), sprHistText:'Your fastest round, the last ' + tops.length + ' sprints (best ever: ' + (h.best || 0) + ' a minute)',
+        sprErr:p.err, sprHasErr:!!p.err, sprStart:this.sprStart, sprDoneFn:this.sprDone, sprNewTopic:this.sprNewTopic, sprSame:() => this.sprAgain(true), sprOther:() => this.sprAgain(false)
       };
     };
 
@@ -6684,7 +6896,7 @@
       if (S.shround >= 3) return;
       this.shReset();
       const n = S.shround + 1;
-      const patch = { shround:n, shrec:'idle', shurl:'', shnote:'' };
+      const patch = { shround:n, shrec:'idle', shurl:'', shnote:'', shcurve:null };
       if (n >= 3) { patch.xp = S.xp + 6; patch.dayXp = S.dayXp + 6; }
       this.setState(patch);
     };
@@ -6707,7 +6919,7 @@
         if (this.shCtx.resume) this.shCtx.resume().catch(() => {});
       } catch (e) {}
       const clip = CLIPS[S.dclip]; if (!clip) return;
-      this.setState({ shrec:'wait', shurl:'', shnote:'' });
+      this.setState({ shrec:'wait', shurl:'', shnote:'', shcurve:null });
       this.sayAi(clip.zh, 'clip', S.drate, () => { if (this.state.shrec === 'wait' && CLIPS[this.state.dclip] === clip) this.shRecord(clip); });
     };
     shRecord = async (clip) => {
@@ -6738,8 +6950,13 @@
           if (why === 'drop') return;
           if (!heard) { this.setState({ shrec:'idle', shnote:'I did not hear you. Check the microphone, then tap the button and say it right after the clip.' }); return; }
           const pcm = new Float32Array(total); let o = 0; parts.forEach(p => { pcm.set(p, o); o += p.length; });
-          const url = 'data:audio/wav;base64,' + wavBase64(shTidy(to16k(pcm, rate), 16000), 16000);
-          this.setState({ shrec:'done', shurl:url, shnote:'' });
+          const tidy = shTidy(to16k(pcm, rate), 16000);
+          const url = 'data:audio/wav;base64,' + wavBase64(tidy, 16000);
+          // H2 (6 Dec): your pitch across the sentence, drawn over the recording's (no verdict: tones are judged per word, not per sentence)
+          // (analysed as one piece: only the curve is used, and pitch.js cuts syllables for one- and two-syllable words only)
+          let mine = null; try { const P = window.ShanluPitch; const r = P && P.analyse(window.SHANLU_SH_PCM || tidy, 16000, 1); if (r && r.ok) mine = r.curve; } catch (e) {}
+          this.setState({ shrec:'done', shurl:url, shnote:'', shcurve:mine });
+          this.shModel(clip);
           this.shBoth();
         };
         const timer = setInterval(() => {
@@ -6751,6 +6968,25 @@
       } catch (e) { release(); this.setState({ shrec:'idle', shnote:'The microphone could not start here. Say it out loud and tap I said it.' }); }
     };
     shDone = () => { if (this.shStop) this.shStop('hand'); };
+    // H2: the clip's own pitch curve, from its recording (decoded once per clip and kept for this visit; tests can set window.SHANLU_SH_MODEL)
+    shModels = {};
+    shModel = async (clip) => {
+      if (!clip || this.shModels[clip.zh] !== undefined) return;
+      this.shModels[clip.zh] = null;
+      try {
+        const P = window.ShanluPitch; if (!P) return;
+        let ch, rate;
+        if (window.SHANLU_SH_MODEL) { ch = window.SHANLU_SH_MODEL.pcm; rate = window.SHANLU_SH_MODEL.rate; }
+        else {
+          const f = this.nativeFile(clip.zh); if (!f || !this.shCtx) return;
+          const buf = await (await fetch(f)).arrayBuffer();
+          const ab = await new Promise((res, rej) => { const pr = this.shCtx.decodeAudioData(buf, res, rej); if (pr && pr.then) pr.then(res, rej); });
+          ch = ab.getChannelData(0); rate = ab.sampleRate;
+        }
+        const r = P.analyse(ch, rate, 1);
+        if (r.ok) { this.shModels[clip.zh] = r.curve; this.setState({ vtick:(this.state.vtick || 0) + 1 }); }
+      } catch (e) {}
+    };
     // the clip, then your try, back to back
     shBoth = () => {
       const S = this.state; const clip = CLIPS[S.dclip]; if (!clip || !S.shurl) return;
@@ -6771,7 +7007,7 @@
     };
     // a new random clip (see pickClip); `reset` clears the dictation box
     newClip = (extra) => { const S = this.state; const i = pickClip(S.clipBest, S.drecent); this.shReset(); this.setState(Object.assign({ dclip:i, drecent:(S.drecent || []).concat([i]).slice(-8), dmin:0, dnz:0, drung:null, dvoice:this.pickVoiceTag(CLIPS[i]) }, extra || {})); };
-    shadowNext = () => { this.newClip({ shround:0, shrec:'idle', shurl:'', shnote:'' }); };
+    shadowNext = () => { this.newClip({ shround:0, shrec:'idle', shurl:'', shnote:'', shcurve:null }); };
 
     // ----- listening lab -----
     playClip = () => {
@@ -7375,7 +7611,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         familiar:infos.filter(i => i.lv === 'familiar' || i.lv === 'strong').length,
         learning:infos.filter(i => i.lv === 'learning').length
       };
-      const streakShown = (S.lastActive === today || S.lastActive === daysAgo(1)) ? S.streak : 0;
+      const streakShown = (S.lastActive === today || S.lastActive === daysAgo(1) || (S.lastActive && streakCovered(S.lastActive, today))) ? S.streak : 0;   // H1: a gap your shields cover keeps it
+      const shNow = shieldGet(); const shUsed = {}; shNow.used.forEach(d => { shUsed[d] = true; });
 
       // the end-of-session celebration: how it went, in words that fit
       const rc = S.rcounts || {}; const rcN = (rc.again || 0) + (rc.hard || 0) + (rc.good || 0) + (rc.easy || 0);
@@ -7421,10 +7658,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const obSoundsShow = false;
       const startDoneShow = onbOn && onb.s === 'done' && onb.v !== 'path' && onb.d === ymd(new Date()) && S.rcomplete;   // the end of the first session: what to do next
       // phones: five tabs, each opening a section whose screens are one tap away in a strip under the header
-      const GROUPS = [['home', ['home']], ['learn', ['path', 'library', 'games']], ['review', ['review', 'greview', 'testlobby', 'mistakes']], ['talk', ['listen', 'speak']], ['journey', ['journey']]];
+      const GROUPS = [['home', ['home']], ['learn', ['path', 'library', 'games']], ['review', ['review', 'greview', 'testlobby', 'mistakes']], ['talk', ['listen', 'speak', 'sprint']], ['journey', ['journey']]];
       const SUBOF = { words:'library', grammar:'library', gtrack:'library', web:'library', pinyin:'library', exam:'path' };   // pages reached from another page of the same tab: that page stays lit
       const BRANCH = ['acct', 'friends', 'ach', 'voice', 'guide'];   // reached from the Account page (the avatar) or the quiet "You" links, not from a tab
-      const SUBLABEL = { path:'Path', library:'Library', games:'Games', review:'Words', greview:'Grammar', testlobby:'Test', mistakes:'Mistakes', listen:'Listening', speak:'Speaking', home:'Today', journey:'Journey' };
+      const SUBLABEL = { path:'Path', library:'Library', games:'Games', review:'Words', greview:'Grammar', testlobby:'Test', mistakes:'Mistakes', listen:'Listening', speak:'Speaking', sprint:'Sprint', home:'Today', journey:'Journey' };
       const curScreen = S.screen === 'quiz' ? (S.qmode === 'greview' ? 'greview' : isG(S.qmode) ? 'grammar' : 'testlobby') : S.screen === 'plesson' || S.screen === 'passage' ? 'path' : S.screen;
       const hlScreen = SUBOF[curScreen] || curScreen;
       const navGroup = BRANCH.indexOf(curScreen) >= 0 ? '' : (GROUPS.find(g => g[1].indexOf(hlScreen) >= 0) || GROUPS[0])[0];
@@ -7502,6 +7739,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         mistakes:['Your mistakes', 'Wrong answers from Review, the Path and tests land here. Practise them, ask the AI about them, and put away the ones you have got.'],
         testlobby:[LVN + ' test', 'Mixed questions from the words you have started, so you are recalling words, not just recognizing them.'],
         grammar:['Grammar', ALL ? LESSONS.length + ' lessons from every unlocked level, one at a time.' : LV === 1 ? LESSONS.length + ' lessons that cover the HSK 1 grammar outline, one at a time.' : LESSONS.length + ' lessons on the grammar of the ' + LVN + ' words, one at a time.'],
+        sprint:['Fluency sprint', 'One topic, three times: 90, 60, then 45 seconds. Saying the same things again in less time is how known words become fast words.'],
         speak:['Speaking practice', HAS_SCRIPTS ? 'Say a short conversation out loud.' : 'Talk with Mingming, the AI conversation partner.'],
         exam:[ALL ? 'Level exams' : LVN + ' level exam', ALL ? 'Each exam belongs to one level.' : EXAMBANK ? (LV < LVL.MAX_LEVEL ? 'Pass every section to climb to HSK ' + (LV + 1) + '.' : 'Pass every section to earn the ' + LVN + ' seal.') : 'Not built yet for ' + LVN + '.'],
         path:['Your path', 'Words and grammar in order, from the basics up. The next stop is always one tap away.'],
@@ -7528,7 +7766,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const week = ['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((l, i) => {
         const d = new Date(now); d.setDate(now.getDate() - dow + i);
         const key = ymd(d);
-        return { l, cls:S.activity[key] ? 'd' : (key === today ? 't' : ''), img:artUri('lantern', S.activity[key] ? 'on' : 'off') };
+        const sh = !S.activity[key] && !!shUsed[key];   // H1: a day a streak shield covered
+        return { l, cls:S.activity[key] ? 'd' : sh ? 'sh' : (key === today ? 't' : ''), img:artUri('lantern', S.activity[key] ? 'on' : 'off'), sh, lan:!sh };
       });
 
       // home
@@ -8052,7 +8291,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         acctMiniCls:inBranch ? 'on' : '', hasBack:inBranch && curScreen !== 'acct',
         hasSubnav:subnavItems.length > 1,
         // Talk: Speaking's two modes (practice script, Talk with AI) are their own items here, so a phone shows one row instead of two stacked pill bars
-        subnav:(navGroup === 'talk' && HAS_SCRIPTS ? [['listen', 'Listening'], ['speak', 'Speaking'], ['speakai', 'Talk with AI']] : subnavItems).map(o => {
+        subnav:(navGroup === 'talk' && HAS_SCRIPTS ? [['listen', 'Listening'], ['speak', 'Speaking'], ['speakai', 'Talk with AI'], ['sprint', 'Sprint']] : subnavItems).map(o => {
           const n = o[0] === 'review' ? wordsDueN : o[0] === 'greview' ? grvDue : 0;
           const aiNow = hlScreen === 'speak' && !!S.aiMode;
           const on = o[0] === 'speakai' ? aiNow : o[0] === 'speak' ? hlScreen === 'speak' && !aiNow : hlScreen === o[0];
@@ -8165,6 +8404,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         shStartLabel:S.shrec === 'wait' ? 'Listen…' : S.shurl ? 'Try it again' : 'Hear it, then say it',
         shStartCls:(S.shurl ? '' : 'pri') + (S.shrec === 'wait' ? ' on' : ''), shStartOff:S.shrec === 'wait' || S.shrec === 'rec',
         shRecOn:S.shrec === 'rec', shHasMine:!!S.shurl && S.shrec !== 'rec' && S.shrec !== 'wait',
+        shHasCurve:!!S.shurl && !!S.shcurve && S.shrec !== 'rec' && S.shrec !== 'wait', shMinePath:S.shcurve ? sayPath(S.shcurve) : '', shModelPath:this.shModels[shClip.zh] ? sayPath(this.shModels[shClip.zh]) : '', shModelOn:!!this.shModels[shClip.zh],
+        shCurveNote:this.shModels[shClip.zh] ? 'Solid: you. Dashed: the recording. Higher is a higher pitch; each line is centred on its own voice, so a deep and a high voice line up. Look for where yours stays flat or goes the other way.' : 'Solid: you. Higher is a higher pitch. (The recording\'s line appears once it has loaded.)',
         shPlayNote:S.shrec === 'play' ? (S.playing === 'shy' ? 'Now you…' : 'The clip first…') : 'Compare: the clip, then you. Listen for the tones and the rhythm.',
         shHasNote:!!S.shnote, shNote:S.shnote,
         shRateOpts:[0.6].concat(RUNGS).map(r => ({ label:rungX(r), cls:S.drate === r ? 'on' : '', fn:() => this.setState({ drate:r }) })),
@@ -8224,7 +8465,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         toneLine:S.tpick === null ? '' : (S.tpick === S.tidx ? 'Right. ' : 'Not quite. ') + 'That was ' + TONES[S.tidx].py + ': ' + TONES[S.tidx].label.toLowerCase() + '.',
         hasToneStats:S.ttotal > 0, toneStats:S.tright + ' of ' + S.ttotal + ' right',
         weak, hasWeak:weak.length > 0, noWeak:weak.length === 0, phrases,
-        overall, streak:streakShown, streakText:streakShown + (streakShown === 1 ? ' day' : ' days'), xpText:S.xp.toLocaleString('en-US'), dayXp:S.dayXp,
+        overall, streak:streakShown, streakText:streakShown + (streakShown === 1 ? ' day' : ' days'), shieldOn:shNow.n > 0, shieldN:String(shNow.n), shieldTip:shNow.n === 1 ? 'You hold 1 streak shield: a missed day is covered. Every 7 days in a row earns one (2 at most).' : 'You hold ' + shNow.n + ' streak shields: up to ' + shNow.n + ' missed days are covered. Every 7 days in a row earns one (2 at most).', xpText:S.xp.toLocaleString('en-US'), dayXp:S.dayXp,
         memText:memNow.words.toLocaleString('en-US') + ' in memory', memTip:'Words in memory counts each word you have started by its recall chance right now, so it rises when you learn and review and falls if reviews slide. Average recall is over the words you started. The bars show your minutes on each of the last 7 days.',
         memShow:memNow.words > 0,   // N5: no 0 / 0% / 0 min on day one; the card appears with the first word in memory
         memInfo:!!S.memInfo, memInfoTog:() => this.setState({ memInfo:!S.memInfo }),
@@ -8393,7 +8634,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         aiSitLabel:S.aiScn >= 0 && SCEN[S.aiScn] ? SCEN[S.aiScn].title : 'Free chat', aiPickOpen:!!S.aiPick, aiPickToggle:() => this.setState({ aiPick:!this.state.aiPick }), aiPickClose:() => this.setState({ aiPick:false }), aiSitImg:scnImg(aiSceneOf(S)),
         spShowPy:S.spy, spShowEn:S.sen, spQCls2:S.sq && !S.sq.done && !S.sdone ? 'sp-qmode' : '',
         spNeedRate, spRateG:() => this.spRate('g'), spRateP:() => this.spRate('p'), spRateL:() => this.spRate('l'), spSlow:this.spSlow, spHearNow:() => { const k = S.sturn; const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); if (l) this.say(l.zh, 'ai' + k); },
-        ...this.spQVals(S, sc), ...this.spkVals(S), ...this.roleVals(S),
+        ...this.spQVals(S, sc), ...this.spkVals(S), ...this.roleVals(S), ...this.sprVals(S),
         msgs, typing:false, canTalk, sdone:S.sdone, target, goals, wchips, scenarios, chatGlyph:sc.glyph, chatTitle:sc.title, chatSub:sc.sub, turnsText:turns + ' turns',
         shint:S.shint, noHint:!S.shint, toggleHint:() => this.setState({ shint:!this.state.shint }),
         zhCls:S.szh ? 'on' : '', pyCls:S.spy ? 'on' : '', enCls:S.sen ? 'on' : '', listenOnly:!S.szh && !S.spy && !S.sen,
@@ -8462,7 +8703,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { scen:() => SCEN, prefSet, prefGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { scen:() => SCEN, prefSet, prefGet, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

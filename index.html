@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=e68b40df12 data/hsk3-words.js?v=75012fb646 data/hsk3-grammar.js?v=b49e190f08 data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=2c08eaa1d4 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=83118bfc91 data/hsk4-words.js?v=8092d12410 data/hsk4-grammar.js?v=721c933e56 data/hsk4-webs.js?v=3b1ebf51a4 data/hsk4-speak.js?v=f5a957fc86 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=9799c042fb data/hsk5-words.js?v=b77ce1d40c data/hsk5-grammar.js?v=0f59d606f8 data/hsk5-webs.js?v=66961c4c7d data/hsk5-speak.js?v=8eb6f63d69 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=8cc3a1f816 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=797f813e8f">
-<meta name="shanlu-version" content="cabc0f1af0">
+<meta name="shanlu-version" content="9350d79def">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=183e550265">
+<link rel="stylesheet" href="styles.css?v=306727982f">
 </head>
 <body>
 <div id="app"></div>
@@ -107,7 +107,7 @@
     <div class="stats">
       <div class="lvmenu"><button type="button" class="pill lvbtn" aria-haspopup="true" aria-expanded="{{lvMenuOpen}}" data-on-click="{{lvMenuToggle}}">{{lvLabel}}<svg class="ic lvcaret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         <sc-if value="{{lvMenuOpen}}" hint-placeholder-val="{{ false }}"><div class="lvpanel" role="menu" aria-label="Levels"><div class="lvh">Levels</div><sc-for list="{{lvItems}}" as="o" hint-placeholder-count="3"><button type="button" role="menuitem" class="lvitem {{o.cls}}" data-on-click="{{o.fn}}"><span class="lvn">{{o.label}}</span><span class="lvs">{{o.sub}}</span></button></sc-for></div></sc-if></div>
-      <button type="button" class="pill fl" title="Back to Today" data-on-click="{{goStreak}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1.1 3.4 5 5.3 5 9.9a5 5 0 0 1-10 0c0-1.8.8-3 1.8-4.1.2 1.6 1.1 2.5 2.1 2.7C10.3 8.5 11 5.5 12 2.5z"/></svg>{{streakText}}</button>
+      <button type="button" class="pill fl" title="Back to Today" data-on-click="{{goStreak}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1.1 3.4 5 5.3 5 9.9a5 5 0 0 1-10 0c0-1.8.8-3 1.8-4.1.2 1.6 1.1 2.5 2.1 2.7C10.3 8.5 11 5.5 12 2.5z"/></svg>{{streakText}}<sc-if value="{{shieldOn}}" hint-placeholder-val="{{ false }}"><span class="shd" title="{{shieldTip}}" aria-label="{{shieldTip}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.6v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9v-6z"/></svg>{{shieldN}}</span></sc-if></button>
       <button type="button" class="{{xpPillCls}}" title="{{xpTip}}" data-on-click="{{goJourney}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="5.4"/></svg>{{xpTotalText}}<span class="pw"> coins</span></button>
       <button type="button" class="pill askpill" title="Ask the AI about this screen" aria-label="Ask the AI about this screen" data-on-click="{{askBtn}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8.5A1.5 1.5 0 0 1 19 17h-7.5L7 20.5V17H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5z"/><path d="M10 9.6a2.1 2.1 0 1 1 3 1.9c-.6.3-1 .8-1 1.5"/><path d="M12 14.6v.1"/></svg><span>Ask</span></button>
     </div>
@@ -467,7 +467,7 @@
       <img class="th-ming" src="{{mingWave}}" alt="" width="104" height="109">
       <div class="th-t"><div lang="zh-Hans" class="th-zh zh">{{greetZh}}</div><div class="th-py">{{greetPy}} · {{greetEn}}</div></div>
       <div class="th-lan" role="img" aria-label="Days you studied this week">
-        <sc-for list="{{week}}" as="d" hint-placeholder-count="7"><span class="lan {{d.cls}}"><img src="{{d.img}}" alt="" width="26" height="38"><i>{{d.l}}</i></span></sc-for>
+        <sc-for list="{{week}}" as="d" hint-placeholder-count="7"><span class="lan {{d.cls}}"><sc-if value="{{d.lan}}" hint-placeholder-val="{{ true }}"><img src="{{d.img}}" alt="" width="26" height="38"></sc-if><sc-if value="{{d.sh}}" hint-placeholder-val="{{ false }}"><svg class="lan-sh" viewBox="0 0 26 38" width="26" height="38" role="img" aria-label="Covered by a streak shield"><path d="M13 9l8 3v7c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-7z"/><path d="M9.5 19l2.5 2.5 4.5-5"/></svg></sc-if><i>{{d.l}}</i></span></sc-for>
       </div>
     </div>
   </section>
@@ -1680,6 +1680,50 @@
       </div>
     </div>
   </div>
+  </sc-if>
+
+  <!-- P2 FLUENCY SPRINT -->
+  <sc-if value="{{isSprint}}" hint-placeholder-val="{{ false }}">
+    <section class="card spr">
+      <div class="kick">{{sprKick}}</div>
+      <h2 class="h2 spr-topic">{{sprTopic}}</h2>
+      <ul class="spr-ideas"><sc-for list="{{sprIdeas}}" as="i" hint-placeholder-count="3"><li>{{i.t}}</li></sc-for></ul>
+      <sc-if value="{{sprNotDone}}" hint-placeholder-val="{{ true }}">
+        <div class="spr-clock">
+          <svg viewBox="0 0 100 100" class="spr-ring {{sprRecCls}}" aria-hidden="true"><circle cx="50" cy="50" r="44" class="spr-bg"/><circle cx="50" cy="50" r="44" class="spr-fg" style="stroke-dasharray:{{sprDash}};stroke-dashoffset:{{sprOff}}"/></svg>
+          <div class="spr-left" aria-live="off"><b>{{sprLeft}}</b><span>seconds</span></div>
+        </div>
+        <p class="muted spr-tip">{{sprTip}}</p>
+        <div class="spr-btns">
+          <sc-if value="{{sprCanNew}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn sm" data-on-click="{{sprNewTopic}}">Another topic</button></sc-if>
+          <sc-if value="{{sprIdle}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn pri big spr-go" data-on-click="{{sprStart}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>{{sprStartText}}</button></sc-if>
+          <sc-if value="{{sprRec}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn pri big spr-go rec" data-on-click="{{sprDoneFn}}">Listening… tap to finish early</button></sc-if>
+          <sc-if value="{{sprBusy}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn big spr-go" disabled>Writing down what you said…</button></sc-if>
+        </div>
+      </sc-if>
+      <sc-if value="{{sprHasErr}}" hint-placeholder-val="{{ false }}"><p class="spk-err" role="alert">{{sprErr}}</p></sc-if>
+      <sc-if value="{{sprHasRounds}}" hint-placeholder-val="{{ false }}">
+        <div class="spr-rounds">
+          <sc-for list="{{sprRounds}}" as="r" hint-placeholder-count="1"><details class="spr-round"><summary><b>{{r.head}}</b><span>{{r.cpm}}</span><span class="muted">{{r.words}}</span></summary><p lang="zh-Hans" class="zh spr-text">{{r.text}}</p></details></sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{sprDoneAll}}" hint-placeholder-val="{{ false }}">
+        <div class="spr-sum">
+          <sc-if value="{{sprBest}}" hint-placeholder-val="{{ false }}"><p class="spr-best">New personal best!</p></sc-if>
+          <p style="margin:0">{{sprSum}}</p>
+          <sc-if value="{{sprNoteBusy}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:0">The AI is reading your rounds…</p></sc-if>
+          <sc-if value="{{sprHasNote}}" hint-placeholder-val="{{ false }}"><p class="spr-note">{{sprNote}}</p></sc-if>
+          <sc-if value="{{sprNoteErr}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:0">The AI could not read your rounds this time.</p></sc-if>
+          <div class="spr-btns"><button type="button" class="btn" data-on-click="{{sprSame}}">Same topic again</button><button type="button" class="btn pri" data-on-click="{{sprOther}}">New topic</button></div>
+        </div>
+      </sc-if>
+      <sc-if value="{{sprHasHist}}" hint-placeholder-val="{{ false }}">
+        <div class="spr-hist">
+          <svg viewBox="0 0 320 120" class="spr-chart" role="img" aria-label="{{sprHistText}}"><path class="spr-base" d="M10 110H310"/><path class="spr-line" d="{{sprHistPath}}"/><sc-for list="{{sprHistDots}}" as="d" hint-placeholder-count="2"><circle cx="{{d.x}}" cy="{{d.y}}" r="3" class="spr-dot"/></sc-for></svg>
+          <p class="muted" style="margin:0;font-size:13px">{{sprHistText}}</p>
+        </div>
+      </sc-if>
+    </section>
   </sc-if>
 
   <!-- SPEAK -->
@@ -3088,6 +3132,16 @@
               <div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn sm" data-on-click="{{shBoth}}">Hear both again</button><button class="btn sm" data-on-click="{{shMine}}">Just me</button></div>
             </div>
           </sc-if>
+          <sc-if value="{{shHasCurve}}" hint-placeholder-val="{{ false }}">
+            <div class="sh-pitch">
+              <svg class="say-chart" viewBox="0 0 320 140" role="img" aria-label="Your pitch across the sentence (solid) and the recording's (dashed)">
+                <path class="say-mid" d="M10 70H310"/>
+                <sc-if value="{{shModelOn}}" hint-placeholder-val="{{ false }}"><path class="say-model" d="{{shModelPath}}"/></sc-if>
+                <path class="say-mine" d="{{shMinePath}}"/>
+              </svg>
+              <p class="muted" style="margin:0;font-size:13px">{{shCurveNote}}</p>
+            </div>
+          </sc-if>
           <sc-if value="{{shHasNote}}" hint-placeholder-val="{{ false }}"><p class="m-err" role="alert">{{shNote}}</p></sc-if>
           <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
             <sc-if value="{{shMic}}" hint-placeholder-val="{{ true }}"><button class="btn big {{shStartCls}}" disabled="{{shStartOff}}" data-on-click="{{shStart}}">{{shStartLabel}}</button></sc-if>
@@ -3899,8 +3953,8 @@
 <script defer src="data/games.js?v=39ad1d104a"></script>
 <script defer src="data/confusers.js?v=2d21e34783"></script>
 <script defer src="data/path.js?v=64ef43dcc8"></script>
-<script defer src="speakcheck.js?v=7653b8e70d"></script>
+<script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=e825f5ad4a"></script>
+<script defer src="app.js?v=161ee16138"></script>
 </body>
 </html>

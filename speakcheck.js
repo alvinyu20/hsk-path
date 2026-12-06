@@ -115,7 +115,36 @@
     });
   }
 
-  const api = { judge, best, numbers, readInt, gram };
+  // P2 (fluency sprint): cut a long recording into pieces of at most maxSec seconds for the recogniser (the shared AI takes about 35 s of
+  // audio a request). Each cut goes at the quietest 100 ms between minSec and maxSec into the piece, so it falls in a pause, not in a word.
+  // Returns [[start, end], ...] sample positions covering the whole recording.
+  function cuts(pcm, rate, maxSec, minSec) {
+    const n = pcm.length, max = Math.round(maxSec * rate), min = Math.round((minSec || maxSec * 0.7) * rate), win = Math.round(rate * 0.1);
+    const out = []; let at = 0;
+    while (n - at > max) {
+      let best = at + max, bestE = Infinity;
+      for (let k = at + min; k + win <= at + max; k += Math.round(win / 2)) {
+        let e = 0; for (let i = k; i < k + win; i += 4) e += pcm[i] * pcm[i];
+        if (e < bestE) { bestE = e; best = k + Math.round(win / 2); }
+      }
+      out.push([at, best]); at = best;
+    }
+    out.push([at, n]);
+    return out;
+  }
+  // P2: Chinese characters, and different words (the browser's word cutter where there is one, else different characters)
+  function counts(text) {
+    const t = numbers(text); const han = Array.from(t).filter(isHan);
+    let words = 0;
+    try {
+      const Seg = typeof Intl !== 'undefined' && Intl.Segmenter;
+      if (Seg) { const seen = {}; Array.from(new Seg('zh', { granularity:'word' }).segment(t)).forEach(x => { if (x.isWordLike && /[\u3400-\u9fff]/.test(x.segment)) seen[x.segment] = 1; }); words = Object.keys(seen).length; }
+    } catch (e) { words = 0; }
+    if (!words) words = Object.keys(han.reduce((o, c) => { o[c] = 1; return o; }, {})).length;
+    return { chars:han.length, words };
+  }
+
+  const api = { judge, best, numbers, readInt, gram, cuts, counts };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.ShanluSpeak = api;
 })(typeof window !== 'undefined' ? window : this);

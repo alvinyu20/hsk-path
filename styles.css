@@ -4595,3 +4595,38 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .mis-d .zh{font-size:18px}
 .mis-offrow{font-size:14px;justify-content:space-between}
 .spk-why{font-size:14.5px;margin-top:3px;line-height:1.35}
+/* H1 streak shields: a small count in the streak pill, and a shield in the week strip on a day one covered */
+.shd{display:inline-flex;align-items:center;gap:1px;margin-left:6px;padding-left:6px;border-left:1px solid var(--line);font-weight:700}
+.shd .ic{width:14px;height:14px}
+.lan-sh{display:block;margin:0 auto}
+.lan-sh path{fill:none;stroke:var(--jade,#2f8f6b);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.lan-sh path:first-child{fill:var(--jade-soft)}
+/* P2 Fluency sprint */
+.spr{display:flex;flex-direction:column;gap:10px}
+.spr-topic{margin:0;font-size:26px}
+.spr-ideas{margin:0;padding-left:20px;color:var(--muted);font-size:15.5px;line-height:1.45}
+.spr-clock{position:relative;width:150px;height:150px;margin:4px auto}
+.spr-ring{width:150px;height:150px;transform:rotate(-90deg)}
+.spr-ring circle{fill:none;stroke-width:7}
+.spr-bg{stroke:var(--line)}
+.spr-fg{stroke:var(--ink);stroke-linecap:round;transition:stroke-dashoffset .25s linear}
+.spr-ring.on .spr-fg{stroke:var(--seal)}
+.spr-left{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.spr-left b{font:700 40px/1 'Bricolage Grotesque',sans-serif}
+.spr-left span{font-size:13px;color:var(--muted)}
+.spr-tip{margin:0;text-align:center;font-size:15px}
+.spr-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.spr-go{display:inline-flex;align-items:center;gap:8px;min-width:200px;justify-content:center}
+.spr-go.rec{background:var(--seal);color:var(--on-seal);border-color:transparent;animation:spkpulse 1.2s ease-in-out infinite}
+.spr-rounds{display:flex;flex-direction:column;gap:6px}
+.spr-round{border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.spr-round summary{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;cursor:pointer;list-style:none}
+.spr-round summary::-webkit-details-marker{display:none}
+.spr-text{margin:6px 0 0;font-size:18px;line-height:1.5}
+.spr-sum{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:var(--panel2)}
+.spr-best{margin:0;font-weight:700;color:var(--seal)}
+.spr-note{margin:0;font-size:15.5px;line-height:1.45}
+.spr-chart{width:100%;max-width:420px;height:auto;display:block}
+.spr-base{stroke:var(--line);stroke-width:1}
+.spr-line{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.spr-dot{fill:var(--ink)}

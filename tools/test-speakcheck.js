@@ -29,5 +29,17 @@ check(b.i === 1 && b.v === 'right', 'with two lines to choose from, the one that
 check(C.best('我要五个', ['我要五个。', '我要十个。']).i === 0, 'and the first when that one was said');
 check(C.best('', ['我要五个。']).v === 'miss', 'best with nothing heard is not quite');
 
+// P2: long recordings are cut in pauses, never longer than the limit
+{
+  const rate = 1000, pcm = new Float32Array(rate * 90).map((x, i) => (Math.floor(i / rate) % 7 === 6 ? 0 : Math.sin(i)));   // a 1 s pause every 7 s
+  const cs = C.cuts(pcm, rate, 25, 17);
+  check(cs.length >= 4 && cs.length <= 6 && cs[0][0] === 0 && cs[cs.length - 1][1] === pcm.length && cs.every((c, i) => c[1] - c[0] <= 25 * rate && (i === 0 || c[0] === cs[i - 1][1])), '90 s is cut into 4-6 pieces of at most 25 s that join up: ' + JSON.stringify(cs.map(c => [c[0] / rate, c[1] / rate])));
+  check(cs.slice(0, -1).every(c => Math.floor(c[1] / rate) % 7 === 6), 'every cut falls in a pause');
+  check(C.cuts(new Float32Array(rate * 20), rate, 25, 17).length === 1, 'a short recording is one piece');
+}
+const ct = C.counts('我周末去了公园。公园很大，我很喜欢。');
+check(ct.chars === 15 && ct.words > 0 && ct.words < 15, 'counts: 15 characters and fewer different words (' + ct.words + ')');
+check(C.counts('我有3个').chars === 4, 'digits count as the characters they are read as');
+
 if (failures) { console.log(failures + ' check(s) failed'); process.exit(1); }
 console.log('speak check tests passed');
