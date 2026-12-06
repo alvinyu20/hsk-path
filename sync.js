@@ -319,7 +319,19 @@
     });
     return { v, at: maxNum(a.at, b.at) };
   }
-  const PREF_MERGE = { jy: mergeJourney, mistakes: mergeMist, lapse: mergeLapse, glapse: mergeLapse, flag: mergeFlag, gan: mergeGan };
+  // P1 can-do stamps (pref 'cando', v = { unit: { t first stamped, d, n times passed, l last } }): the first stamp's day stays, the counts add up as the larger
+  function mergeCando(a, b) {
+    if (!isObj(a) || !isObj(a.v) || !isObj(b) || !isObj(b.v)) return lww(a, b);
+    const v = {};
+    Object.keys(a.v).concat(Object.keys(b.v)).sort().forEach(k => {
+      const x = a.v[k], y = b.v[k];
+      if (!isObj(x) || !isObj(y)) { v[k] = isObj(x) ? x : y; return; }
+      const f = (+y.t || 0) && (+y.t || 0) < (+x.t || Infinity) ? y : x;
+      v[k] = { t: f.t, d: f.d, n: Math.max(+x.n || 1, +y.n || 1), l: Math.max(+x.l || 0, +y.l || 0) };
+    });
+    return { v, at: maxNum(a.at, b.at) };
+  }
+  const PREF_MERGE = { cando: mergeCando, jy: mergeJourney, mistakes: mergeMist, lapse: mergeLapse, glapse: mergeLapse, flag: mergeFlag, gan: mergeGan };
   const factKey = (t) => String(t || '').trim().toLowerCase();
   function mergePerson(a, b) {
     a = isObj(a) ? a : {}; b = isObj(b) ? b : {};

@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=e68b40df12 data/hsk3-words.js?v=75012fb646 data/hsk3-grammar.js?v=b49e190f08 data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=2c08eaa1d4 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=83118bfc91 data/hsk4-words.js?v=8092d12410 data/hsk4-grammar.js?v=721c933e56 data/hsk4-webs.js?v=3b1ebf51a4 data/hsk4-speak.js?v=f5a957fc86 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=9799c042fb data/hsk5-words.js?v=b77ce1d40c data/hsk5-grammar.js?v=0f59d606f8 data/hsk5-webs.js?v=66961c4c7d data/hsk5-speak.js?v=8eb6f63d69 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=8cc3a1f816 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=797f813e8f">
-<meta name="shanlu-version" content="9350d79def">
+<meta name="shanlu-version" content="f89366be62">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=306727982f">
+<link rel="stylesheet" href="styles.css?v=a5bc170adc">
 </head>
 <body>
 <div id="app"></div>
@@ -34,6 +34,10 @@
   <symbol id="jic-lantern" viewBox="-14 -14 28 28"><path d="M0 -10V-7M-4 -7H4M-5.5 4Q-7 -2 -4 -7H4Q7 -2 5.5 4Z" fill="#E2574A" stroke="#14212A" stroke-width="1.2" stroke-linejoin="round"/><path d="M-4 4H4V6H-4ZM0 6V10" stroke="#14212A" stroke-width="1.1"/></symbol>
 </defs></svg>
 <div class="app {{themeCls}} {{focusCls}} {{scrCls}}">
+<svg class="cd-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+  <path id="cd-top" d="M 11.5 50 A 38.5 38.5 0 0 1 88.5 50"/><path id="cd-bot" d="M 7 50 A 43 43 0 0 0 93 50"/>
+  <filter id="cd-ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.3" numOctaves="3" seed="9" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 2.05" result="mask"/><feComposite in="d" in2="mask" operator="in"/></filter>
+</defs></svg>
 
 <aside class="side">
   <button type="button" class="brand" data-on-click="{{goHome}}">
@@ -1682,6 +1686,54 @@
   </div>
   </sc-if>
 
+  <!-- P1 CAN-DO BOOK -->
+  <sc-if value="{{isCando}}" hint-placeholder-val="{{ false }}">
+    <section class="cd {{cdLvCls}}">
+      <header class="cd-head">
+        <span lang="zh-Hans" class="cd-head-seal zh" aria-hidden="true">我能</span>
+        <div class="cd-head-b">
+          <div class="kick">My can-do book</div>
+          <div class="cd-count"><b>{{cdHave}}</b><span>/ {{cdTotal}}</span></div>
+          <div class="cd-bar" aria-hidden="true"><i style="{{cdBar}}"></i></div>
+          <p class="muted">{{cdLine}}</p>
+        </div>
+      </header>
+      <div class="cd-tabs" role="tablist" aria-label="Level">
+        <sc-for list="{{cdTabs}}" as="t" hint-placeholder-count="5"><button type="button" role="tab" class="cd-tab {{t.cls}}" aria-selected="{{t.on}}" data-on-click="{{t.fn}}"><b>{{t.label}}</b><span>{{t.n}}</span></button></sc-for>
+      </div>
+      <div class="cd-page">
+        <div class="cd-page-h"><b>{{cdLvHead}}</b><span class="muted">{{cdLvSub}}</span></div>
+        <div class="cd-grid">
+          <sc-for list="{{cdCells}}" as="c" hint-placeholder-count="9">
+            <button type="button" class="cd-cell {{c.cls}}" aria-label="{{c.aria}}" data-on-click="{{c.pick}}">
+              <span class="cd-cell-st" style="{{c.tilt}}"><svg class="cd-st" viewBox="0 0 100 100" aria-hidden="true"><g class="cd-ink"><circle cx="50" cy="50" r="46" class="cd-o"/><circle cx="50" cy="50" r="35.5" class="cd-i"/><text class="cd-tx"><textPath href="#cd-top" startOffset="50%" text-anchor="middle">{{c.top}}</textPath></text><text class="cd-tx"><textPath href="#cd-bot" startOffset="50%" text-anchor="middle">{{c.date}}</textPath></text><circle cx="9" cy="50" r="1.5" class="cd-dot"/><circle cx="91" cy="50" r="1.5" class="cd-dot"/><text x="50" y="52" class="cd-g" text-anchor="middle" dominant-baseline="central">{{c.glyph}}</text></g></svg></span>
+              <span class="cd-cell-n">{{c.n}}</span>
+              <span class="cd-cell-can">{{c.can}}</span>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+      <sc-if value="{{cdSheet}}" hint-placeholder-val="{{ false }}">
+      <div class="sit-wrap cd-wrap" role="dialog" aria-modal="true" aria-label="{{cdSheetCan}}">
+        <button type="button" class="sit-scrim" aria-label="Close" data-on-click="{{cdSheetClose}}"></button>
+        <div class="sit-sheet cd-sheet {{cdSheetCls}}">
+          <div class="cd-sheet-top">
+            <span class="cd-sheet-st" style="{{cdSheetTilt}}"><svg class="cd-st" viewBox="0 0 100 100" aria-hidden="true"><g class="cd-ink"><circle cx="50" cy="50" r="46" class="cd-o"/><circle cx="50" cy="50" r="35.5" class="cd-i"/><text class="cd-tx"><textPath href="#cd-top" startOffset="50%" text-anchor="middle">{{cdSheetTop}}</textPath></text><text class="cd-tx"><textPath href="#cd-bot" startOffset="50%" text-anchor="middle">{{cdSheetDate}}</textPath></text><circle cx="9" cy="50" r="1.5" class="cd-dot"/><circle cx="91" cy="50" r="1.5" class="cd-dot"/><text x="50" y="52" class="cd-g" text-anchor="middle" dominant-baseline="central">{{cdSheetGlyph}}</text></g></svg></span>
+            <div><div class="kick">{{cdSheetKick}}</div><h2 class="h2">{{cdSheetCan}}</h2><span class="muted cd-sheet-meta">{{cdSheetMeta}}</span></div>
+          </div>
+          <p class="cd-sit">{{cdSheetSit}}</p>
+          <ul class="cd-goals"><sc-for list="{{cdSheetGoals}}" as="g" hint-placeholder-count="3"><li>{{g.t}}</li></sc-for></ul>
+          <div class="fin-btns">
+            <sc-if value="{{cdSheetCan2}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn pri" data-on-click="{{cdSheetGo}}">{{cdSheetBtn}}</button></sc-if>
+            <sc-if value="{{cdSheetLocked}}" hint-placeholder-val="{{ false }}"><span class="muted">This level is not open yet.</span></sc-if>
+            <button type="button" class="btn" data-on-click="{{cdSheetClose}}">Close</button>
+          </div>
+        </div>
+      </div>
+      </sc-if>
+    </section>
+  </sc-if>
+
   <!-- P2 FLUENCY SPRINT -->
   <sc-if value="{{isSprint}}" hint-placeholder-val="{{ false }}">
     <section class="card spr">
@@ -1937,6 +1989,16 @@
         </div>
         <sc-if value="{{aiMisHasOpen}}" hint-placeholder-val="{{ false }}"><div class="mis-d"><span class="muted">{{aiMisOpenTag}}</span> <span lang="zh-Hans" class="zh">{{aiMisOpenZh}}</span> <span class="py">{{aiMisOpenPy}}</span> <span>{{aiMisOpenEn}}</span></div></sc-if>
       </sc-if>
+      <sc-if value="{{finOn}}" hint-placeholder-val="{{ false }}">
+        <div class="fnl-bar {{finLvCls}}" role="group" aria-label="Chapter finale goals">
+          <span lang="zh-Hans" class="fin-seal zh" aria-hidden="true">{{finGlyph}}</span>
+          <div class="fnl-bar-b">
+            <span class="fin-k">Finale goals · {{finCount}}</span>
+            <div class="fin-goals"><sc-for list="{{finGoals}}" as="g" hint-placeholder-count="3"><span class="fin-goal {{g.cls}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>{{g.t}}</span></sc-for></div>
+          </div>
+          <button type="button" class="linkbtn fin-end" data-on-click="{{finFinish}}">Finish</button>
+        </div>
+      </sc-if>
       <sc-if value="{{aiMisOffShow}}" hint-placeholder-val="{{ false }}"><div class="mis mis-offrow"><span class="muted">Chat missions are off.</span><button type="button" class="linkbtn" data-on-click="{{aiMisTurnOn}}">Turn on</button></div></sc-if>
       <div class="stage" style="{{aiStageStyle}}" aria-hidden="true"></div>
       <div class="msgs">
@@ -1997,6 +2059,37 @@
         <sc-if value="{{aiNotVo}}" hint-placeholder-val="{{ true }}"><p class="muted" style="margin:0;font-size:14.5px">Tap Speak and talk at a normal pace: it keeps listening through short pauses and stops by itself after a moment (or tap again to stop). What it hears lands in the box: check it, fix it if needed, then press Send. Pinyin comes from this site's own word list. The AI can make mistakes too.</p></sc-if>
       </div>
     </section>
+    <sc-if value="{{finEndOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="sit-wrap fin-wrap" role="dialog" aria-modal="true" aria-label="Finish the finale">
+      <button type="button" class="sit-scrim" aria-label="Keep going" data-on-click="{{finStay}}"></button>
+      <div class="sit-sheet fin-sheet {{finLvCls}}">
+        <div class="kick">{{finKick}}</div>
+        <h2 class="h2">{{finEndHead}}</h2>
+        <p class="muted">The stamp needs all three. Keep chatting and Mingming will give you another chance, or start the role-play again.</p>
+        <ul class="fin-list"><sc-for list="{{finEndList}}" as="g" hint-placeholder-count="3"><li class="{{g.cls}}"><span class="fin-tag">{{g.tag}}</span>{{g.t}}</li></sc-for></ul>
+        <div class="fin-btns">
+          <button type="button" class="btn pri" data-on-click="{{finStay}}">Keep chatting</button>
+          <button type="button" class="btn" data-on-click="{{finEndAgain}}">Start again</button>
+          <button type="button" class="linkbtn" data-on-click="{{finEndQuit}}">Back to the Path</button>
+        </div>
+      </div>
+    </div>
+    </sc-if>
+    <sc-if value="{{finWonOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="fin-won {{finWonLvCls}}" role="dialog" aria-modal="true" aria-label="{{finWonHead}} {{finWonCan}}">
+      <div class="fin-won-card">
+        <div class="fin-won-paper"><div class="fin-won-st" style="{{finWonTilt}}"><svg class="cd-st got" viewBox="0 0 100 100" aria-hidden="true"><g class="cd-ink"><circle cx="50" cy="50" r="46" class="cd-o"/><circle cx="50" cy="50" r="35.5" class="cd-i"/><text class="cd-tx"><textPath href="#cd-top" startOffset="50%" text-anchor="middle">{{finWonTop}}</textPath></text><text class="cd-tx"><textPath href="#cd-bot" startOffset="50%" text-anchor="middle">{{finWonDate}}</textPath></text><circle cx="9" cy="50" r="1.5" class="cd-dot"/><circle cx="91" cy="50" r="1.5" class="cd-dot"/><text x="50" y="52" class="cd-g" text-anchor="middle" dominant-baseline="central">{{finWonGlyph}}</text></g></svg></div></div>
+        <div class="kick">{{finWonHead}}</div>
+        <h2 class="h2 fin-won-can">{{finWonCan}}</h2>
+        <p class="muted">{{finWonSub}}</p>
+        <div class="fin-btns">
+          <button type="button" class="btn pri" data-on-click="{{finWonBook}}">See my can-do book</button>
+          <button type="button" class="btn" data-on-click="{{finWonPath}}">Back to the Path</button>
+          <button type="button" class="linkbtn" data-on-click="{{finWonStay}}">Keep chatting</button>
+        </div>
+      </div>
+    </div>
+    </sc-if>
     <sc-if value="{{aiPickOpen}}" hint-placeholder-val="{{ false }}">
     <div class="sit-wrap" role="dialog" aria-modal="true" aria-label="Pick a situation">
       <button type="button" class="sit-scrim" aria-label="Close" data-on-click="{{aiPickClose}}"></button>
@@ -2103,6 +2196,17 @@
                 </div>
               </sc-for>
             </div>
+            <sc-if value="{{u.hasFin}}" hint-placeholder-val="{{ false }}">
+            <div class="pth-fin {{u.fin.cls}}">
+              <button type="button" class="pth-fin-st" style="{{u.fin.tilt}}" aria-label="{{u.fin.can}}: open the can-do book" data-on-click="{{u.fin.book}}"><svg class="cd-st" viewBox="0 0 100 100" aria-hidden="true"><g class="cd-ink"><circle cx="50" cy="50" r="46" class="cd-o"/><circle cx="50" cy="50" r="35.5" class="cd-i"/><text x="50" y="52" class="cd-g" text-anchor="middle" dominant-baseline="central">{{u.fin.glyph}}</text></g></svg></button>
+              <div class="pth-fin-b">
+                <span class="pth-fin-k">{{u.fin.kick}}</span>
+                <b>{{u.fin.can}}</b>
+                <span class="muted">{{u.fin.sub}}</span>
+                <button type="button" class="btn pth-fin-go" data-on-click="{{u.fin.go}}">{{u.fin.btn}}</button>
+              </div>
+            </div>
+            </sc-if>
           </sc-if>
         </section>
         </div>
@@ -3927,7 +4031,7 @@
 <script defer src="data/hsk5-preview.js?v=7cc0706b86"></script>
 <script defer src="ascent.js?v=d2ca2a4903"></script>
 <script defer src="secrets.js?v=abc49c1923"></script>
-<script defer src="sync.js?v=2826b85054"></script>
+<script defer src="sync.js?v=f26238ee81"></script>
 <script defer src="data/audio-manifest.js?v=7534900d04"></script>
 <script defer src="audiolist.js?v=bba834ddb7"></script>
 <script defer src="noise.js?v=8dabf13048"></script>
@@ -3953,8 +4057,9 @@
 <script defer src="data/games.js?v=39ad1d104a"></script>
 <script defer src="data/confusers.js?v=2d21e34783"></script>
 <script defer src="data/path.js?v=64ef43dcc8"></script>
+<script defer src="data/finales.js?v=180ddbdff0"></script>
 <script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=161ee16138"></script>
+<script defer src="app.js?v=3c836bd286"></script>
 </body>
 </html>

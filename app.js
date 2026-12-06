@@ -821,7 +821,7 @@
       pyView:'list', pyLs:0, pyAns:{}, pyGain:'', pyIni:'b', pyInfo:null, typOpen:false, typIn:'', qmode:'test', qi:0, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false, wrListen:false,
       gdone:false, grdone:false, tdone:false, ldone:false, spokeToday:false, webCredited:false,
       plv:0, pstop:'', pu:{}, pl:null, plNote:'', plAlt:'', acctEdit:false,
-      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, aiMisOpen:null, spr:null,
+      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, finEnd:false, finWon:null, cdLv:null, cdSel:null, aiMisOpen:null, spr:null,
       woff:0, wsort:'weak', wfilter:'all', wdelta:{}, wrated:{}, gfq:0, gfpick:null, shround:0, shbusy:false, shrec:'idle', shurl:'', shnote:'', shcurve:null,
       wmode:'topic', wmist:false, wtmenu:false, wgopen:null, wtq:'', whub:0, wtopic:0, wcover:'all', wpeek:{}, jyPlay:'', jyPlayStamp:false, wopptab:'all', wlearned:{}, wreveal:{}, wex:{}, wexn:{}, exams:[], exm:null, aiDays:{}, syncKeys:prefGet('syncKeys', false) === true, aiVoiceOnly:AICFG.voiceOnly !== false, handsFree:AICFG.handsFree === true, lsnLvl:lsnLvl(), lsnAuto:lsnAuto(), lsnNote:'', memOn:memOn(), memFacts:memFacts().slice(), aiTyping:false, ttsMode:ttsModeNow(), ttsVoice:ttsVoiceNow(), ttsNote:'', ttsBusy:false, aiOn:aiReadyNow(), aiProvider:aiProviderNow(), aiModel:AICFG.model || 'claude-haiku-5-5', aiTab:aiProviderNow(), aliOn:!!aliCfg().key, aliKeyInput:'', aliWsInput:aliCfg().ws || '', aliModelInput:aliCfg().model || 'qwen-flash', aliNote:'', aliTesting:false, aiTesting:false, syncTesting:false, frTesting:false, asrMode:asrModeNow(), asrBusy:false, aiKeyInput:'', aiNote:'', aiMode:!HAS_SCRIPTS, aim:[], aiBusy:false, aiErr:'', aiInput:'', aiListen:false, aiAlts:[], aiScn:-1, syncOn:!!SYNCCFG.token, syncAt:SYNCCFG.at || 0, syncInput:'', syncBusy:false, syncMsg:'', syncBad:false,
       lmode:'dict', dclip:0, drecent:[], dplays:0, drate:1, dmin:0, drung:null, gm:{ view:'hub' }, dtyped:'', dchecked:false, dmarks:[], dreveal:0, mtyped:'', mchecked:false, mbusy:false, mres:null, merr:'', mpeek:0, mmix:false, mbest:{},
@@ -1684,7 +1684,28 @@
     return out;
   };
   // S3 (4 Dec): a chat can carry a mission, 2 grammar points and 4 words the learner wants to use in their own replies (aiMisPick)
+  // ---------- P1 chapter finales and can-do stamps (6 Dec) ----------
+  // Each Path unit ends in a short AI role-play (content/finales.tsv -> data/finales.js, English only: the situation, three goals, the can-do).
+  // The AI says which goals the learner's own lines achieved ("used": F1-F3); all three earn the unit's can-do stamp (person pref cando =
+  // { <unit id>: { t first stamped, d day, n times passed, l last } }, merged per unit in sync.js). It never blocks the Path.
+  const FIN_COINS = 30, FIN_AGAIN = 5;
+  const finAll = () => window.SHANLU_FINALES || {};
+  const finLv = (uid) => +String(uid || '').charAt(1) || 1;
+  const finUnitOf = (uid) => { const us = (PATH[finLv(uid)] || {}).units || []; const i = us.findIndex(u => u.id === uid); return i < 0 ? null : { u:us[i], i }; };
+  const candoGet = () => { const v = prefGet('cando', {}); return v && typeof v === 'object' ? v : {}; };
+  const CD_MON = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+  const cdDate = (t) => { const d = new Date(t); return d.getDate() + ' ' + CD_MON[d.getMonth()] + ' ' + d.getFullYear(); };
+  const cdTilt = (uid) => { let h = 7; for (const c of String(uid)) h = (h * 31 + c.charCodeAt(0)) % 997; return (h % 15) - 7; };   // each stamp sits at its own small angle
+  const aiFinPrompt = (mis) => {
+    const lv = finLv(mis.fin); const f = finAll()[mis.fin] || {}; const hit = finUnitOf(mis.fin);
+    return 'This chat is a chapter finale: a short role-play that checks what the learner just studied in unit "' + (hit ? hit.u.title : '') + '" of the HSK ' + lv + ' course (can-do: ' + (f.can || '') + '). ' +
+      'The learner has to do these three things in their OWN replies: ' + mis.f.map((x, i) => 'F' + (i + 1) + ' = ' + x.t).join('; ') + '. ' +
+      'Play the other person naturally and give the learner a fair chance at each goal, one at a time (ask a question or create a moment that invites it). Never list the goals, never say which one to do next, and do not ask a question the learner can answer by copying your words. ' +
+      (lv < TOPL ? 'Keep your own Chinese simple, at about HSK ' + lv + ' level. ' : '') +
+      'In the JSON also add "used":["<the labels (F1, F2, F3) that the learner\'s latest message achieved>"]: a goal counts when that message does it in Chinese that a patient native speaker would understand, even with small mistakes; English or pinyin alone does not count. An empty list if none.';
+  };
   const aiMisPrompt = (mis) => {
+    if (mis && mis.fin) return aiFinPrompt(mis);
     if (!mis || (!mis.g.length && !mis.w.length)) return '';
     const items = mis.g.map((g, i) => 'G' + (i + 1) + ' = the grammar point "' + g.t + '" (for example: ' + g.ex + ')').concat(mis.w.map((w, i) => 'W' + (i + 1) + ' = the word ' + w.zh + ' (' + w.en + ')'));
     return 'Practice mission: the learner wants to use these in their OWN replies during this chat: ' + items.join('; ') + '. ' +
@@ -2887,7 +2908,7 @@
       this.go(this.lastSub[id] || first);
     };
     go = (screen) => {
-      { const grp = { mistakes:'review', path:'learn', library:'learn', games:'learn', grammar:'learn', gtrack:'learn', pinyin:'learn', web:'learn', words:'learn', exam:'learn', review:'review', greview:'review', testlobby:'review', listen:'talk', speak:'talk', sprint:'talk', journey:'journey' }[screen]; if (grp) this.lastSub[grp] = ({ words:'library', grammar:'library', gtrack:'library', web:'library', pinyin:'library', exam:'path' })[screen] || screen; }
+      { const grp = { mistakes:'review', path:'learn', library:'learn', games:'learn', cando:'learn', grammar:'learn', gtrack:'learn', pinyin:'learn', web:'learn', words:'learn', exam:'learn', review:'review', greview:'review', testlobby:'review', listen:'talk', speak:'talk', sprint:'talk', journey:'journey' }[screen]; if (grp) this.lastSub[grp] = ({ words:'library', grammar:'library', gtrack:'library', web:'library', pinyin:'library', exam:'path' })[screen] || screen; }
       { const sv = prefGet('sv', {}); if ((sv[screen] || 0) < 4) prefSet('sv', Object.assign({}, sv, { [screen]:(sv[screen] || 0) + 1 })); }   // how many times each page was opened: a page's one-line description fades after a few visits
       if (screen === 'guide' && !onbRead().g) this.onbSet({ g:Date.now() });
       if (screen === 'journey') { otherXp(true); this.jyEnsure(); this.friendsRefresh(false); }
@@ -3525,7 +3546,8 @@
     aiAsk = async (history, scnIdx, shown) => {
       this.setState({ aiBusy:true, aiErr:'' });
       try {
-        const out = await aiCall(history, scnIdx >= 0 ? AISCN[scnIdx] : null, this.state.aiMis);
+        const mis0 = this.state.aiMis; const fin = mis0 && mis0.fin ? finAll()[mis0.fin] : null;   // a chapter finale plays its own situation
+        const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0);
         const p = out.parsed; const toks = segHsk(p.zh);
         let sug = null;
         if (p.sug) { const st = segHsk(p.sug.zh); if (!aiOutside(st).length && aiPinyin(st)) sug = { zh:p.sug.zh, en:p.sug.en, py:aiPinyin(st), open:false }; }   // only suggest what the site can show with pinyin
@@ -3536,7 +3558,7 @@
         if (last && last.who === 'me') {
           if (memOn()) (p.remember || []).forEach(f => { const t = cleanFact(f); if (t && !kept && !memFacts().some(x => x.t.toLowerCase() === t.toLowerCase())) { kept = t; memAdd(t); } });
           const mt = this.aiMisTick(last, p);
-          next[next.length - 1] = Object.assign({}, last, { judged:true, fb:p.fb, mem:kept || undefined, mis:mt.said.length ? mt.said : undefined });   // the judgement is about the learner's last line
+          next[next.length - 1] = Object.assign({}, last, { judged:true, fb:p.fb, mem:kept || undefined, mis:mt.said.length ? mt.said : undefined, misF:!!mt.fin });   // the judgement is about the learner's last line
           this.lsnJudge(next[next.length - 2], p.understood);
           if (mt.patch) this.setState(mt.patch);
         }
@@ -3562,6 +3584,7 @@
     };
     aiMisTick = (me, p) => {
       const S = this.state; const mis = S.aiMis; const P = (window.SHANLU_GSPOTS || {}).pats || {}; const sp = window.ShanluSpeak;
+      if (mis && mis.fin) return this.finTick(me, p);
       if (!mis || !me || me.cmp || !sp) return { said:[], patch:null };   // me.cmp: the suggested reply was open for this turn
       const used = (p.used || []).map(x => String(x).toUpperCase().trim());
       const text = me.zh || ''; const better = p.fb && p.fb.better ? p.fb.better : '';
@@ -3573,6 +3596,36 @@
       const S2 = this.state; gain += bonus;
       return { said, patch:{ aiMis:{ g, w, paid:mis.paid || all }, xp:S2.xp + gain, dayXp:S2.dayXp + gain } };
     };
+    // ---- P1 chapter finales ----
+    finOpen = (uid) => {
+      const f = finAll()[uid]; if (!f) return;
+      this.ttsUnlock();
+      const mis = { g:[], w:[], f:f.goals.map(t => ({ t, ok:false })), fin:uid, paid:false };
+      const ready = !!this.state.aiOn;
+      this.setState({ aiMode:true, aiScn:-1, aim:[], aiErr:'', aiInput:'', aiMis:mis, aiMisOpen:null, aiBusy:ready, aiPick:false, finEnd:false, finWon:null, pstop:null, cdSel:null });
+      this.go('speak');
+      if (ready) this.aiAsk([{ role:'user', content:'(Start the role-play: greet the learner in this setting, in character, and ask your first question.)' }], -1, []);
+    };
+    finTick = (me, p) => {
+      const mis = this.state.aiMis;
+      if (!me || me.cmp) return { said:[], patch:null, fin:true };   // a line said with the suggested reply open does not count
+      const used = (p.used || []).map(x => String(x).toUpperCase().trim());
+      const said = [];
+      const f = mis.f.map((x, i) => { if (x.ok || used.indexOf('F' + (i + 1)) < 0) return x; said.push(x.t); return Object.assign({}, x, { ok:true }); });
+      if (!said.length) return { said, patch:null, fin:true };
+      const next = Object.assign({}, mis, { f });
+      return { said, fin:true, patch:f.every(x => x.ok) && !mis.paid ? this.finWin(mis.fin, next) : { aiMis:next } };
+    };
+    finWin = (uid, mis) => {
+      const S = this.state; const all = candoGet(); const had = all[uid]; const now = Date.now(); const pay = had ? FIN_AGAIN : FIN_COINS;
+      prefSet('cando', Object.assign({}, all, { [uid]:{ t:had ? had.t : now, d:had ? had.d : ymd(new Date()), n:(had ? had.n || 1 : 0) + 1, l:now } }));
+      return { aiMis:Object.assign({}, mis, { paid:true }), finWon:{ uid, first:!had, coins:pay }, finEnd:false, xp:S.xp + pay, dayXp:S.dayXp + pay };
+    };
+    finFinish = () => this.setState({ finEnd:true });
+    finStay = () => this.setState({ finEnd:false, finWon:null });
+    finAgain = () => { const m = this.state.aiMis; if (m && m.fin) this.finOpen(m.fin); };
+    finQuit = () => { this.setState({ aiMis:null, finEnd:false, finWon:null }); this.go('path'); };
+    finBook = () => { const m = this.state.aiMis; this.setState({ aiMis:null, finEnd:false, finWon:null, cdLv:m && m.fin ? finLv(m.fin) : this.state.cdLv, cdSel:null }); this.go('cando'); };
     aiMisOff = () => { prefSet('aimis', false); this.setState({ aiMis:null, aiMisOpen:null }); };
     aiMisOn = () => { prefSet('aimis', true); this.aiGsLoad(() => this.setState({ aiMis:this.aiMisPick(), aiMisOpen:null })); };   // from the next reply on, Mingming steers towards it
     aiMisShow = (k) => { this.setState({ aiMisOpen:this.state.aiMisOpen === k ? null : k }); };
@@ -5349,7 +5402,7 @@
     // the travel moment, the stop page it opens onto, and the region pop-up. Then they show one at a time, each for a few seconds.
     msBusy() {
       const S = this.state;
-      return !!(S.jyTrip || S.jyPlay || S.jyDone || S.qs || S.pcs || (S.screen === 'journey' && S.jyRv && (!S.jyTab || S.jyTab === 'explore' || S.jyTab === 'map')) || this.obPhNow);
+      return !!(S.finWon || S.jyTrip || S.jyPlay || S.jyDone || S.qs || S.pcs || (S.screen === 'journey' && S.jyRv && (!S.jyTab || S.jyTab === 'explore' || S.jyTab === 'map')) || this.obPhNow);
     }
     msArm() {
       clearTimeout(this.msTimer);
@@ -5810,6 +5863,42 @@
       const ask = typeof window.SHANLU_SPRINT_NOTE === 'function' ? Promise.resolve(window.SHANLU_SPRINT_NOTE(t.en, p.rounds.map(x => x.text))) : sprintNoteAI(t.en, p.rounds.map(x => x.text));
       ask.then(note => { if ((this.state.spr || {}).t === p.t && this.state.spr.r >= 3) this.sprPut({ note:note || '', noteSt:'done' }); })
         .catch(e => { if ((this.state.spr || {}).r >= 3) this.sprPut({ noteSt:'err', note:'' }); });
+    };
+    // ---- P1 the can-do book (screen cando): every unit's stamp, by level; a finale above the page's level opens that level first ----
+    finPlay = (uid) => {
+      const lv = finLv(uid);
+      if (lv <= TOPL) { this.finOpen(uid); return; }
+      try { localStorage.setItem('shanlu-open', 'fin:' + uid); } catch (e) {}
+      this.switchLevel(lv);
+    };
+    cdVals = (S) => {
+      if (S.screen !== 'cando') return { isCando:false, cdTabs:[], cdCells:[], cdUnlocked:[] };
+      const F = finAll(); const got = candoGet(); const open = (LVL.unlockedLevels ? LVL.unlockedLevels() : [1]);
+      const lvs = [1, 2, 3, 4, 5].filter(n => (PATH[n] || {}).units);
+      const lv = lvs.indexOf(S.cdLv) >= 0 ? S.cdLv : (lvs.indexOf(TOPL) >= 0 ? TOPL : lvs[0] || 1);
+      const ids = (n) => ((PATH[n] || {}).units || []).map(u => u.id).filter(id => F[id]);
+      const total = lvs.reduce((a, n) => a + ids(n).length, 0), have = lvs.reduce((a, n) => a + ids(n).filter(id => got[id]).length, 0);
+      const units = (PATH[lv] || {}).units || []; const isOpen = open.indexOf(lv) >= 0;
+      const cells = units.filter(u => F[u.id]).map((u, i) => {
+        const f = F[u.id], g = got[u.id];
+        return { id:u.id, glyph:f.g, can:f.can, n:'Unit ' + (units.indexOf(u) + 1), got:!!g, not:!g, cls:(g ? 'got' : '') + (S.cdSel === u.id ? ' sel' : ''), tilt:g ? 'transform:rotate(' + cdTilt(u.id) + 'deg)' : '',
+          top:g ? 'HSK ' + lv + ' · UNIT ' + (units.indexOf(u) + 1) : '', date:g ? cdDate(g.t) : '', aria:f.can + (g ? ', stamped ' + cdDate(g.t) : ', not stamped yet'), pick:() => this.setState({ cdSel:u.id }) };
+      });
+      const sel = S.cdSel && F[S.cdSel] && finLv(S.cdSel) === lv ? S.cdSel : null; const sf = sel ? F[sel] : null, sg = sel ? got[sel] : null, sh = sel ? finUnitOf(sel) : null;
+      const lvHave = ids(lv).filter(id => got[id]).length, lvAll = ids(lv).length;
+      return {
+        isCando:true, cdLvCls:'cd-l' + lv, cdHave:String(have), cdTotal:String(total), cdLine:have === 0 ? 'Finish a Path unit, then play its finale to earn the first stamp.' : have === total ? 'Every can-do in the course. 了不起!' : have + ' of ' + total + ' can-dos stamped across the course',
+        cdBar:'width:' + (total ? Math.round(have / total * 100) : 0) + '%',
+        cdTabs:lvs.map(n => { const h = ids(n).filter(id => got[id]).length; return { label:'HSK ' + n, n:h + '/' + ids(n).length, cls:(n === lv ? 'on' : '') + ' cd-l' + n + (open.indexOf(n) < 0 ? ' locked' : ''), on:n === lv ? 'true' : 'false', fn:() => this.setState({ cdLv:n, cdSel:null }) }; }),
+        cdLvHead:'HSK ' + lv + ' · ' + lvHave + ' of ' + lvAll, cdLvSub:isOpen ? (lvHave === lvAll ? 'Every page of this level is stamped.' : 'Tap a stamp to see its role-play.') : 'HSK ' + lv + ' opens after the HSK ' + (lv - 1) + ' exam.',
+        cdCells:cells,
+        cdSheet:!!sf, cdSheetCls:'cd-l' + lv + (sg ? ' got' : ''), cdSheetGlyph:sf ? sf.g : '', cdSheetCan:sf ? sf.can : '', cdSheetTilt:sel ? 'transform:rotate(' + cdTilt(sel) + 'deg)' : '',
+        cdSheetTop:sel ? 'HSK ' + lv + ' · UNIT ' + (sh ? sh.i + 1 : '') : '', cdSheetDate:sg ? cdDate(sg.t) : '', cdSheetGot:!!sg, cdSheetNot:!sg,
+        cdSheetKick:sh ? 'Unit ' + (sh.i + 1) + ' · ' + sh.u.title : '', cdSheetSit:sf ? sf.sit : '', cdSheetGoals:sf ? sf.goals.map(t => ({ t })) : [],
+        cdSheetMeta:sg ? 'Stamped ' + cdDate(sg.t) + ((sg.n || 1) > 1 ? ' · passed ' + sg.n + ' times' : '') : 'Not stamped yet',
+        cdSheetCan2:isOpen, cdSheetBtn:sg ? 'Play it again' : 'Play the finale', cdSheetGo:() => sel && this.finPlay(sel), cdSheetClose:() => this.setState({ cdSel:null }),
+        cdSheetLocked:!isOpen
+      };
     };
     sprVals = (S) => {
       if (S.screen !== 'sprint') return { isSprint:false, sprIdeas:[], sprRounds:[] };
@@ -6670,9 +6759,9 @@
         const folded = (ui) => foldN >= 2 && !showDone && ui < foldN;
         // the jump button: shows when the stop you are on is off screen (watched by pathJumpWatch after each draw)
         out.pthJumpShow = !!nxt; out.pthJumpCls = this.pjShow ? 'show' : ''; out.pthJumpText = this.pjDir === 'up' ? '↑ My next stop' : '↓ My next stop'; out.pthJump = this.pathJump;
-        const seenGroup = {};
+        const seenGroup = {}; const cando = candoGet();
         out.pthUnits = us.map((u, ui) => {
-          if (folded(ui)) return { id:u.id, cls:'folded', folded:true, hasBand:false, stops:[], dlg:[], hasDlg:false, open:false, toggle:() => {} };
+          if (folded(ui)) return { id:u.id, cls:'folded', folded:true, hasBand:false, stops:[], dlg:[], hasDlg:false, open:false, hasFin:false, fin:{}, toggle:() => {} };
           const states = u.stops.map(st => stopState(S, st));
           const tu = th && th.units ? th.units[u.id] : null;
           const grp = th && th.groups ? th.groups.find(g => { const a = us.findIndex(x => x.id === g.from), b = us.findIndex(x => x.id === g.to); return a >= 0 && ui >= a && ui <= b; }) : null;
@@ -6691,6 +6780,13 @@
             hasBand:first, bandImg:grp && PSCENE[grp.scene] || '', bandZh:grp && grp.zh || '', bandTitle:grp ? (grp.sub ? grp.title + ' · ' + grp.sub : grp.title) : '', bandSub:'', bandN:gN + (gN === 1 ? ' unit' : ' units') + (gF ? ' · ' + gF + ' done' : ''), hasBandLine:!!grp && !!grp.line, bandLine:grp && grp.line || '',
             hasDlg:open && lines.length > 0, dlg:lines.map((l, li) => ({ who:l.who, zh:l.zh, py:l.py, en:l.en, cls:l.who === '你' ? 'me' : '', playCls:S.playing === 'pd:' + u.id + li ? 'on' : '', say:() => this.say(l.zh, 'pd:' + u.id + li) })),
             isDone:nd === u.stops.length, toggleText:open ? 'Hide' : 'Show', toggle:() => this.pathUnitToggle(u.id, !open),
+            hasFin:open && !!finAll()[u.id], fin:(() => {   // P1: the unit's chapter finale, after its last stop
+              const f = finAll()[u.id]; if (!open || !f) return {};
+              const got = cando[u.id], all = nd === u.stops.length;
+              return { glyph:f.g, can:f.can, got:!!got, cls:(got ? 'got' : all ? 'ready' : '') + ' cd-l' + finLv(u.id), tilt:'transform:rotate(' + cdTilt(u.id) + 'deg)',
+                kick:got ? 'Can-do stamped · ' + cdDate(got.t) : 'Chapter finale', sub:got ? 'Play it again any time.' : all ? 'A short role-play with Mingming: three goals, about 5 minutes.' : 'Best after the unit\'s stops, but you can try it now.',
+                btn:got ? 'Play again' : 'Play the finale', go:() => this.finOpen(u.id), book:() => { this.setState({ cdLv:finLv(u.id), cdSel:u.id }); this.go('cando'); } };
+            })(),
             stops:open ? u.stops.map((st, si) => {
               const state = states[si]; const isCur = !!nxt && nxt.st.id === st.id; const ws = stopWords(st);
               const x = PATH_XS[si % PATH_XS.length], xp = PATH_XS[(si + PATH_XS.length - 1) % PATH_XS.length];
@@ -7410,7 +7506,7 @@
         who:m.who, isAi:m.who === 'ai', zh:m.zh, py:m.py, en:m.en,
         showZh:vo ? (m.who === 'me' || !!m.rev) : S.szh, showPy:vo ? (!!m.py && (m.who === 'me' || !!m.rev)) : S.spy && !!m.py, showEn:vo ? (!!m.rev && !!m.en && m.who === 'ai') : S.sen && !!m.en && m.who === 'ai',
         canReveal:vo && m.who === 'ai' && !m.rev, reveal:() => this.aiReveal(k), canSlow:vo && m.who === 'ai' && k === lastAiIdx, slower:() => this.aiSlower(k),
-        hasMem:!!m.mem, memText:m.mem || '', hasMis:!!(m.mis && m.mis.length), misText:m.mis ? 'Mission: you used ' + m.mis.join(', ') : '',
+        hasMem:!!m.mem, memText:m.mem || '', hasMis:!!(m.mis && m.mis.length), misText:m.mis ? (m.misF ? 'Finale goal done: ' : 'Mission: you used ') + m.mis.join(', ') : '',
         quiet:vo ? (m.who === 'ai' && !m.rev) : quiet, quietText:m.who === 'ai' ? 'Listen to Mingming' : 'You said it', pc:S.playing === 'aim' + k ? 'on' : '', play:() => this.aiPlay(k),
         hasOutside:m.outside.length > 0, outsideText:'Not in this site\'s ' + (TOPL <= 2 ? 'HSK 1 or HSK 2' : LV_NAMES.slice(0, -1).join(', ') + ' or ' + LV_NAMES[LV_NAMES.length - 1]) + ' lists, so no pinyin: ' + m.outside.join(' '),
         hasPv:!!(m.pv && m.pv.length), pvText:'HSK ' + (TOPL + 1) + ' preview: ' + (m.pv || []).map(p => p.t + ' ' + p.py + ' = ' + p.en).join('  ·  '),
@@ -7425,6 +7521,8 @@
         .concat(mis.w.map((w, i) => ({ k:'w' + i, t:w.zh, cls:'w zh' + (w.ok ? ' done' : '') + (S.aiMisOpen === 'w' + i ? ' open' : ''), on:S.aiMisOpen === 'w' + i ? 'true' : 'false', fn:() => this.aiMisShow('w' + i) }))) : [];
       const mo = mis && S.aiMisOpen ? (S.aiMisOpen[0] === 'g' ? mis.g[+S.aiMisOpen.slice(1)] : mis.w[+S.aiMisOpen.slice(1)]) : null;
       const misN = mis ? mis.g.concat(mis.w).filter(x => x.ok).length : 0, misT = mis ? mis.g.length + mis.w.length : 0;
+      const finU = mis && mis.fin ? mis.fin : '', fin = finU ? finAll()[finU] : null, finHit = finU ? finUnitOf(finU) : null, finN = fin ? mis.f.filter(x => x.ok).length : 0;
+      const fw = S.finWon && finAll()[S.finWon.uid] ? S.finWon : null, fwF = fw ? finAll()[fw.uid] : null;
       const lastM = S.aim[S.aim.length - 1];
       const sg = lastM && lastM.who === 'ai' && lastM.sug && !S.aiBusy ? lastM.sug : null;
       return {
@@ -7454,7 +7552,15 @@
         hasAlts:S.aiAlts.length > 0, altList:S.aiAlts.map(t => ({ t, fn:() => this.aiPickAlt(t) })), sugShow:this.aiShowSug, sugUse:this.aiUseSug, sugPc:S.playing === 'sug' ? 'on' : '', sugPlay:() => sg && this.sayAi(sg.zh, 'sug'),
         scriptMode:!aiEff, aiModeOn:aiEff, scriptCls:aiEff ? '' : 'on', aiCls:aiEff ? 'on' : '', hasModeSwitch:HAS_SCRIPTS,
         setScript:() => this.setAiMode(false), setAi:() => this.setAiMode(true),
-        aiMisOn:!!mis, aiMisChips:misChips, aiMisCount:misN + ' of ' + misT, aiMisAll:!!mis && misN === misT, aiMisOff:this.aiMisOff, aiMisTurnOn:this.aiMisOn, aiMisOffShow:!mis && prefGet('aimis', true) === false && S.aim.length > 0,
+        aiMisOn:!!mis && !fin, aiMisChips:misChips, aiMisCount:misN + ' of ' + misT, aiMisAll:!!mis && misN === misT, aiMisOff:this.aiMisOff, aiMisTurnOn:this.aiMisOn, aiMisOffShow:!mis && prefGet('aimis', true) === false && S.aim.length > 0,
+        finOn:!!fin, finGlyph:fin ? fin.g : '', finCan:fin ? fin.can : '', finKick:fin ? 'Chapter finale · HSK ' + finLv(finU) + ' · Unit ' + (finHit ? finHit.i + 1 : '') : '', finSit:fin ? fin.sit : '',
+        finCount:finN + ' of 3', finLvCls:'cd-l' + finLv(finU), finGoals:fin ? mis.f.map(x => ({ t:x.t, cls:x.ok ? 'done' : '' })) : [], finFinish:this.finFinish,
+        finEndOpen:!!fin && !!S.finEnd && !mis.paid, finEndHead:finN === 0 ? 'No goals yet' : finN + ' of 3 goals done', finEndAgain:this.finAgain, finEndQuit:this.finQuit, finStay:this.finStay,
+        finEndList:fin ? mis.f.map(x => ({ t:x.t, cls:x.ok ? 'done' : 'miss', tag:x.ok ? 'Done' : 'Not yet' })) : [],
+        finWonOpen:!!fw, finWonGlyph:fwF ? fwF.g : '', finWonCan:fwF ? fwF.can : '', finWonLvCls:fw ? 'cd-l' + finLv(fw.uid) : '', finWonTilt:fw ? 'transform:rotate(' + cdTilt(fw.uid) + 'deg)' : '',
+        finWonTop:fw ? 'HSK ' + finLv(fw.uid) + ' · UNIT ' + ((finUnitOf(fw.uid) || { i:0 }).i + 1) : '', finWonDate:fw ? cdDate(Date.now()) : '',
+        finWonHead:fw ? (fw.first ? 'Stamped!' : 'Stamped again') : '', finWonSub:fw ? (fw.first ? 'A new page in your can-do book. +' + fw.coins + ' coins.' : 'Still got it. +' + fw.coins + ' coins.') : '',
+        finWonBook:this.finBook, finWonPath:this.finQuit, finWonStay:this.finStay,
         aiMisHasOpen:!!mo, aiMisOpenZh:mo ? (mo.ex || mo.zh) : '', aiMisOpenPy:mo ? mo.py : '', aiMisOpenEn:mo ? (mo.t ? mo.t + (mo.en ? ' · ' + mo.en : '') : mo.en) : '', aiMisOpenTag:mo ? (mo.t ? 'Grammar · for example' : 'Word') + (mo.ok ? ' · used' : '') : '',
         aiNoKey:aiEff && !S.aiOn, aiReady:aiEff && S.aiOn, aiMsgs:msgs, aiBusy:S.aiBusy, aiErr:S.aiErr, hasAiErr:!!S.aiErr,
         aiInput:S.aiInput, onAiInput:(e) => this.setState({ aiInput:e.target.value }), onAiKey:(e) => { if (e.key === 'Enter') this.aiSend(); },
@@ -7658,10 +7764,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const obSoundsShow = false;
       const startDoneShow = onbOn && onb.s === 'done' && onb.v !== 'path' && onb.d === ymd(new Date()) && S.rcomplete;   // the end of the first session: what to do next
       // phones: five tabs, each opening a section whose screens are one tap away in a strip under the header
-      const GROUPS = [['home', ['home']], ['learn', ['path', 'library', 'games']], ['review', ['review', 'greview', 'testlobby', 'mistakes']], ['talk', ['listen', 'speak', 'sprint']], ['journey', ['journey']]];
+      const GROUPS = [['home', ['home']], ['learn', ['path', 'library', 'games', 'cando']], ['review', ['review', 'greview', 'testlobby', 'mistakes']], ['talk', ['listen', 'speak', 'sprint']], ['journey', ['journey']]];
       const SUBOF = { words:'library', grammar:'library', gtrack:'library', web:'library', pinyin:'library', exam:'path' };   // pages reached from another page of the same tab: that page stays lit
       const BRANCH = ['acct', 'friends', 'ach', 'voice', 'guide'];   // reached from the Account page (the avatar) or the quiet "You" links, not from a tab
-      const SUBLABEL = { path:'Path', library:'Library', games:'Games', review:'Words', greview:'Grammar', testlobby:'Test', mistakes:'Mistakes', listen:'Listening', speak:'Speaking', sprint:'Sprint', home:'Today', journey:'Journey' };
+      const SUBLABEL = { path:'Path', library:'Library', games:'Games', cando:'Can do', review:'Words', greview:'Grammar', testlobby:'Test', mistakes:'Mistakes', listen:'Listening', speak:'Speaking', sprint:'Sprint', home:'Today', journey:'Journey' };
       const curScreen = S.screen === 'quiz' ? (S.qmode === 'greview' ? 'greview' : isG(S.qmode) ? 'grammar' : 'testlobby') : S.screen === 'plesson' || S.screen === 'passage' ? 'path' : S.screen;
       const hlScreen = SUBOF[curScreen] || curScreen;
       const navGroup = BRANCH.indexOf(curScreen) >= 0 ? '' : (GROUPS.find(g => g[1].indexOf(hlScreen) >= 0) || GROUPS[0])[0];
@@ -7739,6 +7845,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         mistakes:['Your mistakes', 'Wrong answers from Review, the Path and tests land here. Practise them, ask the AI about them, and put away the ones you have got.'],
         testlobby:[LVN + ' test', 'Mixed questions from the words you have started, so you are recalling words, not just recognizing them.'],
         grammar:['Grammar', ALL ? LESSONS.length + ' lessons from every unlocked level, one at a time.' : LV === 1 ? LESSONS.length + ' lessons that cover the HSK 1 grammar outline, one at a time.' : LESSONS.length + ' lessons on the grammar of the ' + LVN + ' words, one at a time.'],
+        cando:['Can-do book', 'Each Path unit ends with a short role-play. Pass it and the unit\'s can-do goes in your book as a stamp.'],
         sprint:['Fluency sprint', 'One topic, three times: 90, 60, then 45 seconds. Saying the same things again in less time is how known words become fast words.'],
         speak:['Speaking practice', HAS_SCRIPTS ? 'Say a short conversation out loud.' : 'Talk with Mingming, the AI conversation partner.'],
         exam:[ALL ? 'Level exams' : LVN + ' level exam', ALL ? 'Each exam belongs to one level.' : EXAMBANK ? (LV < LVL.MAX_LEVEL ? 'Pass every section to climb to HSK ' + (LV + 1) + '.' : 'Pass every section to earn the ' + LVN + ' seal.') : 'Not built yet for ' + LVN + '.'],
@@ -8631,10 +8738,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         spDayShow:!!sc.bad || BAD_OF[sc.id] !== undefined, spGoodCls:sc.bad ? '' : 'on', spBadCls:sc.bad ? 'on' : '', spGood:() => this.pickDay(false), spBad:() => this.pickDay(true),
         spChoice:canTalk && !!target.alt, spPlain:!(canTalk && target.alt), spOptA:target, spOptB:target.alt || target, spSayA:() => this.sayIt(false), spSayB:() => this.sayIt(true),
         aiStageStyle:aiSceneOf(S) ? '--sc:' + aiSceneOf(S).c + ';--scene:url("' + aiSceneOf(S).u + '")' : '', aiStageCls:aiSceneOf(S) ? 'staged' : '',
-        aiSitLabel:S.aiScn >= 0 && SCEN[S.aiScn] ? SCEN[S.aiScn].title : 'Free chat', aiPickOpen:!!S.aiPick, aiPickToggle:() => this.setState({ aiPick:!this.state.aiPick }), aiPickClose:() => this.setState({ aiPick:false }), aiSitImg:scnImg(aiSceneOf(S)),
+        aiSitLabel:S.aiMis && S.aiMis.fin && finAll()[S.aiMis.fin] ? 'Finale: ' + finAll()[S.aiMis.fin].can : S.aiScn >= 0 && SCEN[S.aiScn] ? SCEN[S.aiScn].title : 'Free chat', aiPickOpen:!!S.aiPick, aiPickToggle:() => this.setState({ aiPick:!this.state.aiPick }), aiPickClose:() => this.setState({ aiPick:false }), aiSitImg:scnImg(aiSceneOf(S)),
         spShowPy:S.spy, spShowEn:S.sen, spQCls2:S.sq && !S.sq.done && !S.sdone ? 'sp-qmode' : '',
         spNeedRate, spRateG:() => this.spRate('g'), spRateP:() => this.spRate('p'), spRateL:() => this.spRate('l'), spSlow:this.spSlow, spHearNow:() => { const k = S.sturn; const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); if (l) this.say(l.zh, 'ai' + k); },
-        ...this.spQVals(S, sc), ...this.spkVals(S), ...this.roleVals(S), ...this.sprVals(S),
+        ...this.spQVals(S, sc), ...this.spkVals(S), ...this.roleVals(S), ...this.sprVals(S), ...this.cdVals(S),
         msgs, typing:false, canTalk, sdone:S.sdone, target, goals, wchips, scenarios, chatGlyph:sc.glyph, chatTitle:sc.title, chatSub:sc.sub, turnsText:turns + ' turns',
         shint:S.shint, noHint:!S.shint, toggleHint:() => this.setState({ shint:!this.state.shint }),
         zhCls:S.szh ? 'on' : '', pyCls:S.spy ? 'on' : '', enCls:S.sen ? 'on' : '', listenOnly:!S.szh && !S.spy && !S.sen,
@@ -8801,6 +8908,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
   app.settingsSeed();
   app.settingsApply();
   app.friendsBoot();
+  try { const o = localStorage.getItem('shanlu-open') || ''; if (o.indexOf('fin:') === 0) { localStorage.removeItem('shanlu-open'); app.finOpen(o.slice(4)); } } catch (e) {}   // a finale of a higher level switched here to play it
   try { if (localStorage.getItem('shanlu-open') === 'exam') { localStorage.removeItem('shanlu-open'); if (EXAMBANK) app.go('exam'); } } catch (e) {}   // a path summit of another level switched here to take its exam
   if (location.hash === '#review') { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} app.go('review'); }   // opened from a reminder
   app.onbBoot();

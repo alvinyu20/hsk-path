@@ -43,6 +43,8 @@ jobs:
         run: node tools/build-site.js --check
       - name: The wrong-answer tables are current (content/look-alikes.tsv, same-meaning-groups.tsv)
         run: python3 tools/build-confusers.py --check
+      - name: The chapter finales are current (content/finales.tsv)
+        run: python3 tools/build-finales.py --check
       - name: Unit tests
         run: npm run test:unit
       - name: Worker tests (friends server, in a local Cloudflare simulator)

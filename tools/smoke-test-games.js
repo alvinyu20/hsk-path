@@ -32,7 +32,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(/1:\d+ 2:\d+ 3:\d+ 4:\d+ 5:\d+/.test(counts), 'Tell them apart has sets for HSK 1 to 5 (' + counts + ')' + tag);
     // the hub: Games sits under Learn; a tile per game
     await page.evaluate(() => window.shanlu.go('games')); await page.waitForSelector('.gm');
-    if (vp.width < 600) check((await page.locator('.navsub .subl').allInnerTexts()).join('|') === 'Path|Library|Games' && (await page.locator('.navsub .subl.on').innerText()).trim() === 'Games', 'Learn lists Path, Library and Games, with Games lit' + tag);
+    if (vp.width < 600) check((await page.locator('.navsub .subl').allInnerTexts()).join('|') === 'Path|Library|Games|Can do' && (await page.locator('.navsub .subl.on').innerText()).trim() === 'Games', 'Learn lists Path, Library and Games, with Games lit' + tag);
     const tiles = await page.locator('.gm-tile .gm-tn').allInnerTexts();
     check(await page.locator('.top h1').innerText() === 'Games' && tiles.join('|') === 'Tell them apart|Measure words|Quick-fire numbers|Fast speech', 'the hub has a tile for each game (' + tiles.join(', ') + ')' + tag);
     // Tell them apart: its page; a locked set is folded away until asked for

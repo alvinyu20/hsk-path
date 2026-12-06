@@ -1,0 +1,117 @@
+/* Browser test (6 Dec): P1 chapter finales and the can-do book.
+ * Every open Path unit ends in a finale card; it opens the AI chat with the unit's situation and three goals (system prompt F1-F3, "used");
+ * goals tick only when the AI lists them (not with the suggested reply open); all three stamp the unit (pref cando, 30 coins, the Stamped!
+ * card), again pays 5; Finish shows what is missing; the can-do book (Learn > Can do) shows the stamps by level, with a sheet per stamp.
+ * (window.SHANLU_AI_FAKE plays Mingming.) Phone 390x763.
+ *   NODE_PATH=$(npm root -g) node tools/smoke-test-finale.js */
+const path = require('path');
+const { chromium } = require('playwright');
+const server = require('./test-static').server(path.join(__dirname, '..'));
+let failures = 0;
+const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };
+
+(async () => {
+  await new Promise(r => server.listen(0, r));
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 763 }, isMobile: true, hasTouch: true });
+  await ctx.addInitScript(() => {
+    window.SHANLU_MUTE_SFX = true;
+    window.__sys = []; window.__hist = []; window.__used = [];
+    window.SHANLU_AI_FAKE = async (hist, sys) => { window.__sys.push(sys); window.__hist.push(hist); return JSON.stringify({ reply: { zh: '你好！你叫什么名字？', en: 'Hi! What is your name?' }, feedback: { level: 'ok', better: '', why: '', understood: null }, remember: [], used: window.__used, suggest: { zh: '我叫小明。', en: 'My name is Xiaoming.' } }); };
+  });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', e => errors.push(e.message));
+  const url = 'http://127.0.0.1:' + server.address().port + '/';
+  await page.goto(url); await page.waitForSelector('.app'); await page.waitForTimeout(300);
+  const S = () => page.evaluate(() => window.shanlu.state);
+  const F = await page.evaluate(() => window.SHANLU_FINALES);
+  check(F && Object.keys(F).length >= 100 && F.h1u1 && F.h1u1.goals.length === 3, 'data/finales.js has a finale for every unit (' + (F ? Object.keys(F).length : 0) + ')');
+
+  // ---- the Path: a finale card at the end of the open unit ----
+  await page.evaluate(() => { window.shanlu.say = () => {}; window.shanlu.sayAi = () => {}; window.shanlu.setState({ aiOn: true, pu: { h1u1: true } }); window.shanlu.go('path'); });
+  await page.waitForSelector('.pth-fin');
+  const card = page.locator('.pth-unit').first().locator('.pth-fin');
+  check(await card.count() === 1 && (await card.innerText()).includes(F.h1u1.can) && /Chapter finale/i.test(await card.innerText()), 'unit 1 ends in its finale card: "' + F.h1u1.can + '"');
+  check(!(await card.getAttribute('class')).includes('got'), 'not stamped yet');
+  await page.screenshot({ path: '/tmp/finale-path.png' });
+
+  // ---- the finale chat ----
+  await card.locator('.pth-fin-go').click();
+  await page.waitForFunction(() => window.__sys.length > 0 && !window.shanlu.state.aiBusy, null, { timeout: 8000 });
+  let st = await S();
+  check(st.screen === 'speak' && st.aiMis && st.aiMis.fin === 'h1u1' && st.aiMis.f.length === 3, 'it opens the AI chat with the finale\'s three goals');
+  const sys = await page.evaluate(() => window.__sys[0]);
+  check(sys.includes('chapter finale') && sys.includes(F.h1u1.sit) && sys.includes('F1 = ' + F.h1u1.goals[0]) && sys.includes('F3 = ' + F.h1u1.goals[2]) && /"used"/.test(sys), 'the system prompt carries the situation, F1-F3 and asks for "used"');
+  check(!sys.includes('Practice mission'), 'no word/grammar mission at the same time');
+  check(await page.locator('.fnl-bar').count() === 1 && await page.locator('.mis-chip').count() === 0 && /0 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'the goals strip shows 0 of 3 (no mission chips)');
+  check((await page.locator('.sit-bar').innerText()).includes(F.h1u1.can), 'the situation bar names the finale');
+  const send = async (text, used, cmp) => {
+    await page.evaluate(([t, u, c]) => { window.__used = u; const a = window.shanlu; if (c) { const aim = a.state.aim.slice(); const l = aim[aim.length - 1]; aim[aim.length - 1] = Object.assign({}, l, { sug: Object.assign({}, l.sug, { open: true }) }); a.setState({ aim }); } a.setState({ aiInput: t }); a.aiSend(); }, [text, used, cmp]);
+    await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 }); await page.waitForTimeout(80);
+  };
+  const xp0 = (await S()).xp;
+  await send('你好！', ['F1']);
+  st = await S();
+  check(st.aiMis.f[0].ok && !st.aiMis.f[1].ok && /1 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'F1 ticks when the AI lists it');
+  check(/Finale goal done: /.test(await page.locator('.msgs').innerText()), 'your line says which goal it did');
+  await send('我叫小明。', ['F2'], true);
+  check(!(await S()).aiMis.f[1].ok, 'a line said with the suggested reply open does not count');
+  await page.locator('.fin-end').click();
+  check(await page.locator('.fin-sheet').count() === 1 && /1 of 3 goals done/.test(await page.locator('.fin-sheet').innerText()) && await page.locator('.fin-list li.miss').count() === 2, 'Finish shows 1 of 3 done and the two still missing');
+  await page.screenshot({ path: '/tmp/finale-end.png' });
+  await page.locator('.fin-sheet .btn.pri').click();
+  check(await page.locator('.fin-sheet').count() === 0, 'Keep chatting closes it');
+  await send('我叫安文。', ['F2']);
+  await send('谢谢，再见！', ['F3', 'F1']);
+  st = await S();
+  const got = await page.evaluate(() => (window.shanlu.testApi && window.shanlu.testApi.prefGet ? window.shanlu.testApi.prefGet('cando', {}) : JSON.parse(localStorage.getItem('shanlu-person') || '{}').prefs.cando.v));
+  check(st.aiMis.paid && got && got.h1u1 && got.h1u1.n === 1, 'all three goals stamp the unit (pref cando)');
+  check(st.xp - xp0 === 4 * 2 + 30 || st.xp - xp0 === 30, 'first stamp pays 30 coins (' + (st.xp - xp0) + ' in all, messages included)');
+  await page.waitForSelector('.fin-won');
+  const won = await page.locator('.fin-won').innerText();
+  check(/Stamped!/i.test(won) && won.includes(F.h1u1.can), 'the Stamped! card shows the can-do');
+  check(await page.locator('.fin-won .cd-st.got').count() === 1 && /HSK 1 · UNIT 1/.test(await page.locator('.fin-won .cd-st').textContent()), 'with the inked stamp: HSK 1 · UNIT 1 and the day');
+  await page.waitForTimeout(900);
+  await page.screenshot({ path: '/tmp/finale-won.png' });
+
+  // ---- the can-do book ----
+  await page.locator('.fin-won .btn.pri').click();
+  await page.waitForSelector('.cd-grid');
+  st = await S();
+  check(st.screen === 'cando' && (await page.locator('.cd-count').innerText()).replace(/\s/g, '').startsWith('1/'), 'See my can-do book opens it: 1 of all stamped');
+  check((await page.locator('.subnav button, .navsub .subl').allInnerTexts()).some(t => /Can do/.test(t)), 'Can do is a page of the Learn tab');
+  const cells = page.locator('.cd-cell');
+  check(await cells.count() === (await page.evaluate(() => window.SHANLU_PATH[1].units.length)) && await page.locator('.cd-cell.got').count() === 1, 'the HSK 1 page lists every unit, one stamped');
+  check(await page.locator('.cd-cell.got .cd-st').first().evaluate(e => getComputedStyle(e.querySelector('.cd-o')).strokeDasharray) === 'none', 'the earned stamp is inked; the others are dashed outlines');
+  await page.screenshot({ path: '/tmp/finale-book.png' });
+  await cells.nth(1).click();
+  const sh = await page.locator('.cd-sheet').innerText();
+  check(sh.includes(F.h1u2.can) && sh.includes(F.h1u2.sit) && sh.includes(F.h1u2.goals[1]) && /Not stamped yet/.test(sh), 'a stamp opens its sheet: situation, goals, not stamped yet');
+  await page.screenshot({ path: '/tmp/finale-sheet.png' });
+  await page.locator('.cd-sheet .btn').last().click();
+  await page.locator('.cd-tab').nth(1).click();
+  check(/HSK 2/.test(await page.locator('.cd-page-h').innerText()), 'the level tabs switch the page');
+
+  // ---- again: 5 coins, "Stamped again"; back on the Path the card shows the stamp ----
+  await page.evaluate(() => window.shanlu.finOpen('h1u1'));
+  await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 });
+  const xp1 = (await S()).xp;
+  await send('你好，我叫安文，谢谢！', ['F1', 'F2', 'F3']);
+  const won2 = await page.locator('.fin-won').innerText();
+  check(/Stamped again/i.test(won2) && /\+5 coins/.test(won2) && (await S()).xp - xp1 === 7, 'playing it again: Stamped again, +5 (' + ((await S()).xp - xp1) + ' with the message)');
+  await page.locator('.fin-won .btn').nth(1).click();
+  await page.waitForSelector('.pth-fin');
+  check((await page.locator('.pth-unit').first().locator('.pth-fin').getAttribute('class')).includes('got') && /stamped/i.test(await page.locator('.pth-unit').first().locator('.pth-fin').innerText()), 'back on the Path the unit\'s card shows the stamp');
+  check(!(await S()).aiMis, 'leaving the finale ends it');
+
+  // ---- sync keeps the first stamp's day and the larger count ----
+  const merged = await page.evaluate(() => { const m = window.ShanluSync && window.ShanluSync.mergePerson; if (!m) return null;
+    const a = { prefs: { cando: { v: { h1u1: { t: 100, d: 'a', n: 1, l: 100 } }, at: 1 } } }, b = { prefs: { cando: { v: { h1u1: { t: 50, d: 'b', n: 3, l: 60 }, h1u2: { t: 70, d: 'c', n: 1, l: 70 } }, at: 2 } } };
+    return m(a, b).prefs.cando.v; });
+  check(!merged || (merged.h1u1.t === 50 && merged.h1u1.n === 3 && merged.h1u1.l === 100 && merged.h1u2), 'sync merges stamps per unit' + (merged ? '' : ' (merge not exposed, skipped)'));
+
+  check(errors.length === 0, 'no page errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
+  await browser.close(); server.close();
+  console.log(failures ? failures + ' FAILED' : 'all passed');
+  process.exit(failures ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(1); });

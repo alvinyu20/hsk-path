@@ -23,7 +23,7 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
       ws[z].hear = { s:0, l:0, t:0 };
     });
     a.setState({ ws, lrn:{}, rq:[], rcomplete:false }); a.reviewMore();
-    const rq = a.state.rq; return { n:rq.length, prod:rq.filter(x => /#p$/.test(x)).length, see:rq.filter(x => !/#/.test(x)).length };
+    const rq = a.state.rq; return { n:rq.length, prod:rq.filter(x => /#p$/.test(x)).length, see:rq.filter(x => !/#/.test(x) && !/^[%@]/.test(x)).length };   // (% Say the sentence and @ grammar anchor cards come on top)
   }, [nSeeDue, nProdDue]);
   let r = await queue(0, 40);
   check(r.see === 0 && r.prod === 10, 'no recognition cards due, 40 typing cards due: 10 typing cards come (not 2): ' + JSON.stringify(r));

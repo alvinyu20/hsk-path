@@ -44,6 +44,7 @@ case "$MODE" in
     last python3 tools/build-char-glosses.py --check
     last python3 -W ignore tools/build-games.py --check
     last python3 tools/build-confusers.py --check
+    last python3 tools/build-finales.py --check
     last node tools/test-journey-media-wikis.js
     last node tools/test-exam-media.js
     last env NODE_PATH="$(npm root -g)" node tools/test-exam-art.js
