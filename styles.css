@@ -4664,6 +4664,21 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .pth-fin-go{align-self:flex-start;min-height:40px;padding:0 18px;font-size:15px}
 .pth-fin.ready .pth-fin-go{background:var(--cdi);color:#fff;border-color:transparent}
 .t-dark .pth-fin.ready .pth-fin-go{color:#101a1f}
+/* 6 Dec: stamped and not stamped must look clearly different. Not yet: paper, dashed, faint outline, an ink button. Stamped: an ink-washed
+   card with a solid edge, a filled "Stamped" tag, a bigger stamp that casts a shadow, and only a quiet Play again link */
+.pth-fin .pth-fin-tick{display:none;width:14px;height:14px;margin-right:4px;vertical-align:-2px;stroke-width:3}
+.pth-fin:not(.got) .pth-fin-go{background:var(--cdi);color:#fff;border-color:transparent}
+.t-dark .pth-fin:not(.got) .pth-fin-go{color:#101a1f}
+.pth-fin:not(.got):not(.ready) .pth-fin-k{color:var(--muted)}
+.pth-fin:not(.got) .pth-fin-st{opacity:.85}
+.pth-fin.got{border:2px solid var(--cdi);border-style:solid;background:color-mix(in srgb,var(--cdi) 11%,var(--panel));box-shadow:0 12px 26px -20px var(--cdi)}
+.pth-fin.got .pth-fin-k{align-self:flex-start;display:inline-flex;align-items:center;padding:3px 10px 3px 7px;border-radius:99px;background:var(--cdi);color:#fff;margin-bottom:3px}
+.t-dark .pth-fin.got .pth-fin-k{color:#101a1f}
+.pth-fin.got .pth-fin-tick{display:inline-block}
+.pth-fin.got .pth-fin-st{width:86px;height:86px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.12))}
+.pth-fin.got .pth-fin-b .muted{font-size:14px}
+.pth-fin.got .pth-fin-btns{margin-top:4px}
+.pth-fin.got .pth-fin-go{font-size:15px;min-height:0;padding:0}
 /* the goals strip in the chat */
 .fnl-bar{flex:none;display:flex;align-items:center;gap:10px;padding:8px 14px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,var(--cdp),transparent)}
 .fin-seal{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2.5px solid var(--cdi);color:var(--cdi);font-size:21px;font-weight:700;transform:rotate(-6deg);box-shadow:inset 0 0 0 3px var(--cdp),inset 0 0 0 4px var(--cdi)}

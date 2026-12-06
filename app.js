@@ -6863,8 +6863,8 @@
               const f = finAll()[u.id]; if (!open || !f) return {};
               const got = cando[u.id], all = nd === u.stops.length;
               return { glyph:f.g, can:f.can, got:!!got, cls:(got ? 'got' : all ? 'ready' : '') + ' cd-l' + finLv(u.id), tilt:'transform:rotate(' + cdTilt(u.id) + 'deg)',
-                kick:got ? 'Can-do stamped · ' + cdDate(got.t) : 'Chapter finale', sub:got ? 'Play it again any time.' : all ? 'A short role-play with Mingming: three goals, about 5 minutes.' : 'Best after the unit\'s stops, but you can try it now.',
-                btn:got ? 'Play again' : 'Play the finale', go:() => this.finOpen(u.id), warm:() => this.finWarm(u.id), book:() => { this.setState({ cdLv:finLv(u.id), cdSel:u.id }); this.go('cando'); } };
+                kick:got ? 'Stamped · ' + cdDate(got.t) : 'Chapter finale', sub:got ? 'In your can-do book.' : all ? 'A short role-play with Mingming: three goals, about 5 minutes.' : 'Best after the unit\'s stops, but you can try it now.',
+                btn:got ? 'Play again' : 'Play the finale', btnCls:got ? 'linkbtn' : 'btn', warmOn:!got, go:() => this.finOpen(u.id), warm:() => this.finWarm(u.id), book:() => { this.setState({ cdLv:finLv(u.id), cdSel:u.id }); this.go('cando'); } };
             })(),
             stops:open ? u.stops.map((st, si) => {
               const state = states[si]; const isCur = !!nxt && nxt.st.id === st.id; const ws = stopWords(st);

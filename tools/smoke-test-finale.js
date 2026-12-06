@@ -115,10 +115,16 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   // ---- the warm-up: a one-minute sprint on the finale's situation, then straight into the finale ----
   const runs0 = await page.evaluate(() => ((window.shanlu.testApi.prefGet('sprint', {}) || {}).runs || []).length);
-  await page.locator('.pth-unit').first().locator('.pth-fin-warm').click();
+  check(await page.locator('.pth-unit').first().locator('.pth-fin-warm').count() === 0 && await page.locator('.pth-unit').first().locator('.pth-fin-go.linkbtn').count() === 1, 'a stamped card has only a quiet Play again link');
+  check(await page.locator('.pth-unit').first().locator('.pth-fin.got .pth-fin-k').evaluate(e => getComputedStyle(e).backgroundColor !== 'rgba(0, 0, 0, 0)'), 'and a filled Stamped tag');
+  await page.evaluate(() => { window.shanlu.setState({ pu: { h1u1: true, h1u2: true } }); });
+  await page.waitForTimeout(150);
+  const notYet = page.locator('.pth-fin:not(.got)').first();
+  check(await notYet.locator('.pth-fin-go.btn').count() === 1 && (await notYet.innerText()).includes(F.h1u2.can), 'a card not stamped yet has the Play the finale button and Warm up first');
+  await notYet.locator('.pth-fin-warm').click();
   await page.waitForSelector('.spr.warm');
   check((await S()).screen === 'sprint' && /Finale warm-up · 60 seconds/i.test(await page.locator('.spr .kick').innerText()), 'Warm up first opens a 60-second sprint');
-  check((await page.locator('.spr-topic').innerText()) === F.h1u1.can && (await page.locator('.spr-sit').innerText()) === F.h1u1.sit && (await page.locator('.spr-ideas li').allInnerTexts()).join('|') === F.h1u1.goals.join('|'), 'on the finale\'s can-do, situation and goals');
+  check((await page.locator('.spr-topic').innerText()) === F.h1u2.can && (await page.locator('.spr-sit').innerText()) === F.h1u2.sit && (await page.locator('.spr-ideas li').allInnerTexts()).join('|') === F.h1u2.goals.join('|'), 'on the finale\'s can-do, situation and goals');
   check(await page.locator('.spr .btn.sm').count() === 0, 'no Another topic in a warm-up');
   await page.evaluate(() => { window.SHANLU_SPRINT_FAKE = '你好，我叫安文。我是学生。谢谢，再见。'; window.SHANLU_SPRINT_SECS = 60; });
   const xpW = (await S()).xp;
@@ -129,7 +135,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.locator('.spr-fin-go').click();
   await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 });
   st = await S();
-  check(st.screen === 'speak' && st.aiMis && st.aiMis.fin === 'h1u1' && !(st.spr && st.spr.fin), 'Play the finale goes straight into it: ' + st.screen + ' ' + JSON.stringify(st.aiMis && st.aiMis.fin) + ' ' + JSON.stringify(st.spr && st.spr.fin));
+  check(st.screen === 'speak' && st.aiMis && st.aiMis.fin === 'h1u2' && !(st.spr && st.spr.fin), 'Play the finale goes straight into it: ' + st.screen + ' ' + JSON.stringify(st.aiMis && st.aiMis.fin) + ' ' + JSON.stringify(st.spr && st.spr.fin));
   await page.evaluate(() => { window.shanlu.setState({ aiMis: null }); window.shanlu.go('sprint'); });
   check(await page.locator('.spr.warm').count() === 0 && /round 1 of 3/i.test(await page.locator('.spr .kick').innerText()), 'Talk > Sprint is a normal sprint again');
 
