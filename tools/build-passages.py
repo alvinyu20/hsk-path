@@ -59,7 +59,9 @@ def auto_items(p, lines, eng, own, known_lv, spot, gpts):
     used = set()
     for _, _, i, pid in cands:
         if pid in used or i in [g['line'] for g in gram]: continue
-        pool = [q for q in gpts if gpts[q]['level'] == gpts[pid]['level'] and q not in found_all and gpts[q]['title'] != gpts[pid]['title']]
+        # no wrong option that shares a character with the answer's pattern (了 after a verb / 了 at the end: in 我来了。 the two are one 了, 6 Dec)
+        mine = set(HAN.findall(gpts[pid]['title']))
+        pool = [q for q in gpts if gpts[q]['level'] == gpts[pid]['level'] and q not in found_all and gpts[q]['title'] != gpts[pid]['title'] and not (set(HAN.findall(gpts[q]['title'])) & mine)]
         pool.sort(key=lambda q: stable(p['id'] + pid + q))
         opts, titles = [], {gpts[pid]['title']}
         for q in pool:

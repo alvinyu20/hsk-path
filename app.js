@@ -1450,6 +1450,10 @@
   // pauses, ShanluSpeak.cuts; else the browser's own); the counts are Chinese characters a minute and different words (ShanluSpeak.counts).
   // After the third round the AI gives one short note. History: person pref sprint = { runs:[{ d, t, c:[cpm x3], w:[words x3] }] (last 60), best }.
   const SPRINT_SECS = [90, 60, 45];
+  // P1+P2 (6 Dec): a finale warm-up is a one-round sprint (spr.fin = unit id) on the finale's situation, then straight into the finale
+  const FIN_WARM_SECS = 60;
+  const sprMax = (p) => p && p.fin ? 1 : 3;
+  const sprSecs = (p, r) => p && p.fin ? FIN_WARM_SECS : SPRINT_SECS[Math.min(r, 2)];
   const SPRINT_TOPICS = [
     { id:'weekend', lv:1, en:'Your weekend', ideas:['Where did you go?', 'Who were you with?', 'What did you eat?'] },
     { id:'family', lv:1, en:'Your family', ideas:['Who is in your family?', 'What do they do?', 'Where do they live?'] },
@@ -1507,6 +1511,49 @@
     const o = JSON.parse(text.slice(i, j + 1));
     return typeof o.note === 'string' ? o.note.slice(0, 400) : '';
   }
+  // one JSON answer from the AI (own Claude key, else the shared AI as `feature`); throws on failure
+  async function aiJson(system, user, maxTokens, feature) {
+    let text = '';
+    if (AICFG.key) {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 25000);
+      let res;
+      try {
+        res = await fetch('https://api.anthropic.com/v1/messages', { method:'POST', signal:ctl.signal,
+          headers:{ 'x-api-key':AICFG.key, 'anthropic-version':'2023-06-01', 'anthropic-dangerous-direct-browser-access':'true', 'content-type':'application/json' },
+          body:JSON.stringify({ model:'claude-sonnet-5-5', max_tokens:maxTokens, system, messages:[{ role:'user', content:user }] }) });
+      } catch (e) { throw new Error('could not reach the AI'); } finally { clearTimeout(tm); }
+      if (!res.ok) throw new Error('the AI service answered ' + res.status);
+      const d = await res.json(); text = (d.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
+    } else if (aliUsable()) {
+      const body = { model:'qwen-plus', max_tokens:maxTokens, messages:[{ role:'system', content:system }, { role:'user', content:user }], response_format:{ type:'json_object' } };
+      let data;
+      try { data = await aliPost(body, feature || 'chat'); }
+      catch (e) { if (e.status === 400 && /response_format|json/i.test(e.detail || '')) { delete body.response_format; data = await aliPost(body, feature || 'chat'); } else throw e; }
+      text = aiText(data);
+    } else throw new Error('no AI is set up');
+    const i = text.indexOf('{'), j = text.lastIndexOf('}');
+    if (i < 0 || j <= i) throw new Error('the reply was not in the expected format');
+    return JSON.parse(text.slice(i, j + 1));
+  }
+  // P1 (6 Dec fix): the chat model often left "used" out, so every finale line also gets this short, separate goal check over the whole chat
+  const FIN_JUDGE_SYSTEM = [
+    'You check a short Mandarin role-play between a learner (L) and a native speaker (N). The learner has three goals. Say which goals the learner has achieved so far, in ANY of their own lines (L).',
+    'A goal counts when one of the learner\'s lines does it in Chinese that a patient native speaker would understand, even with mistakes, missing words or recogniser slips (characters that sound the same). Be generous: a short or simple line is enough, and the goal does not have to be done in exactly the words of the goal. English or pinyin alone does not count. Only the learner\'s lines count, never the native speaker\'s.',
+    'Reply with JSON only: {"done":[<the numbers (1, 2, 3) of the goals achieved so far>]}'
+  ].join('\n');
+  async function finJudgeAI(goals, lines) {
+    if (typeof window.SHANLU_FIN_JUDGE === 'function') return window.SHANLU_FIN_JUDGE(goals, lines);   // tests
+    const user = 'Goals:\n' + goals.map((g, i) => (i + 1) + '. ' + g).join('\n') + '\n\nThe chat:\n' + lines.map(l => (l.me ? 'L: ' : 'N: ') + l.zh).join('\n');
+    const o = await aiJson(FIN_JUDGE_SYSTEM, user, 60, 'grammar');
+    return (Array.isArray(o.done) ? o.done : []).map(x => parseInt(x, 10)).filter(n => n >= 1 && n <= 3);
+  }
+  // what "used" said, read leniently: F1 / "F1: Say hello" / 1 / the goal's own words
+  const finUsedIdx = (used, goals) => {
+    const out = {};
+    (used || []).forEach(x => { const t = String(x).trim(); const m = t.match(/^F?\s*([123])\b/i) || t.match(/\bF\s*([123])\b/i);
+      if (m) out[+m[1] - 1] = true; else goals.forEach((g, i) => { if (t.toLowerCase().indexOf(String(g).toLowerCase()) >= 0) out[i] = true; }); });
+    return out;
+  };
 
   // ---------- Listening lab, Meaning: hear a clip, say what it means in English, the AI checks it ----------
   const M_SYSTEM = [
@@ -1702,7 +1749,7 @@
       'The learner has to do these three things in their OWN replies: ' + mis.f.map((x, i) => 'F' + (i + 1) + ' = ' + x.t).join('; ') + '. ' +
       'Play the other person naturally and give the learner a fair chance at each goal, one at a time (ask a question or create a moment that invites it). Never list the goals, never say which one to do next, and do not ask a question the learner can answer by copying your words. ' +
       (lv < TOPL ? 'Keep your own Chinese simple, at about HSK ' + lv + ' level. ' : '') +
-      'In the JSON also add "used":["<the labels (F1, F2, F3) that the learner\'s latest message achieved>"]: a goal counts when that message does it in Chinese that a patient native speaker would understand, even with small mistakes; English or pinyin alone does not count. An empty list if none.';
+      'In the JSON always include "used": the labels (F1, F2, F3) of every goal the learner has achieved so far in ANY of their own messages in this chat, for example ["F1","F3"]. A goal counts when a message does it in Chinese that a patient native speaker would understand, even with mistakes; be generous. English or pinyin alone does not count. An empty list if none yet.';
   };
   const aiMisPrompt = (mis) => {
     if (mis && mis.fin) return aiFinPrompt(mis);
@@ -1724,7 +1771,7 @@
       scn ? 'Role-play setting: ' + scn.title + '. Goals for the learner: ' + scn.goals.join('; ') + '. Stay in this setting and play the other person.' : 'Free chat: pick an everyday topic (food, family, school, weather, plans) and keep it simple.',
       'After each learner message, also judge it. Say "ok" if it is natural and understandable Mandarin. Say "fix" if it has a grammar, word choice or naturalness problem: then give the corrected sentence in Chinese (' + (up ? known + ' words, or a ' + nextN + ' word if it really helps' : known + ' words') + ') and a one-sentence reason in simple English. ' + (up ? 'Using a ' + nextN + ' word is never a mistake. ' : '') + 'Do not nitpick: only fix real problems. If the learner writes English, give "fix" with the Chinese they could say. The learner message may come from speech recognition and contain wrong characters: if it does not make sense, ask them to say it again as the reply.',
       aiMisPrompt(mis),
-      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"],"suggest":{"zh":"<suggested learner reply>","en":"<English>"}}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
+      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"],' + (mis && (mis.fin || mis.g.length || mis.w.length) ? '"used":["<labels, see above, or leave the list empty>"],' : '') + '"suggest":{"zh":"<suggested learner reply>","en":"<English>"}}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
       'About "understood": it is about your PREVIOUS reply. Say true if the learner\'s message answers or reacts sensibly to it. Say false if the message shows they misheard or misunderstood it (an answer to a different question, or something unrelated), or if they ask you to repeat it. Say null if there was no previous reply or the learner only greeted you.',
       memOn() ? 'About "remember": if the learner just told you a lasting, everyday fact about themselves (a hobby, a food they like, a pet, a place, a plan, the kind of work they do), put it in "remember" as a short English phrase such as "learner likes hiking". At most one per reply, only what the learner actually said, never anything about health, money, politics, religion, documents or other sensitive matters. Otherwise use an empty list.' : 'Always use an empty list for "remember".',
       memOn() && memFacts().length ? 'Things the learner told you in earlier chats (use at most one, only when it fits naturally, never invent details, and never say that you remember): ' + memFacts().slice(-12).map(f => f.t).join('; ') + '.' : '',,
@@ -1737,7 +1784,7 @@
     const o = JSON.parse(text.slice(i, j + 1));
     if (!o.reply || typeof o.reply.zh !== 'string') throw new Error('The reply was not in the expected format.');
     return { zh:o.reply.zh, en:o.reply.en || '', sug:o.suggest && typeof o.suggest.zh === 'string' && o.suggest.zh.trim() ? { zh:o.suggest.zh.trim(), en:o.suggest.en || '' } : null, fb:o.feedback && o.feedback.level === 'fix' ? { better:o.feedback.better || '', why:o.feedback.why || '' } : null,
-      understood:o.feedback && typeof o.feedback.understood === 'boolean' ? o.feedback.understood : null, used:Array.isArray(o.used) ? o.used.filter(x => typeof x === 'string').slice(0, 8) : [], remember:Array.isArray(o.remember) ? o.remember.filter(x => typeof x === 'string').slice(0, 2) : [] };
+      understood:o.feedback && typeof o.feedback.understood === 'boolean' ? o.feedback.understood : null, used:(Array.isArray(o.used) ? o.used : o.feedback && Array.isArray(o.feedback.used) ? o.feedback.used : []).filter(x => typeof x === 'string' || typeof x === 'number').map(String).slice(0, 8), remember:Array.isArray(o.remember) ? o.remember.filter(x => typeof x === 'string').slice(0, 2) : [] };
   };
   // ---- the shared AI (friends server): status is kept on this device ({ on, used, limit, left, day, at }) so the AI features appear offline too ----
   const RELAY_KEY = 'shanlu-relay';
@@ -2913,7 +2960,7 @@
       if (screen === 'guide' && !onbRead().g) this.onbSet({ g:Date.now() });
       if (screen === 'journey') { otherXp(true); this.jyEnsure(); this.friendsRefresh(false); }
       if (screen !== 'sprint') this.sprAbort();   // leaving a sprint round part-way drops it
-      if (screen === 'sprint' && !this.state.spr) this.setState({ spr:this.sprFresh() });
+      if (screen === 'sprint' && (!this.state.spr || this.state.spr.fin)) this.setState({ spr:this.sprFresh() });   // (finWarm sets its warm-up after this)
       if ((screen === 'voice' || screen === 'speak') && FR && FR.identity()) this.relayCheck();
       this.setState(screen === 'path' ? { screen, pstop:'', plNote:'', plAlt:'' } : screen === 'review' && this.state.screen !== 'review' && !this.state.qchecked ? { screen, qpicked:[] } : { screen });   // (a grammar anchor card must not start with another screen's tiles picked) try { window.scrollTo(0, 0); } catch (e) {}
       if (screen === 'speak' && !HAS_SCRIPTS) { const S = this.state; if (S.aiOn && !S.aim.length && !S.aiBusy) this.aiStart(S.aiScn); }   // no scripts at this level: go straight to the AI conversation
@@ -3547,6 +3594,7 @@
       this.setState({ aiBusy:true, aiErr:'' });
       try {
         const mis0 = this.state.aiMis; const fin = mis0 && mis0.fin ? finAll()[mis0.fin] : null;   // a chapter finale plays its own situation
+        if (fin && shown.length && shown[shown.length - 1].who === 'me') this.finJudge(shown);   // the goal check runs beside the reply
         const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0);
         const p = out.parsed; const toks = segHsk(p.zh);
         let sug = null;
@@ -3561,6 +3609,8 @@
           next[next.length - 1] = Object.assign({}, last, { judged:true, fb:p.fb, mem:kept || undefined, mis:mt.said.length ? mt.said : undefined, misF:!!mt.fin });   // the judgement is about the learner's last line
           this.lsnJudge(next[next.length - 2], p.understood);
           if (mt.patch) this.setState(mt.patch);
+          const cl = (this.state.aim || []).filter(x => x.who === 'me').pop();   // keep goals the finale's goal check already marked on this line
+          if (cl && cl.misF && cl.zh === last.zh && cl.mis) { const L = next[next.length - 1]; next[next.length - 1] = Object.assign({}, L, { misF:true, mis:(L.mis || []).concat(cl.mis.filter(t => !(L.mis || []).includes(t))) }); }
         }
         this.setState({ aim:next.concat([msg]), aiBusy:false, memFacts:memFacts().slice() });
         const n = next.length + 1;
@@ -3608,10 +3658,10 @@
     };
     finTick = (me, p) => {
       const mis = this.state.aiMis;
-      if (!me || me.cmp) return { said:[], patch:null, fin:true };   // a line said with the suggested reply open does not count
-      const used = (p.used || []).map(x => String(x).toUpperCase().trim());
+      if (!me || (me.cmp && me.cmp.same)) return { said:[], patch:null, fin:true };   // a line that just repeats the suggested reply does not count
+      const hit = finUsedIdx(p.used, mis.f.map(x => x.t));
       const said = [];
-      const f = mis.f.map((x, i) => { if (x.ok || used.indexOf('F' + (i + 1)) < 0) return x; said.push(x.t); return Object.assign({}, x, { ok:true }); });
+      const f = mis.f.map((x, i) => { if (x.ok || !hit[i]) return x; said.push(x.t); return Object.assign({}, x, { ok:true }); });
       if (!said.length) return { said, patch:null, fin:true };
       const next = Object.assign({}, mis, { f });
       return { said, fin:true, patch:f.every(x => x.ok) && !mis.paid ? this.finWin(mis.fin, next) : { aiMis:next } };
@@ -3621,7 +3671,26 @@
       prefSet('cando', Object.assign({}, all, { [uid]:{ t:had ? had.t : now, d:had ? had.d : ymd(new Date()), n:(had ? had.n || 1 : 0) + 1, l:now } }));
       return { aiMis:Object.assign({}, mis, { paid:true }), finWon:{ uid, first:!had, coins:pay }, finEnd:false, xp:S.xp + pay, dayXp:S.dayXp + pay };
     };
-    finFinish = () => this.setState({ finEnd:true });
+    // the separate goal check (finJudgeAI) over the chat so far; it runs beside each finale reply and once more on Finish
+    finJudge = async (msgs) => {
+      const m = this.state.aiMis; if (!m || !m.fin || m.paid || m.f.every(x => x.ok)) return;
+      const uid = m.fin;
+      const lines = (msgs || []).filter(x => x && x.zh && (x.who === 'ai' || (x.who === 'me' && !(x.cmp && x.cmp.same)))).map(x => ({ me:x.who === 'me', zh:x.zh }));
+      if (!lines.some(l => l.me)) return;
+      let done;
+      try { done = await finJudgeAI(m.f.map(x => x.t), lines); } catch (e) { return; }
+      const cur = this.state.aiMis; if (!cur || cur.fin !== uid || cur.paid) return;
+      const said = [];
+      const f = cur.f.map((x, i) => { if (x.ok || (done || []).indexOf(i + 1) < 0) return x; said.push(x.t); return Object.assign({}, x, { ok:true }); });
+      if (!said.length) return;
+      const next = Object.assign({}, cur, { f });
+      const patch = f.every(x => x.ok) ? this.finWin(uid, next) : { aiMis:next };
+      const aim = this.state.aim.slice();
+      for (let k = aim.length - 1; k >= 0; k--) if (aim[k].who === 'me') { aim[k] = Object.assign({}, aim[k], { mis:(aim[k].mis || []).concat(said), misF:true }); break; }
+      patch.aim = aim;
+      this.setState(patch);
+    };
+    finFinish = () => { this.setState({ finEnd:true }); this.finJudge(this.state.aim); };
     finStay = () => this.setState({ finEnd:false, finWon:null });
     finAgain = () => { const m = this.state.aiMis; if (m && m.fin) this.finOpen(m.fin); };
     finQuit = () => { this.setState({ aiMis:null, finEnd:false, finWon:null }); this.go('path'); };
@@ -5780,9 +5849,9 @@
     sprDone = () => { if (this.sprEnd) this.sprEnd(); };   // a tap: end the round early (the time so far counts)
     sprAbort = () => { if (this.sprKill) this.sprKill(); };
     sprStart = () => {
-      const p = this.sprNow(); if (p.st !== 'idle' || p.r >= 3) return;
+      const p = this.sprNow(); if (p.st !== 'idle' || p.r >= sprMax(p)) return;
       this.ttsUnlock(); this.stopNative();
-      const secs = SPRINT_SECS[p.r];
+      const secs = sprSecs(p, p.r);
       const fake = window.SHANLU_SPRINT_FAKE;   // tests: what the recogniser writes down for round r
       if (fake != null) { this.sprPut({ st:'rec', left:secs, err:'' }); this.sprEnd = () => { this.sprEnd = null; this.sprGot(typeof fake === 'function' ? fake(p.r) : String(fake), window.SHANLU_SPRINT_SECS || secs); }; this.sprKill = () => { this.sprEnd = null; this.sprPut({ st:'idle' }); }; return; }
       if (aliUsable()) { this.sprRecord(secs); return; }
@@ -5842,13 +5911,13 @@
     };
     sprGot = (text, took) => {
       const p = this.sprNow(); const c = window.ShanluSpeak.counts(text);
-      if (!c.chars) { this.sprPut({ st:'idle', left:SPRINT_SECS[p.r], err:'I could not make out any Chinese in that round. Try it again.' }); return; }
+      if (!c.chars) { this.sprPut({ st:'idle', left:sprSecs(p, p.r), err:'I could not make out any Chinese in that round. Try it again.' }); return; }
       const secs = Math.max(5, took);
       const round = { secs:Math.round(secs), chars:c.chars, words:c.words, cpm:Math.round(c.chars / secs * 60), text:String(text || '').trim() };
-      const r = p.r + 1; const gain = 5 + (r === 3 ? 5 : 0);
+      const r = p.r + 1, last = r >= sprMax(p); const gain = 5 + (r === 3 ? 5 : 0);
       const S = this.state;
-      this.setState({ spr:Object.assign({}, p, { rounds:p.rounds.concat([round]), r, st:r >= 3 ? 'done' : 'idle', left:r < 3 ? SPRINT_SECS[r] : 0, gain:p.gain + gain, err:'' }), xp:S.xp + gain, dayXp:S.dayXp + gain });
-      if (r >= 3) this.sprFinish();
+      this.setState({ spr:Object.assign({}, p, { rounds:p.rounds.concat([round]), r, st:last ? 'done' : 'idle', left:last ? 0 : sprSecs(p, r), gain:p.gain + gain, err:'' }), xp:S.xp + gain, dayXp:S.dayXp + gain });
+      if (last && !p.fin) this.sprFinish();   // a warm-up is not a sprint run (one round), so it is not in the history
     };
     sprFinish = () => {
       const p = this.sprNow(); const t = SPRINT_TOPICS.find(x => x.id === p.t) || SPRINT_TOPICS[0];
@@ -5896,14 +5965,23 @@
         cdSheetTop:sel ? 'HSK ' + lv + ' · UNIT ' + (sh ? sh.i + 1 : '') : '', cdSheetDate:sg ? cdDate(sg.t) : '', cdSheetGot:!!sg, cdSheetNot:!sg,
         cdSheetKick:sh ? 'Unit ' + (sh.i + 1) + ' · ' + sh.u.title : '', cdSheetSit:sf ? sf.sit : '', cdSheetGoals:sf ? sf.goals.map(t => ({ t })) : [],
         cdSheetMeta:sg ? 'Stamped ' + cdDate(sg.t) + ((sg.n || 1) > 1 ? ' · passed ' + sg.n + ' times' : '') : 'Not stamped yet',
-        cdSheetCan2:isOpen, cdSheetBtn:sg ? 'Play it again' : 'Play the finale', cdSheetGo:() => sel && this.finPlay(sel), cdSheetClose:() => this.setState({ cdSel:null }),
+        cdSheetCan2:isOpen, cdSheetBtn:sg ? 'Play it again' : 'Play the finale', cdSheetGo:() => sel && this.finPlay(sel), cdSheetWarm:isOpen && lv <= TOPL, cdSheetWarmGo:() => sel && this.finWarm(sel), cdSheetClose:() => this.setState({ cdSel:null }),
         cdSheetLocked:!isOpen
       };
     };
+    finWarm = (uid) => {
+      if (!finAll()[uid]) return;
+      this.setState({ pstop:null, cdSel:null });
+      this.go('sprint');
+      this.setState({ spr:Object.assign(this.sprFresh(), { fin:uid, t:'fin:' + uid, left:FIN_WARM_SECS }) });
+      try { window.scrollTo(0, 0); } catch (e) {}
+    };
+    finFromWarm = () => { const p = this.state.spr; if (p && p.fin) { const uid = p.fin; this.setState({ spr:null }); this.finOpen(uid); } };
     sprVals = (S) => {
       if (S.screen !== 'sprint') return { isSprint:false, sprIdeas:[], sprRounds:[] };
-      const p = S.spr || this.sprFresh(); const t = SPRINT_TOPICS.find(x => x.id === p.t) || SPRINT_TOPICS[0];
-      const done = p.r >= 3; const secs = SPRINT_SECS[Math.min(p.r, 2)];
+      const p = S.spr || this.sprFresh(); const ff = p.fin ? finAll()[p.fin] : null; const warm = !!ff;
+      const t = warm ? { en:ff.can, ideas:ff.goals } : SPRINT_TOPICS.find(x => x.id === p.t) || SPRINT_TOPICS[0];
+      const done = p.r >= sprMax(p); const secs = sprSecs(p, p.r);
       const C = 2 * Math.PI * 44; const left = p.st === 'rec' ? Math.max(0, p.left) : secs;
       const h = prefGet('sprint', {}) || {}; const runs = (h.runs || []).slice(-20);
       const tops = runs.map(r => Math.max.apply(null, r.c));
@@ -5912,15 +5990,16 @@
       const path = pts.map((q, i) => (i ? 'L' : 'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('');
       const growth = p.rounds.length >= 2 ? p.rounds[p.rounds.length - 1].cpm - p.rounds[0].cpm : 0;
       return {
-        isSprint:true, sprTopic:t.en, sprIdeas:t.ideas.map(x => ({ t:x })), sprKick:done ? 'Fluency sprint · done' : 'Fluency sprint · round ' + (p.r + 1) + ' of 3 · ' + secs + ' seconds',
-        sprNotDone:!done, sprIdle:!done && p.st === 'idle', sprRec:p.st === 'rec', sprRecCls:p.st === 'rec' ? 'on' : '', sprBusy:p.st === 'busy', sprDoneAll:done, sprCanNew:p.r === 0 && p.st === 'idle',
+        isSprint:true, sprTopic:t.en, sprIdeas:t.ideas.map(x => ({ t:x })), sprKick:warm ? (done ? 'Finale warm-up · done' : 'Finale warm-up · ' + secs + ' seconds') : done ? 'Fluency sprint · done' : 'Fluency sprint · round ' + (p.r + 1) + ' of 3 · ' + secs + ' seconds',
+        sprWarm:warm, sprNotWarm:!warm, sprWarmCls:warm ? 'warm cd-l' + finLv(p.fin) : '', sprWarmSit:warm ? ff.sit : '', sprWarmGo:this.finFromWarm, sprWarmAgain:() => this.finWarm(p.fin),
+        sprNotDone:!done, sprIdle:!done && p.st === 'idle', sprRec:p.st === 'rec', sprRecCls:p.st === 'rec' ? 'on' : '', sprBusy:p.st === 'busy', sprDoneAll:done, sprCanNew:!warm && p.r === 0 && p.st === 'idle',
         sprLeft:String(Math.ceil(left)), sprDash:C.toFixed(1), sprOff:(C * (1 - left / secs)).toFixed(1), sprStartText:'Start round ' + (p.r + 1),
-        sprTip:p.r === 0 ? 'Talk about the topic for the whole time. Keep going even when it is not perfect: pauses and simple words are fine.' : 'Same topic again, in less time. Say the same things, faster and smoother.',
+        sprTip:warm ? 'Get ready for the role-play: for one minute, say anything you could use there. Use the goals as ideas. Simple is fine, just keep talking.' : p.r === 0 ? 'Talk about the topic for the whole time. Keep going even when it is not perfect: pauses and simple words are fine.' : 'Same topic again, in less time. Say the same things, faster and smoother.',
         sprRounds:p.rounds.map((x, i) => ({ head:'Round ' + (i + 1) + ' · ' + x.secs + ' s', cpm:x.cpm + ' characters a minute', words:x.words + ' different words', text:x.text })),
         sprHasRounds:p.rounds.length > 0,
-        sprSum:done ? (growth > 0 ? 'You got ' + growth + ' characters a minute faster from round 1 to round 3.' : 'Round 3 was not faster than round 1 this time. That happens; it gets easier with the same topic.') + ' +' + p.gain + ' coins.' : '',
+        sprSum:warm ? (done ? 'Warmed up: ' + (p.rounds[0] ? p.rounds[0].cpm + ' characters a minute. ' : '') + '+' + p.gain + ' coins. Now use it with Mingming.' : '') : done ? (growth > 0 ? 'You got ' + growth + ' characters a minute faster from round 1 to round 3.' : 'Round 3 was not faster than round 1 this time. That happens; it gets easier with the same topic.') + ' +' + p.gain + ' coins.' : '',
         sprBest:done && !!p.best, sprNoteBusy:p.noteSt === 'busy', sprHasNote:!!p.note, sprNote:p.note ? 'AI: ' + p.note : '', sprNoteErr:p.noteSt === 'err',
-        sprHasHist:tops.length >= 2, sprHistPath:path, sprHistDots:pts.map(q => ({ x:q[0].toFixed(1), y:q[1].toFixed(1) })), sprHistText:'Your fastest round, the last ' + tops.length + ' sprints (best ever: ' + (h.best || 0) + ' a minute)',
+        sprHasHist:!warm && tops.length >= 2, sprHistPath:path, sprHistDots:pts.map(q => ({ x:q[0].toFixed(1), y:q[1].toFixed(1) })), sprHistText:'Your fastest round, the last ' + tops.length + ' sprints (best ever: ' + (h.best || 0) + ' a minute)',
         sprErr:p.err, sprHasErr:!!p.err, sprStart:this.sprStart, sprDoneFn:this.sprDone, sprNewTopic:this.sprNewTopic, sprSame:() => this.sprAgain(true), sprOther:() => this.sprAgain(false)
       };
     };
@@ -6785,7 +6864,7 @@
               const got = cando[u.id], all = nd === u.stops.length;
               return { glyph:f.g, can:f.can, got:!!got, cls:(got ? 'got' : all ? 'ready' : '') + ' cd-l' + finLv(u.id), tilt:'transform:rotate(' + cdTilt(u.id) + 'deg)',
                 kick:got ? 'Can-do stamped · ' + cdDate(got.t) : 'Chapter finale', sub:got ? 'Play it again any time.' : all ? 'A short role-play with Mingming: three goals, about 5 minutes.' : 'Best after the unit\'s stops, but you can try it now.',
-                btn:got ? 'Play again' : 'Play the finale', go:() => this.finOpen(u.id), book:() => { this.setState({ cdLv:finLv(u.id), cdSel:u.id }); this.go('cando'); } };
+                btn:got ? 'Play again' : 'Play the finale', go:() => this.finOpen(u.id), warm:() => this.finWarm(u.id), book:() => { this.setState({ cdLv:finLv(u.id), cdSel:u.id }); this.go('cando'); } };
             })(),
             stops:open ? u.stops.map((st, si) => {
               const state = states[si]; const isCur = !!nxt && nxt.st.id === st.id; const ws = stopWords(st);

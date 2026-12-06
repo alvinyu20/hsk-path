@@ -16,7 +16,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const ctx = await browser.newContext({ viewport: { width: 390, height: 763 }, isMobile: true, hasTouch: true });
   await ctx.addInitScript(() => {
     window.SHANLU_MUTE_SFX = true;
-    window.__sys = []; window.__hist = []; window.__used = [];
+    window.__sys = []; window.__hist = []; window.__used = []; window.__judge = []; window.__jlines = [];
+    window.SHANLU_FIN_JUDGE = async (goals, lines) => { window.__jlines.push(lines); return window.__judge; };
     window.SHANLU_AI_FAKE = async (hist, sys) => { window.__sys.push(sys); window.__hist.push(hist); return JSON.stringify({ reply: { zh: '你好！你叫什么名字？', en: 'Hi! What is your name?' }, feedback: { level: 'ok', better: '', why: '', understood: null }, remember: [], used: window.__used, suggest: { zh: '我叫小明。', en: 'My name is Xiaoming.' } }); };
   });
   const page = await ctx.newPage();
@@ -46,22 +47,30 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(await page.locator('.fnl-bar').count() === 1 && await page.locator('.mis-chip').count() === 0 && /0 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'the goals strip shows 0 of 3 (no mission chips)');
   check((await page.locator('.sit-bar').innerText()).includes(F.h1u1.can), 'the situation bar names the finale');
   const send = async (text, used, cmp) => {
-    await page.evaluate(([t, u, c]) => { window.__used = u; const a = window.shanlu; if (c) { const aim = a.state.aim.slice(); const l = aim[aim.length - 1]; aim[aim.length - 1] = Object.assign({}, l, { sug: Object.assign({}, l.sug, { open: true }) }); a.setState({ aim }); } a.setState({ aiInput: t }); a.aiSend(); }, [text, used, cmp]);
+    await page.evaluate(([t, u, c]) => { window.__used = u; const a = window.shanlu; if (c) { const aim = a.state.aim.slice(); const l = aim[aim.length - 1]; aim[aim.length - 1] = Object.assign({}, l, { sug: { zh: t, en: '', py: a.state.aim.length ? (l.sug && l.sug.py) || '' : '', open: true } }); a.setState({ aim }); } a.setState({ aiInput: t }); a.aiSend(); }, [text, used, cmp]);
     await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 }); await page.waitForTimeout(80);
   };
   const xp0 = (await S()).xp;
-  await send('你好！', ['F1']);
+  await send('你好！', ['F1: Say hello']);
   st = await S();
-  check(st.aiMis.f[0].ok && !st.aiMis.f[1].ok && /1 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'F1 ticks when the AI lists it');
+  check(st.aiMis.f[0].ok && !st.aiMis.f[1].ok && /1 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'F1 ticks when the AI lists it (read leniently: "F1: Say hello")');
   check(/Finale goal done: /.test(await page.locator('.msgs').innerText()), 'your line says which goal it did');
   await send('我叫小明。', ['F2'], true);
-  check(!(await S()).aiMis.f[1].ok, 'a line said with the suggested reply open does not count');
+  check(!(await S()).aiMis.f[1].ok, 'a line that copies the suggested reply does not count');
   await page.locator('.fin-end').click();
   check(await page.locator('.fin-sheet').count() === 1 && /1 of 3 goals done/.test(await page.locator('.fin-sheet').innerText()) && await page.locator('.fin-list li.miss').count() === 2, 'Finish shows 1 of 3 done and the two still missing');
   await page.screenshot({ path: '/tmp/finale-end.png' });
   await page.locator('.fin-sheet .btn.pri').click();
   check(await page.locator('.fin-sheet').count() === 0, 'Keep chatting closes it');
-  await send('我叫安文。', ['F2']);
+  await page.evaluate(() => { window.__judge = [2]; });
+  await send('我叫安文。', []);
+  await page.waitForTimeout(100);
+  st = await S();
+  const jl = await page.evaluate(() => window.__jlines[window.__jlines.length - 1]);
+  check(st.aiMis.f[1].ok && !st.aiMis.f[2].ok, 'when the chat reply leaves "used" out, the separate goal check ticks F2');
+  check(jl && jl[jl.length - 1].me && jl[jl.length - 1].zh === '我叫安文。' && jl.some(l => !l.me) && !jl.some(l => l.me && l.zh === '我叫小明。'), 'the goal check gets the chat, without the line copied from the suggestion');
+  check(/Finale goal done: Say who you are/.test(await page.locator('.msgs').innerText()), 'and marks the line');
+  await page.evaluate(() => { window.__judge = []; });
   await send('谢谢，再见！', ['F3', 'F1']);
   st = await S();
   const got = await page.evaluate(() => (window.shanlu.testApi && window.shanlu.testApi.prefGet ? window.shanlu.testApi.prefGet('cando', {}) : JSON.parse(localStorage.getItem('shanlu-person') || '{}').prefs.cando.v));
@@ -103,6 +112,26 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.waitForSelector('.pth-fin');
   check((await page.locator('.pth-unit').first().locator('.pth-fin').getAttribute('class')).includes('got') && /stamped/i.test(await page.locator('.pth-unit').first().locator('.pth-fin').innerText()), 'back on the Path the unit\'s card shows the stamp');
   check(!(await S()).aiMis, 'leaving the finale ends it');
+
+  // ---- the warm-up: a one-minute sprint on the finale's situation, then straight into the finale ----
+  const runs0 = await page.evaluate(() => ((window.shanlu.testApi.prefGet('sprint', {}) || {}).runs || []).length);
+  await page.locator('.pth-unit').first().locator('.pth-fin-warm').click();
+  await page.waitForSelector('.spr.warm');
+  check((await S()).screen === 'sprint' && /Finale warm-up · 60 seconds/i.test(await page.locator('.spr .kick').innerText()), 'Warm up first opens a 60-second sprint');
+  check((await page.locator('.spr-topic').innerText()) === F.h1u1.can && (await page.locator('.spr-sit').innerText()) === F.h1u1.sit && (await page.locator('.spr-ideas li').allInnerTexts()).join('|') === F.h1u1.goals.join('|'), 'on the finale\'s can-do, situation and goals');
+  check(await page.locator('.spr .btn.sm').count() === 0, 'no Another topic in a warm-up');
+  await page.evaluate(() => { window.SHANLU_SPRINT_FAKE = '你好，我叫安文。我是学生。谢谢，再见。'; window.SHANLU_SPRINT_SECS = 60; });
+  const xpW = (await S()).xp;
+  await page.locator('.spr-go').click(); await page.evaluate(() => window.shanlu.sprDone()); await page.waitForTimeout(150);
+  check(/Finale warm-up · done/i.test(await page.locator('.spr .kick').innerText()) && await page.locator('.spr-fin-go').count() === 1 && (await S()).xp - xpW === 5, 'one round and it is done: +5, Play the finale');
+  check(await page.evaluate(() => ((window.shanlu.testApi.prefGet('sprint', {}) || {}).runs || []).length) === runs0 && await page.locator('.spr-hist').count() === 0, 'a warm-up is not added to the sprint history');
+  await page.screenshot({ path: '/tmp/finale-warm.png' });
+  await page.locator('.spr-fin-go').click();
+  await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 });
+  st = await S();
+  check(st.screen === 'speak' && st.aiMis && st.aiMis.fin === 'h1u1' && !(st.spr && st.spr.fin), 'Play the finale goes straight into it: ' + st.screen + ' ' + JSON.stringify(st.aiMis && st.aiMis.fin) + ' ' + JSON.stringify(st.spr && st.spr.fin));
+  await page.evaluate(() => { window.shanlu.setState({ aiMis: null }); window.shanlu.go('sprint'); });
+  check(await page.locator('.spr.warm').count() === 0 && /round 1 of 3/i.test(await page.locator('.spr .kick').innerText()), 'Talk > Sprint is a normal sprint again');
 
   // ---- sync keeps the first stamp's day and the larger count ----
   const merged = await page.evaluate(() => { const m = window.ShanluSync && window.ShanluSync.mergePerson; if (!m) return null;

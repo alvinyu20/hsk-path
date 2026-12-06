@@ -4659,7 +4659,9 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .pth-fin-k{font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--cdi)}
 .pth-fin-b b{font-family:'Bricolage Grotesque','Source Sans 3',sans-serif;font-size:18px;line-height:1.2}
 .pth-fin-b .muted{font-size:14.5px}
-.pth-fin-go{align-self:flex-start;margin-top:8px;min-height:40px;padding:0 18px;font-size:15px}
+.pth-fin-btns{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:8px}
+.pth-fin-warm{font-size:15px}
+.pth-fin-go{align-self:flex-start;min-height:40px;padding:0 18px;font-size:15px}
 .pth-fin.ready .pth-fin-go{background:var(--cdi);color:#fff;border-color:transparent}
 .t-dark .pth-fin.ready .pth-fin-go{color:#101a1f}
 /* the goals strip in the chat */
@@ -4745,3 +4747,10 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 }
 @media (max-width:900px){.fnl-bar{padding:6px 12px;gap:8px}.fin-seal{width:32px;height:32px;font-size:17px;border-width:2px}.fin-goal{font-size:13px;padding:1px 8px 1px 4px}}
 @media (prefers-reduced-motion:reduce){.fin-won-st .cd-st,.fin-won{animation:none}}
+/* a finale warm-up on the sprint screen (P1+P2) */
+.spr.warm{border-top:4px solid var(--cdi)}
+.spr.warm .kick{color:var(--cdi)}
+.spr-sit{margin:-2px 0 6px;color:var(--muted);font-size:15.5px}
+.spr.warm .spr-ideas li::marker{color:var(--cdi)}
+.spr-fin-go{background:var(--cdi);border-color:transparent;color:#fff}
+.t-dark .spr-fin-go{color:#101a1f}
