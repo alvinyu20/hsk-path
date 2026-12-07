@@ -1902,10 +1902,31 @@
     const c = data && data.choices && data.choices[0] && data.choices[0].message ? data.choices[0].message.content : '';
     return Array.isArray(c) ? c.map(x => x.text || '').join('') : String(c || '');
   };
-  async function aiCall(history, scn, mis) {
+  // The chat reply streamed through the shared AI (7 Dec): onEarly(zh) is called as soon as Mingming's Chinese is complete, so her voice can
+  // start while the feedback on the learner's line is still being written. An older Worker answers in one piece (then no onEarly).
+  async function relayChatStream(body, onEarly) {
+    const b = Object.assign({}, body); if (!/^qwen-(flash|plus)$/.test(b.model || '')) b.model = 'qwen-flash';
+    let text = '', early = false;
+    const look = () => { const m = text.match(/"reply"\s*:\s*\{\s*"zh"\s*:\s*"((?:[^"\\]|\\.)*)"/); if (m) { early = true; try { onEarly(JSON.parse('"' + m[1] + '"')); } catch (e) {} } };
+    let r;
+    try {
+      r = await FR.aiStream('/api/ai/chat', { feature:'chat', body:b }, (ev) => {
+        if (ev.shanlu_ai) { relayUsed(ev.shanlu_ai); return; }
+        const c = ev.choices && ev.choices[0] && ev.choices[0].delta && ev.choices[0].delta.content;
+        if (typeof c === 'string' && c) { text += c; if (!early && onEarly) look(); }
+      });
+    } catch (e) { throw relayError(e); }
+    if (r && r.json) { relayUsed(r.json.ai); return aiText(r.json.data); }
+    return text;
+  }
+  async function aiCall(history, scn, mis, onEarly) {
     if (typeof window.SHANLU_AI_FAKE === 'function') { const text = await window.SHANLU_AI_FAKE(history, aiSystem(scn, mis)); return { raw:text, parsed:aiParse(text) }; }   // tests: a made-up Mingming
     if (aiProviderNow() === 'alibaba') {
       const body = { model:aliCfg().model || 'qwen-flash', max_tokens:600, messages:[{ role:'system', content:aiSystem(scn, mis) }].concat(history), response_format:{ type:'json_object' } };
+      if (!aliOwn() && relayOn() && FR && FR.aiStream && AICFG.vstream !== false && !window.SHANLU_CHAT_STREAM_OFF) {
+        try { const text = await relayChatStream(body, onEarly); return { raw:text, parsed:aiParse(text) }; }
+        catch (e) { if (!(e && /\(400\)|stream|response_format/i.test(e.message || ''))) throw e; }   // Alibaba refused the streamed form (400): ask again the usual way
+      }
       let data;
       try { data = await aliPost(body, 'chat'); }
       catch (e) { if (e.status === 400 && /response_format|json/i.test(e.detail || '')) { delete body.response_format; data = await aliPost(body, 'chat'); } else throw e; }
@@ -1998,6 +2019,40 @@
     const out = pcm.slice(a, b); for (let i = 0; i < out.length; i++) peak = Math.max(peak, Math.abs(out[i]));
     if (peak > 0.01) { const g = Math.min(8, 0.9 / peak); for (let i = 0; i < out.length; i++) out[i] *= g; }
     return out;
+  };
+  // iPhone's audio session: "playback" lets Web Audio sound with the silent switch on; "auto" again before the microphone is used
+  const audioSess = (t) => { try { if (navigator.audioSession && navigator.audioSession.type !== t) navigator.audioSession.type = t; } catch (e) {} };
+  // a base64 chunk of 16-bit little-endian PCM → samples
+  const pcm16 = (b64) => { const bin = atob(b64), n = bin.length >> 1, out = new Float32Array(n); for (let i = 0; i < n; i++) { let v = bin.charCodeAt(2 * i) | (bin.charCodeAt(2 * i + 1) << 8); if (v >= 32768) v -= 65536; out[i] = v / 32768; } return out; };
+  // Speed change that keeps the pitch (WSOLA), fed as the chunks arrive: push(samples) returns the output made so far, end() the rest.
+  // 40 ms frames at half overlap; each frame is placed where it best continues the previous one (within ±8 ms).
+  const makeStretch = (rate, sr) => {
+    if (!(rate > 0) || Math.abs(rate - 1) < 0.03) return { push:(x) => x, end:() => new Float32Array(0) };
+    const N = Math.round(sr * 0.04) & ~1, Hs = N / 2, Ha = Hs * rate, tol = Math.round(sr * 0.008);
+    const win = new Float32Array(N); for (let i = 0; i < N; i++) win[i] = 0.5 - 0.5 * Math.cos(2 * Math.PI * i / N);
+    let inp = new Float32Array(0), base = 0, k = 0, prev = -1; const acc = new Float32Array(N);
+    const get = (i) => { const j = i - base; return j >= 0 && j < inp.length ? inp[j] : 0; };
+    const cat = (list) => { let n = 0; list.forEach(a => { n += a.length; }); const o = new Float32Array(n); let p = 0; list.forEach(a => { o.set(a, p); p += a.length; }); return o; };
+    const take = (final) => {
+      const res = [];
+      for (;;) {
+        const nominal = Math.round(k * Ha), have = base + inp.length, nat = prev < 0 ? nominal : prev + Hs;
+        if (!final && (nominal + tol + N > have || nat + N > have)) break;
+        if (final && nominal >= have) break;
+        let best = nominal;
+        if (prev >= 0) {
+          let bc = -Infinity;
+          for (let d = -tol; d <= tol; d += 2) { const s0 = nominal + d; if (s0 < 0) continue; let c = 0; for (let i = 0; i < N; i += 4) c += get(s0 + i) * get(nat + i); if (c > bc) { bc = c; best = s0; } }
+        }
+        for (let i = 0; i < N; i++) acc[i] += win[i] * get(best + i);
+        res.push(acc.slice(0, Hs)); acc.copyWithin(0, Hs); acc.fill(0, N - Hs);
+        prev = best; k++;
+      }
+      const keep = Math.min(prev < 0 ? 0 : prev + Hs, Math.round(k * Ha) - tol) - 2;
+      if (keep > base) { inp = inp.slice(keep - base); base = keep; }
+      return cat(res);
+    };
+    return { push:(x) => { inp = cat([inp, x]); return take(false); }, end:() => { const r = take(true); return cat([r, acc.slice(0, N - Hs)]); } };
   };
   // a chat reply cut for the voice: the first sentence, then the rest ([text] when it is one sentence, or the first is a lone word like 好！)
   const ttsSplit = (text) => {
@@ -3067,7 +3122,7 @@
     nativeAudio = null;
     // tag 'm' is the man's voice (exam lines spoken by 男)
     nativeFile = (text, tag) => (window.ShanluAudio ? window.ShanluAudio.file(text, tag) : null);
-    stopNative = () => { this.ttsTok++; try { if (this.nativeAudio) { this.nativeAudio.pause(); this.nativeAudio = null; } } catch (e) {} try { if (this.ttsEl) this.ttsEl.pause(); } catch (e) {} };
+    stopNative = () => { this.ttsTok++; if (this.ttsLiveStop) this.ttsLiveStop(); try { if (this.nativeAudio) { this.nativeAudio.pause(); this.nativeAudio = null; } } catch (e) {} try { if (this.ttsEl) this.ttsEl.pause(); } catch (e) {} };
     // D1: the room (noise.js) plays while an <audio> element plays a clip or passage line whose key is in NZ_KEYS and a room is chosen.
     // One set of listeners per element; the element's current key (a._nk) decides. Pauses between lines only fade it out after 0.7 s.
     noiseTrack = (a, key) => {
@@ -3108,6 +3163,7 @@
     ttsEl = null; ttsTok = 0; ttsOpen = false; ttsCache = {}; ttsWarned = false;
     ttsUnlock = () => {   // phones only allow sound that starts inside a tap: play a silent clip on the same <audio> element now, reuse it later
       try { if (nzScene() && window.ShanluNoise) window.ShanluNoise.unlock(); } catch (e) {}
+      try { const AC = window.AudioContext || window.webkitAudioContext; if (AC && ttsModeNow() === 'qwen') { if (!this.audioCtx) this.audioCtx = new AC(); if (this.audioCtx.state !== 'running') this.audioCtx.resume(); } } catch (e) {}   // for the streamed voice
       try {
         if (ttsModeNow() !== 'qwen') return;
         if (!this.ttsEl) this.ttsEl = new Audio();
@@ -3118,6 +3174,14 @@
     };
     sayAi = async (text, key, rate, after, tag) => {
       if (this.nativeFile(text) || ttsModeNow() !== 'qwen') { this.say(text, key, rate, undefined, after, tag); return; }   // a recording needs no key and costs nothing
+      if (/^aim/.test(String(key))) {   // a chat reply: streamed when it can be (see ttsLiveStart)
+        let lv = this.ttsLive && !this.ttsLive.dead && !this.ttsLive.attached && this.ttsLive.text === text ? this.ttsLive : null;   // the stream started early for this reply
+        if (!lv && this.vstreamOk(text)) lv = this.ttsLiveStart(text, rate);
+        if (lv && await this.ttsLiveAttach(lv, text, key, rate, after)) return;
+      }
+      this.sayAiUrl(text, key, rate, after, tag);
+    };
+    sayAiUrl = async (text, key, rate, after, tag) => {
       this.stopNative(); try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
       const tok = ++this.ttsTok;
       this.setState({ playing:key, ttsBusy:true });
@@ -3128,7 +3192,8 @@
       // A chat reply of more than one sentence is voiced in two parts made side by side: the first sentence is short, so it is ready (and
       // playing) sooner, and the rest is ready by the time it ends (7 Dec: the voice was the slowest step, about 3 s).
       const voice = ttsVoiceNow();
-      const parts = /^aim/.test(String(key)) ? ttsSplit(text) : [text];
+      const whole = this.ttsCache[voice + '|' + text] || ttsKept(voice + '|' + text);   // a line already made in one piece (a streamed one) plays from that link
+      const parts = /^aim/.test(String(key)) && !(whole && whole.exp >= Date.now()) ? ttsSplit(text) : [text];
       const urlOf = (t) => { const ck = voice + '|' + t; const c = this.ttsCache[ck] || ttsKept(ck);
         if (c && c.exp >= Date.now()) { this.ttsCache[ck] = c; return Promise.resolve(c.url); }
         return aliTTS(t, voice).then(url => { const n = this.ttsCache[ck] = { url, exp:Date.now() + 20 * 3600000 }; ttsKeep(ck, n); return url; }); };
@@ -3170,6 +3235,94 @@
         if (tok !== this.ttsTok) return;
         this.ttsFail(e); this.say(text, key, rate, undefined, after);
       }
+    };
+    // ---- Streamed voice (7 Dec): Mingming's line plays while Alibaba is still making it ----
+    // Only through the shared AI (the Worker passes Alibaba's chunks on, FR.aiStream) and only for chat replies (key aim…). The chunks are
+    // 24 kHz 16-bit PCM, played with Web Audio on this.audioCtx; at a listening speed other than 1 they are stretched first (makeStretch,
+    // the pitch stays). iPhone: the audio session is set to "playback" so the silent switch does not mute it (back to "auto" before the
+    // microphone opens). If anything fails before the first sound, the usual way (the whole clip, then an <audio> element) takes over.
+    vstreamOk = (text) => {
+      try {
+        if (AICFG.vstream === false || ttsModeNow() !== 'qwen' || aliOwn() || !relayOn() || !FR || !FR.aiStream || this.nativeFile(text)) return false;
+        if (!(window.AudioContext || window.webkitAudioContext) || !window.ReadableStream) return false;
+        const c = this.ttsCache[ttsVoiceNow() + '|' + text] || ttsKept(ttsVoiceNow() + '|' + text);
+        return !(c && c.exp >= Date.now());   // a line already made plays from its link
+      } catch (e) { return false; }
+    };
+    micPrep = () => { this.ttsLiveStop(); audioSess('auto'); };   // before any microphone opens: stop a streamed line, give the iPhone back its usual audio session
+    ttsLiveStop = () => { const lv = this.ttsLive; if (lv && !lv.dead) lv.stop(); };
+    ttsLiveStart = (text, rate) => {
+      if (window.SHANLU_TTS_STREAM_OFF) return null;
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!this.audioCtx) { try { this.audioCtx = new AC(); } catch (e) { return null; } }
+      const ctx = this.audioCtx, SR = 24000, voice = ttsVoiceNow();
+      if (this.ttsLive && !this.ttsLive.dead) this.ttsLive.stop();
+      audioSess('playback');
+      const cold = this.wakeAudio() > 0;
+      let readyRes; const lv = { text, voice, rate:rate || 1, key:null, after:null, tok:null, dead:false, done:false, ended:false, firstAt:0, srcs:[], next:0, url:'', pend:[], pendN:0 };
+      lv.ready = new Promise(r => { readyRes = r; });
+      const st = makeStretch(lv.rate, SR);
+      lv.stop = () => { lv.dead = true; lv.srcs.forEach(s => { try { s.stop(); } catch (e) {} }); lv.srcs = []; readyRes(false); };
+      const live = () => !lv.dead && (lv.tok == null || lv.tok === this.ttsTok);
+      const flush = (all) => {
+        if (!live()) return;
+        const minN = lv.firstAt ? SR * 0.2 : SR * 0.35;
+        if (!all && lv.pendN < minN) return;
+        if (!lv.pendN) return;
+        const buf = new Float32Array(lv.pendN); let o = 0; lv.pend.forEach(p => { buf.set(p, o); o += p.length; }); lv.pend = []; lv.pendN = 0;
+        const ab = ctx.createBuffer(1, buf.length, SR); ab.getChannelData(0).set(buf);
+        const src = ctx.createBufferSource(); src.buffer = ab; src.connect(ctx.destination);
+        const at = Math.max(lv.next, ctx.currentTime + (lv.firstAt ? 0.02 : (cold ? 0.35 : 0.06)));
+        src.start(at); lv.srcs.push(src); lv.next = at + buf.length / SR;
+        if (!lv.firstAt) { lv.firstAt = Date.now() + (at - ctx.currentTime) * 1000; readyRes(true); }
+      };
+      const add = (f) => { if (f && f.length) { lv.pend.push(f); lv.pendN += f.length; } };
+      const finish = () => {
+        if (lv.ended) return; lv.ended = true;
+        if (lv.url) { const ck = voice + '|' + text, c = this.ttsCache[ck] = { url:lv.url, exp:Date.now() + 20 * 3600000 }; ttsKeep(ck, c); }
+        if (lv.dead || (lv.tok != null && lv.tok !== this.ttsTok)) return;
+        if (lv.key && this.state.playing === lv.key) this.setState({ playing:null });
+        if (lv.after) lv.after();
+      };
+      lv.finish = finish;
+      (async () => {
+        try { if (ctx.state !== 'running') { ctx.resume(); await new Promise(r => setTimeout(r, 250)); } } catch (e) {}
+        if (ctx.state !== 'running') { lv.dead = true; readyRes(false); return; }   // a phone that will not play Web Audio here: the usual way
+        const r = await FR.aiStream('/api/ai/tts', { text:text.slice(0, 600), voice }, (ev) => {
+          if (ev.shanlu_ai) { relayUsed(ev.shanlu_ai); return; }
+          const au = ev.output && ev.output.audio; if (!au) return;
+          if (au.url) lv.url = String(au.url).replace(/^http:\/\//, 'https://');
+          if (au.data && live()) { add(st.push(pcm16(au.data))); flush(false); }
+        });
+        if (r && r.json) {   // an older Worker: it sent the whole clip's link, so the usual way plays it (from the cache)
+          const u = r.json.data && r.json.data.output && r.json.data.output.audio && r.json.data.output.audio.url;
+          if (u) { const ck = voice + '|' + text, c = this.ttsCache[ck] = { url:String(u).replace(/^http:\/\//, 'https://'), exp:Date.now() + 20 * 3600000 }; ttsKeep(ck, c); }
+          relayUsed(r.json.ai); lv.dead = true; readyRes(false); return;
+        }
+        lv.done = true; add(st.end()); flush(true);
+        if (!lv.firstAt) { lv.dead = true; readyRes(false); return; }
+        setTimeout(finish, Math.max(0, (lv.next - ctx.currentTime) * 1000) + 40);
+      })().catch(() => { if (!lv.firstAt) { lv.dead = true; readyRes(false); } else { lv.done = true; flush(true); setTimeout(finish, Math.max(0, (lv.next - ctx.currentTime) * 1000) + 40); } });
+      this.ttsLive = lv;
+      return lv;
+    };
+    // the reply's line, now known: play it from the stream already started for it (or start one); false = use the usual way
+    ttsLiveAttach = async (lv, text, key, rate, after) => {
+      try { if (this.nativeAudio) { this.nativeAudio.pause(); this.nativeAudio = null; } } catch (e) {} try { if (this.ttsEl) this.ttsEl.pause(); } catch (e) {}
+      try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+      const tok = ++this.ttsTok; lv.tok = tok; lv.key = key; lv.after = after; lv.attached = true;
+      this.setState({ playing:key, ttsBusy:!lv.firstAt });
+      const ok = await lv.ready;
+      if (tok !== this.ttsTok) { lv.stop(); return true; }
+      if (!ok) { this.setState({ ttsBusy:false }); return false; }
+      this.setState({ ttsBusy:false });
+      if (/^aim/.test(String(key)) && this.state.aiTime && this.state.aiTime.voice == null) {
+        const tm = Object.assign({}, this.state.aiTime, { voice:Math.max(0, Math.round((lv.firstAt - (this.aiReplyAt || lv.firstAt)) / 100) / 10) });
+        const L = aitGet(); if (L.length) { L[L.length - 1] = tm; aitPut(L); }
+        this.setState({ aiTime:tm });
+      }
+      if (lv.ended) { lv.ended = false; lv.finish(); }
+      return true;
     };
     ttsFail = (e) => {
       this.setState({ ttsBusy:false });
@@ -3680,8 +3833,10 @@
       try {
         const mis0 = this.state.aiMis; const fin = mis0 && mis0.fin ? finAll()[mis0.fin] : null;   // a chapter finale plays its own situation
         if (fin && shown.length && shown[shown.length - 1].who === 'me') this.finJudge(shown);   // the goal check runs beside the reply
-        const tR = Date.now();
-        const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0);
+        const tR = Date.now(); const rateNow = this.lsnRate();
+        const early = (zh) => { if (this.vstreamOk(zh)) this.ttsLiveStart(zh, rateNow); };   // her voice starts before the feedback is written
+        const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0, early);
+        this.aiReplyAt = Date.now();
         const asrT = this.aiTasr != null ? this.aiTasr : null; this.aiTasr = null;
         const tm = { asr:asrT, reply:Math.round((Date.now() - tR) / 100) / 10, voice:null };
         aitPut(aitGet().concat([tm])); this.setState({ aiTime:tm });
@@ -3816,7 +3971,7 @@
       const hint = lastM && lastM.who === 'ai' && lastM.sug && lastM.sug.open ? lastM.sug.zh : '';
       let silence = null, cap = null, heard = false;
       try {
-        const r = new SR(); this.recog = r;
+        this.micPrep(); const r = new SR(); this.recog = r;
         r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 5;
         const done = () => { clearTimeout(silence); clearTimeout(cap); try { r.stop(); } catch (e) {} };
         r.onresult = (e) => {
@@ -4116,7 +4271,7 @@
       if (this.state[LK]) { if (this.recStop) this.recStop(true); return; }
       if (this.state.asrBusy || this.state.aiBusy) return;
       let stream;
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
+      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
       catch (e) { this.setState({ [EK]:'The microphone is blocked. Allow microphone access for this site in the browser, or type instead.' }); return; }
       let actx = null, node = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
@@ -5661,7 +5816,7 @@
       const SR = window.webkitSpeechRecognition || window.SpeechRecognition; if (!SR) return;
       if (S.wrListen) { this.wrMicStop(); return; }
       try {
-        const r = new SR(); this.wrRecog = r; const before = (S.qtyped || '').trim();
+        this.micPrep(); const r = new SR(); this.wrRecog = r; const before = (S.qtyped || '').trim();
         r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
         let silence = null; const cap = setTimeout(() => { try { r.stop(); } catch (e) {} }, 20000);
         r.onresult = (e) => {
@@ -5830,7 +5985,7 @@
       const SR = window.webkitSpeechRecognition || window.SpeechRecognition;
       if (!SR) { this.spkPut(ctx, { st:'nomic', hint:2 }); return; }
       try {
-        const r = new SR(); this.spkRecog = r; let said = '', ended = false;
+        this.micPrep(); const r = new SR(); this.spkRecog = r; let said = '', ended = false;
         r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
         let silence = null; const cap = setTimeout(() => { try { r.stop(); } catch (e) {} }, 20000);
         r.onresult = (e) => { let t = ''; for (let i = 0; i < e.results.length; i++) if (e.results[i][0]) t += e.results[i][0].transcript; said = t; clearTimeout(silence); const pm = micPause(); if (pm) silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, pm); };
@@ -5847,7 +6002,7 @@
     // a recording for Qwen's recogniser (the shared AI, or your own Alibaba key): stops by itself after a pause once you have spoken, or on a tap
     spkRecord = async (ctx) => {
       let stream;
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
+      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
       catch (e) { this.spkPut(ctx, { st:'idle', err:'The microphone is blocked. Allow microphone access for this site in the browser.' }); return; }
       let actx = null, node = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
@@ -5974,7 +6129,7 @@
     };
     sprRecord = async (secs) => {
       let stream;
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
+      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
       catch (e) { this.sprPut({ err:'The microphone is blocked. Allow microphone access for this site in the browser.' }); return; }
       let actx = null, node = null, done = false;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
@@ -6006,7 +6161,7 @@
       const SR = window.webkitSpeechRecognition || window.SpeechRecognition;
       let said = '', live = '', done = false, r = null;
       const mk = () => {
-        r = new SR(); r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true;
+        this.micPrep(); r = new SR(); r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true;
         r.onresult = (e) => { live = ''; for (let i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) said += e.results[i][0].transcript; else live += e.results[i][0].transcript; } };
         r.onerror = (ev) => { if (ev && (ev.error === 'not-allowed' || ev.error === 'service-not-allowed')) { kill(); this.sprPut({ err:'The microphone is blocked. Allow microphone access for this site in the browser.' }); } };
         r.onend = () => { if (!done) { try { mk(); r.start(); } catch (e) {} } };
@@ -7208,7 +7363,7 @@
     shRecord = async (clip) => {
       let stream;
       // (the browser tests use a fake microphone that plays a steady tone, which noise suppression would remove: SHANLU_SH_RAW turns it off)
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio:window.SHANLU_SH_RAW ? { echoCancellation:false, noiseSuppression:false, autoGainControl:false } : { echoCancellation:true, noiseSuppression:true } }); }
+      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:window.SHANLU_SH_RAW ? { echoCancellation:false, noiseSuppression:false, autoGainControl:false } : { echoCancellation:true, noiseSuppression:true } }); }
       catch (e) { this.setState({ shrec:'idle', shnote:'The microphone is blocked, so nothing was recorded. Allow microphone access for this site in the browser to hear yourself back, or just say it and tap I said it.' }); return; }
       const actx = this.shCtx; let node = null, src = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (src) src.disconnect(); } catch (e) {} };
@@ -7427,7 +7582,7 @@
       try { const AC = window.AudioContext || window.webkitAudioContext; if (!this.sayCtx || this.sayCtx.state === 'closed') this.sayCtx = new AC(); if (this.sayCtx.resume) this.sayCtx.resume().catch(() => {}); } catch (e) {}
       if (window.SHANLU_SAY_PCM) { const f = window.SHANLU_SAY_PCM; this.sayJudge(f.pcm, f.rate); return; }   // tests: a made-up voice instead of the microphone
       let stream;
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio:{ echoCancellation:true, noiseSuppression:true, autoGainControl:true } }); }
+      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:{ echoCancellation:true, noiseSuppression:true, autoGainControl:true } }); }
       catch (e) { this.sayPatch({ rec:'idle', note:'The microphone is blocked. Allow microphone access for this site in the browser, then try again.' }); return; }
       const actx = this.sayCtx; let node = null, src = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (src) src.disconnect(); } catch (e) {} };
@@ -7733,6 +7888,7 @@
         memOnLabel:S.memOn ? 'On: Mingming remembers' : 'Off: nothing is kept', memCls:S.memOn ? 'on' : '', memToggle:this.memToggle, memClear:this.memClear, hasMemFacts:S.memFacts.length > 0, noMemFacts:S.memFacts.length === 0,
         memList:S.memFacts.map((f, i) => ({ t:f.t, d:f.d || '', forget:() => this.memForget(i) })),
         aiVo:vo, aiNotVo:!vo, aiVoToggleLabel:vo ? 'Type instead' : 'Voice only', aiVoToggle:this.aiVoToggle, aiCanVo:hasMic0,
+        vstreamOpts:[[true, 'Start sooner'], [false, 'Whole line first']].map(o => ({ label:o[1], cls:(AICFG.vstream !== false) === o[0] ? 'on' : '', fn:() => { AICFG.vstream = o[0]; saveAiCfg(); this.setState({ vstreamK:o[0] }); } })),
         ttsOpts:[['qwen', 'Alibaba Qwen voice (needs an Alibaba key or the group\'s shared AI)'], ['browser', 'This browser\'s own voice']].map(o => ({ label:o[1], cls:S.ttsMode === o[0] ? 'on' : '', fn:() => this.setTtsMode(o[0]) })),
         ttsVoiceOpts:TTS_VOICES.map(v => ({ label:v[1], cls:S.ttsVoice === v[0] ? 'on' : '', fn:() => this.setTtsVoice(v[0]) })), ttsIsQwen:S.ttsMode === 'qwen',
         sugClosed:!!sgOk && !(sg && sg.open), sugOpen:!!sg && sg.open, sugBtn:S.aiSugBusy ? 'Thinking…' : 'Suggest a reply', sugZh:sg ? sg.zh : '', sugPy:sg ? sg.py : '', sugEn:sg ? sg.en : '',
@@ -9004,7 +9160,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, makeStretch, pcm16, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

@@ -58,6 +58,10 @@ The app's **Ask** button (top bar) and the **Why? Ask the AI** link under a wron
 
 Nothing to set up beyond pasting the new `worker.js` (the two tables are made on their own). "Ask" calls through the shared AI count against the same daily allowance as the other AI features; reading a shared answer and sending a report do not. Until the new `worker.js` is pasted, the app still works: it skips the shared answers and the queue (reports go to GitHub instead) and its AI calls are counted as chat.
 
+## Streamed AI chat (7 Dec)
+
+The app asks for the AI chat's replies and Mingming's voice with `stream: true`; this Worker then passes Alibaba's answer on as it is made (server-sent events), so her voice starts sooner. Nothing to set up beyond pasting the new `worker.js`. Until it is pasted, the app gets the old one-piece answers and works as before.
+
 ## Phone reminders (optional)
 
 Settings > Reminders sends one notification a day, at the hour each person picks, only on days they have not used the app yet. It needs three things:

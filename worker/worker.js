@@ -399,13 +399,16 @@ async function handle(req, env) {
       let doc = null; try { doc = JSON.parse(text); } catch (e) { doc = null; }
       if (!doc || typeof doc !== 'object' || Array.isArray(doc)) return fail(req, env, 400, 'bad_json');
       let feature = '', upstreamUrl = '', upstreamBody = null;
+      // stream: true (7 Dec) passes Alibaba's answer through as it is made (server-sent events), so a chat reply or a voice line can be used
+      // before it is finished. Only for the chat feature and the voice. The first event is {"shanlu_ai": <allowance>}.
+      const stream = doc.stream === true && (isTts || String(doc.feature || '') === 'chat');
       if (isChat) {
         feature = String(doc.feature || '');
         const b = doc.body;
         if (!['chat', 'grammar', 'meaning', 'asr', 'ask'].includes(feature) || !b || typeof b !== 'object' || !Array.isArray(b.messages) || b.messages.length < 1 || b.messages.length > 40) return fail(req, env, 400, 'bad_request');
         if (feature === 'asr' ? b.model !== AI_ASR_MODEL : !AI_CHAT_MODELS.includes(b.model)) return fail(req, env, 400, 'bad_model');
         if (feature !== 'asr' && text.length > AI_CHAT_BYTES) return fail(req, env, 413, 'too_big');
-        upstreamBody = { model: b.model, messages: b.messages, stream: false };
+        upstreamBody = { model: b.model, messages: b.messages, stream };
         if (feature !== 'asr') upstreamBody.max_tokens = Math.max(1, Math.min(AI_MAX_TOKENS, Math.round(Number(b.max_tokens)) || 300));
         if (b.response_format && b.response_format.type === 'json_object') upstreamBody.response_format = { type: 'json_object' };
         if (feature === 'asr' && b.asr_options && typeof b.asr_options === 'object') upstreamBody.asr_options = { enable_itn: false, language: b.asr_options.language === 'zh' ? 'zh' : undefined };
@@ -427,8 +430,18 @@ async function handle(req, env) {
       const refund = () => env.DB.prepare('UPDATE ai_usage SET n = MAX(0, n - 1) WHERE member_id = ? AND day = ? AND feature = ?').bind(me.id, day, feature).run();
       const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 25000);
       let up, data = null;
+      const upHeaders = { Authorization: 'Bearer ' + env.ALI_KEY, 'Content-Type': 'application/json' };
+      if (stream && isTts) upHeaders['X-DashScope-SSE'] = 'enable';
       try {
-        up = await fetch(upstreamUrl, { method: 'POST', signal: ctl.signal, headers: { Authorization: 'Bearer ' + env.ALI_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(upstreamBody) });
+        up = await fetch(upstreamUrl, { method: 'POST', signal: ctl.signal, headers: upHeaders, body: JSON.stringify(upstreamBody) });
+        if (stream && up.ok && up.body) {
+          clearTimeout(timer);
+          const used = await usedBy();
+          const enc = new TextEncoder(); const { readable, writable } = new TransformStream();
+          const first = enc.encode('data: ' + JSON.stringify({ shanlu_ai: { used, limit: lim.person, left: Math.max(0, lim.person - used) } }) + '\n\n');
+          (async () => { const w = writable.getWriter(); await w.write(first); w.releaseLock(); await up.body.pipeTo(writable); })().catch(() => {});
+          return new Response(readable, { status: 200, headers: Object.assign({ 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }, corsHeaders(req, env)) });
+        }
         try { data = await up.json(); } catch (e) { data = null; }
       } catch (e) { await refund(); return reply(req, env, { error: 'upstream', upstream: 0, detail: 'no answer' }, 502); } finally { clearTimeout(timer); }
       if (!up.ok) {

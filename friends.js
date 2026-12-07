@@ -148,6 +148,30 @@
       async aiStatus() { return call('GET', '/api/ai/status', undefined, identity()); },
       async aiChat(feature, body) { return call('POST', '/api/ai/chat', { feature, body }, identity()); },
       async aiTts(text, voice) { return call('POST', '/api/ai/tts', { text, voice }, identity()); },
+      // stream: true (7 Dec). onData gets every server-sent event as an object ({shanlu_ai} first, then Alibaba's). An older server that
+      // does not stream answers with plain JSON: then this returns { json } and onData is never called.
+      async aiStream(path, payload, onData) {
+        const id = identity(); if (!enabled() || !id) throw Object.assign(new Error('The friends board is not set up.'), { code: 'off' });
+        let res;
+        try { res = await doFetch(baseUrl() + path, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + id.id + '.' + id.key }, body: JSON.stringify(Object.assign({}, payload, { stream: true })) }); }
+        catch (e) { throw Object.assign(new Error('Could not reach the friends board. Check your connection.'), { code: 'network' }); }
+        const type = (res.headers && res.headers.get('Content-Type')) || '';
+        if (!res.ok || !/event-stream/.test(type) || !res.body || !res.body.getReader) {
+          let json = null; try { json = await res.json(); } catch (e) {}
+          if (!res.ok) throw Object.assign(new Error(messageFor(json && json.error, res.status)), { code: (json && json.error) || ('http_' + res.status), status: res.status, json });
+          return { json };
+        }
+        const reader = res.body.getReader(), dec = new TextDecoder(); let buf = '';
+        const line = (l) => { if (l.indexOf('data:') !== 0) return; const d = l.slice(5).trim(); if (!d || d === '[DONE]') return; let o; try { o = JSON.parse(d); } catch (e) { return; } onData(o); };
+        for (;;) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += dec.decode(value, { stream: true });
+          let i; while ((i = buf.indexOf('\n')) >= 0) { const l = buf.slice(0, i).replace(/\r$/, ''); buf = buf.slice(i + 1); line(l); }
+        }
+        if (buf) line(buf.replace(/\r$/, ''));
+        return { stream: true };
+      },
       // "Ask about this": answers shared by the group (k = SHA-1 of the screen and the question), and the report queue for Alvin's reviews
       async askGet(k) { return call('GET', '/api/ai/ask?k=' + encodeURIComponent(k), undefined, identity()); },
       async askPut(entry) { return call('PUT', '/api/ai/ask', entry, identity()); },

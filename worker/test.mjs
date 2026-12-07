@@ -353,6 +353,33 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   check(ra.status === 200 || ra.status === 429, 'an "ask" call is a known feature');
   await aiw.dispose();
 
+  // ---- streaming (7 Dec): a chat reply or a voice line passed through as Alibaba makes it ----
+  const sseen = [];
+  const sstub = async (req) => {
+    const body = await req.json().catch(() => null);
+    sseen.push({ url: req.url, sse: req.headers.get('x-dashscope-sse'), body });
+    const sse = (evs) => new Response(evs.map((e) => 'data: ' + JSON.stringify(e) + '\n\n').join('') + 'data: [DONE]\n\n', { headers: { 'Content-Type': 'text/event-stream' } });
+    if (/generation$/.test(req.url)) return req.headers.get('x-dashscope-sse') === 'enable' ? sse([{ output: { audio: { data: 'AAAA', url: '' } } }, { output: { audio: { data: '', url: 'https://audio.example/full.wav' }, finish_reason: 'stop' } }]) : new Response(JSON.stringify({ output: { audio: { url: 'http://audio.example/x.wav' } } }), { headers: { 'Content-Type': 'application/json' } });
+    if (body && body.stream) return sse([{ choices: [{ delta: { content: '{"reply":{"zh":"你好' } }] }, { choices: [{ delta: { content: '"}}' } }] }]);
+    return new Response(JSON.stringify({ choices: [{ message: { content: '{}' } }] }), { headers: { 'Content-Type': 'application/json' } });
+  };
+  const sw = await makeWorker({ ALI_KEY: 'test-ali-key', AI_DAILY_LIMIT: '5', AI_TIMEZONE: 'America/Los_Angeles' }, { outboundService: sstub });
+  const cs = api(sw);
+  const sj = (await cs('POST', '/api/join', { body: { name: 'Streamer' } })).json; const TS = sj.id + '.' + sj.key;
+  const sraw = async (p, body) => { const r = await sw.dispatchFetch('http://worker.test' + p, { method: 'POST', headers: { Origin: 'https://friends.example', Authorization: 'Bearer ' + TS, 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); return { status: r.status, type: r.headers.get('content-type') || '', cors: r.headers.get('access-control-allow-origin'), text: await r.text() }; };
+  const sc = await sraw('/api/ai/chat', { feature: 'chat', stream: true, body: { model: 'qwen-flash', max_tokens: 300, messages: [{ role: 'system', content: 's' }, { role: 'user', content: 'u' }], response_format: { type: 'json_object' } } });
+  check(sc.status === 200 && /event-stream/.test(sc.type) && sc.cors === 'https://friends.example', 'a streamed chat reply comes back as server-sent events, with the CORS header');
+  check(/^data: \{"shanlu_ai":\{"used":1,"limit":5,"left":4\}\}/.test(sc.text) && sc.text.includes('你好') && sc.text.includes('[DONE]'), 'the first event is the allowance, then Alibaba\'s events pass through');
+  check(sseen[0].body.stream === true && sseen[0].body.response_format && sseen[0].body.max_tokens === 300, 'Alibaba is asked to stream');
+  const sm = await sraw('/api/ai/chat', { feature: 'meaning', stream: true, body: { model: 'qwen-plus', max_tokens: 100, messages: [{ role: 'user', content: 'u' }] } });
+  check(sm.status === 200 && /json/.test(sm.type) && sseen[1].body.stream === false, 'other features never stream');
+  const st = await sraw('/api/ai/tts', { text: '你好', voice: 'Cherry', stream: true });
+  check(st.status === 200 && /event-stream/.test(st.type) && sseen[2].sse === 'enable' && st.text.includes('"AAAA"') && st.text.includes('full.wav'), 'a streamed voice line asks Alibaba for SSE and passes the audio chunks through');
+  const sn = await sraw('/api/ai/tts', { text: '你好', voice: 'Cherry' });
+  check(sn.status === 200 && /json/.test(sn.type) && !sseen[3].sse, 'without stream the voice still comes back as one link');
+  check((await cs('GET', '/api/ai/status', { token: TS })).json.used === 4, 'streamed calls count like any other');
+  await sw.dispose();
+
   // ---- phone reminders (Web Push): the message must decrypt on the phone's side, carry a valid VAPID signature, and go out once a day at the hour asked
   {
     const nodeCrypto = await import('crypto');

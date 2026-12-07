@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=e68b40df12 data/hsk3-words.js?v=75012fb646 data/hsk3-grammar.js?v=b49e190f08 data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=2c08eaa1d4 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=83118bfc91 data/hsk4-words.js?v=8092d12410 data/hsk4-grammar.js?v=721c933e56 data/hsk4-webs.js?v=3b1ebf51a4 data/hsk4-speak.js?v=f5a957fc86 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=9799c042fb data/hsk5-words.js?v=b77ce1d40c data/hsk5-grammar.js?v=0f59d606f8 data/hsk5-webs.js?v=66961c4c7d data/hsk5-speak.js?v=8eb6f63d69 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=8cc3a1f816 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=797f813e8f">
-<meta name="shanlu-version" content="b45d69e419">
+<meta name="shanlu-version" content="e642b6a352">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -290,6 +290,10 @@
           <p class="muted" style="margin:12px 0 0;font-size:15px">Voice (tap one to hear it):</p>
           <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px">
             <sc-for list="{{ttsVoiceOpts}}" as="o" hint-placeholder-count="5"><button class="fc2 {{o.cls}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for>
+          </div>
+          <p class="muted" style="margin:12px 0 0;font-size:15px">In the AI chat (shared AI only): Mingming's line can start playing while it is still being made, so she answers sooner. If you ever hear nothing (for example with the silent switch on), pick "Whole line first".</p>
+          <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px">
+            <sc-for list="{{vstreamOpts}}" as="o" hint-placeholder-count="2"><button class="fc2 {{o.cls}}" data-on-click="{{o.fn}}">{{o.label}}</button></sc-for>
           </div>
         </sc-if>
         <h3 style="margin:18px 0 0;font-size:17px">What Mingming remembers</h3>
@@ -4023,7 +4027,7 @@
 <script defer src="vendor/morphdom-umd.min.js?v=d5851599ae"></script>
 <script defer src="runtime.js?v=efad794d1b"></script>
 <script defer src="config.js?v=9dd5bf4caf"></script>
-<script defer src="friends.js?v=94f6c0a781"></script>
+<script defer src="friends.js?v=c260dc3574"></script>
 <script defer src="level.js?v=e6c6c74753"></script>
 <script defer src="placement.js?v=8b6f2b8170"></script>
 <script defer src="data/levels-index.js?v=f7c3293543"></script>
@@ -4065,6 +4069,6 @@
 <script defer src="data/finales.js?v=180ddbdff0"></script>
 <script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=d4afcb5780"></script>
+<script defer src="app.js?v=1aadfd8b16"></script>
 </body>
 </html>
