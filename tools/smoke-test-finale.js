@@ -1,5 +1,5 @@
 /* Browser test (6 Dec): P1 chapter finales and the can-do book.
- * Every open Path unit ends in a finale card; it opens the AI chat with the unit's situation and three goals (system prompt F1-F3, "used");
+ * Every open Path unit ends in a finale card; it opens the AI chat with the unit's situation and three goals (system prompt F1-F3 and what is still to do);
  * goals tick only when the AI lists them (not with the suggested reply open); all three stamp the unit (pref cando, 30 coins, the Stamped!
  * card), again pays 5; Finish shows what is missing; the can-do book (Learn > Can do) shows the stamps by level, with a sheet per stamp.
  * (window.SHANLU_AI_FAKE plays Mingming.) Phone 390x763.
@@ -42,40 +42,47 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   let st = await S();
   check(st.screen === 'speak' && st.aiMis && st.aiMis.fin === 'h1u1' && st.aiMis.f.length === 3, 'it opens the AI chat with the finale\'s three goals');
   const sys = await page.evaluate(() => window.__sys[0]);
-  check(sys.includes('chapter finale') && sys.includes(F.h1u1.sit) && sys.includes('F1 = ' + F.h1u1.goals[0]) && sys.includes('F3 = ' + F.h1u1.goals[2]) && /"used"/.test(sys), 'the system prompt carries the situation, F1-F3 and asks for "used"');
+  check(sys.includes('chapter finale') && sys.includes(F.h1u1.sit) && sys.includes('F1 = ' + F.h1u1.goals[0]) && sys.includes('F3 = ' + F.h1u1.goals[2]) && /Still to do: F1, F2, F3/.test(sys) && !/"used"/.test(sys), 'the system prompt carries the situation, F1-F3 and what is still to do (no "used" any more)');
   check(!sys.includes('Practice mission'), 'no word/grammar mission at the same time');
   check(await page.locator('.fnl-bar').count() === 1 && await page.locator('.mis-chip').count() === 0 && /0 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'the goals strip shows 0 of 3 (no mission chips)');
   check((await page.locator('.sit-bar').innerText()).includes(F.h1u1.can), 'the situation bar names the finale');
   const send = async (text, used, cmp) => {
-    await page.evaluate(([t, u, c]) => { window.__used = u; const a = window.shanlu; if (c) { const aim = a.state.aim.slice(); const l = aim[aim.length - 1]; aim[aim.length - 1] = Object.assign({}, l, { sug: { zh: t, en: '', py: a.state.aim.length ? (l.sug && l.sug.py) || '' : '', open: true } }); a.setState({ aim }); } a.setState({ aiInput: t }); a.aiSend(); }, [text, used, cmp]);
+    await page.evaluate(([t, u, c]) => { window.__judge = u; const a = window.shanlu; if (c) { const aim = a.state.aim.slice(); const l = aim[aim.length - 1]; aim[aim.length - 1] = Object.assign({}, l, { sug: { zh: t, en: '', py: a.state.aim.length ? (l.sug && l.sug.py) || '' : '', open: true } }); a.setState({ aim }); } a.setState({ aiInput: t }); a.aiSend(); }, [text, used, cmp]);
     await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 }); await page.waitForTimeout(80);
   };
   const xp0 = (await S()).xp;
-  await send('你好！', ['F1: Say hello']);
+  // the goal check must point at a learner line and quote words that are really in it
+  await send('你好！', [{ goal: 1, line: 1, quote: '你好' }]);
+  check(!(await S()).aiMis.f[0].ok, 'no goal for Mingming\'s line (line 1 is hers)');
+  await page.evaluate(() => { window.__judge = [{ goal: 1, line: 2, quote: '大家好' }]; window.shanlu.finJudge(window.shanlu.state.aim); });
+  await page.waitForTimeout(100);
+  check(!(await S()).aiMis.f[0].ok, 'no goal when the quote is not in the learner\'s line');
+  await page.evaluate(() => { window.__judge = [{ goal: 1, line: 2, quote: '你好！' }]; window.shanlu.finJudge(window.shanlu.state.aim); });
+  await page.waitForTimeout(100);
   st = await S();
-  check(st.aiMis.f[0].ok && !st.aiMis.f[1].ok && /1 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'F1 ticks when the AI lists it (read leniently: "F1: Say hello")');
+  check(st.aiMis.f[0].ok && !st.aiMis.f[1].ok && /1 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'F1 ticks with the learner\'s line and a real quote');
+  await send('好的。', []);
+  check(/Already done: F1\. Still to do: F2, F3/.test(await page.evaluate(() => window.__sys[window.__sys.length - 1])), 'Mingming is told what is done and steers to the rest');
   check(/Finale goal done: /.test(await page.locator('.msgs').innerText()), 'your line says which goal it did');
-  await send('我叫小明。', ['F2'], true);
+  await send('我叫小明。', [2], true);
   check(!(await S()).aiMis.f[1].ok, 'a line that copies the suggested reply does not count');
   await page.locator('.fin-end').click();
   check(await page.locator('.fin-sheet').count() === 1 && /1 of 3 goals done/.test(await page.locator('.fin-sheet').innerText()) && await page.locator('.fin-list li.miss').count() === 2, 'Finish shows 1 of 3 done and the two still missing');
   await page.screenshot({ path: '/tmp/finale-end.png' });
   await page.locator('.fin-sheet .btn.pri').click();
   check(await page.locator('.fin-sheet').count() === 0, 'Keep chatting closes it');
-  await page.evaluate(() => { window.__judge = [2]; });
-  await send('我叫安文。', []);
+  await send('我叫安文。', [2]);
   await page.waitForTimeout(100);
   st = await S();
   const jl = await page.evaluate(() => window.__jlines[window.__jlines.length - 1]);
-  check(st.aiMis.f[1].ok && !st.aiMis.f[2].ok, 'when the chat reply leaves "used" out, the separate goal check ticks F2');
-  check(jl && jl[jl.length - 1].me && jl[jl.length - 1].zh === '我叫安文。' && jl.some(l => !l.me) && !jl.some(l => l.me && l.zh === '我叫小明。'), 'the goal check gets the chat, without the line copied from the suggestion');
+  check(st.aiMis.f[1].ok && !st.aiMis.f[2].ok, 'the goal check ticks F2');
+  check(jl && jl[jl.length - 1].me && jl[jl.length - 1].zh === '我叫安文。' && jl.some(l => !l.me) && jl.some(l => l.me && l.hint && l.zh === '我叫小明。'), 'the goal check gets the chat, with the line copied from the suggestion marked as a hint');
   check(/Finale goal done: Say who you are/.test(await page.locator('.msgs').innerText()), 'and marks the line');
-  await page.evaluate(() => { window.__judge = []; });
-  await send('谢谢，再见！', ['F3', 'F1']);
+  await send('谢谢，再见！', [3]);
   st = await S();
   const got = await page.evaluate(() => (window.shanlu.testApi && window.shanlu.testApi.prefGet ? window.shanlu.testApi.prefGet('cando', {}) : JSON.parse(localStorage.getItem('shanlu-person') || '{}').prefs.cando.v));
   check(st.aiMis.paid && got && got.h1u1 && got.h1u1.n === 1, 'all three goals stamp the unit (pref cando)');
-  check(st.xp - xp0 === 4 * 2 + 30 || st.xp - xp0 === 30, 'first stamp pays 30 coins (' + (st.xp - xp0) + ' in all, messages included)');
+  check(st.xp - xp0 === 5 * 2 + 30 || st.xp - xp0 === 30, 'first stamp pays 30 coins (' + (st.xp - xp0) + ' in all, messages included)');
   await page.waitForSelector('.fin-won');
   const won = await page.locator('.fin-won').innerText();
   check(/Stamped!/i.test(won) && won.includes(F.h1u1.can), 'the Stamped! card shows the can-do');
@@ -105,7 +112,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.evaluate(() => window.shanlu.finOpen('h1u1'));
   await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 });
   const xp1 = (await S()).xp;
-  await send('你好，我叫安文，谢谢！', ['F1', 'F2', 'F3']);
+  await send('你好，我叫安文，谢谢！', [1, 2, 3]);
   const won2 = await page.locator('.fin-won').innerText();
   check(/Stamped again/i.test(won2) && /\+5 coins/.test(won2) && (await S()).xp - xp1 === 7, 'playing it again: Stamped again, +5 (' + ((await S()).xp - xp1) + ' with the message)');
   await page.locator('.fin-won .btn').nth(1).click();

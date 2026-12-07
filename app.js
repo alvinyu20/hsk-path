@@ -1535,25 +1535,39 @@
     if (i < 0 || j <= i) throw new Error('the reply was not in the expected format');
     return JSON.parse(text.slice(i, j + 1));
   }
-  // P1 (6 Dec fix): the chat model often left "used" out, so every finale line also gets this short, separate goal check over the whole chat
+  // P1 goal check (6 Dec, second fix): a separate short check over the whole chat decides the goals. It must name the learner's line and
+  // quote the words that do the goal; the app then checks the quote really is in that line (no credit for Mingming's lines, a bare 对 / 好,
+  // or a line copied from the hint). The chat reply's own "used" is no longer trusted: it ticked goals Alvin never said.
   const FIN_JUDGE_SYSTEM = [
-    'You check a short Mandarin role-play between a learner (L) and a native speaker (N). The learner has three goals. Say which goals the learner has achieved so far, in ANY of their own lines (L).',
-    'A goal counts when one of the learner\'s lines does it in Chinese that a patient native speaker would understand, even with mistakes, missing words or recogniser slips (characters that sound the same). Be generous: a short or simple line is enough, and the goal does not have to be done in exactly the words of the goal. English or pinyin alone does not count. Only the learner\'s lines count, never the native speaker\'s.',
-    'Reply with JSON only: {"done":[<the numbers (1, 2, 3) of the goals achieved so far>]}'
+    'You check a short Mandarin role-play. Lines are numbered; N = the native speaker, L = the learner, H = the learner repeating a hint (H lines never count). The learner has three goals.',
+    'A goal counts only when ONE learner line (L) itself clearly does what the goal says, in Chinese, with the meaning there. Small grammar or word mistakes, and recogniser slips (characters that sound the same), are fine.',
+    'These do NOT count: the native speaker doing it; a bare yes / no / 好 / 对 / 是 answer to the native speaker\'s question; English or pinyin; only hinting at it. A goal that names a thing (a price, a number, a time, a name, a place, a reason, a pattern such as 把) needs that thing actually in the learner\'s line.',
+    'When unsure, leave the goal out.',
+    'Reply with JSON only: {"done":[{"goal":<1, 2 or 3>,"line":<the line number>,"quote":"<the exact words from that line that do it>"}]}, an empty list if none.'
   ].join('\n');
+  const finNorm = (t) => String(t || '').replace(/[^一-鿿0-9a-zA-Z]/g, '');
+  // lines: [{me, hint, zh}] in order. Returns [{goal (1-3), at (index into lines)}], only where the quote is in a learner line.
   async function finJudgeAI(goals, lines) {
-    if (typeof window.SHANLU_FIN_JUDGE === 'function') return window.SHANLU_FIN_JUDGE(goals, lines);   // tests
-    const user = 'Goals:\n' + goals.map((g, i) => (i + 1) + '. ' + g).join('\n') + '\n\nThe chat:\n' + lines.map(l => (l.me ? 'L: ' : 'N: ') + l.zh).join('\n');
-    const o = await aiJson(FIN_JUDGE_SYSTEM, user, 60, 'grammar');
-    return (Array.isArray(o.done) ? o.done : []).map(x => parseInt(x, 10)).filter(n => n >= 1 && n <= 3);
+    let out;
+    if (typeof window.SHANLU_FIN_JUDGE === 'function') out = await window.SHANLU_FIN_JUDGE(goals, lines);   // tests
+    else {
+      const user = 'Goals:\n' + goals.map((g, i) => (i + 1) + '. ' + g).join('\n') + '\n\nThe chat:\n' + lines.map((l, i) => (i + 1) + ' ' + (l.hint ? 'H' : l.me ? 'L' : 'N') + ': ' + l.zh).join('\n');
+      const o = await aiJson(FIN_JUDGE_SYSTEM, user, 220, 'grammar');
+      out = Array.isArray(o.done) ? o.done : [];
+    }
+    const res = [];
+    (out || []).forEach(x => {
+      // (tests may give a bare goal number: it means the newest line, when that is a learner line)
+      const obj = typeof x === 'object' && x;
+      const g = parseInt(obj ? x.goal : x, 10);
+      const at = obj ? parseInt(x.line, 10) - 1 : lines.length - 1;
+      const l = lines[at];
+      if (!(g >= 1 && g <= 3) || !l || !l.me || l.hint) return;
+      if (obj) { const q = finNorm(x.quote); if (q.length < 2 || finNorm(l.zh).indexOf(q) < 0) return; }
+      res.push({ goal:g, at });
+    });
+    return res;
   }
-  // what "used" said, read leniently: F1 / "F1: Say hello" / 1 / the goal's own words
-  const finUsedIdx = (used, goals) => {
-    const out = {};
-    (used || []).forEach(x => { const t = String(x).trim(); const m = t.match(/^F?\s*([123])\b/i) || t.match(/\bF\s*([123])\b/i);
-      if (m) out[+m[1] - 1] = true; else goals.forEach((g, i) => { if (t.toLowerCase().indexOf(String(g).toLowerCase()) >= 0) out[i] = true; }); });
-    return out;
-  };
 
   // ---------- Listening lab, Meaning: hear a clip, say what it means in English, the AI checks it ----------
   const M_SYSTEM = [
@@ -1749,7 +1763,9 @@
       'The learner has to do these three things in their OWN replies: ' + mis.f.map((x, i) => 'F' + (i + 1) + ' = ' + x.t).join('; ') + '. ' +
       'Play the other person naturally and give the learner a fair chance at each goal, one at a time (ask a question or create a moment that invites it). Never list the goals, never say which one to do next, and do not ask a question the learner can answer by copying your words. ' +
       (lv < TOPL ? 'Keep your own Chinese simple, at about HSK ' + lv + ' level. ' : '') +
-      'In the JSON always include "used": the labels (F1, F2, F3) of every goal the learner has achieved so far in ANY of their own messages in this chat, for example ["F1","F3"]. A goal counts when a message does it in Chinese that a patient native speaker would understand, even with mistakes; be generous. English or pinyin alone does not count. An empty list if none yet.';
+      (mis.f.some(x => x.ok) ? 'Already done: ' + mis.f.map((x, i) => x.ok ? 'F' + (i + 1) : '').filter(Boolean).join(', ') + '. ' : '') +
+      (mis.f.every(x => x.ok) ? 'All three are done: wrap the scene up kindly in a line or two. ' :
+        'Still to do: ' + mis.f.map((x, i) => x.ok ? '' : 'F' + (i + 1)).filter(Boolean).join(', ') + '. Steer the conversation so the learner gets a natural chance at the next one still to do; if they try and do not quite manage it, give them another chance a little later. ');
   };
   const aiMisPrompt = (mis) => {
     if (mis && mis.fin) return aiFinPrompt(mis);
@@ -1771,7 +1787,7 @@
       scn ? 'Role-play setting: ' + scn.title + '. Goals for the learner: ' + scn.goals.join('; ') + '. Stay in this setting and play the other person.' : 'Free chat: pick an everyday topic (food, family, school, weather, plans) and keep it simple.',
       'After each learner message, also judge it. Say "ok" if it is natural and understandable Mandarin. Say "fix" if it has a grammar, word choice or naturalness problem: then give the corrected sentence in Chinese (' + (up ? known + ' words, or a ' + nextN + ' word if it really helps' : known + ' words') + ') and a one-sentence reason in simple English. ' + (up ? 'Using a ' + nextN + ' word is never a mistake. ' : '') + 'Do not nitpick: only fix real problems. If the learner writes English, give "fix" with the Chinese they could say. The learner message may come from speech recognition and contain wrong characters: if it does not make sense, ask them to say it again as the reply.',
       aiMisPrompt(mis),
-      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"],' + (mis && (mis.fin || mis.g.length || mis.w.length) ? '"used":["<labels, see above, or leave the list empty>"],' : '') + '"suggest":{"zh":"<suggested learner reply>","en":"<English>"}}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
+      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"],' + (mis && !mis.fin && (mis.g.length || mis.w.length) ? '"used":["<labels, see above, or leave the list empty>"],' : '') + '"suggest":{"zh":"<suggested learner reply>","en":"<English>"}}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
       'About "understood": it is about your PREVIOUS reply. Say true if the learner\'s message answers or reacts sensibly to it. Say false if the message shows they misheard or misunderstood it (an answer to a different question, or something unrelated), or if they ask you to repeat it. Say null if there was no previous reply or the learner only greeted you.',
       memOn() ? 'About "remember": if the learner just told you a lasting, everyday fact about themselves (a hobby, a food they like, a pet, a place, a plan, the kind of work they do), put it in "remember" as a short English phrase such as "learner likes hiking". At most one per reply, only what the learner actually said, never anything about health, money, politics, religion, documents or other sensitive matters. Otherwise use an empty list.' : 'Always use an empty list for "remember".',
       memOn() && memFacts().length ? 'Things the learner told you in earlier chats (use at most one, only when it fits naturally, never invent details, and never say that you remember): ' + memFacts().slice(-12).map(f => f.t).join('; ') + '.' : '',,
@@ -3658,13 +3674,7 @@
     };
     finTick = (me, p) => {
       const mis = this.state.aiMis;
-      if (!me || (me.cmp && me.cmp.same)) return { said:[], patch:null, fin:true };   // a line that just repeats the suggested reply does not count
-      const hit = finUsedIdx(p.used, mis.f.map(x => x.t));
-      const said = [];
-      const f = mis.f.map((x, i) => { if (x.ok || !hit[i]) return x; said.push(x.t); return Object.assign({}, x, { ok:true }); });
-      if (!said.length) return { said, patch:null, fin:true };
-      const next = Object.assign({}, mis, { f });
-      return { said, fin:true, patch:f.every(x => x.ok) && !mis.paid ? this.finWin(mis.fin, next) : { aiMis:next } };
+      return { said:[], patch:null, fin:true };   // goals are decided by finJudge (the chat reply's own judgement was too generous)
     };
     finWin = (uid, mis) => {
       const S = this.state; const all = candoGet(); const had = all[uid]; const now = Date.now(); const pay = had ? FIN_AGAIN : FIN_COINS;
@@ -3675,18 +3685,22 @@
     finJudge = async (msgs) => {
       const m = this.state.aiMis; if (!m || !m.fin || m.paid || m.f.every(x => x.ok)) return;
       const uid = m.fin;
-      const lines = (msgs || []).filter(x => x && x.zh && (x.who === 'ai' || (x.who === 'me' && !(x.cmp && x.cmp.same)))).map(x => ({ me:x.who === 'me', zh:x.zh }));
-      if (!lines.some(l => l.me)) return;
+      const idx = [], lines = [];
+      (msgs || []).forEach((x, k) => { if (x && x.zh && (x.who === 'ai' || x.who === 'me')) { idx.push(k); lines.push({ me:x.who === 'me', hint:!!(x.who === 'me' && x.cmp && x.cmp.same), zh:x.zh }); } });
+      if (!lines.some(l => l.me && !l.hint)) return;
       let done;
       try { done = await finJudgeAI(m.f.map(x => x.t), lines); } catch (e) { return; }
       const cur = this.state.aiMis; if (!cur || cur.fin !== uid || cur.paid) return;
-      const said = [];
-      const f = cur.f.map((x, i) => { if (x.ok || (done || []).indexOf(i + 1) < 0) return x; said.push(x.t); return Object.assign({}, x, { ok:true }); });
-      if (!said.length) return;
+      const aim = this.state.aim.slice(); let hit = false;
+      const f = cur.f.map((x, i) => {
+        const d = (done || []).find(z => z.goal === i + 1); if (x.ok || !d) return x;
+        const k = idx[d.at]; hit = true;
+        if (aim[k] && aim[k].who === 'me') aim[k] = Object.assign({}, aim[k], { mis:(aim[k].mis || []).concat([x.t]), misF:true });   // the note goes on the line that did it
+        return Object.assign({}, x, { ok:true });
+      });
+      if (!hit) return;
       const next = Object.assign({}, cur, { f });
       const patch = f.every(x => x.ok) ? this.finWin(uid, next) : { aiMis:next };
-      const aim = this.state.aim.slice();
-      for (let k = aim.length - 1; k >= 0; k--) if (aim[k].who === 'me') { aim[k] = Object.assign({}, aim[k], { mis:(aim[k].mis || []).concat(said), misF:true }); break; }
       patch.aim = aim;
       this.setState(patch);
     };
