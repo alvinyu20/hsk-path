@@ -1999,6 +1999,23 @@
     if (peak > 0.01) { const g = Math.min(8, 0.9 / peak); for (let i = 0; i < out.length; i++) out[i] *= g; }
     return out;
   };
+  // a chat reply cut for the voice: the first sentence, then the rest ([text] when it is one sentence, or the first is a lone word like 好！)
+  const ttsSplit = (text) => {
+    const m = String(text || '').match(/[^。！？!?]+[。！？!?]*/g) || [];
+    if (m.length < 2) return [text];
+    let k = 1; while (k < m.length - 1 && m.slice(0, k).join('').replace(/[^\u4e00-\u9fff]/g, '').length < 2) k++;
+    const first = m.slice(0, k).join(''), rest = m.slice(k).join('');
+    if (first.replace(/[^\u4e00-\u9fff]/g, '').length < 2) return [text];
+    return rest.replace(/[^\u4e00-\u9fff0-9]/g, '') ? [first, rest] : [text];
+  };
+  // the silence before and after a spoken line is cut before it is sent to be recognised (a smaller clip is sent and read sooner; with
+  // "Mic waits: 3 s" every clip used to end in 3 s of silence)
+  const asrTrim = (pcm, rate) => {
+    const win = Math.round(rate * 0.02), n = Math.floor(pcm.length / win); let first = -1, last = -1;
+    for (let k = 0; k < n; k++) { let sum = 0; for (let i = k * win; i < (k + 1) * win; i++) sum += pcm[i] * pcm[i]; if (Math.sqrt(sum / win) > 0.012) { if (first < 0) first = k; last = k; } }
+    if (first < 0) return pcm;
+    return pcm.slice(Math.max(0, (first - 15) * win), Math.min(pcm.length, (last + 25) * win));   // keep 0.3 s before and 0.5 s after
+  };
   // average neighbouring samples down to 16 kHz (the recording is taken straight from the microphone, so nothing has to be decoded)
   const to16k = (pcm, rate) => {
     if (rate === 16000) return pcm;
@@ -2034,6 +2051,7 @@
 
   // one line of text -> a link to a WAV file (valid for 24 hours); the page plays it with an <audio> element, so no cross-site download is needed
   async function aliTTS(text, voice) {
+    if (typeof window.SHANLU_TTS_FAKE === 'function') return window.SHANLU_TTS_FAKE(text, voice);   // tests
     if (!aliOwn()) {   // no key of your own: the friends server makes the line
       if (!relayOn()) throw new Error('No Alibaba key is saved on this device.');
       let r; try { r = await FR.aiTts(text.slice(0, 600), voice); } catch (e) { throw relayError(e); }
@@ -3107,18 +3125,35 @@
       // right now, while the line is still being fetched, and do not start before it is awake and the clip is ready to play.
       const t0 = Date.now(), cold = this.wakeAudio() > 0;
       const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-      try {
-        const voice = ttsVoiceNow(), ck = voice + '|' + text; let c = this.ttsCache[ck] || ttsKept(ck);
-        if (!c || c.exp < Date.now()) { c = this.ttsCache[ck] = { url:await aliTTS(text, voice), exp:Date.now() + 20 * 3600000 }; ttsKeep(ck, c); }
-        else this.ttsCache[ck] = c;
-        if (tok !== this.ttsTok) return;
-        if (!this.ttsEl) this.ttsEl = new Audio();
-        const a = this.ttsEl; this.noiseTrack(a, key);
-        a.onended = () => { if (tok !== this.ttsTok) return; if (this.state.playing === key) this.setState({ playing:null }); if (after) after(); };
-        a.onerror = () => { if (tok === this.ttsTok) { this.ttsFail(new Error('the audio could not be played')); this.say(text, key, rate, undefined, after); } };
-        a.preload = 'auto'; a.src = c.url; a.playbackRate = rate || this.state.speed || 1; try { a.preservesPitch = true; } catch (e) {}
+      // A chat reply of more than one sentence is voiced in two parts made side by side: the first sentence is short, so it is ready (and
+      // playing) sooner, and the rest is ready by the time it ends (7 Dec: the voice was the slowest step, about 3 s).
+      const voice = ttsVoiceNow();
+      const parts = /^aim/.test(String(key)) ? ttsSplit(text) : [text];
+      const urlOf = (t) => { const ck = voice + '|' + t; const c = this.ttsCache[ck] || ttsKept(ck);
+        if (c && c.exp >= Date.now()) { this.ttsCache[ck] = c; return Promise.resolve(c.url); }
+        return aliTTS(t, voice).then(url => { const n = this.ttsCache[ck] = { url, exp:Date.now() + 20 * 3600000 }; ttsKeep(ck, n); return url; }); };
+      const urls = parts.map(urlOf); urls.forEach(p => p.catch(() => {}));
+      const rest = (i) => parts.slice(i).join('');
+      if (!this.ttsEl) this.ttsEl = new Audio();
+      const a = this.ttsEl; this.noiseTrack(a, key);
+      const load = async (i) => {
+        const url = await urls[i];
+        if (tok !== this.ttsTok) return false;
+        a.preload = 'auto'; a.src = url; a.playbackRate = rate || this.state.speed || 1; try { a.preservesPitch = true; } catch (e) {}
         await new Promise((res) => { let done = false; const go = () => { if (!done) { done = true; res(); } }; a.addEventListener('canplaythrough', go, { once:true }); a.addEventListener('canplay', go, { once:true }); setTimeout(go, 4000); try { a.load(); } catch (e) {} });
-        if (tok !== this.ttsTok) return;
+        return tok === this.ttsTok;
+      };
+      let i = 0;
+      const next = async () => {   // the next part, or the end of the line
+        i++;
+        if (i >= parts.length) { if (this.state.playing === key) this.setState({ playing:null }); if (after) after(); return; }
+        try { if (!(await load(i))) return; try { a.currentTime = 0; } catch (e) {} await a.play(); }
+        catch (e) { if (tok === this.ttsTok) { this.ttsFail(e); this.say(rest(i), key, rate, undefined, after); } }
+      };
+      try {
+        if (!(await load(0))) return;
+        a.onended = () => { if (tok === this.ttsTok) next(); };
+        a.onerror = () => { if (tok === this.ttsTok) { this.ttsFail(new Error('the audio could not be played')); this.say(rest(i), key, rate, undefined, after); } };
         const lead = (cold ? 600 : 150) - (Date.now() - t0);   // time the speaker has had to wake up since this request began
         if (lead > 0) await sleep(lead);
         if (tok !== this.ttsTok) return;
@@ -4107,7 +4142,7 @@
           this.setState({ [LK]:false, asrBusy:true });
           try {
             const tA = Date.now();
-            const text = await aliTranscribe(wavBase64(to16k(pcm, rate), 16000));
+            const text = await aliTranscribe(wavBase64(to16k(asrTrim(pcm, rate), rate), 16000));
             if (!wr) this.aiTasr = Math.round((Date.now() - tA) / 100) / 10;   // for the "Last turn" timing line in the chat
             const miss = text ? '' : 'I could not make out any words. Try again a little closer to the microphone.';
             if (wr) { if (!this.state.qchecked) this.setState({ qtyped:((this.state.qtyped || '').trim() ? this.state.qtyped.trim() + ' ' : '') + text, asrBusy:false, qerr:miss }); else this.setState({ asrBusy:false }); }
@@ -5836,7 +5871,7 @@
           if ((!heard && !byHand) || total < rate * 0.2) { this.spkPut(ctx, { st:'idle', err:'I did not hear anything. Check your microphone, then tap Say it again.' }); return; }
           this.spkPut(ctx, { st:'busy', err:'' });
           try {
-            const text = await aliTranscribe(wavBase64(to16k(pcm, rate), 16000));
+            const text = await aliTranscribe(wavBase64(to16k(asrTrim(pcm, rate), rate), 16000));
             if (this.spkNow(ctx).k !== ctx.k) return;
             if (!text) { this.spkPut(ctx, { st:'idle', err:'I could not make out any words. Try again a little closer to the microphone.' }); return; }
             this.spkJudge(ctx, text);
@@ -8969,7 +9004,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { scen:() => SCEN, prefSet, prefGet, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

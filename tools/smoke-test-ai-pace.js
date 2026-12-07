@@ -12,10 +12,11 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
 (async () => {
   await new Promise(r => server.listen(0, r));
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ viewport: { width: 390, height: 763 }, isMobile: true, hasTouch: true });
   await ctx.addInitScript(() => {
     window.SHANLU_MUTE_SFX = true;
+    localStorage.setItem('shanlu-ai', JSON.stringify({ ali: { key: 'test', model: 'qwen-flash' } }));
     window.__sys = []; window.__sugN = 0;
     window.SHANLU_AI_FAKE = async (hist, sys) => { window.__sys.push(sys); await new Promise(r => setTimeout(r, 300)); return JSON.stringify({ reply: { zh: '你好！你喜欢喝茶吗？', en: 'Hi! Do you like tea?' }, feedback: { level: 'ok', better: '', why: '', understood: null }, remember: [] }); };
     window.SHANLU_SUG_FAKE = async (aim) => { window.__sugN++; window.__sugAim = aim; return { zh: '我喜欢喝茶。', en: 'I like tea.' }; };
@@ -30,7 +31,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const page = await ctx.newPage();
   const errors = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto('http://127.0.0.1:' + server.address().port + '/'); await page.waitForSelector('.app'); await page.waitForTimeout(300);
-  await page.evaluate(() => { const a = window.shanlu; a.say = () => {}; a.sayAi = () => {}; a.setState({ aiOn: true, aiMode: true, aiScn: -1, aim: [], aiMis: null }); a.go('speak'); a.aiAsk([{ role: 'user', content: '(start)' }], -1, []); });
+  await page.evaluate(() => { const a = window.shanlu; window.__sayAi = a.sayAi; a.say = () => {}; a.sayAi = () => {}; a.setState({ aiOn: true, aiMode: true, aiScn: -1, aim: [], aiMis: null }); a.go('speak'); a.aiAsk([{ role: 'user', content: '(start)' }], -1, []); });
   await page.waitForFunction(() => window.shanlu.state.aim.length === 1 && !window.shanlu.state.aiBusy, null, { timeout: 8000 });
 
   const sys = await page.evaluate(() => window.__sys[0]);
@@ -76,6 +77,27 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(/Mic waits: 1\.5 s/.test(await label()), 'then 1.5 s');
   await page.locator('.ai-pause').click();
   check(/Mic waits: 3 s/.test(await label()), 'and back to 3 s');
+
+  // ---- the voice: a reply of two sentences is made in two parts side by side, and played in order ----
+  const sp = await page.evaluate(() => [window.shanlu.testApi.ttsSplit('你好！你喜欢喝茶吗？'), window.shanlu.testApi.ttsSplit('好！我也喜欢。你呢？'), window.shanlu.testApi.ttsSplit('我喜欢喝茶。'), window.shanlu.testApi.ttsSplit('哦！好。')]);
+  check(JSON.stringify(sp[0]) === '["你好！","你喜欢喝茶吗？"]' && JSON.stringify(sp[1]) === '["好！我也喜欢。","你呢？"]' && sp[2].length === 1 && sp[3].length === 1, 'replies are cut after the first sentence (a lone 好！ keeps company): ' + JSON.stringify(sp));
+  const played = await page.evaluate(async () => {
+    const a = window.shanlu; const calls = []; const t0 = Date.now();
+    // a 0.3 s silent WAV, made after 400 ms (a stand-in for Alibaba's voice)
+    const n = 4800, b = new ArrayBuffer(44 + n * 2), v = new DataView(b); const w = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+    w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+    const url = URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+    window.SHANLU_TTS_FAKE = async (text) => { calls.push([text, Date.now() - t0]); await new Promise(r => setTimeout(r, 400)); return url + '#' + encodeURIComponent(text); };
+    const plays = []; const el = (a.ttsEl = a.ttsEl || new Audio()); el.addEventListener('play', () => plays.push(decodeURIComponent(el.src.split('#')[1] || '')));
+    a.sayAi = window.__sayAi;
+    await Promise.race([new Promise(res => a.sayAi('你好！你喜欢喝茶吗？', 'aimX', 1, res)), new Promise(res => setTimeout(res, 8000))]);
+    return { calls, plays };
+  });
+  check(played.calls.length === 2 && played.calls[0][0] === '你好！' && played.calls[1][0] === '你喜欢喝茶吗？' && played.calls[1][1] - played.calls[0][1] < 50, 'both parts are asked for at once: ' + JSON.stringify(played.calls));
+  check(JSON.stringify(played.plays) === '["你好！","你喜欢喝茶吗？"]', 'and played in order, then the line ends: ' + JSON.stringify(played.plays));
+  // ---- the silence around a recording is cut before it is sent ----
+  const trim = await page.evaluate(() => { const r = 16000, p = new Float32Array(r * 5); for (let i = r; i < r * 2; i++) p[i] = Math.sin(i / 5) * 0.3; return window.shanlu.testApi.asrTrim(p, r).length / r; });
+  check(trim > 1.6 && trim < 2.0, 'a 5 s recording with 1 s of speech is cut to about 1.8 s (' + trim.toFixed(2) + ' s)');
 
   check(errors.length === 0, 'no page errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
   await browser.close(); server.close();
