@@ -1,7 +1,7 @@
 /* Browser test for the pinyin course (Learn > Pinyin), the sound chart and the typing tutorial on typed Review cards.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-pinyin.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

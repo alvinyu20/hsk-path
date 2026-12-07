@@ -5,7 +5,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 
 const root = path.join(__dirname, '..');
 // Default run: plain forms (no 儿 endings), which is what the site ships with. `--erhua` runs everything again in exam style (儿 endings on).

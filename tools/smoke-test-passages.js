@@ -1,7 +1,7 @@
 /* Browser test for listening passages (Path stops of kind "l"): placement on the Path, the listen / answer / transcript flow, coins, and the stop
  * turning done. Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-passages.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

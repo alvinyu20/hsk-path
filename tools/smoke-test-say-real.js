@@ -3,7 +3,7 @@
  * for the recogniser), and the result moves the scene or dialogue on. On a phone (390x763) nothing needs scrolling.
  *   NODE_PATH=$(npm root -g) node tools/smoke-test-say-real.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

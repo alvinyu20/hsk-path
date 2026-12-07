@@ -3,7 +3,7 @@
  * Review card, is listed as a tricky word, and "Practise" starts a Review session with it. The AI is faked with window.SHANLU_ASK_FAKE.
  * Usage: NODE_PATH="$(npm root -g)" node tools/smoke-test-mistakes.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

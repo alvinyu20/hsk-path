@@ -1,7 +1,7 @@
 /* Browser test for the first-visit experience: intro pop-up on the Journey, the free first flight, the six guide cards, where to start, name and friends, then Start here and the what-next panel; plus the "How Shanlu works" reference page.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-onboarding.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

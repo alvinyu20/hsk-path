@@ -2,7 +2,7 @@
  * Path, the shortcut pills, the Mingming and banner pictures, descriptions that fade, and the phone fit.
  * Usage: node tools/smoke-test-restructure.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 const { makeNav } = require('./test-nav');
 let failures = 0;

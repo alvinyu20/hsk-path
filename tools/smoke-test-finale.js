@@ -5,7 +5,7 @@
  * (window.SHANLU_AI_FAKE plays Mingming.) Phone 390x763.
  *   NODE_PATH=$(npm root -g) node tools/smoke-test-finale.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

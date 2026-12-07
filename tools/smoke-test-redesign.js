@@ -2,7 +2,7 @@
  * friends are (list + dots on the map), the HSK 1 path opening with the first-class basics, and the new word webs.
  * Usage: node tools/smoke-test-redesign.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

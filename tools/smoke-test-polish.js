@@ -2,7 +2,7 @@
  * the picture in Account can be a found souvenir, Today > Continue glides to the stop, and the phone layouts of the quiz / Listening lab fit the screen.
  * Usage: node tools/smoke-test-polish.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

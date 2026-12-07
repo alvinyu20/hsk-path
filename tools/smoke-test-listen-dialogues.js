@@ -2,7 +2,7 @@
  * opened from there and back again; the five lab tiles still fit a phone.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-listen-dialogues.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

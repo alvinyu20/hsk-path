@@ -6,7 +6,7 @@
  *     Try again is practice, Not now skips without a grade. (window.SHANLU_SPK_FAKE stands in for the recogniser.) Fits 390x763.
  *   NODE_PATH=$(npm root -g) node tools/smoke-test-say-more.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

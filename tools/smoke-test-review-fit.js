@@ -3,7 +3,7 @@
  * card whose English is shared with another word (两 / 二 "two") shows its example with the word blanked, so the two can be told apart.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-review-fit.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

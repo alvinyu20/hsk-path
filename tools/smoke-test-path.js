@@ -2,7 +2,7 @@
  * Runs at HSK 1 on a desktop screen and on a phone screen, in a fresh browser with HSK 1 passed.
  * Usage: node tools/smoke-test-path.js   (needs Playwright). `--erhua` runs it again in exam style (儿 endings on). */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 
 const root = path.join(__dirname, '..');
 const erhuaMode = process.argv.includes('--erhua');

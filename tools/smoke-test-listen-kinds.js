@@ -4,7 +4,7 @@
  * The hand-written kinds wait for review in the data, so the test adds a set to one passage and one scene itself.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-listen-kinds.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

@@ -2,7 +2,7 @@
  * was also on the "learning" list stopped the whole app from starting (15 Nov 2026, HSK 2). The app must start with it, at HSK 1 and HSK 2.
  * Usage: node tools/smoke-test-compact-save.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

@@ -2,7 +2,7 @@
  * In All levels, the HSK 2 path shows the HSK 2 summit; tapping it switches to HSK 2 and opens the exam (examAt + 'shanlu-open').
  * Usage: node tools/smoke-test-summit-all.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

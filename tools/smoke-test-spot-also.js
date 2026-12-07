@@ -2,7 +2,7 @@
  * Uses the real HSK 1 item 这个包子很有点儿贵。 (有点 in the default style without 儿) (the extra word is 很; without 有点儿 it is also correct: 这个包子很贵。).
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-spot-also.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

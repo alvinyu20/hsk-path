@@ -1,7 +1,7 @@
 /* Recorded audio (made by tools/make-audio.py): a text with a recording plays the file, with or without an Alibaba key, and never asks Alibaba;
  * a conversation plays from files when every line has one (woman's and man's files), and otherwise goes on as before.   node tools/smoke-test-audio.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

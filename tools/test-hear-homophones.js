@@ -1,7 +1,7 @@
 /* Listening cards never offer two answers that sound exactly the same (的 / 地 / 得 are all "de"; 是 / 事 / 市 are all "shì").
  *   node tools/test-hear-homophones.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else console.log('ok  ', m); };

@@ -1,7 +1,7 @@
 /* The Listening lab speaks through the Qwen voice when an Alibaba key is saved, remembers a made line (no second request for it, even after a reload),
  * and uses the browser voice (no request at all) when there is no key.   node tools/smoke-test-lab-voice.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

@@ -2,7 +2,7 @@
  * For every level and part: draw a section, finish it (remember it), draw again, and count the repeats. Where a part's bank holds at
  * least twice what one sitting draws, the second sitting repeats nothing.   NODE_PATH=$(npm root -g) node tools/smoke-test-exam-fresh.js [--report] */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

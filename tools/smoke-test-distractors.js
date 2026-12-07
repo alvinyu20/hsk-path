@@ -2,7 +2,7 @@
  * (no "sorry" next to "sorry; embarrassed", no "to read; to study" next to "to read (aloud); to study").
  * Usage: node tools/smoke-test-distractors.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

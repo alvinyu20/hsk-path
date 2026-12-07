@@ -1,7 +1,7 @@
 /* Exam and test pictures are drawings (data/exam-art.js): every picture the exams use has one, each is a valid script-free SVG,
  * and a pictured question shows the drawing (whole, not cropped).   node tools/test-exam-art.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

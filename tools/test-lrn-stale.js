@@ -1,7 +1,7 @@
 /* A word that is already learned but is still listed as "learning" must not make Review say "Learn N new words" (the button could never serve it)
  * or use up the 40-word limit.   node tools/test-lrn-stale.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

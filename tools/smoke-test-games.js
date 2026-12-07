@@ -3,7 +3,7 @@
  * answers), Quick-fire numbers (typed answers, steps opening in order). Also coins (per card, perfect, half again the same day).
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-games.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;
@@ -46,6 +46,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(/of 5 cards ready/.test(await dy.innerText()), 'with the lesson passed, the set waits until enough of its words are started' + tag);
     await page.evaluate(() => { const s = window.SHANLU_GAMES.tellapart['1'].find(x => x.id === 'dou-ye'); const wl = {}; s.items.forEach(it => it.w.forEach(z => { wl[z] = true; })); window.shanlu.setState({ wlearned: Object.assign({}, window.shanlu.state.wlearned, wl) }); });
     check(await dy.locator('.gm-play', { hasText: 'Play' }).count() === 1 && /8 cards/.test(await dy.innerText()), 'once the words are started the set opens with 8 cards' + tag);
+    // 都 and 也 already in memory, not due for weeks: a miss in the round should bring them back to word Review (7 Dec: game misses nudge the word)
+    await page.evaluate(() => { const s = window.shanlu; const ws = Object.assign({}, s.state.ws); const d = { s: 60, t: Date.now() - 864e5, d: 5 }; ['都', '也'].forEach(z => { ws[z] = Object.assign({}, ws[z], { see: Object.assign({}, d) }); }); s.setState({ ws }); });
     // a round: right, wrong, then right for the rest
     await tap(dy.locator('.gm-play'));
     await page.waitForSelector('.gm-card');
@@ -72,6 +74,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     const dayB = day && day.key === 'ta.dou-ye' ? 15 : 0;
     check(/7 \/ 8/.test(t) && (await xp()) - xp0 === 28 + dayB && /7 right × 4 coins/.test(t), 'the end shows 7 / 8 and pays 4 a right card (' + ((await xp()) - xp0) + ')' + tag);
     check(await page.locator('.gm-b').count() >= 1 && /one to watch/.test(t) && await page.locator('.gm-m').count() === 1, 'it breaks the score down by pattern, names the one to watch and lists the miss' + tag);
+    const nud = await page.evaluate(() => ['都', '也'].map(z => { const w = window.shanlu.state.ws[z]; return { nu: !!w.see.nu, due: window.shanlu.testApi.winfo(w).dueN <= 0 }; }));
+    check(nud.every(x => x.nu && x.due) && /Back in your word Review soon: (都, 也|也, 都)\./.test(t), 'the miss brings 都 and 也 back to word Review now, and the end says so (' + JSON.stringify(nud) + ')' + tag);
     const tp = await pref('ta.dou-ye');
     check(tp && tp.b === 7 && tp.t === 8 && tp.n === 1 && tp.m.length === 1, 'the result is saved with the person (best 7 of 8, one miss)' + tag);
     // again the same day: the missed card is in it, and it pays half

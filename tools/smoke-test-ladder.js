@@ -2,7 +2,7 @@
  * The microphone is Chromium's fake device (a steady tone), so the recording always "hears" something.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-ladder.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

@@ -5,7 +5,7 @@
  * offer an "also" word as a wrong answer. In plain style (the default) the 儿 words in the list are plain too.
  * Run: node tools/smoke-test-cloze-alts.js (needs playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let fails = 0;

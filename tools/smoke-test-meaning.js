@@ -1,7 +1,7 @@
 /* Listening lab, Meaning: hear a clip, type what it means in English, the AI checks it (against a fake Anthropic API).
  * With no key you rate your own answer. Now and then a Dictation clip turns into a Meaning clip.   node tools/smoke-test-meaning.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

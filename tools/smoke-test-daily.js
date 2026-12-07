@@ -1,7 +1,7 @@
 /* Browser test: due dates switch over at midnight (the day's list is fixed), and the daily treasure chest pays once.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-daily.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else console.log('ok  ', m); };

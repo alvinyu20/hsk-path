@@ -5,7 +5,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const { server } = require('./test-static');
 
 const root = path.join(__dirname, '..');

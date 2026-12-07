@@ -2,7 +2,7 @@
  * and Mix voices (each clip in one of the four recorded voices). Audio files are faked with window.SHANLU_AUDIO (a real short mp3 from tools/).
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-noise.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

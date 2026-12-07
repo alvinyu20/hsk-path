@@ -2,7 +2,7 @@
  * extra steps staying open, and the finished-day card that replaces the greeting and the plan once everything is done.
  * Usage: node tools/smoke-test-today-plan.js   (needs Playwright; SHOT=dir saves screenshots) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

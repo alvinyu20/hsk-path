@@ -2,7 +2,7 @@
  * word for word and no wrong option is heard; marked by tools/build-exam.py) in each part where the bank has enough others, at every level.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-exam-mix.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

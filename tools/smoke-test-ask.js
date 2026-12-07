@@ -4,7 +4,7 @@
  * Usage: NODE_PATH="$(npm root -g)" node tools/smoke-test-ask.js */
 const fs = require('fs');
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

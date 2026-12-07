@@ -1,7 +1,7 @@
 /* Browser test for exam photos: a picture with a photo shows the photo, one without (or whose photo does not load) keeps its emoji, and credits are listed.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-exam-media.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

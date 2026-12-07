@@ -3,7 +3,7 @@
  * Runs for HSK 1 to 5 (all levels are opened first).
  * Usage: node tools/smoke-test-grv-variety.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

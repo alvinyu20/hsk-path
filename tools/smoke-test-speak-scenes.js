@@ -1,7 +1,7 @@
 /* Browser test (E3): speaking scenes with a choice (you pick what to say, Mingming answers that) and bad-day versions
  * (reached from their place with Good day / Bad day, never listed or counted on their own).   NODE_PATH=$(npm root -g) node tools/smoke-test-speak-scenes.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

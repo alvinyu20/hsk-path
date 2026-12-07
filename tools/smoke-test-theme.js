@@ -3,7 +3,7 @@
  * Until 17 Nov a dark device's setting was saved as if chosen: that saved dark goes back to light once; a dark chosen since is kept.
  * Run: node tools/smoke-test-theme.js (needs playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let fails = 0;

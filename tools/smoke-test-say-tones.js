@@ -2,7 +2,7 @@
  * is marked right, a level voice where a 4th tone is wanted is marked with what it did and a tip, the curve is drawn, words are judged per syllable.
  *   NODE_PATH=$(npm root -g) node tools/smoke-test-say-tones.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 const synth = require('./synth-voice');
 let failures = 0;

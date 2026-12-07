@@ -2,7 +2,7 @@
  * words are marked probably known and come back 20 a day), the first-visit route, and the phone layout.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-placement.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

@@ -11,7 +11,7 @@ audio/<hash>.mp3 and records text -> file in audio/index.json. Safe to stop and 
 The key is read from the environment only; it is never written anywhere.
 Voices: --voice-f (the woman: words, sentences, lab, exam women; default longanhuan_v3.1) and --voice-m (the man in exam conversations; default xunanchuan_v3.1,
 NOT listened to yet). Key in the manifest: the text itself for the woman, "m|" + text for the man.
-Scopes: words, examples, lab, exams, extra (grammar lesson examples and Speak scenarios), core (= words + examples + lab + exams), all.
+Scopes: words, examples, lab, exams, extra (grammar lesson examples and Speak scenarios), games (Tell them apart and measure-word sentences), core (= words + examples + lab + exams), all.
 Say overrides: content/audio-say.tsv sends different text to Qwen for a word it keeps misreading (the recording is still stored under the real text).
 Redo a line: --redo "你好,谢谢"; --redo "*" makes everything in the scope again (use it after changing voice or the instruction). Re-making files clears
 audio/verify.json (the speech-recogniser results describe the old files); run the Audio verify workflow again.
@@ -132,7 +132,7 @@ def main():
     # D1 "Mix voices": the other two Mandarin voices this model offers in the Singapore region (Model Studio voice list, Jul 2026)
     a.voice_v2 = a.voice_v2 or 'longanlingxin_v3.1'
     a.voice_v3 = a.voice_v3 or 'longanfengyue_v3.1'
-    scopes = CORE if a.scope == 'core' else ({'words', 'examples', 'lab', 'exams', 'extra', 'journey', 'passages', 'voices'} if a.scope == 'all' else set(a.scope.split(',')))
+    scopes = CORE if a.scope == 'core' else ({'words', 'examples', 'lab', 'exams', 'extra', 'journey', 'passages', 'games', 'voices'} if a.scope == 'all' else set(a.scope.split(',')))
     texts = json.loads(subprocess.run(['node', os.path.join(ROOT, 'tools', 'audio-texts.js')], capture_output=True, check=True, cwd=ROOT).stdout)
     texts = [e for e in texts if e['group'] in scopes]
     if a.level.strip():

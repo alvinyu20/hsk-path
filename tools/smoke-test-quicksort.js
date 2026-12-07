@@ -3,7 +3,7 @@
  * (probably known, or known when checked), Path stops whose words are all known count as done, and Start here begins at the first new word.
  * Also the Settings button next to "Check my level". Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-quicksort.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

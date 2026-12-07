@@ -1,7 +1,7 @@
 /* Browser test (6 Dec): H1 streak shields, H2 pitch curves in shadowing, P2 fluency sprint. Phone size (390x763).
  *   NODE_PATH=$(npm root -g) node tools/smoke-test-shield-sprint.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

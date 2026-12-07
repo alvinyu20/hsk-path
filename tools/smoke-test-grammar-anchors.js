@@ -3,7 +3,7 @@
  * Got it at the Continue spot; dropped 4 Dec, every anchor is now an order card); answers go to the person pref gan and the point's own grammar memory; no word fields leak onto the card.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-grammar-anchors.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

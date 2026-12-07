@@ -20,7 +20,7 @@
   // the dimension that was reviewed most recently wins; without timestamps, the one with more memory strength wins
   function pickDim(a, b) {
     a = a || { s: 0, l: 0 }; b = b || { s: 0, l: 0 };
-    if (a.t && b.t) return a.t >= b.t ? a : b;
+    if (a.t && b.t) return a.t !== b.t ? (a.t > b.t ? a : b) : ((b.nu || 0) > (a.nu || 0) ? b : a);   // same answer on both: keep a game nudge (nu, 7 Dec)
     if (a.t && !(b.s > 0)) return a;
     if (b.t && !(a.s > 0)) return b;
     return (a.s || 0) >= (b.s || 0) ? a : b;

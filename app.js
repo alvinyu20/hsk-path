@@ -306,6 +306,7 @@
   };
   const dueIn = (d, off) => {
     let base = d.s * retK() - lOf(d) - (off || 0); if (d.pk) base = Math.max(base, (d.pk - Date.now()) / DAY_MS - (off || 0));
+    if (d.nu && d.nu > (d.t || 0)) base = Math.min(base, (d.nu - Date.now()) / DAY_MS - (off || 0));   // a game miss nudged it (gmNudge): due from then on; the next answer clears it (bump makes a new object)
     base -= (dayStartMs() + DAY_MS - Date.now()) / DAY_MS;   // the rest of today counts as already here
     if (!off && d.t && d.t >= dayStartMs()) base = Math.max(base, 1e-6);   // reviewed today: not before tomorrow
     return base;
@@ -463,6 +464,26 @@
   // QF_PASS of QF_ROUND right. 1 coin a card, 2 when heard only at 1.25× or faster. Saved with the person: 'qf.' + step = { b, t, n, d, f }.
   const NUMS = window.ShanluNumbers || null;
   const QF_ROUND = 10, QF_PASS = 8, QF_SPEEDS = [1, 1.25, 1.5];
+  // Games misses nudge the words in word Review (Alvin, 7 Dec 2026: "nudge the word" rather than a game card in Review). After a round, every word
+  // behind a missed card that is already in memory is due now: the answer and the option picked (Tell them apart), the measure word and the thing
+  // counted (Measure words), the word said fast (Fast speech, on its hearing skill when that is started). Only the due time moves (d.nu, read by
+  // dueIn); the memory strength stays, and the next Review answer grades it as usual. Words not in this view's list, or not started, are left alone.
+  const gmNudge = (ws, g) => {
+    if (!g || g.kind === 'qf' || !ws) return { ws, words:[] };
+    const want = [];
+    g.ans.filter(a => !a.ok).forEach(a => [a.a, a.p].concat(a.w || []).forEach(z => { if (z && BANK[z] && want.indexOf(z) < 0) want.push(z); }));
+    let out = ws; const words = []; const now = Date.now();
+    want.forEach(z => {
+      const w = out[z]; if (!w) return;
+      const dim = g.kind === 'fs' && w.hear && w.hear.s > 0 ? 'hear' : 'see';
+      const d = w[dim]; if (!d || !(d.s > 0)) return;
+      words.push(z);
+      if (dueIn(d) <= 0 || (d.nu && d.nu > (d.t || 0))) return;   // due already, or nudged already
+      if (out === ws) out = Object.assign({}, ws);
+      out[z] = Object.assign({}, w, { [dim]:Object.assign({}, d, { nu:now }) });
+    });
+    return { ws:out, words };
+  };
   // Coins for games, set to earn about what Review and grammar practice earn a minute (about 30 to 40) when played properly:
   // a right card pays GM_COIN (Quick-fire: more when heard faster), a round with every card right GM_PERFECT more. The same round again on the
   // same day pays half, so one easy round is not a coin farm, and Game of the day pays GM_DAY once a day on top.
@@ -6506,7 +6527,7 @@
       const near = shuffle(MW_BY[c.a].near.filter(x => MW_BY[x] && MW_BY[x].lv <= TOPL && !bad(x)));
       const rest = shuffle(pool.map(m => m.zh).filter(x => near.indexOf(x) < 0));
       const opts = shuffle([c.a].concat(near.concat(rest).slice(0, 2)));
-      return { key:c.zh, pre:c.pre, post:c.post, a:c.a, also:c.also, zh:c.zh, py:c.py, preQ:c.preQ, postQ:c.postQ, en:c.en, why:MW_BY[c.a].means + (c.also.length ? ' ' + c.also.join(' and ') + (c.also.length > 1 ? ' also work' : ' also works') + ' here.' : ''),
+      return { key:c.zh, w:c.w, pre:c.pre, post:c.post, a:c.a, also:c.also, zh:c.zh, py:c.py, preQ:c.preQ, postQ:c.postQ, en:c.en, why:MW_BY[c.a].means + (c.also.length ? ' ' + c.also.join(' and ') + (c.also.length > 1 ? ' also work' : ' also works') + ' here.' : ''),
         opts:opts.map(x => ({ zh:x, py:MW_BY[x].py, mean:MW_BY[x].means })) };
     };
     // Quick-fire: you type what you heard (numbers.js reads the typed answer into the same form as the card's key)
@@ -6577,7 +6598,7 @@
       const o = c.opts[k]; if (!o) return;
       const ok = o.zh === c.a || c.also.indexOf(o.zh) >= 0;
       SFX.play(ok ? 'ok' : 'bad');
-      this.setState({ gm:Object.assign({}, g, { pick:k, ans:g.ans.concat([{ key:c.key, a:c.a, ok }]) }) });
+      this.setState({ gm:Object.assign({}, g, { pick:k, ans:g.ans.concat([{ key:c.key, a:c.a, ok, p:o.zh, w:g.kind === 'mw' ? (c.w || []).filter(z => !/^[一二两三四五六七八九十几百千万半这那每哪]+$/.test(z)) : [] }]) }) });
       if (!c.audio) this.sayAi(c.zh, 'gm', this.state.speed || 1);
     };
     taPick = (k) => this.gmPick(k);   // the old name, kept for the tests and the keyboard
@@ -6630,7 +6651,8 @@
       }
       g.coin = { per, again, dayBonus, perfect:all ? GM_PERFECT : 0 };
       if (all) SFX.play('ok');
-      this.setState({ gm:Object.assign({}, g, { view:'done', right, gain, coin:g.coin }), xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(1, Math.round((Date.now() - g.t0) / 60000)) });
+      const nudge = gmNudge(S.ws, g);
+      this.setState({ gm:Object.assign({}, g, { view:'done', right, gain, coin:g.coin, nudged:nudge.words }), ws:nudge.ws, xp:S.xp + gain, dayXp:S.dayXp + gain, dayMin:S.dayMin + Math.max(1, Math.round((Date.now() - g.t0) / 60000)) });
     };
     taNext = () => this.gmNext();
     gmAgain = () => { const g = this.state.gm; if (!g) return; if (g.kind === 'ta' && g.id === 'mix') this.taMixOpen(); else if (g.kind === 'ta') this.taOpen(g.id); else if (g.kind === 'mw') this.mwOpen(g.id); else if (g.kind === 'fs') this.fsOpen(g.id); else this.qfOpen(g.id); };
@@ -6662,7 +6684,7 @@
       return { key:r.key, kind:r.kind, title:r.title, sub:r.sub, go:r.go, done:!!(r.res && r.res.d === today), paid:!!(memo && memo.d === today && memo.key === r.key && memo.paid) };
     };
     gamesVals = (S) => {
-      const out = { isGames:false, gmMixShow:false, gmMixReady:false, gmHub:false, gmPage:false, gmPlay:false, gmDone:false, gmTiles:[], gmRows:[], gmLocked:[], gmOpts:[], gmBreak:[], gmMissed:[], qfSpeeds:[], gmDots:[], gmFsShow:false, gmFsList:[] };
+      const out = { isGames:false, gmMixShow:false, gmMixReady:false, gmHub:false, gmPage:false, gmPlay:false, gmDone:false, gmTiles:[], gmRows:[], gmLocked:[], gmOpts:[], gmBreak:[], gmMissed:[], qfSpeeds:[], gmDots:[], gmFsShow:false, gmFsList:[], gmNudged:'', gmHasNudged:false };
       if (S.screen !== 'games') return out;
       const g = S.gm || { view:'hub' };
       const today = ymd(new Date());
@@ -6748,7 +6770,7 @@
           gmBreak:brk.map(b => ({ zh:b.zh, t:b.r + '/' + b.t, cls:b.r === b.t ? 'ok' : 'miss' })), gmHasBreak:brk.length > 0, gmNoBreak:!brk.length,
           gmWatch:g.kind === 'qf' ? (g.right >= QF_PASS ? (g.right === n ? 'Every one right.' : 'Good ears.') + ' ' + (this.qfNextTitle(g.id) ? 'That opens ' + this.qfNextTitle(g.id) + '.' : 'Try it faster next time.') : 'Get ' + QF_PASS + ' of ' + n + ' to open the next step.')
 : weak ? weak.zh + ' is the one to watch. ' + (g.kind === 'ta' || g.kind === 'fs' ? 'The cards you missed come first next time.' : 'Pairs you miss come back sooner.') : 'Every one right. Nicely done.',
-          gmMissed:missed.map(c => ({ zh:c.zh, en:g.kind === 'fs' ? c.en + ' (' + c.a + ')' : c.audio ? c.a + ' · ' + c.py + (c.typed ? ' (you typed ' + c.typed + ')' : '') : c.en, why:c.why || '' })), gmHasMissed:missed.length > 0,
+          gmMissed:missed.map(c => ({ zh:c.zh, en:g.kind === 'fs' ? c.en + ' (' + c.a + ')' : c.audio ? c.a + ' · ' + c.py + (c.typed ? ' (you typed ' + c.typed + ')' : '') : c.en, why:c.why || '' })), gmHasMissed:missed.length > 0, gmNudged:(g.nudged || []).length ? 'Back in your word Review soon: ' + g.nudged.join(', ') + '.' : '', gmHasNudged:!!(g.nudged || []).length,
           gmAgain:this.gmAgain });
         return out;
       }
@@ -9160,7 +9182,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, makeStretch, pcm16, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS };   // for the browser tests
+  app.testApi = { scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, makeStretch, pcm16, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS, winfo:winfo0, gmNudge, dueIn, gptReg };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

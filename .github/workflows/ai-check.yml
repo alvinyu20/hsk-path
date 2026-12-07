@@ -1,0 +1,42 @@
+# Real-AI check of the chapter finales' goal judge and the chat missions (7 Dec 2026). Started by hand only: it calls Qwen with the
+# DashScope key (a few cents a run). It plays the real app in a headless browser; a second Qwen plays the learner. See tools/ai-check.js.
+# The report (no key in it) is kept as the "ai-check-report" artifact and printed in the job summary.
+name: AI check
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'fin, mis, or empty for both'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  ai-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Play finales and missions with the real AI
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          ONLY: ${{ inputs.only }}
+        run: node tools/ai-check.js ${ONLY:+--only "$ONLY"} --out ai-check-report.md
+      - name: Report in the summary
+        if: always()
+        run: '[ -f ai-check-report.md ] && cat ai-check-report.md >> "$GITHUB_STEP_SUMMARY" || true'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ai-check-report
+          path: ai-check-report.md
+          if-no-files-found: ignore

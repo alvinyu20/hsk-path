@@ -4,7 +4,7 @@
  * writing memory. Say it (a fake speech recogniser) puts the words heard into the box.
  * Usage: node tools/smoke-test-write-it.js   (needs Playwright) */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const server = require('./test-static').server(path.join(__dirname, '..'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };

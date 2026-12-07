@@ -1,7 +1,7 @@
 /* A "Write it" answer that is the model answer is right without asking the AI, whether it is in characters or in pinyin with no tones,
  * no spaces, capitals or punctuation. Anything else goes to the AI (or, with no AI set up, to Check it yourself).   node tools/test-write-local.js */
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;

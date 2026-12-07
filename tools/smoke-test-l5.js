@@ -6,7 +6,7 @@
  * Usage: node tools/smoke-test-l5.js [--erhua]   (needs Playwright). Tests for the other levels: smoke-test.js, smoke-test-l2.js, smoke-test-l3.js, smoke-test-l4.js. */
 const fs = require('fs');
 const path = require('path');
-const { chromium } = require('playwright');
+const { chromium } = require('./pw');
 
 const root = path.join(__dirname, '..');
 const erhuaMode = process.argv.includes('--erhua');
