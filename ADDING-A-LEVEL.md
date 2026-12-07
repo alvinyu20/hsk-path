@@ -34,6 +34,10 @@ Throughout, **N** is the new level (6) and **P** the one before it (5). `content
 - `content/example-parts.tsv`: a colour cut for **every** grammar example (`build-grammar.py` dies on a line that doesn't join back into its example).
 - `env LEVEL=N python3 -W ignore tools/build-grammar.py` and `tools/check-grammar-vocab.py`.
 - Lesson ids must be unique across levels.
+- Since December, also per point (CLAUDE.md has the details):
+  - `content/lN/gwrite-sit.tsv`: Write it situations (`# pending` first line until reviewed).
+  - `content/grammar-spots.tsv`: the patterns for Show grammar and chat missions. Then run `tools/build-grammar-spots.py`; `tools/test-grammar-spots-js.js` wants 90%+ of the points' own sentences matched in the browser.
+  - `content/grammar-anchors.tsv`: one Review anchor per point, from `tools/make-grammar-anchors.py`.
 
 ### 4. Word webs and topics
 - `content/lN/webs.json` (character hubs, extends, opposites) and the level's topics in `content/topics.json` (round-trips with `indent=1`). `env LEVEL=N python3 -W ignore tools/build-webs.py`; `tools/test-topics.js` lists levels (add N).
@@ -42,6 +46,9 @@ Throughout, **N** is the new level (6) and **P** the one before it (5). `content
 - `content/lN/listening.json` (clips) and `content/lN/speaking.json` (scenes; ids unique across levels; a scene can have `alt` lines and a `bad` version). `env LEVEL=N python3 -W ignore tools/build-speech.py`.
 - Listening passages: add level-N entries to `content/listening-passages.json` with `"pending": true`, then review (CLAUDE.md, E4 steps).
 - Speaking backdrops: `tools/speak-scenes.js`.
+- Dialogue questions beyond the detail ones: `content/listen-more/hskN.txt` (T / O / N / I blocks, `# pending` first line until reviewed; format in `tools/listen_more.py`). Who-said-it and grammar-by-ear questions are made by `build-passages.py`: read the new `gram` questions.
+- Play a Part questions: `content/speak-more/hskN.txt`.
+- Grammar coverage: `python3 tools/report-grammar-coverage.py` must show 100% of the level's points used in its scenes and dialogues. The Path places a dialogue or scene after the last own-level grammar lesson it uses.
 
 ### 6. Mock exam
 - `content/lN/exam-N-listening.json`, `exam-N-reading.json`, `exam-N-writing.json`. `tools/build-exam.py` has per-level layouts (HSK 5 added its own block): add N's.
@@ -51,22 +58,29 @@ Throughout, **N** is the new level (6) and **P** the one before it (5). `content
 ### 7. Games and wrong answers
 - `content/lN/tellapart.json` (Tell them apart sets; new sets `pending` until reviewed), measure-word cards in `content/measure-words.json` (`lv`), `tools/build-games.py` loops `range(1, 6)`: make it 7.
 - Look-alikes (`content/look-alikes.tsv`), same-meaning groups (`content/same-meaning-groups.tsv`): add the new level's pairs.
+- Fast speech sets (`content/fast-speech.json`, `lv`: N), `pending` until reviewed.
 
 ### 8. Path and theme
 - `content/path.json` (hand-formatted, edit as text): the level's units (topics + grammar stops `{"g": "<lesson id>"}`), and `place` overrides where a word must sit elsewhere.
 - `content/path-theme.json` (`indent=2`): the theme (kind `day`, `rail`, `story`, `terms` or `peaks`; a new kind needs code in `tools/build-path.py`, app.js rail rendering and CSS).
 - Scenes: `tools/path-scenes.js`. Level colour: `--lvN`/`--lvNs` in `styles.css` (light and dark, around line 150) and `.lvtag.lN`.
+- Chapter finales: a line in `content/finales.tsv` for **every** new unit: unit id, glyph (a character of level N or below), can-do ("I can …", 38 characters at most), situation, 3 goals, all in English. Then run `tools/build-finales.py`, which loops `range(1, 6)`; make it 7. It fails if a unit has no line.
+- Can do book: an ink colour per level, `.cd-lN` (light and dark) in `styles.css` next to `.cd-l5`. Sprint topics: `SPRINT_TOPICS` in app.js have `lv`; add a few for N.
 - Build: `tools/build-webs.py`, then `tools/build-path.py` (it loops `[1,2,3,4,5]` twice: add N). `smoke-test-path.js` expects stop counts per level: add N's.
 
 ### 9. Preview words for the level below
 - `content/preview-hskN.tsv`: the new level's words the HSK P AI chat may use as a preview; `tools/build-preview.py <dataset> N`.
 
 ### 10. Code that lists the levels
-Search for `[1, 2, 3, 4, 5]`, `range(1, 6)`, `<= 5` and `l5` before opening the level. Known spots (29 Nov):
+Search for `[1, 2, 3, 4, 5]`, `range(1, 6)`, `<= 5` and `l5` before opening the level. Known spots (checked again 7 Dec with `grep -n "\[1, 2, 3, 4, 5\]\|range(1, 6)\|<= 5"`):
 - `level.js`: `PROGRESS_KEYS` (add `N: 'shanlu-progress-v1-lN'`) and, last of all, `MAX_LEVEL`.
 - `app.js`: `lessonById` (loops `n <= 5`), `acctStamps` (`[1, 2, 3, 4, 5]`; the 一二三四五六 labels already go to 6).
 - `erhua.js`: the level loop `[1, 2, 3, 4, 5]` (and `content/erhua.tsv` for any new 儿 word on the official list).
-- `tools/audio-texts.js` (two loops), `tools/make-review-unseen.py`, `tools/build-path.py`, `tools/build-games.py`, `tools/test-exam-art.js`, `tools/test-topics.js`, `tools/smoke-test-exam-fresh.js`.
+- `app.js` also: the Path level list (`[1, 2, 3, 4, 5].filter(n => (PATH[n] || {}).units)`).
+- `tools/audio-texts.js` (two loops), `tools/make-review-unseen.py`, `tools/build-path.py` (two loops), `tools/build-games.py`, `tools/build-finales.py`, `tools/make-grammar-anchors.py`, `tools/report-grammar-coverage.py`, `tools/test-exam-art.js`, `tools/test-topics.js`, `tools/test-char-glosses.js`, `tools/test-grammar-spots-js.js`.
+- Review pack makers: `make-review-listen-more.py`, `make-review-new-passages.py`, `make-review-gwrite-sit.py`, `make-review-tellapart.py`, `make-meaning-pairs-review.py`.
+- Tests: `smoke-test-exam-fresh.js`, `smoke-test-exam-mix.js`, `smoke-test-grv-variety.js`, `smoke-test-grammar-wild.js`.
+- `sync.js` loops `page <= 5` when reading the gist's progress files; check it picks up `shanlu-progress-hskN.json`.
 - `tools/build-site.js` already looks for levels up to 9.
 - `tools/check-all.sh`: copy the "3e. HSK 5" block as "HSK N" (it needs bash). `tools/check-quick.sh`: copy the `l5)` case as `lN)` and add the new browser test to `ui`.
 - `.github/workflows/ci.yml`: a browser-test matrix row "HSK N". `.github/workflows/audio.yml`: the level input's description.
@@ -93,6 +107,7 @@ Search for `[1, 2, 3, 4, 5]`, `range(1, 6)`, `<= 5` and `l5` before opening the 
 ---
 
 ## Traps found while adding HSK 5 (from `claude/hsk5-progress.md`)
+- The pinyin engine's context rules (`tools/pinyin_engine.py`, 7 Dec: 种, 干, 还, 当, surnames …) were checked on HSK 1–5 sentences only. After the HSK 6 words go in, dump the HSK 1–5 sentences before and after, read every pinyin change, and read the HSK 6 polyphones by hand (`CONTENT-CHECKS.md`, "Full pass, 7 Dec 2026", has the method).
 - A new headword can change how older sentences are read. 个人 (an HSK 5 word) made 一个人 read "yí gèrén" in about 60 sentences until the engine learned `_measure_geren`. Run the **full** content check, all levels, after adding the words.
 - `check-lexicon` and `check-ties` found 77 words cut per character and 87 sentences with two equally good cuts (25 cut wrongly). Fix with `lexicon-words.tsv` (with a first-level column, so a new word doesn't steal older text), `segment-prefer.tsv` and `segment-reviewed.tsv`.
 - Proper names (美国, 日本, 西藏) need to be lexicon words and in `PROPER` to get a capital.
