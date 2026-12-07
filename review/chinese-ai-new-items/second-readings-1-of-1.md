@@ -75,12 +75,12 @@ Please check as a native speaker and Chinese teacher. **Report only the problems
 - Note: 看 kān is "to look after": 看孩子, 看门. 看 kàn ("to look") is another card.
 - Example: 你去买东西，我帮你看着孩子。 / You go shopping, I'll look after the child for you.
 - Example: 他每天在家看孩子。 / He looks after the children at home every day.
-- Example: 请帮我看一下行李。 / Please keep an eye on my luggage for a moment.
+- Example: 请帮我看着行李。 / Please keep an eye on my luggage.
 ## 15. 量[liàng] (HSK 5, n): amount; quantity; capacity
 - Note: 量 liàng is an amount, mostly at the end of words: 饭量 (how much you eat), 工作量 (workload), 数量 (number). 量 liáng ("to measure") is another card.
 - Example: 他的饭量很大。 / He eats a lot (his portions are big).
 - Example: 这个月的工作量太大了。 / This month's workload is too big.
-- Example: 这种药一次的量是两片。 / The dose of this medicine is two tablets at a time.
+- Example: 这种药一次的用量是两片。 / The dose of this medicine is two tablets at a time.
 ## 16. 数[shǔ] (HSK 5, v): to count
 - Note: 数 shǔ is to count (数一数, 数到十). 数 shù ("number") is another card.
 - Example: 你数一数，有多少人？ / Count them: how many people are there?
