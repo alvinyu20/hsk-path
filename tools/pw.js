@@ -9,6 +9,14 @@ const engine = String(process.env.SHANLU_BROWSER || 'chromium').toLowerCase();
 if (!pw[engine] || typeof pw[engine].launch !== 'function') throw new Error('SHANLU_BROWSER must be chromium or webkit, not ' + engine);
 const browser = engine === 'chromium' ? pw.chromium : {
   name: () => engine,
-  launch: (opts) => { const o = Object.assign({}, opts); delete o.args; return pw[engine].launch(o); },
+  // Two things differ in the test machine's WebKit, not on a phone (7 Dec): Playwright's routes do not see requests a service worker makes,
+  // so the tests' fake servers were bypassed (the service worker is blocked unless a test asks for it); and Linux WebKit lists voices but
+  // no Chinese one, which shows the "no Chinese voice" banner and pushes every screen down (the voice list is emptied, as in headless Chromium).
+  launch: async (opts) => { const o = Object.assign({}, opts); delete o.args; const b = await pw[engine].launch(o);
+    const nc = b.newContext.bind(b);
+    b.newContext = async (c) => { const ctx = await nc(Object.assign({ serviceWorkers: 'block' }, c));
+      await ctx.addInitScript(() => { try { if (window.speechSynthesis) window.speechSynthesis.getVoices = () => []; } catch (e) {} }); return ctx; };
+    b.newPage = async (c) => { const ctx = await b.newContext(c); return ctx.newPage(); };
+    return b; },
 };
 module.exports = { chromium: browser, engine, devices: pw.devices };

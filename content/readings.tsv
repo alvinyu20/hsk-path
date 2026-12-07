@@ -1,0 +1,53 @@
+# pending
+# E5 (7 Dec 2026): characters with a second reading on the official HSK 3.0 lists, each to become its own word card (draft, not built yet).
+# The headword is written character[reading]. A word line: level, headword, pos, English, example, example English, note. An extra example: level, headword, ex, Chinese, English.
+# Left out on purpose: 为 wéi (HSK 4/5: only in patterns that need higher words, 以…为…, 为…所…), 只 zhǐ (the HSK 1 card already teaches both readings),
+# and the entries that read the same as the card the site already has (会, 站, 过去, 两, 等, 啊, 本, 别, 才, 面, 喂, 省, 头).
+3	得[dé]	v	to get; to obtain (a score, a place, a prize)	他考试得了一百分。	He got a hundred on the exam.	得 dé is the full verb "to get", usually with 了: 得了第一 (came first). Two other cards share the character: the particle 得 de (说得很好) and 得 děi, "must".
+3	得[dé]	ex	我们班得了第一。	Our class came first.
+3	得[dé]	ex	这次比赛她得了第二。	She came second in this competition.
+3	得[děi]	v	must; to have to (spoken)	时间不早了，我得走了。	It's getting late, I have to go.	得 děi is spoken and means "have to", like 必须 but more casual. Its opposite is 不用 (not 不得).
+3	得[děi]	ex	明天有考试，我得好好复习。	There's an exam tomorrow, I have to review properly.
+3	得[děi]	ex	这件事你得问老师。	You have to ask the teacher about this.
+3	地[dì]	n	ground; floor; earth	地上有很多水。	There is a lot of water on the floor.	地 dì is the ground or the floor: 地上 (on the ground). The particle 地 de (慢慢地走) is another card.
+3	地[dì]	ex	别坐在地上。	Don't sit on the ground.
+3	地[dì]	ex	他把地打扫得很干净。	He swept the floor very clean.
+3	还[huán]	v	to give back; to return (something borrowed)	我明天还你钱。	I'll pay you back tomorrow.	还 huán is to give back what you borrowed: 还书, 还钱. 还 hái ("still, also") is another card.
+3	还[huán]	ex	这本书我看完了，下午去图书馆还书。	I've finished this book; this afternoon I'll return it to the library.
+3	还[huán]	ex	你借我的伞，我什么时候还你？	When should I give back the umbrella you lent me?
+3	长[zhǎng]	v	to grow; to grow up	这个孩子长得很快。	This child is growing fast.	长 zhǎng is to grow: 长大 (to grow up), 长得很高 (has grown tall). 长 cháng ("long") is another card.
+3	长[zhǎng]	ex	我在中国长大。	I grew up in China.
+3	长[zhǎng]	ex	一年没见，你长高了！	I haven't seen you for a year, you've grown taller!
+4	干[gān]	adj	dry	衣服已经干了。	The clothes are already dry.	干 gān means dry: 干了 (has dried), 很干. 干 gàn ("to do") is another card.
+4	干[gān]	ex	天气很干，要多喝水。	The weather is very dry, you should drink more water.
+4	干[gān]	ex	这块面包太干了。	This piece of bread is too dry.
+4	着[zháo]	v	(after a verb) to succeed in; asleep (睡着)	我昨天十一点就睡着了。	I fell asleep at eleven yesterday.	着 zháo goes after a verb and says it worked: 睡着 (fall asleep), 找着 (find). 着 zhe ("-ing", 看着) is another card.
+4	着[zháo]	ex	你找着手机了吗？	Have you found your phone?
+4	着[zháo]	ex	我晚上喝了咖啡，睡不着。	I drank coffee in the evening and can't fall asleep.
+4	种[zhòng]	v	to plant; to grow (plants)	我爷爷在家里种了很多花。	My grandpa has planted lots of flowers at home.	种 zhòng is to plant: 种花, 种树, 种菜. 种 zhǒng ("kind, type") is another card.
+4	种[zhòng]	ex	春天是种树的好时候。	Spring is a good time to plant trees.
+4	种[zhòng]	ex	他们在山上种菜。	They grow vegetables on the hill.
+5	背[bèi]	n	back (of the body); to learn by heart	我的背很疼。	My back hurts.	背 bèi is the back (背疼) and also "to learn by heart" (背课文). 背 bēi ("to carry on the back") is another card.
+5	背[bèi]	ex	老师让我们背课文。	The teacher asked us to learn the text by heart.
+5	背[bèi]	ex	这些词我都背下来了。	I've learned all these words by heart.
+5	当[dàng]	v	to treat as; to take as	他一直把我当朋友。	He has always treated me as a friend.	当 dàng is "to treat as", often 把…当(成)…: 把我当朋友. It is also in 上当 (to be fooled). 当 dāng ("to work as; when") is another card.
+5	当[dàng]	ex	我说的是笑话，你别当真。	I was joking, don't take it seriously.
+5	当[dàng]	ex	他太相信别人，所以常常上当。	He trusts people too easily, so he often gets fooled.
+5	倒[dǎo]	v	to fall over; to collapse	他走路不小心，摔倒了。	He wasn't careful walking and fell over.	倒 dǎo is to fall over: 摔倒, 倒下. 倒 dào ("to pour; upside down") is another card.
+5	倒[dǎo]	ex	昨天风很大，路边的树倒了。	The wind was strong yesterday and the tree by the road fell over.
+5	倒[dǎo]	ex	她累倒了。	She collapsed from exhaustion.
+5	行[háng]	n	line of business; row; line	你是做哪一行的？	What line of work are you in?	行 háng is a trade (哪一行) or a row (第三行). It is also in 银行. 行 xíng ("OK; to walk") is another card.
+5	行[háng]	ex	请看第三行。	Please look at the third line.
+5	行[háng]	ex	他在这一行做了十年。	He has worked in this trade for ten years.
+5	好[hào]	v	to like; to be fond of	他从小就好学。	He has loved learning since he was little.	好 hào is "to be fond of", mostly in set words: 好学 (fond of learning), 好奇 (curious), 爱好 (hobby). 好 hǎo ("good") is another card.
+5	好[hào]	ex	这个孩子好动，一分钟也坐不住。	This child is very active and can't sit still for a minute.
+5	好[hào]	ex	这个孩子很好问，什么都想知道。	This child loves asking questions and wants to know everything.
+5	看[kān]	v	to look after; to watch over	你去买东西，我帮你看着孩子。	You go shopping, I'll look after the child for you.	看 kān is "to look after": 看孩子, 看门. 看 kàn ("to look") is another card.
+5	看[kān]	ex	他每天在家看孩子。	He looks after the children at home every day.
+5	看[kān]	ex	请帮我看一下行李。	Please keep an eye on my luggage for a moment.
+5	量[liàng]	n	amount; quantity; capacity	他的饭量很大。	He eats a lot (his portions are big).	量 liàng is an amount, mostly at the end of words: 饭量 (how much you eat), 工作量 (workload), 数量 (number). 量 liáng ("to measure") is another card.
+5	量[liàng]	ex	这个月的工作量太大了。	This month's workload is too big.
+5	量[liàng]	ex	这种药一次的量是两片。	The dose of this medicine is two tablets at a time.
+5	数[shǔ]	v	to count	你数一数，有多少人？	Count them: how many people are there?	数 shǔ is to count (数一数, 数到十). 数 shù ("number") is another card.
+5	数[shǔ]	ex	我数到三，大家一起说。	I'll count to three, then everyone say it together.
+5	数[shǔ]	ex	她把钱数了两遍。	She counted the money twice.
