@@ -35,6 +35,88 @@ def stable(s):
     return int(hashlib.sha1(s.encode('utf-8')).hexdigest()[:8], 16)
 
 
+# Grammar by ear is stricter than the spotter (6 Dec, Alvin's pass): the answer must be THE pattern in the line, and no wrong option may be in it too.
+EAR_NEVER = {'g2-48'}   # topic first: not something you can pick out by ear
+EAR_MASK = {            # uses of the word that are not this lesson's meaning; masked before the point is looked for again
+    'g1-shi': [r'^是(?=[，。！])', r'是(?=[^，。！？]{1,10}的[，。！？])', r'不是[^，。！？]*，是',              # 是 = yes; 是…的; not A, (it's) B
+               r'(?:(?<=特别)|(?<=尤其)|(?<=[就还可但要或总只于真老像正也]))是'],                                  # 特别是, 就是, 还是 … (other words)
+    'g1-hen': [r'很(?=喜欢|想|爱|希望|要|会|能|可以|认识)'],                                             # 很 + a verb, not an adjective
+    'g1-hui': [r'会(?!说|写|做|游泳|开|唱|跳|打|用|画|骑|读|一点|汉语|中文|英语|弹|修)'],                   # 会 = will, likely (不会晚的)
+    'g1-he': [r'和(?=(我|你|他|她|朋友|家人|同学|妈妈|爸爸|老师)[一-鿿]{0,3}(一起|去|来|说|玩|吃|看|见|学|住))'],   # 和 = with
+    'g2-15': [r'就(?=是|在|这|那|我|你|他|她|它|们|要|一个|两|一点)'],                                    # 就 = exactly, right (there), only
+    'g1-le2': [r'了(?=吗|呢)'],   # (and a bare verb + 了 at the end, see le2_verb)
+    'g1-measure': [r'[一两几](?=个(小时|月|星期|钟头))'],                                                   # 一个小时: a length of time                                                                       # 看见了吗: a done action, asked about
+    'g1-yao': [r'要(?=[一两三四五六七八九十几半多][一-鿿]{0,3}(小时|分钟|天|星期|月|年|钟头))', r'要(?=多长|多久|多少时间)',   # 要一个小时 = it takes
+               r'要(?![一两三四五六七八九十几这那个杯碗瓶本件张点什么吗。！？，])'],                                    # 要 + verb = need to, will (还要开会)
+    'g1-hai': [r'还(?=是)'],
+    'g1-qword': [r'(什么|谁|哪儿|哪里|哪|几|多少)(?=[^。！？]*吗)'],                                         # 需要我准备什么材料吗: "any", not a question word
+    'g3-30': [r'难(?=看|过|受)'],                                                                       # 难看 = ugly: a word of its own
+    'g4-59': [r'(?<=[一二三四五六七八九十])点'],                                                          # 四点二十 is a time, not a decimal
+    'g1-measure': [r'[一两几二三四五六七八九十](?=个|本|件|只|杯|张|位|口|些|条|家|辆|台|双|瓶|碗|班)'],       # only 这 / 那 / 哪 + measure word (一位, 几个 are too weak)
+    'g1-yixie': [r'一点儿?(?=[也都]?[不没])'],                                                             # 一点儿没变 = not at all
+    'g1-qing': [r'(?<=[一-鿿])请(?!问)', r'请(?=阿姨|一个|个|客)'],                                         # 请 = hire, treat (请我喝咖啡), not please
+    'g3-25': [r'总(?=不能|不会|得|算|之|共|而言)'],                                                        # 总不能 = can't very well
+    'g5-61': [r'得很(?=[一-鿿])'],                                                                         # 保持得很干净: 得 + 很 + adjective, not "得很"
+    'g5-64': [r'接下来'],
+    'g1-you': [r'有没有(?=放|做|去|吃|买|看|听|说|用|带|来)'],                                              # 有没有放 = did you put (not having)                                                                                  # a word: next
+    'g5-81': [r'(能|是|会|要|好|行|对)不\1'],                                                              # 能不能不放: an A-not-A question
+    'g5-82': [r'给(?=您|你|我|他|她|它|我们|你们|他们|对方)'],                                              # 退给您: 给 + the person who gets it, not 给 + verb
+    'g1-neg': [r'不(?=好意思|客气|错|用谢)', r'(能|是|会|要|好|行|对)不\1'],                                                                           # 还是 = or / still is (its own lesson)
+    'g2-25': [r'(?<=[下上这那每])次'],                                                                    # 下次 = next time, not counting actions
+}
+EAR_ALSO = {            # signs the spotter misses that a point is in a line, so it is never a wrong option there
+    'g2-44': r'(慢慢|好好|快快|高高|轻轻|早早|多多|大大|小小|远远|长长)',
+    'g2-10': r'(住|站|坐|放|写|躺|停|走|跑|生|挂)在',
+    'g3-34': r'了好?(几|[一二两三四五六七八九十半]+)个?(天|小时|分钟|年|月|星期)',
+    'g1-loc': r'(?<![这那哪公])里|上边|下边|外边|里边|前边|后边|旁边|外面|里面|上面|下面',
+}
+
+
+def le2_verb(zh):
+    """mask a 了 at the end of a clause with a verb in it and nothing showing a change (看见了。我来了。吃完了。做手术了。): there it is
+    'done' and 'changed' at once, so "了 at the end: something has changed" is not the clear answer. Kept: after an adjective, a time or a
+    number (中午了, 好多了), or with 不 / 没 / 能 / 要 / 已经 … (不能打电话了, 没有肉了)"""
+    import jieba.posseg as ps
+    out, clause, prev, ctoks = [], '', None, []
+    toks = list(ps.cut(zh))
+    for k, t in enumerate(toks):
+        nxt = toks[k + 1].word if k + 1 < len(toks) else ''
+        verbs = [x for x in ctoks if x.flag[:1] in ('v', 'p')]
+        if t.word == '了' and prev is not None and (nxt == '' or nxt[0] in '。！？，!?,') and prev.flag[:1] not in ('a', 't', 'm') \
+                and verbs and not re.search(r'不|没|别|能|会|要|想|可以|已经|快|就', clause):
+            out.append('〇')
+        else:
+            out.append(t.word)
+        clause = '' if t.word in '。！？，!?,；' else clause + t.word
+        ctoks = [] if t.word in '。！？，!?,；' else ctoks + [t]
+        prev = t
+    return ''.join(out)
+
+
+def heard_in(title, zh):
+    """True when a word the lesson is named after is said in the line (了, 的, 在, 一…就…): such a lesson is never a wrong option there,
+    even when the line uses the word another way, so every wrong option is something you do not hear at all"""
+    head = re.split(r'[:(（]', title)[0]
+    for item in re.split(r',| and | / ', head):
+        pieces = [x for x in re.findall(r'[一-鿿]+', item)]
+        if pieces and all(x in zh for x in pieces):
+            return True
+    return False
+
+
+def ear_ok(pid, zh, spot):
+    if pid in EAR_NEVER:
+        return False
+    if pid not in EAR_MASK:
+        return True
+    if pid == 'g5-4' and zh.count('也好') < 2:   # …也好，…也好 needs both (对身体也好 = good for you too)
+        return False
+    m = le2_verb(zh) if pid == 'g1-le2' else zh
+    for rx in EAR_MASK[pid]:
+        m = re.sub(rx, lambda x: '〇' * len(x.group()), m)
+    return bool(spot.find(m, only=[pid]))
+
+
 def auto_items(p, lines, eng, own, known_lv, spot, gpts):
     """who said it and grammar by ear: made from the reviewed lines themselves (the missing-word kind was dropped 3 Dec)"""
     who, gram = [], []
@@ -49,8 +131,15 @@ def auto_items(p, lines, eng, own, known_lv, spot, gpts):
     found_all = set()
     per_line = []
     for i, l in enumerate(lines):
-        f = [pid for pid, _ in spot.find(l['zh']) if pid in gpts and gpts[pid]['level'] <= lv]
-        found_all.update(f); per_line.append(f)
+        hits = spot.find(l['zh'])
+        # a point whose match is part of a bigger pattern's match is not what the line shows (太贵了 is 太…了, not "了 at the end", 6 Dec)
+        def size(sp): return (len(sp), sum(b - a for a, b in sp))
+        def inside(sp, sp2): return any(a < d and c < b for a, b in sp for c, d in sp2)
+        mine = [pid for pid, sp in hits if not any(q != pid and inside(sp, sp2) and size(sp2) > size(sp) for q, sp2 in hits)]
+        f = [pid for pid in mine if pid in gpts and gpts[pid]['level'] <= lv and ear_ok(pid, l['zh'], spot)]
+        found_all.update(pid for pid, _ in hits if pid in gpts)
+        found_all.update(q for q, rx in EAR_ALSO.items() if re.search(rx, l['zh']))
+        per_line.append(f)
     cands = []
     for i, f in enumerate(per_line):
         for pid in f:
@@ -61,7 +150,8 @@ def auto_items(p, lines, eng, own, known_lv, spot, gpts):
         if pid in used or i in [g['line'] for g in gram]: continue
         # no wrong option that shares a character with the answer's pattern (了 after a verb / 了 at the end: in 我来了。 the two are one 了, 6 Dec)
         mine = set(HAN.findall(gpts[pid]['title']))
-        pool = [q for q in gpts if gpts[q]['level'] == gpts[pid]['level'] and q not in found_all and gpts[q]['title'] != gpts[pid]['title'] and not (set(HAN.findall(gpts[q]['title'])) & mine)]
+        pool = [q for q in gpts if gpts[q]['level'] == gpts[pid]['level'] and q not in found_all and gpts[q]['title'] != gpts[pid]['title'] and q not in EAR_NEVER
+                and not (set(HAN.findall(gpts[q]['title'])) & mine) and not heard_in(gpts[q]['title'], lines[i]['zh'])]
         pool.sort(key=lambda q: stable(p['id'] + pid + q))
         opts, titles = [], {gpts[pid]['title']}
         for q in pool:
