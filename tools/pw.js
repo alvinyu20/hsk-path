@@ -11,11 +11,16 @@ const browser = engine === 'chromium' ? pw.chromium : {
   name: () => engine,
   // Two things differ in the test machine's WebKit, not on a phone (7 Dec): Playwright's routes do not see requests a service worker makes,
   // so the tests' fake servers were bypassed (the service worker is blocked unless a test asks for it); and Linux WebKit lists voices but
-  // no Chinese one, which shows the "no Chinese voice" banner and pushes every screen down (the voice list is emptied, as in headless Chromium).
+  // no speech synthesis at all, which shows the "no Chinese voice" banner and pushes every screen down (a silent stand-in with no voices, as in headless Chromium).
   launch: async (opts) => { const o = Object.assign({}, opts); delete o.args; const b = await pw[engine].launch(o);
     const nc = b.newContext.bind(b);
     b.newContext = async (c) => { const ctx = await nc(Object.assign({ serviceWorkers: 'block' }, c));
-      await ctx.addInitScript(() => { try { if (window.speechSynthesis) window.speechSynthesis.getVoices = () => []; } catch (e) {} }); return ctx; };
+      await ctx.addInitScript(() => { try {
+        if (window.speechSynthesis) window.speechSynthesis.getVoices = () => [];
+        else {   // Linux WebKit has no speech synthesis at all (an iPhone has): a silent stand-in, so the page behaves as in headless Chromium
+          window.speechSynthesis = { getVoices: () => [], speak: (u) => { setTimeout(() => { try { if (u && u.onend) u.onend({}); } catch (e) {} }, 50); }, cancel() {}, pause() {}, resume() {}, speaking: false, pending: false, paused: false, onvoiceschanged: null, addEventListener() {}, removeEventListener() {} };
+          if (!window.SpeechSynthesisUtterance) window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+        } } catch (e) {} }); return ctx; };
     b.newPage = async (c) => { const ctx = await b.newContext(c); return ctx.newPage(); };
     return b; },
 };
