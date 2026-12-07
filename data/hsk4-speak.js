@@ -1556,7 +1556,7 @@ window.HSK4_SPEAK = {
    "ai": [
     {
      "zh": "小高，你找我有事吗？",
-     "py": "Xiǎo gāo, nǐ zhǎo wǒ yǒu shì ma?",
+     "py": "Xiǎo Gāo, nǐ zhǎo wǒ yǒu shì ma?",
      "en": "Xiao Gao, are you looking for me about something?"
     },
     {
@@ -1575,7 +1575,7 @@ window.HSK4_SPEAK = {
      "en": "Okay. Then give me the materials before you leave work on Thursday.",
      "alt": {
       "zh": "好，那你把要做的事跟小张说清楚。",
-      "py": "Hǎo, nà nǐ bǎ yào zuò de shì gēn xiǎo zhāng shuō qīngchu.",
+      "py": "Hǎo, nà nǐ bǎ yào zuò de shì gēn Xiǎo Zhāng shuō qīngchu.",
       "en": "Okay. Then you explain clearly to Xiao Zhang what needs doing."
      }
     },
@@ -1602,7 +1602,7 @@ window.HSK4_SPEAK = {
      "en": "I will finish the work in advance.",
      "alt": {
       "zh": "我已经请小张帮我了。",
-      "py": "Wǒ yǐjīng qǐng xiǎo zhāng bāng wǒ le.",
+      "py": "Wǒ yǐjīng qǐng Xiǎo Zhāng bāng wǒ le.",
       "en": "I have already asked Xiao Zhang to help me."
      }
     },

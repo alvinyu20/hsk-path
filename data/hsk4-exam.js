@@ -437,13 +437,13 @@ window.HSK4_EXAM = {
     {
      "s": "",
      "zh": "小高刚来公司的时候什么都不懂，经过一年的努力，现在已经是经理的好帮手了。",
-     "py": "Xiǎo gāo gāng lái gōngsī de shíhou shénme dōu bù dǒng, jīngguò yì nián de nǔlì, xiànzài yǐjīng shì jīnglǐ de hǎo bāngshǒu le.",
+     "py": "Xiǎo Gāo gāng lái gōngsī de shíhou shénme dōu bù dǒng, jīngguò yì nián de nǔlì, xiànzài yǐjīng shì jīnglǐ de hǎo bāngshǒu le.",
      "en": "When Xiao Gao first came to the company he knew nothing. After a year of hard work, he is now a great help to the manager."
     }
    ],
    "st": {
     "zh": "小高工作很努力。",
-    "py": "Xiǎo gāo gōngzuò hěn nǔlì.",
+    "py": "Xiǎo Gāo gōngzuò hěn nǔlì.",
     "en": "Xiao Gao works hard."
    },
    "ok": true
@@ -3332,7 +3332,7 @@ window.HSK4_EXAM = {
     {
      "s": "女",
      "zh": "小高，经理找你，让你去他办公室。",
-     "py": "Xiǎo gāo, jīnglǐ zhǎo nǐ, ràng nǐ qù tā bàngōngshì.",
+     "py": "Xiǎo Gāo, jīnglǐ zhǎo nǐ, ràng nǐ qù tā bàngōngshì.",
      "en": "Xiao Gao, the manager is looking for you and asks you to go to his office."
     },
     {
@@ -3607,7 +3607,7 @@ window.HSK4_EXAM = {
     {
      "s": "女",
      "zh": "小高，你的汉语考试准备得怎么样了？",
-     "py": "Xiǎo gāo, nǐ de Hànyǔ kǎoshì zhǔnbèi de zěnmeyàng le?",
+     "py": "Xiǎo Gāo, nǐ de Hànyǔ kǎoshì zhǔnbèi de zěnmeyàng le?",
      "en": "Xiao Gao, how is your preparation for the Chinese exam going now?"
     },
     {
@@ -4357,13 +4357,13 @@ window.HSK4_EXAM = {
     {
      "s": "",
      "zh": "我的同事小张很爱笑，办公室里的人都喜欢和他聊天。有一次我工作压力很大，他对我说，别担心，一切会好起来的。听了他的话，我心情好多了。",
-     "py": "Wǒ de tóngshì xiǎo zhāng hěn ài xiào, bàngōngshì lǐ de rén dōu xǐhuan hé tā liáo tiān. Yǒu yí cì wǒ gōngzuò yālì hěn dà, tā duì wǒ shuō, bié dānxīn, yíqiè huì hǎo qǐlái de. Tīng le tā dehuà, wǒ xīnqíng hǎoduō le.",
+     "py": "Wǒ de tóngshì Xiǎo Zhāng hěn ài xiào, bàngōngshì lǐ de rén dōu xǐhuan hé tā liáo tiān. Yǒu yí cì wǒ gōngzuò yālì hěn dà, tā duì wǒ shuō, bié dānxīn, yíqiè huì hǎo qǐlái de. Tīng le tā dehuà, wǒ xīnqíng hǎoduō le.",
      "en": "My colleague Xiao Zhang loves to laugh, and everyone in the office likes chatting with him. Once when I was under great work pressure, he told me not to worry and that everything will get better. After hearing his words, I felt much better."
     }
    ],
    "q": {
     "zh": "小张对说话人说了什么？",
-    "py": "Xiǎo zhāng duì shuōhuà rén shuō le shénme?",
+    "py": "Xiǎo Zhāng duì shuōhuà rén shuō le shénme?",
     "en": "What did Xiao Zhang say to the speaker?"
    },
    "opts": [
@@ -4589,13 +4589,13 @@ window.HSK4_EXAM = {
     {
      "s": "",
      "zh": "小高每天早上骑自行车去公司，只要二十分钟。可是昨天下大雨，他只好坐公共汽车，结果因为堵车，花了一个多小时。",
-     "py": "Xiǎo gāo měitiān zǎoshang qí zìxíngchē qù gōngsī, zhǐyào èrshí fēnzhōng. Kěshì zuótiān xià dà yǔ, tā zhǐhǎo zuò gōnggòng qìchē, jiéguǒ yīnwèi dǔchē, huā le yí ge duō xiǎoshí.",
+     "py": "Xiǎo Gāo měitiān zǎoshang qí zìxíngchē qù gōngsī, zhǐyào èrshí fēnzhōng. Kěshì zuótiān xià dà yǔ, tā zhǐhǎo zuò gōnggòng qìchē, jiéguǒ yīnwèi dǔchē, huā le yí ge duō xiǎoshí.",
      "en": "Xiao Gao rides a bike to the company every morning, and it only takes twenty minutes. But yesterday it rained heavily, so he had to take the bus, and because of a traffic jam it took more than an hour."
     }
    ],
    "q": {
     "zh": "小高昨天为什么坐公共汽车？",
-    "py": "Xiǎo gāo zuótiān wèishénme zuò gōnggòng qìchē?",
+    "py": "Xiǎo Gāo zuótiān wèishénme zuò gōnggòng qìchē?",
     "en": "Why did Xiao Gao take the bus yesterday?"
    },
    "opts": [
@@ -5564,7 +5564,7 @@ window.HSK4_EXAM = {
     {
      "s": "男",
      "zh": "喂，小高，我是小马，你在哪儿呢？",
-     "py": "Wèi, xiǎo gāo, wǒ shì xiǎo mǎ, nǐ zài nǎr ne?",
+     "py": "Wèi, Xiǎo Gāo, wǒ shì Xiǎo Mǎ, nǐ zài nǎr ne?",
      "en": "Hello, Xiao Gao, I am Xiao Ma. Where are you?"
     },
     {
@@ -7642,13 +7642,13 @@ window.HSK4_EXAM = {
     {
      "s": "",
      "zh": "我的同事小马平时很少说话，大家都以为他不喜欢和人交流。直到公司的新年晚会上他唱了一首歌，大家才发现他其实很幽默。",
-     "py": "Wǒ de tóngshì xiǎo mǎ píngshí hěn shǎo shuōhuà, dàjiā dōu yǐwéi tā bù xǐhuan hé rén jiāoliú. Zhídào gōngsī de xīnnián wǎnhuì shàng tā chàng le yì shǒu gē, dàjiā cái fāxiàn tā qíshí hěn yōumò.",
+     "py": "Wǒ de tóngshì Xiǎo Mǎ píngshí hěn shǎo shuōhuà, dàjiā dōu yǐwéi tā bù xǐhuan hé rén jiāoliú. Zhídào gōngsī de xīnnián wǎnhuì shàng tā chàng le yì shǒu gē, dàjiā cái fāxiàn tā qíshí hěn yōumò.",
      "en": "My colleague Xiao Ma rarely talks, and everyone thought he did not like talking to people. Only when he sang a song at the company New Year party did everyone find out he is actually very funny."
     }
    ],
    "q": {
     "zh": "大家后来觉得小马怎么样？",
-    "py": "Dàjiā hòulái juéde xiǎo mǎ zěnmeyàng?",
+    "py": "Dàjiā hòulái juéde Xiǎo Mǎ zěnmeyàng?",
     "en": "What did everyone later think of Xiao Ma?"
    },
    "opts": [
@@ -8433,7 +8433,7 @@ window.HSK4_EXAM = {
    ],
    "zh": "小高从小就喜欢画画，大学的时候他学的也是这个，现在他已经是一位有名的画家了。",
    "alts": [],
-   "py": "Xiǎo gāo cóngxiǎo jiù xǐhuan huàhua, dàxué de shíhou tā xué de yě shì zhège, xiànzài tā yǐjīng shì yí wèi yǒumíng de huàjiā le.",
+   "py": "Xiǎo Gāo cóngxiǎo jiù xǐhuan huàhua, dàxué de shíhou tā xué de yě shì zhège, xiànzài tā yǐjīng shì yí wèi yǒumíng de huàjiā le.",
    "en": "Xiao Gao has loved painting since he was small; he also studied it at university, and now he is a famous painter."
   },
   {
@@ -8806,11 +8806,11 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "老高每天早上都去公园跑步。他说，跑步让他的心情很好，晚上也睡得更好。现在他的很多朋友也跟着他一起跑。",
-   "py": "Lǎo gāo měitiān zǎoshang dōu qù gōngyuán pǎobù. Tā shuō, pǎobù ràng tā de xīnqíng hěn hǎo, wǎnshang yě shuì de gèng hǎo. Xiànzài tā de hěn duō péngyou yě gēn zhe tā yìqǐ pǎo.",
+   "py": "Lǎo Gāo měitiān zǎoshang dōu qù gōngyuán pǎobù. Tā shuō, pǎobù ràng tā de xīnqíng hěn hǎo, wǎnshang yě shuì de gèng hǎo. Xiànzài tā de hěn duō péngyou yě gēn zhe tā yìqǐ pǎo.",
    "en": "Lao Gao goes to the park to run every morning. He says running puts him in a good mood and he also sleeps better at night. Now many of his friends run with him too.",
    "q": {
     "zh": "老高为什么每天跑步？",
-    "py": "Lǎo gāo wèishénme měitiān pǎobù?",
+    "py": "Lǎo Gāo wèishénme měitiān pǎobù?",
     "en": "Why does Lao Gao run every day?"
    },
    "opts": [
@@ -8834,7 +8834,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "公司要办一个活动，让每个人介绍自己的爱好。小张说他喜欢画画，小马喜欢唱歌，我喜欢做饭。大家都说，这个活动让他们更了解同事。",
-   "py": "Gōngsī yào bàn yí ge huódòng, ràng měi ge rén jièshào zìjǐ de àihào. Xiǎo zhāng shuō tā xǐhuan huàhua, xiǎo mǎ xǐhuan chàng gē, wǒ xǐhuan zuòfàn. Dàjiā dōu shuō, zhège huódòng ràng tāmen gèng liǎojiě tóngshì.",
+   "py": "Gōngsī yào bàn yí ge huódòng, ràng měi ge rén jièshào zìjǐ de àihào. Xiǎo Zhāng shuō tā xǐhuan huàhua, Xiǎo Mǎ xǐhuan chàng gē, wǒ xǐhuan zuòfàn. Dàjiā dōu shuō, zhège huódòng ràng tāmen gèng liǎojiě tóngshì.",
    "en": "The company will hold an event where everyone introduces their hobbies. Xiao Zhang says he likes drawing, Xiao Ma likes singing, and I like cooking. Everyone says this event helps them understand their colleagues better.",
    "q": {
     "zh": "这个活动让大家怎么样？",
@@ -9310,7 +9310,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "我的邻居张阿姨今年六十多岁了，每天早上都在楼下教大家跳舞。现在跟她学的人越来越多了。",
-   "py": "Wǒ de línjū zhāng āyí jīnnián liùshí duō suì le, měitiān zǎoshang dōu zài lóuxià jiāo dàjiā tiàowǔ. Xiànzài gēn tā xué de rén yuè lái yuè duō le.",
+   "py": "Wǒ de línjū Zhāng āyí jīnnián liùshí duō suì le, měitiān zǎoshang dōu zài lóuxià jiāo dàjiā tiàowǔ. Xiànzài gēn tā xué de rén yuè lái yuè duō le.",
    "en": "My neighbour Auntie Zhang is over sixty this year, and every morning she teaches everyone to dance downstairs. Now more and more people learn from her.",
    "q": {
     "zh": "张阿姨每天早上做什么？",
@@ -9394,11 +9394,11 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "小张大学学的是法律，可是毕业以后他发现自己更喜欢做饭，就去饭馆工作了。",
-   "py": "Xiǎo zhāng dàxué xué de shì fǎlǜ, kěshì bìyè yǐhòu tā fāxiàn zìjǐ gèng xǐhuan zuòfàn, jiù qù fànguǎn gōngzuò le.",
+   "py": "Xiǎo Zhāng dàxué xué de shì fǎlǜ, kěshì bìyè yǐhòu tā fāxiàn zìjǐ gèng xǐhuan zuòfàn, jiù qù fànguǎn gōngzuò le.",
    "en": "Xiao Zhang studied law at university, but after graduating he found that he liked cooking more, so he went to work in a restaurant.",
    "q": {
     "zh": "小张现在在哪儿工作？",
-    "py": "Xiǎo zhāng xiànzài zài nǎr gōngzuò?",
+    "py": "Xiǎo Zhāng xiànzài zài nǎr gōngzuò?",
     "en": "Where does Xiao Zhang work now?"
    },
    "opts": [
@@ -9478,7 +9478,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "为了让孩子多读书，马先生家里没有电视，客厅里放的都是书。孩子们从小就养成了读书的习惯。",
-   "py": "Wèile ràng háizi duō dúshū, mǎ xiānsheng jiā lǐ méiyǒu diànshì, kètīng lǐ fàng de dōu shì shū. Háizimen cóngxiǎo jiù yǎngchéng le dúshū de xíguàn.",
+   "py": "Wèile ràng háizi duō dúshū, Mǎ xiānsheng jiā lǐ méiyǒu diànshì, kètīng lǐ fàng de dōu shì shū. Háizimen cóngxiǎo jiù yǎngchéng le dúshū de xíguàn.",
    "en": "So that his children would read more, Mr Ma has no television at home; the living room is filled with books. The children got into the habit of reading from a young age.",
    "q": {
     "zh": "马先生家的客厅里有什么？",
@@ -9622,7 +9622,7 @@ window.HSK4_EXAM = {
    "en": "Manager Zhang speaks very directly, which sometimes makes people not very comfortable, but he works very conscientiously, and everyone likes working with him.",
    "q": {
     "zh": "大家为什么喜欢跟张经理一起工作？",
-    "py": "Dàjiā wèishénme xǐhuan gēn zhāng jīnglǐ yìqǐ gōngzuò?",
+    "py": "Dàjiā wèishénme xǐhuan gēn Zhāng jīnglǐ yìqǐ gōngzuò?",
     "en": "Why does everyone like working with Manager Zhang?"
    },
    "opts": [
@@ -9730,7 +9730,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "小高上个月参加了公司的篮球比赛。虽然他们队最后没有得第一，但是大家都觉得很开心，也认识了很多新朋友。",
-   "py": "Xiǎo gāo shàng ge yuè cānjiā le gōngsī de lánqiú bǐsài. Suīrán tāmen duì zuìhòu méiyǒu de dì yī, dànshì dàjiā dōu juéde hěn kāixīn, yě rènshi le hěn duō xīn péngyou.",
+   "py": "Xiǎo Gāo shàng ge yuè cānjiā le gōngsī de lánqiú bǐsài. Suīrán tāmen duì zuìhòu méiyǒu de dì yī, dànshì dàjiā dōu juéde hěn kāixīn, yě rènshi le hěn duō xīn péngyou.",
    "en": "Last month Xiao Gao took part in the company's basketball match. Although his team did not come first in the end, everyone was very happy and they also met lots of new friends.",
    "q": {
     "zh": "关于这次比赛，可以知道什么？",
@@ -9748,7 +9748,7 @@ window.HSK4_EXAM = {
     },
     {
      "zh": "小高没有参加",
-     "py": "Xiǎo gāo méiyǒu cānjiā"
+     "py": "Xiǎo Gāo méiyǒu cānjiā"
     },
     {
      "zh": "比赛很无聊",
@@ -9870,11 +9870,11 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "小马是一个很细心的人，每次出门前，他都会检查一下有没有带钥匙、手机和钱包。所以他从来没有丢过东西。",
-   "py": "Xiǎo mǎ shì yí ge hěn xìxīn de rén, měi cì chūmén qián, tā dōu huì jiǎnchá yíxià yǒu méiyǒu dài yàoshi, shǒujī hé qiánbāo. Suǒyǐ tā cónglái méiyǒu diū guo dōngxi.",
+   "py": "Xiǎo Mǎ shì yí ge hěn xìxīn de rén, měi cì chūmén qián, tā dōu huì jiǎnchá yíxià yǒu méiyǒu dài yàoshi, shǒujī hé qiánbāo. Suǒyǐ tā cónglái méiyǒu diū guo dōngxi.",
    "en": "Xiao Ma is a very careful person. Every time before he goes out, he checks whether he has his keys, phone and wallet. So he has never lost anything.",
    "q": {
     "zh": "关于小马，可以知道什么？",
-    "py": "Guānyú xiǎo mǎ, kěyǐ zhīdào shénme?",
+    "py": "Guānyú Xiǎo Mǎ, kěyǐ zhīdào shénme?",
     "en": "What can we tell about Xiao Ma?"
    },
    "opts": [
@@ -10206,11 +10206,11 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "我的同事小高工作非常认真，每件事情都做得很好。经理很喜欢他，打算下个月让他当部门经理。",
-   "py": "Wǒ de tóngshì xiǎo gāo gōngzuò fēicháng rènzhēn, měi jiàn shìqing dōu zuò de hěn hǎo. Jīnglǐ hěn xǐhuan tā, dǎsuan xià ge yuè ràng tā dāng bùmén jīnglǐ.",
+   "py": "Wǒ de tóngshì Xiǎo Gāo gōngzuò fēicháng rènzhēn, měi jiàn shìqing dōu zuò de hěn hǎo. Jīnglǐ hěn xǐhuan tā, dǎsuan xià ge yuè ràng tā dāng bùmén jīnglǐ.",
    "en": "My colleague Xiao Gao works very conscientiously and does everything well. The manager likes him a lot and plans to make him department manager next month.",
    "q": {
     "zh": "经理打算让小高做什么？",
-    "py": "Jīnglǐ dǎsuan ràng xiǎo gāo zuò shénme?",
+    "py": "Jīnglǐ dǎsuan ràng Xiǎo Gāo zuò shénme?",
     "en": "What does the manager plan for Xiao Gao?"
    },
    "opts": [
@@ -10294,7 +10294,7 @@ window.HSK4_EXAM = {
    "en": "Teacher Zhang's lessons are very interesting. He often tells us little stories, so we learn while laughing. All the students love his lessons.",
    "q": {
     "zh": "同学们为什么喜欢张老师的课？",
-    "py": "Tóngxuémen wèishénme xǐhuan zhāng lǎoshī de kè?",
+    "py": "Tóngxuémen wèishénme xǐhuan Zhāng lǎoshī de kè?",
     "en": "Why do the students like Teacher Zhang's lessons?"
    },
    "opts": [
@@ -10318,7 +10318,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "我家楼下新开了一家面包店，每天早上都能闻到很香的味道。我常常在上班的路上买一个面包当早饭。",
-   "py": "Wǒ jiā lóuxià xīn kāi le yì jiā miànbāo diàn, měitiān zǎoshang dōu néng wén dào hěn xiāng de wèidào. Wǒ chángcháng zài shàngbān de lùshang mǎi yí ge miànbāo dāng zǎofàn.",
+   "py": "Wǒ jiā lóuxià xīn kāi le yì jiā miànbāo diàn, měitiān zǎoshang dōu néng wén dào hěn xiāng de wèidào. Wǒ chángcháng zài shàngbān de lùshang mǎi yí ge miànbāo dàng zǎofàn.",
    "en": "A new bakery has opened downstairs from my home, and every morning you can smell the lovely aroma. I often buy a loaf on my way to work for breakfast.",
    "q": {
     "zh": "说话人常常在面包店买什么？",
@@ -10822,7 +10822,7 @@ window.HSK4_EXAM = {
   },
   {
    "zh": "我的朋友最近搬到了一个新的城市。她说那里的人很热情，生活也很方便，就是天气太干了，她还不太习惯。",
-   "py": "Wǒ de péngyou zuìjìn bān dào le yí ge xīn de chéngshì. Tā shuō nàlǐ de rén hěn rèqíng, shēnghuó yě hěn fāngbiàn, jiùshì tiānqì tài gàn le, tā hái bú tài xíguàn.",
+   "py": "Wǒ de péngyou zuìjìn bān dào le yí ge xīn de chéngshì. Tā shuō nàlǐ de rén hěn rèqíng, shēnghuó yě hěn fāngbiàn, jiùshì tiānqì tài gān le, tā hái bú tài xíguàn.",
    "en": "My friend has recently moved to a new city. She says the people there are warm and life is convenient; only the weather is too dry, and she is not used to it yet.",
    "q": {
     "zh": "朋友对新城市哪里不太习惯？",
@@ -10832,7 +10832,7 @@ window.HSK4_EXAM = {
    "opts": [
     {
      "zh": "天气太干",
-     "py": "Tiānqì tài gàn"
+     "py": "Tiānqì tài gān"
     },
     {
      "zh": "人不热情",

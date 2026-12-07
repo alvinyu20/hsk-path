@@ -2753,7 +2753,7 @@ window.HSK2_EXAM = {
     {
      "s": "男",
      "zh": "不了，我坐出租车去。",
-     "py": "Bù liǎo, wǒ zuò chūzūchē qù.",
+     "py": "Bù le, wǒ zuò chūzūchē qù.",
      "en": "No, I will take a taxi."
     }
    ],

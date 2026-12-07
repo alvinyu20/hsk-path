@@ -1215,13 +1215,13 @@ window.HSK3_EXAM = {
     {
      "s": "",
      "zh": "我的同事小马很会做饭，他做的鱼特别好吃。",
-     "py": "Wǒ de tóngshì xiǎo mǎ hěn huì zuòfàn, tā zuò de yú tèbié hǎochī.",
+     "py": "Wǒ de tóngshì Xiǎo Mǎ hěn huì zuòfàn, tā zuò de yú tèbié hǎochī.",
      "en": "My colleague Xiao Ma is a very good cook. The fish he makes is especially tasty."
     }
    ],
    "st": {
     "zh": "小马做的鱼很好吃。",
-    "py": "Xiǎo mǎ zuò de yú hěn hǎochī.",
+    "py": "Xiǎo Mǎ zuò de yú hěn hǎochī.",
     "en": "The fish Xiao Ma makes is tasty."
    },
    "ok": true
@@ -1343,13 +1343,13 @@ window.HSK3_EXAM = {
     {
      "s": "",
      "zh": "小张汉语说得很好，可是汉字写得不太好。",
-     "py": "Xiǎo zhāng Hànyǔ shuō de hěn hǎo, kěshì hànzì xiě de bú tài hǎo.",
+     "py": "Xiǎo Zhāng Hànyǔ shuō de hěn hǎo, kěshì hànzì xiě de bú tài hǎo.",
      "en": "Xiao Zhang speaks Chinese very well, but his characters are not very good."
     }
    ],
    "st": {
     "zh": "小张汉字写得很好。",
-    "py": "Xiǎo zhāng hànzì xiě de hěn hǎo.",
+    "py": "Xiǎo Zhāng hànzì xiě de hěn hǎo.",
     "en": "Xiao Zhang writes characters well."
    },
    "ok": false
@@ -3147,7 +3147,7 @@ window.HSK3_EXAM = {
     {
      "s": "男",
      "zh": "还差最后几页，明天还你。",
-     "py": "Hái chà zuìhòu jǐ yè, míngtiān hái nǐ.",
+     "py": "Hái chà zuìhòu jǐ yè, míngtiān huán nǐ.",
      "en": "I still have the last few pages. I will give it back to you tomorrow."
     }
    ],
@@ -5960,7 +5960,7 @@ window.HSK3_EXAM = {
     },
     {
      "zh": "小马今天怎么没来上班？",
-     "py": "Xiǎo mǎ jīntiān zěnme méi lái shàngbān?",
+     "py": "Xiǎo Mǎ jīntiān zěnme méi lái shàngbān?",
      "en": "Why did Xiao Ma not come to work today?",
      "ans": 2
     },
@@ -7140,11 +7140,11 @@ window.HSK3_EXAM = {
   },
   {
    "zh": "小张的家离学校不远，走路十五分钟就能到。下雨的时候，他坐公交车去学校。",
-   "py": "Xiǎo zhāng de jiā lí xuéxiào bù yuǎn, zǒulù shíwǔ fēnzhōng jiù néng dào. Xiàyǔ de shíhou, tā zuò gōngjiāochē qù xuéxiào.",
+   "py": "Xiǎo Zhāng de jiā lí xuéxiào bù yuǎn, zǒulù shíwǔ fēnzhōng jiù néng dào. Xiàyǔ de shíhou, tā zuò gōngjiāochē qù xuéxiào.",
    "en": "Xiao Zhang's home is not far from the school; it is fifteen minutes on foot. When it rains, he takes the bus to school.",
    "q": {
     "zh": "下雨的时候小张怎么去学校？",
-    "py": "Xiàyǔ de shíhou xiǎo zhāng zěnme qù xuéxiào?",
+    "py": "Xiàyǔ de shíhou Xiǎo Zhāng zěnme qù xuéxiào?",
     "en": "How does Xiao Zhang get to school when it rains?"
    },
    "opts": [

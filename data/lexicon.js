@@ -203,7 +203,7 @@ window.SHANLU_LEXICON = {
 "雨伞": "yǔsǎn",
 "好奇心": "hàoqíxīn",
 "羊肉": "yángròu",
-"行李箱": "xínglǐxiāng",
+"行李箱": "xínglixiāng",
 "小路": "xiǎolù",
 "上次": "shàngcì",
 "中国人": "zhōngguórén",
@@ -248,5 +248,6 @@ window.SHANLU_LEXICON = {
 "总经理": "zǒngjīnglǐ",
 "片子": "piānzi",
 "记号": "jìhao",
-"人行道": "rénxíngdào"
+"人行道": "rénxíngdào",
+"解渴": "jiěkě"
 };

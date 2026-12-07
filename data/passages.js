@@ -13376,7 +13376,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "他是我们班的新同学，他姓高。",
-     "py": "Tā shì wǒmen bān de xīn tóngxué, tā xìng gāo.",
+     "py": "Tā shì wǒmen bān de xīn tóngxué, tā xìng Gāo.",
      "en": "He is a new classmate in our class. His surname is Gao."
     },
     {
@@ -18461,7 +18461,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "行李箱里",
-       "py": "Xínglǐxiāng lǐ"
+       "py": "Xínglixiāng lǐ"
       }
      ],
      "line": 1
@@ -22618,7 +22618,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "没关系，我让小张参加。",
-     "py": "Méiguānxi, wǒ ràng xiǎo zhāng cānjiā.",
+     "py": "Méiguānxi, wǒ ràng Xiǎo Zhāng cānjiā.",
      "en": "That is all right. I will have Xiao Zhang go."
     },
     {
@@ -22690,7 +22690,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "小张",
-       "py": "Xiǎo zhāng"
+       "py": "Xiǎo Zhāng"
       },
       {
        "zh": "女的",
@@ -22718,7 +22718,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "小张的邮箱",
-       "py": "Xiǎo zhāng de yóuxiāng"
+       "py": "Xiǎo Zhāng de yóuxiāng"
       },
       {
        "zh": "公司的网站",
@@ -22788,7 +22788,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "小张参加下午的会议。",
-     "py": "Xiǎo zhāng cānjiā xiàwǔ de huìyì.",
+     "py": "Xiǎo Zhāng cānjiā xiàwǔ de huìyì.",
      "en": "Xiao Zhang goes to the afternoon meeting."
     }
    ],
@@ -22832,7 +22832,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "给小张打电话",
-       "py": "Gěi xiǎo zhāng dǎ diànhuà"
+       "py": "Gěi Xiǎo Zhāng dǎ diànhuà"
       }
      ],
      "line": [
@@ -28901,7 +28901,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "男的忘了还他钱",
-       "py": "Nán de wàng le hái tā qián"
+       "py": "Nán de wàng le huán tā qián"
       },
       {
        "zh": "男的约会迟到了",
@@ -31321,13 +31321,13 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "她特别喜欢种花，家里到处都是她种的花。",
-     "py": "Tā tèbié xǐhuan zhǒng huā, jiā lǐ dàochù dōu shì tā zhǒng de huā.",
+     "py": "Tā tèbié xǐhuan zhòng huā, jiā lǐ dàochù dōu shì tā zhòng de huā.",
      "en": "She really loves growing flowers. There are flowers she has grown all over the house."
     },
     {
      "s": "男",
      "zh": "那送她几本关于种花的书，或者周末带她去公园看花。",
-     "py": "Nà sòng tā jǐ běn guānyú zhǒng huā de shū, huòzhě zhōumò dài tā qù gōngyuán kàn huā.",
+     "py": "Nà sòng tā jǐ běn guānyú zhòng huā de shū, huòzhě zhōumò dài tā qù gōngyuán kàn huā.",
      "en": "Then give her some books about growing flowers, or take her to the park to see the flowers at the weekend."
     },
     {
@@ -31423,7 +31423,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "种花",
-       "py": "Zhǒng huā"
+       "py": "Zhòng huā"
       },
       {
        "zh": "唱歌",
@@ -31475,7 +31475,7 @@ window.SHANLU_PASSAGES = {
    "tf": [
     {
      "zh": "女的妈妈喜欢种花。",
-     "py": "Nǚ de māma xǐhuan zhǒng huā.",
+     "py": "Nǚ de māma xǐhuan zhòng huā.",
      "en": "The woman's mum likes growing flowers.",
      "a": "对",
      "line": [
@@ -32661,7 +32661,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "你好，你就是新来的同事吧？我姓高，是你的经理。",
-     "py": "Nǐ hǎo, nǐ jiùshì xīn lái de tóngshì ba? Wǒ xìng gāo, shì nǐ de jīnglǐ.",
+     "py": "Nǐ hǎo, nǐ jiùshì xīn lái de tóngshì ba? Wǒ xìng Gāo, shì nǐ de jīnglǐ.",
      "en": "Hello, you must be our new colleague? My surname is Gao, and I am your manager."
     },
     {
@@ -32709,7 +32709,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "这个月你先跟着小张学习，熟悉一下公司的情况。",
-     "py": "Zhège yuè nǐ xiān gēn zhe xiǎo zhāng xuéxí, shúxi yíxià gōngsī de qíngkuàng.",
+     "py": "Zhège yuè nǐ xiān gēn zhe Xiǎo Zhāng xuéxí, shúxi yíxià gōngsī de qíngkuàng.",
      "en": "This month you should first learn from Xiao Zhang and get familiar with the company."
     },
     {
@@ -32735,7 +32735,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "小张",
-       "py": "Xiǎo zhāng"
+       "py": "Xiǎo Zhāng"
       },
       {
        "zh": "女的朋友",
@@ -32823,7 +32823,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "跟小张学习",
-       "py": "Gēn xiǎo zhāng xuéxí"
+       "py": "Gēn Xiǎo Zhāng xuéxí"
       },
       {
        "zh": "开会",
@@ -32870,7 +32870,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "小张在这家公司工作了五年。",
-     "py": "Xiǎo zhāng zài zhè jiā gōngsī gōngzuò le wǔ nián.",
+     "py": "Xiǎo Zhāng zài zhè jiā gōngsī gōngzuò le wǔ nián.",
      "en": "Xiao Zhang has worked here for five years.",
      "a": "没说",
      "line": []
@@ -32889,7 +32889,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "经理说这个月先跟小张学习。",
-     "py": "Jīnglǐ shuō zhège yuè xiān gēn xiǎo zhāng xuéxí.",
+     "py": "Jīnglǐ shuō zhège yuè xiān gēn Xiǎo Zhāng xuéxí.",
      "en": "He says she will learn from Xiao Zhang this month."
     }
    ],
@@ -36385,7 +36385,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "楼下的张爷爷无儿无女，一个人住。",
-     "py": "Lóuxià de zhāng yéye wú ér wú nǚ, yí ge rén zhù.",
+     "py": "Lóuxià de Zhāng yéye wú ér wú nǚ, yí ge rén zhù.",
      "en": "Grandpa Zhang downstairs has no children; he lives on his own."
     },
     {
@@ -36482,7 +36482,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "医生让张爷爷做什么？",
-     "py": "Yīshēng ràng zhāng yéye zuò shénme?",
+     "py": "Yīshēng ràng Zhāng yéye zuò shénme?",
      "en": "What did the doctor tell Grandpa Zhang to do?",
      "opts": [
       {
@@ -37282,7 +37282,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "小张下个月结婚，你收到他的邀请了吗？",
-     "py": "Xiǎo zhāng xià ge yuè jiéhūn, nǐ shōudào tā de yāoqǐng le ma?",
+     "py": "Xiǎo Zhāng xià ge yuè jiéhūn, nǐ shōudào tā de yāoqǐng le ma?",
      "en": "Xiao Zhang is getting married next month. Have you received his invitation?"
     },
     {
@@ -37336,7 +37336,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "小张",
-       "py": "Xiǎo zhāng"
+       "py": "Xiǎo Zhāng"
       },
       {
        "zh": "男的",
@@ -37384,7 +37384,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "小张平时帮了她很多忙",
-       "py": "Xiǎo zhāng píngshí bāng le tā hěn duō máng"
+       "py": "Xiǎo Zhāng píngshí bāng le tā hěn duō máng"
       },
       {
        "zh": "她的钱比较多",
@@ -37392,7 +37392,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "她是小张的姐姐",
-       "py": "Tā shì xiǎo zhāng de jiějie"
+       "py": "Tā shì Xiǎo Zhāng de jiějie"
       },
       {
        "zh": "她觉得三百太少",
@@ -37435,7 +37435,7 @@ window.SHANLU_PASSAGES = {
    "tf": [
     {
      "zh": "女的和小张是一起进的公司。",
-     "py": "Nǚ de hé xiǎo zhāng shì yìqǐ jìn de gōngsī.",
+     "py": "Nǚ de hé Xiǎo Zhāng shì yìqǐ jìn de gōngsī.",
      "en": "The woman and Xiao Zhang joined the company at the same time.",
      "a": "对",
      "line": [
@@ -37444,7 +37444,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "男的和小张关系很好。",
-     "py": "Nán de hé xiǎo zhāng guānxi hěn hǎo.",
+     "py": "Nán de hé Xiǎo Zhāng guānxi hěn hǎo.",
      "en": "The man and Xiao Zhang are close.",
      "a": "错",
      "line": [
@@ -37453,7 +37453,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "小张的妻子也是他们的同事。",
-     "py": "Xiǎo zhāng de qīzi yě shì tāmen de tóngshì.",
+     "py": "Xiǎo Zhāng de qīzi yě shì tāmen de tóngshì.",
      "en": "Xiao Zhang's wife is also their colleague.",
      "a": "没说",
      "line": []
@@ -37462,12 +37462,12 @@ window.SHANLU_PASSAGES = {
    "order": [
     {
      "zh": "女的和小张进了公司。",
-     "py": "Nǚ de hé xiǎo zhāng jìn le gōngsī.",
+     "py": "Nǚ de hé Xiǎo Zhāng jìn le gōngsī.",
      "en": "The woman and Xiao Zhang join the company."
     },
     {
      "zh": "他们收到了小张的邀请。",
-     "py": "Tāmen shōudào le xiǎo zhāng de yāoqǐng.",
+     "py": "Tāmen shōudào le Xiǎo Zhāng de yāoqǐng.",
      "en": "They receive Xiao Zhang's invitation."
     },
     {
@@ -37491,7 +37491,7 @@ window.SHANLU_PASSAGES = {
      },
      {
       "zh": "小张是谁？",
-      "py": "Xiǎo zhāng shì shéi?",
+      "py": "Xiǎo Zhāng shì shéi?",
       "en": "Who is Xiao Zhang?"
      }
     ]
@@ -37504,7 +37504,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "他跟小张关系一般",
-       "py": "Tā gēn xiǎo zhāng guānxi yìbān"
+       "py": "Tā gēn Xiǎo Zhāng guānxi yìbān"
       },
       {
        "zh": "他没有钱",
@@ -39738,7 +39738,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "男的还车以前要做什么？",
-     "py": "Nán de hái chē yǐqián yào zuò shénme?",
+     "py": "Nán de huán chē yǐqián yào zuò shénme?",
      "en": "What will the man do before he gives the car back?",
      "opts": [
       {
@@ -39840,7 +39840,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "男的把油加满，还车。",
-     "py": "Nán de bǎ yóu jiā mǎn, hái chē.",
+     "py": "Nán de bǎ yóu jiā mǎn, huán chē.",
      "en": "The man fills the tank and returns the car."
     }
    ],
@@ -41153,7 +41153,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "我的眼睛最近总是又干又疼，看电脑时间长了就看不清楚。",
-     "py": "Wǒ de yǎnjing zuìjìn zǒngshì yòu gàn yòu téng, kàn diànnǎo shíjiān cháng le jiù kàn bù qīngchu.",
+     "py": "Wǒ de yǎnjing zuìjìn zǒngshì yòu gān yòu téng, kàn diànnǎo shíjiān cháng le jiù kàn bù qīngchu.",
      "en": "Lately my eyes are always dry and sore. After a long time at the computer I cannot see clearly."
     },
     {
@@ -41243,7 +41243,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "又干又疼",
-       "py": "Yòu gàn yòu téng"
+       "py": "Yòu gān yòu téng"
       },
       {
        "zh": "很红",
@@ -41505,7 +41505,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "女的什么时候还伞？",
-     "py": "Nǚ de shénme shíhou hái sǎn?",
+     "py": "Nǚ de shénme shíhou huán sǎn?",
      "en": "When will the woman give the umbrella back?",
      "opts": [
       {
@@ -41720,7 +41720,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "是啊。不过里面有一些数字是小马帮我查的，我要谢谢他。",
-     "py": "Shì a. Búguò lǐmiàn yǒu yìxiē shùzì shì xiǎo mǎ bāng wǒ chá de, wǒ yào xièxie tā.",
+     "py": "Shì a. Búguò lǐmiàn yǒu yìxiē shùzì shì Xiǎo Mǎ bāng wǒ chá de, wǒ yào xièxie tā.",
      "en": "Yes. But Xiao Ma looked up some of the numbers in it for me. I want to thank him."
     },
     {
@@ -41762,7 +41762,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "帮了小马",
-       "py": "Bāng le xiǎo mǎ"
+       "py": "Bāng le Xiǎo Mǎ"
       }
      ],
      "line": 0
@@ -41798,7 +41798,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "小马",
-       "py": "Xiǎo mǎ"
+       "py": "Xiǎo Mǎ"
       },
       {
        "zh": "男的",
@@ -51259,7 +51259,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "公司的事你别担心，你负责的那个项目，经理让小马暂时帮你管着。",
-     "py": "Gōngsī de shì nǐ bié dānxīn, nǐ fùzé de nàge xiàngmù, jīnglǐ ràng xiǎo mǎ zànshí bāng nǐ guǎn zhe.",
+     "py": "Gōngsī de shì nǐ bié dānxīn, nǐ fùzé de nàge xiàngmù, jīnglǐ ràng Xiǎo Mǎ zànshí bāng nǐ guǎn zhe.",
      "en": "Don't worry about work. The manager has asked Xiao Ma to look after your project for now."
     },
     {
@@ -51373,7 +51373,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "小马",
-       "py": "Xiǎo mǎ"
+       "py": "Xiǎo Mǎ"
       },
       {
        "zh": "经理",
@@ -52610,7 +52610,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "讲的时候不要一直看电脑，多看看下面的同事，就当是跟朋友聊天。",
-     "py": "Jiǎng de shíhou búyào yìzhí kàn diànnǎo, duō kànkan xiàmiàn de tóngshì, jiù dāng shì gēn péngyou liáo tiān.",
+     "py": "Jiǎng de shíhou búyào yìzhí kàn diànnǎo, duō kànkan xiàmiàn de tóngshì, jiù dàng shì gēn péngyou liáo tiān.",
      "en": "When you speak, don't keep looking at the computer. Look at your colleagues in front of you, and pretend you are chatting with friends."
     },
     {
@@ -53274,7 +53274,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "成绩不是最重要的，身体才是。这次就当是去试一试，能跑完就很好了。",
-     "py": "Chéngjì bú shì zuì zhòngyào de, shēntǐ cái shì. Zhè cì jiù dāng shì qù shì yi shì, néng pǎo wán jiù hěn hǎo le.",
+     "py": "Chéngjì bú shì zuì zhòngyào de, shēntǐ cái shì. Zhè cì jiù dàng shì qù shì yi shì, néng pǎo wán jiù hěn hǎo le.",
      "en": "Your time is not what matters most; your health is. Treat this one as a try. Finishing would be great."
     },
     {
@@ -53893,7 +53893,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "十年前。公司以年轻人为主要顾客。",
-     "py": "Shí nián qián. Gōngsī yǐ niánqīng rén wèi zhǔyào gùkè.",
+     "py": "Shí nián qián. Gōngsī yǐ niánqīng rén wéi zhǔyào gùkè.",
      "en": "10 years ago. The company has young people as its main customers."
     },
     {
@@ -54788,7 +54788,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "这是我自己的经验。到现在为止，我已经学了三年。总之，方法要根据自己的情况来选。",
-     "py": "Zhè shì wǒ zìjǐ de jīngyàn. Dào xiànzài wèi zhǐ, wǒ yǐjīng xué le sān nián. Zǒngzhī, fāngfǎ yào gēnjù zìjǐ de qíngkuàng lái xuǎn.",
+     "py": "Zhè shì wǒ zìjǐ de jīngyàn. Dào xiànzài wéi zhǐ, wǒ yǐjīng xué le sān nián. Zǒngzhī, fāngfǎ yào gēnjù zìjǐ de qíngkuàng lái xuǎn.",
      "en": "It is my own experience. Up to now I have studied for 3 years. In short, you should choose a method based on your own situation."
     }
    ],
@@ -59722,7 +59722,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "你是小张？天哪，十年没见，你变化太大了，我差点儿没认出来。",
-     "py": "Nǐ shì xiǎo zhāng? Tiān nǎ, shí nián méi jiàn, nǐ biànhuà tài dà le, wǒ chàdiǎnr méi rèn chūlái.",
+     "py": "Nǐ shì Xiǎo Zhāng? Tiān nǎ, shí nián méi jiàn, nǐ biànhuà tài dà le, wǒ chàdiǎnr méi rèn chūlái.",
      "en": "Are you Xiao Zhang? Goodness, ten years! You have changed so much, I nearly did not recognise you."
     },
     {
@@ -59746,7 +59746,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "真厉害！当时班里数你最不爱学习，没想到你现在最成功。",
-     "py": "Zhēn lìhai! Dāngshí bān lǐ shù nǐ zuì bú ài xuéxí, méi xiǎng dào nǐ xiànzài zuì chénggōng.",
+     "py": "Zhēn lìhai! Dāngshí bān lǐ shǔ nǐ zuì bú ài xuéxí, méi xiǎng dào nǐ xiànzài zuì chénggōng.",
      "en": "Amazing! Back then you liked studying the least in our class. I never thought you would be the most successful."
     },
     {
@@ -59758,13 +59758,13 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "对，在我们以前的中学教语文，现在还是高老师的同事呢。",
-     "py": "Duì, zài wǒmen yǐqián de zhōngxué jiāo yǔwén, xiànzài háishi gāo lǎoshī de tóngshì ne.",
+     "py": "Duì, zài wǒmen yǐqián de zhōngxué jiāo yǔwén, xiànzài háishi Gāo lǎoshī de tóngshì ne.",
      "en": "Yes. I teach Chinese at our old secondary school. I am even Teacher Gao's colleague now."
     },
     {
      "s": "男",
      "zh": "是吗？那今天一定要跟高老师好好喝一杯。",
-     "py": "Shì ma? Nà jīntiān yídìng yào gēn gāo lǎoshī hǎohǎo hē yì bēi.",
+     "py": "Shì ma? Nà jīntiān yídìng yào gēn Gāo lǎoshī hǎohǎo hē yì bēi.",
      "en": "Really? Then today I must have a good drink with Teacher Gao."
     }
    ],
@@ -59924,7 +59924,7 @@ window.SHANLU_PASSAGES = {
      },
      {
       "zh": "我不是小张，你认错人了。",
-      "py": "Wǒ bú shì xiǎo zhāng, nǐ rèn cuò rén le.",
+      "py": "Wǒ bú shì Xiǎo Zhāng, nǐ rèn cuò rén le.",
       "en": "I am not Xiao Zhang; you have the wrong person."
      },
      {
@@ -60014,7 +60014,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "喂，小马，跟你商量一件事。合同下个月到期，再签的话，房租要涨五百。",
-     "py": "Wèi, xiǎo mǎ, gēn nǐ shāngliang yí jiàn shì. Hétóng xià ge yuè dàoqī, zài qiān dehuà, fángzū yào zhǎng wǔ bǎi.",
+     "py": "Wèi, Xiǎo Mǎ, gēn nǐ shāngliang yí jiàn shì. Hétóng xià ge yuè dàoqī, zài qiān dehuà, fángzū yào zhǎng wǔ bǎi.",
      "en": "Hello, Xiao Ma, I need to talk something over with you. The contract ends next month. If you renew, the rent goes up 500."
     },
     {
@@ -62040,7 +62040,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "气死我了！今天开会，小马说我的方案是他自己想出来的。",
-     "py": "Qì sǐ wǒ le! Jīntiān kāihuì, xiǎo mǎ shuō wǒ de fāng'àn shì tā zìjǐ xiǎng chūlái de.",
+     "py": "Qì sǐ wǒ le! Jīntiān kāihuì, Xiǎo Mǎ shuō wǒ de fāng'àn shì tā zìjǐ xiǎng chūlái de.",
      "en": "I am so angry! In today's meeting Xiao Ma said my plan was his own idea."
     },
     {
@@ -62094,7 +62094,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "小马说她的方案是他想出来的",
-       "py": "Xiǎo mǎ shuō tā de fāng'àn shì tā xiǎng chūlái de"
+       "py": "Xiǎo Mǎ shuō tā de fāng'àn shì tā xiǎng chūlái de"
       },
       {
        "zh": "经理批评了她",
@@ -62106,14 +62106,14 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "小马开会迟到了",
-       "py": "Xiǎo mǎ kāihuì chídào le"
+       "py": "Xiǎo Mǎ kāihuì chídào le"
       }
      ],
      "line": 0
     },
     {
      "zh": "女的上周为什么把方案发给小马？",
-     "py": "Nǚ de shàngzhōu wèishénme bǎ fāng'àn fā gěi xiǎo mǎ?",
+     "py": "Nǚ de shàngzhōu wèishénme bǎ fāng'àn fā gěi Xiǎo Mǎ?",
      "en": "Why did the woman send the plan to Xiao Ma last week?",
      "opts": [
       {
@@ -62170,7 +62170,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "跟小马吵",
-       "py": "Gēn xiǎo mǎ chǎo"
+       "py": "Gēn Xiǎo Mǎ chǎo"
       },
       {
        "zh": "什么也不做",
@@ -62202,7 +62202,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "小马帮女的做了方案。",
-     "py": "Xiǎo mǎ bāng nǚ de zuò le fāng'àn.",
+     "py": "Xiǎo Mǎ bāng nǚ de zuò le fāng'àn.",
      "en": "Xiao Ma helped the woman do the plan.",
      "a": "错",
      "line": [
@@ -62211,7 +62211,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "小马是新来的同事。",
-     "py": "Xiǎo mǎ shì xīn lái de tóngshì.",
+     "py": "Xiǎo Mǎ shì xīn lái de tóngshì.",
      "en": "Xiao Ma is a new colleague.",
      "a": "没说",
      "line": []
@@ -62225,12 +62225,12 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "女的把方案发给小马。",
-     "py": "Nǚ de bǎ fāng'àn fā gěi xiǎo mǎ.",
+     "py": "Nǚ de bǎ fāng'àn fā gěi Xiǎo Mǎ.",
      "en": "The woman sends it to Xiao Ma."
     },
     {
      "zh": "小马拿去给经理看。",
-     "py": "Xiǎo mǎ ná qù gěi jīnglǐ kàn.",
+     "py": "Xiǎo Mǎ ná qù gěi jīnglǐ kàn.",
      "en": "Xiao Ma shows it to the manager."
     }
    ],
@@ -62244,7 +62244,7 @@ window.SHANLU_PASSAGES = {
      },
      {
       "zh": "小马说得对，那是他想出来的。",
-      "py": "Xiǎo mǎ shuō de duì, nà shì tā xiǎng chūlái de.",
+      "py": "Xiǎo Mǎ shuō de duì, nà shì tā xiǎng chūlái de.",
       "en": "Xiao Ma is right; it was his idea."
      },
      {

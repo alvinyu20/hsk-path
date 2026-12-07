@@ -72,5 +72,5 @@ Q 3 | 她说点几个菜？ = How many dishes does she suggest? | 两三个 | �
 
 == newterm
 Q 1 | 她说有问题应该怎么办？ = What does she say to do with questions? | 问老师 | 问同学 | 上网查 | 自己想
-Q 2 | 她问你认识谁吗？ = Whom does she ask if you know? | 穿白色衣服的高个子男生 | 新来的老师 | 穿黑色衣服的女生 | 她的哥哥
+Q 2 | 她问的是谁？ = Who is she asking about? | 穿白色衣服的高个子男生 | 新来的老师 | 穿黑色衣服的女生 | 她的哥哥
 Q 3 | 她觉得时间过得怎么样？ = How does she feel time is passing? | 很快 | 很慢 | 不知道 | 跟以前一样

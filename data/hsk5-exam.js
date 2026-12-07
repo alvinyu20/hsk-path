@@ -1045,7 +1045,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "你知道小高今天为什么没来上班？",
-     "py": "Nǐ zhīdào xiǎo gāo jīntiān wèishénme méi lái shàngbān?",
+     "py": "Nǐ zhīdào Xiǎo Gāo jīntiān wèishénme méi lái shàngbān?",
      "en": "Do you know why Xiao Gao did not come to work today?"
     },
     {
@@ -1057,7 +1057,7 @@ window.HSK5_EXAM = {
    ],
    "q": {
     "zh": "小高怎么了？",
-    "py": "Xiǎo gāo zěnme le?",
+    "py": "Xiǎo Gāo zěnme le?",
     "en": "What is wrong with Xiao Gao?"
    },
    "opts": [
@@ -1479,7 +1479,7 @@ window.HSK5_EXAM = {
     {
      "s": "女",
      "zh": "小周，经理让你下午三点去他办公室一趟。",
-     "py": "Xiǎo zhōu, jīnglǐ ràng nǐ xiàwǔ sān diǎn qù tā bàngōngshì yí tàng.",
+     "py": "Xiǎo Zhōu, jīnglǐ ràng nǐ xiàwǔ sān diǎn qù tā bàngōngshì yí tàng.",
      "en": "Xiao Zhou, the manager asks you to go to his office at three this afternoon."
     },
     {
@@ -1714,7 +1714,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "小高，周末的聚会你来吗？",
-     "py": "Xiǎo gāo, zhōumò de jùhuì nǐ lái ma?",
+     "py": "Xiǎo Gāo, zhōumò de jùhuì nǐ lái ma?",
      "en": "Xiao Gao, are you coming to the party at the weekend?"
     },
     {
@@ -3165,7 +3165,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "我姓高，上海大学毕业，专业是经济。",
-     "py": "Wǒ xìng gāo, Shànghǎi dàxué bìyè, zhuānyè shì jīngjì.",
+     "py": "Wǒ xìng Gāo, Shànghǎi dàxué bìyè, zhuānyè shì jīngjì.",
      "en": "My surname is Gao. I graduated from Shanghai University, and my major is economics."
     },
     {
@@ -3755,7 +3755,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "小高，你的报告写好了吗？我们下午开会要用。",
-     "py": "Xiǎo gāo, nǐ de bàogào xiě hǎo le ma? Wǒmen xiàwǔ kāihuì yào yòng.",
+     "py": "Xiǎo Gāo, nǐ de bàogào xiě hǎo le ma? Wǒmen xiàwǔ kāihuì yào yòng.",
      "en": "Xiao Lin, have you finished your report? We need it for the meeting this afternoon."
     },
     {
@@ -4437,7 +4437,7 @@ window.HSK5_EXAM = {
     },
     {
      "zh": "报名到明天为止",
-     "py": "Bàomíng dào míngtiān wèi zhǐ"
+     "py": "Bàomíng dào míngtiān wéi zhǐ"
     }
    ]
   },
@@ -5822,7 +5822,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "小马，你看起来很累，是不是病了？",
-     "py": "Xiǎo mǎ, nǐ kàn qǐlái hěn lèi, shì bú shì bìng le?",
+     "py": "Xiǎo Mǎ, nǐ kàn qǐlái hěn lèi, shì bú shì bìng le?",
      "en": "Xiao Ma, you look very tired. Are you ill?"
     },
     {
@@ -5981,7 +5981,7 @@ window.HSK5_EXAM = {
     {
      "s": "男",
      "zh": "本来约了小高一起看，他临时有事来不了了。",
-     "py": "Běnlái yuē le xiǎo gāo yìqǐ kàn, tā línshí yǒu shì lái bù liǎo le.",
+     "py": "Běnlái yuē le Xiǎo Gāo yìqǐ kàn, tā línshí yǒu shì lái bù liǎo le.",
      "en": "I had arranged to see it with Xiao Gao, but something came up and he will not make it."
     },
     {
@@ -6017,7 +6017,7 @@ window.HSK5_EXAM = {
     },
     {
      "zh": "想和小高去",
-     "py": "Xiǎng hé xiǎo gāo qù"
+     "py": "Xiǎng hé Xiǎo Gāo qù"
     }
    ]
   },
@@ -8912,7 +8912,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "这个城市的冬天很冷，但是家里有空调，所以人们在家里只穿很少的衣服。",
-   "py": "Zhège chéngshì de dōngtiān hěn lěng, dànshì jiā lǐ yǒukòng diào, suǒyǐ rénmen zài jiā lǐ zhǐ chuān hěn shǎo de yīfu.",
+   "py": "Zhège chéngshì de dōngtiān hěn lěng, dànshì jiā lǐ yǒu kōngtiáo, suǒyǐ rénmen zài jiā lǐ zhǐ chuān hěn shǎo de yīfu.",
    "en": "The winters in this city are very cold, but homes have air conditioning, so people wear very few clothes at home.",
    "opts": [
     {
@@ -8935,24 +8935,24 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "老张今年六十岁了，退休以后，他每个星期和朋友一起打两次球。",
-   "py": "Lǎo zhāng jīnnián liùshí suì le, tuìxiū yǐhòu, tā měi ge xīngqī hé péngyou yìqǐ dǎ liǎng cì qiú.",
+   "py": "Lǎo Zhāng jīnnián liùshí suì le, tuìxiū yǐhòu, tā měi ge xīngqī hé péngyou yìqǐ dǎ liǎng cì qiú.",
    "en": "Lao Zhang has turned sixty this year. Since retiring, he plays ball twice a week with friends.",
    "opts": [
     {
      "zh": "老张已经退休了",
-     "py": "Lǎo zhāng yǐjīng tuìxiū le"
+     "py": "Lǎo Zhāng yǐjīng tuìxiū le"
     },
     {
      "zh": "老张每天都打球",
-     "py": "Lǎo zhāng měitiān dōu dǎ qiú"
+     "py": "Lǎo Zhāng měitiān dōu dǎ qiú"
     },
     {
      "zh": "老张还在工作",
-     "py": "Lǎo zhāng hái zài gōngzuò"
+     "py": "Lǎo Zhāng hái zài gōngzuò"
     },
     {
      "zh": "老张今年七十岁",
-     "py": "Lǎo zhāng jīnnián qīshí suì"
+     "py": "Lǎo Zhāng jīnnián qīshí suì"
     }
    ]
   },
@@ -9234,7 +9234,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "小张的爷爷喜欢养花，家里有很多花。每天早上，爷爷都会先给花浇水，再去公园散步。",
-   "py": "Xiǎo zhāng de yéye xǐhuan yǎng huā, jiā lǐ yǒu hěn duō huā. Měitiān zǎoshang, yéye dōu huì xiān gěi huā jiāo shuǐ, zài qù gōngyuán sànbù.",
+   "py": "Xiǎo Zhāng de yéye xǐhuan yǎng huā, jiā lǐ yǒu hěn duō huā. Měitiān zǎoshang, yéye dōu huì xiān gěi huā jiāo shuǐ, zài qù gōngyuán sànbù.",
    "en": "Xiao Zhang's grandfather likes growing flowers and has many flowers at home. Every morning, grandfather will first water the flowers and then go for a walk in the park.",
    "opts": [
     {
@@ -9303,24 +9303,24 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "小马学了三年钢琴，后来因为工作太忙就放弃了。最近他又买了一台钢琴，打算每天下班后练半个小时。",
-   "py": "Xiǎo mǎ xué le sān nián gāngqín, hòulái yīnwèi gōngzuò tài máng jiù fàngqì le. Zuìjìn tā yòu mǎi le yì tái gāngqín, dǎsuan měitiān xiàbān hòu liàn bàn ge xiǎoshí.",
+   "py": "Xiǎo Mǎ xué le sān nián gāngqín, hòulái yīnwèi gōngzuò tài máng jiù fàngqì le. Zuìjìn tā yòu mǎi le yì tái gāngqín, dǎsuan měitiān xiàbān hòu liàn bàn ge xiǎoshí.",
    "en": "Xiao Ma studied piano for 3 years, then gave up because work was too busy. Recently he bought a piano again and plans to practise for half an hour every day after work.",
    "opts": [
     {
      "zh": "小马想重新开始练钢琴",
-     "py": "Xiǎo mǎ xiǎng chóngxīn kāishǐ liàn gāngqín"
+     "py": "Xiǎo Mǎ xiǎng chóngxīn kāishǐ liàn gāngqín"
     },
     {
      "zh": "小马从来没学过钢琴",
-     "py": "Xiǎo mǎ cónglái méi xué guo gāngqín"
+     "py": "Xiǎo Mǎ cónglái méi xué guo gāngqín"
     },
     {
      "zh": "小马的工作越来越忙",
-     "py": "Xiǎo mǎ de gōngzuò yuè lái yuè máng"
+     "py": "Xiǎo Mǎ de gōngzuò yuè lái yuè máng"
     },
     {
      "zh": "小马每天练三个小时",
-     "py": "Xiǎo mǎ měitiān liàn sān ge xiǎoshí"
+     "py": "Xiǎo Mǎ měitiān liàn sān ge xiǎoshí"
     }
    ]
   },
@@ -9372,20 +9372,20 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "这份工作的要求是：大学毕业，会说一门外语，有两年以上的工作经验。小张虽然外语很好，但是刚毕业，所以没有报名。",
-   "py": "Zhè fèn gōngzuò de yāoqiú shì: dàxué bìyè, huì shuō yì mén wàiyǔ, yǒu liǎng nián yǐshàng de gōngzuò jīngyàn. Xiǎo zhāng suīrán wàiyǔ hěn hǎo, dànshì gāng bìyè, suǒyǐ méiyǒu bàomíng.",
+   "py": "Zhè fèn gōngzuò de yāoqiú shì: dàxué bìyè, huì shuō yì mén wàiyǔ, yǒu liǎng nián yǐshàng de gōngzuò jīngyàn. Xiǎo Zhāng suīrán wàiyǔ hěn hǎo, dànshì gāng bìyè, suǒyǐ méiyǒu bàomíng.",
    "en": "The requirements for this job are: a university degree, speaking a foreign language, and at least 2 years of work experience. Although Xiao Zhang's foreign language is very good, he has just graduated, so he did not sign up.",
    "opts": [
     {
      "zh": "小张没有工作经验",
-     "py": "Xiǎo zhāng méiyǒu gōngzuò jīngyàn"
+     "py": "Xiǎo Zhāng méiyǒu gōngzuò jīngyàn"
     },
     {
      "zh": "小张的外语不好",
-     "py": "Xiǎo zhāng de wàiyǔ bù hǎo"
+     "py": "Xiǎo Zhāng de wàiyǔ bù hǎo"
     },
     {
      "zh": "小张已经报名了",
-     "py": "Xiǎo zhāng yǐjīng bàomíng le"
+     "py": "Xiǎo Zhāng yǐjīng bàomíng le"
     },
     {
      "zh": "这份工作不需要外语",
@@ -9464,24 +9464,24 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "小周从小在南方长大，从来没见过雪。去年冬天她去北方出差，第一次看到下雪，高兴得像个孩子。",
-   "py": "Xiǎo zhōu cóngxiǎo zài nánfāng zhǎngdà, cónglái méi jiàn guo xuě. Qùnián dōngtiān tā qù běifāng chūchāi, dì yī cì kàn dào xià xuě, gāoxìng de xiàng ge háizi.",
+   "py": "Xiǎo Zhōu cóngxiǎo zài nánfāng zhǎngdà, cónglái méi jiàn guo xuě. Qùnián dōngtiān tā qù běifāng chūchāi, dì yī cì kàn dào xià xuě, gāoxìng de xiàng ge háizi.",
    "en": "Xiao Zhou grew up in the south and had never seen snow. In the winter of last year she went north on a business trip and saw it snow for the first time; she was as happy as a child.",
    "opts": [
     {
      "zh": "小周第一次看到雪是在北方",
-     "py": "Xiǎo zhōu dì yī cì kàn dào xuě shì zài běifāng"
+     "py": "Xiǎo Zhōu dì yī cì kàn dào xuě shì zài běifāng"
     },
     {
      "zh": "小周是在北方长大的",
-     "py": "Xiǎo zhōu shì zài běifāng zhǎngdà de"
+     "py": "Xiǎo Zhōu shì zài běifāng zhǎngdà de"
     },
     {
      "zh": "小周去北方旅游了",
-     "py": "Xiǎo zhōu qù běifāng lǚyóu le"
+     "py": "Xiǎo Zhōu qù běifāng lǚyóu le"
     },
     {
      "zh": "小周不喜欢下雪",
-     "py": "Xiǎo zhōu bù xǐhuan xià xuě"
+     "py": "Xiǎo Zhōu bù xǐhuan xià xuě"
     }
    ]
   },
@@ -9510,24 +9510,24 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "老张做生意失败了好几次，但是他从来没有放弃。去年他开了一家小饭馆，生意越来越好，现在已经有三家饭馆了。",
-   "py": "Lǎo zhāng zuò shēngyi shībài le hǎo jǐ cì, dànshì tā cónglái méiyǒu fàngqì. Qùnián tā kāi le yì jiā xiǎo fànguǎn, shēngyi yuè lái yuè hǎo, xiànzài yǐjīng yǒu sān jiā fànguǎn le.",
+   "py": "Lǎo Zhāng zuò shēngyi shībài le hǎo jǐ cì, dànshì tā cónglái méiyǒu fàngqì. Qùnián tā kāi le yì jiā xiǎo fànguǎn, shēngyi yuè lái yuè hǎo, xiànzài yǐjīng yǒu sān jiā fànguǎn le.",
    "en": "Old Zhang failed in business several times, but he never gave up. Last year he opened a small restaurant; business got better and better, and now he already has 3 restaurants.",
    "opts": [
     {
      "zh": "老张的饭馆生意很好",
-     "py": "Lǎo zhāng de fànguǎn shēngyi hěn hǎo"
+     "py": "Lǎo Zhāng de fànguǎn shēngyi hěn hǎo"
     },
     {
      "zh": "老张第一次做生意就成功了",
-     "py": "Lǎo zhāng dì yī cì zuò shēngyi jiù chénggōng le"
+     "py": "Lǎo Zhāng dì yī cì zuò shēngyi jiù chénggōng le"
     },
     {
      "zh": "老张不想再做生意了",
-     "py": "Lǎo zhāng bù xiǎng zài zuò shēngyi le"
+     "py": "Lǎo Zhāng bù xiǎng zài zuò shēngyi le"
     },
     {
      "zh": "老张只有一家饭馆",
-     "py": "Lǎo zhāng zhǐyǒu yì jiā fànguǎn"
+     "py": "Lǎo Zhāng zhǐyǒu yì jiā fànguǎn"
     }
    ]
   },
@@ -9648,24 +9648,24 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "小高是个很热心的人，同事有困难，他总是第一个去帮忙。所以，大家都很愿意和他交朋友。",
-   "py": "Xiǎo gāo shì ge hěn rèxīn de rén, tóngshì yǒu kùnnan, tā zǒngshì dì yī ge qù bāngmáng. Suǒyǐ, dàjiā dōu hěn yuànyì hé tā jiāo péngyou.",
+   "py": "Xiǎo Gāo shì ge hěn rèxīn de rén, tóngshì yǒu kùnnan, tā zǒngshì dì yī ge qù bāngmáng. Suǒyǐ, dàjiā dōu hěn yuànyì hé tā jiāo péngyou.",
    "en": "Xiao Gao is a very warm-hearted person: when a colleague has a problem, he is always the first to help. So everyone is happy to be friends with him.",
    "opts": [
     {
      "zh": "小高喜欢帮助别人",
-     "py": "Xiǎo gāo xǐhuan bāngzhù biérén"
+     "py": "Xiǎo Gāo xǐhuan bāngzhù biérén"
     },
     {
      "zh": "小高没有朋友",
-     "py": "Xiǎo gāo méiyǒu péngyou"
+     "py": "Xiǎo Gāo méiyǒu péngyou"
     },
     {
      "zh": "小高的同事不喜欢他",
-     "py": "Xiǎo gāo de tóngshì bù xǐhuan tā"
+     "py": "Xiǎo Gāo de tóngshì bù xǐhuan tā"
     },
     {
      "zh": "小高遇到了困难",
-     "py": "Xiǎo gāo yùdào le kùnnan"
+     "py": "Xiǎo Gāo yùdào le kùnnan"
     }
    ]
   },
@@ -9742,11 +9742,11 @@ window.HSK5_EXAM = {
  "R3": [
   {
    "zh": "第一次参加面试的时候，小高非常紧张。负责面试的人突然问他：“你最大的缺点是什么？”他想了想，诚实地回答：“我有时候做事太慢，不过我会认真做好每一件事。”最后，公司给了他这份工作。经理说，诚实比完美的回答更重要。",
-   "py": "Dì yī cì cānjiā miànshì de shíhou, xiǎo gāo fēicháng jǐnzhāng. Fùzé miànshì de rén tūrán wèn tā: \"Nǐ zuì dà de quēdiǎn shì shénme?\" Tā xiǎng le xiang, chéngshí de huídá: \"Wǒ yǒu shíhou zuò shì tài màn, búguò wǒ huì rènzhēn zuò hǎo měi yí jiàn shì.\" Zuìhòu, gōngsī gěi le tā zhè fèn gōngzuò. Jīnglǐ shuō, chéngshí bǐ wánměi de huídá gèng zhòngyào.",
+   "py": "Dì yī cì cānjiā miànshì de shíhou, Xiǎo Gāo fēicháng jǐnzhāng. Fùzé miànshì de rén tūrán wèn tā: \"Nǐ zuì dà de quēdiǎn shì shénme?\" Tā xiǎng le xiang, chéngshí de huídá: \"Wǒ yǒu shíhou zuò shì tài màn, búguò wǒ huì rènzhēn zuò hǎo měi yí jiàn shì.\" Zuìhòu, gōngsī gěi le tā zhè fèn gōngzuò. Jīnglǐ shuō, chéngshí bǐ wánměi de huídá gèng zhòngyào.",
    "en": "When Xiao Gao went to an interview for the first time, he was very nervous. The person doing the interview suddenly asked him, \"What is your biggest weakness?\" He thought for a moment and answered honestly, \"Sometimes I work too slowly, but I will do every task carefully.\" In the end, the company gave him the job. The manager said that honesty is more important than a perfect answer.",
    "q": {
     "zh": "公司为什么给了小高这份工作？",
-    "py": "Gōngsī wèishénme gěi le xiǎo gāo zhè fèn gōngzuò?",
+    "py": "Gōngsī wèishénme gěi le Xiǎo Gāo zhè fèn gōngzuò?",
     "en": "Why did the company give Xiao Gao the job?"
    },
    "opts": [
@@ -9770,7 +9770,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "为了减少汽车带来的污染，很多城市开始提供公共自行车。人们可以在一个地方借车，在另一个地方还车，非常方便。可是也有一些问题：有的车被人弄坏了，有的车站没有车，有的车站又没有地方还车。管理部门正在想办法解决这些问题。",
-   "py": "Wèile jiǎnshǎo qìchē dài lái de wūrǎn, hěn duō chéngshì kāishǐ tígōng gōnggòng zìxíngchē. Rénmen kěyǐ zài yí ge dìfang jiè chē, zài lìng yí ge dìfang hái chē, fēicháng fāngbiàn. Kěshì yě yǒu yìxiē wèntí: yǒude chē bèi rén nòng huài le, yǒude chēzhàn méiyǒu chē, yǒude chēzhàn yòu méiyǒu dìfang hái chē. Guǎnlǐ bùmén zhèngzài xiǎng bànfǎ jiějué zhèxiē wèntí.",
+   "py": "Wèile jiǎnshǎo qìchē dài lái de wūrǎn, hěn duō chéngshì kāishǐ tígōng gōnggòng zìxíngchē. Rénmen kěyǐ zài yí ge dìfang jiè chē, zài lìng yí ge dìfang huán chē, fēicháng fāngbiàn. Kěshì yě yǒu yìxiē wèntí: yǒude chē bèi rén nòng huài le, yǒude chēzhàn méiyǒu chē, yǒude chēzhàn yòu méiyǒu dìfang huán chē. Guǎnlǐ bùmén zhèngzài xiǎng bànfǎ jiějué zhèxiē wèntí.",
    "en": "To reduce the pollution brought by cars, many cities have started to offer public bicycles. People can borrow a bike in one place and return it in another, which is very convenient. But there are also some problems: some bikes have been damaged, some stations have no bikes, and some stations have no place to return them. The management department is thinking of ways to solve these problems.",
    "q": {
     "zh": "关于公共自行车，可以知道什么？",
@@ -9784,7 +9784,7 @@ window.HSK5_EXAM = {
     },
     {
      "zh": "不需要还车",
-     "py": "Bù xūyào hái chē"
+     "py": "Bù xūyào huán chē"
     },
     {
      "zh": "只能在一个地方用",
@@ -9938,7 +9938,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "很多人觉得每天一定要喝八杯水，其实这个数字并不适合每个人。身体大的人、运动多的人需要的水更多，而天气凉的时候需要的就少一些。最好的办法是口渴了就喝，不用每次都去数。",
-   "py": "Hěn duō rén juéde měitiān yídìng yào hē bā bēi shuǐ, qíshí zhège shùzì bìng bú shìhé měi ge rén. Shēntǐ dà de rén, yùndòng duō de rén xūyào de shuǐ gèng duō, ér tiānqì liáng de shíhou xūyào de jiù shǎo yìxiē. Zuìhǎo de bànfǎ shì kǒu kě le jiù hē, búyòng měi cì dōu qù shù.",
+   "py": "Hěn duō rén juéde měitiān yídìng yào hē bā bēi shuǐ, qíshí zhège shùzì bìng bú shìhé měi ge rén. Shēntǐ dà de rén, yùndòng duō de rén xūyào de shuǐ gèng duō, ér tiānqì liáng de shíhou xūyào de jiù shǎo yìxiē. Zuìhǎo de bànfǎ shì kǒu kě le jiù hē, búyòng měi cì dōu qù shǔ.",
    "en": "Many people think that they must drink eight glasses of water a day, but in fact this number does not suit everyone. People with larger bodies and people who exercise a lot need more water, while less is needed when the weather is cool. The best way is to drink when you are thirsty, without counting every time.",
    "q": {
     "zh": "说话人认为怎样喝水最好？",
@@ -10022,11 +10022,11 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "小张以前总是觉得时间不够用。后来他养成了一个习惯：每天早上花十分钟把那天要做的事写下来，按重要程度排好顺序。一个月以后，他发现自己不但完成的事情变多了，而且心情也轻松了不少。",
-   "py": "Xiǎo zhāng yǐqián zǒngshì juéde shíjiān búgòu yòng. Hòulái tā yǎngchéng le yí ge xíguàn: měitiān zǎoshang huā shí fēnzhōng bǎ nà tiān yào zuò de shì xiě xiàlái, àn zhòngyào chéngdù pái hǎo shùnxù. Yí ge yuè yǐhòu, tā fāxiàn zìjǐ búdàn wánchéng de shìqing biàn duō le, érqiě xīnqíng yě qīngsōng le bù shǎo.",
+   "py": "Xiǎo Zhāng yǐqián zǒngshì juéde shíjiān búgòu yòng. Hòulái tā yǎngchéng le yí ge xíguàn: měitiān zǎoshang huā shí fēnzhōng bǎ nà tiān yào zuò de shì xiě xiàlái, àn zhòngyào chéngdù pái hǎo shùnxù. Yí ge yuè yǐhòu, tā fāxiàn zìjǐ búdàn wánchéng de shìqing biàn duō le, érqiě xīnqíng yě qīngsōng le bù shǎo.",
    "en": "Xiao Zhang used to feel that he never had enough time. Later he developed a habit: every morning he spends ten minutes writing down what he has to do that day and arranging it in order of importance. A month later, he found that not only was he getting more done, but he also felt much more relaxed.",
    "q": {
     "zh": "小张的新习惯是什么？",
-    "py": "Xiǎo zhāng de xīn xíguàn shì shénme?",
+    "py": "Xiǎo Zhāng de xīn xíguàn shì shénme?",
     "en": "What is Xiao Zhang's new habit?"
    },
    "opts": [
@@ -10386,11 +10386,11 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "有一天，同事小张没有和我打招呼，我以为他不高兴了，一整天都很不舒服。后来才知道，他那天没戴眼镜，根本没看见我。我忍不住笑了，也明白了一个道理：别人的行为，不一定和我们有关。",
-   "py": "Yǒu yì tiān, tóngshì xiǎo zhāng méiyǒu hé wǒ dǎzhāohu, wǒ yǐwéi tā bù gāoxìng le, yì zhěng tiān dōu hěn bù shūfu. Hòulái cái zhīdào, tā nà tiān méi dài yǎnjìng, gēnběn méi kànjiàn wǒ. Wǒ rěn bú zhù xiào le, yě míngbai le yí ge dàoli: biérén de xíngwéi, bù yídìng hé wǒmen yǒuguān.",
+   "py": "Yǒu yì tiān, tóngshì Xiǎo Zhāng méiyǒu hé wǒ dǎzhāohu, wǒ yǐwéi tā bù gāoxìng le, yì zhěng tiān dōu hěn bù shūfu. Hòulái cái zhīdào, tā nà tiān méi dài yǎnjìng, gēnběn méi kànjiàn wǒ. Wǒ rěn bú zhù xiào le, yě míngbai le yí ge dàoli: biérén de xíngwéi, bù yídìng hé wǒmen yǒuguān.",
    "en": "One day, my colleague Xiao Zhang did not say hello to me. I thought he was unhappy and felt uncomfortable all day. Later I found out that he was not wearing his glasses that day and simply had not seen me. I could not help laughing, and I also understood a truth: other people's behaviour is not necessarily related to us.",
    "q": {
     "zh": "小张为什么没有和作者打招呼？",
-    "py": "Xiǎo zhāng wèishénme méiyǒu hé zuòzhě dǎzhāohu?",
+    "py": "Xiǎo Zhāng wèishénme méiyǒu hé zuòzhě dǎzhāohu?",
     "en": "Why did Xiao Zhang not say hello to the author?"
    },
    "opts": [
@@ -10470,7 +10470,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "学外语最好的办法不是背很多单词，而是多开口说。很多人学了很多年，却不敢和外国人说话，因为怕说错。其实，说错并不丢脸，每一次错误都是一次学习的机会。只要敢说，进步就会很快。",
-   "py": "Xué wàiyǔ zuìhǎo de bànfǎ bú shì bēi hěn duō dān cí, ér shì duō kāi kǒu shuō. Hěn duō rén xué le hěn duō nián, què bù gǎn hé wàiguórén shuōhuà, yīnwèi pà shuō cuò. Qíshí, shuō cuò bìng bù diū liǎn, měi yí cì cuòwù dōu shì yí cì xuéxí de jīhuì. Zhǐyào gǎn shuō, jìnbù jiù huì hěn kuài.",
+   "py": "Xué wàiyǔ zuìhǎo de bànfǎ bú shì bèi hěn duō dān cí, ér shì duō kāi kǒu shuō. Hěn duō rén xué le hěn duō nián, què bù gǎn hé wàiguórén shuōhuà, yīnwèi pà shuō cuò. Qíshí, shuō cuò bìng bù diū liǎn, měi yí cì cuòwù dōu shì yí cì xuéxí de jīhuì. Zhǐyào gǎn shuō, jìnbù jiù huì hěn kuài.",
    "en": "The best way to learn a foreign language is not to memorise a lot of words but to speak more. Many people have studied for many years but dare not talk with foreigners, because they are afraid of making mistakes. In fact, making mistakes is not embarrassing; every mistake is a chance to learn. As long as you dare to speak, you will make progress quickly.",
    "q": {
     "zh": "作者认为学外语最好的办法是什么？",
@@ -10484,7 +10484,7 @@ window.HSK5_EXAM = {
     },
     {
      "zh": "背很多单词",
-     "py": "Bēi hěn duō dān cí"
+     "py": "Bèi hěn duō dān cí"
     },
     {
      "zh": "看很多书",
@@ -10554,7 +10554,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "昨天的篮球比赛非常精彩。上半场我们队一直落后，可是下半场大家越打越好，最后一分钟，小高投进了一个三分球，我们以一分的优势赢了比赛。所有人都兴奋得跳了起来。",
-   "py": "Zuótiān de lánqiú bǐsài fēicháng jīngcǎi. Shàng bàn chǎng wǒmen duì yìzhí luò hòu, kěshì xià bàn chǎng dàjiā yuè dǎ yuè hǎo, zuìhòu yì fēnzhōng, xiǎo gāo tóu jìn le yí ge sān fēn qiú, wǒmen yǐ yì fēn de yōushì yíng le bǐsài. Suǒyǒu rén dōu xīngfèn de tiào le qǐlái.",
+   "py": "Zuótiān de lánqiú bǐsài fēicháng jīngcǎi. Shàng bàn chǎng wǒmen duì yìzhí luò hòu, kěshì xià bàn chǎng dàjiā yuè dǎ yuè hǎo, zuìhòu yì fēnzhōng, Xiǎo Gāo tóu jìn le yí ge sān fēn qiú, wǒmen yǐ yì fēn de yōushì yíng le bǐsài. Suǒyǒu rén dōu xīngfèn de tiào le qǐlái.",
    "en": "Yesterday's basketball game was very exciting. In the first half our team was behind throughout, but in the second half everyone played better and better, and in the last minute Xiao Gao scored a three-pointer and we won the game by one point. Everyone jumped up with excitement.",
    "q": {
     "zh": "昨天比赛的结果是什么？",
@@ -10638,11 +10638,11 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "小周大学毕业以后，没有马上去找工作，而是花了一年时间到处旅行。他说，这一年让他更清楚地知道了自己想做什么。现在，他在一家旅游公司工作，每天都很开心。",
-   "py": "Xiǎo zhōu dàxué bìyè yǐhòu, méiyǒu mǎshàng qù zhǎo gōngzuò, ér shì huā le yì nián shíjiān dàochù lǚxíng. Tā shuō, zhè yì nián ràng tā gèng qīngchu de zhīdào le zìjǐ xiǎng zuò shénme. Xiànzài, tā zài yì jiā lǚyóu gōngsī gōngzuò, měitiān dōu hěn kāixīn.",
+   "py": "Xiǎo Zhōu dàxué bìyè yǐhòu, méiyǒu mǎshàng qù zhǎo gōngzuò, ér shì huā le yì nián shíjiān dàochù lǚxíng. Tā shuō, zhè yì nián ràng tā gèng qīngchu de zhīdào le zìjǐ xiǎng zuò shénme. Xiànzài, tā zài yì jiā lǚyóu gōngsī gōngzuò, měitiān dōu hěn kāixīn.",
    "en": "After graduating from university, Xiao Zhou did not look for a job straight away, but spent a year travelling everywhere. He says that year made him understand more clearly what he wants to do. Now he works at a travel company and is very happy every day.",
    "q": {
     "zh": "那一年的旅行让小周怎么样了？",
-    "py": "Nà yì nián de lǚxíng ràng xiǎo zhōu zěnmeyàng le?",
+    "py": "Nà yì nián de lǚxíng ràng Xiǎo Zhōu zěnmeyàng le?",
     "en": "What did that year of travel do for Xiao Zhou?"
    },
    "opts": [
@@ -10694,7 +10694,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "我的邻居是一位退休的老师，他每个周末都免费给楼里的孩子们讲故事。孩子们都很喜欢他，叫他“周爷爷”。",
-   "py": "Wǒ de línjū shì yí wèi tuìxiū de lǎoshī, tā měi ge zhōumò dōu miǎnfèi gěi lóu lǐ de háizimen jiǎng gùshi. Háizimen dōu hěn xǐhuan tā, jiào tā \"zhōu yéye\".",
+   "py": "Wǒ de línjū shì yí wèi tuìxiū de lǎoshī, tā měi ge zhōumò dōu miǎnfèi gěi lóu lǐ de háizimen jiǎng gùshi. Háizimen dōu hěn xǐhuan tā, jiào tā \"Zhōu yéye\".",
    "en": "My neighbour is a retired teacher. Every weekend he tells stories to the children in our building for free. The children all love him and call him \"Grandpa Zhou\".",
    "q": {
     "zh": "关于这位邻居，可以知道什么？",
@@ -10918,7 +10918,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "去年春天，我在阳台上种了一些西红柿和黄瓜。刚开始，我每天浇很多水，结果它们长得很不好。后来我请教了楼下种菜的阿姨，她告诉我，水不是越多越好。按照她的方法，到了夏天，我终于吃上了自己种的菜。",
-   "py": "Qùnián chūntiān, wǒ zài yángtái shàng zhǒng le yìxiē xīhóngshì hé huángguā. Gāng kāishǐ, wǒ měitiān jiāo hěn duō shuǐ, jiéguǒ tāmen zhǎng de hěn bù hǎo. Hòulái wǒ qǐngjiào le lóuxià zhǒng cài de āyí, tā gàosu wǒ, shuǐ bú shì yuè duō yuè hǎo. Ànzhào tā de fāngfǎ, dào le xiàtiān, wǒ zhōngyú chī shàng le zìjǐ zhǒng de cài.",
+   "py": "Qùnián chūntiān, wǒ zài yángtái shàng zhòng le yìxiē xīhóngshì hé huángguā. Gāng kāishǐ, wǒ měitiān jiāo hěn duō shuǐ, jiéguǒ tāmen zhǎng de hěn bù hǎo. Hòulái wǒ qǐngjiào le lóuxià zhòng cài de āyí, tā gàosu wǒ, shuǐ bú shì yuè duō yuè hǎo. Ànzhào tā de fāngfǎ, dào le xiàtiān, wǒ zhōngyú chī shàng le zìjǐ zhòng de cài.",
    "en": "In the spring of last year, I planted some tomatoes and cucumbers on my balcony. At first I watered them a lot every day, and as a result they did not grow well. Later I asked the auntie downstairs who grows vegetables for advice, and she told me that more water is not always better. Following her method, by summer I was finally eating vegetables I had grown myself.",
    "q": {
     "zh": "西红柿和黄瓜为什么长得不好？",
@@ -11282,11 +11282,11 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "学校运动会上，我们班参加了接力比赛。跑最后一段的小马在只差几米的时候摔倒了，大家都以为我们输定了。可是他马上站起来，继续往前跑。虽然最后我们只得了第三名，但是全场都为他鼓掌。",
-   "py": "Xuéxiào yùndònghuì shàng, wǒmen bān cānjiā le jiē lì bǐsài. Pǎo zuìhòu yí duàn de xiǎo mǎ zài zhǐ chà jǐ mǐ de shíhou shuāidǎo le, dàjiā dōu yǐwéi wǒmen shū dìng le. Kěshì tā mǎshàng zhàn qǐlái, jìxù wǎng qián pǎo. Suīrán zuìhòu wǒmen zhǐ de le dì sān míng, dànshì quánchǎng dōu wèi tā gǔzhǎng.",
+   "py": "Xuéxiào yùndònghuì shàng, wǒmen bān cānjiā le jiē lì bǐsài. Pǎo zuìhòu yí duàn de Xiǎo Mǎ zài zhǐ chà jǐ mǐ de shíhou shuāidǎo le, dàjiā dōu yǐwéi wǒmen shū dìng le. Kěshì tā mǎshàng zhàn qǐlái, jìxù wǎng qián pǎo. Suīrán zuìhòu wǒmen zhǐ de le dì sān míng, dànshì quánchǎng dōu wèi tā gǔzhǎng.",
    "en": "At the school sports day, our class took part in the relay race. Xiao Ma, running the last leg, fell when he was only a few metres from the end, and everyone thought we were sure to lose. But he got up at once and kept running. Although in the end we only came third, the whole crowd applauded him.",
    "q": {
     "zh": "大家为什么为小马鼓掌？",
-    "py": "Dàjiā wèishénme wèi xiǎo mǎ gǔzhǎng?",
+    "py": "Dàjiā wèishénme wèi Xiǎo Mǎ gǔzhǎng?",
     "en": "Why did everyone applaud Xiao Ma?"
    },
    "opts": [
@@ -11814,7 +11814,7 @@ window.HSK5_EXAM = {
   },
   {
    "zh": "在中国，喝茶已经有很长的历史了。不同的地方，人们喜欢喝的茶也不一样：南方人爱喝绿茶，北方很多人喜欢喝花茶。对很多中国人来说，喝茶不只是为了解渴，也是和朋友聊天、休息的一种方式。",
-   "py": "Zài Zhōngguó, hē chá yǐjīng yǒu hěn cháng de lìshǐ le. Bùtóng de dìfang, rénmen xǐhuan hē de chá yě bù yíyàng: nánfāng rén ài hē lǜchá, běifāng hěn duō rén xǐhuan hē huā chá. Duì hěn duō Zhōngguórén lái shuō, hē chá bù zhǐshì wèi liǎojiě kě, yě shì hé péngyou liáo tiān, xiūxi de yì zhǒng fāngshì.",
+   "py": "Zài Zhōngguó, hē chá yǐjīng yǒu hěn cháng de lìshǐ le. Bùtóng de dìfang, rénmen xǐhuan hē de chá yě bù yíyàng: nánfāng rén ài hē lǜchá, běifāng hěn duō rén xǐhuan hē huā chá. Duì hěn duō Zhōngguórén lái shuō, hē chá bù zhǐshì wèile jiěkě, yě shì hé péngyou liáo tiān, xiūxi de yì zhǒng fāngshì.",
    "en": "In China, drinking tea has a long history. People in different places like different teas: southerners love green tea, while many northerners like flower tea. For many Chinese people, drinking tea is not just to quench thirst; it is also a way of chatting with friends and relaxing.",
    "q": {
     "zh": "北方很多人喜欢喝什么茶？",

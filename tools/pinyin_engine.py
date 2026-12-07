@@ -16,7 +16,12 @@ P_MAP = {'，': ',', '。': '.', '？': '?', '！': '!', '、': ',', '：': ':',
 NUMBER_PREV = '第月期十二三四五六七八九零'
 DIGITS = '二三四五六七八九'
 NUM_CHARS = '一二两三四五六七八九十百千零'
+PLANT_FIRST = set('花树菜草麦稻瓜果豆粮庄苗竹玉西土葡苹茶')   # 种 before these is the verb "to plant" (zhòng)
 GEREN_AFTER = NUM_CHARS + '万每几'        # a token ending in one of these makes 个 a measure word (一个人, 每个人, 第一个人, 三十个人)
+SURNAMES = set('张马高周王李刘陈林黄吴赵孙杨')   # the names the content uses (张 马 高 周); 王 李 刘 are off the lists but cost nothing here
+TITLES = {'先生', '老师', '女士', '经理', '医生', '阿姨', '师傅', '大夫', '同学', '教授', '叔叔', '小姐', '主任', '大爷', '奶奶', '爷爷', '大妈', '校长', '律师', '记者', '老板', '总', '姐', '哥'}
+GAN_DEGREE = {'很', '太', '比较', '非常', '特别', '有点儿', '有点', '又', '更', '最', '真', '挺', '不太'}   # not 这么 / 那么: 别那么干 is "don't do it like that"
+GAN_THINGS = {'衣服', '皮肤', '空气', '天气', '眼睛', '嘴', '嘴唇', '头发', '毛巾', '鞋', '袜子'}
 PROPER = {'中国', '中国人', '汉语', '中文', '小明', '美国', '日本', '西藏'}
 DEI_PREV = {'我', '你', '他', '她', '它', '我们', '你们', '他们', '她们', '大家', '也', '还', '都', '就', '先', '再', '今天', '明天', '现在', '晚上', '早上', '下午', '中午', '以后'}   # before 得 these make it děi
 ZHI_ONLY_NEXT = '是有能会想要好在可需用知爱喜吃去来看说做' + ''     # after 这/那 these start a verb, so 只 means "only"
@@ -192,8 +197,19 @@ class Engine:
                 out.append(t)
         return out
 
+    @staticmethod
+    def _youkong(toks):
+        """有空 (free time) is in the lexicon and scores higher than 空调 (air conditioner), so 有空调 would be cut 有空 + 调 (yǒukòng diào)."""
+        out = []
+        for t in toks:
+            if out and out[-1] == '有空' and t[:1] == '调':
+                out[-1:] = ['有', '空调'] + ([t[1:]] if len(t) > 1 else [])
+            else:
+                out.append(t)
+        return out
+
     def tokens(self, zh):
-        return self._fraction(self._measure_geren([t for t in self.tk.cut(zh, HMM=False) if t.strip()]))
+        return self._fraction(self._measure_geren(self._youkong([t for t in self.tk.cut(zh, HMM=False) if t.strip()])))
 
     def tokens_right(self, zh):
         """The cut with ties going the other way (see _TokenizerRight)."""
@@ -201,7 +217,7 @@ class Engine:
             import copy
             self._tk_right = copy.copy(self.tk)
             self._tk_right.__class__ = _TokenizerRight
-        return self._fraction(self._measure_geren([t for t in self._tk_right.cut(zh, HMM=False) if t.strip()]))
+        return self._fraction(self._measure_geren(self._youkong([t for t in self._tk_right.cut(zh, HMM=False) if t.strip()])))
 
     def word_tokens(self, zh):
         return [t for t in self.tokens(zh) if t not in P_MAP and t not in ('—', '——')]
@@ -215,6 +231,9 @@ class Engine:
                 parts.append(('p', t, P_MAP[t]))
             elif t in ('—', '——'):
                 parts.append(('d', t, '—'))
+            elif (t == '了' and parts and parts[-1][0] == 'w' and parts[-1][1] == '不' and (len(parts) < 2 or parts[-2][0] != 'w')
+                  and (ti + 1 >= len(toks) or toks[ti + 1] in P_MAP)):
+                parts.append(('w', t, 'le'))          # a 不了 on its own ("不了，我坐出租车去。" = no thanks): bù le, not "cannot"
             elif t == '了' and parts and parts[-1][0] == 'w' and parts[-1][1] == '不':
                 parts.append(('w', t, 'liǎo'))        # verb + 不 + 了 (走不了, 吃不了): "cannot", read liǎo, not le
             elif (t == '了' and len(parts) >= 2 and parts[-1][0] == 'w' and parts[-1][1] == '得' and parts[-2][0] == 'w'
@@ -290,8 +309,110 @@ class Engine:
                 nn = parts[i + 2][1] if i + 2 < len(parts) and parts[i + 2][0] == 'w' else ''
                 if nw == '了' and nn and nn[0] in NUM_CHARS:
                     parts[i] = ('w', '得', 'dé')
+                elif nw == '出' and nn == '了':
+                    parts[i] = ('w', '得', 'dé')      # 得出了一个结论 "reached a conclusion": dé, not děi
                 elif nw and nw != '了' and (prev is None or prev[0] == 'p' or pw in DEI_PREV):
                     parts[i] = ('w', '得', 'děi')
+        # 种: zhǒng ("kind") after 这 那 哪 各 每 某 多 or a number (这种花, 三种茶); zhòng ("to plant") before a plant word or a verb ending
+        # (喜欢种花, 她种的花, 种子种在地里). Anything else keeps the word list's zhǒng.
+        for i, p in enumerate(parts):
+            if p[0] == 'w' and p[1] == '种':
+                pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
+                nw = parts[i + 1][1] if i + 1 < len(parts) and parts[i + 1][0] == 'w' else ''
+                if pw and (pw[-1] in NUM_CHARS + '这那哪各每某多几' or pw == '什么'):
+                    continue
+                if nw[:1] in PLANT_FIRST or nw[:1] in NUM_CHARS or nw in ('了', '过', '着', '的', '在', '出', '下', '满', '好'):
+                    parts[i] = ('w', '种', 'zhòng')
+        # 为止 (到今年为止 "up to"): 为 is wéi; the cut keeps 为 and 止 apart (止 is an HSK 5 word the grammar lessons blank on its own)
+        for i, p in enumerate(parts):
+            if p[0] == 'w' and p[1] == '为' and i + 1 < len(parts) and parts[i + 1][0] == 'w' and parts[i + 1][1] == '止':
+                parts[i] = ('w', '为', 'wéi')
+        # 空: kòng ("free time") when it ends a clause after 有 / 没有 / 没 (明天我没有空。有没有空？); kōng otherwise
+        for i, p in enumerate(parts):
+            if p[0] == 'w' and p[1] == '空':
+                pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
+                nx = parts[i + 1] if i + 1 < len(parts) else None
+                if pw in ('有', '没有', '没', '有没有') and (nx is None or nx[0] != 'w' or nx[1] in ('吗', '呢', '了', '吧', '啊', '的话')):
+                    parts[i] = ('w', '空', 'kòng')
+        # 干: gān ("dry") after a degree word or a thing that dries (皮肤很干, 又干又疼, 天气比较干, 衣服干了, 衣服还没有干。);
+        # gàn ("to do") otherwise (能干, 干活儿, 在公司干了几年)
+        for i, p in enumerate(parts):
+            if p[0] == 'w' and p[1] == '干':
+                pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
+                nx = parts[i + 1] if i + 1 < len(parts) else None
+                nw = nx[1] if nx and nx[0] == 'w' else ''
+                end = nx is None or nx[0] != 'w'
+                if (pw in GAN_DEGREE or nw == '又' or pw in GAN_THINGS
+                        or (pw in ('没', '没有', '还没', '还没有') and end)):
+                    parts[i] = ('w', '干', 'gān')
+        # single-character verbs whose reading the word list gets wrong in some sentences (each checked against the content, 7 Dec):
+        #   转 zhuàn "to spin, go round" after 在 or ending a clause with 围绕 (地球围绕太阳转。地球在转。); zhuǎn otherwise (向左转, 转一下身)
+        #   数 shǔ "to count" after 去 / 来 at the end, or before a pronoun (都去数。班里数你最…); shù ("a number") otherwise
+        #   背 bèi "to learn by heart" before what is learned (背很多单词, 背课文); bēi ("to carry") otherwise
+        #   当 dàng "to treat as" in 就当是 and before a meal (买一个面包当早饭); dāng otherwise
+        PRON = ('我', '你', '他', '她', '它', '我们', '你们', '他们')
+        for i, p in enumerate(parts):
+            if p[0] != 'w' or p[1] not in ('转', '数', '背', '当'):
+                continue
+            pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
+            nx = parts[i + 1] if i + 1 < len(parts) else None
+            nw = nx[1] if nx and nx[0] == 'w' else ''
+            end = nx is None or nx[0] != 'w'
+            around = False
+            j = i - 1
+            while j >= 0 and parts[j][0] == 'w':
+                around = around or parts[j][1] in ('围绕', '绕着', '围着', '绕')
+                j -= 1
+            if p[1] == '转' and (pw in ('在', '着') or (end and around)):   # not 向左转 (turn left: zhuǎn)
+                parts[i] = ('w', '转', 'zhuàn')
+            elif p[1] == '数' and ((end and pw[-1:] in ('去', '来')) or (nw in PRON and pw[-1:] not in '这那个的' and not (pw and pw[-1] in NUM_CHARS))):
+                parts[i] = ('w', '数', 'shǔ')
+            elif p[1] == '背' and (nw in ('单词', '生词', '课文', '很多', '下来', '书', '诗', '句子', '汉字', '熟', '会')
+                                  or (nw == '很' and i + 2 < len(parts) and parts[i + 2][1] == '多')):
+                parts[i] = ('w', '背', 'bèi')
+            elif p[1] == '当' and ((pw == '就' and nw == '是') or nw in ('早饭', '午饭', '晚饭', '早餐', '午餐', '晚餐', '礼物')):
+                parts[i] = ('w', '当', 'dàng')
+        #   还 huán "to give back" before what is returned, or before a person at the end (忘了还他钱, 什么时候还伞, 明天还你。, 看完就还回来)
+        #   为 wéi in 以…为主 / 以…为准 / 以…为例 ("take … as"): 公司以年轻人为主要顾客
+        THINGS_BACK = ('钱', '书', '伞', '车', '东西', '给')
+        for i, p in enumerate(parts):
+            if p[0] != 'w' or p[1] not in ('还', '为'):
+                continue
+            pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
+            nx = parts[i + 1] if i + 1 < len(parts) else None
+            nw = nx[1] if nx and nx[0] == 'w' else ''
+            n2 = parts[i + 2] if i + 2 < len(parts) else None
+            n2w = n2[1] if n2 and n2[0] == 'w' else ''
+            n2end = n2 is None or n2[0] != 'w'
+            if p[1] == '还':
+                if (nw in THINGS_BACK or (nw in PRON and (n2end or n2w in THINGS_BACK))
+                        or (nw in ('回来', '回去') and pw in ('就', '要', '得', '必须', '记得', '按时', '会', '再', '了'))):
+                    parts[i] = ('w', '还', 'huán')
+            elif nw[:1] in ('主', '准', '例'):
+                j = i - 1
+                while j >= 0 and parts[j][0] == 'w' and parts[j][1] != '以':
+                    j -= 1
+                if j >= 0 and parts[j][0] == 'w':
+                    parts[i] = ('w', '为', 'wéi')
+        # 长 before 出 (长出来, 长出新叶子) or 满 is the verb "to grow": zhǎng, not cháng ("long")
+        for i, p in enumerate(parts):
+            if p[0] == 'w' and p[1] == '长' and i + 1 < len(parts) and parts[i + 1][0] == 'w' and parts[i + 1][1][:1] in ('出', '满'):
+                parts[i] = ('w', '长', 'zhǎng')
+        # 地 before 里 is the ground, a field (在地里干活儿): dì, not the particle de
+        for i, p in enumerate(parts):
+            if p[0] == 'w' and p[1] == '地' and i + 1 < len(parts) and parts[i + 1][0] == 'w' and parts[i + 1][1] == '里':
+                parts[i] = ('w', '地', 'dì')
+        # a surname is a name and gets a capital, like 小明: 小张 Xiǎo Zhāng, 老高 Lǎo Gāo, 姓高 xìng Gāo, 张老师 Zhāng lǎoshī
+        for i, p in enumerate(parts):
+            if p[0] != 'w' or p[1] not in SURNAMES:
+                continue
+            pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
+            nw = parts[i + 1][1] if i + 1 < len(parts) and parts[i + 1][0] == 'w' else ''
+            if pw in ('小', '老'):
+                parts[i - 1] = ('w', pw, parts[i - 1][2][:1].upper() + parts[i - 1][2][1:])
+            elif not (pw == '姓' or (nw in TITLES and not (pw and pw[-1] in NUM_CHARS + '这那哪几每很太真更最'))):
+                continue
+            parts[i] = ('w', p[1], p[2][:1].upper() + p[2][1:])
         # proper nouns get a capital
         for i, p in enumerate(parts):
             if p[0] == 'w' and p[1] in PROPER:

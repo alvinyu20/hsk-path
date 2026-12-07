@@ -1740,7 +1740,7 @@ window.HSK3_SPEAK = {
     },
     {
      "zh": "每次最多可以借五本，一个月以后要还回来。",
-     "py": "Měi cì zuì duō kěyǐ jiè wǔ běn, yí ge yuè yǐhòu yào hái huílái.",
+     "py": "Měi cì zuì duō kěyǐ jiè wǔ běn, yí ge yuè yǐhòu yào huán huílái.",
      "en": "You can borrow at most 5 each time, and you must bring them back after a month."
     },
     {
@@ -1750,7 +1750,7 @@ window.HSK3_SPEAK = {
     },
     {
      "zh": "不客气，看完了就还回来吧。",
-     "py": "Bú kèqi, kàn wán le jiù hái huílái ba.",
+     "py": "Bú kèqi, kàn wán le jiù huán huílái ba.",
      "en": "You are welcome. Bring them back when you have finished."
     }
    ],
@@ -2460,9 +2460,9 @@ window.HSK3_SPEAK = {
      ]
     },
     {
-     "zh": "她问你认识谁吗？",
-     "py": "Tā wèn nǐ rènshi shéi ma?",
-     "en": "Whom does she ask if you know?",
+     "zh": "她问的是谁？",
+     "py": "Tā wèn de shì shéi?",
+     "en": "Who is she asking about?",
      "opts": [
       {
        "zh": "穿白色衣服的高个子男生",

@@ -136,7 +136,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(await page.locator('.summit .btn.pri').count() === 0 && await page.locator('.summit .linkbtn').count() === 1, 'a locked summit offers only a quiet "open early" link');
   await page.locator('.summit .linkbtn').click(); await page.waitForTimeout(150);
   check(await scr(page) === 'exam' && (await page.locator('.navg .nav.on').innerText()).includes('Learn'), 'it opens the level exam, and Learn stays lit');
-  await page.evaluate(() => { const a = window.shanlu; const ws = JSON.parse(JSON.stringify(a.state.ws)); const P = window.SHANLU_PATH[1]; Object.keys(ws).forEach(zh => { ws[zh].see = { s: 30, l: 0, t: Date.now() }; }); a.setState({ ws, gres: Object.fromEntries(window.HSK1_GRAMMAR.lessons.map(l => [l.id, 95])), sres: Object.fromEntries(window.HSK1_SPEAK.scenarios.map(s => [s.id, 1])) }); });
+  await page.evaluate(() => { const a = window.shanlu; const ws = JSON.parse(JSON.stringify(a.state.ws)); const P = window.SHANLU_PATH[1]; Object.keys(ws).forEach(zh => { ws[zh].see = { s: 30, l: 0, t: Date.now() }; }); a.setState({ ws, gres: Object.fromEntries(window.HSK1_GRAMMAR.lessons.map(l => [l.id, 95])), sres: Object.fromEntries(window.HSK1_SPEAK.scenarios.map(s => [s.id, 1])) }); (window.SHANLU_PASSAGES[1] || []).forEach(x => a.testApi.prefSet('psg.' + x.id, { b: 1, n: 1 })); a.setState({}); });   // passages are Path stops too (since 26 Nov)
   await nav('Path');
   check(await page.locator('.summit.open .btn.pri').count() === 1, 'once the path is nearly done the summit opens with a button');
   if ((await page.locator('.pth-node').count()) === 0) await page.locator('.pth-uh').first().click();

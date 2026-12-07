@@ -63,6 +63,7 @@ Template syntax: `<sc-if value>`, `<sc-for list as x>`, `{{holes}}`, `data-on-cl
 
 ## Rules that are easy to get wrong
 - **Word levels come from the site's own lists** (`content/hsk*-official-*.txt|tsv`), not from DeepSeek or HSK 2.0 memory. Examples: 红 alone is HSK 5, 因为 HSK 2, 作业 HSK 3, 宾馆 HSK 3, 落 HSK 4, 包括 HSK 5, 居然 HSK 5.
+- Pinyin readings that depend on the sentence are rules in `tools/pinyin_engine.py` `sentence()` (只, 过, 调, 得, 种, 空, 干, 转/数/背/当, 还/为, 长, 地, 不了, surnames capitalised after 小/老/姓 or before a title), each with a comment and the 7 Dec examples. `check-content.py` compares with pypinyin, so a reading pypinyin also gets wrong passes it: after a new rule, diff the dumps (`dump-sentences.js`) before and after and read every change.
 - In the plain style the 儿 forms are removed (早点儿 → 早点). `erhua.apply` also rewrites new data fields such as `cl`.
 - Path: a word in several topics goes to the first Path topic that has it, unless `place` in `content/path.json` says otherwise. Stops are cut into parts of about 5 words. Adding or splitting topics changes the stop counts that `smoke-test-path.js` and `smoke-test-l5.js` expect.
 - Settings rows: open one with `window.shanlu.setSec('<id>')`. The ids are reviews, level, sounds, erhua, voice, ai, sync, data.

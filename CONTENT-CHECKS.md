@@ -520,3 +520,13 @@ Everything else counts as approved; the `pending` marks are gone and all of it i
   - no wrong option whose word is said in the line at all (both 了s, 的 in 您的空调, 慢慢走, 住在, 里, 疼了好几天).
   About 60 questions changed; all 432 read again after the fix.
 
+
+### Full pass, 7 Dec 2026 (Alvin: "find any bugs and language learning content errors")
+- All checks (`check-all.sh` with the pinned dataset), eslint over the site and Worker code, and a crawl of every screen for template values that do not exist: no code errors found beyond a stale test (`smoke-test-restructure.js` counted the Path without its passages, so the summit never opened) and a stray `,,`.
+- English: scans for question/statement mismatches, 他/她 vs he/she, weekdays, months, family words, digits, a/an, negation: one fix (甲 "The Party A" → "Party A").
+- Chinese: one awkward question fixed (Play a Part newterm Q2 她问你认识谁吗？ → 她问的是谁？, "Who is she asking about?").
+- Pinyin, checked two ways the existing check cannot see (it compares with pypinyin, which made the mistakes): every HSK dataset word inside a sentence against the dataset's own reading, and every polyphone single character by its neighbours. About 190 sentences fixed through new context rules in `tools/pinyin_engine.py` (no hand-typed pinyin):
+  - surnames are names: 小张 Xiǎo Zhāng, 老高 Lǎo Gāo, 姓高 xìng Gāo, 张老师 Zhāng lǎoshī (was xiǎo zhāng …, ~150 sentences);
+  - 种 zhòng "to plant" (喜欢种花, 种了一棵树), 空 kòng (明天我没有空), 有空调 (was yǒukòng diào), 干 gān "dry" (皮肤很干, 又干又疼, 衣服干了), 转 zhuàn "go round" (地球围绕太阳转, but 向左转 stays zhuǎn), 数 shǔ "count", 背 bèi "learn by heart", 当 dàng (当早饭, 就当是), 还 huán "give back" (还伞, 明天还你, 还回来), 为 wéi in 为止 and 以…为主, 长 zhǎng before 出, 地 dì in 地里, 得 dé in 得出了, 不了 bù le ("no thanks"), 为了解渴 (was wèi liǎojiě kě);
+  - lexicon: 行李箱 xínglixiāng, 解渴 jiěkě; `pinyin-reviewed.tsv`: 还 huan2.
+- Not done: a person reading every sentence. The 24,000 sentence/English pairs were reviewed by DeepSeek/Qwen in rounds; this pass only finds the kinds of mistake a script can point at.
