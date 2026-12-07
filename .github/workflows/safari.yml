@@ -1,0 +1,85 @@
+# Safari checks (B6, 7 Dec 2026): the browser tests again in WebKit, the engine of Safari on the iPhone.
+# The 3 Dec drop-down bug (template tags inside <select>) only showed in Safari while every Chromium test passed.
+# Same tests as the "checks" workflow, switched to WebKit by SHANLU_BROWSER=webkit (tools/pw.js).
+# Left out: tests that need Chromium's fake microphone stream (say-tones, ladder, shield-sprint), the offline copy (pwa: Playwright cannot route
+# a service worker's requests in WebKit), phone reminders (remind: Playwright's WebKit has no Push API), and the friends/Worker test
+# (it checks the server, not the browser). Each group runs every test and lists all failures at the end, so one run shows them all.
+name: safari
+
+on:
+  push:
+    branches: [main, webkit-ci]   # webkit-ci: temporary, while the WebKit run is brought to green
+  workflow_dispatch:
+  schedule:
+    - cron: '41 10 * * *'   # every morning, after the Chromium checks: a WebKit update can break things while nobody pushed
+
+concurrency:
+  group: safari-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  webkit:
+    name: WebKit (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: layout and phone fit
+            tests: review-fit no-hscroll polish theme bars redesign restructure today-plan daily first-day
+          - name: listening and speaking
+            tests: passages listen-kinds listen-dialogues hear-sentence review-audio lab-voice noise speak-scenes say-real say-more finale ai-pace ai-stream
+          - name: path, games, journey
+            tests: path journey onboarding placement quicksort games fast-speech meaning pinyin summit-all
+          - name: review, grammar, exam
+            tests: write-it grammar-anchors grammar-wild grv-start grv-variety spot-also cloze-alts confusers distractors mistakes ask exam-fresh exam-mix exam-media compact-save audio
+          - name: HSK 1 and 5
+            tests: ''
+            levels: 'smoke-test smoke-test-l5'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            worker/package-lock.json
+      - run: npm ci
+      - run: npm ci --prefix worker
+      - run: npx playwright install --with-deps webkit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install --quiet pypinyin==0.55.0 jieba==0.42.1
+      - name: ${{ matrix.name }} in WebKit
+        env:
+          SHANLU_BROWSER: webkit
+          TESTS: ${{ matrix.tests }}
+          LEVELS: ${{ matrix.levels }}
+        run: |
+          fails=""
+          for t in $TESTS; do
+            echo "::group::$t"
+            node "tools/smoke-test-$t.js" || fails="$fails $t"
+            echo "::endgroup::"
+          done
+          for f in $LEVELS; do
+            echo "::group::$f"
+            node "tools/$f.js" || fails="$fails $f"
+            echo "::endgroup::"
+          done
+          if [ -n "$fails" ]; then echo "Failed in WebKit:$fails"; exit 1; fi
+          echo "All passed in WebKit"
+      - name: Keep the screenshots of a failed run
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: webkit-output-${{ strategy.job-index }}
+          path: |
+            /tmp/shanlu-*.png
+          if-no-files-found: ignore
