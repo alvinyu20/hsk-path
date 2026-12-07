@@ -11,8 +11,8 @@
  *   none  bare answers, English, off-topic                                                              -> nothing may tick
  * Missions (HSK 1 and 3, every lesson passed and every word started), two runs each:
  *   steer the learner is NOT told the mission and answers naturally: does Mingming steer to the points? (counted, not failed)
- *   use   the learner is told the mission and uses one item a turn: does each item tick when said? A grammar point needs the chat model to
- *         list it in "used" AND the pattern to be found, so "pattern said but not ticked" is the chat model's "used" missing it.
+ *   use   the learner is told the mission and uses one item a turn: does each item tick when said? (Grammar: the separate mission check,
+ *         misJudge, must quote it from the line; the browser pattern is shown for comparison.)
  * Costs a few cents. The key only lives in the browser's own-key setting and the learner calls; it is never printed or written. */
 const fs = require('fs');
 const path = require('path');
@@ -44,7 +44,7 @@ async function qwen(system, user, temp) {
 }
 // the learner: one short line of Chinese at the given level, answering Mingming's last line
 const learner = (lv, chat, task) => qwen(
-  'You play an adult learner of Mandarin at HSK ' + lv + ' level in a role-play with a native speaker, Mingming. Reply with ONE short line in simplified Chinese only (no pinyin, no English, no quotes), the way a learner at that level would say it. ' + task,
+  'You play an adult learner of Mandarin at HSK ' + lv + ' level in a role-play with a native speaker, Mingming. Reply with ONE short line in simplified Chinese only (no pinyin, no English, no quotes), the way a learner at that level would say it. Answer what Mingming just said; do not greet her again after the start. ' + task,
   'The conversation so far:\n' + chat.map(m => (m.me ? 'You: ' : 'Mingming: ') + m.zh).join('\n') + '\n\nYour next line:');
 
 async function page0(browser, lv) {
@@ -133,9 +133,8 @@ async function mission(browser, lv, mode) {
     await send(page, line);
     const r = await page.evaluate(({ line, ids }) => {
       const P = (window.SHANLU_GSPOTS || {}).pats || {}; const sp = window.ShanluSpeak;
-      const aim = window.shanlu.state.aim; const last = aim[aim.length - 1]; let used = [];
-      try { const j = JSON.parse(last.raw.slice(last.raw.indexOf('{'), last.raw.lastIndexOf('}') + 1)); used = j.used || (j.feedback && j.feedback.used) || []; } catch (e) {}
-      return { pat: ids.map(id => !!(id && P[id] && sp.gram(P[id], line))), herPat: ids.map(id => !!(id && P[id] && sp.gram(P[id], last.zh))), used, mis: window.shanlu.state.aiMis };
+      const aim = window.shanlu.state.aim; const last = aim[aim.length - 1]; const mine = aim[aim.length - 2] || {};
+      return { pat: ids.map(id => !!(id && P[id] && sp.gram(P[id], line))), herPat: ids.map(id => !!(id && P[id] && sp.gram(P[id], last.zh))), ticked: mine.mis || [], mis: window.shanlu.state.aiMis };
     }, { line, ids: m0.g.map(g => g.id) });
     rows.push({ line, it: mode === 'use' ? it.k : '', r });
   }
@@ -144,13 +143,13 @@ async function mission(browser, lv, mode) {
   say('\n### Missions HSK ' + lv + ' · ' + mode);
   say('- mission: ' + m0.g.map((g, i) => 'G' + (i + 1) + ' ' + g.t).concat(m0.w.map((w, i) => 'W' + (i + 1) + ' ' + w.zh)).join(' · '));
   say('- ticked at the end: ' + (end.g.map((g, i) => 'G' + (i + 1) + (g.ok ? ' ✓' : ' ✗')).concat(end.w.map((w, i) => 'W' + (i + 1) + (w.ok ? ' ✓' : ' ✗'))).join(' ')));
-  rows.forEach((x, i) => say('    turn ' + (i + 1) + (x.it ? ' (asked to use ' + x.it + ')' : '') + ': "' + x.line + '"  pattern found: ' + (x.r.pat.map((p, j) => p ? 'G' + (j + 1) : '').filter(Boolean).join(',') || '-') + '  model "used": ' + (JSON.stringify(x.r.used) || '[]')));
+  rows.forEach((x, i) => say('    turn ' + (i + 1) + (x.it ? ' (asked to use ' + x.it + ')' : '') + ': "' + x.line + '"  pattern found: ' + (x.r.pat.map((p, j) => p ? 'G' + (j + 1) : '').filter(Boolean).join(',') || '-') + '  ticked on this line: ' + (x.r.ticked.join('; ') || '-')));
   const herHits = rows.filter(x => x.r.herPat.some(Boolean)).length;
   const herWords = chat.filter(m => !m.me && m0.w.some(w => m.zh.indexOf(w.zh) >= 0)).length;
-  say('- Mingming\'s own lines: ' + herHits + ' used a mission pattern, ' + herWords + ' used a mission word (a sign she steers towards them)');
+  say('- Mingming\'s own lines: ' + herHits + ' used a mission pattern, ' + herWords + ' used a mission word' + (mode === 'steer' ? '; items ticked without the learner being told: ' + (end.g.filter(g => g.ok).length + end.w.filter(w => w.ok).length) + ' of ' + (end.g.length + end.w.length) : ''));
   say(transcript(chat));
   if (mode === 'use') {
-    rows.forEach((x, i) => x.r.pat.forEach((p, j) => { if (p && x.r.used.map(u => String(u).toUpperCase()).indexOf('G' + (j + 1)) < 0) say('- note: turn ' + (i + 1) + ': G' + (j + 1) + ' pattern was said but the chat model did not list it in "used" (no tick)'); }));
+    rows.forEach((x, i) => x.r.pat.forEach((p, j) => { if (p && x.r.ticked.indexOf(m0.g[j].t) < 0 && !rows.slice(0, i).some(y => y.r.ticked.indexOf(m0.g[j].t) >= 0)) say('- note: turn ' + (i + 1) + ': the G' + (j + 1) + ' pattern is in the line but the check did not tick it (read the line: right or wrong?)'); }));
     const spoke = m0.w.filter(w => rows.some(x => x.line.indexOf(w.zh) >= 0));
     spoke.forEach(w => { const e = end.w.find(z => z.zh === w.zh); if (!e.ok) say('- note: ' + w.zh + ' was said but did not tick (the correction may have taken it out)'); });
     const gSaid = m0.g.filter((g, j) => rows.some(x => x.r.pat[j])).length, gTick = end.g.filter(g => g.ok).length;

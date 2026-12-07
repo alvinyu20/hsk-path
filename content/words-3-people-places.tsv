@@ -16,8 +16,8 @@
 医生	n	doctor (standard)	医生在医院工作。	The doctor works at the hospital.
 先生	n	Mr., sir; husband	先生，请问您想喝什么？	Sir, what would you like to drink?
 女士	n	madam, lady	女士，您想喝茶吗？	Madam, would you like some tea?
-男	adj	male	他是男老师。	He is a male teacher.
-女	adj	female	我们学校女学生很多。	There are many female students at our school.
+男	adj	male (before a noun: 男老师)	他是男老师。	He is a male teacher.
+女	adj	female (before a noun: 女老师)	我们学校女学生很多。	There are many female students at our school.
 小朋友	n	child (a friendly word for a young child)	小朋友，你几岁？	Hey, little one, how old are you?
 男朋友	n	boyfriend	她有男朋友吗？	Does she have a boyfriend?
 女朋友	n	girlfriend	他有女朋友。	He has a girlfriend.
@@ -26,7 +26,7 @@
 小学生	n	primary-school student	这个小学生很高兴。	This primary-school student is very happy.
 家	n	home, family (also: measure word for shops)	我家很大。	My home is very big.
 中国	n	China	中国很大。	China is very big.
-国	n	country	你是哪国人？	Which country are you from?
+国	n	country (one character, in words like 中国)	你是哪国人？	Which country are you from?
 学校	n	school	我去学校。	I go to school.
 上学	v	to go to school	我弟弟八点上学。	My younger brother goes to school at eight.
 中学	n	middle school	我哥哥在中学读书。	My older brother studies at a middle school.
@@ -38,7 +38,7 @@
 公司	n	company	我爸爸在公司工作。	My dad works at a company.
 饭店	n	restaurant (also: hotel, in names)	我们在饭店吃饭。	We eat at a restaurant.	In names, 饭店 is often a hotel rather than a restaurant (for example, the Beijing Hotel).
 超市	n	supermarket	我去超市买牛奶。	I go to the supermarket to buy milk.
-店	n	shop, store	这家店的包子很好吃。	The buns at this shop are very tasty.
+店	n	shop, store (one character, often in longer words)	这家店的包子很好吃。	The buns at this shop are very tasty.
 房间	n	room (in a home or hotel)	我的房间很小。	My room is very small.
 外边	loc	outside (spoken)	外边在下雨。	It is raining outside.
 外	loc	outside (after a noun: 房间外)	他不在房间里，在房间外边。	He is not in the room, he is outside it.	外 alone is short and usually comes after a noun: 房间外 (outside the room). On its own in a sentence, say 外边: 外边很冷.

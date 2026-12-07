@@ -1257,7 +1257,7 @@ Examples:
 | 很 | hěn | very | 今天很热。 | Jīntiān hěn rè. | It is very hot today. |
 | 太 | tài | too, so (太…了) | 今天太冷了！ | Jīntiān tài lěng le! | It is so cold today! |
 | 真 | zhēn | really | 你的衣服真漂亮！ | Nǐ de yīfu zhēn piàoliang! | Your clothes are really pretty! |
-| 非常 | fēicháng | very, extremely | 我非常高兴。 | Wǒ fēicháng gāoxìng. | I am very happy. |
+| 非常 | fēicháng | very, extremely (stronger than 很) | 我非常高兴。 | Wǒ fēicháng gāoxìng. | I am very happy. |
 | 都 | dōu | all, both | 我们都很好。 | Wǒmen dōu hěn hǎo. | We are all fine. |
 | 也 | yě | also, too | 我也是学生。 | Wǒ yě shì xuésheng. | I am a student too. |
 | 还 | hái | also, still, else | 你还想吃什么？ | Nǐ hái xiǎng chī shénme? | What else do you want to eat? |
@@ -1298,8 +1298,8 @@ Examples:
 | 医生 | yīshēng | doctor (standard) | 医生在医院工作。 | Yīshēng zài yīyuàn gōngzuò. | The doctor works at the hospital. |
 | 先生 | xiānsheng | Mr., sir; husband | 先生，请问您想喝什么？ | Xiānsheng, qǐngwèn nín xiǎng hē shénme? | Sir, what would you like to drink? |
 | 女士 | nǚshì | madam, lady | 女士，您想喝茶吗？ | Nǚshì, nín xiǎng hē chá ma? | Madam, would you like some tea? |
-| 男 | nán | male | 他是男老师。 | Tā shì nán lǎoshī. | He is a male teacher. |
-| 女 | nǚ | female | 我们学校女学生很多。 | Wǒmen xuéxiào nǚ xuésheng hěn duō. | There are many female students at our school. |
+| 男 | nán | male (before a noun: 男老师) | 他是男老师。 | Tā shì nán lǎoshī. | He is a male teacher. |
+| 女 | nǚ | female (before a noun: 女老师) | 我们学校女学生很多。 | Wǒmen xuéxiào nǚ xuésheng hěn duō. | There are many female students at our school. |
 | 小朋友 | xiǎopéngyou | child (a friendly word for a young child) | 小朋友，你几岁？ | Xiǎopéngyou, nǐ jǐ suì? | Hey, little one, how old are you? |
 | 男朋友 | nánpéngyou | boyfriend | 她有男朋友吗？ | Tā yǒu nánpéngyou ma? | Does she have a boyfriend? |
 | 女朋友 | nǚpéngyou | girlfriend | 他有女朋友。 | Tā yǒu nǚpéngyou. | He has a girlfriend. |
@@ -1308,7 +1308,7 @@ Examples:
 | 小学生 | xiǎoxuéshēng | primary-school student | 这个小学生很高兴。 | Zhège xiǎoxuéshēng hěn gāoxìng. | This primary-school student is very happy. |
 | 家 | jiā | home, family (also: measure word for shops) | 我家很大。 | Wǒ jiā hěn dà. | My home is very big. |
 | 中国 | Zhōngguó | China | 中国很大。 | Zhōngguó hěn dà. | China is very big. |
-| 国 | guó | country | 你是哪国人？ | Nǐ shì nǎ guó rén? | Which country are you from? |
+| 国 | guó | country (one character, in words like 中国) | 你是哪国人？ | Nǐ shì nǎ guó rén? | Which country are you from? |
 | 学校 | xuéxiào | school | 我去学校。 | Wǒ qù xuéxiào. | I go to school. |
 | 上学 | shàngxué | to go to school | 我弟弟八点上学。 | Wǒ dìdi bā diǎn shàngxué. | My younger brother goes to school at eight. |
 | 中学 | zhōngxué | middle school | 我哥哥在中学读书。 | Wǒ gēge zài zhōngxué dúshū. | My older brother studies at a middle school. |
@@ -1320,7 +1320,7 @@ Examples:
 | 公司 | gōngsī | company | 我爸爸在公司工作。 | Wǒ bàba zài gōngsī gōngzuò. | My dad works at a company. |
 | 饭店 | fàndiàn | restaurant (also: hotel, in names) | 我们在饭店吃饭。 | Wǒmen zài fàndiàn chī fàn. | We eat at a restaurant. |
 | 超市 | chāoshì | supermarket | 我去超市买牛奶。 | Wǒ qù chāoshì mǎi niúnǎi. | I go to the supermarket to buy milk. |
-| 店 | diàn | shop, store | 这家店的包子很好吃。 | Zhè jiā diàn de bāozi hěn hǎochī. | The buns at this shop are very tasty. |
+| 店 | diàn | shop, store (one character, often in longer words) | 这家店的包子很好吃。 | Zhè jiā diàn de bāozi hěn hǎochī. | The buns at this shop are very tasty. |
 | 房间 | fángjiān | room (in a home or hotel) | 我的房间很小。 | Wǒ de fángjiān hěn xiǎo. | My room is very small. |
 | 外边 | wàibian | outside (spoken) | 外边在下雨。 | Wàibian zài xiàyǔ. | It is raining outside. |
 | 外 | wài | outside (after a noun: 房间外) | 他不在房间里，在房间外边。 | Tā bú zài fángjiān lǐ, zài fángjiān wàibian. | He is not in the room, he is outside it. |
@@ -1373,7 +1373,7 @@ Examples:
 | 喜欢 | xǐhuan | to like | 我喜欢苹果。 | Wǒ xǐhuan píngguǒ. | I like apples. |
 | 爱 | ài | to love | 我爱我的家人。 | Wǒ ài wǒ de jiārén. | I love my family. |
 | 知道 | zhīdào | to know (a fact) | 我不知道。 | Wǒ bù zhīdào. | I don't know. |
-| 觉得 | juéde | to feel, to think | 我觉得这个很好吃。 | Wǒ juéde zhège hěn hǎochī. | I think this is very tasty. |
+| 觉得 | juéde | to feel, to think (an opinion) | 我觉得这个很好吃。 | Wǒ juéde zhège hěn hǎochī. | I think this is very tasty. |
 | 认识 | rènshi | to know (a person), to recognize | 你认识他吗？ | Nǐ rènshi tā ma? | Do you know him? |
 | 看见 | kànjiàn | to see | 我看见他了。 | Wǒ kànjiàn tā le. | I saw him. |
 | 听见 | tīngjiàn | to hear | 我听见有人说话。 | Wǒ tīngjiàn yǒu rén shuōhuà. | I heard someone talking. |
@@ -1390,7 +1390,7 @@ Examples:
 | 好看 | hǎokàn | good-looking; (of a film or book) good | 这件衣服很好看。 | Zhè jiàn yīfu hěn hǎokàn. | This item of clothing looks very nice. |
 | 漂亮 | piàoliang | pretty | 她很漂亮。 | Tā hěn piàoliang. | She is very pretty. |
 | 新 | xīn | new | 我有一个新手机。 | Wǒ yǒu yí ge xīn shǒujī. | I have a new phone. |
-| 高兴 | gāoxìng | happy, glad | 认识你，我很高兴。 | Rènshi nǐ, wǒ hěn gāoxìng. | I am very happy to meet you. |
+| 高兴 | gāoxìng | happy, glad (about something now) | 认识你，我很高兴。 | Rènshi nǐ, wǒ hěn gāoxìng. | I am very happy to meet you. |
 | 忙 | máng | busy (everyday) | 我今天很忙。 | Wǒ jīntiān hěn máng. | I am very busy today. |
 | 贵 | guì | expensive | 这件衣服很贵。 | Zhè jiàn yīfu hěn guì. | This item of clothing is expensive. |
 | 便宜 | piányi | cheap | 这个杯子很便宜。 | Zhège bēizi hěn piányi. | This cup is cheap. |
@@ -1424,7 +1424,7 @@ Examples:
 | 牛奶 | niúnǎi | milk | 我早上喝牛奶。 | Wǒ zǎoshang hē niúnǎi. | I drink milk in the morning. |
 | 午饭 | wǔfàn | lunch (everyday) | 我们在学校吃午饭。 | Wǒmen zài xuéxiào chī wǔfàn. | We have lunch at school. |
 | 早饭 | zǎofàn | breakfast (everyday) | 我七点吃早饭。 | Wǒ qī diǎn chī zǎofàn. | I eat breakfast at seven. |
-| 晚饭 | wǎnfàn | dinner | 妈妈在做晚饭。 | Māma zài zuò wǎnfàn. | Mom is making dinner. |
+| 晚饭 | wǎnfàn | dinner (everyday) | 妈妈在做晚饭。 | Māma zài zuò wǎnfàn. | Mom is making dinner. |
 | 杯子 | bēizi | cup, glass | 这是我的杯子。 | Zhè shì wǒ de bēizi. | This is my cup. |
 | 桌子 | zhuōzi | table, desk | 桌子上有一个杯子。 | Zhuōzi shàng yǒu yí ge bēizi. | There is a cup on the table. |
 | 椅子 | yǐzi | chair | 请坐在椅子上。 | Qǐng zuò zài yǐzi shàng. | Please sit on the chair. |

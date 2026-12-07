@@ -39,7 +39,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const bank = await page.evaluate(() => window.HSK1_WORDS.reduce((o, w) => { o[w.zh] = w.pos; return o; }, {}));
   check(mis.w.every(w => ['n', 'v', 'adj'].indexOf(bank[w.zh]) >= 0), 'the words are nouns, verbs or adjectives (no numbers or measure words)');
   const sys0 = await page.evaluate(() => window.__sys[0]);
-  check(sys0.includes('Practice mission') && sys0.includes('G1 = the grammar point "' + mis.g[0].t + '"') && sys0.includes('W4 = the word ' + mis.w[3].zh) && !/"used"/.test(sys0) && sys0.includes('Still to use: G1, G2, W1, W2, W3, W4'), 'the system prompt carries the mission and what is still to use (no "used" any more: a separate check decides grammar, 7 Dec)');
+  check(sys0.includes('Practice mission') && sys0.includes('G1 = the grammar point "' + mis.g[0].t + '"') && sys0.includes('W4 = the word ' + mis.w[3].zh) && !/"used"/.test(sys0) && sys0.includes('Still to use: G1, G2, W1, W2, W3, W4') && sys0.includes('Your target now: G1.'), 'the system prompt carries the mission and what is still to use (no "used" any more: a separate check decides grammar, 7 Dec)');
   check(await page.locator('.mis-chip').count() === 6 && /0 of 6/.test(await page.locator('.mis').innerText()), 'the mission strip shows 6 chips, 0 of 6 used');
   await page.locator('.mis-chip').first().click();
   check((await page.locator('.mis-d').innerText()).includes(mis.g[0].ex), 'tapping a grammar chip shows an example of it');

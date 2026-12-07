@@ -1836,7 +1836,8 @@
     const open = mis.g.map((g, i) => (g.ok ? '' : 'G' + (i + 1))).concat(mis.w.map((w, i) => (w.ok ? '' : 'W' + (i + 1)))).filter(Boolean);
     // 7 Dec (real-AI check): she never invited the grammar points, and forced words with odd questions (您有爱人吗？ at a hotel desk)
     return 'Practice mission: the learner wants to use these in their OWN replies during this chat: ' + items.join('; ') + '. ' +
-      (open.length ? 'Still to use: ' + open.join(', ') + '. In most replies, ask a question or create a moment whose natural answer would use the next one still to use, the grammar points first (for a grammar point, ask the kind of question that point answers, so the learner can say it with their own words). ' : 'All of them are used: just chat. ') +
+      // one target at a time, each for two replies, grammar points first (second real-AI run: with the whole list she steered to none of the grammar)
+      (open.length ? 'Still to use: ' + open.join(', ') + '. Your target now: ' + open[Math.floor((mis.turn || 0) / 2) % open.length] + '. In this reply, ask a question or create a moment that the learner would naturally answer by using it (for a grammar point, ask the kind of question that point answers, so they can say it in their own words). ' : 'All of them are used: just chat. ') +
       'Stay in the setting: only steer when it fits the scene, never ask an odd or personal question just to bring a word in, and when one does not fit, move to the next. Never tell the learner which one to use, never mention the mission, and do not ask a question the learner can answer by just copying your own words.';
   };
   const aiSystem = (scn, mis) => {
@@ -3900,7 +3901,8 @@
         else if (mis0 && mis0.g.some(x => !x.ok) && shown.length && shown[shown.length - 1].who === 'me') this.misJudge(shown);   // so does the missions' grammar check
         const tR = Date.now(); const rateNow = this.lsnRate();
         const early = (zh) => { if (this.vstreamOk(zh)) this.ttsLiveStart(zh, rateNow); };   // her voice starts before the feedback is written
-        const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0, early);
+        const misArg = mis0 && !mis0.fin ? Object.assign({}, mis0, { turn:shown.filter(m => m.who === 'ai').length }) : mis0;   // (which mission item to steer to now)
+        const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, misArg, early);
         this.aiReplyAt = Date.now();
         const asrT = this.aiTasr != null ? this.aiTasr : null; this.aiTasr = null;
         const tm = { asr:asrT, reply:Math.round((Date.now() - tR) / 100) / 10, voice:null };
