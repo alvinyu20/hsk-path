@@ -210,7 +210,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     // the stop's new words are now part of word review: Today asks for them in its Review words row
     const pre = await page.locator('main').innerText();
     check(/Review words/.test(pre) && /\d+ to review/.test(pre), 'after a stop, its new words show up in Today\'s Review words row');
-    await page.evaluate(() => { const a = window.shanlu; const ws = JSON.parse(JSON.stringify(a.state.ws)); Object.keys(a.state.lrn || {}).forEach(z => { if (ws[z]) ws[z].see = Object.assign({}, ws[z].see, { s: 2, t: Date.now() }); }); a.setState({ ws, lrn: {}, rcomplete: true }); });
+    await page.evaluate(() => { const a = window.shanlu; const ws = JSON.parse(JSON.stringify(a.state.ws)); Object.keys(a.state.lrn || {}).forEach(z => { if (ws[z]) ws[z].see = Object.assign({}, ws[z].see, { s: 2, t: Date.now() }); }); a.setState({ ws, lrn: {}, rcomplete: true, spokeToday: true }); });   // (spoken today too: the Speak row, H3)
     await page.waitForTimeout(150);
     const home = await page.locator('main').innerText();
     // The day's plan is cleared by now (a stop was finished), so Today shows the cleared card; its Bonus round button carries the next stop. (Before the 14 Nov Home redesign this was a Path row marked Done.)
