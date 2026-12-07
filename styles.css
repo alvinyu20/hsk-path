@@ -4769,5 +4769,27 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .spr.warm .spr-ideas li::marker{color:var(--cdi)}
 .spr-fin-go{background:var(--cdi);border-color:transparent;color:#fff}
 .t-dark .spr-fin-go{color:#101a1f}
-.ai-time{margin:0;font-size:13px;font-variant-numeric:tabular-nums;text-align:center}
-.ai-time-x{font-size:13px;margin-left:4px}
+/* AI chat dock (7 Dec, Alvin: "very crammed" on a phone): Speak, Suggest and More on one row; the rest (slower, type instead, hands-free,
+   mic waits, listening level) under More. Desktop keeps everything shown. */
+.ai-x{display:contents}
+.ai-sug-m,.ai-more-b{display:none}
+/* a chapter finale on a phone: the app's own bars go (focus mode), and the goals strip becomes the chat's only header */
+.fin-back{flex:none;display:grid;place-items:center;width:36px;height:36px;margin-left:-6px;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}
+.fin-back .ic{width:22px;height:22px;stroke-width:2.4}
+.fin-can{display:block;font-family:'Bricolage Grotesque','Source Sans 3',sans-serif;font-size:16.5px;line-height:1.2;margin:1px 0 0}
+@media (max-width:700px){
+  .app.am .ai-dock .sugbox:not(.open){display:none}
+  .app.am .ai-dock .ai-tools{flex-wrap:nowrap;gap:8px;align-self:stretch}
+  .app.am .ai-dock .ai-speak{flex:1 1 auto;min-height:48px;font-size:17px}
+  .app.am .ai-sug-m{display:inline-flex;flex:0 0 auto;min-height:48px;padding:0 16px;font-size:16px}
+  .app.am .ai-more-b{display:inline-flex;align-items:center;flex:0 0 auto;min-height:44px;padding:0 4px;font-size:15.5px}
+  .app.am .ai-dock:not(.more) .ai-x,.app.am .ai-dock:not(.more) .ai-lsn{display:none}
+  .app.am .ai-dock.more .ai-tools{flex-wrap:wrap;row-gap:4px}
+  .app.am .ai-dock.more .ai-x{display:flex;flex-wrap:wrap;gap:4px 16px;flex-basis:100%;order:3}
+  .app.am .chat.fin-mode .sit-bar,.app.am .chat.fin-mode .stage{display:none}
+  .app.am .chat.fin-mode.vo .chat-h{display:none}
+  .app.focus .subrow{display:none}
+  .app.am.focus .main{padding-top:max(8px, env(safe-area-inset-top));padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+}
+.fnl-bar{flex-wrap:wrap;row-gap:6px}
+.fnl-bar .fin-goals{flex:1 1 100%;margin-top:0}

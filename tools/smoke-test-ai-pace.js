@@ -36,23 +36,22 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   const sys = await page.evaluate(() => window.__sys[0]);
   check(!/suggest/i.test(sys), 'the chat prompt no longer asks for a suggested reply');
-  await page.evaluate(() => { const a = window.shanlu; a.aiAsk([{ role: 'user', content: '(again)' }], -1, a.state.aim); });
-  await page.waitForFunction(() => window.shanlu.state.aim.length === 2 && !window.shanlu.state.aiBusy, null, { timeout: 8000 });
-  check(await page.locator('.ai-time').isVisible() && /Average of 2 turns: reply 0(\.\d)? s · total 0(\.\d)? s \(last 0(\.\d)? s\)/.test(await page.locator('.ai-time').innerText()), 'the timing line shows on the phone with the average over the turns (' + await page.locator('.ai-time').innerText() + ')');
-
-  await page.locator('.ai-time-x').click();
-  check(await page.locator('.ai-time').count() === 0 && await page.evaluate(() => localStorage.getItem('shanlu-aitimes')) === '[]', 'Reset clears it');
-  await page.evaluate(() => { const a = window.shanlu; a.setState({ aim: a.state.aim.slice(0, 1) }); });
+  check(await page.locator('.ai-time').count() === 0, 'no timing line any more (Alvin: the speed is fine now)');
   // ---- a suggestion only when asked ----
-  check(await page.locator('.sugbox:not(.open) .btn').count() === 1 && await page.evaluate(() => window.__sugN) === 0, 'Suggest a reply shows, and nothing has been asked for yet');
-  await page.locator('.sugbox:not(.open) .btn').click();
+  check(await page.locator('.ai-sug-m').isVisible() && await page.locator('.ai-speak').isVisible() && await page.evaluate(() => window.__sugN) === 0, 'Speak and Suggest share one row on the phone, and nothing has been asked for yet');
+  const row = await page.evaluate(() => { const a = document.querySelector('.ai-speak').getBoundingClientRect(), b = document.querySelector('.ai-sug-m').getBoundingClientRect(); return Math.abs(a.top - b.top) < 4 && a.width > 150; });
+  check(row, 'Speak is the wide button, Suggest beside it');
+  check(!(await page.locator('.ai-pause').isVisible()) && !(await page.locator('.ai-lsn').isVisible()), 'the other controls wait under More');
+  await page.locator('.ai-sug-m').click();
   await page.waitForSelector('.sugbox.open');
   const box = await page.locator('.sugbox.open').innerText();
   check(box.includes('我喜欢喝茶。') && /wǒ xǐhuan hē chá/i.test(box.replace(/\s+/g, ' ')) && box.includes('I like tea.'), 'tapping it makes one, with pinyin and English');
   check(await page.evaluate(() => window.__sugN === 1 && window.__sugAim.length === 1 && window.__sugAim[0].zh === '你好！你喜欢喝茶吗？'), 'from the chat so far');
   await page.screenshot({ path: '/tmp/ai-pace.png' });
 
-  // ---- how long the microphone waits through a pause ----
+  // ---- how long the microphone waits through a pause (under More) ----
+  await page.locator('.ai-more-b').click();
+  check(await page.locator('.ai-pause').isVisible() && await page.locator('.ai-lsn').isVisible(), 'More shows them');
   const label = () => page.locator('.ai-pause').innerText();
   check(/Mic waits: 3 s/.test(await label()), 'Mic waits: 3 s by default');
   await page.evaluate(() => window.shanlu.setState({ aiVoiceOnly: false }));
@@ -67,10 +66,10 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.waitForTimeout(300);
   await page.evaluate(() => { window.__stops = []; window.shanlu.aiMic(); });
   await page.waitForTimeout(500);
-  check(/tap when done/i.test(await page.locator('.ai-tools .btn').first().innerText()), 'the button says Listening… tap when done');
+  check(/tap when done/i.test(await page.locator('.ai-speak').innerText()), 'the button says Listening… tap when done');
   await page.waitForTimeout(4500);
   check((await page.evaluate(() => window.__stops.length)) === 0, 'a 5 s pause does not stop it');
-  await page.locator('.ai-tools .btn').first().click();
+  await page.locator('.ai-speak').click();
   await page.waitForTimeout(200);
   check((await page.evaluate(() => window.__stops.length)) === 1 && !(await page.evaluate(() => window.shanlu.state.aiListen)), 'tapping the button stops it');
   await page.locator('.ai-pause').click();

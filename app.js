@@ -7891,7 +7891,7 @@
         vstreamOpts:[[true, 'Start sooner'], [false, 'Whole line first']].map(o => ({ label:o[1], cls:(AICFG.vstream !== false) === o[0] ? 'on' : '', fn:() => { AICFG.vstream = o[0]; saveAiCfg(); this.setState({ vstreamK:o[0] }); } })),
         ttsOpts:[['qwen', 'Alibaba Qwen voice (needs an Alibaba key or the group\'s shared AI)'], ['browser', 'This browser\'s own voice']].map(o => ({ label:o[1], cls:S.ttsMode === o[0] ? 'on' : '', fn:() => this.setTtsMode(o[0]) })),
         ttsVoiceOpts:TTS_VOICES.map(v => ({ label:v[1], cls:S.ttsVoice === v[0] ? 'on' : '', fn:() => this.setTtsVoice(v[0]) })), ttsIsQwen:S.ttsMode === 'qwen',
-        sugClosed:!!sgOk && !(sg && sg.open), sugOpen:!!sg && sg.open, sugBtn:S.aiSugBusy ? 'Thinking…' : 'Suggest a reply', sugZh:sg ? sg.zh : '', sugPy:sg ? sg.py : '', sugEn:sg ? sg.en : '',
+        sugClosed:!!sgOk && !(sg && sg.open), sugOpen:!!sg && sg.open, sugBtn:S.aiSugBusy ? 'Thinking…' : 'Suggest a reply', sugBtnShort:S.aiSugBusy ? 'Thinking…' : 'Suggest', sugZh:sg ? sg.zh : '', sugPy:sg ? sg.py : '', sugEn:sg ? sg.en : '',
         hasAlts:S.aiAlts.length > 0, altList:S.aiAlts.map(t => ({ t, fn:() => this.aiPickAlt(t) })), sugShow:this.aiShowSug, sugUse:this.aiUseSug, sugPc:S.playing === 'sug' ? 'on' : '', sugPlay:() => sg && this.sayAi(sg.zh, 'sug'),
         scriptMode:!aiEff, aiModeOn:aiEff, scriptCls:aiEff ? '' : 'on', aiCls:aiEff ? 'on' : '', hasModeSwitch:HAS_SCRIPTS,
         setScript:() => this.setAiMode(false), setAi:() => this.setAiMode(true),
@@ -7908,7 +7908,7 @@
         aiNoKey:aiEff && !S.aiOn, aiReady:aiEff && S.aiOn, aiMsgs:msgs, aiBusy:S.aiBusy, aiErr:S.aiErr, hasAiErr:!!S.aiErr,
         aiInput:S.aiInput, onAiInput:(e) => this.setState({ aiInput:e.target.value }), onAiKey:(e) => { if (e.key === 'Enter') this.aiSend(); },
         aiSend:this.aiSend, aiMic:this.aiMic, aiHasMic:hasMic, aiNoMic:!hasMic, aiMicLabel:S.asrBusy ? 'Transcribing…' : (S.aiListen ? (micPause() ? 'Listening… tap to stop' : 'Listening… tap when done') : 'Speak'),
-        aiPauseLabel:'Mic waits: ' + ({ quick:'1.5 s', relaxed:'3 s', tap:'until you tap' })[Object.prototype.hasOwnProperty.call(MIC_PAUSE, AICFG.pause) ? AICFG.pause : 'relaxed'], aiPauseToggle:this.aiPauseToggle,
+        aiPauseLabel:'Mic waits: ' + ({ quick:'1.5 s', relaxed:'3 s', tap:'until you tap' })[Object.prototype.hasOwnProperty.call(MIC_PAUSE, AICFG.pause) ? AICFG.pause : 'relaxed'], aiPauseToggle:this.aiPauseToggle, aiMoreOn:S.aiMore ? 'true' : 'false', aiMoreLabel:S.aiMore ? 'Less' : 'More', aiMoreToggle:() => this.setState({ aiMore:!S.aiMore }), aiDockCls:S.aiMore ? 'more' : '',
         aiTimeLine:S.aiTime ? (() => {   // averages over the logged turns (one line to copy), then the last turn's total
           const L = aitGet(); const avg = (k) => { const v = L.map(x => x && x[k]).filter(x => typeof x === 'number'); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length * 10) / 10 : null; };
           const a = { asr:avg('asr'), reply:avg('reply'), voice:avg('voice') }; const tot = (o) => Math.round(((o.asr || 0) + (o.reply || 0) + (o.voice || 0)) * 10) / 10;
@@ -8740,7 +8740,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       ];
 
       return {
-        focusCls:(S.exm && (S.exm.stage === 'run' || S.exm.stage === 'break') && S.screen === 'exam') || (S.screen === 'quiz' && !S.qdone) || (S.screen === 'plesson' && S.pl && !S.pl.done) ? 'focus' : '',
+        focusCls:(S.screen === 'speak' && S.aiMode && S.aiMis && S.aiMis.fin) || (S.exm && (S.exm.stage === 'run' || S.exm.stage === 'break') && S.screen === 'exam') || (S.screen === 'quiz' && !S.qdone) || (S.screen === 'plesson' && S.pl && !S.pl.done) ? 'focus' : '',
         scrCls:'scr-' + S.screen + (S.screen === 'review' || S.screen === 'listen' || S.screen === 'speak' || S.screen === 'quiz' || (S.screen === 'plesson' && S.pl && !S.pl.done) ? ' am' : '') + (S.screen === 'review' && S.rq.length && rAuto ? ' rq' : ''),   // am = app mode on a phone: these screens fill the screen and do not scroll as a page
         gHomeCls:gcls('home'), gLearnCls:gcls('learn'), gReviewCls:gcls('review'), gTalkCls:gcls('talk'), gJourneyCls:gcls('journey'),
         gHome:() => this.goGroup('home'), gLearn:() => this.goGroup('learn'), gReview:() => this.goGroup('review'), gTalk:() => this.goGroup('talk'), gJourney:() => this.goGroup('journey'),
@@ -9087,7 +9087,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         // Good day / Bad day (E3), and a turn where you choose what to say
         spDayShow:!!sc.bad || BAD_OF[sc.id] !== undefined, spGoodCls:sc.bad ? '' : 'on', spBadCls:sc.bad ? 'on' : '', spGood:() => this.pickDay(false), spBad:() => this.pickDay(true),
         spChoice:canTalk && !!target.alt, spPlain:!(canTalk && target.alt), spOptA:target, spOptB:target.alt || target, spSayA:() => this.sayIt(false), spSayB:() => this.sayIt(true),
-        aiStageStyle:aiSceneOf(S) ? '--sc:' + aiSceneOf(S).c + ';--scene:url("' + aiSceneOf(S).u + '")' : '', aiStageCls:aiSceneOf(S) ? 'staged' : '',
+        aiStageStyle:aiSceneOf(S) ? '--sc:' + aiSceneOf(S).c + ';--scene:url("' + aiSceneOf(S).u + '")' : '', aiStageCls:(aiSceneOf(S) ? 'staged' : '') + (S.aiMis && S.aiMis.fin ? ' fin-mode' : '') + (S.aiVoiceOnly && !S.aiTyping ? ' vo' : ''),
         aiSitLabel:S.aiMis && S.aiMis.fin && finAll()[S.aiMis.fin] ? 'Finale: ' + finAll()[S.aiMis.fin].can : S.aiScn >= 0 && SCEN[S.aiScn] ? SCEN[S.aiScn].title : 'Free chat', aiPickOpen:!!S.aiPick, aiPickToggle:() => this.setState({ aiPick:!this.state.aiPick }), aiPickClose:() => this.setState({ aiPick:false }), aiSitImg:scnImg(aiSceneOf(S)),
         spShowPy:S.spy, spShowEn:S.sen, spQCls2:S.sq && !S.sq.done && !S.sdone ? 'sp-qmode' : '',
         spNeedRate, spRateG:() => this.spRate('g'), spRateP:() => this.spRate('p'), spRateL:() => this.spRate('l'), spSlow:this.spSlow, spHearNow:() => { const k = S.sturn; const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); if (l) this.say(l.zh, 'ai' + k); },

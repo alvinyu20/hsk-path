@@ -45,7 +45,11 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(sys.includes('chapter finale') && sys.includes(F.h1u1.sit) && sys.includes('F1 = ' + F.h1u1.goals[0]) && sys.includes('F3 = ' + F.h1u1.goals[2]) && /Still to do: F1, F2, F3/.test(sys) && !/"used"/.test(sys), 'the system prompt carries the situation, F1-F3 and what is still to do (no "used" any more)');
   check(!sys.includes('Practice mission'), 'no word/grammar mission at the same time');
   check(await page.locator('.fnl-bar').count() === 1 && await page.locator('.mis-chip').count() === 0 && /0 of 3/i.test(await page.locator('.fnl-bar').innerText()), 'the goals strip shows 0 of 3 (no mission chips)');
-  check((await page.locator('.sit-bar').innerText()).includes(F.h1u1.can), 'the situation bar names the finale');
+  // the phone layout (7 Dec, Alvin: "very crammed"): the app's bars, the situation bar and the picture go; the goals strip is the header
+  const lay = await page.evaluate(() => { const v = (q) => { const e = document.querySelector(q); return !!e && e.getBoundingClientRect().height > 0 && getComputedStyle(e).display !== 'none'; };
+    return { focus: document.querySelector('.app').classList.contains('focus'), side: v('.side'), navs: v('.navs'), subrow: v('.subrow'), sit: v('.chat .sit-bar'), stage: v('.chat .stage'), head: v('.chat .chat-h'), back: v('.fin-back'), msgs: document.querySelector('.chat .msgs').getBoundingClientRect().height }; });
+  check(lay.focus && !lay.side && !lay.navs && !lay.subrow && !lay.sit && !lay.stage && !lay.head && lay.back && lay.msgs > 350, 'a finale on a phone: no app bars, no situation bar or picture, a back button, room for the chat (' + JSON.stringify(lay) + ')');
+  check((await page.locator('.fnl-bar').innerText()).includes(F.h1u1.can), 'the goals strip names the finale');
   const send = async (text, used, cmp) => {
     await page.evaluate(([t, u, c]) => { window.__judge = u; const a = window.shanlu; if (c) { const aim = a.state.aim.slice(); const l = aim[aim.length - 1]; aim[aim.length - 1] = Object.assign({}, l, { sug: { zh: t, en: '', py: a.state.aim.length ? (l.sug && l.sug.py) || '' : '', open: true } }); a.setState({ aim }); } a.setState({ aiInput: t }); a.aiSend(); }, [text, used, cmp]);
     await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 }); await page.waitForTimeout(80);
