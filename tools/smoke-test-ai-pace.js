@@ -35,7 +35,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   const sys = await page.evaluate(() => window.__sys[0]);
   check(!/suggest/i.test(sys), 'the chat prompt no longer asks for a suggested reply');
-  check(/Last turn: reply 0\.\d s/.test(await page.locator('.ai-time').innerText()), 'the Last turn line says how long the reply took (' + await page.locator('.ai-time').innerText() + ')');
+  check(await page.locator('.ai-time').isVisible() && /Last turn: reply 0(\.\d)? s/.test(await page.locator('.ai-time').innerText()), 'the Last turn line shows on the phone and says how long the reply took (' + await page.locator('.ai-time').innerText() + ')');
 
   // ---- a suggestion only when asked ----
   check(await page.locator('.sugbox:not(.open) .btn').count() === 1 && await page.evaluate(() => window.__sugN) === 0, 'Suggest a reply shows, and nothing has been asked for yet');
