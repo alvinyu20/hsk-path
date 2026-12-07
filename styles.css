@@ -4769,3 +4769,4 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .spr.warm .spr-ideas li::marker{color:var(--cdi)}
 .spr-fin-go{background:var(--cdi);border-color:transparent;color:#fff}
 .t-dark .spr-fin-go{color:#101a1f}
+.ai-time{margin:0;font-size:13px;font-variant-numeric:tabular-nums}

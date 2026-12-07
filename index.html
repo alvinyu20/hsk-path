@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=3b25e91807 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=ea70659def data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=e68b40df12 data/hsk3-words.js?v=75012fb646 data/hsk3-grammar.js?v=b49e190f08 data/hsk3-webs.js?v=413242a34f data/hsk3-speak.js?v=2c08eaa1d4 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=83118bfc91 data/hsk4-words.js?v=8092d12410 data/hsk4-grammar.js?v=721c933e56 data/hsk4-webs.js?v=3b1ebf51a4 data/hsk4-speak.js?v=f5a957fc86 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=9799c042fb data/hsk5-words.js?v=b77ce1d40c data/hsk5-grammar.js?v=0f59d606f8 data/hsk5-webs.js?v=66961c4c7d data/hsk5-speak.js?v=8eb6f63d69 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=8cc3a1f816 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=797f813e8f">
-<meta name="shanlu-version" content="1a45aeab7b">
+<meta name="shanlu-version" content="f834f380f5">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=48617b55e6">
+<link rel="stylesheet" href="styles.css?v=84a5b24ea9">
 </head>
 <body>
 <div id="app"></div>
@@ -2033,7 +2033,7 @@
       </div>
       <sc-if value="{{hasAiErr}}" hint-placeholder-val="{{ false }}"><div class="banner bad" role="alert" style="margin:0 16px 12px">{{aiErr}}</div></sc-if>
       <div class="dock ai-dock">
-        <sc-if value="{{sugClosed}}" hint-placeholder-val="{{ true }}"><div class="sugbox"><button class="btn" data-on-click="{{sugShow}}">Suggest a reply</button><span class="muted">Try it yourself first, then peek. Then say it and press Send to be checked.</span></div></sc-if>
+        <sc-if value="{{sugClosed}}" hint-placeholder-val="{{ true }}"><div class="sugbox"><button class="btn" data-on-click="{{sugShow}}">{{sugBtn}}</button><span class="muted">Try it yourself first, then peek. Then say it and press Send to be checked.</span></div></sc-if>
         <sc-if value="{{sugOpen}}" hint-placeholder-val="{{ false }}">
           <div class="sugbox open">
             <div class="sug-h">Suggested reply</div>
@@ -2054,9 +2054,11 @@
           <button class="linkbtn" data-on-click="{{aiSimpler}}">Say it slower or again</button>
           <sc-if value="{{aiCanVo}}" hint-placeholder-val="{{ true }}"><button class="linkbtn" data-on-click="{{aiVoToggle}}">{{aiVoToggleLabel}}</button></sc-if>
           <sc-if value="{{aiVo}}" hint-placeholder-val="{{ false }}"><button class="linkbtn" data-on-click="{{aiHfToggle}}">{{aiHfLabel}}</button></sc-if>
+          <sc-if value="{{aiHasMic}}" hint-placeholder-val="{{ true }}"><button class="linkbtn ai-pause" data-on-click="{{aiPauseToggle}}">{{aiPauseLabel}}</button></sc-if>
         </div>
         <div class="ai-lsn"><span class="muted">{{lsnLine}}</span><button class="linkbtn" data-on-click="{{lsnEasier}}">Easier</button><button class="linkbtn" data-on-click="{{lsnHarder}}">Harder</button><button class="linkbtn" data-on-click="{{lsnAutoToggle}}">{{lsnAutoLabel}}</button></div>
         <sc-if value="{{hasLsnNote}}" hint-placeholder-val="{{ false }}"><div class="note good" role="status">{{lsnNote}}</div></sc-if>
+        <sc-if value="{{hasAiTime}}" hint-placeholder-val="{{ false }}"><p class="muted ai-time">{{aiTimeLine}}</p></sc-if>
         <sc-if value="{{aiNoMic}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:0;font-size:14.5px">This browser has no speech input for websites. On an iPhone, tap the microphone key on your keyboard to dictate Chinese into the box (add the Chinese keyboard first), or try the site in Safari.</p></sc-if>
         <sc-if value="{{aiVo}}" hint-placeholder-val="{{ false }}"><p class="muted" style="margin:0;font-size:14.5px">Voice only: tap Speak and talk at a normal pace. When you stop, what the microphone heard is sent by itself and Mingming answers out loud. Tap Show text under a line if you need to read it. Corrections appear under your own line. Pinyin comes from this site's own word list. The AI can make mistakes too.</p></sc-if>
         <sc-if value="{{aiNotVo}}" hint-placeholder-val="{{ true }}"><p class="muted" style="margin:0;font-size:14.5px">Tap Speak and talk at a normal pace: it keeps listening through short pauses and stops by itself after a moment (or tap again to stop). What it hears lands in the box: check it, fix it if needed, then press Send. Pinyin comes from this site's own word list. The AI can make mistakes too.</p></sc-if>
@@ -4063,6 +4065,6 @@
 <script defer src="data/finales.js?v=180ddbdff0"></script>
 <script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=48367e6833"></script>
+<script defer src="app.js?v=e112426ab7"></script>
 </body>
 </html>

@@ -821,7 +821,7 @@
       pyView:'list', pyLs:0, pyAns:{}, pyGain:'', pyIni:'b', pyInfo:null, typOpen:false, typIn:'', qmode:'test', qi:0, qpicked:[], qtyped:'', qchoice:null, qchecked:false, qcorrect:false, qscore:0, qcombo:0, qbest:0, qxp:0, qgain:0, qres:[], qdone:false, qself:false, wrListen:false,
       gdone:false, grdone:false, tdone:false, ldone:false, spokeToday:false, webCredited:false,
       plv:0, pstop:'', pu:{}, pl:null, plNote:'', plAlt:'', acctEdit:false,
-      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, finEnd:false, finWon:null, cdLv:null, cdSel:null, aiMisOpen:null, spr:null,
+      sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, aiTime:null, aiSugBusy:false, micPauseK:null, finEnd:false, finWon:null, cdLv:null, cdSel:null, aiMisOpen:null, spr:null,
       woff:0, wsort:'weak', wfilter:'all', wdelta:{}, wrated:{}, gfq:0, gfpick:null, shround:0, shbusy:false, shrec:'idle', shurl:'', shnote:'', shcurve:null,
       wmode:'topic', wmist:false, wtmenu:false, wgopen:null, wtq:'', whub:0, wtopic:0, wcover:'all', wpeek:{}, jyPlay:'', jyPlayStamp:false, wopptab:'all', wlearned:{}, wreveal:{}, wex:{}, wexn:{}, exams:[], exm:null, aiDays:{}, syncKeys:prefGet('syncKeys', false) === true, aiVoiceOnly:AICFG.voiceOnly !== false, handsFree:AICFG.handsFree === true, lsnLvl:lsnLvl(), lsnAuto:lsnAuto(), lsnNote:'', memOn:memOn(), memFacts:memFacts().slice(), aiTyping:false, ttsMode:ttsModeNow(), ttsVoice:ttsVoiceNow(), ttsNote:'', ttsBusy:false, aiOn:aiReadyNow(), aiProvider:aiProviderNow(), aiModel:AICFG.model || 'claude-haiku-5-5', aiTab:aiProviderNow(), aliOn:!!aliCfg().key, aliKeyInput:'', aliWsInput:aliCfg().ws || '', aliModelInput:aliCfg().model || 'qwen-flash', aliNote:'', aliTesting:false, aiTesting:false, syncTesting:false, frTesting:false, asrMode:asrModeNow(), asrBusy:false, aiKeyInput:'', aiNote:'', aiMode:!HAS_SCRIPTS, aim:[], aiBusy:false, aiErr:'', aiInput:'', aiListen:false, aiAlts:[], aiScn:-1, syncOn:!!SYNCCFG.token, syncAt:SYNCCFG.at || 0, syncInput:'', syncBusy:false, syncMsg:'', syncBad:false,
       lmode:'dict', dclip:0, drecent:[], dplays:0, drate:1, dmin:0, drung:null, gm:{ view:'hub' }, dtyped:'', dchecked:false, dmarks:[], dreveal:0, mtyped:'', mchecked:false, mbusy:false, mres:null, merr:'', mpeek:0, mmix:false, mbest:{},
@@ -1787,13 +1787,38 @@
       scn ? 'Role-play setting: ' + scn.title + '. Goals for the learner: ' + scn.goals.join('; ') + '. Stay in this setting and play the other person.' : 'Free chat: pick an everyday topic (food, family, school, weather, plans) and keep it simple.',
       'After each learner message, also judge it. Say "ok" if it is natural and understandable Mandarin. Say "fix" if it has a grammar, word choice or naturalness problem: then give the corrected sentence in Chinese (' + (up ? known + ' words, or a ' + nextN + ' word if it really helps' : known + ' words') + ') and a one-sentence reason in simple English. ' + (up ? 'Using a ' + nextN + ' word is never a mistake. ' : '') + 'Do not nitpick: only fix real problems. If the learner writes English, give "fix" with the Chinese they could say. The learner message may come from speech recognition and contain wrong characters: if it does not make sense, ask them to say it again as the reply.',
       aiMisPrompt(mis),
-      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"],' + (mis && !mis.fin && (mis.g.length || mis.w.length) ? '"used":["<labels, see above, or leave the list empty>"],' : '') + '"suggest":{"zh":"<suggested learner reply>","en":"<English>"}}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
+      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"]' + (mis && !mis.fin && (mis.g.length || mis.w.length) ? ',"used":["<labels, see above, or leave the list empty>"]' : '') + '}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
       'About "understood": it is about your PREVIOUS reply. Say true if the learner\'s message answers or reacts sensibly to it. Say false if the message shows they misheard or misunderstood it (an answer to a different question, or something unrelated), or if they ask you to repeat it. Say null if there was no previous reply or the learner only greeted you.',
       memOn() ? 'About "remember": if the learner just told you a lasting, everyday fact about themselves (a hobby, a food they like, a pet, a place, a plan, the kind of work they do), put it in "remember" as a short English phrase such as "learner likes hiking". At most one per reply, only what the learner actually said, never anything about health, money, politics, religion, documents or other sensitive matters. Otherwise use an empty list.' : 'Always use an empty list for "remember".',
       memOn() && memFacts().length ? 'Things the learner told you in earlier chats (use at most one, only when it fits naturally, never invent details, and never say that you remember): ' + memFacts().slice(-12).map(f => f.t).join('; ') + '.' : '',,
-      'Also always add "suggest":{"zh":"<one natural, short reply (about 12 characters or fewer) the learner could say next to answer you, ' + (up ? known + ' words or at most one ' + nextN + ' word' : known + ' words') + ', no pinyin>","en":"<its English meaning>"} so a beginner who is stuck can see what to say. Use 我叫… when giving a name.'
     ].filter(Boolean).join('\n');
   };
+  // A suggested reply is made only when the learner asks for one (7 Dec: taking it out of every reply makes Mingming answer sooner)
+  const aiSugSystem = () => {
+    const up = Object.keys(PV).length > 0;
+    return ['You help an adult beginner who is studying HSK ' + TOPL + ' and is stuck in a Mandarin conversation with Mingming.',
+      'Give ONE natural, short reply (about 12 characters or fewer) that the learner could say next to answer Mingming\'s last line. Use only words from this ' + KNOWN_LISTS + ' list' + (up ? ' (or at most one ' + 'HSK ' + (TOPL + 1) + ' word)' : '') + ': ' + KB_KEYS.join(' ') + '. No pinyin. Use 我叫… when giving a name.',
+      'Reply with JSON only: {"zh":"<the reply>","en":"<its English meaning>"}'].join('\n');
+  };
+  async function aiSugCall(aim, scn) {
+    if (typeof window.SHANLU_SUG_FAKE === 'function') return window.SHANLU_SUG_FAKE(aim);   // tests
+    const user = (scn ? 'The setting: ' + scn + '\n' : '') + 'The conversation so far:\n' + aim.slice(-8).filter(m => m && m.zh).map(m => (m.who === 'ai' ? 'Mingming: ' : 'Learner: ') + m.zh).join('\n');
+    if (aiProviderNow() === 'alibaba') {
+      const body = { model:aliCfg().model || 'qwen-flash', max_tokens:120, messages:[{ role:'system', content:aiSugSystem() }, { role:'user', content:user }], response_format:{ type:'json_object' } };
+      const t = aiText(await aliPost(body, 'chat')); const i = t.indexOf('{'), j = t.lastIndexOf('}');
+      return JSON.parse(t.slice(i, j + 1));
+    }
+    const res = await fetch('https://api.anthropic.com/v1/messages', { method:'POST',
+      headers:{ 'x-api-key':AICFG.key, 'anthropic-version':'2023-06-01', 'anthropic-dangerous-direct-browser-access':'true', 'content-type':'application/json' },
+      body:JSON.stringify({ model:AICFG.model || 'claude-haiku-5-5', max_tokens:120, system:aiSugSystem(), messages:[{ role:'user', content:user }] }) });
+    if (!res.ok) throw new Error('the AI service answered ' + res.status);
+    const d = await res.json(); const t = (d.content || []).filter(b => b.type === 'text').map(b => b.text).join(''); const i = t.indexOf('{'), j = t.lastIndexOf('}');
+    return JSON.parse(t.slice(i, j + 1));
+  }
+  // How long a pause the microphone waits through before it stops by itself (7 Dec: it cut Alvin off while he was thinking). AICFG.pause:
+  // quick 1.5 s, relaxed 3 s (the default), tap = never by itself (tap the button when you are done; 30 s at most for Qwen, 60 s otherwise).
+  const MIC_PAUSE = { quick:1500, relaxed:3000, tap:0 };
+  const micPause = () => (Object.prototype.hasOwnProperty.call(MIC_PAUSE, AICFG.pause) ? MIC_PAUSE[AICFG.pause] : MIC_PAUSE.relaxed);
   const aiParse = (text) => {
     const i = text.indexOf('{'), j = text.lastIndexOf('}');
     if (i < 0 || j < i) throw new Error('The reply was not in the expected format.');
@@ -3096,6 +3121,7 @@
         try { a.currentTime = 0; } catch (e) {}
         await a.play();
         this.ttsOpen = true;
+        if (/^aim/.test(String(key)) && this.state.aiTime && this.state.aiTime.voice == null) this.setState({ aiTime:Object.assign({}, this.state.aiTime, { voice:Math.round((Date.now() - t0) / 100) / 10 }) });
         if (tok === this.ttsTok) this.setState({ ttsBusy:false });
       } catch (e) {
         if (tok !== this.ttsTok) return;
@@ -3611,7 +3637,10 @@
       try {
         const mis0 = this.state.aiMis; const fin = mis0 && mis0.fin ? finAll()[mis0.fin] : null;   // a chapter finale plays its own situation
         if (fin && shown.length && shown[shown.length - 1].who === 'me') this.finJudge(shown);   // the goal check runs beside the reply
+        const tR = Date.now();
         const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0);
+        const asrT = this.aiTasr != null ? this.aiTasr : null; this.aiTasr = null;
+        this.setState({ aiTime:{ asr:asrT, reply:Math.round((Date.now() - tR) / 100) / 10, voice:null } });
         const p = out.parsed; const toks = segHsk(p.zh);
         let sug = null;
         if (p.sug) { const st = segHsk(p.sug.zh); if (!aiOutside(st).length && aiPinyin(st)) sug = { zh:p.sug.zh, en:p.sug.en, py:aiPinyin(st), open:false }; }   // only suggest what the site can show with pinyin
@@ -3754,7 +3783,7 @@
             if (res.isFinal) { const c = aiBestGuess(res, hint); fin += c.text; finals++; alts = c.others; } else if (res[0]) interim += res[0].transcript;
           }
           this.setState({ aiInput:fin + interim, aiAlts:finals === 1 && !interim ? alts : [] });
-          clearTimeout(silence); silence = setTimeout(done, interim ? 3000 : 1800);   // stop on its own after a natural pause
+          clearTimeout(silence); const pm = micPause(); if (pm) silence = setTimeout(done, interim ? pm + 1200 : pm);   // stop on its own after a natural pause (not at all in tap mode)
         };
         r.onerror = (ev) => {
           clearTimeout(silence); clearTimeout(cap);
@@ -3765,7 +3794,7 @@
         r.onend = () => { clearTimeout(silence); clearTimeout(cap); this.setState({ aiListen:false }); this.aiAutoSend(); };
         this.setState({ aiListen:true, aiErr:'', aiAlts:[] });
         r.start();
-        cap = setTimeout(done, 20000);
+        cap = setTimeout(done, micPause() ? 20000 : 60000);
       } catch (e) { this.setState({ aiListen:false, aiErr:'The microphone could not start. Type instead.' }); }
     };
     // listening level: Mingming's lines get faster and longer when you keep up, and easier when you do not
@@ -3804,6 +3833,10 @@
         if (!S.handsFree || S.screen !== 'speak' || S.aim.length !== n || S.aiBusy || S.aiListen || S.asrBusy || !S.aiOn || !this.voiceOnlyOn()) return;
         this.aiMic(true);
       }, 500);
+    };
+    aiPauseToggle = () => {
+      const order = ['quick', 'relaxed', 'tap']; const cur = order.indexOf(AICFG.pause) >= 0 ? AICFG.pause : 'relaxed';
+      AICFG.pause = order[(order.indexOf(cur) + 1) % 3]; saveAiCfg(); this.setState({ micPauseK:AICFG.pause });
     };
     aiHfToggle = () => {
       AICFG.handsFree = !this.state.handsFree; saveAiCfg(); prefSet('handsFree', !!AICFG.handsFree); this.setState({ handsFree:!!AICFG.handsFree });
@@ -3937,7 +3970,20 @@
     };
     setTtsVoice = (v) => { AICFG.ttsVoice = v; saveAiCfg(); prefSet('ttsVoice', v); this.setState({ ttsVoice:ttsVoiceNow() }); if (ttsModeNow() === 'qwen') this.sayAi('你好，我是明明。我们说中文吧。', 'ttsdemo'); };
     aiPickAlt = (t) => { this.setState({ aiInput:t, aiAlts:[] }); };
-    aiShowSug = () => { const a = this.state.aim.slice(); const i = a.length - 1; if (i < 0 || !a[i].sug) return; a[i] = Object.assign({}, a[i], { sug:Object.assign({}, a[i].sug, { open:true }) }); this.setState({ aim:a }); };
+    aiShowSug = async () => {
+      const a0 = this.state.aim; const i = a0.length - 1; if (i < 0 || a0[i].who !== 'ai') return;
+      const open = (sug) => { const a = this.state.aim.slice(); if (a.length - 1 !== i) return; a[i] = Object.assign({}, a[i], { sug:Object.assign({}, sug, { open:true }) }); this.setState({ aim:a, aiSugBusy:false }); };
+      if (a0[i].sug) { open(a0[i].sug); return; }
+      if (this.state.aiSugBusy) return;
+      this.setState({ aiSugBusy:true, aiErr:'' });   // made only now, when asked for (see aiSugCall)
+      try {
+        const S = this.state; const m = S.aiMis; const f = m && m.fin ? finAll()[m.fin] : null;
+        const o = await aiSugCall(a0, f ? f.sit : S.aiScn >= 0 && SCEN[S.aiScn] ? SCEN[S.aiScn].title : '');
+        const zh = String((o && o.zh) || '').trim(); const st = segHsk(zh); const py = zh && aiPinyin(st);
+        if (!py) throw new Error('no suggestion');
+        open({ zh, en:String((o && o.en) || ''), py });
+      } catch (e) { this.setState({ aiSugBusy:false, aiErr:'I could not make a suggestion just now. Tap Suggest a reply to try again.' }); }
+    };
     aiUseSug = () => { const a = this.state.aim; const m = a[a.length - 1]; if (m && m.sug) this.setState({ aiInput:m.sug.zh }); };
     aiSimpler = () => {
       const a = this.state.aim.slice(), i = a.length - 1;
@@ -4051,7 +4097,9 @@
           if (total < rate * 0.2) { this.setState({ [LK]:false, [EK]:'That was too short. Tap Speak and say a whole sentence.' }); return; }
           this.setState({ [LK]:false, asrBusy:true });
           try {
+            const tA = Date.now();
             const text = await aliTranscribe(wavBase64(to16k(pcm, rate), 16000));
+            if (!wr) this.aiTasr = Math.round((Date.now() - tA) / 100) / 10;   // for the "Last turn" timing line in the chat
             const miss = text ? '' : 'I could not make out any words. Try again a little closer to the microphone.';
             if (wr) { if (!this.state.qchecked) this.setState({ qtyped:((this.state.qtyped || '').trim() ? this.state.qtyped.trim() + ' ' : '') + text, asrBusy:false, qerr:miss }); else this.setState({ asrBusy:false }); }
             else { this.setState({ aiInput:text, asrBusy:false, aiAlts:[], aiErr:miss }); this.aiAutoSend(); }
@@ -4062,7 +4110,8 @@
           an.getFloatTimeDomainData(buf); let sum = 0; for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
           const now = Date.now();
           if (Math.sqrt(sum / buf.length) > 0.02) { heard = true; lastVoice = now; }
-          if ((heard && now - lastVoice > 1500) || now - t0 > 30000 || (!heard && now - t0 > (auto ? 12000 : 8000))) stop(false);
+          const pm = micPause();
+          if ((pm && heard && now - lastVoice > pm) || now - t0 > 30000 || (!heard && now - t0 > (auto ? 12000 : 8000) && pm)) stop(false);
         }, 100);
         this.recStop = stop;
         this.setState({ [LK]:true, [EK]:'', aiAlts:[] });
@@ -5574,7 +5623,7 @@
         r.onresult = (e) => {
           let t = ''; for (let i = 0; i < e.results.length; i++) if (e.results[i][0]) t += e.results[i][0].transcript;
           if (!this.state.qchecked) this.setState({ qtyped:(before ? before + ' ' : '') + t });
-          clearTimeout(silence); silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, 1800);
+          clearTimeout(silence); const pm = micPause(); if (pm) silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, pm);
         };
         r.onerror = (ev) => { const err = ev && ev.error; if (err !== 'no-speech' && err !== 'aborted') this.setState({ qerr:'The microphone did not work. Check the browser permission, or type instead.' }); };
         r.onend = () => { clearTimeout(silence); clearTimeout(cap); this.wrRecog = null; this.setState({ wrListen:false }); };
@@ -5740,7 +5789,7 @@
         const r = new SR(); this.spkRecog = r; let said = '', ended = false;
         r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
         let silence = null; const cap = setTimeout(() => { try { r.stop(); } catch (e) {} }, 20000);
-        r.onresult = (e) => { let t = ''; for (let i = 0; i < e.results.length; i++) if (e.results[i][0]) t += e.results[i][0].transcript; said = t; clearTimeout(silence); silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, 1600); };
+        r.onresult = (e) => { let t = ''; for (let i = 0; i < e.results.length; i++) if (e.results[i][0]) t += e.results[i][0].transcript; said = t; clearTimeout(silence); const pm = micPause(); if (pm) silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, pm); };
         r.onerror = (ev) => { const err = ev && ev.error; if (err !== 'no-speech' && err !== 'aborted') { ended = true; this.spkPut(ctx, { st:'idle', err:'The microphone did not work. Check the browser permission for this site.' }); } };
         r.onend = () => { clearTimeout(silence); clearTimeout(cap); this.spkRecog = null; this.spkStopRec = null; if (ended) return; ended = true;
           if (this.spkNow(ctx).k !== ctx.k) return;
@@ -5789,7 +5838,8 @@
           an.getFloatTimeDomainData(buf); let sum = 0; for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
           const now = Date.now();
           if (Math.sqrt(sum / buf.length) > 0.02) { heard = true; lastVoice = now; }
-          if ((heard && now - lastVoice > 1500) || now - t0 > 30000 || (!heard && now - t0 > 10000)) stop(false);
+          const pm = micPause();
+          if ((pm && heard && now - lastVoice > pm) || now - t0 > 30000 || (!heard && now - t0 > 10000 && pm)) stop(false);
         }, 100);
         this.spkStopRec = stop;
         this.spkPut(ctx, { st:'rec', err:'' });
@@ -7617,7 +7667,7 @@
       const finU = mis && mis.fin ? mis.fin : '', fin = finU ? finAll()[finU] : null, finHit = finU ? finUnitOf(finU) : null, finN = fin ? mis.f.filter(x => x.ok).length : 0;
       const fw = S.finWon && finAll()[S.finWon.uid] ? S.finWon : null, fwF = fw ? finAll()[fw.uid] : null;
       const lastM = S.aim[S.aim.length - 1];
-      const sg = lastM && lastM.who === 'ai' && lastM.sug && !S.aiBusy ? lastM.sug : null;
+      const sgOk = lastM && lastM.who === 'ai' && !S.aiBusy; const sg = sgOk && lastM.sug ? lastM.sug : null;
       return {
         retOpts:[[0.9, '90% (recommended)'], [0.85, '85%'], [0.8, '80%']].map(o => ({ label:o[1], cls:Math.abs(retention() - o[0]) < 0.001 ? 'on' : '', fn:() => this.setRetention(o[0]) })),
         tonesLabel:tonesOptional() ? 'Optional (beginner)' : 'Required', stRevSum:'Recall target ' + Math.round(retention() * 100) + '% · tones ' + (tonesOptional() ? 'optional' : 'required'), tonesCls:tonesOptional() ? '' : 'on', toggleTones:this.toggleTones,
@@ -7641,7 +7691,7 @@
         aiVo:vo, aiNotVo:!vo, aiVoToggleLabel:vo ? 'Type instead' : 'Voice only', aiVoToggle:this.aiVoToggle, aiCanVo:hasMic0,
         ttsOpts:[['qwen', 'Alibaba Qwen voice (needs an Alibaba key or the group\'s shared AI)'], ['browser', 'This browser\'s own voice']].map(o => ({ label:o[1], cls:S.ttsMode === o[0] ? 'on' : '', fn:() => this.setTtsMode(o[0]) })),
         ttsVoiceOpts:TTS_VOICES.map(v => ({ label:v[1], cls:S.ttsVoice === v[0] ? 'on' : '', fn:() => this.setTtsVoice(v[0]) })), ttsIsQwen:S.ttsMode === 'qwen',
-        sugClosed:!!sg && !sg.open, sugOpen:!!sg && sg.open, sugZh:sg ? sg.zh : '', sugPy:sg ? sg.py : '', sugEn:sg ? sg.en : '',
+        sugClosed:!!sgOk && !(sg && sg.open), sugOpen:!!sg && sg.open, sugBtn:S.aiSugBusy ? 'Thinking…' : 'Suggest a reply', sugZh:sg ? sg.zh : '', sugPy:sg ? sg.py : '', sugEn:sg ? sg.en : '',
         hasAlts:S.aiAlts.length > 0, altList:S.aiAlts.map(t => ({ t, fn:() => this.aiPickAlt(t) })), sugShow:this.aiShowSug, sugUse:this.aiUseSug, sugPc:S.playing === 'sug' ? 'on' : '', sugPlay:() => sg && this.sayAi(sg.zh, 'sug'),
         scriptMode:!aiEff, aiModeOn:aiEff, scriptCls:aiEff ? '' : 'on', aiCls:aiEff ? 'on' : '', hasModeSwitch:HAS_SCRIPTS,
         setScript:() => this.setAiMode(false), setAi:() => this.setAiMode(true),
@@ -7657,7 +7707,9 @@
         aiMisHasOpen:!!mo, aiMisOpenZh:mo ? (mo.ex || mo.zh) : '', aiMisOpenPy:mo ? mo.py : '', aiMisOpenEn:mo ? (mo.t ? mo.t + (mo.en ? ' · ' + mo.en : '') : mo.en) : '', aiMisOpenTag:mo ? (mo.t ? 'Grammar · for example' : 'Word') + (mo.ok ? ' · used' : '') : '',
         aiNoKey:aiEff && !S.aiOn, aiReady:aiEff && S.aiOn, aiMsgs:msgs, aiBusy:S.aiBusy, aiErr:S.aiErr, hasAiErr:!!S.aiErr,
         aiInput:S.aiInput, onAiInput:(e) => this.setState({ aiInput:e.target.value }), onAiKey:(e) => { if (e.key === 'Enter') this.aiSend(); },
-        aiSend:this.aiSend, aiMic:this.aiMic, aiHasMic:hasMic, aiNoMic:!hasMic, aiMicLabel:S.asrBusy ? 'Transcribing…' : (S.aiListen ? 'Listening… tap to stop' : 'Speak'), aiMicCls:S.aiListen ? 'on' : (vo ? 'pri' : ''),
+        aiSend:this.aiSend, aiMic:this.aiMic, aiHasMic:hasMic, aiNoMic:!hasMic, aiMicLabel:S.asrBusy ? 'Transcribing…' : (S.aiListen ? (micPause() ? 'Listening… tap to stop' : 'Listening… tap when done') : 'Speak'),
+        aiPauseLabel:'Mic waits: ' + ({ quick:'1.5 s', relaxed:'3 s', tap:'until you tap' })[Object.prototype.hasOwnProperty.call(MIC_PAUSE, AICFG.pause) ? AICFG.pause : 'relaxed'], aiPauseToggle:this.aiPauseToggle,
+        aiTimeLine:S.aiTime ? 'Last turn: ' + [S.aiTime.asr != null ? 'words ' + S.aiTime.asr + ' s' : '', S.aiTime.reply != null ? 'reply ' + S.aiTime.reply + ' s' : '', S.aiTime.voice != null ? 'voice ' + S.aiTime.voice + ' s' : ''].filter(Boolean).join(' · ') : '', hasAiTime:!!S.aiTime, aiMicCls:S.aiListen ? 'on' : (vo ? 'pri' : ''),
         aiScnList:[{ title:'Free chat', sub:'Anything simple', cls:S.aiScn === -1 ? 'cur' : '', img:scnImg(SSCN.free), fn:() => { this.setState({ aiPick:false }); this.aiStart(-1); } }].concat(AISCN.map((x, i) => ({ x, i })).filter(o => !o.x.bad).map(({ x, i }) => ({ title:x.title, sub:x.sub, cls:S.aiScn === i ? 'cur' : '', img:scnImg(scnArt(x)), fn:() => { this.setState({ aiPick:false }); this.aiStart(i); } }))),
         aiToday:(S.aiDays[ymd(new Date())] || 0) + ' messages today · ' + (S.aiProvider === 'alibaba' ? 'Qwen' : 'Claude'), aiSimpler:this.aiSimpler,
         aiSet:!!AICFG.key, aiUnset:!AICFG.key, aiKeyInput:S.aiKeyInput, onAiKeyInput:(e) => this.setState({ aiKeyInput:e.target.value }), aiSaveKey:this.aiSaveKey, aiRemoveKey:this.aiRemoveKey,
