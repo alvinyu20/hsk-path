@@ -1,6 +1,6 @@
 /* Browser test (4 Dec): S3 missions in the AI chat and S4 Say the sentence in Review.
  * S3: a chat picks 2 grammar points you have passed and 4 words you have learned; the system prompt asks Mingming to steer towards them; a
- *     grammar point ticks only when the AI lists it as used AND its pattern is in what you said; a word ticks when you said it; a reply said
+ *     grammar point ticks only when a separate check quotes it from what you said (7 Dec; it was the chat reply's "used" AND the pattern); a word ticks when you said it; a reply said
  *     with the suggestion open does not count; coins and the grammar point's writing memory move. (window.SHANLU_AI_FAKE plays Mingming.)
  * S4: Strong words get Say the sentence cards (at most 5 a day): English only, hints, Say it in Check's spot, the first try is the grade,
  *     Try again is practice, Not now skips without a grade. (window.SHANLU_SPK_FAKE stands in for the recogniser.) Fits 390x763.
@@ -17,7 +17,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const ctx = await browser.newContext({ viewport: { width: 390, height: 763 }, isMobile: true, hasTouch: true });
   await ctx.addInitScript(() => {
     window.SHANLU_MUTE_SFX = true;
-    window.__sys = []; window.__used = [];
+    window.__sys = []; window.__used = []; window.__mj = []; window.__mjCalls = [];
+    window.SHANLU_MIS_JUDGE = async (points, line) => { window.__mjCalls.push({ points, line }); return window.__mj; };
     window.SHANLU_AI_FAKE = async (hist, sys) => { window.__sys.push(sys); return JSON.stringify({ reply: { zh: '你好！你今天做什么？', en: 'Hi! What are you doing today?' }, feedback: window.__fb || { level: 'ok', better: '', why: '', understood: null }, remember: [], used: window.__used, suggest: { zh: '我在家。', en: 'I am at home.' } }); };
   });
   const page = await ctx.newPage();
@@ -38,22 +39,24 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const bank = await page.evaluate(() => window.HSK1_WORDS.reduce((o, w) => { o[w.zh] = w.pos; return o; }, {}));
   check(mis.w.every(w => ['n', 'v', 'adj'].indexOf(bank[w.zh]) >= 0), 'the words are nouns, verbs or adjectives (no numbers or measure words)');
   const sys0 = await page.evaluate(() => window.__sys[0]);
-  check(sys0.includes('Practice mission') && sys0.includes('G1 = the grammar point "' + mis.g[0].t + '"') && sys0.includes('W4 = the word ' + mis.w[3].zh) && /"used"/.test(sys0), 'the system prompt carries the mission and asks for "used"');
+  check(sys0.includes('Practice mission') && sys0.includes('G1 = the grammar point "' + mis.g[0].t + '"') && sys0.includes('W4 = the word ' + mis.w[3].zh) && !/"used"/.test(sys0) && sys0.includes('Still to use: G1, G2, W1, W2, W3, W4'), 'the system prompt carries the mission and what is still to use (no "used" any more: a separate check decides grammar, 7 Dec)');
   check(await page.locator('.mis-chip').count() === 6 && /0 of 6/.test(await page.locator('.mis').innerText()), 'the mission strip shows 6 chips, 0 of 6 used');
   await page.locator('.mis-chip').first().click();
   check((await page.locator('.mis-d').innerText()).includes(mis.g[0].ex), 'tapping a grammar chip shows an example of it');
-  const send = async (text, used) => { await page.evaluate(([t, u]) => { window.__used = u; window.shanlu.setState({ aiInput: t }); window.shanlu.aiSend(); }, [text, used]); await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 }); await page.waitForTimeout(60); };
+  const send = async (text, mj) => { await page.evaluate(([t, u]) => { window.__mj = u; window.shanlu.setState({ aiInput: t }); window.shanlu.aiSend(); }, [text, mj]); await page.waitForFunction(() => !window.shanlu.state.aiBusy, null, { timeout: 5000 }); await page.waitForTimeout(60); };
   const xp0 = (await S()).xp;
-  await send('我不知道。', ['G1']);
-  check(!(await S()).aiMis.g[0].ok, 'the AI saying G1 is not enough when its pattern is not in what you said');
+  await send('我不知道。', [{ point: 1, quote: mis.g[0].ex }]);
+  check(!(await S()).aiMis.g[0].ok, 'the check saying G1 is not enough when its quote is not in what you said');
+  await send('好的。', [{ point: 1, quote: '好的' }]);
+  check(!(await S()).aiMis.g[0].ok, 'nor is a bare 好的, even quoted');
   await send(mis.g[0].ex, []);
-  check(!(await S()).aiMis.g[0].ok, 'nor is the pattern without the AI saying you used it right');
+  check(!(await S()).aiMis.g[0].ok, 'nor is the pattern without the check saying you used it right');
   const gw0 = ((await S()).gpt[mis.g[0].id] || {}).wok || 0;
-  await send('我说' + mis.w[0].zh + '。' + mis.g[0].ex, ['G1']);
+  await send('我说' + mis.w[0].zh + '。' + mis.g[0].ex, [{ point: 1, quote: mis.g[0].ex }]);
   st = await S();
   check(st.aiMis.g[0].ok && st.aiMis.w[0].ok && /2 of 6/.test(await page.locator('.mis').innerText()), 'with both, the grammar point ticks; the word you said ticks too');
   check(((st.gpt[mis.g[0].id] || {}).wok || 0) === gw0 + 1, 'the grammar point counts as a right "write it" in its own memory');
-  check(st.xp - xp0 === 2 * 3 + 5 + 2, 'coins: 2 for each message, 5 for the grammar point, 2 for the word (' + (st.xp - xp0) + ')');
+  check(st.xp - xp0 === 2 * 4 + 5 + 2, 'coins: 2 for each message, 5 for the grammar point, 2 for the word (' + (st.xp - xp0) + ')');
   check(/Mission: you used/.test(await page.locator('.msgs').innerText()), 'your line says what it used');
   await page.evaluate(() => { window.__fb = { level: 'fix', better: '我想喝茶。', why: 'x', understood: true }; });
   await send('我' + mis.w[1].zh + '。', []);
@@ -62,7 +65,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await send('我' + mis.w[1].zh + '。', []);
   check(!(await S()).aiMis.w[1].ok, 'a reply said with the suggested reply open does not count');
   const xp1 = (await S()).xp;
-  await send(mis.w.slice(1).map(w => w.zh).join('，') + '。' + mis.g[1].ex, ['G2']);
+  const mj = await page.evaluate(() => window.__mjCalls[window.__mjCalls.length - 1]);
+  check(mj && mj.points.length === 1 && mj.points[0].n === 2, 'once G1 is done, only G2 goes to the check');
+  await send(mis.w.slice(1).map(w => w.zh).join('，') + '。' + mis.g[1].ex, [2]);
   st = await S();
   check(st.aiMis.g.concat(st.aiMis.w).every(x => x.ok) && st.xp - xp1 === 2 + 5 + 3 * 2 + 10, 'all six used: +10 more (' + (st.xp - xp1) + ')');
   await page.locator('.mis-off').click();

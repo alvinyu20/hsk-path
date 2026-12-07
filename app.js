@@ -1563,9 +1563,18 @@
     'You check a short Mandarin role-play. Lines are numbered; N = the native speaker, L = the learner, H = the learner repeating a hint (H lines never count). The learner has three goals.',
     'A goal counts only when ONE learner line (L) itself clearly does what the goal says, in Chinese, with the meaning there. Small grammar or word mistakes, and recogniser slips (characters that sound the same), are fine.',
     'These do NOT count: the native speaker doing it; a bare yes / no / 好 / 对 / 是 answer to the native speaker\'s question; English or pinyin; only hinting at it. A goal that names a thing (a price, a number, a time, a name, a place, a reason, a pattern such as 把) needs that thing actually in the learner\'s line.',
+    '我不知道 / I do not know, 没关系, 谢谢, 好的 (however often repeated) and echoing the native speaker\'s words back without adding anything do NOT do any goal. The quote must itself contain the words that do the goal: for "at least" or "all" a word like 至少 / 都 / 所有; for "because" 因为; for a number, age or amount the number itself.',
     'When unsure, leave the goal out.',
     'Reply with JSON only: {"done":[{"goal":<1, 2 or 3>,"line":<the line number>,"quote":"<the exact words from that line that do it>"}]}, an empty list if none.'
   ].join('\n');
+  // What the app checks itself, whatever the judge says (7 Dec, after the real-AI check: 我不知道 ticked "Say a number or an age" and 好的好的
+  // ticked "Say you will take it or not"): a quote that is only filler (好 / 对 / 是 / 嗯 / 谢谢 / 我不知道 …) never counts, and a goal about a
+  // number, an age, an amount or a fraction needs a number in the quote.
+  const BARE_PHRASES = /不知道|没关系|不客气|谢谢|好的|可以|没问题|当然|是的|对的|好吧/g, BARE_CHARS = /[好对是嗯啊吧呢了哦噢行我也的呀嘛]/g;
+  const bareQuote = (q) => !String(q || '').replace(BARE_PHRASES, '').replace(BARE_CHARS, '');
+  const GOAL_NUM = /\b(how many|a number|an age|how heavy|how much it weighs|a fraction|percentage)\b/i;
+  const HAS_NUM = /[0-9一二两三四五六七八九十百千万几半%％]|分之/;
+  const quoteOk = (goal, q) => !bareQuote(q) && (!GOAL_NUM.test(goal) || HAS_NUM.test(q));
   const finNorm = (t) => String(t || '').replace(/[^一-鿿0-9a-zA-Z]/g, '');
   // lines: [{me, hint, zh}] in order. Returns [{goal (1-3), at (index into lines)}], only where the quote is in a learner line.
   async function finJudgeAI(goals, lines) {
@@ -1584,8 +1593,40 @@
       const at = obj ? parseInt(x.line, 10) - 1 : lines.length - 1;
       const l = lines[at];
       if (!(g >= 1 && g <= 3) || !l || !l.me || l.hint) return;
-      if (obj) { const q = finNorm(x.quote); if (q.length < 2 || finNorm(l.zh).indexOf(q) < 0) return; }
+      const q = finNorm(obj ? x.quote : l.zh);
+      if (obj && (q.length < 2 || finNorm(l.zh).indexOf(q) < 0)) return;
+      if (!quoteOk(goals[g - 1] || '', q)) return;
       res.push({ goal:g, at });
+    });
+    return res;
+  }
+
+  // Chat missions (S3), second version (7 Dec, after the real-AI check): the chat reply's own "used" missed grammar points the learner said
+  // (只会, 七点做早餐) and the browser pattern missed a few right uses (time and place before the verb). Now a separate short check, like the finale
+  // judge, looks at the learner's latest line beside each reply. It must quote the words that use the point, and the app checks the quote is in
+  // that line. Words still tick by themselves (the word is in what you said, and the correction kept it).
+  const MIS_JUDGE_SYSTEM = [
+    'You check one line a learner of Mandarin said in a conversation. You get the grammar points the learner is practising (numbered, each with an example) and the line before it from the native speaker for context.',
+    'A point counts only when the learner\'s line itself uses that grammar point correctly, with its meaning (small mistakes elsewhere in the line are fine). Characters that only look like the point do not count: 常 inside 非常 is not 常 "often", 要 in 要不 is not 要 "want", a pattern word that the native speaker said and the learner did not repeat does not count.',
+    'When unsure, leave it out.',
+    'Reply with JSON only: {"done":[{"point":<1 or 2>,"quote":"<the exact words from the learner\'s line that use it>"}]}, an empty list if none.'
+  ].join('\n');
+  // points: [{t, ex}] (the open ones keep their number: 1 or 2), prev: Mingming's line before, line: the learner's line. Returns [point numbers].
+  async function misJudgeAI(points, prev, line) {
+    let out;
+    if (typeof window.SHANLU_MIS_JUDGE === 'function') out = await window.SHANLU_MIS_JUDGE(points, line);   // tests: [{point, quote}] or bare numbers (= the whole line)
+    else {
+      const user = 'Grammar points:\n' + points.map(p => p.n + '. ' + p.t + ' (example: ' + p.ex + ')').join('\n') + '\n\nNative speaker: ' + (prev || '(none)') + '\nLearner: ' + line;
+      const o = await aiJson(MIS_JUDGE_SYSTEM, user, 160, 'grammar');
+      out = Array.isArray(o.done) ? o.done : [];
+    }
+    const res = [];
+    (out || []).forEach(x => {
+      const obj = typeof x === 'object' && x; const n = parseInt(obj ? x.point : x, 10);
+      if (!points.some(p => p.n === n) || res.indexOf(n) >= 0) return;
+      const q = finNorm(obj ? x.quote : line);
+      if (q.length < 1 || finNorm(line).indexOf(q) < 0 || bareQuote(q)) return;
+      res.push(n);
     });
     return res;
   }
@@ -1792,9 +1833,11 @@
     if (mis && mis.fin) return aiFinPrompt(mis);
     if (!mis || (!mis.g.length && !mis.w.length)) return '';
     const items = mis.g.map((g, i) => 'G' + (i + 1) + ' = the grammar point "' + g.t + '" (for example: ' + g.ex + ')').concat(mis.w.map((w, i) => 'W' + (i + 1) + ' = the word ' + w.zh + ' (' + w.en + ')'));
+    const open = mis.g.map((g, i) => (g.ok ? '' : 'G' + (i + 1))).concat(mis.w.map((w, i) => (w.ok ? '' : 'W' + (i + 1)))).filter(Boolean);
+    // 7 Dec (real-AI check): she never invited the grammar points, and forced words with odd questions (您有爱人吗？ at a hotel desk)
     return 'Practice mission: the learner wants to use these in their OWN replies during this chat: ' + items.join('; ') + '. ' +
-      'Steer the conversation so the learner gets natural chances to use them: now and then ask a question whose natural answer would use one of them (one at a time), and stay in the setting. Never tell the learner which one to use, never mention the mission, and do not ask a question the learner can answer by just copying your own words. ' +
-      'In the JSON also add "used":["<the labels (G1, G2, W1 ...) that the learner\'s latest message used correctly and naturally>"]; an empty list if none, or if the learner only greeted you.';
+      (open.length ? 'Still to use: ' + open.join(', ') + '. In most replies, ask a question or create a moment whose natural answer would use the next one still to use, the grammar points first (for a grammar point, ask the kind of question that point answers, so the learner can say it with their own words). ' : 'All of them are used: just chat. ') +
+      'Stay in the setting: only steer when it fits the scene, never ask an odd or personal question just to bring a word in, and when one does not fit, move to the next. Never tell the learner which one to use, never mention the mission, and do not ask a question the learner can answer by just copying your own words.';
   };
   const aiSystem = (scn, mis) => {
     const known = KNOWN_LISTS;   // the lists the learner knows
@@ -1808,7 +1851,7 @@
       scn ? 'Role-play setting: ' + scn.title + '. Goals for the learner: ' + scn.goals.join('; ') + '. Stay in this setting and play the other person.' : 'Free chat: pick an everyday topic (food, family, school, weather, plans) and keep it simple.',
       'After each learner message, also judge it. Say "ok" if it is natural and understandable Mandarin. Say "fix" if it has a grammar, word choice or naturalness problem: then give the corrected sentence in Chinese (' + (up ? known + ' words, or a ' + nextN + ' word if it really helps' : known + ' words') + ') and a one-sentence reason in simple English. ' + (up ? 'Using a ' + nextN + ' word is never a mistake. ' : '') + 'Do not nitpick: only fix real problems. If the learner writes English, give "fix" with the Chinese they could say. The learner message may come from speech recognition and contain wrong characters: if it does not make sense, ask them to say it again as the reply.',
       aiMisPrompt(mis),
-      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"]' + (mis && !mis.fin && (mis.g.length || mis.w.length) ? ',"used":["<labels, see above, or leave the list empty>"]' : '') + '}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
+      'Answer with ONLY a JSON object, no other text: {"reply":{"zh":"<your Chinese>","en":"<English translation>"},"feedback":{"level":"ok"|"fix","better":"<corrected Chinese or empty>","why":"<short English reason or empty>","understood":true|false|null},"remember":["<a short English fact, or leave the list empty>"]' + '}. For the very first message of a conversation, set feedback to {"level":"ok","better":"","why":"","understood":null}.',
       'About "understood": it is about your PREVIOUS reply. Say true if the learner\'s message answers or reacts sensibly to it. Say false if the message shows they misheard or misunderstood it (an answer to a different question, or something unrelated), or if they ask you to repeat it. Say null if there was no previous reply or the learner only greeted you.',
       memOn() ? 'About "remember": if the learner just told you a lasting, everyday fact about themselves (a hobby, a food they like, a pet, a place, a plan, the kind of work they do), put it in "remember" as a short English phrase such as "learner likes hiking". At most one per reply, only what the learner actually said, never anything about health, money, politics, religion, documents or other sensitive matters. Otherwise use an empty list.' : 'Always use an empty list for "remember".',
       memOn() && memFacts().length ? 'Things the learner told you in earlier chats (use at most one, only when it fits naturally, never invent details, and never say that you remember): ' + memFacts().slice(-12).map(f => f.t).join('; ') + '.' : '',
@@ -2634,7 +2677,7 @@
         patch = Object.assign({}, patch, { minLog:ml, minDev:md });
         // today's minutes by plan row (Today shows them on a row once it is done): counted where the minutes were earned
         const sc = patch.screen || S.screen;
-        const act = sc === 'review' ? 'review' : sc === 'greview' ? 'grv' : sc === 'path' || sc === 'plesson' || sc === 'passage' || sc === 'grammar' ? 'path' : '';
+        const act = sc === 'review' ? 'review' : sc === 'greview' ? 'grv' : sc === 'path' || sc === 'plesson' || sc === 'passage' || sc === 'grammar' ? 'path' : sc === 'speak' || sc === 'sprint' ? 'speak' : '';
         const dm = patch.dayMin - S.dayMin;
         if (act && dm > 0) { const da = S.dayAct && S.dayAct.d === td ? Object.assign({}, S.dayAct) : { d:td }; da[act] = (da[act] || 0) + dm; patch.dayAct = da; }
       }
@@ -3854,6 +3897,7 @@
       try {
         const mis0 = this.state.aiMis; const fin = mis0 && mis0.fin ? finAll()[mis0.fin] : null;   // a chapter finale plays its own situation
         if (fin && shown.length && shown[shown.length - 1].who === 'me') this.finJudge(shown);   // the goal check runs beside the reply
+        else if (mis0 && mis0.g.some(x => !x.ok) && shown.length && shown[shown.length - 1].who === 'me') this.misJudge(shown);   // so does the missions' grammar check
         const tR = Date.now(); const rateNow = this.lsnRate();
         const early = (zh) => { if (this.vstreamOk(zh)) this.ttsLiveStart(zh, rateNow); };   // her voice starts before the feedback is written
         const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0, early);
@@ -3874,8 +3918,8 @@
           next[next.length - 1] = Object.assign({}, last, { judged:true, fb:p.fb, mem:kept || undefined, mis:mt.said.length ? mt.said : undefined, misF:!!mt.fin });   // the judgement is about the learner's last line
           this.lsnJudge(next[next.length - 2], p.understood);
           if (mt.patch) this.setState(mt.patch);
-          const cl = (this.state.aim || []).filter(x => x.who === 'me').pop();   // keep goals the finale's goal check already marked on this line
-          if (cl && cl.misF && cl.zh === last.zh && cl.mis) { const L = next[next.length - 1]; next[next.length - 1] = Object.assign({}, L, { misF:true, mis:(L.mis || []).concat(cl.mis.filter(t => !(L.mis || []).includes(t))) }); }
+          const cl = (this.state.aim || []).filter(x => x.who === 'me').pop();   // keep what the finale's goal check or the missions' grammar check already marked on this line
+          if (cl && cl.zh === last.zh && cl.mis) { const L = next[next.length - 1]; next[next.length - 1] = Object.assign({}, L, { misF:!!(cl.misF || L.misF), mis:(L.mis || []).concat(cl.mis.filter(t => !(L.mis || []).includes(t))) }); }
         }
         this.setState({ aim:next.concat([msg]), aiBusy:false, memFacts:memFacts().slice() });
         const n = next.length + 1;
@@ -3901,15 +3945,33 @@
       const S = this.state; const mis = S.aiMis; const P = (window.SHANLU_GSPOTS || {}).pats || {}; const sp = window.ShanluSpeak;
       if (mis && mis.fin) return this.finTick(me, p);
       if (!mis || !me || me.cmp || !sp) return { said:[], patch:null };   // me.cmp: the suggested reply was open for this turn
-      const used = (p.used || []).map(x => String(x).toUpperCase().trim());
       const text = me.zh || ''; const better = p.fb && p.fb.better ? p.fb.better : '';
       const said = []; let gain = 0;
-      const g = mis.g.map((x, i) => { if (x.ok || used.indexOf('G' + (i + 1)) < 0 || !sp.gram(P[x.id], text)) return x; said.push(x.t); gain += 5; this.gptRecord(x.id, 'w', true, 'good'); return Object.assign({}, x, { ok:true }); });
-      const w = mis.w.map(x => { if (x.ok || text.indexOf(x.zh) < 0 || (better && better.indexOf(x.zh) < 0)) return x; said.push(x.zh); gain += 2; return Object.assign({}, x, { ok:true }); });
+      const w = mis.w.map(x => { if (x.ok || text.indexOf(x.zh) < 0 || (better && better.indexOf(x.zh) < 0)) return x; said.push(x.zh); gain += 2; return Object.assign({}, x, { ok:true }); });   // (grammar points: misJudge)
       if (!said.length) return { said, patch:null };
+      const g = this.state.aiMis.g;   // (misJudge may have ticked one meanwhile)
       const all = g.every(x => x.ok) && w.every(x => x.ok); const bonus = all && !mis.paid ? 10 : 0;
       const S2 = this.state; gain += bonus;
       return { said, patch:{ aiMis:{ g, w, paid:mis.paid || all }, xp:S2.xp + gain, dayXp:S2.dayXp + gain } };
+    };
+    // the missions' grammar check (misJudgeAI) on the learner's latest line, beside the reply. A line said with the suggested reply open never counts.
+    misJudge = async (msgs) => {
+      const m = this.state.aiMis; if (!m || m.fin) return;
+      const k = msgs.length - 1; const me = msgs[k]; if (!me || me.who !== 'me' || me.cmp) return;
+      const points = m.g.map((x, i) => ({ n:i + 1, t:x.t, ex:x.ex, ok:x.ok })).filter(x => !x.ok);
+      if (!points.length) return;
+      const prev = msgs[k - 1] && msgs[k - 1].who === 'ai' ? msgs[k - 1].zh : '';
+      let done;
+      try { done = await misJudgeAI(points, prev, me.zh || ''); } catch (e) { return; }
+      const cur = this.state.aiMis; if (!cur || cur.fin || !done.length) return;
+      const said = []; let gain = 0;
+      const g = cur.g.map((x, i) => { if (x.ok || done.indexOf(i + 1) < 0) return x; said.push(x.t); gain += 5; this.gptRecord(x.id, 'w', true, 'good'); return Object.assign({}, x, { ok:true }); });
+      if (!said.length) return;
+      const all = g.every(x => x.ok) && cur.w.every(x => x.ok); if (all && !cur.paid) gain += 10;
+      const aim = this.state.aim.slice(); const at = aim.findIndex((x, j) => j >= k - 1 && x.who === 'me' && x.zh === me.zh);
+      if (at >= 0) aim[at] = Object.assign({}, aim[at], { mis:(aim[at].mis || []).concat(said.filter(t => !(aim[at].mis || []).includes(t))) });
+      const S = this.state;
+      this.setState({ aiMis:Object.assign({}, cur, { g, paid:cur.paid || all }), aim, xp:S.xp + gain, dayXp:S.dayXp + gain });
     };
     // ---- P1 chapter finales ----
     finOpen = (uid) => {
@@ -5635,9 +5697,9 @@
           const regItems = out.jyStamps.map(x => Object.assign({}, x, { plane:jyArt(['plane', 0], x.hue, dark) }));
           let cityItems = [], starItems = [], cs = [], ms = [];
           if (!fm) {
-            cs = JY.cityStamps(JWORLD, st).reverse(); ms = JY.mustSeen(JWORLD, st).reverse();
+            cs = JY.cityStamps(JWORLD, st); ms = JY.mustSeen(JWORLD, st);   // oldest first, like a real passport (7 Dec, Alvin: it filled the opposite way, newest first)
             const curC = st.started && st.cur && JWORLD.byCity[st.cur] && !cs.some(c => c.cid === st.cur) ? JWORLD.byCity[st.cur] : null;
-            cityItems = (curC ? [{ C:curC, here:true }] : []).concat(cs.map(c => ({ C:JWORLD.byCity[c.cid], here:false }))).map(o => {
+            cityItems = cs.map(c => ({ C:JWORLD.byCity[c.cid], here:false })).concat(curC ? [{ C:curC, here:true }] : []).map(o => {   // the city you are in comes after the last stamp
               const got = o.C.stops.filter(x => have[x.id]).length;
               const ck = 'city:' + o.C.id, nw = !o.here && isNewK(ck), ld = !o.here && S.jyLandK === ck;
               return { key:ck, isNew:nw, art:JART ? jyArt(JART.cityKey(o.C), JWORLD.byRegion[o.C.rid].hue, dark) : '', zh:o.C.zh, en:o.C.en, hue:JWORLD.byRegion[o.C.rid].hue, cls:(o.here ? 'here' : 'got') + (o.C.zh.length > 4 ? ' long' : o.C.zh.length === 4 ? ' l4' : '') + (nw ? ' isnew' : '') + (ld ? ' land' : ''), sub:o.here ? got + ' / ' + o.C.stops.length : '', label:o.C.en + (o.here ? ', ' + got + ' of ' + o.C.stops.length + ' stops seen' : ', city stamp'), open:() => this.jyShowReg(o.C.rid) };
@@ -5657,9 +5719,9 @@
           const cur = Math.max(0, Math.min(total - 1, S.jyPg == null ? auto : S.jyPg));
           const stampedN = ids.filter(id => vs.done[id]).length;
           const facts = [{ k:'Regions', v:stampedN + ' / ' + ids.length }].concat(fm ? [] : [{ k:'Cities', v:cs.length + ' / ' + Object.keys(JWORLD.byCity).length }, { k:'Must-sees', v:ms.length + ' / ' + Object.keys(JWORLD.byStop).filter(k => JWORLD.byStop[k].sp).length }]);
-          // a bookmark opens its section on the page that holds the newest stamps (regions run in order, so that is the last one stamped or in progress; cities and must-sees are newest first)
+          // a bookmark opens its section on the page that holds the newest stamps: every section runs in the order earned, so that is the last page with one
           const regLast = regItems.reduce((a, x, i) => x.cls === 'empty' ? a : i, 0), regPg = Math.floor(regLast / 4) + 1;
-          out.jyPsecs = fm ? [] : [['reg', 'Regions'], ['city', 'Cities'], ['star', 'Must-sees']].map(x => ({ label:x[1], cls:'pp-mark ' + x[0] + (sec === x[0] ? ' on' : ''), pressed:sec === x[0] ? 'true' : 'false', fn:() => { if (sec !== x[0] || cur === 0) { SFX.play('ok'); this.setState({ jyPsec:x[0], jyPg:x[0] === 'reg' ? regPg : 1 }); } } }));
+          out.jyPsecs = fm ? [] : [['reg', 'Regions'], ['city', 'Cities'], ['star', 'Must-sees']].map(x => ({ label:x[1], cls:'pp-mark ' + x[0] + (sec === x[0] ? ' on' : ''), pressed:sec === x[0] ? 'true' : 'false', fn:() => { if (sec !== x[0] || cur === 0) { SFX.play('ok'); this.setState({ jyPsec:x[0], jyPg:x[0] === 'reg' ? regPg : Math.max(1, Math.ceil((x[0] === 'city' ? cityItems : starItems).length / 6)) }); } } }));
           out.jyPsecShow = !fm; out.jyPassMoreShow = out.jyPassMoreShow && sec === 'reg';
           const ftP = ffTier(stampedN);
           out.jyPages = [{ cover:true, isPage:false, cls:(cur > 0 ? 'turned' : 'cur') + ' cv', z:cur > 0 ? 0 : total, hid:cur > 0 ? 'true' : 'false', sub:'', facts, who:fm ? fm.name : '',
@@ -6200,7 +6262,7 @@
       const round = { secs:Math.round(secs), chars:c.chars, words:c.words, cpm:Math.round(c.chars / secs * 60), text:String(text || '').trim() };
       const r = p.r + 1, last = r >= sprMax(p); const gain = 5 + (r === 3 ? 5 : 0);
       const S = this.state;
-      this.setState({ spr:Object.assign({}, p, { rounds:p.rounds.concat([round]), r, st:last ? 'done' : 'idle', left:last ? 0 : sprSecs(p, r), gain:p.gain + gain, err:'' }), xp:S.xp + gain, dayXp:S.dayXp + gain });
+      this.setState({ spr:Object.assign({}, p, { rounds:p.rounds.concat([round]), r, st:last ? 'done' : 'idle', left:last ? 0 : sprSecs(p, r), gain:p.gain + gain, err:'' }), xp:S.xp + gain, dayXp:S.dayXp + gain, spokeToday:true });   // a sprint round is speaking (H3)
       if (last && !p.fin) this.sprFinish();   // a warm-up is not a sprint run (one round), so it is not in the history
     };
     sprFinish = () => {
@@ -8291,6 +8353,11 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         run:pathStep ? () => this.pathContinue(pathStep.st.id) : () => this.go('path') });
       if (toReviewN > 0 || S.rq.length > 0 || S.rcomplete) planRows.push({ glyph:'词', title:'Review words', meta:toReviewN > 0 ? toReviewN + (S.rcomplete ? ' still to review' : ' to review') : 'All caught up', done:S.rcomplete && toReviewN === 0, act:'review',
         run:() => { if (!S.rq.length && toReviewN > 0) this.reviewMore(); this.go('review'); } });
+      // H3 (7 Dec, Alvin: "so I get speaking every day"): a speaking row every day, ticked by anything spoken out loud today (Play a Part, Take a
+      // role, a chat of 4+ lines or a finale, a sprint round). It opens the next Play a Part scene (your lines said and checked).
+      const speakRow = HAS_SCRIPTS && SCEN_LIST.length > 0;
+      if (speakRow) planRows.push({ glyph:'说', title:S.spokeToday ? 'Speaking: done' : 'Speak: ' + (SCEN[nextScn] || NO_SC).title, meta:S.spokeToday ? 'Next: ' + (SCEN[nextScn] || NO_SC).title : 'Play a Part, say your lines out loud · about 5 min',
+        done:!!S.spokeToday, act:'speak', run:() => { this.setState({ sidx:nextScn, sturn:0, sdone:false, srate:{}, sline:{}, spk:null, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(nextScn); } });
       if (grvOpenToday > 0) planRows.push({ glyph:'复', title:'Grammar review', meta:grvDueToday > 0 ? grvDueToday + (S.grdone ? ' still due' : ' due') : 'Nothing due, short practice', done:!!S.grdone && grvDueToday === 0, act:'grv', run:() => this.startGrammarReview(true) });
       // a done row shows a tick and the minutes it took today (minutes are counted per row from the first day this was added; before that it says Done)
       const actMin = (a) => (a && S.dayAct && S.dayAct.d === today ? S.dayAct[a] || 0 : 0);
@@ -8300,7 +8367,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const moreWays = [
         pathStep && pathAllDone ? { glyph:'路', label:'Another stop', sub:stopTitle(pathStep.st), tint:'t-jade', cls:'', fn:() => this.pathContinue(pathStep.st.id) } : null,
         HAS_LISTEN ? { glyph:'听', label:'Listening', sub:'Dictation drill', tint:'t-jade', cls:S.ldone ? 'done' : '', fn:() => this.go('listen') } : null,
-        HAS_SCRIPTS ? { glyph:'说', label:'Speak', sub:(SCEN[nextScn] || NO_SC).title, tint:'t-amber', cls:S.spokeToday ? 'done' : '', fn:() => { this.setState({ sidx:nextScn, sturn:0, sdone:false, srate:{}, sline:{}, spk:null, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(nextScn); } } : null,
+        HAS_SCRIPTS && !speakRow ? { glyph:'说', label:'Speak', sub:(SCEN[nextScn] || NO_SC).title, tint:'t-amber', cls:S.spokeToday ? 'done' : '', fn:() => { this.setState({ sidx:nextScn, sturn:0, sdone:false, srate:{}, sline:{}, spk:null, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(nextScn); } } : null,
         { glyph:'语', label:'Grammar lesson', sub:LESSONS[nextLesson].title, tint:'t-seal', cls:'', fn:() => { this.setState({ ggopen:null, gq:'', glesson:nextLesson }); this.go('grammar'); } },
         gmDay ? { glyph:'辨', label:'Game of the day', sub:gmDay.sub, tint:'t-amber', cls:gmDay.done ? 'done' : '', fn:gmDay.go } : null,
         testReady ? { glyph:'测', label:'Test', sub:'Mixed questions', tint:'t-ink', cls:S.tdone ? 'done' : '', fn:() => this.go('testlobby') } : null,

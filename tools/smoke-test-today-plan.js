@@ -56,9 +56,15 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await set({ pbase: B(5) }); await home();
   r = await pathRow(); check(/Path: 5 steps done/.test(r), 'extra steps keep counting: ' + r);
 
+  // H3 (7 Dec): a speaking row every day, ticked by anything spoken today
+  { const t0 = await page.locator('.tasks2').innerText();
+    check(/Speak: /.test(t0) && /Play a Part, say your lines out loud/.test(t0), 'Today\'s plan has a Speak row (a Play a Part scene)');
+    check(await page.locator('.mw', { hasText: /^Speak/ }).count() === 0, 'and Speak is not offered twice under More ways to study');
+    await set({ spokeToday: true }); await home();
+    check(/Speaking: done/.test(await page.locator('.tasks2').innerText()), 'once something is spoken today, the Speak row is ticked'); }
   // every task done: the finished-day card replaces the greeting and the plan
   await page.evaluate(() => window.shanlu.setState({ ws: window.__wsClean }));
-  await set({ mins: 20, dcN: 0, pbase: B(4), rq: [], rcomplete: true, grdone: true, dayMin: 26, dayXp: 340 });   // the first gain of the day sets the streak to 1 and lastActive to today
+  await set({ mins: 20, dcN: 0, pbase: B(4), rq: [], rcomplete: true, grdone: true, spokeToday: true, dayMin: 26, dayXp: 340 });   // the first gain of the day sets the streak to 1 and lastActive to today
   await set({ streak: 3 }); await home();
   check(await page.locator('.fin').count() === 1, 'with every task done, Today shows the finished-day card');
   check(await page.locator('.th-hero').count() === 0 && await page.locator('.tasks2').count() === 0 && await page.locator('.today-go').count() === 0, 'it replaces the greeting and the plan card');
