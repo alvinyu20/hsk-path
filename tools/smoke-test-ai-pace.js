@@ -35,8 +35,13 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   const sys = await page.evaluate(() => window.__sys[0]);
   check(!/suggest/i.test(sys), 'the chat prompt no longer asks for a suggested reply');
-  check(await page.locator('.ai-time').isVisible() && /Last turn: reply 0(\.\d)? s/.test(await page.locator('.ai-time').innerText()), 'the Last turn line shows on the phone and says how long the reply took (' + await page.locator('.ai-time').innerText() + ')');
+  await page.evaluate(() => { const a = window.shanlu; a.aiAsk([{ role: 'user', content: '(again)' }], -1, a.state.aim); });
+  await page.waitForFunction(() => window.shanlu.state.aim.length === 2 && !window.shanlu.state.aiBusy, null, { timeout: 8000 });
+  check(await page.locator('.ai-time').isVisible() && /Average of 2 turns: reply 0(\.\d)? s · total 0(\.\d)? s \(last 0(\.\d)? s\)/.test(await page.locator('.ai-time').innerText()), 'the timing line shows on the phone with the average over the turns (' + await page.locator('.ai-time').innerText() + ')');
 
+  await page.locator('.ai-time-x').click();
+  check(await page.locator('.ai-time').count() === 0 && await page.evaluate(() => localStorage.getItem('shanlu-aitimes')) === '[]', 'Reset clears it');
+  await page.evaluate(() => { const a = window.shanlu; a.setState({ aim: a.state.aim.slice(0, 1) }); });
   // ---- a suggestion only when asked ----
   check(await page.locator('.sugbox:not(.open) .btn').count() === 1 && await page.evaluate(() => window.__sugN) === 0, 'Suggest a reply shows, and nothing has been asked for yet');
   await page.locator('.sugbox:not(.open) .btn').click();

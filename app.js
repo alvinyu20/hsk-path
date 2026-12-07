@@ -1818,6 +1818,10 @@
   // How long a pause the microphone waits through before it stops by itself (7 Dec: it cut Alvin off while he was thinking). AICFG.pause:
   // quick 1.5 s, relaxed 3 s (the default), tap = never by itself (tap the button when you are done; 30 s at most for Qwen, 60 s otherwise).
   const MIC_PAUSE = { quick:1500, relaxed:3000, tap:0 };
+  // the chat's timing log (localStorage shanlu-aitimes: the last 40 turns, {asr, reply, voice} in seconds; this device only), shown as averages
+  const AIT_KEY = 'shanlu-aitimes';
+  const aitGet = () => { try { const v = JSON.parse(localStorage.getItem(AIT_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } };
+  const aitPut = (list) => { try { localStorage.setItem(AIT_KEY, JSON.stringify(list.slice(-40))); } catch (e) {} };
   const micPause = () => (Object.prototype.hasOwnProperty.call(MIC_PAUSE, AICFG.pause) ? MIC_PAUSE[AICFG.pause] : MIC_PAUSE.relaxed);
   const aiParse = (text) => {
     const i = text.indexOf('{'), j = text.lastIndexOf('}');
@@ -3121,7 +3125,11 @@
         try { a.currentTime = 0; } catch (e) {}
         await a.play();
         this.ttsOpen = true;
-        if (/^aim/.test(String(key)) && this.state.aiTime && this.state.aiTime.voice == null) this.setState({ aiTime:Object.assign({}, this.state.aiTime, { voice:Math.round((Date.now() - t0) / 100) / 10 }) });
+        if (/^aim/.test(String(key)) && this.state.aiTime && this.state.aiTime.voice == null) {
+          const tm = Object.assign({}, this.state.aiTime, { voice:Math.round((Date.now() - t0) / 100) / 10 });
+          const L = aitGet(); if (L.length) { L[L.length - 1] = tm; aitPut(L); }
+          this.setState({ aiTime:tm });
+        }
         if (tok === this.ttsTok) this.setState({ ttsBusy:false });
       } catch (e) {
         if (tok !== this.ttsTok) return;
@@ -3640,7 +3648,8 @@
         const tR = Date.now();
         const out = await aiCall(history, fin ? { title:'Chapter finale. ' + fin.sit, goals:fin.goals } : scnIdx >= 0 ? AISCN[scnIdx] : null, mis0);
         const asrT = this.aiTasr != null ? this.aiTasr : null; this.aiTasr = null;
-        this.setState({ aiTime:{ asr:asrT, reply:Math.round((Date.now() - tR) / 100) / 10, voice:null } });
+        const tm = { asr:asrT, reply:Math.round((Date.now() - tR) / 100) / 10, voice:null };
+        aitPut(aitGet().concat([tm])); this.setState({ aiTime:tm });
         const p = out.parsed; const toks = segHsk(p.zh);
         let sug = null;
         if (p.sug) { const st = segHsk(p.sug.zh); if (!aiOutside(st).length && aiPinyin(st)) sug = { zh:p.sug.zh, en:p.sug.en, py:aiPinyin(st), open:false }; }   // only suggest what the site can show with pinyin
@@ -7709,7 +7718,12 @@
         aiInput:S.aiInput, onAiInput:(e) => this.setState({ aiInput:e.target.value }), onAiKey:(e) => { if (e.key === 'Enter') this.aiSend(); },
         aiSend:this.aiSend, aiMic:this.aiMic, aiHasMic:hasMic, aiNoMic:!hasMic, aiMicLabel:S.asrBusy ? 'Transcribing…' : (S.aiListen ? (micPause() ? 'Listening… tap to stop' : 'Listening… tap when done') : 'Speak'),
         aiPauseLabel:'Mic waits: ' + ({ quick:'1.5 s', relaxed:'3 s', tap:'until you tap' })[Object.prototype.hasOwnProperty.call(MIC_PAUSE, AICFG.pause) ? AICFG.pause : 'relaxed'], aiPauseToggle:this.aiPauseToggle,
-        aiTimeLine:S.aiTime ? 'Last turn: ' + [S.aiTime.asr != null ? 'words ' + S.aiTime.asr + ' s' : '', S.aiTime.reply != null ? 'reply ' + S.aiTime.reply + ' s' : '', S.aiTime.voice != null ? 'voice ' + S.aiTime.voice + ' s' : ''].filter(Boolean).join(' · ') : '', hasAiTime:!!S.aiTime, aiMicCls:S.aiListen ? 'on' : (vo ? 'pri' : ''),
+        aiTimeLine:S.aiTime ? (() => {   // averages over the logged turns (one line to copy), then the last turn's total
+          const L = aitGet(); const avg = (k) => { const v = L.map(x => x && x[k]).filter(x => typeof x === 'number'); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length * 10) / 10 : null; };
+          const a = { asr:avg('asr'), reply:avg('reply'), voice:avg('voice') }; const tot = (o) => Math.round(((o.asr || 0) + (o.reply || 0) + (o.voice || 0)) * 10) / 10;
+          return 'Average of ' + L.length + (L.length === 1 ? ' turn: ' : ' turns: ') + [a.asr != null ? 'words ' + a.asr + ' s' : '', a.reply != null ? 'reply ' + a.reply + ' s' : '', a.voice != null ? 'voice ' + a.voice + ' s' : ''].filter(Boolean).join(' · ') +
+            ' · total ' + tot(a) + ' s (last ' + tot(S.aiTime) + ' s)';
+        })() : '', hasAiTime:!!S.aiTime, aiTimeReset:() => { aitPut([]); this.setState({ aiTime:null }); }, aiMicCls:S.aiListen ? 'on' : (vo ? 'pri' : ''),
         aiScnList:[{ title:'Free chat', sub:'Anything simple', cls:S.aiScn === -1 ? 'cur' : '', img:scnImg(SSCN.free), fn:() => { this.setState({ aiPick:false }); this.aiStart(-1); } }].concat(AISCN.map((x, i) => ({ x, i })).filter(o => !o.x.bad).map(({ x, i }) => ({ title:x.title, sub:x.sub, cls:S.aiScn === i ? 'cur' : '', img:scnImg(scnArt(x)), fn:() => { this.setState({ aiPick:false }); this.aiStart(i); } }))),
         aiToday:(S.aiDays[ymd(new Date())] || 0) + ' messages today · ' + (S.aiProvider === 'alibaba' ? 'Qwen' : 'Claude'), aiSimpler:this.aiSimpler,
         aiSet:!!AICFG.key, aiUnset:!AICFG.key, aiKeyInput:S.aiKeyInput, onAiKeyInput:(e) => this.setState({ aiKeyInput:e.target.value }), aiSaveKey:this.aiSaveKey, aiRemoveKey:this.aiRemoveKey,
