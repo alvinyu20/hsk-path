@@ -148,7 +148,7 @@ def gram_cands(p, spot, gpts):
     return cands, found_all
 
 
-GRAM_PER, GRAM_MAX = 2, 4   # grammar-by-ear questions a passage keeps; up to GRAM_MAX for points no other passage asks (one try asks one of them, at random)
+GRAM_PER = 2   # grammar-by-ear questions every passage gets; then rounds go on (no cap, 8 Dec) while some passage can add an own-level point no passage asks yet. One try asks one: the point the person was asked least (app.js gearPick)
 
 
 def plan_gram(passages, spot, gpts):
@@ -166,13 +166,15 @@ def plan_gram(passages, spot, gpts):
         for group in ([p for p in ps if not p.get('pending')], [p for p in ps if p.get('pending')]):
             info = {p['id']: gram_cands(p, spot, gpts) for p in group}
             got = {p['id']: [] for p in group}
-            for rnd in range(GRAM_MAX):   # rounds past GRAM_PER only take own-level points no passage has as an answer yet (a dialogue rich in them, like p1-firstday, keeps more)
+            rnd = -1
+            while True:   # rounds past GRAM_PER only take own-level points no passage has as an answer yet (a dialogue rich in them, like p1-firstday, keeps more), on any of its lines
+                rnd += 1; before = sum(len(v) for v in got.values())
                 order = sorted(group, key=lambda p: (len({q for _, q in info[p['id']][0]} - {g['pid'] for g in got[p['id']]}), stable(p['id'] + 'gord')))
                 for p in order:
                     pid0, lines = p['id'], p['lines']
                     cands, found_all = info[pid0]
                     taken_l, taken_p = {g['line'] for g in got[pid0]}, {g['pid'] for g in got[pid0]}
-                    opts_l = sorted([(gpts[q]['level'] != lv, ans_n.get(q, 0), stable(pid0 + q), i, q) for i, q in cands if q not in taken_p and i not in taken_l and (rnd < GRAM_PER or (not ans_n.get(q) and gpts[q]['level'] == lv))])
+                    opts_l = sorted([(gpts[q]['level'] != lv, ans_n.get(q, 0), stable(pid0 + q), i, q) for i, q in cands if q not in taken_p and (i not in taken_l or rnd >= GRAM_PER) and (rnd < GRAM_PER or (not ans_n.get(q) and gpts[q]['level'] == lv))])
                     for _, _, _, i, pid in opts_l:
                         # no wrong option that shares a character with the answer's pattern (了 after a verb / 了 at the end: in 我来了。 the two are one 了, 6 Dec)
                         mine = set(HAN.findall(gpts[pid]['title']))
@@ -189,6 +191,7 @@ def plan_gram(passages, spot, gpts):
                         for q in wrong: wrong_n[q] = wrong_n.get(q, 0) + 1
                         got[pid0].append({'line': i, 'pid': pid, 'opts': [pid] + wrong, 'labels': [gpts[x]['title'] for x in [pid] + wrong]})
                         break
+                if rnd >= GRAM_PER and sum(len(v) for v in got.values()) == before: break
             for k, v in got.items(): out[k] = sorted(v, key=lambda g: g['line'])
     return out
 

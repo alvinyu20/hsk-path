@@ -87,6 +87,21 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const done = await page.evaluate(() => ({ s: window.shanlu.state.psg, r: window.shanlu.testApi.prefGet('psg.p1-time') }));
   check(done.s.stage === 'done' && done.s.total === kinds.length + 1 && done.s.right === done.s.total - 1 && done.r.b === done.s.right && done.r.k === done.s.total, 'the result counts every question, what comes next included (' + done.s.right + ' of ' + done.s.total + ')');
 
+  // grammar by ear goes through a dialogue's points before one comes back (8 Dec): the least-asked point first, counted when answered
+  { const r = await page.evaluate(() => {
+      const a = window.shanlu, T = a.testApi;
+      const g0 = T.prefGet('gear', {});
+      const p = Object.values(window.SHANLU_PASSAGES).flat().find(x => (x.gram || []).length >= 3);
+      T.prefSet('gear', {}); const got = [];
+      for (let k = 0; k < p.gram.length; k++) {
+        a.psgOpen(p.id); const it = a.state.psg.list.find(x => x.t === 'gram'); got.push(it.g.pid);
+        const s = Object.assign({}, T.prefGet('gear', {})); s[it.g.pid] = (s[it.g.pid] || 0) + 1; T.prefSet('gear', s);
+      }
+      return { answered: Object.keys(g0).length, n: p.gram.length, got, id: p.id };
+    });
+    check(r.answered >= 1, 'an answered grammar question is counted in the person pref gear');
+    check(new Set(r.got).size === r.n, 'replaying ' + r.id + ' asks each of its ' + r.n + ' grammar points once before any repeats: ' + r.got.join(' ')); }
+
   // Play a Part
   await page.evaluate(() => {
     const sc = window.shanlu.testApi.scen().find(x => x.id === 'cafe');

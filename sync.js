@@ -331,7 +331,7 @@
     });
     return { v, at: maxNum(a.at, b.at) };
   }
-  const PREF_MERGE = { cando: mergeCando, jy: mergeJourney, mistakes: mergeMist, lapse: mergeLapse, glapse: mergeLapse, flag: mergeFlag, gan: mergeGan };
+  const PREF_MERGE = { cando: mergeCando, jy: mergeJourney, mistakes: mergeMist, lapse: mergeLapse, glapse: mergeLapse, gear: mergeLapse, flag: mergeFlag, gan: mergeGan };
   const factKey = (t) => String(t || '').trim().toLowerCase();
   function mergePerson(a, b) {
     a = isObj(a) ? a : {}; b = isObj(b) ? b : {};

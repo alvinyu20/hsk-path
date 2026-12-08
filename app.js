@@ -417,11 +417,20 @@
   // One try at a passage (2 Dec): up to 3 of its detail questions, 1 "what's going on", 2 true / false / not said, 1 who said it, putting events
   // in order and 1 grammar pattern to pick by ear (the missing-word kind was dropped 3 Dec: typing one word did not train listening), in that order; "what comes next" happens during the first listen.
   // Each try draws again, so a retry is not the same set. Kinds whose content is still waiting for review are simply absent from the data.
+  // Grammar by ear (8 Dec, Alvin: "exposure to as many grammar points as possible"): of a passage's grammar questions, ask the point you have been
+  // asked least (person pref `gear` = {point: times asked}, any passage and level; merged per point in sync.js); ties are random. So replays go through
+  // every point a dialogue has before one comes back.
+  const gearPick = (list) => {
+    if (!list || !list.length) return [];
+    const seen = prefGet('gear', {}) || {}; const n = (g) => +seen[g.pid] || 0;
+    const low = Math.min(...list.map(n));
+    return shuffle(list.filter(g => n(g) === low)).slice(0, 1);
+  };
   const psgBuild = (p) => {
     const take = (arr, n) => shuffle((arr || []).slice()).slice(0, n);
     const mc = take(p.qs.map((q, i) => i), 3).sort((a, b) => a - b).map(i => ({ t:'mc', k:'q', q:p.qs[i] }));
     const out = mc.concat(take(p.infer, 1).map(q => ({ t:'mc', k:'infer', q })), take(p.tf, 2).map(q => ({ t:'tf', q })), take(p.who, 1).map(w => ({ t:'who', line:w.line })),
-      (p.order || []).length >= 3 ? [{ t:'order' }] : [], take(p.gram, 1).map(g => ({ t:'gram', g })));
+      (p.order || []).length >= 3 ? [{ t:'order' }] : [], gearPick(p.gram).map(g => ({ t:'gram', g })));
     return out.map(it => {
       if (it.t === 'mc' || it.t === 'gram') it.ord = shuffle([0, 1, 2, 3]);
       if (it.t === 'order') { const n = p.order.length; let o = shuffle(Array.from({ length:n }, (x, i) => i)); if (o.every((v, i) => v === i)) o = o.slice(1).concat(o[0]); it.ord = o; }
@@ -7001,6 +7010,7 @@
       const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.stage !== 'qs') return;
       if (it.t === 'order') return;
       const n = it.t === 'tf' ? 3 : it.t === 'who' ? 2 : 4; if (k < 0 || k >= n) return;
+      if (it.t === 'gram' && it.g.pid) { const seen = Object.assign({}, prefGet('gear', {}) || {}); seen[it.g.pid] = (+seen[it.g.pid] || 0) + 1; prefSet('gear', seen); }
       this.psgDone1(k === this.psgRight(it), { pick:k });
     };
     // put the events in order: tap to add, tap a placed one to take it back
