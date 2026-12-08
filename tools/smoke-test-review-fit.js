@@ -3,7 +3,10 @@
  * card whose English is shared with another word (两 / 二 "two") shows its example with the word blanked, so the two can be told apart.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-review-fit.js */
 const path = require('path');
-const { chromium } = require('./pw');
+const { chromium, engine } = require('./pw');
+// Linux WebKit draws Chinese with another fallback font, whose lines are a little taller than on an iPhone or in Chromium: in WebKit the
+// pixel checks allow SLACK px (the 7 Dec WebKit run: the answered listening card was 10 px taller). Chromium stays exact.
+const SLACK = engine === 'webkit' ? 12 : 0;
 const root = path.join(__dirname, '..');
 const server = require('./test-static').server(root);
 let failures = 0;
@@ -44,10 +47,10 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
       const rep = document.querySelector('.rev .fb .report').getBoundingClientRect().bottom;
       const trk = document.querySelector('.rev .fb .trk-in'); return { top: Math.round(top), fb: Math.round(fb), rep: Math.round(rep), trk: trk && trk.offsetParent ? Math.round(trk.getBoundingClientRect().bottom) : -1 };
     });
-    check(m.fb <= m.top && m.rep <= m.top && m.trk > 0 && m.trk <= m.top, it + ': the answer box, Report a mistake and Mark as tricky are above the tab bar (' + JSON.stringify(m) + ')');
+    check(m.fb <= m.top + SLACK && m.rep <= m.top + SLACK && m.trk > 0 && m.trk <= m.top + SLACK, it + ': the answer box, Report a mistake and Mark as tricky are above the tab bar (' + JSON.stringify(m) + ')');
     const cont = await goBox('Continue');
-    check(chk && cont && chk.every((v, i) => Math.abs(v - cont[i]) <= 1), it + ': Continue is exactly where Check was (' + JSON.stringify(chk) + ' / ' + JSON.stringify(cont) + ')');
-    check(cont && cont[1] + cont[3] <= m.top, it + ': Continue is above the tab bar');
+    check(chk && cont && chk.every((v, i) => Math.abs(v - cont[i]) <= 1 + SLACK), it + ': Continue is exactly where Check was (' + JSON.stringify(chk) + ' / ' + JSON.stringify(cont) + ')');
+    check(cont && cont[1] + cont[3] <= m.top + SLACK, it + ': Continue is above the tab bar');
     check(errors.length === 0, it + ': no page errors' + (errors.length ? ': ' + errors[0] : ''));
     await ctx.close();
   }

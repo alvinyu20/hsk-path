@@ -31,7 +31,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   let r = (await row().innerText()).replace(/\s+/g, ' ');
   check(/Path: 4 steps today/.test(r) && /Your first 4 stops · 0 of 4 done/.test(r), 'a new person\'s Path row says "Your first 4 stops": ' + r);
   let s = await stops();
-  check(s.length === 4 && /^1 Greetings and manners \(1 of 2\)/.test(s[0]) && /^4 /.test(s[3]), 'the four stops are listed by name, in Path order: ' + s.join(' | '));
+  check(s.length === 4 && /^1\s*Greetings and manners \(1 of 2\)/.test(s[0]) && /^4\s*\S/.test(s[3]), 'the four stops are listed by name, in Path order: ' + s.join(' | '));
   check(s.every(x => /new words?$|Grammar lesson$|Speaking scene$/.test(x)), 'each stop says what it is (new words, a grammar lesson or a speaking scene)');
   check(await page.locator('.tasks2 .task2.done .tstop').count() === 0, 'nothing is marked done yet');
   check(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'the list does not make the page scroll sideways');

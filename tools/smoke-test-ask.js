@@ -143,7 +143,7 @@ const fakeAi = () => {
       await B2.page.waitForFunction(() => /review list/.test((document.querySelector('.ask-flag-s') || {}).textContent || ''));
       open = (await admin('/api/admin/reports')).reports;
       check(open.length === 2 && open[1].why === 'ai' && open[1].note.includes('should say hello'), 'when the AI thinks the card is wrong, it goes on the queue by itself');
-      check(/Sent to Alvin's review list/.test(await B2.page.locator('.ask-flag-s').innerText()), '...and the sheet says so');
+      check(/Sent to Alvin.s review list/.test((await B2.page.locator('.ask-flag-s').textContent()).replace(/\s+/g, ' ')), '...and the sheet says so');   // (textContent: WebKit's innerText broke the line)
       // a person's own report about the card
       await B2.page.locator('.ask-foot .linkbtn').click();
       await B2.page.locator('.ask-rep button').click(); await B2.page.waitForTimeout(60);
