@@ -94,7 +94,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   check((await page.locator('.side').innerText()).includes('HSK 3'), 'the sidebar says HSK 3');
   check((await page.title()).includes('HSK 3'), 'the page title says HSK 3');
   const n3 = await page.evaluate(() => window.HSK3_WORDS.length);
-  check(n3 === 491, 'the HSK 3 list has 491 cards (' + n3 + ')');
+  check(n3 === 496, 'the HSK 3 list has 496 cards (491 words + 5 second readings) (' + n3 + ')');
   const home = await text();
   check(home.includes(n3 + ' words to go'), 'the trail counts the ' + n3 + ' HSK 3 words');
   check(home.includes('Dictation drill') && (await page.locator('.task-t', { hasText: /^(Speak: |Speaking: done)/ }).count()) === 1 && (await page.locator('.mw', { hasText: 'Grammar lesson' }).count()) === 1, 'Today offers the listening drill, a practice script (the Speak row in the plan, H3) and a grammar lesson');
@@ -129,7 +129,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
 
   // ---- review and My words
   await nav('My words');
-  check((await text()).includes('阿姨') && (await text()).includes('491 words'), 'My words lists the 491 HSK 3 words');
+  check((await text()).includes('阿姨') && (await text()).includes('496 words'), 'My words lists the 496 HSK 3 cards');
   await nav('Review words');
   check((await text()).length > 50, 'the review screen opens');
 

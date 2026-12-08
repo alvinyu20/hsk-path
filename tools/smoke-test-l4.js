@@ -94,7 +94,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   check((await page.locator('.side').innerText()).includes('HSK 4'), 'the sidebar says HSK 4');
   check((await page.title()).includes('HSK 4'), 'the page title says HSK 4');
   const n4 = await page.evaluate(() => window.HSK4_WORDS.length);
-  check(n4 === 990, 'the HSK 4 list has 990 cards (' + n4 + ')');
+  check(n4 === 993, 'the HSK 4 list has 993 cards (990 words + 3 second readings) (' + n4 + ')');
   const home = await text();
   check(home.includes(n4 + ' words to go'), 'the trail counts the ' + n4 + ' HSK 4 words');
   check(home.includes('Dictation drill') && (await page.locator('.task-t', { hasText: /^(Speak: |Speaking: done)/ }).count()) === 1 && (await page.locator('.mw', { hasText: 'Grammar lesson' }).count()) === 1, 'Today offers the listening drill, a practice script (the Speak row in the plan, H3) and a grammar lesson');
@@ -129,7 +129,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
 
   // ---- review and My words
   await nav('My words');
-  check((await text()).includes('爱情') && (await text()).includes('990 words'), 'My words lists the 990 HSK 4 words');
+  check((await text()).includes('爱情') && (await text()).includes('993 words'), 'My words lists the 993 HSK 4 cards');
   await nav('Review words');
   check((await text()).length > 50, 'the review screen opens');
 
@@ -341,7 +341,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   await openLv(page); await page.locator('.lvpanel .lvitem:has(.lvn:text-is("HSK 3"))').click();
   await page.waitForFunction(() => window.SHANLU_LEVEL === 3);
   await page.waitForSelector('.app');
-  check((await text()).includes('491 words to go'), 'switching to HSK 3 shows the HSK 3 trail');
+  check((await text()).includes('496 words to go'), 'switching to HSK 3 shows the HSK 3 trail');
   check(await page.evaluate(() => !window.shanlu.state.ws['面试'] && Object.keys(window.shanlu.state.wlearned).length === 0), 'HSK 3 progress is separate: none of the HSK 4 words started there');
   await openLv(page); await page.locator('.lvpanel .lvitem:has(.lvn:text-is("HSK 4"))').click();
   await page.waitForFunction(() => window.SHANLU_LEVEL === 4);

@@ -222,8 +222,10 @@ class Engine:
     def word_tokens(self, zh):
         return [t for t in self.tokens(zh) if t not in P_MAP and t not in ('—', '——')]
 
-    def sentence(self, zh):
-        """Returns (pinyin string, list of word tokens without punctuation)."""
+    def sentence(self, zh, force=None):
+        """Returns (pinyin string, list of word tokens without punctuation).
+        force: {character: reading} for a second-reading card's own examples (content/readings.tsv, 7 Dec 2026): a token that is
+        just that character gets that reading, whatever the rules below decide (还 huán in 我明天还你钱, 行 háng in 第三行)."""
         toks = self.tokens(zh)
         parts = []
         for ti, t in enumerate(toks):
@@ -402,6 +404,12 @@ class Engine:
         for i, p in enumerate(parts):
             if p[0] == 'w' and p[1] == '地' and i + 1 < len(parts) and parts[i + 1][0] == 'w' and parts[i + 1][1] == '里':
                 parts[i] = ('w', '地', 'dì')
+        if force:   # a second-reading card's own examples: the card's reading for the character standing alone
+            for i, p in enumerate(parts):
+                if p[0] == 'w' and p[1] in force:
+                    parts[i] = ('w', p[1], force[p[1]])
+                elif p[0] == 'w' and p[1][:1] in force and p[1][1:] in ('着', '了', '过'):   # 看着 kānzhe: the card's character plus a particle
+                    parts[i] = ('w', p[1], force[p[1][:1]] + self.word_py(p[1][1:]))
         # a surname is a name and gets a capital, like 小明: 小张 Xiǎo Zhāng, 老高 Lǎo Gāo, 姓高 xìng Gāo, 张老师 Zhāng lǎoshī
         for i, p in enumerate(parts):
             if p[0] != 'w' or p[1] not in SURNAMES:

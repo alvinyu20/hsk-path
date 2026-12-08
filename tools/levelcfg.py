@@ -20,6 +20,32 @@ def official():            # the words learned at this level
     return read_list(LEVEL)
 
 
+def second_readings(n=None):
+    """The second-reading cards (content/readings.tsv, 7 Dec 2026) as [(level, key, character, reading)], keys in file order:
+    the character plus U+FE01, or U+FE02 for a third reading of the same character. Empty while the file starts with "# pending"
+    (unless SHANLU_PENDING=1). n: only that level's."""
+    import re
+    path = os.path.join(C, 'readings.tsv')
+    if not os.path.exists(path):
+        return []
+    lines = open(path, encoding='utf-8').read().split('\n')
+    if lines and lines[0].strip() == '# pending' and not os.environ.get('SHANLU_PENDING'):
+        return []
+    keys, per, out = {}, {}, []
+    for line in lines:
+        p = line.split('\t')
+        if line.startswith('#') or len(p) < 3 or p[2] == 'ex':
+            continue
+        m = re.match(r'^(.)\[(.+)\]$', p[1])
+        if not m or (m.group(1), m.group(2)) in keys:
+            continue
+        k = per.get(m.group(1), 0)
+        per[m.group(1)] = k + 1
+        keys[(m.group(1), m.group(2))] = m.group(1) + '\ufe01\ufe02\ufe03'[k]
+        out.append((int(p[0]), keys[(m.group(1), m.group(2))], m.group(1), m.group(2)))
+    return [x for x in out if n is None or x[0] == n]
+
+
 def known():               # every word a sentence of this level may use
     out = []
     for n in range(1, LEVEL + 1):

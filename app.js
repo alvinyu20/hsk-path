@@ -330,17 +330,27 @@
   };
   const fmtInterval = (s) => { const d = s * retK(); return d < 1 ? 'Today' : d < 1.5 ? 'Tomorrow' : d < 45 ? 'In ' + Math.round(d) + ' days' : 'In ' + Math.round(d / 30) + ' months'; };
 
+  // Second readings (E5, 7 Dec 2026): a card for a character's second reading (还 huán, 行 háng …, content/readings.tsv) is keyed as the
+  // character plus a variation selector (U+FE01/FE02), so its progress is its own. It shows as the plain character (runtime.js drops the
+  // selector from everything drawn), and bareZh gives the plain character wherever a key is matched against text or typed answers.
+  // Its twin (the first reading's card) never sits beside it as a wrong answer (sameMeaning).
+  const VS_RE = /[\uFE01-\uFE03]/g;
+  const bareZh = (z) => String(z == null ? '' : z).replace(VS_RE, '');
   const BANK = {};
   const EX = {};
   const NOTE = {};   // optional short teaching note per word (content/words-*.tsv, 6th column)
   const EXS = {};    // every example sentence for a word: its main one first, then the extras (content/examples-*.tsv)
-  WORDS.forEach(w => { BANK[w.zh] = { zh:w.zh, py:w.py, en:w.en, pos:w.pos }; EX[w.zh] = w.ex; NOTE[w.zh] = w.note || ''; EXS[w.zh] = [w.ex].concat(w.more || []); });
+  WORDS.forEach(w => { BANK[w.zh] = { zh:w.zh, py:w.py, en:w.en, pos:w.pos, rd2:!!w.rd2 }; EX[w.zh] = w.ex; NOTE[w.zh] = w.note || ''; EXS[w.zh] = [w.ex].concat(w.more || []); });
   // a random example that fits (`ok`), so the same word does not always come with the same sentence
+  // a sentence where the word stands once, as a word of its own: it can be blanked (Fill it)
+  const gapOk = (e, zh) => { const b = bareZh(zh); return !!e && e.toks.indexOf(b) >= 0 && e.zh.split(b).length === 2; };
   const pickEx = (zh, ok) => { const all = EXS[zh] || [{ zh:'', py:'', en:'', toks:[] }]; const fit = ok ? all.filter(ok) : all; const pool = fit.length ? fit : all; return pool[Math.floor(Math.random() * pool.length)]; };
   const strHash = (s) => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; };
   const CLIP_PY = {};
   CLIPS.forEach(c => c.words.forEach(w => { CLIP_PY[w.zh] = w.py; }));
   const BANK_KEYS = Object.keys(BANK);
+  // TWIN: a second reading's card and its first reading's card point at each other (both need the reading or the meaning spelled out)
+  const TWIN = {}; BANK_KEYS.forEach(z => { const b = bareZh(z); if (b !== z) { TWIN[z] = BANK[b] ? b : '(other level)'; if (BANK[b]) TWIN[b] = z; } });
 
   // ---------- the learning path (Learn > Path) ----------
   // data/path.js (built by tools/build-path.py from content/path.json): per level, units of stops. A word stop is a small group of related
@@ -1006,12 +1016,13 @@
   const plPlain = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, '');
   const plChoices = (zh, kind, pool, n, avoid) => {   // zh plus n-1 wrong answers: first words of the same stop, then words of the same kind, then any. avoid: words that are also right here (a Fill it gap's "also" words)
     const me = BANK[zh]; const seen = {};
-    seen[kind === 'mean' ? me.en : zh] = true;
+    seen[kind === 'mean' ? me.en : bareZh(zh)] = true;
     if (kind === 'hear') seen['~' + plPlain(me.py)] = true;
     const out = [];
     const take = (list) => list.forEach(z => {
       if (out.length >= n - 1 || z === zh || !BANK[z] || (avoid && avoid.indexOf(z) >= 0)) return;
-      const key = kind === 'mean' ? BANK[z].en : z; const sound = '~' + plPlain(BANK[z].py);
+      if (bareZh(z) === bareZh(zh)) return;   // (a second reading's twin)
+      const key = kind === 'mean' ? BANK[z].en : bareZh(z); const sound = '~' + plPlain(BANK[z].py);
       if (seen[key] || (kind === 'hear' && seen[sound])) return;
       seen[key] = true; if (kind === 'hear') seen[sound] = true;
       out.push(z);
@@ -1028,9 +1039,10 @@
   };
   const plQ = (zh, kind, pool, n, ph) => {
     let kd = kind, ex = null;
+    if (kd === 'hear' && BANK[zh].rd2 && !recorded(zh)) kd = 'mean';   // a second reading with no recording of its own (着 zháo, 得 děi): read, not heard
     if (kd === 'cloze') {
-      ex = pickEx(zh, e => e.toks.indexOf(zh) >= 0 && e.zh.split(zh).length === 2);
-      if (!ex || ex.toks.indexOf(zh) < 0 || ex.zh.split(zh).length !== 2) { kd = 'rev'; ex = null; }
+      ex = pickEx(zh, e => gapOk(e, zh));
+      if (!ex || !gapOk(ex, zh)) { kd = 'rev'; ex = null; }
     }
     return { t:'q', kind:kd, zh, ph, ex:ex ? { zh:ex.zh, py:ex.py, en:ex.en } : null, opts:plChoices(zh, kd, pool, n, ex && ex.cl ? ex.cl.filter(c => c.v === 'also').map(c => c.w) : null) };
   };
@@ -1112,7 +1124,7 @@
   const checkTyped = (q, typed) => {
     const t = String(typed || '').trim();
     if (!q.exp) return { ok:q.accepts.indexOf(t.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[0-9\s.,!?]/g, '')) >= 0, grade:'again', note:'' };
-    if (t === q.exp.zh || (q.exp.alt && t === q.exp.alt)) return { ok:true, grade:'good', note:'' };
+    if (t === q.exp.zh || t === bareZh(q.exp.zh) || (q.exp.alt && t === q.exp.alt)) return { ok:true, grade:'good', note:'' };
     const r = comparePinyin(t, q.exp.py, tonesOptional());
     if (!r.ok) {   // a character's own tone is fine where the word changes it: a light syllable (睛 is jīng alone, light in 眼睛), 一/不 before another syllable, 儿 as r. Not for repeated words like 妈妈. See tools/build-neutral-alt.py
       const alt = NEUTRAL_ALT[q.exp.zh];
@@ -1181,7 +1193,7 @@
   const LOOK = {}; CONF.look.forEach((g, i) => Array.from(g).forEach(ch => { (LOOK[ch] = LOOK[ch] || []).push(i); }));
   const lookAlikeCh = (a, b) => a !== b && !!LOOK[a] && !!LOOK[b] && LOOK[a].some(i => LOOK[b].indexOf(i) >= 0);
   const SAME_AS = {}; CONF.same.map(g => g.map(z => (ERHUA && !ERHUA_ON ? ERHUA.zh(z) : z))).forEach(g => g.forEach(z => { SAME_AS[z] = (SAME_AS[z] || []).concat(g.filter(x => x !== z)); }));   // in the plain style the words are 小孩, not 小孩儿
-  const sameMeaning = (a, b) => !!SAME_AS[a] && SAME_AS[a].indexOf(b) >= 0;
+  const sameMeaning = (a, b) => (a !== b && bareZh(a) === bareZh(b)) || (!!SAME_AS[a] && SAME_AS[a].indexOf(b) >= 0);   // (a second reading and its twin: same characters)
   const OPP_OF = {}; (OPPS || []).forEach(o => { (OPP_OF[o.a] = OPP_OF[o.a] || []).push(o.b); (OPP_OF[o.b] = OPP_OF[o.b] || []).push(o.a); });
   const TOPIC_OF = {}; (TOPICS || []).forEach((t, i) => (t.words || []).forEach(z => { (TOPIC_OF[z] = TOPIC_OF[z] || []).push(i); }));
   const toneKeys = (py) => String(py || '').split(/[\/,;]/).map(r => toneless(r)).filter(Boolean);
@@ -1227,13 +1239,15 @@
     return picked;
   };
   const choiceOptions = (zh, labelOf, byMeaning, byEar) => {
-    const opts = shuffle([zh].concat(others(zh, 3, byMeaning, byEar))).map((z, i) => ({ id:ORDER_IDS[i], label:labelOf(z), zh:z }));
+    const look = [bareZh(zh)];   // (never two options that show the same characters: a second reading beside its twin)
+    const pick = others(zh, 6, byMeaning, byEar).filter(z => { const b = bareZh(z); if (look.indexOf(b) >= 0) return false; look.push(b); return true; }).slice(0, 3);
+    const opts = shuffle([zh].concat(pick)).map((z, i) => ({ id:ORDER_IDS[i], label:labelOf(z), zh:z }));
     return { options:opts.map(o => ({ id:o.id, label:o.label })), correct:opts.find(o => o.zh === zh).id };
   };
   const exLine = (e) => e.zh + ' ' + e.py + ' (' + e.en + ')';
-  const qMeaning = (zh) => { const e0 = pickEx(zh); return Object.assign({ type:'mc', kicker:'Meaning', prompt:'What does this word mean?', big:zh, reveal:zh + ' · ' + BANK[zh].py + ' · ' + BANK[zh].en, explain:exLine(e0), word:zh, dim:'see' }, choiceOptions(zh, z => BANK[z].en, true)); };
+  const qMeaning = (zh) => { const e0 = pickEx(zh); return Object.assign({ type:'mc', kicker:'Meaning', prompt:TWIN[zh] ? 'What does this word mean, read ' + BANK[zh].py + '?' : 'What does this word mean?', big:zh, reveal:zh + ' · ' + BANK[zh].py + ' · ' + BANK[zh].en, explain:exLine(e0), word:zh, dim:'see' }, choiceOptions(zh, z => BANK[z].en, true)); };
   const qHearWord = (zh, ex) => Object.assign({ type:'listen', kicker:'Listen', prompt:'Which word did you hear?', audio:zh, reveal:zh + ' · ' + BANK[zh].py + ' · ' + BANK[zh].en, explain:exLine(ex || pickEx(zh)), word:zh, dim:'hear' }, choiceOptions(zh, z => z, false, true));
-  const qHearMeaning = (zh) => Object.assign({ type:'listen', kicker:'Listen', prompt:'What does this word mean?', audio:zh, optsLatin:true, reveal:zh + ' · ' + BANK[zh].py + ' · ' + BANK[zh].en, explain:exLine(pickEx(zh)), word:zh, dim:'hear' }, choiceOptions(zh, z => BANK[z].en, true, true));
+  const qHearMeaning = (zh) => Object.assign({ type:'listen', kicker:'Listen', prompt:BANK[zh].rd2 && !recorded(zh) ? 'Listen to the sentence: what does ' + bareZh(zh) + ' mean in it?' : 'What does this word mean?', audio:zh, optsLatin:true, reveal:zh + ' · ' + BANK[zh].py + ' · ' + BANK[zh].en, explain:exLine(pickEx(zh)), word:zh, dim:'hear' }, choiceOptions(zh, z => BANK[z].en, true, true));
   // "Hear the sentence": a listening card for a word you already hear well. One of its example sentences is played (recorded audio only,
   // so every device hears the same voice), and you pick what the whole sentence means. Wrong answers are other example sentences, the ones
   // that share the most words with it first, so the word alone is not always enough; a wrong answer never means the same thing in English.
@@ -1259,12 +1273,12 @@
       options:opts.map(o => ({ id:o.id, label:o.label })), correct:opts.find(o => o.zh === e.zh).id };
   };
   const TYPE_HELP = 'Write the tones as marks or numbers: nǐ hǎo or ni3 hao3. Hanzi also works.';
-  const qTypePinyin = (zh, ex) => ({ type:'type', kicker:'Type it', prompt:'Type the pinyin for this word, with tones', big:zh, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:BANK[zh].py + ' · ' + BANK[zh].en, explain:(typSeen() ? '' : TYPE_HELP + ' ') + 'Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
+  const qTypePinyin = (zh, ex) => ({ type:'type', kicker:'Type it', prompt:TWIN[zh] ? 'Type the pinyin for this word when it means "' + String(BANK[zh].en).split(/[;(]/)[0].trim() + '", with tones' : 'Type the pinyin for this word, with tones', big:zh, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:BANK[zh].py + ' · ' + BANK[zh].en, explain:(typSeen() ? '' : TYPE_HELP + ' ') + 'Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
   // A word whose English shares a meaning with another word (快乐 "happy" and 高兴 "happy, glad"): an English prompt alone cannot say which one is
   // wanted, so the card adds its example sentence with the word blanked (生日＿＿！ Happy birthday!), which tells them apart.
   const RIVAL = {};
   const hasRival = (zh) => { if (zh in RIVAL) return RIVAL[zh]; const en = BANK[zh] && BANK[zh].en; RIVAL[zh] = !!en && Object.keys(BANK).some(o => o !== zh && BANK[o] && BANK[o].en && sharedSense(BANK[o].en, en)); return RIVAL[zh]; };
-  const cueOf = (zh, ex) => (ex && ex.zh && ex.zh.indexOf(zh) >= 0 && hasRival(zh) ? { cueZh:ex.zh.split(zh).join('＿＿'), cueEn:ex.en || '' } : {});
+  const cueOf = (zh, ex) => { const b = bareZh(zh); return ex && ex.zh && ex.zh.indexOf(b) >= 0 && (hasRival(zh) || BANK[zh].rd2 || TWIN[zh]) ? { cueZh:ex.zh.split(b).join('＿＿'), cueEn:ex.en || '' } : {}; };   // (a second reading or its twin: the sentence says which one)
   const qSayIt = (zh, ex) => Object.assign(cueOf(zh, ex), { type:'type', kicker:'Say it', prompt:'Say this out loud, then type its pinyin with tones', big:BANK[zh].en, bigCls:'en', sayEn:BANK[zh].en, placeholder:'nǐ hǎo or ni3 hao3', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, ''), reveal:zh + ' · ' + BANK[zh].py, explain:(typSeen() ? '' : TYPE_HELP + ' ') + 'Example: ' + ex.zh + ' ' + ex.py, word:zh, dim:'prod' });
   const ORDER_IDS = 'abcd';
   const orderQ = (toks, base) => {
@@ -1534,6 +1548,7 @@
   }
   // one JSON answer from the AI (own Claude key, else the shared AI as `feature`); throws on failure
   async function aiJson(system, user, maxTokens, feature) {
+    user = bareZh(user);   // (a second reading's word key never goes to an AI)
     let text = '';
     if (AICFG.key) {
       const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 25000);
@@ -1688,11 +1703,11 @@
     const offset = Math.floor(Math.random() * kinds.length);
     return picks.map((zh, i) => {
       const kind = kinds[(i + offset) % kinds.length];
-      const ex = kind === 'cloze' ? pickEx(zh, e => e.toks.indexOf(zh) >= 0 && e.zh.split(zh).length === 2)
+      const ex = kind === 'cloze' ? pickEx(zh, e => gapOk(e, zh))
         : kind === 'order' ? pickEx(zh, e => e.toks.length >= 3 && e.toks.length <= 8) : pickEx(zh);
       if (kind === 'listen') return qHearWord(zh, ex);
       if (kind === 'type') return qTypePinyin(zh, ex);
-      if (kind === 'cloze' && ex.toks.indexOf(zh) >= 0 && ex.zh.split(zh).length === 2) return { type:'cloze', kicker:'Fill it', prompt:'Type the missing word', big:ex.zh.replace(zh, '___'), sub:ex.en, placeholder:'Hanzi, or pinyin with tones', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, zh), cl:ex.cl || [], reveal:zh + ' · ' + BANK[zh].py, explain:ex.py + ' (' + TYPE_HELP + ')', word:zh, dim:'prod' };
+      if (kind === 'cloze' && gapOk(ex, zh)) return { type:'cloze', kicker:'Fill it', prompt:'Type the missing word', big:ex.zh.replace(bareZh(zh), '___'), sub:ex.en, placeholder:'Hanzi, or pinyin with tones', exp:{ zh, py:BANK[zh].py }, accepts:pinyinAccepts(BANK[zh].py, zh), cl:ex.cl || [], reveal:zh + ' · ' + BANK[zh].py, explain:ex.py + ' (' + TYPE_HELP + ')', word:zh, dim:'prod' };
       if (kind === 'order' && ex.toks.length >= 3 && ex.toks.length <= 8) return orderQ(ex.toks, { kicker:'Build it', prompt:'Put the words in order: ' + ex.en, reveal:ex.zh, explain:ex.py });
       return qMeaning(zh);
     });
@@ -1701,8 +1716,8 @@
   // ---------- talking with an AI (bring-your-own-key, straight from the browser) ----------
   // every word the conversation may use: this level's words, plus the earlier levels' words (at HSK 2 that is HSK 1 too)
   const KB = {};
-  for (let n = 1; n < (ALL ? TOPL : LV); n++) levelWords(n).forEach(w => { KB[w.zh] = { py:w.py, en:w.en }; });
-  WORDS.forEach(w => { KB[w.zh] = { py:w.py, en:w.en }; });
+  for (let n = 1; n < (ALL ? TOPL : LV); n++) levelWords(n).forEach(w => { if (!w.rd2) KB[w.zh] = { py:w.py, en:w.en }; });
+  WORDS.forEach(w => { if (!w.rd2) KB[w.zh] = { py:w.py, en:w.en }; });   // (a second-reading card is the same characters as its twin)
   const CHAR_GLOSS = window.CHAR_GLOSSES || {};
   const KB_KEYS = Object.keys(KB);
   const CHARSET = {};
@@ -2040,6 +2055,7 @@
   const askNorm = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u3400-\u9fff]+/g, ' ').trim();
   const sha1hex = async (t) => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-1', new TextEncoder().encode(String(t))))).map(b => b.toString(16).padStart(2, '0')).join('');
   async function askCall(lv, msgs) {
+    msgs = msgs.map(m => Object.assign({}, m, { content:typeof m.content === 'string' ? bareZh(m.content) : m.content }));   // (no word keys of second readings)
     if (window.SHANLU_ASK_FAKE) return askParse(await window.SHANLU_ASK_FAKE(lv, msgs, ASK_SYSTEM(lv)));   // tests
     if (AICFG.key) {
       const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 45000);
@@ -3237,7 +3253,11 @@
         const p = this.ttsEl.play(); if (p && p.catch) p.catch(() => { this.ttsOpen = false; });
       } catch (e) {}
     };
+    // a second-reading card (还 huán …) is recorded under its own key; with no recording of its own (着 zháo, 得 děi: no same-sounding
+    // character to record), any voice would read the first reading, so its first example sentence is said instead
+    rd2Text = (text) => (/[\uFE01-\uFE03]/.test(String(text)) && !this.nativeFile(text) ? ((EX[text] || {}).zh || bareZh(text)) : text);
     sayAi = async (text, key, rate, after, tag) => {
+      text = this.rd2Text(text);
       if (this.nativeFile(text) || ttsModeNow() !== 'qwen') { this.say(text, key, rate, undefined, after, tag); return; }   // a recording needs no key and costs nothing
       if (/^aim/.test(String(key))) {   // a chat reply: streamed when it can be (see ttsLiveStart)
         let lv = this.ttsLive && !this.ttsLive.dead && !this.ttsLive.attached && this.ttsLive.text === text ? this.ttsLive : null;   // the stream started early for this reply
@@ -3395,6 +3415,7 @@
       this.setState({ aiErr:'The Qwen voice did not work (' + ((e && e.message) || 'unknown problem').replace(/\.$/, '') + '), so this browser\'s voice is used for now. Settings has a Test connection button.' });
     };
     say = (text, key, rate, voice, after, tag) => {
+      text = this.rd2Text(text);
       const file = voice ? null : ((tag && this.nativeFile(text, tag)) || this.nativeFile(text));      // a chosen voice (the voice sample in Settings) is always the browser voice
       if (!file) { this.sayTTS(text, key, rate, voice, after); return; }
       this.stopNative();
@@ -7303,7 +7324,7 @@
       if (st.kind === 'mean') { q.prompt = 'What does this word mean?'; q.hasBig = true; q.big = st.zh; q.bigCls = 'zh'; q.hasSub = true; q.sub = b.py; }
       else if (st.kind === 'hear') { q.prompt = 'Which word did you hear?'; q.isListen = true; }
       else if (st.kind === 'rev') { q.prompt = 'Which word means “' + b.en + '”?'; }
-      else { q.prompt = 'Which word fits the gap?'; q.hasBig = true; q.big = st.ex.zh.replace(st.zh, '＿＿'); q.bigCls = 'zh sm'; q.hasSub = true; q.sub = st.ex.en; }
+      else { q.prompt = 'Which word fits the gap?'; q.hasBig = true; q.big = st.ex.zh.replace(bareZh(st.zh), '＿＿'); q.bigCls = 'zh sm'; q.hasSub = true; q.sub = st.ex.en; }
       out.plQuest = q;
       out.plOpts = st.opts.map(zh => {
         const o = BANK[zh]; const isAns = zh === st.zh; const picked = pl.pick === zh;

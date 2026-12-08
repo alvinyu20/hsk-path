@@ -9,6 +9,7 @@ const path = require('path');
 global.window = {};
 const D = (f) => require(path.join(__dirname, '..', 'data', f));
 [1, 2, 3, 4, 5].forEach((n) => ['words', 'webs', 'speak', 'listen', 'exam', 'grammar'].forEach((k) => { try { D('hsk' + n + '-' + k + '.js'); } catch (e) {} }));
+const SAY_KEYS = new Set(require('fs').readFileSync(path.join(__dirname, '..', 'content', 'audio-say.tsv'), 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => l.split('\t')[0]));
 const out = new Map();   // key voice|text -> entry
 let cur = 0;             // the level whose data is being read; each entry lists every level it appears in (lv), so a text shared by HSK 3 and 4 counts for both
 const add = (text, voice, group) => {
@@ -23,7 +24,7 @@ const add = (text, voice, group) => {
   cur = n;
   const N = 'HSK' + n;
   (window[N + '_WORDS'] || []).forEach((w) => {
-    add(w.zh, 'f', 'words');
+    if (!w.rd2 || SAY_KEYS.has(w.zh)) add(w.zh, 'f', 'words');   // a second reading is recorded only through a same-sounding character (content/audio-say.tsv)
     add(w.ex && w.ex.zh, 'f', 'examples');
     (w.more || []).forEach((e) => add(e.zh, 'f', 'examples'));
   });

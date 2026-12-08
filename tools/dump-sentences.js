@@ -24,9 +24,12 @@ const GRAM = window[N + '_GRAMMAR'] || null;
 const out = [];
 const add = (where, zh, py, en, extra) => { if (zh) out.push(Object.assign({ where, zh, py: py || '', en: en || '' }, extra || {})); };
 
-WORDS.forEach(w => add('word:' + w.zh, w.ex.zh, w.ex.py, w.ex.en, { word: w.zh }));
-WORDS.forEach(w => (w.more || []).forEach((e, i) => add('word-extra:' + w.zh + ':' + (i + 1), e.zh, e.py, e.en, { word: w.zh })));
-WORDS.forEach(w => add('wordform:' + w.zh, w.zh, w.py, '', { levelOnly: false }));
+// A second-reading card (rd2, content/readings.tsv) is keyed as its character plus a variation selector: checks get the plain character,
+// and its word form is not compared with pypinyin (which only knows the first reading; the builder checked it against the official list).
+const bareZh = (z) => String(z).replace(/[\uFE01-\uFE03]/g, '');
+WORDS.forEach(w => add('word:' + w.zh, w.ex.zh, w.ex.py, w.ex.en, { word: bareZh(w.zh) }));
+WORDS.forEach(w => (w.more || []).forEach((e, i) => add('word-extra:' + w.zh + ':' + (i + 1), e.zh, e.py, e.en, { word: bareZh(w.zh) })));
+WORDS.forEach(w => { if (!w.rd2) add('wordform:' + w.zh, w.zh, w.py, '', { levelOnly: false }); });
 WORDS.forEach(w => (w.note ? (w.note.match(/[\u4e00-\u9fff]+/g) || []) : []).forEach((t, j) => add('word-note:' + w.zh + '.' + j, t, '', '', { levelOnly: true })));
 const WEBS = window[N + '_WEBS'] || null;
 const SPEAK = window[N + '_SPEAK'] || null;

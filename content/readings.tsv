@@ -1,5 +1,4 @@
-# pending
-# E5 (7 Dec 2026): characters with a second reading on the official HSK 3.0 lists, each to become its own word card (draft, not built yet).
+# E5 (7 Dec 2026): characters with a second reading on the official HSK 3.0 lists, each its own word card (built by tools/build-words.py; reviewed by DeepSeek 7 Dec).
 # The headword is written character[reading]. A word line: level, headword, pos, English, example, example English, note. An extra example: level, headword, ex, Chinese, English.
 # Left out on purpose: 为 wéi (HSK 4/5: only in patterns that need higher words, 以…为…, 为…所…), 只 zhǐ (the HSK 1 card already teaches both readings),
 # and the entries that read the same as the card the site already has (会, 站, 过去, 两, 等, 啊, 本, 别, 才, 面, 喂, 省, 头).
@@ -31,7 +30,7 @@
 5	背[bèi]	ex	老师让我们背课文。	The teacher asked us to learn the text by heart.
 5	背[bèi]	ex	这些词我都背下来了。	I've learned all these words by heart.
 5	当[dàng]	v	to treat as; to take as	他一直把我当朋友。	He has always treated me as a friend.	当 dàng is "to treat as", often 把…当(成)…: 把我当朋友. It is also in 上当 (to be fooled). 当 dāng ("to work as; when") is another card.
-5	当[dàng]	ex	我说的是笑话，你别当真。	I was joking, don't take it seriously.
+5	当[dàng]	ex	我说的是笑话，你别当真。	I was joking, you shouldn't take it seriously.
 5	当[dàng]	ex	他太相信别人，所以常常上当。	He trusts people too easily, so he often gets fooled.
 5	倒[dǎo]	v	to fall over; to collapse	他走路不小心，摔倒了。	He wasn't careful walking and fell over.	倒 dǎo is to fall over: 摔倒, 倒下. 倒 dào ("to pour; upside down") is another card.
 5	倒[dǎo]	ex	昨天风很大，路边的树倒了。	The wind was strong yesterday and the tree by the road fell over.
@@ -40,7 +39,7 @@
 5	行[háng]	ex	请看第三行。	Please look at the third line.
 5	行[háng]	ex	他在这一行做了十年。	He has worked in this trade for ten years.
 5	好[hào]	v	to like; to be fond of	他从小就好学。	He has loved learning since he was little.	好 hào is "to be fond of", mostly in set words: 好学 (fond of learning), 好奇 (curious), 爱好 (hobby). 好 hǎo ("good") is another card.
-5	好[hào]	ex	这个孩子好动，一分钟也坐不住。	This child is very active and can't sit still for a minute.
+5	好[hào]	ex	这个孩子好动，一分钟也坐不住。	This child is very active and never sits still, not even for a minute.
 5	好[hào]	ex	这个孩子很好问，什么都想知道。	This child loves asking questions and wants to know everything.
 5	看[kān]	v	to look after; to watch over	你去买东西，我帮你看着孩子。	You go shopping, I'll look after the child for you.	看 kān is "to look after": 看孩子, 看门. 看 kàn ("to look") is another card.
 5	看[kān]	ex	他每天在家看孩子。	He looks after the children at home every day.
@@ -48,6 +47,6 @@
 5	量[liàng]	n	amount; quantity; capacity	他的饭量很大。	He eats a lot (his portions are big).	量 liàng is an amount, mostly at the end of words: 饭量 (how much you eat), 工作量 (workload), 数量 (number). 量 liáng ("to measure") is another card.
 5	量[liàng]	ex	这个月的工作量太大了。	This month's workload is too big.
 5	量[liàng]	ex	这种药一次的用量是两片。	The dose of this medicine is two tablets at a time.
-5	数[shǔ]	v	to count	你数一数，有多少人？	Count them: how many people are there?	数 shǔ is to count (数一数, 数到十). 数 shù ("number") is another card.
+5	数[shǔ]	v	to count	你数一数，有多少人？	You count them: how many people are there?	数 shǔ is to count (数一数, 数到十). 数 shù ("number") is another card.
 5	数[shǔ]	ex	我数到三，大家一起说。	I'll count to three, then everyone say it together.
 5	数[shǔ]	ex	她把钱数了两遍。	She counted the money twice.

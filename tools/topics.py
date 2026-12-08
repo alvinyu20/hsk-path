@@ -25,7 +25,7 @@ def sentence_for(t, level):
 
 def for_level(level):
     """The topics of one level: list of dict(name, group, to, cta, words, sentence_zh, sentence_en, order)."""
-    official = levelcfg.read_list(level)
+    official = levelcfg.read_list(level) + [k for _, k, _, _ in levelcfg.second_readings(level)]   # (second-reading cards too)
     ow = set(official)
     rows = []
     for i, t in enumerate(master()):

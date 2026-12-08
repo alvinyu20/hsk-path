@@ -3,3 +3,19 @@
 成绩	成绩。
 想	想。
 脏	脏。
+# Second readings (content/readings.tsv, 7 Dec 2026): the key is the character plus an invisible U+FE01; a character that sounds the same is sent,
+# because the voice reads the character alone with its first reading. 着 zháo and 得 děi have no common same-sounding character: not recorded (the site says their first example instead).
+还︁	环。
+行︁	航。
+干︁	甘。
+种︁	众。
+背︁	被。
+当︁	档。
+倒︁	岛。
+好︁	号。
+看︁	刊。
+量︁	亮。
+数︁	鼠。
+得︁	德。
+地︁	第。
+长︁	涨。

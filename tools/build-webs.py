@@ -30,7 +30,7 @@ def die(m):
 
 def main():
     L = levelcfg.LEVEL
-    official = levelcfg.official()
+    official = levelcfg.official() + [k for _, k, _, _ in levelcfg.second_readings(L)]   # (second-reading cards are this level's words too)
     ow = set(official)                    # the words learned at this level
     known = set(levelcfg.known())         # every word a sentence at this level may use
     eng = Engine(levelcfg.known())

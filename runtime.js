@@ -34,10 +34,12 @@
     return m ? lookup(m[1], scope) : undefined;
   }
 
+  // U+FE01-FE03 mark a second reading's word key (还 huán is 还 + U+FE01, app.js bareZh): never drawn, so it shows as the plain character
+  const VS = /[\uFE01-\uFE03]/g;
   function interp(str, scope) {
     return str.replace(HOLE, (m, p) => {
       const v = lookup(p, scope);
-      return v === null || v === undefined || v === false ? '' : String(v);
+      return v === null || v === undefined || v === false ? '' : String(v).replace(VS, '');
     });
   }
 
@@ -85,7 +87,7 @@
         if (whole) {
           const v = lookup(whole[1], scope);
           if (v === null || v === undefined || v === false) continue;
-          val = String(v);
+          val = String(v).replace(VS, '');
         } else {
           val = interp(a.value, scope);
         }

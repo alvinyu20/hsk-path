@@ -36,7 +36,7 @@ jobs:
           - name: listening and speaking
             tests: passages listen-kinds listen-dialogues hear-sentence review-audio lab-voice noise speak-scenes say-real say-more finale ai-pace
           - name: path, games, journey
-            tests: path journey onboarding placement quicksort games fast-speech meaning pinyin summit-all
+            tests: path journey onboarding placement quicksort games fast-speech meaning pinyin summit-all readings
           - name: review, grammar, exam
             tests: write-it grammar-anchors grammar-wild grv-start grv-variety spot-also cloze-alts confusers distractors mistakes ask exam-fresh exam-mix exam-media compact-save audio
     steps:
