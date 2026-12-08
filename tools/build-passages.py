@@ -62,7 +62,8 @@ EAR_MASK = {            # uses of the word that are not this lesson's meaning; m
     'g5-81': [r'(能|是|会|要|好|行|对)不\1'],                                                              # 能不能不放: an A-not-A question
     'g5-82': [r'给(?=您|你|我|他|她|它|我们|你们|他们|对方)'],                                              # 退给您: 给 + the person who gets it, not 给 + verb
     'g1-neg': [r'不(?=好意思|客气|错|用谢)', r'(能|是|会|要|好|行|对)不\1'],                                                                           # 还是 = or / still is (its own lesson)
-    'g2-25': [r'(?<=[下上这那每])次'],                                                                    # 下次 = next time, not counting actions
+    'g2-25': [r'(?<=[下上这那每])次'],
+    'g3-65': [r'不(?=[但会能是要用得仅只敢可应该过太再])'],                                          # 不但不累, 会不会不高兴, 能不能不放: not 不A不B (8 Dec)                                                                    # 下次 = next time, not counting actions
 }
 EAR_ALSO = {            # signs the spotter misses that a point is in a line, so it is never a wrong option there
     'g2-44': r'(慢慢|好好|快快|高高|轻轻|早早|多多|大大|小小|远远|长长)',
@@ -117,9 +118,9 @@ def ear_ok(pid, zh, spot):
     return bool(spot.find(m, only=[pid]))
 
 
-def auto_items(p, lines, eng, own, known_lv, spot, gpts):
-    """who said it and grammar by ear: made from the reviewed lines themselves (the missing-word kind was dropped 3 Dec)"""
-    who, gram = [], []
+def auto_items(p, lines):
+    """who said it: made from the reviewed lines themselves (grammar by ear is planned for the whole level in plan_gram; the missing-word kind was dropped 3 Dec)"""
+    who = []
     if len({l['s'] for l in lines}) == 2:
         cand = [i for i, l in enumerate(lines) if len(HAN.findall(l['zh'])) >= 6]
         cand.sort(key=lambda i: stable(p['id'] + 'w%d' % i))
@@ -127,41 +128,69 @@ def auto_items(p, lines, eng, own, known_lv, spot, gpts):
             for i in cand:
                 if lines[i]['s'] == s_:
                     who.append({'line': i}); break
-    lv = p['level']
-    found_all = set()
-    per_line = []
+    return who
+
+
+def gram_cands(p, spot, gpts):
+    """the grammar points a passage's lines show by ear: [(line, point)], and every point heard anywhere in it (never a wrong option there)"""
+    lines, lv = p.get('lines', []), p['level']
+    found_all, cands = set(), []
     for i, l in enumerate(lines):
+        if not l.get('zh'): continue
         hits = spot.find(l['zh'])
         # a point whose match is part of a bigger pattern's match is not what the line shows (太贵了 is 太…了, not "了 at the end", 6 Dec)
         def size(sp): return (len(sp), sum(b - a for a, b in sp))
         def inside(sp, sp2): return any(a < d and c < b for a, b in sp for c, d in sp2)
         mine = [pid for pid, sp in hits if not any(q != pid and inside(sp, sp2) and size(sp2) > size(sp) for q, sp2 in hits)]
-        f = [pid for pid in mine if pid in gpts and gpts[pid]['level'] <= lv and ear_ok(pid, l['zh'], spot)]
+        cands += [(i, pid) for pid in mine if pid in gpts and gpts[pid]['level'] <= lv and ear_ok(pid, l['zh'], spot)]
         found_all.update(pid for pid, _ in hits if pid in gpts)
         found_all.update(q for q, rx in EAR_ALSO.items() if re.search(rx, l['zh']))
-        per_line.append(f)
-    cands = []
-    for i, f in enumerate(per_line):
-        for pid in f:
-            cands.append((gpts[pid]['level'] != lv, stable(p['id'] + pid), i, pid))
-    cands.sort()
-    used = set()
-    for _, _, i, pid in cands:
-        if pid in used or i in [g['line'] for g in gram]: continue
-        # no wrong option that shares a character with the answer's pattern (了 after a verb / 了 at the end: in 我来了。 the two are one 了, 6 Dec)
-        mine = set(HAN.findall(gpts[pid]['title']))
-        pool = [q for q in gpts if gpts[q]['level'] == gpts[pid]['level'] and q not in found_all and gpts[q]['title'] != gpts[pid]['title'] and q not in EAR_NEVER
-                and not (set(HAN.findall(gpts[q]['title'])) & mine) and not heard_in(gpts[q]['title'], lines[i]['zh'])]
-        pool.sort(key=lambda q: stable(p['id'] + pid + q))
-        opts, titles = [], {gpts[pid]['title']}
-        for q in pool:
-            if gpts[q]['title'] in titles: continue
-            titles.add(gpts[q]['title']); opts.append(q)
-            if len(opts) == 3: break
-        if len(opts) < 3: continue
-        used.add(pid); gram.append({'line': i, 'pid': pid, 'opts': [pid] + opts, 'labels': [gpts[x]['title'] for x in [pid] + opts]})
-        if len(gram) == 2: break
-    return who, gram
+    return cands, found_all
+
+
+GRAM_PER, GRAM_MAX = 2, 4   # grammar-by-ear questions a passage keeps; up to GRAM_MAX for points no other passage asks (one try asks one of them, at random)
+
+
+def plan_gram(passages, spot, gpts):
+    """Grammar by ear for a whole level at once (8 Dec, Alvin: "I keep selecting the same few grammar points"). Picked passage by passage, the points that
+    are in nearly every dialogue (吗, question words) won again and again, while points heard in only one or two lines (第, 可以, 能, 一下…) never came
+    up as answers and turned up as the same wrong options instead. Now: each round gives every passage one more question, the passages with the fewest
+    choices pick first, and each picks the point used least so far as an answer (own level first); wrong options rotate the same way. Live passages
+    are planned before pending ones, so building with or without pending passages never changes a live passage's questions."""
+    by = {}
+    for p in passages:
+        if p.get('id') and p.get('level') in FILES: by.setdefault(p['level'], []).append(p)
+    out = {}
+    for lv, ps in by.items():
+        ans_n, wrong_n = {}, {}
+        for group in ([p for p in ps if not p.get('pending')], [p for p in ps if p.get('pending')]):
+            info = {p['id']: gram_cands(p, spot, gpts) for p in group}
+            got = {p['id']: [] for p in group}
+            for rnd in range(GRAM_MAX):   # rounds past GRAM_PER only take own-level points no passage has as an answer yet (a dialogue rich in them, like p1-firstday, keeps more)
+                order = sorted(group, key=lambda p: (len({q for _, q in info[p['id']][0]} - {g['pid'] for g in got[p['id']]}), stable(p['id'] + 'gord')))
+                for p in order:
+                    pid0, lines = p['id'], p['lines']
+                    cands, found_all = info[pid0]
+                    taken_l, taken_p = {g['line'] for g in got[pid0]}, {g['pid'] for g in got[pid0]}
+                    opts_l = sorted([(gpts[q]['level'] != lv, ans_n.get(q, 0), stable(pid0 + q), i, q) for i, q in cands if q not in taken_p and i not in taken_l and (rnd < GRAM_PER or (not ans_n.get(q) and gpts[q]['level'] == lv))])
+                    for _, _, _, i, pid in opts_l:
+                        # no wrong option that shares a character with the answer's pattern (了 after a verb / 了 at the end: in 我来了。 the two are one 了, 6 Dec)
+                        mine = set(HAN.findall(gpts[pid]['title']))
+                        pool = [q for q in gpts if gpts[q]['level'] == gpts[pid]['level'] and q not in found_all and gpts[q]['title'] != gpts[pid]['title'] and q not in EAR_NEVER
+                                and not (set(HAN.findall(gpts[q]['title'])) & mine) and not heard_in(gpts[q]['title'], lines[i]['zh'])]
+                        pool.sort(key=lambda q: (wrong_n.get(q, 0), stable(pid0 + pid + q)))
+                        wrong, titles = [], {gpts[pid]['title']}
+                        for q in pool:
+                            if gpts[q]['title'] in titles: continue
+                            titles.add(gpts[q]['title']); wrong.append(q)
+                            if len(wrong) == 3: break
+                        if len(wrong) < 3: continue
+                        ans_n[pid] = ans_n.get(pid, 0) + 1
+                        for q in wrong: wrong_n[q] = wrong_n.get(q, 0) + 1
+                        got[pid0].append({'line': i, 'pid': pid, 'opts': [pid] + wrong, 'labels': [gpts[x]['title'] for x in [pid] + wrong]})
+                        break
+            for k, v in got.items(): out[k] = sorted(v, key=lambda g: g['line'])
+    return out
 
 
 def main():
@@ -173,6 +202,7 @@ def main():
     from grammar_spots import Spotter, points as g_points
     spot = Spotter()
     gpts = {g['id']: g for g in g_points() if HAN.search(g['title'])}   # grammar by ear: only points that are a pattern you can hear
+    gram_plan = plan_gram(src['passages'], spot, gpts)
     more, more_pending = {}, []
     for n in FILES:
         pend, m, pr = listen_more.read('listen', n)
@@ -260,7 +290,7 @@ def main():
             if missing: problems.append(w0 + ': missing ' + ' '.join(missing))
         elif lv in more_written:
             problems.append(where + ': no block in content/listen-more/hsk%d.txt' % lv)
-        who, gram = auto_items(p, lines, eng, own, known_of[lv], spot, gpts)
+        who, gram = auto_items(p, lines), gram_plan.get(pid, [])
         extra.update(who=who, gram=gram)
         if p.get('pending'):
             pending.append(pid)
