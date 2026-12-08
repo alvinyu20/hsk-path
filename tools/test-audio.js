@@ -5,11 +5,13 @@ const root = path.join(__dirname, '..');
 global.window = {};
 [1, 2, 3, 4].forEach((n) => require(path.join(root, 'data', 'hsk' + n + '-words.js')));
 let bad = 0;
+const SAY_KEYS = new Set(fs.readFileSync(path.join(root, 'content', 'audio-say.tsv'), 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => l.split('\t')[0]));
 const fail = (m) => { bad++; console.log('FAIL', m); };
 const list = JSON.parse(cp.execSync('node ' + path.join(__dirname, 'audio-texts.js'), { maxBuffer: 1e8 }).toString());
 const has = new Set(list.map((e) => e.voice + '|' + e.text));
 [1, 2, 3, 4].forEach((n) => window['HSK' + n + '_WORDS'].forEach((w) => {
-  if (!has.has('f|' + w.zh)) fail('the word ' + w.zh + ' is not in the list to record');
+  // a second reading with no same-sounding stand-in in content/audio-say.tsv (着 zháo, 得 děi) is never recorded; the app says its example instead (rd2Text)
+  if (!has.has('f|' + w.zh) && !(w.rd2 && !SAY_KEYS.has(w.zh))) fail('the word ' + w.zh + ' is not in the list to record');
   if (!has.has('f|' + w.ex.zh)) fail('the example of ' + w.zh + ' is not in the list to record');
 }));
 global.window = {};

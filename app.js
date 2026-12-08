@@ -8378,9 +8378,14 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         run:() => { if (!S.rq.length && toReviewN > 0) this.reviewMore(); this.go('review'); } });
       // H3 (7 Dec, Alvin: "so I get speaking every day"): a speaking row every day, ticked by anything spoken out loud today (Play a Part, Take a
       // role, a chat of 4+ lines or a finale, a sprint round). It opens the next Play a Part scene (your lines said and checked).
+      // 8 Dec (Alvin: "I did the speaking and reviews, not the path, but still got the chest"): the row used to open the next scene not yet done,
+      // and scenes are Path stops too, so speaking also finished a Path step (out of order). Now it replays the scene done longest ago (Say it
+      // for real on lines you know), and with none done yet it opens a fluency sprint: never a Path stop.
       const speakRow = HAS_SCRIPTS && SCEN_LIST.length > 0;
-      if (speakRow) planRows.push({ glyph:'说', title:S.spokeToday ? 'Speaking: done' : 'Speak: ' + (SCEN[nextScn] || NO_SC).title, meta:S.spokeToday ? 'Next: ' + (SCEN[nextScn] || NO_SC).title : 'Play a Part, say your lines out loud · about 5 min',
-        done:!!S.spokeToday, act:'speak', run:() => { this.setState({ sidx:nextScn, sturn:0, sdone:false, srate:{}, sline:{}, spk:null, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(nextScn); } });
+      const spAgain = SCEN_LIST.filter(o => sDone(S.sres, o.x.id)).sort((a, b) => (Number(S.sres[a.x.id]) || 0) - (Number(S.sres[b.x.id]) || 0))[0] || null;
+      const spTitle = spAgain ? (SCEN[spAgain.i] || NO_SC).title : 'a fluency sprint';
+      if (speakRow) planRows.push({ glyph:'说', title:S.spokeToday ? 'Speaking: done' : 'Speak: ' + spTitle, meta:S.spokeToday ? 'Next time: ' + spTitle : spAgain ? 'Play a Part again, say your lines out loud · about 5 min' : 'Talk as much as you can in three short rounds · about 5 min',
+        done:!!S.spokeToday, act:'speak', run:spAgain ? () => { this.setState({ sidx:spAgain.i, sturn:0, sdone:false, srate:{}, sline:{}, spk:null, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(spAgain.i); } : () => this.go('sprint') });
       if (grvOpenToday > 0) planRows.push({ glyph:'复', title:'Grammar review', meta:grvDueToday > 0 ? grvDueToday + (S.grdone ? ' still due' : ' due') : 'Nothing due, short practice', done:!!S.grdone && grvDueToday === 0, act:'grv', run:() => this.startGrammarReview(true) });
       // a done row shows a tick and the minutes it took today (minutes are counted per row from the first day this was added; before that it says Done)
       const actMin = (a) => (a && S.dayAct && S.dayAct.d === today ? S.dayAct[a] || 0 : 0);

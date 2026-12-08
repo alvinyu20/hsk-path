@@ -29,7 +29,7 @@
   function shuffle(a, rng) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rng() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
   // the first meaning of a word, without the notes in brackets: "two (before a measure word)" -> "two"
-  function gloss(en) { return String(en || '').split(';')[0].replace(/\s*\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function gloss(en) { return String(en || '').replace(/\s*\([^)]*\)/g, ' ').split(';')[0].replace(/\s+/g, ' ').trim(); }   // brackets first: a label like (a group of students; formal) has its own ;
   function glossOk(en) { if (/[:：]/.test(String(en || ''))) return false; var g = gloss(en); return g.length >= 2 && g.length <= 38; }
   var STOP = { to: 1, a: 1, an: 1, the: 1, of: 1, be: 1, for: 1, in: 1, on: 1, at: 1, and: 1, or: 1, it: 1, is: 1, one: 1, someone: 1, something: 1, s: 1 };
   function tokens(g) { return g.toLowerCase().replace(/[^a-z ]+/g, ' ').split(/\s+/).filter(function (w) { return w && !STOP[w]; }); }

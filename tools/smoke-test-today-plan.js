@@ -58,7 +58,12 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   // H3 (7 Dec): a speaking row every day, ticked by anything spoken today
   { const t0 = await page.locator('.tasks2').innerText();
-    check(/Speak: /.test(t0) && /Play a Part, say your lines out loud/.test(t0), 'Today\'s plan has a Speak row (a Play a Part scene)');
+    check(/Speak: /.test(t0) && /(Play a Part again, say your lines out loud|three short rounds)/.test(t0), 'Today\'s plan has a Speak row (a scene done before, or a sprint)');
+    // 8 Dec: the Speak row must never walk a Path stop (a scene not done yet), or speaking also ticks the Path row and the day clears without the Path
+    { await page.locator('.task2', { hasText: /Speak: / }).first().click(); await page.waitForTimeout(300);
+      const sc = await page.evaluate(() => window.shanlu.state.screen);
+      check(sc === 'sprint', 'with no scene done yet, the Speak row opens a sprint (never the next Path stop): ' + sc);
+      await home(); }
     check(await page.locator('.mw', { hasText: /^Speak/ }).count() === 0, 'and Speak is not offered twice under More ways to study');
     await set({ spokeToday: true }); await home();
     check(/Speaking: done/.test(await page.locator('.tasks2').innerText()), 'once something is spoken today, the Speak row is ticked'); }
