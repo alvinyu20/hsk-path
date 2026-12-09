@@ -23,7 +23,7 @@ W 一位爸爸在一楼卖鞋的商店附近找不到他八岁的女儿了，请
 W 灯不亮，那就是没电了，你家的水应该是热的，不用找人来修。 = If the light is off, then there is no power. Your water should be hot, so there is no need to get it repaired.
 
 == p5-allergy
-W 我们店的菜都不放花生，炒鸡肉里也没有，你放心吃吧，一点儿问题都没有。 = None of our dishes have peanuts, not even the fried chicken. Just eat without worry, there is no problem at all.
+W 我们店的菜都不放花生，炒鸡肉里也没有，你放心吃吧，一点儿问题都没有。 = None of our dishes have peanuts, not even the fried chicken. You can eat it without worry; there is no problem at all.
 
 == p5-ebook
 W 电子书对眼睛很好，我看多久眼睛都没问题，以后我只用手机看书了。 = E-books are good for the eyes. My eyes have no problem however long I read, so from now on I will only read on my phone.

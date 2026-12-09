@@ -812,14 +812,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g1-you",
       "g1-yao",
-      "g1-dui",
-      "g1-hai"
+      "g1-hai",
+      "g1-neg"
      ],
      "labels": [
       "有: having something",
       "要: want, would like",
-      "对: toward, to someone",
-      "还: still, also"
+      "还: still, also",
+      "不 and 没 (saying no)"
      ]
     }
    ]
@@ -1083,15 +1083,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-hen",
      "opts": [
       "g1-hen",
-      "g1-de",
       "g1-yixie",
-      "g1-le2"
+      "g1-le2",
+      "g1-le1"
      ],
      "labels": [
       "很, 太, 真 with adjectives",
-      "的: belonging and describing",
       "一点儿, 一些 and 有的",
-      "了 at the end: something has changed"
+      "了 at the end: something has changed",
+      "了 after a verb: it is done"
      ]
     }
    ]
@@ -1334,14 +1334,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g1-he",
       "g1-ma",
-      "g1-neg",
-      "g1-shi"
+      "g1-shi",
+      "g1-hen"
      ],
      "labels": [
       "和: and",
       "Yes/no questions with 吗",
-      "不 and 没 (saying no)",
-      "是: A is B"
+      "是: A is B",
+      "很, 太, 真 with adjectives"
      ]
     },
     {
@@ -1851,13 +1851,13 @@ window.SHANLU_PASSAGES = {
       "g1-hen",
       "g1-di",
       "g1-qword",
-      "g1-buyao"
+      "g1-youdianr"
      ],
      "labels": [
       "很, 太, 真 with adjectives",
       "第 (ordinal numbers)",
       "Question words: 什么, 谁, 哪儿, 几, 多少",
-      "不要 (do not)"
+      "有点儿 (a bit, and not in a good way)"
      ]
     },
     {
@@ -2139,15 +2139,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-liang",
      "opts": [
       "g1-liang",
-      "g1-hai",
       "g1-prog",
-      "g1-shi"
+      "g1-shi",
+      "g1-qing"
      ],
      "labels": [
       "二 and 两",
-      "还: still, also",
       "在, 正在 and 呢: happening now",
-      "是: A is B"
+      "是: A is B",
+      "请 and 喂"
      ]
     }
    ]
@@ -2411,13 +2411,13 @@ window.SHANLU_PASSAGES = {
       "g1-xiang",
       "g1-give",
       "g1-ma",
-      "g1-youdianr"
+      "g1-yixie"
      ],
      "labels": [
       "想: want to",
       "Giving and asking: 给 and 问",
       "Yes/no questions with 吗",
-      "有点儿 (a bit, and not in a good way)"
+      "一点儿, 一些 and 有的"
      ]
     }
    ]
@@ -2954,15 +2954,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-keyi",
      "opts": [
       "g1-keyi",
-      "g1-give",
       "g1-buyao",
-      "g1-qword"
+      "g1-qword",
+      "g1-dui"
      ],
      "labels": [
       "可以: may",
-      "Giving and asking: 给 and 问",
       "不要 (do not)",
-      "Question words: 什么, 谁, 哪儿, 几, 多少"
+      "Question words: 什么, 谁, 哪儿, 几, 多少",
+      "对: toward, to someone"
      ]
     }
    ]
@@ -3225,15 +3225,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-le1",
      "opts": [
       "g1-le1",
-      "g1-dui",
-      "g1-yixie",
-      "g1-qing"
+      "g1-hui",
+      "g1-de",
+      "g1-give"
      ],
      "labels": [
       "了 after a verb: it is done",
-      "对: toward, to someone",
-      "一点儿, 一些 and 有的",
-      "请 and 喂"
+      "会: know how to",
+      "的: belonging and describing",
+      "Giving and asking: 给 and 问"
      ]
     }
    ]
@@ -3539,14 +3539,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g1-hui",
       "g1-dou",
-      "g1-ba",
-      "g1-ye"
+      "g1-ye",
+      "g1-loc"
      ],
      "labels": [
       "会: know how to",
       "都: all",
-      "吧: suggesting, guessing",
-      "也: also"
+      "也: also",
+      "Positions: 上, 里, 外边 and where things are"
      ]
     },
     {
@@ -3555,14 +3555,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g1-di",
       "g1-hai",
-      "g1-ba",
-      "g1-loc"
+      "g1-yao",
+      "g1-he"
      ],
      "labels": [
       "第 (ordinal numbers)",
       "还: still, also",
-      "吧: suggesting, guessing",
-      "Positions: 上, 里, 外边 and where things are"
+      "要: want, would like",
+      "和: and"
      ]
     },
     {
@@ -3570,15 +3570,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-youdianr",
      "opts": [
       "g1-youdianr",
-      "g1-keyi",
-      "g1-yao",
-      "g1-le1"
+      "g1-le1",
+      "g1-give",
+      "g1-ye"
      ],
      "labels": [
       "有点儿 (a bit, and not in a good way)",
-      "可以: may",
-      "要: want, would like",
-      "了 after a verb: it is done"
+      "了 after a verb: it is done",
+      "Giving and asking: 给 and 问",
+      "也: also"
      ]
     },
     {
@@ -3586,15 +3586,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-yixia",
      "opts": [
       "g1-yixia",
-      "g1-ye",
-      "g1-pron",
-      "g1-qing"
+      "g1-ne",
+      "g1-ba",
+      "g1-le1"
      ],
      "labels": [
       "一下 (a little, just a moment)",
-      "也: also",
-      "Pronouns and 们",
-      "请 and 喂"
+      "呢: and you? where is it?",
+      "吧: suggesting, guessing",
+      "了 after a verb: it is done"
      ]
     },
     {
@@ -3602,15 +3602,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-dui",
      "opts": [
       "g1-dui",
-      "g1-ne",
-      "g1-prog",
-      "g1-buyao"
+      "g1-keyi",
+      "g1-hai",
+      "g1-ne"
      ],
      "labels": [
       "对: toward, to someone",
-      "呢: and you? where is it?",
-      "在, 正在 and 呢: happening now",
-      "不要 (do not)"
+      "可以: may",
+      "还: still, also",
+      "呢: and you? where is it?"
      ]
     }
    ]
@@ -4547,15 +4547,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-qing",
      "opts": [
       "g1-qing",
-      "g1-loc",
       "g1-yao",
-      "g1-he"
+      "g1-he",
+      "g1-hai"
      ],
      "labels": [
       "请 and 喂",
-      "Positions: 上, 里, 外边 and where things are",
       "要: want, would like",
-      "和: and"
+      "和: and",
+      "还: still, also"
      ]
     },
     {
@@ -4563,15 +4563,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-ba",
      "opts": [
       "g1-ba",
-      "g1-dou",
-      "g1-le1",
-      "g1-he"
+      "g1-buyao",
+      "g1-yixia",
+      "g1-loc"
      ],
      "labels": [
       "吧: suggesting, guessing",
-      "都: all",
-      "了 after a verb: it is done",
-      "和: and"
+      "不要 (do not)",
+      "一下 (a little, just a moment)",
+      "Positions: 上, 里, 外边 and where things are"
      ]
     }
    ]
@@ -4894,15 +4894,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-hai",
      "opts": [
       "g1-hai",
-      "g1-neng",
-      "g1-loc",
-      "g1-neg"
+      "g1-neg",
+      "g1-ba",
+      "g1-dui"
      ],
      "labels": [
       "还: still, also",
-      "能: be able to",
-      "Positions: 上, 里, 外边 and where things are",
-      "不 and 没 (saying no)"
+      "不 and 没 (saying no)",
+      "吧: suggesting, guessing",
+      "对: toward, to someone"
      ]
     }
    ]
@@ -5850,15 +5850,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-le2",
      "opts": [
       "g1-le2",
-      "g1-measure",
-      "g1-dui",
-      "g1-youdianr"
+      "g1-youdianr",
+      "g1-he",
+      "g1-hui"
      ],
      "labels": [
       "了 at the end: something has changed",
-      "这, 那 and measure words",
-      "对: toward, to someone",
-      "有点儿 (a bit, and not in a good way)"
+      "有点儿 (a bit, and not in a good way)",
+      "和: and",
+      "会: know how to"
      ]
     },
     {
@@ -5867,14 +5867,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g1-you",
       "g1-measure",
-      "g1-shi",
-      "g1-hui"
+      "g1-hui",
+      "g1-buyao"
      ],
      "labels": [
       "有: having something",
       "这, 那 and measure words",
-      "是: A is B",
-      "会: know how to"
+      "会: know how to",
+      "不要 (do not)"
      ]
     }
    ]
@@ -6180,14 +6180,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g1-le2",
       "g1-xiang",
-      "g1-liang",
-      "g1-keyi"
+      "g1-keyi",
+      "g1-loc"
      ],
      "labels": [
       "了 at the end: something has changed",
       "想: want to",
-      "二 and 两",
-      "可以: may"
+      "可以: may",
+      "Positions: 上, 里, 外边 and where things are"
      ]
     },
     {
@@ -6195,15 +6195,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-neng",
      "opts": [
       "g1-neng",
-      "g1-pron",
-      "g1-le1",
-      "g1-liang"
+      "g1-liang",
+      "g1-keyi",
+      "g1-qing"
      ],
      "labels": [
       "能: be able to",
-      "Pronouns and 们",
-      "了 after a verb: it is done",
-      "二 and 两"
+      "二 and 两",
+      "可以: may",
+      "请 and 喂"
      ]
     }
    ]
@@ -6863,15 +6863,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-pron",
      "opts": [
       "g1-pron",
-      "g1-keyi",
-      "g1-hui",
-      "g1-yao"
+      "g1-yao",
+      "g1-ye",
+      "g1-dou"
      ],
      "labels": [
       "Pronouns and 们",
-      "可以: may",
-      "会: know how to",
-      "要: want, would like"
+      "要: want, would like",
+      "也: also",
+      "都: all"
      ]
     }
    ]
@@ -7175,15 +7175,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-he",
      "opts": [
       "g1-he",
-      "g1-give",
       "g1-yixia",
-      "g1-ma"
+      "g1-ma",
+      "g1-prog"
      ],
      "labels": [
       "和: and",
-      "Giving and asking: 给 and 问",
       "一下 (a little, just a moment)",
-      "Yes/no questions with 吗"
+      "Yes/no questions with 吗",
+      "在, 正在 and 呢: happening now"
      ]
     },
     {
@@ -7191,15 +7191,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-yixie",
      "opts": [
       "g1-yixie",
-      "g1-hen",
       "g1-neng",
-      "g1-ma"
+      "g1-ma",
+      "g1-pron"
      ],
      "labels": [
       "一点儿, 一些 and 有的",
-      "很, 太, 真 with adjectives",
       "能: be able to",
-      "Yes/no questions with 吗"
+      "Yes/no questions with 吗",
+      "Pronouns and 们"
      ]
     }
    ]
@@ -7501,15 +7501,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-loc",
      "opts": [
       "g1-loc",
-      "g1-di",
       "g1-you",
-      "g1-qword"
+      "g1-qword",
+      "g1-prog"
      ],
      "labels": [
       "Positions: 上, 里, 外边 and where things are",
-      "第 (ordinal numbers)",
       "有: having something",
-      "Question words: 什么, 谁, 哪儿, 几, 多少"
+      "Question words: 什么, 谁, 哪儿, 几, 多少",
+      "在, 正在 and 呢: happening now"
      ]
     },
     {
@@ -7517,15 +7517,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-ye",
      "opts": [
       "g1-ye",
-      "g1-ne",
-      "g1-prog",
-      "g1-le1"
+      "g1-le1",
+      "g1-shi",
+      "g1-neng"
      ],
      "labels": [
       "也: also",
-      "呢: and you? where is it?",
-      "在, 正在 and 呢: happening now",
-      "了 after a verb: it is done"
+      "了 after a verb: it is done",
+      "是: A is B",
+      "能: be able to"
      ]
     }
    ]
@@ -7823,15 +7823,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g1-de",
      "opts": [
       "g1-de",
-      "g1-hui",
       "g1-youdianr",
-      "g1-ye"
+      "g1-ye",
+      "g1-measure"
      ],
      "labels": [
       "的: belonging and describing",
-      "会: know how to",
       "有点儿 (a bit, and not in a good way)",
-      "也: also"
+      "也: also",
+      "这, 那 and measure words"
      ]
     },
     {
@@ -7848,6 +7848,322 @@ window.SHANLU_PASSAGES = {
       "对: toward, to someone",
       "要: want, would like",
       "不要 (do not)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1-cold",
+   "lv": 1,
+   "title": "Too cold to go out",
+   "scene": "A mother talks to her son before he goes out.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你去哪儿？",
+     "py": "Nǐ qù nǎr?",
+     "en": "Where are you going?"
+    },
+    {
+     "s": "男",
+     "zh": "我去学校找朋友。",
+     "py": "Wǒ qù xuéxiào zhǎo péngyou.",
+     "en": "I'm going to school to see a friend."
+    },
+    {
+     "s": "女",
+     "zh": "今天太冷了，不要去了。",
+     "py": "Jīntiān tài lěng le, búyào qù le.",
+     "en": "It's too cold today. Don't go."
+    },
+    {
+     "s": "男",
+     "zh": "我想去。我朋友在学校。",
+     "py": "Wǒ xiǎng qù. Wǒ péngyou zài xuéxiào.",
+     "en": "I want to go. My friend is at school."
+    },
+    {
+     "s": "女",
+     "zh": "你昨天去医院了，今天不要去学校。在家看书吧。",
+     "py": "Nǐ zuótiān qù yīyuàn le, jīntiān búyào qù xuéxiào. Zài jiā kàn shū ba.",
+     "en": "You went to the hospital yesterday, so don't go to school today. Stay home and read."
+    },
+    {
+     "s": "男",
+     "zh": "好吧。我能喝冷水吗？",
+     "py": "Hǎo ba. Wǒ néng hē lěng shuǐ ma?",
+     "en": "All right. Can I drink cold water?"
+    },
+    {
+     "s": "女",
+     "zh": "不要喝冷水，喝热水。",
+     "py": "Búyào hē lěng shuǐ, hē rèshuǐ.",
+     "en": "Don't drink cold water. Drink hot water."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的想去哪儿？",
+     "py": "Nán de xiǎng qù nǎr?",
+     "en": "Where does the man want to go?",
+     "opts": [
+      {
+       "zh": "学校",
+       "py": "Xuéxiào"
+      },
+      {
+       "zh": "医院",
+       "py": "Yīyuàn"
+      },
+      {
+       "zh": "商店",
+       "py": "Shāngdiàn"
+      },
+      {
+       "zh": "饭店",
+       "py": "Fàndiàn"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "今天天气怎么样？",
+     "py": "Jīntiān tiānqì zěnmeyàng?",
+     "en": "What's the weather like today?",
+     "opts": [
+      {
+       "zh": "很冷",
+       "py": "Hěn lěng"
+      },
+      {
+       "zh": "很热",
+       "py": "Hěn rè"
+      },
+      {
+       "zh": "下雨了",
+       "py": "Xiàyǔ le"
+      },
+      {
+       "zh": "很好",
+       "py": "Hěn hǎo"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的昨天去哪儿了？",
+     "py": "Nán de zuótiān qù nǎr le?",
+     "en": "Where did the man go yesterday?",
+     "opts": [
+      {
+       "zh": "医院",
+       "py": "Yīyuàn"
+      },
+      {
+       "zh": "学校",
+       "py": "Xuéxiào"
+      },
+      {
+       "zh": "商店",
+       "py": "Shāngdiàn"
+      },
+      {
+       "zh": "朋友家",
+       "py": "Péngyou jiā"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "男的可以喝什么？",
+     "py": "Nán de kěyǐ hē shénme?",
+     "en": "What can the man drink?",
+     "opts": [
+      {
+       "zh": "热水",
+       "py": "Rèshuǐ"
+      },
+      {
+       "zh": "冷水",
+       "py": "Lěng shuǐ"
+      },
+      {
+       "zh": "茶",
+       "py": "Chá"
+      },
+      {
+       "zh": "牛奶",
+       "py": "Niúnǎi"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "你",
+    "去",
+    "哪儿",
+    "我",
+    "学校",
+    "找",
+    "朋友",
+    "今天",
+    "太",
+    "冷",
+    "了",
+    "不要",
+    "想",
+    "在",
+    "昨天",
+    "医院",
+    "家",
+    "看",
+    "书",
+    "吧",
+    "好",
+    "能",
+    "喝",
+    "水",
+    "吗",
+    "男",
+    "的",
+    "天气",
+    "怎么样",
+    "可以",
+    "什么"
+   ],
+   "tf": [
+    {
+     "zh": "今天很冷。",
+     "py": "Jīntiān hěn lěng.",
+     "en": "It is cold today.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的说男的可以喝冷水。",
+     "py": "Nǚ de shuō nán de kěyǐ hē lěng shuǐ.",
+     "en": "The woman says the man can drink cold water.",
+     "a": "错",
+     "line": [
+      6
+     ]
+    },
+    {
+     "zh": "男的明天去学校。",
+     "py": "Nán de míngtiān qù xuéxiào.",
+     "en": "The man is going to school tomorrow.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的说要去学校找朋友。",
+     "py": "Nán de shuō yào qù xuéxiào zhǎo péngyou.",
+     "en": "The man says he is going to school to see a friend."
+    },
+    {
+     "zh": "女的说今天不要去学校。",
+     "py": "Nǚ de shuō jīntiān búyào qù xuéxiào.",
+     "en": "The woman says not to go to school today."
+    },
+    {
+     "zh": "男的问能不能喝冷水。",
+     "py": "Nán de wèn néng bù néng hē lěng shuǐ.",
+     "en": "The man asks if he can drink cold water."
+    }
+   ],
+   "next": {
+    "at": 2,
+    "opts": [
+     {
+      "zh": "我去学校找朋友。",
+      "py": "Wǒ qù xuéxiào zhǎo péngyou.",
+      "en": "I am going to school to see a friend."
+     },
+     {
+      "zh": "你去医院做什么？",
+      "py": "Nǐ qù yīyuàn zuò shénme?",
+      "en": "What are you going to the hospital for?"
+     },
+     {
+      "zh": "你去哪儿？",
+      "py": "Nǐ qù nǎr?",
+      "en": "Where are you going?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的是男的的什么人？",
+     "py": "Nǚ de shì nán de de shénme rén?",
+     "en": "Who is the woman to the man?",
+     "opts": [
+      {
+       "zh": "妈妈",
+       "py": "Māma"
+      },
+      {
+       "zh": "老师",
+       "py": "Lǎoshī"
+      },
+      {
+       "zh": "医生",
+       "py": "Yīshēng"
+      },
+      {
+       "zh": "朋友",
+       "py": "Péngyou"
+      }
+     ],
+     "line": [
+      0,
+      4
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g1-buyao",
+     "opts": [
+      "g1-buyao",
+      "g1-pron",
+      "g1-dui",
+      "g1-di"
+     ],
+     "labels": [
+      "不要 (do not)",
+      "Pronouns and 们",
+      "对: toward, to someone",
+      "第 (ordinal numbers)"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g1-neng",
+     "opts": [
+      "g1-neng",
+      "g1-give",
+      "g1-liang",
+      "g1-ne"
+     ],
+     "labels": [
+      "能: be able to",
+      "Giving and asking: 给 and 问",
+      "二 and 两",
+      "呢: and you? where is it?"
      ]
     }
    ]
@@ -8410,15 +8726,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-15",
      "opts": [
       "g2-15",
-      "g2-46",
       "g2-32",
-      "g2-40"
+      "g2-40",
+      "g2-33"
      ],
      "labels": [
       "就 (as early as, then)",
-      "A 有 B + adjective (as … as)",
       "条 / 位 / 间 (new measure words)",
-      "叫 / 请 + someone + verb"
+      "叫 / 请 + someone + verb",
+      "万 and 多 (big numbers, more than)"
      ]
     }
    ]
@@ -10956,14 +11272,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-17",
       "g2-31a",
-      "g2-38",
-      "g2-2"
+      "g2-46",
+      "g2-9"
      ],
      "labels": [
       "因为…所以…",
       "可能 (maybe, might)",
-      "还没…呢 (not yet)",
-      "比: how much more (一点, 多了, a number)"
+      "A 有 B + adjective (as … as)",
+      "到 + place (arrive, go to)"
      ]
     },
     {
@@ -11616,15 +11932,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-2",
      "opts": [
       "g2-2",
-      "g2-30",
-      "g2-40",
-      "g2-22"
+      "g2-36",
+      "g2-31b",
+      "g2-6"
      ],
      "labels": [
       "比: how much more (一点, 多了, a number)",
-      "什么 / 谁 / 哪儿 + 都 (everything, everyone)",
-      "叫 / 请 + someone + verb",
-      "让 (let, ask, make)"
+      "doubled verbs (看看, 想想, 走走)",
+      "希望 (hope)",
+      "离 (distance between two places)"
      ]
     },
     {
@@ -11633,14 +11949,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-49",
       "g2-33",
-      "g2-25",
-      "g2-28"
+      "g2-28",
+      "g2-19"
      ],
      "labels": [
       "什么的 (and so on)",
       "万 and 多 (big numbers, more than)",
-      "次 (counting actions)",
-      "跟 / 一起 (with, together)"
+      "跟 / 一起 (with, together)",
+      "还是 (A or B?)"
      ]
     },
     {
@@ -11649,14 +11965,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-12",
       "g2-32",
-      "g2-43",
-      "g2-31b"
+      "g2-45",
+      "g2-34"
      ],
      "labels": [
       "着 (a state that continues)",
       "条 / 位 / 间 (new measure words)",
-      "split verbs (帮我一个忙, 说了一会儿话)",
-      "希望 (hope)"
+      "多 + adjective + 啊 (how …!)",
+      "多 + adjective questions (多大, 多高, 多远)"
      ]
     }
    ]
@@ -11953,15 +12269,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-33",
      "opts": [
       "g2-33",
+      "g2-26",
       "g2-13",
-      "g2-19",
-      "g2-26"
+      "g2-40"
      ],
      "labels": [
       "万 and 多 (big numbers, more than)",
+      "完 / 错 / 懂 (result complements)",
       "快要 / 就要 / 要…了 (about to)",
-      "还是 (A or B?)",
-      "完 / 错 / 懂 (result complements)"
+      "叫 / 请 + someone + verb"
      ]
     },
     {
@@ -12640,14 +12956,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-8",
       "g2-25",
-      "g2-18",
-      "g2-26"
+      "g2-26",
+      "g2-9"
      ],
      "labels": [
       "往 (toward)",
       "次 (counting actions)",
-      "虽然…但是…",
-      "完 / 错 / 懂 (result complements)"
+      "完 / 错 / 懂 (result complements)",
+      "到 + place (arrive, go to)"
      ]
     }
    ]
@@ -12937,15 +13253,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-25",
      "opts": [
       "g2-25",
-      "g2-28",
       "g2-4",
-      "g2-7"
+      "g2-7",
+      "g2-3"
      ],
      "labels": [
       "次 (counting actions)",
-      "跟 / 一起 (with, together)",
       "最 (most)",
-      "从…到… (from … to …)"
+      "从…到… (from … to …)",
+      "没有 comparison (A 没有 B 那么 adjective)"
      ]
     }
    ]
@@ -13240,14 +13556,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-35",
       "g2-43",
-      "g2-46",
-      "g2-47"
+      "g2-30",
+      "g2-13"
      ],
      "labels": [
       "…的时候 (when …)",
       "split verbs (帮我一个忙, 说了一会儿话)",
-      "A 有 B + adjective (as … as)",
-      "比 with 得 (她说得比我好)"
+      "什么 / 谁 / 哪儿 + 都 (everything, everyone)",
+      "快要 / 就要 / 要…了 (about to)"
      ]
     }
    ]
@@ -13540,15 +13856,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-34",
      "opts": [
       "g2-34",
-      "g2-30",
-      "g2-13",
-      "g2-23"
+      "g2-23",
+      "g2-25",
+      "g2-29"
      ],
      "labels": [
       "多 + adjective questions (多大, 多高, 多远)",
-      "什么 / 谁 / 哪儿 + 都 (everything, everyone)",
-      "快要 / 就要 / 要…了 (about to)",
-      "每…都… (every)"
+      "每…都… (every)",
+      "次 (counting actions)",
+      "是…的 (how, when or where it happened)"
      ]
     }
    ]
@@ -13848,15 +14164,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-20",
      "opts": [
       "g2-20",
-      "g2-14",
       "g2-39",
-      "g2-31b"
+      "g2-31b",
+      "g2-46"
      ],
      "labels": [
       "得 (how well, degree complement)",
-      "已经…了 (already)",
       "都…了 (already, so late)",
-      "希望 (hope)"
+      "希望 (hope)",
+      "A 有 B + adjective (as … as)"
      ]
     }
    ]
@@ -14141,14 +14457,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-14",
       "g2-37",
-      "g2-9",
-      "g2-49"
+      "g2-49",
+      "g2-28"
      ],
      "labels": [
       "已经…了 (already)",
       "一…就… (as soon as)",
-      "到 + place (arrive, go to)",
-      "什么的 (and so on)"
+      "什么的 (and so on)",
+      "跟 / 一起 (with, together)"
      ]
     },
     {
@@ -14432,15 +14748,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-32",
      "opts": [
       "g2-32",
-      "g2-18",
-      "g2-4",
-      "g2-5"
+      "g2-38",
+      "g2-24",
+      "g2-2"
      ],
      "labels": [
       "条 / 位 / 间 (new measure words)",
-      "虽然…但是…",
-      "最 (most)",
-      "这么 / 那么 (so)"
+      "还没…呢 (not yet)",
+      "经常 / 有时 (how often)",
+      "比: how much more (一点, 多了, a number)"
      ]
     },
     {
@@ -15641,14 +15957,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-39",
       "g2-45",
-      "g2-3",
-      "g2-24"
+      "g2-19",
+      "g2-47"
      ],
      "labels": [
       "都…了 (already, so late)",
       "多 + adjective + 啊 (how …!)",
-      "没有 comparison (A 没有 B 那么 adjective)",
-      "经常 / 有时 (how often)"
+      "还是 (A or B?)",
+      "比 with 得 (她说得比我好)"
      ]
     }
    ]
@@ -16231,15 +16547,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g2-13",
      "opts": [
       "g2-13",
-      "g2-33",
       "g2-1",
-      "g2-35"
+      "g2-35",
+      "g2-24"
      ],
      "labels": [
       "快要 / 就要 / 要…了 (about to)",
-      "万 and 多 (big numbers, more than)",
       "A 比 B + adjective",
-      "…的时候 (when …)"
+      "…的时候 (when …)",
+      "经常 / 有时 (how often)"
      ]
     },
     {
@@ -16265,13 +16581,13 @@ window.SHANLU_PASSAGES = {
       "g2-18",
       "g2-5",
       "g2-49",
-      "g2-41"
+      "g2-1"
      ],
      "labels": [
       "虽然…但是…",
       "这么 / 那么 (so)",
       "什么的 (and so on)",
-      "verb + 给 + person (送给, 拿给)"
+      "A 比 B + adjective"
      ]
     }
    ]
@@ -16557,14 +16873,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-31a",
       "g2-8",
-      "g2-44",
-      "g2-38"
+      "g2-38",
+      "g2-14"
      ],
      "labels": [
       "可能 (maybe, might)",
       "往 (toward)",
-      "doubled adjectives (大大的, 慢慢地, 高高兴兴)",
-      "还没…呢 (not yet)"
+      "还没…呢 (not yet)",
+      "已经…了 (already)"
      ]
     },
     {
@@ -16872,14 +17188,330 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g2-6",
       "g2-37",
-      "g2-24",
-      "g2-9"
+      "g2-44",
+      "g2-18"
      ],
      "labels": [
       "离 (distance between two places)",
       "一…就… (as soon as)",
-      "经常 / 有时 (how often)",
-      "到 + place (arrive, go to)"
+      "doubled adjectives (大大的, 慢慢地, 高高兴兴)",
+      "虽然…但是…"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-oldfriend",
+   "lv": 2,
+   "title": "Dinner with an old friend",
+   "scene": "Two old friends talk on the phone.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "喂，你现在住在哪儿？",
+     "py": "Wèi, nǐ xiànzài zhù zài nǎr?",
+     "en": "Hello, where do you live now?"
+    },
+    {
+     "s": "女",
+     "zh": "我住在学校旁边。你呢？",
+     "py": "Wǒ zhù zài xuéxiào pángbiān. Nǐ ne?",
+     "en": "I live next to the school. And you?"
+    },
+    {
+     "s": "男",
+     "zh": "我还住在那儿。明天我请你吃饭，好吗？",
+     "py": "Wǒ hái zhù zài nàr. Míngtiān wǒ qǐng nǐ chī fàn, hǎo ma?",
+     "en": "I still live there. Let me take you to dinner tomorrow, OK?"
+    },
+    {
+     "s": "女",
+     "zh": "好啊！对了，你弟弟现在多高了？",
+     "py": "Hǎo a! Duì le, nǐ dìdi xiànzài duō gāo le?",
+     "en": "Sure! Oh, how tall is your little brother now?"
+    },
+    {
+     "s": "男",
+     "zh": "他已经有我高了！他今年十五岁，每天都高兴地去上学。",
+     "py": "Tā yǐjīng yǒu wǒ gāo le! Tā jīnnián shíwǔ suì, měitiān dōu gāoxìng de qù shàngxué.",
+     "en": "He's already as tall as me! He's fifteen this year and goes to school happily every day."
+    },
+    {
+     "s": "女",
+     "zh": "时间过得真快。明天我们在哪儿见？",
+     "py": "Shíjiān guò de zhēn kuài. Míngtiān wǒmen zài nǎr jiàn?",
+     "en": "Time really flies. Where shall we meet tomorrow?"
+    },
+    {
+     "s": "男",
+     "zh": "我在饭馆门口等你。你别跑，慢慢走过来。",
+     "py": "Wǒ zài fànguǎn ménkǒu děng nǐ. Nǐ bié pǎo, mànmàn zǒu guòlái.",
+     "en": "I'll wait for you at the door of the restaurant. Don't run, take your time walking over."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的住在哪儿？",
+     "py": "Nǚ de zhù zài nǎr?",
+     "en": "Where does the woman live?",
+     "opts": [
+      {
+       "zh": "学校旁边",
+       "py": "Xuéxiào pángbiān"
+      },
+      {
+       "zh": "饭馆旁边",
+       "py": "Fànguǎn pángbiān"
+      },
+      {
+       "zh": "男的家旁边",
+       "py": "Nán de jiā pángbiān"
+      },
+      {
+       "zh": "公司旁边",
+       "py": "Gōngsī pángbiān"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的明天要做什么？",
+     "py": "Nán de míngtiān yào zuò shénme?",
+     "en": "What is the man going to do tomorrow?",
+     "opts": [
+      {
+       "zh": "请女的吃饭",
+       "py": "Qǐng nǚ de chī fàn"
+      },
+      {
+       "zh": "去学校",
+       "py": "Qù xuéxiào"
+      },
+      {
+       "zh": "去医院",
+       "py": "Qù yīyuàn"
+      },
+      {
+       "zh": "去看弟弟",
+       "py": "Qù kàn dìdi"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的的弟弟怎么样？",
+     "py": "Nán de de dìdi zěnmeyàng?",
+     "en": "What about the man's little brother?",
+     "opts": [
+      {
+       "zh": "有男的高",
+       "py": "Yǒu nán de gāo"
+      },
+      {
+       "zh": "比男的高很多",
+       "py": "Bǐ nán de gāo hěn duō"
+      },
+      {
+       "zh": "没有男的高",
+       "py": "Méiyǒu nán de gāo"
+      },
+      {
+       "zh": "今年十岁",
+       "py": "Jīnnián shí suì"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们明天在哪儿见？",
+     "py": "Tāmen míngtiān zài nǎr jiàn?",
+     "en": "Where will they meet tomorrow?",
+     "opts": [
+      {
+       "zh": "饭馆门口",
+       "py": "Fànguǎn ménkǒu"
+      },
+      {
+       "zh": "学校门口",
+       "py": "Xuéxiào ménkǒu"
+      },
+      {
+       "zh": "女的家",
+       "py": "Nǚ de jiā"
+      },
+      {
+       "zh": "男的家",
+       "py": "Nán de jiā"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "旁边",
+    "啊",
+    "高",
+    "已经",
+    "地",
+    "过",
+    "得",
+    "快",
+    "饭馆",
+    "门口",
+    "等",
+    "别",
+    "跑",
+    "走",
+    "过来"
+   ],
+   "tf": [
+    {
+     "zh": "男的的弟弟今年十五岁。",
+     "py": "Nán de de dìdi jīnnián shíwǔ suì.",
+     "en": "The man's younger brother is fifteen this year.",
+     "a": "对",
+     "line": [
+      4
+     ]
+    },
+    {
+     "zh": "男的现在住在学校旁边。",
+     "py": "Nán de xiànzài zhù zài xuéxiào pángbiān.",
+     "en": "The man lives next to the school now.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的的弟弟也很高。",
+     "py": "Nǚ de de dìdi yě hěn gāo.",
+     "en": "The woman's younger brother is tall too.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的问女的住在哪儿。",
+     "py": "Nán de wèn nǚ de zhù zài nǎr.",
+     "en": "The man asks where the woman lives."
+    },
+    {
+     "zh": "男的说要请女的吃饭。",
+     "py": "Nán de shuō yào qǐng nǚ de chī fàn.",
+     "en": "The man says he will take the woman to dinner."
+    },
+    {
+     "zh": "女的问男的的弟弟多高了。",
+     "py": "Nǚ de wèn nán de de dìdi duō gāo le.",
+     "en": "The woman asks how tall his brother is."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "我住在学校旁边。",
+      "py": "Wǒ zhù zài xuéxiào pángbiān.",
+      "en": "I live next to the school."
+     },
+     {
+      "zh": "明天我请你吃饭。",
+      "py": "Míngtiān wǒ qǐng nǐ chī fàn.",
+      "en": "Tomorrow I will take you to dinner."
+     },
+     {
+      "zh": "我还住在那儿。",
+      "py": "Wǒ hái zhù zài nàr.",
+      "en": "I still live there."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们是朋友吗？",
+     "py": "Tāmen shì péngyou ma?",
+     "en": "Are they friends?",
+     "opts": [
+      {
+       "zh": "是朋友",
+       "py": "Shì péngyou"
+      },
+      {
+       "zh": "不认识",
+       "py": "Bú rènshi"
+      },
+      {
+       "zh": "今天第一次见面",
+       "py": "Jīntiān dì yī cì jiàn miàn"
+      },
+      {
+       "zh": "是老师和学生",
+       "py": "Shì lǎoshī hé xuésheng"
+      }
+     ],
+     "line": [
+      0,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 2,
+     "pid": "g2-40",
+     "opts": [
+      "g2-40",
+      "g2-8",
+      "g2-41",
+      "g2-22"
+     ],
+     "labels": [
+      "叫 / 请 + someone + verb",
+      "往 (toward)",
+      "verb + 给 + person (送给, 拿给)",
+      "让 (let, ask, make)"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g2-21",
+     "opts": [
+      "g2-21",
+      "g2-18",
+      "g2-4",
+      "g2-5"
+     ],
+     "labels": [
+      "地 (how, before a verb)",
+      "虽然…但是…",
+      "最 (most)",
+      "这么 / 那么 (so)"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g2-46",
+     "opts": [
+      "g2-46",
+      "g2-30",
+      "g2-43",
+      "g2-37"
+     ],
+     "labels": [
+      "A 有 B + adjective (as … as)",
+      "什么 / 谁 / 哪儿 + 都 (everything, everyone)",
+      "split verbs (帮我一个忙, 说了一会儿话)",
+      "一…就… (as soon as)"
      ]
     }
    ]
@@ -20077,14 +20709,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-46",
       "g3-7",
-      "g3-9",
-      "g3-16"
+      "g3-41",
+      "g3-62"
      ],
      "labels": [
       "突然, 马上 and 一定",
       "只有…才…",
-      "为了 + purpose",
-      "又…又…"
+      "最好",
+      "…什么(啊) (难过什么啊)"
      ]
     }
    ]
@@ -20673,15 +21305,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-30",
      "opts": [
       "g3-30",
-      "g3-67",
       "g3-23",
-      "g3-43"
+      "g3-43",
+      "g3-10"
      ],
      "labels": [
       "难 and 容易 + verb",
-      "一般来说 (generally speaking)",
       "刚才",
-      "好像, 看起来 and 看来"
+      "好像, 看起来 and 看来",
+      "为 + person"
      ]
     },
     {
@@ -20691,13 +21323,13 @@ window.SHANLU_PASSAGES = {
       "g3-65",
       "g3-72",
       "g3-64",
-      "g3-58"
+      "g3-61"
      ],
      "labels": [
       "不A不B (不大不小)",
       "对…来说 (for someone)",
       "一个一个, 一天一天 (one by one)",
-      "question words for \"some-\" (在哪儿见过她)"
+      "是…的 for a firm view"
      ]
     }
    ]
@@ -20981,15 +21613,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-49",
      "opts": [
       "g3-49",
+      "g3-6",
       "g3-42",
-      "g3-44",
-      "g3-5"
+      "g3-44"
      ],
      "labels": [
       "一 + measure word + 也 / 都 + 不 / 没",
+      "只要…就…",
       "只, 只是 and 只能",
-      "大概, 其实 and 当然",
-      "而且, 可是 and 然后"
+      "大概, 其实 and 当然"
      ]
     },
     {
@@ -20998,14 +21630,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-8",
       "g3-28",
-      "g3-19",
-      "g3-56"
+      "g3-48",
+      "g3-30"
      ],
      "labels": [
       "除了…(以外)，都 / 也 / 还… (except, and besides)",
       "A 跟 B 一样 (the same as) and 不同 (different)",
-      "越来越",
-      "A 不比 B + adjective"
+      "想 + question word + 就 + question word",
+      "难 and 容易 + verb"
      ]
     },
     {
@@ -21013,15 +21645,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-60",
      "opts": [
       "g3-60",
-      "g3-62",
-      "g3-15",
-      "g3-11"
+      "g3-19",
+      "g3-70",
+      "g3-53"
      ],
      "labels": [
       "不是…吗？ (isn't it …?)",
-      "…什么(啊) (难过什么啊)",
-      "一边…一边…",
-      "关于 + topic"
+      "越来越",
+      "从…起 (from … on)",
+      "verb + object + verb again + time (打篮球打了一个下午)"
      ]
     },
     {
@@ -21030,14 +21662,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-45",
       "g3-42",
-      "g3-67",
-      "g3-35"
+      "g3-35",
+      "g3-16"
      ],
      "labels": [
       "终于 and 几乎",
       "只, 只是 and 只能",
-      "一般来说 (generally speaking)",
-      "duration + 没 + verb + 了"
+      "duration + 没 + verb + 了",
+      "又…又…"
      ]
     },
     {
@@ -21077,15 +21709,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-72",
      "opts": [
       "g3-72",
-      "g3-48",
       "g3-69",
-      "g3-35"
+      "g3-10",
+      "g3-12"
      ],
      "labels": [
       "对…来说 (for someone)",
-      "想 + question word + 就 + question word",
       "不怎么样 (not great)",
-      "duration + 没 + verb + 了"
+      "为 + person",
+      "根据"
      ]
     }
    ]
@@ -21360,14 +21992,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-70",
       "g3-40",
-      "g3-48",
-      "g3-10"
+      "g3-44",
+      "g3-25"
      ],
      "labels": [
       "从…起 (from … on)",
       "必须, 需要 and 不用",
-      "想 + question word + 就 + question word",
-      "为 + person"
+      "大概, 其实 and 当然",
+      "总是, 总 and 老"
      ]
     },
     {
@@ -21375,15 +22007,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-18",
      "opts": [
       "g3-18",
-      "g3-69",
       "g3-31",
-      "g3-12"
+      "g3-2",
+      "g3-58"
      ],
      "labels": [
       "越…越…",
-      "不怎么样 (not great)",
       "verb + 得 / 不 + complement",
-      "根据"
+      "被 + doer + verb",
+      "question words for \"some-\" (在哪儿见过她)"
      ]
     },
     {
@@ -21392,14 +22024,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-6",
       "g3-37",
-      "g3-17",
-      "g3-28"
+      "g3-8",
+      "g3-56"
      ],
      "labels": [
       "只要…就…",
       "后来, 然后 and 最后",
-      "又 and 再",
-      "A 跟 B 一样 (the same as) and 不同 (different)"
+      "除了…(以外)，都 / 也 / 还… (except, and besides)",
+      "A 不比 B + adjective"
      ]
     },
     {
@@ -21407,15 +22039,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-55",
      "opts": [
       "g3-55",
-      "g3-43",
-      "g3-13",
-      "g3-27"
+      "g3-27",
+      "g3-56",
+      "g3-35"
      ],
      "labels": [
       "一会儿…，一会儿… (one moment … the next)",
-      "好像, 看起来 and 看来",
-      "或者 (or in a statement) and 还是 (or in a question)",
-      "更, 比较, 挺, 特别 and 极了"
+      "更, 比较, 挺, 特别 and 极了",
+      "A 不比 B + adjective",
+      "duration + 没 + verb + 了"
      ]
     },
     {
@@ -21439,15 +22071,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-53",
      "opts": [
       "g3-53",
-      "g3-41",
-      "g3-56",
-      "g3-25"
+      "g3-66",
+      "g3-50",
+      "g3-39"
      ],
      "labels": [
       "verb + object + verb again + time (打篮球打了一个下午)",
-      "最好",
-      "A 不比 B + adjective",
-      "总是, 总 and 老"
+      "看上去 (looks)",
+      "半",
+      "应该 and 该"
      ]
     }
    ]
@@ -21724,15 +22356,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-75",
      "opts": [
       "g3-75",
-      "g3-2",
-      "g3-63",
-      "g3-61"
+      "g3-72",
+      "g3-24",
+      "g3-20"
      ],
      "labels": [
       "上 after a verb (考上, 吃上, 爱上)",
-      "被 + doer + verb",
-      "doubled measure words (个个都, 张张都)",
-      "是…的 for a firm view"
+      "对…来说 (for someone)",
+      "一直",
+      "才"
      ]
     },
     {
@@ -21756,15 +22388,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-67",
      "opts": [
       "g3-67",
-      "g3-34",
       "g3-18",
-      "g3-50"
+      "g3-36",
+      "g3-1"
      ],
      "labels": [
       "一般来说 (generally speaking)",
-      "verb + 了 + duration",
       "越…越…",
-      "半"
+      "以前 and 以后",
+      "把 + object + verb"
      ]
     },
     {
@@ -21772,15 +22404,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-12",
      "opts": [
       "g3-12",
-      "g3-59",
-      "g3-74",
-      "g3-49"
+      "g3-23",
+      "g3-46",
+      "g3-2"
      ],
      "labels": [
       "根据",
-      "things appearing and leaving (来了一个新同学)",
-      "results 到, 住, 走 (买到, 记住, 拿走)",
-      "一 + measure word + 也 / 都 + 不 / 没"
+      "刚才",
+      "突然, 马上 and 一定",
+      "被 + doer + verb"
      ]
     },
     {
@@ -21789,14 +22421,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-41",
       "g3-54",
-      "g3-9",
-      "g3-21"
+      "g3-21",
+      "g3-34"
      ],
      "labels": [
       "最好",
       "how long since (开学已经两个星期了)",
-      "为了 + purpose",
-      "才 and 就"
+      "才 and 就",
+      "verb + 了 + duration"
      ]
     },
     {
@@ -21804,15 +22436,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-14",
      "opts": [
       "g3-14",
-      "g3-1",
       "g3-45",
-      "g3-3"
+      "g3-59",
+      "g3-60"
      ],
      "labels": [
       "先…再 / 然后…",
-      "把 + object + verb",
       "终于 and 几乎",
-      "如果…(的话)，就… (if)"
+      "things appearing and leaving (来了一个新同学)",
+      "不是…吗？ (isn't it …?)"
      ]
     },
     {
@@ -21820,15 +22452,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-33",
      "opts": [
       "g3-33",
-      "g3-31",
-      "g3-62",
-      "g3-29"
+      "g3-36",
+      "g3-8",
+      "g3-63"
      ],
      "labels": [
       "向 + direction or person",
-      "verb + 得 / 不 + complement",
-      "…什么(啊) (难过什么啊)",
-      "比 + 更 / 还 and 比 + adjective + 多了"
+      "以前 and 以后",
+      "除了…(以外)，都 / 也 / 还… (except, and besides)",
+      "doubled measure words (个个都, 张张都)"
      ]
     }
    ]
@@ -22093,13 +22725,13 @@ window.SHANLU_PASSAGES = {
       "g3-59",
       "g3-7",
       "g3-16",
-      "g3-39"
+      "g3-42"
      ],
      "labels": [
       "things appearing and leaving (来了一个新同学)",
       "只有…才…",
       "又…又…",
-      "应该 and 该"
+      "只, 只是 and 只能"
      ]
     },
     {
@@ -22120,34 +22752,18 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 2,
-     "pid": "g3-5",
-     "opts": [
-      "g3-5",
-      "g3-30",
-      "g3-22",
-      "g3-32"
-     ],
-     "labels": [
-      "而且, 可是 and 然后",
-      "难 and 容易 + verb",
-      "刚 and 刚刚",
-      "起来, 出来, 回来 and 下去 after a verb"
-     ]
-    },
-    {
-     "line": 2,
      "pid": "g3-66",
      "opts": [
       "g3-66",
-      "g3-26",
-      "g3-35",
-      "g3-53"
+      "g3-62",
+      "g3-30",
+      "g3-49"
      ],
      "labels": [
       "看上去 (looks)",
-      "常, 常常, 平时 and 一般",
-      "duration + 没 + verb + 了",
-      "verb + object + verb again + time (打篮球打了一个下午)"
+      "…什么(啊) (难过什么啊)",
+      "难 and 容易 + verb",
+      "一 + measure word + 也 / 都 + 不 / 没"
      ]
     },
     {
@@ -22155,15 +22771,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-63",
      "opts": [
       "g3-63",
-      "g3-23",
       "g3-15",
-      "g3-41"
+      "g3-41",
+      "g3-74"
      ],
      "labels": [
       "doubled measure words (个个都, 张张都)",
-      "刚才",
       "一边…一边…",
-      "最好"
+      "最好",
+      "results 到, 住, 走 (买到, 记住, 拿走)"
      ]
     },
     {
@@ -22187,15 +22803,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-69",
      "opts": [
       "g3-69",
-      "g3-42",
-      "g3-26",
-      "g3-36"
+      "g3-7",
+      "g3-38",
+      "g3-13"
      ],
      "labels": [
       "不怎么样 (not great)",
-      "只, 只是 and 只能",
-      "常, 常常, 平时 and 一般",
-      "以前 and 以后"
+      "只有…才…",
+      "前天, 后天, 前年, 后年 and 最近",
+      "或者 (or in a statement) and 还是 (or in a question)"
      ]
     },
     {
@@ -22204,14 +22820,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-57",
       "g3-71",
-      "g3-33",
-      "g3-75"
+      "g3-75",
+      "g3-25"
      ],
      "labels": [
       "比 + 早 / 晚 / 多 / 少 + verb + amount",
       "在…上 / 在…中",
-      "向 + direction or person",
-      "上 after a verb (考上, 吃上, 爱上)"
+      "上 after a verb (考上, 吃上, 爱上)",
+      "总是, 总 and 老"
      ]
     },
     {
@@ -22219,15 +22835,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-68",
      "opts": [
       "g3-68",
-      "g3-36",
-      "g3-6",
-      "g3-38"
+      "g3-35",
+      "g3-33",
+      "g3-51"
      ],
      "labels": [
       "不一会儿 (before long)",
-      "以前 and 以后",
-      "只要…就…",
-      "前天, 后天, 前年, 后年 and 最近"
+      "duration + 没 + verb + 了",
+      "向 + direction or person",
+      "approximate numbers (两三个, 七八个), 以上 and 以下"
      ]
     },
     {
@@ -22236,14 +22852,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-64",
       "g3-22",
-      "g3-72",
-      "g3-6"
+      "g3-6",
+      "g3-3"
      ],
      "labels": [
       "一个一个, 一天一天 (one by one)",
       "刚 and 刚刚",
-      "对…来说 (for someone)",
-      "只要…就…"
+      "只要…就…",
+      "如果…(的话)，就… (if)"
      ]
     }
    ]
@@ -22825,15 +23441,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-23",
      "opts": [
       "g3-23",
-      "g3-2",
-      "g3-61",
-      "g3-54"
+      "g3-54",
+      "g3-31",
+      "g3-59"
      ],
      "labels": [
       "刚才",
-      "被 + doer + verb",
-      "是…的 for a firm view",
-      "how long since (开学已经两个星期了)"
+      "how long since (开学已经两个星期了)",
+      "verb + 得 / 不 + complement",
+      "things appearing and leaving (来了一个新同学)"
      ]
     },
     {
@@ -23143,14 +23759,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-21",
       "g3-37",
-      "g3-4",
-      "g3-65"
+      "g3-65",
+      "g3-2"
      ],
      "labels": [
       "才 and 就",
       "后来, 然后 and 最后",
-      "不但…而且…",
-      "不A不B (不大不小)"
+      "不A不B (不大不小)",
+      "被 + doer + verb"
      ]
     }
    ]
@@ -23431,14 +24047,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-1",
       "g3-15",
-      "g3-10",
-      "g3-14"
+      "g3-14",
+      "g3-28"
      ],
      "labels": [
       "把 + object + verb",
       "一边…一边…",
-      "为 + person",
-      "先…再 / 然后…"
+      "先…再 / 然后…",
+      "A 跟 B 一样 (the same as) and 不同 (different)"
      ]
     },
     {
@@ -23735,15 +24351,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-2",
      "opts": [
       "g3-2",
+      "g3-47",
       "g3-5",
-      "g3-56",
-      "g3-47"
+      "g3-3"
      ],
      "labels": [
       "被 + doer + verb",
+      "question word + 都",
       "而且, 可是 and 然后",
-      "A 不比 B + adjective",
-      "question word + 都"
+      "如果…(的话)，就… (if)"
      ]
     },
     {
@@ -24657,15 +25273,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-17",
      "opts": [
       "g3-17",
-      "g3-68",
       "g3-60",
-      "g3-23"
+      "g3-23",
+      "g3-12"
      ],
      "labels": [
       "又 and 再",
-      "不一会儿 (before long)",
       "不是…吗？ (isn't it …?)",
-      "刚才"
+      "刚才",
+      "根据"
      ]
     }
    ]
@@ -24963,15 +25579,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-31",
      "opts": [
       "g3-31",
-      "g3-66",
-      "g3-59",
-      "g3-25"
+      "g3-48",
+      "g3-37",
+      "g3-63"
      ],
      "labels": [
       "verb + 得 / 不 + complement",
-      "看上去 (looks)",
-      "things appearing and leaving (来了一个新同学)",
-      "总是, 总 and 老"
+      "想 + question word + 就 + question word",
+      "后来, 然后 and 最后",
+      "doubled measure words (个个都, 张张都)"
      ]
     }
    ]
@@ -25249,15 +25865,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-24",
      "opts": [
       "g3-24",
-      "g3-41",
       "g3-22",
-      "g3-74"
+      "g3-74",
+      "g3-29"
      ],
      "labels": [
       "一直",
-      "最好",
       "刚 and 刚刚",
-      "results 到, 住, 走 (买到, 记住, 拿走)"
+      "results 到, 住, 走 (买到, 记住, 拿走)",
+      "比 + 更 / 还 and 比 + adjective + 多了"
      ]
     },
     {
@@ -25865,14 +26481,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g3-50",
       "g3-24",
-      "g3-8",
-      "g3-40"
+      "g3-56",
+      "g3-69"
      ],
      "labels": [
       "半",
       "一直",
-      "除了…(以外)，都 / 也 / 还… (except, and besides)",
-      "必须, 需要 and 不用"
+      "A 不比 B + adjective",
+      "不怎么样 (not great)"
      ]
     }
    ]
@@ -26159,15 +26775,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g3-32",
      "opts": [
       "g3-32",
-      "g3-36",
-      "g3-63",
-      "g3-1"
+      "g3-1",
+      "g3-25",
+      "g3-5"
      ],
      "labels": [
       "起来, 出来, 回来 and 下去 after a verb",
-      "以前 and 以后",
-      "doubled measure words (个个都, 张张都)",
-      "把 + object + verb"
+      "把 + object + verb",
+      "总是, 总 and 老",
+      "而且, 可是 and 然后"
      ]
     }
    ]
@@ -26444,13 +27060,13 @@ window.SHANLU_PASSAGES = {
       "g3-29",
       "g3-58",
       "g3-55",
-      "g3-28"
+      "g3-40"
      ],
      "labels": [
       "比 + 更 / 还 and 比 + adjective + 多了",
       "question words for \"some-\" (在哪儿见过她)",
       "一会儿…，一会儿… (one moment … the next)",
-      "A 跟 B 一样 (the same as) and 不同 (different)"
+      "必须, 需要 and 不用"
      ]
     },
     {
@@ -26758,13 +27374,13 @@ window.SHANLU_PASSAGES = {
       "g3-34",
       "g3-13",
       "g3-32",
-      "g3-19"
+      "g3-4"
      ],
      "labels": [
       "verb + 了 + duration",
       "或者 (or in a statement) and 还是 (or in a question)",
       "起来, 出来, 回来 and 下去 after a verb",
-      "越来越"
+      "不但…而且…"
      ]
     }
    ]
@@ -27356,6 +27972,689 @@ window.SHANLU_PASSAGES = {
       "一会儿…，一会儿… (one moment … the next)",
       "verb + 了 + duration",
       "duration + 没 + verb + 了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-reunion",
+   "lv": 3,
+   "title": "Old classmates meet",
+   "scene": "Two old classmates run into each other.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "小明！我们三年没见面了吧？",
+     "py": "Xiǎomíng! Wǒmen sān nián méi jiànmiàn le ba?",
+     "en": "Xiaoming! We haven't seen each other for three years, have we?"
+    },
+    {
+     "s": "男",
+     "zh": "是啊！你一点儿也没变。你现在在做什么？",
+     "py": "Shì a! Nǐ yìdiǎnr yě méi biàn. Nǐ xiànzài zài zuò shénme?",
+     "en": "That's right! You haven't changed a bit. What are you doing now?"
+    },
+    {
+     "s": "女",
+     "zh": "我现在是老师，在一个学校教汉语。开学已经两个星期了，我每天都很忙。",
+     "py": "Wǒ xiànzài shì lǎoshī, zài yí ge xuéxiào jiāo Hànyǔ. Kāixué yǐjīng liǎng ge xīngqī le, wǒ měitiān dōu hěn máng.",
+     "en": "I'm a teacher now, teaching Chinese at a school. School started two weeks ago, and I'm busy every day."
+    },
+    {
+     "s": "男",
+     "zh": "做老师累吗？",
+     "py": "Zuò lǎoshī lèi ma?",
+     "en": "Is being a teacher tiring?"
+    },
+    {
+     "s": "女",
+     "zh": "有点儿累，但是学生们又聪明又可爱。在工作上，同事们也给了我很多帮助。",
+     "py": "Yǒudiǎnr lèi, dànshì xuéshengmen yòu cōngmíng yòu kě'ài. Zài gōngzuò shàng, tóngshìmen yě gěi le wǒ hěn duō bāngzhù.",
+     "en": "A bit, but the students are clever and lovely. At work, my colleagues have helped me a lot too."
+    },
+    {
+     "s": "男",
+     "zh": "真好。走，今天我请客，你想吃什么就吃什么。",
+     "py": "Zhēn hǎo. Zǒu, jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme jiù chī shénme.",
+     "en": "That's great. Come on, it's on me today. Eat whatever you like."
+    },
+    {
+     "s": "女",
+     "zh": "那我们去吃饺子吧！",
+     "py": "Nà wǒmen qù chī jiǎozi ba!",
+     "en": "Then let's go and have dumplings!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们多长时间没见面了？",
+     "py": "Tāmen duō cháng shíjiān méi jiànmiàn le?",
+     "en": "How long haven't they seen each other?",
+     "opts": [
+      {
+       "zh": "三年",
+       "py": "Sān nián"
+      },
+      {
+       "zh": "两年",
+       "py": "Liǎng nián"
+      },
+      {
+       "zh": "两个星期",
+       "py": "Liǎng ge xīngqī"
+      },
+      {
+       "zh": "三个月",
+       "py": "Sān ge yuè"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的现在做什么工作？",
+     "py": "Nǚ de xiànzài zuò shénme gōngzuò?",
+     "en": "What does the woman do now?",
+     "opts": [
+      {
+       "zh": "老师",
+       "py": "Lǎoshī"
+      },
+      {
+       "zh": "医生",
+       "py": "Yīshēng"
+      },
+      {
+       "zh": "学生",
+       "py": "Xuésheng"
+      },
+      {
+       "zh": "服务员",
+       "py": "Fúwùyuán"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的觉得她的学生怎么样？",
+     "py": "Nǚ de juéde tā de xuésheng zěnmeyàng?",
+     "en": "What does the woman think of her students?",
+     "opts": [
+      {
+       "zh": "又聪明又可爱",
+       "py": "Yòu cōngmíng yòu kě'ài"
+      },
+      {
+       "zh": "又累又忙",
+       "py": "Yòu lèi yòu máng"
+      },
+      {
+       "zh": "不太认真",
+       "py": "Bú tài rènzhēn"
+      },
+      {
+       "zh": "有点儿难教",
+       "py": "Yǒudiǎnr nán jiāo"
+      }
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们要去吃什么？",
+     "py": "Tāmen yào qù chī shénme?",
+     "en": "What are they going to eat?",
+     "opts": [
+      {
+       "zh": "饺子",
+       "py": "Jiǎozi"
+      },
+      {
+       "zh": "面条",
+       "py": "Miàntiáo"
+      },
+      {
+       "zh": "米饭",
+       "py": "Mǐfàn"
+      },
+      {
+       "zh": "鱼",
+       "py": "Yú"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "见面",
+    "变",
+    "又",
+    "聪明",
+    "可爱",
+    "同事",
+    "帮助",
+    "请客"
+   ],
+   "tf": [
+    {
+     "zh": "女的现在是老师。",
+     "py": "Nǚ de xiànzài shì lǎoshī.",
+     "en": "The woman is a teacher now.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "学校下个星期开学。",
+     "py": "Xuéxiào xià ge xīngqī kāixué.",
+     "en": "School starts next week.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的也是老师。",
+     "py": "Nán de yě shì lǎoshī.",
+     "en": "The man is a teacher too.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "他们说三年没见面了。",
+     "py": "Tāmen shuō sān nián méi jiànmiàn le.",
+     "en": "They say they have not met for three years."
+    },
+    {
+     "zh": "女的说她的学生又聪明又可爱。",
+     "py": "Nǚ de shuō tā de xuésheng yòu cōngmíng yòu kě'ài.",
+     "en": "The woman says her students are clever and lovely."
+    },
+    {
+     "zh": "男的说今天他请客。",
+     "py": "Nán de shuō jīntiān tā qǐngkè.",
+     "en": "The man says dinner is on him today."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "我不是老师，我是医生。",
+      "py": "Wǒ bú shì lǎoshī, wǒ shì yīshēng.",
+      "en": "I am not a teacher; I am a doctor."
+     },
+     {
+      "zh": "我们三年没见面了。",
+      "py": "Wǒmen sān nián méi jiànmiàn le.",
+      "en": "We have not seen each other for three years."
+     },
+     {
+      "zh": "你现在在做什么？",
+      "py": "Nǐ xiànzài zài zuò shénme?",
+      "en": "What are you doing now?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们见面的时候怎么样？",
+     "py": "Tāmen jiànmiàn de shíhou zěnmeyàng?",
+     "en": "How are they when they meet?",
+     "opts": [
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      },
+      {
+       "zh": "很难过",
+       "py": "Hěn nánguò"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      },
+      {
+       "zh": "很累",
+       "py": "Hěn lèi"
+      }
+     ],
+     "line": [
+      0,
+      1
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 6
+    }
+   ],
+   "gram": [
+    {
+     "line": 0,
+     "pid": "g3-35",
+     "opts": [
+      "g3-35",
+      "g3-11",
+      "g3-32",
+      "g3-74"
+     ],
+     "labels": [
+      "duration + 没 + verb + 了",
+      "关于 + topic",
+      "起来, 出来, 回来 and 下去 after a verb",
+      "results 到, 住, 走 (买到, 记住, 拿走)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g3-54",
+     "opts": [
+      "g3-54",
+      "g3-13",
+      "g3-38",
+      "g3-43"
+     ],
+     "labels": [
+      "how long since (开学已经两个星期了)",
+      "或者 (or in a statement) and 还是 (or in a question)",
+      "前天, 后天, 前年, 后年 and 最近",
+      "好像, 看起来 and 看来"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g3-71",
+     "opts": [
+      "g3-71",
+      "g3-61",
+      "g3-9",
+      "g3-67"
+     ],
+     "labels": [
+      "在…上 / 在…中",
+      "是…的 for a firm view",
+      "为了 + purpose",
+      "一般来说 (generally speaking)"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g3-16",
+     "opts": [
+      "g3-16",
+      "g3-29",
+      "g3-36",
+      "g3-26"
+     ],
+     "labels": [
+      "又…又…",
+      "比 + 更 / 还 and 比 + adjective + 多了",
+      "以前 and 以后",
+      "常, 常常, 平时 and 一般"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g3-48",
+     "opts": [
+      "g3-48",
+      "g3-15",
+      "g3-10",
+      "g3-50"
+     ],
+     "labels": [
+      "想 + question word + 就 + question word",
+      "一边…一边…",
+      "为 + person",
+      "半"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-history",
+   "lv": 3,
+   "title": "A book about history",
+   "scene": "A man asks a woman about the book she is reading.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你在看什么书？",
+     "py": "Nǐ zài kàn shénme shū?",
+     "en": "What book are you reading?"
+    },
+    {
+     "s": "女",
+     "zh": "一本关于中国历史的书。这本书不但很有意思，而且不太难。",
+     "py": "Yì běn guānyú Zhōngguó lìshǐ de shū. Zhè běn shū búdàn hěn yǒuyìsi, érqiě bú tài nán.",
+     "en": "A book about Chinese history. It's not only interesting, it's also not too hard."
+    },
+    {
+     "s": "男",
+     "zh": "你看了多少了？",
+     "py": "Nǐ kàn le duōshǎo le?",
+     "en": "How much have you read?"
+    },
+    {
+     "s": "女",
+     "zh": "才看了两三页，我昨天太累了。",
+     "py": "Cái kàn le liǎng sān yè, wǒ zuótiān tài lèi le.",
+     "en": "Only two or three pages. I was too tired yesterday."
+    },
+    {
+     "s": "男",
+     "zh": "这本书我明天要给朋友，你看得完吗？",
+     "py": "Zhè běn shū wǒ míngtiān yào gěi péngyou, nǐ kàn de wán ma?",
+     "en": "I have to give this book to a friend tomorrow. Can you finish it?"
+    },
+    {
+     "s": "女",
+     "zh": "着急什么啊？我今天晚上就能看完。",
+     "py": "Zháojí shénme a? Wǒ jīntiān wǎnshang jiù néng kàn wán.",
+     "en": "What's the rush? I can finish it tonight."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那你看完了告诉我。",
+     "py": "Hǎo ba, nà nǐ kàn wán le gàosu wǒ.",
+     "en": "All right, tell me when you have finished it."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的在看什么书？",
+     "py": "Nǚ de zài kàn shénme shū?",
+     "en": "What book is the woman reading?",
+     "opts": [
+      {
+       "zh": "关于历史的书",
+       "py": "Guānyú lìshǐ de shū"
+      },
+      {
+       "zh": "关于音乐的书",
+       "py": "Guānyú yīnyuè de shū"
+      },
+      {
+       "zh": "关于电影的书",
+       "py": "Guānyú diànyǐng de shū"
+      },
+      {
+       "zh": "关于数学的书",
+       "py": "Guānyú shùxué de shū"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的觉得这本书怎么样？",
+     "py": "Nǚ de juéde zhè běn shū zěnmeyàng?",
+     "en": "What does the woman think of the book?",
+     "opts": [
+      {
+       "zh": "有意思，不太难",
+       "py": "Yǒuyìsi, bú tài nán"
+      },
+      {
+       "zh": "有意思，但是很难",
+       "py": "Yǒuyìsi, dànshì hěn nán"
+      },
+      {
+       "zh": "没意思，但是不难",
+       "py": "Méiyìsi, dànshì bù nán"
+      },
+      {
+       "zh": "太长了",
+       "py": "Tài cháng le"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的看了多少页？",
+     "py": "Nǚ de kàn le duōshǎo yè?",
+     "en": "How many pages has the woman read?",
+     "opts": [
+      {
+       "zh": "两三页",
+       "py": "Liǎng sān yè"
+      },
+      {
+       "zh": "二三十页",
+       "py": "Èr sānshí yè"
+      },
+      {
+       "zh": "一半",
+       "py": "Yíbàn"
+      },
+      {
+       "zh": "一页也没看",
+       "py": "Yí yè yě méi kàn"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的打算什么时候看完？",
+     "py": "Nǚ de dǎsuan shénme shíhou kàn wán?",
+     "en": "When does the woman plan to finish it?",
+     "opts": [
+      {
+       "zh": "今天晚上",
+       "py": "Jīntiān wǎnshang"
+      },
+      {
+       "zh": "明天早上",
+       "py": "Míngtiān zǎoshang"
+      },
+      {
+       "zh": "下个星期",
+       "py": "Xià ge xīngqī"
+      },
+      {
+       "zh": "明天晚上",
+       "py": "Míngtiān wǎnshang"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "关于",
+    "历史",
+    "不但",
+    "而且",
+    "难",
+    "才",
+    "页",
+    "着急",
+    "打算"
+   ],
+   "tf": [
+    {
+     "zh": "女的觉得这本书不太难。",
+     "py": "Nǚ de juéde zhè běn shū bú tài nán.",
+     "en": "The woman thinks the book is not too hard.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "女的已经看了一半了。",
+     "py": "Nǚ de yǐjīng kàn le yíbàn le.",
+     "en": "The woman has already read half of it.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "这本书是女的买的。",
+     "py": "Zhè běn shū shì nǚ de mǎi de.",
+     "en": "The woman bought the book.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的说这本书是关于中国历史的。",
+     "py": "Nǚ de shuō zhè běn shū shì guānyú Zhōngguó lìshǐ de.",
+     "en": "The woman says the book is about Chinese history."
+    },
+    {
+     "zh": "男的说他明天要把书给朋友。",
+     "py": "Nán de shuō tā míngtiān yào bǎ shū gěi péngyou.",
+     "en": "The man says he has to give the book to a friend tomorrow."
+    },
+    {
+     "zh": "女的说她今天晚上就能看完。",
+     "py": "Nǚ de shuō tā jīntiān wǎnshang jiù néng kàn wán.",
+     "en": "The woman says she can finish it tonight."
+    }
+   ],
+   "next": {
+    "at": 5,
+    "opts": [
+     {
+      "zh": "我已经看完了，昨天就看完了。",
+      "py": "Wǒ yǐjīng kàn wán le, zuótiān jiù kàn wán le.",
+      "en": "I have finished it; I finished it yesterday."
+     },
+     {
+      "zh": "这本书我明天要给朋友，你看得完吗？",
+      "py": "Zhè běn shū wǒ míngtiān yào gěi péngyou, nǐ kàn de wán ma?",
+      "en": "I have to give this book to a friend tomorrow. Can you finish it?"
+     },
+     {
+      "zh": "一本关于中国历史的书。这本书不但很有意思，而且不太难。",
+      "py": "Yì běn guānyú Zhōngguó lìshǐ de shū. Zhè běn shū búdàn hěn yǒuyìsi, érqiě bú tài nán.",
+      "en": "A book about Chinese history. It's not only interesting, it's also not too hard."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的觉得男的怎么样？",
+     "py": "Nǚ de juéde nán de zěnmeyàng?",
+     "en": "What does the woman think of the man?",
+     "opts": [
+      {
+       "zh": "太着急了",
+       "py": "Tài zháojí le"
+      },
+      {
+       "zh": "太累了",
+       "py": "Tài lèi le"
+      },
+      {
+       "zh": "不喜欢看书",
+       "py": "Bù xǐhuan kàn shū"
+      },
+      {
+       "zh": "很有意思",
+       "py": "Hěn yǒuyìsi"
+      }
+     ],
+     "line": [
+      4,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 6
+    },
+    {
+     "line": 5
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g3-5",
+     "opts": [
+      "g3-5",
+      "g3-67",
+      "g3-66",
+      "g3-19"
+     ],
+     "labels": [
+      "而且, 可是 and 然后",
+      "一般来说 (generally speaking)",
+      "看上去 (looks)",
+      "越来越"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g3-4",
+     "opts": [
+      "g3-4",
+      "g3-53",
+      "g3-39",
+      "g3-26"
+     ],
+     "labels": [
+      "不但…而且…",
+      "verb + object + verb again + time (打篮球打了一个下午)",
+      "应该 and 该",
+      "常, 常常, 平时 and 一般"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g3-11",
+     "opts": [
+      "g3-11",
+      "g3-41",
+      "g3-22",
+      "g3-28"
+     ],
+     "labels": [
+      "关于 + topic",
+      "最好",
+      "刚 and 刚刚",
+      "A 跟 B 一样 (the same as) and 不同 (different)"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g3-51",
+     "opts": [
+      "g3-51",
+      "g3-9",
+      "g3-16",
+      "g3-18"
+     ],
+     "labels": [
+      "approximate numbers (两三个, 七八个), 以上 and 以下",
+      "为了 + purpose",
+      "又…又…",
+      "越…越…"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g3-62",
+     "opts": [
+      "g3-62",
+      "g3-68",
+      "g3-9",
+      "g3-17"
+     ],
+     "labels": [
+      "…什么(啊) (难过什么啊)",
+      "不一会儿 (before long)",
+      "为了 + purpose",
+      "又 and 再"
      ]
     }
    ]
@@ -30823,15 +32122,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-37",
      "opts": [
       "g4-37",
-      "g4-40",
-      "g4-45",
-      "g4-74"
+      "g4-74",
+      "g4-93",
+      "g4-79"
      ],
      "labels": [
       "重新, 继续 and 最终",
-      "却 and 倒",
-      "按照 and 作为",
-      "为了…而… (for the sake of)"
+      "为了…而… (for the sake of)",
+      "还 + noun + 呢 (call that a …?)",
+      "无A无B (无儿无女)"
      ]
     },
     {
@@ -31823,15 +33122,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-15",
      "opts": [
       "g4-15",
-      "g4-83",
-      "g4-82",
-      "g4-80"
+      "g4-80",
+      "g4-1",
+      "g4-7"
      ],
      "labels": [
       "另外 and 此外",
-      "不怎么 + verb / adjective (not much)",
-      "说不定 (maybe)",
-      "有A有B (有说有笑)"
+      "有A有B (有说有笑)",
+      "连…也 / 都…",
+      "否则"
      ]
     },
     {
@@ -32488,13 +33787,13 @@ window.SHANLU_PASSAGES = {
       "g4-38",
       "g4-92",
       "g4-72",
-      "g4-60"
+      "g4-24"
      ],
      "labels": [
       "稍微 and 有点儿",
       "X就是了 (just do it)",
       "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
-      "multiples with 倍 (两倍, 多了一倍)"
+      "竟然"
      ]
     },
     {
@@ -32848,15 +34147,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-57",
      "opts": [
       "g4-57",
-      "g4-19",
-      "g4-11",
-      "g4-41"
+      "g4-40",
+      "g4-66",
+      "g4-60"
      ],
      "labels": [
       "说明, 表示 and 成为",
-      "不得不 and 只好",
-      "并且 and 而",
-      "更加 and 不如"
+      "却 and 倒",
+      "passive with 叫 / 让 (自行车让朋友借走了)",
+      "multiples with 倍 (两倍, 多了一倍)"
      ]
     },
     {
@@ -33881,15 +35180,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-10",
      "opts": [
       "g4-10",
-      "g4-48",
       "g4-76",
-      "g4-46"
+      "g4-93",
+      "g4-22"
      ],
      "labels": [
       "然而 and 不过",
-      "一…就…",
       "就是…，也… (even if)",
-      "与…相比"
+      "还 + noun + 呢 (call that a …?)",
+      "难道…吗"
      ]
     }
    ]
@@ -34177,14 +35476,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-42",
       "g4-38",
-      "g4-24",
-      "g4-41"
+      "g4-41",
+      "g4-31"
      ],
      "labels": [
       "对于 and 对…来说",
       "稍微 and 有点儿",
-      "竟然",
-      "更加 and 不如"
+      "更加 and 不如",
+      "差点儿"
      ]
     },
     {
@@ -34194,13 +35493,13 @@ window.SHANLU_PASSAGES = {
       "g4-28",
       "g4-72",
       "g4-46",
-      "g4-15"
+      "g4-68"
      ],
      "labels": [
       "并 + 不 / 没",
       "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
       "与…相比",
-      "另外 and 此外"
+      "adjective + 死了 / 得厉害 (累死了)"
      ]
     }
    ]
@@ -34525,14 +35824,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-15",
       "g4-56",
-      "g4-62",
-      "g4-61"
+      "g4-72",
+      "g4-41"
      ],
      "labels": [
       "另外 and 此外",
       "相同 and 同样",
-      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)",
-      "number + 来 (about: 三十来个)"
+      "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
+      "更加 and 不如"
      ]
     }
    ]
@@ -35120,15 +36419,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-44",
      "opts": [
       "g4-44",
-      "g4-98",
       "g4-67",
-      "g4-3"
+      "g4-3",
+      "g4-53"
      ],
      "labels": [
       "随着",
-      "X就X吧 (fine, then)",
       "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)",
-      "尽管…还是 / 但是…"
+      "尽管…还是 / 但是…",
+      "互相 and 共同"
      ]
     },
     {
@@ -35136,15 +36435,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-72",
      "opts": [
       "g4-72",
-      "g4-91",
-      "g4-65",
-      "g4-2"
+      "g4-96",
+      "g4-35",
+      "g4-74"
      ],
      "labels": [
       "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
-      "X也得X，不X也得X (like it or not)",
-      "不是…，就是… (either … or)",
-      "即使…也…"
+      "让你X你就X (just do as you are told)",
+      "千万 and 无法",
+      "为了…而… (for the sake of)"
      ]
     },
     {
@@ -35152,31 +36451,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-60",
      "opts": [
       "g4-60",
-      "g4-99",
-      "g4-38",
-      "g4-75"
+      "g4-33",
+      "g4-89",
+      "g4-81"
      ],
      "labels": [
       "multiples with 倍 (两倍, 多了一倍)",
-      "X是X，就是 / 可是… (便宜是便宜，就是…)",
-      "稍微 and 有点儿",
-      "拿…来说 (take … for example)"
-     ]
-    },
-    {
-     "line": 3,
-     "pid": "g4-46",
-     "opts": [
-      "g4-46",
-      "g4-83",
-      "g4-96",
-      "g4-32"
-     ],
-     "labels": [
-      "与…相比",
-      "不怎么 + verb / adjective (not much)",
-      "让你X你就X (just do as you are told)",
-      "至少, 左右 and 大约"
+      "尤其 and 其中",
+      "有什么好 … 的 (there is nothing to …)",
+      "有的是 (plenty of)"
      ]
     },
     {
@@ -35184,15 +36467,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-63",
      "opts": [
       "g4-63",
-      "g4-29",
-      "g4-76",
-      "g4-52"
+      "g4-99",
+      "g4-14",
+      "g4-2"
      ],
      "labels": [
       "不仅 / 不光…，还 / 而且… (not only … but also)",
-      "往往",
-      "就是…，也… (even if)",
-      "有的…有的…"
+      "X是X，就是 / 可是… (便宜是便宜，就是…)",
+      "首先…其次…",
+      "即使…也…"
      ]
     },
     {
@@ -35200,15 +36483,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-8",
      "opts": [
       "g4-8",
-      "g4-19",
       "g4-26",
-      "g4-77"
+      "g4-65",
+      "g4-84"
      ],
      "labels": [
       "由于…因此…",
-      "不得不 and 只好",
       "确实, 实在, 完全 and 十分",
-      "不…也… (我不睡觉也要写完)"
+      "不是…，就是… (either … or)",
+      "(这)就是说 (that is to say)"
      ]
     },
     {
@@ -35217,14 +36500,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-18",
       "g4-85",
-      "g4-48",
-      "g4-24"
+      "g4-24",
+      "g4-59"
      ],
      "labels": [
       "甚至",
       "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)",
-      "一…就…",
-      "竟然"
+      "竟然",
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)"
      ]
     }
    ]
@@ -35509,15 +36792,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-14",
      "opts": [
       "g4-14",
-      "g4-61",
-      "g4-97",
-      "g4-63"
+      "g4-5",
+      "g4-82",
+      "g4-38"
      ],
      "labels": [
       "首先…其次…",
-      "number + 来 (about: 三十来个)",
-      "说什么也得X (whatever happens)",
-      "不仅 / 不光…，还 / 而且… (not only … but also)"
+      "要是…就…",
+      "说不定 (maybe)",
+      "稍微 and 有点儿"
      ]
     },
     {
@@ -35541,15 +36824,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-12",
      "opts": [
       "g4-12",
+      "g4-49",
       "g4-30",
-      "g4-73",
-      "g4-25"
+      "g4-48"
      ],
      "labels": [
       "既…又…",
+      "任何 and 随便",
       "偶尔, 不断 and 老是",
-      "在…方面 (when it comes to)",
-      "原来 and 本来"
+      "一…就…"
      ]
     },
     {
@@ -35559,13 +36842,13 @@ window.SHANLU_PASSAGES = {
       "g4-13",
       "g4-34",
       "g4-79",
-      "g4-96"
+      "g4-31"
      ],
      "labels": [
       "不是…而是…",
       "也许, 恐怕, 估计 and 肯定",
       "无A无B (无儿无女)",
-      "让你X你就X (just do as you are told)"
+      "差点儿"
      ]
     },
     {
@@ -35573,15 +36856,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-36",
      "opts": [
       "g4-36",
-      "g4-35",
       "g4-60",
-      "g4-67"
+      "g4-67",
+      "g4-94"
      ],
      "labels": [
       "仍然 and 仍",
-      "千万 and 无法",
       "multiples with 倍 (两倍, 多了一倍)",
-      "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)"
+      "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)",
+      "verb + 一X是一X (过一天是一天)"
      ]
     },
     {
@@ -35591,13 +36874,13 @@ window.SHANLU_PASSAGES = {
       "g4-3",
       "g4-66",
       "g4-70",
-      "g4-98"
+      "g4-61"
      ],
      "labels": [
       "尽管…还是 / 但是…",
       "passive with 叫 / 让 (自行车让朋友借走了)",
       "double negatives for emphasis (没有人不喜欢)",
-      "X就X吧 (fine, then)"
+      "number + 来 (about: 三十来个)"
      ]
     },
     {
@@ -35605,15 +36888,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-64",
      "opts": [
       "g4-64",
-      "g4-77",
-      "g4-86",
-      "g4-90"
+      "g4-71",
+      "g4-21",
+      "g4-77"
      ],
      "labels": [
       "一方面…，另一方面… (on the one hand … on the other)",
-      "不…也… (我不睡觉也要写完)",
-      "verb + 得了 / 不了 (can manage or not)",
-      "X是X，Y是Y (他是他，我是我)"
+      "够…的 (really, quite)",
+      "赶快 and 赶紧",
+      "不…也… (我不睡觉也要写完)"
      ]
     }
    ]
@@ -35906,14 +37189,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-31",
       "g4-37",
-      "g4-73",
-      "g4-57"
+      "g4-57",
+      "g4-4"
      ],
      "labels": [
       "差点儿",
       "重新, 继续 and 最终",
-      "在…方面 (when it comes to)",
-      "说明, 表示 and 成为"
+      "说明, 表示 and 成为",
+      "不管 / 无论…都…"
      ]
     },
     {
@@ -35921,15 +37204,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-24",
      "opts": [
       "g4-24",
-      "g4-96",
-      "g4-98",
-      "g4-97"
+      "g4-33",
+      "g4-17",
+      "g4-96"
      ],
      "labels": [
       "竟然",
-      "让你X你就X (just do as you are told)",
-      "X就X吧 (fine, then)",
-      "说什么也得X (whatever happens)"
+      "尤其 and 其中",
+      "同时",
+      "让你X你就X (just do as you are told)"
      ]
     }
    ]
@@ -36206,15 +37489,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-52",
      "opts": [
       "g4-52",
-      "g4-8",
-      "g4-22",
-      "g4-9"
+      "g4-34",
+      "g4-11",
+      "g4-91"
      ],
      "labels": [
       "有的…有的…",
-      "由于…因此…",
-      "难道…吗",
-      "于是"
+      "也许, 恐怕, 估计 and 肯定",
+      "并且 and 而",
+      "X也得X，不X也得X (like it or not)"
      ]
     },
     {
@@ -36222,15 +37505,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-30",
      "opts": [
       "g4-30",
-      "g4-37",
-      "g4-49",
-      "g4-1"
+      "g4-15",
+      "g4-50",
+      "g4-46"
      ],
      "labels": [
       "偶尔, 不断 and 老是",
-      "重新, 继续 and 最终",
-      "任何 and 随便",
-      "连…也 / 都…"
+      "另外 and 此外",
+      "所有, 各 and 一切",
+      "与…相比"
      ]
     },
     {
@@ -36238,15 +37521,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-33",
      "opts": [
       "g4-33",
-      "g4-25",
-      "g4-23",
-      "g4-44"
+      "g4-38",
+      "g4-7",
+      "g4-32"
      ],
      "labels": [
       "尤其 and 其中",
-      "原来 and 本来",
-      "到底 and 究竟",
-      "随着"
+      "稍微 and 有点儿",
+      "否则",
+      "至少, 左右 and 大约"
      ]
     },
     {
@@ -36270,15 +37553,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-17",
      "opts": [
       "g4-17",
-      "g4-7",
       "g4-21",
-      "g4-43"
+      "g4-43",
+      "g4-2"
      ],
      "labels": [
       "同时",
-      "否则",
       "赶快 and 赶紧",
-      "通过"
+      "通过",
+      "即使…也…"
      ]
     },
     {
@@ -36286,15 +37569,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-39",
      "opts": [
       "g4-39",
-      "g4-4",
-      "g4-27",
-      "g4-20"
+      "g4-76",
+      "g4-65",
+      "g4-56"
      ],
      "labels": [
       "多么",
-      "不管 / 无论…都…",
-      "从来 + 不 / 没",
-      "来得及 and 来不及"
+      "就是…，也… (even if)",
+      "不是…，就是… (either … or)",
+      "相同 and 同样"
      ]
     }
    ]
@@ -36570,15 +37853,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-66",
      "opts": [
       "g4-66",
-      "g4-55",
       "g4-88",
-      "g4-97"
+      "g4-97",
+      "g4-40"
      ],
      "labels": [
       "passive with 叫 / 让 (自行车让朋友借走了)",
-      "从此 and 接着",
       "怎么都 / 也 + 不 / 没 (no matter how)",
-      "说什么也得X (whatever happens)"
+      "说什么也得X (whatever happens)",
+      "却 and 倒"
      ]
     },
     {
@@ -36586,15 +37869,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-62",
      "opts": [
       "g4-62",
-      "g4-6",
-      "g4-84",
-      "g4-33"
+      "g4-35",
+      "g4-4",
+      "g4-98"
      ],
      "labels": [
       "borrowed measure words and 一大碗, 一小杯 (一脸高兴)",
-      "既然…就…",
-      "(这)就是说 (that is to say)",
-      "尤其 and 其中"
+      "千万 and 无法",
+      "不管 / 无论…都…",
+      "X就X吧 (fine, then)"
      ]
     },
     {
@@ -36618,15 +37901,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-68",
      "opts": [
       "g4-68",
-      "g4-69",
-      "g4-59",
-      "g4-72"
+      "g4-50",
+      "g4-98",
+      "g4-46"
      ],
      "labels": [
       "adjective + 死了 / 得厉害 (累死了)",
-      "question words for emphasis (谁不认识他？)",
-      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
-      "一 + measure word + 比 + 一 + measure word (一天比一天冷)"
+      "所有, 各 and 一切",
+      "X就X吧 (fine, then)",
+      "与…相比"
      ]
     },
     {
@@ -36634,15 +37917,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-65",
      "opts": [
       "g4-65",
-      "g4-71",
-      "g4-78",
-      "g4-42"
+      "g4-97",
+      "g4-40",
+      "g4-45"
      ],
      "labels": [
       "不是…，就是… (either … or)",
-      "够…的 (really, quite)",
-      "一A一B (一字一句, 一前一后)",
-      "对于 and 对…来说"
+      "说什么也得X (whatever happens)",
+      "却 and 倒",
+      "按照 and 作为"
      ]
     },
     {
@@ -36650,15 +37933,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-83",
      "opts": [
       "g4-83",
-      "g4-7",
-      "g4-76",
-      "g4-36"
+      "g4-85",
+      "g4-55",
+      "g4-12"
      ],
      "labels": [
       "不怎么 + verb / adjective (not much)",
-      "否则",
-      "就是…，也… (even if)",
-      "仍然 and 仍"
+      "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)",
+      "从此 and 接着",
+      "既…又…"
      ]
     },
     {
@@ -36666,15 +37949,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-81",
      "opts": [
       "g4-81",
-      "g4-14",
-      "g4-74",
-      "g4-73"
+      "g4-86",
+      "g4-23",
+      "g4-32"
      ],
      "labels": [
       "有的是 (plenty of)",
-      "首先…其次…",
-      "为了…而… (for the sake of)",
-      "在…方面 (when it comes to)"
+      "verb + 得了 / 不了 (can manage or not)",
+      "到底 and 究竟",
+      "至少, 左右 and 大约"
      ]
     },
     {
@@ -36683,14 +37966,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-82",
       "g4-98",
-      "g4-79",
-      "g4-53"
+      "g4-53",
+      "g4-48"
      ],
      "labels": [
       "说不定 (maybe)",
       "X就X吧 (fine, then)",
-      "无A无B (无儿无女)",
-      "互相 and 共同"
+      "互相 and 共同",
+      "一…就…"
      ]
     },
     {
@@ -36698,15 +37981,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-67",
      "opts": [
       "g4-67",
-      "g4-84",
-      "g4-35",
-      "g4-95"
+      "g4-57",
+      "g4-52",
+      "g4-14"
      ],
      "labels": [
       "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)",
-      "(这)就是说 (that is to say)",
-      "千万 and 无法",
-      "你X你的 (go ahead, don't mind me)"
+      "说明, 表示 and 成为",
+      "有的…有的…",
+      "首先…其次…"
      ]
     }
    ]
@@ -36980,15 +38263,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-2",
      "opts": [
       "g4-2",
-      "g4-45",
       "g4-63",
-      "g4-56"
+      "g4-19",
+      "g4-69"
      ],
      "labels": [
       "即使…也…",
-      "按照 and 作为",
       "不仅 / 不光…，还 / 而且… (not only … but also)",
-      "相同 and 同样"
+      "不得不 and 只好",
+      "question words for emphasis (谁不认识他？)"
      ]
     },
     {
@@ -36998,29 +38281,13 @@ window.SHANLU_PASSAGES = {
       "g4-6",
       "g4-16",
       "g4-95",
-      "g4-69"
+      "g4-8"
      ],
      "labels": [
       "既然…就…",
       "例如 and 比如",
       "你X你的 (go ahead, don't mind me)",
-      "question words for emphasis (谁不认识他？)"
-     ]
-    },
-    {
-     "line": 3,
-     "pid": "g4-1",
-     "opts": [
-      "g4-1",
-      "g4-30",
-      "g4-84",
-      "g4-62"
-     ],
-     "labels": [
-      "连…也 / 都…",
-      "偶尔, 不断 and 老是",
-      "(这)就是说 (that is to say)",
-      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)"
+      "由于…因此…"
      ]
     },
     {
@@ -37028,15 +38295,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-7",
      "opts": [
       "g4-7",
-      "g4-59",
       "g4-90",
-      "g4-62"
+      "g4-62",
+      "g4-20"
      ],
      "labels": [
       "否则",
-      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
       "X是X，Y是Y (他是他，我是我)",
-      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)"
+      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)",
+      "来得及 and 来不及"
      ]
     },
     {
@@ -37061,14 +38328,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-9",
       "g4-78",
-      "g4-36",
-      "g4-47"
+      "g4-47",
+      "g4-26"
      ],
      "labels": [
       "于是",
       "一A一B (一字一句, 一前一后)",
-      "仍然 and 仍",
-      "使"
+      "使",
+      "确实, 实在, 完全 and 十分"
      ]
     },
     {
@@ -37371,15 +38638,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-75",
      "opts": [
       "g4-75",
-      "g4-70",
       "g4-34",
-      "g4-4"
+      "g4-18",
+      "g4-96"
      ],
      "labels": [
       "拿…来说 (take … for example)",
-      "double negatives for emphasis (没有人不喜欢)",
       "也许, 恐怕, 估计 and 肯定",
-      "不管 / 无论…都…"
+      "甚至",
+      "让你X你就X (just do as you are told)"
      ]
     },
     {
@@ -37389,13 +38656,13 @@ window.SHANLU_PASSAGES = {
       "g4-78",
       "g4-44",
       "g4-47",
-      "g4-90"
+      "g4-36"
      ],
      "labels": [
       "一A一B (一字一句, 一前一后)",
       "随着",
       "使",
-      "X是X，Y是Y (他是他，我是我)"
+      "仍然 and 仍"
      ]
     },
     {
@@ -37404,14 +38671,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-85",
       "g4-47",
-      "g4-40",
-      "g4-28"
+      "g4-70",
+      "g4-16"
      ],
      "labels": [
       "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)",
       "使",
-      "却 and 倒",
-      "并 + 不 / 没"
+      "double negatives for emphasis (没有人不喜欢)",
+      "例如 and 比如"
      ]
     },
     {
@@ -37420,14 +38687,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-74",
       "g4-17",
-      "g4-94",
-      "g4-82"
+      "g4-72",
+      "g4-94"
      ],
      "labels": [
       "为了…而… (for the sake of)",
       "同时",
-      "verb + 一X是一X (过一天是一天)",
-      "说不定 (maybe)"
+      "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
+      "verb + 一X是一X (过一天是一天)"
      ]
     },
     {
@@ -37451,15 +38718,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-84",
      "opts": [
       "g4-84",
-      "g4-10",
-      "g4-59",
-      "g4-19"
+      "g4-28",
+      "g4-43",
+      "g4-10"
      ],
      "labels": [
       "(这)就是说 (that is to say)",
-      "然而 and 不过",
-      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
-      "不得不 and 只好"
+      "并 + 不 / 没",
+      "通过",
+      "然而 and 不过"
      ]
     }
    ]
@@ -37736,14 +39003,14 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-79",
      "opts": [
       "g4-79",
+      "g4-90",
       "g4-91",
-      "g4-74",
       "g4-60"
      ],
      "labels": [
       "无A无B (无儿无女)",
+      "X是X，Y是Y (他是他，我是我)",
       "X也得X，不X也得X (like it or not)",
-      "为了…而… (for the sake of)",
       "multiples with 倍 (两倍, 多了一倍)"
      ]
     },
@@ -37753,14 +39020,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-80",
       "g4-71",
-      "g4-61",
-      "g4-2"
+      "g4-19",
+      "g4-15"
      ],
      "labels": [
       "有A有B (有说有笑)",
       "够…的 (really, quite)",
-      "number + 来 (about: 三十来个)",
-      "即使…也…"
+      "不得不 and 只好",
+      "另外 and 此外"
      ]
     },
     {
@@ -37784,31 +39051,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-55",
      "opts": [
       "g4-55",
-      "g4-13",
-      "g4-53",
-      "g4-11"
+      "g4-63",
+      "g4-25",
+      "g4-59"
      ],
      "labels": [
       "从此 and 接着",
-      "不是…而是…",
-      "互相 and 共同",
-      "并且 and 而"
-     ]
-    },
-    {
-     "line": 5,
-     "pid": "g4-77",
-     "opts": [
-      "g4-77",
-      "g4-32",
-      "g4-61",
-      "g4-93"
-     ],
-     "labels": [
-      "不…也… (我不睡觉也要写完)",
-      "至少, 左右 and 大约",
-      "number + 来 (about: 三十来个)",
-      "还 + noun + 呢 (call that a …?)"
+      "不仅 / 不光…，还 / 而且… (not only … but also)",
+      "原来 and 本来",
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)"
      ]
     },
     {
@@ -37816,15 +39067,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-88",
      "opts": [
       "g4-88",
-      "g4-68",
-      "g4-7",
-      "g4-5"
+      "g4-5",
+      "g4-75",
+      "g4-78"
      ],
      "labels": [
       "怎么都 / 也 + 不 / 没 (no matter how)",
-      "adjective + 死了 / 得厉害 (累死了)",
-      "否则",
-      "要是…就…"
+      "要是…就…",
+      "拿…来说 (take … for example)",
+      "一A一B (一字一句, 一前一后)"
      ]
     },
     {
@@ -37834,13 +39085,13 @@ window.SHANLU_PASSAGES = {
       "g4-56",
       "g4-20",
       "g4-24",
-      "g4-45"
+      "g4-61"
      ],
      "labels": [
       "相同 and 同样",
       "来得及 and 来不及",
       "竟然",
-      "按照 and 作为"
+      "number + 来 (about: 三十来个)"
      ]
     },
     {
@@ -37848,15 +39099,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-76",
      "opts": [
       "g4-76",
-      "g4-89",
-      "g4-72",
-      "g4-67"
+      "g4-67",
+      "g4-49",
+      "g4-69"
      ],
      "labels": [
       "就是…，也… (even if)",
-      "有什么好 … 的 (there is nothing to …)",
-      "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
-      "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)"
+      "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)",
+      "任何 and 随便",
+      "question words for emphasis (谁不认识他？)"
      ]
     }
    ]
@@ -38428,15 +39679,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-45",
      "opts": [
       "g4-45",
-      "g4-50",
       "g4-47",
-      "g4-82"
+      "g4-82",
+      "g4-59"
      ],
      "labels": [
       "按照 and 作为",
-      "所有, 各 and 一切",
       "使",
-      "说不定 (maybe)"
+      "说不定 (maybe)",
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)"
      ]
     },
     {
@@ -39030,13 +40281,13 @@ window.SHANLU_PASSAGES = {
       "g4-21",
       "g4-93",
       "g4-29",
-      "g4-27"
+      "g4-10"
      ],
      "labels": [
       "赶快 and 赶紧",
       "还 + noun + 呢 (call that a …?)",
       "往往",
-      "从来 + 不 / 没"
+      "然而 and 不过"
      ]
     }
    ]
@@ -39609,15 +40860,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-68",
      "opts": [
       "g4-68",
-      "g4-1",
-      "g4-18",
-      "g4-87"
+      "g4-28",
+      "g4-25",
+      "g4-15"
      ],
      "labels": [
       "adjective + 死了 / 得厉害 (累死了)",
-      "连…也 / 都…",
-      "甚至",
-      "再也不 / 再也没 (never again)"
+      "并 + 不 / 没",
+      "原来 and 本来",
+      "另外 and 此外"
      ]
     },
     {
@@ -39626,14 +40877,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-22",
       "g4-17",
-      "g4-44",
-      "g4-13"
+      "g4-70",
+      "g4-45"
      ],
      "labels": [
       "难道…吗",
       "同时",
-      "随着",
-      "不是…而是…"
+      "double negatives for emphasis (没有人不喜欢)",
+      "按照 and 作为"
      ]
     }
    ]
@@ -40195,15 +41446,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-31",
      "opts": [
       "g4-31",
-      "g4-55",
       "g4-57",
-      "g4-89"
+      "g4-77",
+      "g4-6"
      ],
      "labels": [
       "差点儿",
-      "从此 and 接着",
       "说明, 表示 and 成为",
-      "有什么好 … 的 (there is nothing to …)"
+      "不…也… (我不睡觉也要写完)",
+      "既然…就…"
      ]
     },
     {
@@ -40787,15 +42038,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-24",
      "opts": [
       "g4-24",
-      "g4-69",
-      "g4-65",
-      "g4-88"
+      "g4-77",
+      "g4-26",
+      "g4-1"
      ],
      "labels": [
       "竟然",
-      "question words for emphasis (谁不认识他？)",
-      "不是…，就是… (either … or)",
-      "怎么都 / 也 + 不 / 没 (no matter how)"
+      "不…也… (我不睡觉也要写完)",
+      "确实, 实在, 完全 and 十分",
+      "连…也 / 都…"
      ]
     },
     {
@@ -41090,15 +42341,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-10",
      "opts": [
       "g4-10",
-      "g4-79",
-      "g4-51",
-      "g4-78"
+      "g4-22",
+      "g4-73",
+      "g4-45"
      ],
      "labels": [
       "然而 and 不过",
-      "无A无B (无儿无女)",
-      "许多, 大量, 部分, 全部 and 整个",
-      "一A一B (一字一句, 一前一后)"
+      "难道…吗",
+      "在…方面 (when it comes to)",
+      "按照 and 作为"
      ]
     },
     {
@@ -41686,15 +42937,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-10",
      "opts": [
       "g4-10",
-      "g4-26",
-      "g4-34",
-      "g4-14"
+      "g4-14",
+      "g4-46",
+      "g4-48"
      ],
      "labels": [
       "然而 and 不过",
-      "确实, 实在, 完全 and 十分",
-      "也许, 恐怕, 估计 and 肯定",
-      "首先…其次…"
+      "首先…其次…",
+      "与…相比",
+      "一…就…"
      ]
     }
    ]
@@ -42560,15 +43811,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-10",
      "opts": [
       "g4-10",
-      "g4-66",
-      "g4-99",
-      "g4-75"
+      "g4-75",
+      "g4-61",
+      "g4-55"
      ],
      "labels": [
       "然而 and 不过",
-      "passive with 叫 / 让 (自行车让朋友借走了)",
-      "X是X，就是 / 可是… (便宜是便宜，就是…)",
-      "拿…来说 (take … for example)"
+      "拿…来说 (take … for example)",
+      "number + 来 (about: 三十来个)",
+      "从此 and 接着"
      ]
     },
     {
@@ -42848,15 +44099,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-19",
      "opts": [
       "g4-19",
-      "g4-3",
-      "g4-31",
-      "g4-15"
+      "g4-56",
+      "g4-95",
+      "g4-62"
      ],
      "labels": [
       "不得不 and 只好",
-      "尽管…还是 / 但是…",
-      "差点儿",
-      "另外 and 此外"
+      "相同 and 同样",
+      "你X你的 (go ahead, don't mind me)",
+      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)"
      ]
     },
     {
@@ -42865,14 +44116,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-25",
       "g4-79",
-      "g4-43",
-      "g4-53"
+      "g4-82",
+      "g4-28"
      ],
      "labels": [
       "原来 and 本来",
       "无A无B (无儿无女)",
-      "通过",
-      "互相 and 共同"
+      "说不定 (maybe)",
+      "并 + 不 / 没"
      ]
     }
    ]
@@ -43143,14 +44394,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-10",
       "g4-9",
-      "g4-17",
-      "g4-5"
+      "g4-29",
+      "g4-3"
      ],
      "labels": [
       "然而 and 不过",
       "于是",
-      "同时",
-      "要是…就…"
+      "往往",
+      "尽管…还是 / 但是…"
      ]
     },
     {
@@ -43439,15 +44690,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-54",
      "opts": [
       "g4-54",
-      "g4-90",
-      "g4-22",
-      "g4-4"
+      "g4-19",
+      "g4-44",
+      "g4-42"
      ],
      "labels": [
       "之前, 之后, 之间 and 当时",
-      "X是X，Y是Y (他是他，我是我)",
-      "难道…吗",
-      "不管 / 无论…都…"
+      "不得不 and 只好",
+      "随着",
+      "对于 and 对…来说"
      ]
     },
     {
@@ -43738,13 +44989,13 @@ window.SHANLU_PASSAGES = {
       "g4-86",
       "g4-18",
       "g4-36",
-      "g4-26"
+      "g4-23"
      ],
      "labels": [
       "verb + 得了 / 不了 (can manage or not)",
       "甚至",
       "仍然 and 仍",
-      "确实, 实在, 完全 and 十分"
+      "到底 and 究竟"
      ]
     },
     {
@@ -44035,15 +45286,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-99",
      "opts": [
       "g4-99",
-      "g4-35",
-      "g4-46",
-      "g4-20"
+      "g4-73",
+      "g4-69",
+      "g4-89"
      ],
      "labels": [
       "X是X，就是 / 可是… (便宜是便宜，就是…)",
-      "千万 and 无法",
-      "与…相比",
-      "来得及 and 来不及"
+      "在…方面 (when it comes to)",
+      "question words for emphasis (谁不认识他？)",
+      "有什么好 … 的 (there is nothing to …)"
      ]
     },
     {
@@ -44645,14 +45896,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-29",
       "g4-30",
-      "g4-91",
-      "g4-88"
+      "g4-88",
+      "g4-13"
      ],
      "labels": [
       "往往",
       "偶尔, 不断 and 老是",
-      "X也得X，不X也得X (like it or not)",
-      "怎么都 / 也 + 不 / 没 (no matter how)"
+      "怎么都 / 也 + 不 / 没 (no matter how)",
+      "不是…而是…"
      ]
     }
    ]
@@ -45532,13 +46783,13 @@ window.SHANLU_PASSAGES = {
       "g4-54",
       "g4-64",
       "g4-81",
-      "g4-42"
+      "g4-99"
      ],
      "labels": [
       "之前, 之后, 之间 and 当时",
       "一方面…，另一方面… (on the one hand … on the other)",
       "有的是 (plenty of)",
-      "对于 and 对…来说"
+      "X是X，就是 / 可是… (便宜是便宜，就是…)"
      ]
     }
    ]
@@ -45804,15 +47055,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-34",
      "opts": [
       "g4-34",
-      "g4-93",
-      "g4-27",
-      "g4-28"
+      "g4-59",
+      "g4-83",
+      "g4-11"
      ],
      "labels": [
       "也许, 恐怕, 估计 and 肯定",
-      "还 + noun + 呢 (call that a …?)",
-      "从来 + 不 / 没",
-      "并 + 不 / 没"
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
+      "不怎么 + verb / adjective (not much)",
+      "并且 and 而"
      ]
     },
     {
@@ -46409,15 +47660,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-5",
      "opts": [
       "g4-5",
-      "g4-95",
       "g4-16",
-      "g4-68"
+      "g4-68",
+      "g4-69"
      ],
      "labels": [
       "要是…就…",
-      "你X你的 (go ahead, don't mind me)",
       "例如 and 比如",
-      "adjective + 死了 / 得厉害 (累死了)"
+      "adjective + 死了 / 得厉害 (累死了)",
+      "question words for emphasis (谁不认识他？)"
      ]
     }
    ]
@@ -46981,15 +48232,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-31",
      "opts": [
       "g4-31",
-      "g4-36",
       "g4-83",
-      "g4-39"
+      "g4-39",
+      "g4-82"
      ],
      "labels": [
       "差点儿",
-      "仍然 and 仍",
       "不怎么 + verb / adjective (not much)",
-      "多么"
+      "多么",
+      "说不定 (maybe)"
      ]
     },
     {
@@ -47300,6 +48551,1324 @@ window.SHANLU_PASSAGES = {
       "还是 (A or B?)",
       "从…到… (from … to …)",
       "离 (distance between two places)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-survey",
+   "lv": 4,
+   "title": "Shopping survey",
+   "scene": "Two colleagues talk about the results of a survey.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看了这次的调查结果吗？",
+     "py": "Nǐ kàn le zhè cì de diàochá jiéguǒ ma?",
+     "en": "Have you seen the results of this survey?"
+    },
+    {
+     "s": "男",
+     "zh": "看了。与去年相比，在网上买东西的人多了很多。",
+     "py": "Kàn le. Yǔ qùnián xiāngbǐ, zài wǎngshàng mǎi dōngxi de rén duō le hěn duō.",
+     "en": "Yes. Compared with last year, many more people shop online."
+    },
+    {
+     "s": "女",
+     "zh": "对，三分之二的人每个月都在网上买衣服。",
+     "py": "Duì, sān fēn zhī èr de rén měi ge yuè dōu zài wǎngshàng mǎi yīfu.",
+     "en": "Right: two out of every three people buy clothes online every month."
+    },
+    {
+     "s": "男",
+     "zh": "年轻人里，百分之九十的人都用手机付钱。",
+     "py": "Niánqīng rén lǐ, bǎi fēn zhī jiǔshí de rén dōu yòng shǒujī fù qián.",
+     "en": "Among young people, 90% pay with their phones."
+    },
+    {
+     "s": "女",
+     "zh": "现在谁不用手机啊？连我奶奶都会用。",
+     "py": "Xiànzài shéi búyòng shǒujī a? Lián wǒ nǎinai dōu huì yòng.",
+     "en": "Who doesn't use a phone these days? Even my grandma can use one."
+    },
+    {
+     "s": "男",
+     "zh": "是啊，没有人不喜欢方便的东西。",
+     "py": "Shì a, méiyǒu rén bù xǐhuan fāngbiàn de dōngxi.",
+     "en": "True, there's nobody who doesn't like convenience."
+    },
+    {
+     "s": "女",
+     "zh": "所以我们公司的所有商店都应该能用手机付钱。",
+     "py": "Suǒyǐ wǒmen gōngsī de suǒyǒu shāngdiàn dōu yīnggāi néng yòng shǒujī fù qián.",
+     "en": "So all our company's shops should take phone payments."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "与去年相比，什么人多了？",
+     "py": "Yǔ qùnián xiāngbǐ, shénme rén duō le?",
+     "en": "Compared with last year, what kind of people are there more of?",
+     "opts": [
+      {
+       "zh": "在网上买东西的人",
+       "py": "Zài wǎngshàng mǎi dōngxi de rén"
+      },
+      {
+       "zh": "去商店买东西的人",
+       "py": "Qù shāngdiàn mǎi dōngxi de rén"
+      },
+      {
+       "zh": "用电脑工作的人",
+       "py": "Yòng diànnǎo gōngzuò de rén"
+      },
+      {
+       "zh": "不用手机的人",
+       "py": "Búyòng shǒujī de rén"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "多少人每个月都在网上买衣服？",
+     "py": "Duōshǎo rén měi ge yuè dōu zài wǎngshàng mǎi yīfu?",
+     "en": "How many people buy clothes online every month?",
+     "opts": [
+      {
+       "zh": "三分之二",
+       "py": "Sān fēn zhī èr"
+      },
+      {
+       "zh": "三分之一",
+       "py": "Sān fēn zhī yī"
+      },
+      {
+       "zh": "百分之九十",
+       "py": "Bǎi fēn zhī jiǔshí"
+      },
+      {
+       "zh": "一半",
+       "py": "Yíbàn"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "年轻人里，多少人用手机付钱？",
+     "py": "Niánqīng rén lǐ, duōshǎo rén yòng shǒujī fù qián?",
+     "en": "Among young people, how many pay by phone?",
+     "opts": [
+      {
+       "zh": "百分之九十",
+       "py": "Bǎi fēn zhī jiǔshí"
+      },
+      {
+       "zh": "百分之五十",
+       "py": "Bǎi fēn zhī wǔshí"
+      },
+      {
+       "zh": "三分之二",
+       "py": "Sān fēn zhī èr"
+      },
+      {
+       "zh": "百分之九",
+       "py": "Bǎi fēn zhī jiǔ"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的觉得公司应该怎么做？",
+     "py": "Nǚ de juéde gōngsī yīnggāi zěnme zuò?",
+     "en": "What does the woman think the company should do?",
+     "opts": [
+      {
+       "zh": "所有商店都能用手机付钱",
+       "py": "Suǒyǒu shāngdiàn dōu néng yòng shǒujī fù qián"
+      },
+      {
+       "zh": "多开几家商店",
+       "py": "Duō kāi jǐ jiā shāngdiàn"
+      },
+      {
+       "zh": "再做一次调查",
+       "py": "Zài zuò yí cì diàochá"
+      },
+      {
+       "zh": "在网上卖衣服",
+       "py": "Zài wǎngshàng mài yīfu"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "调查",
+    "结果",
+    "与",
+    "相比",
+    "之",
+    "付",
+    "连",
+    "所有"
+   ],
+   "tf": [
+    {
+     "zh": "年轻人里百分之九十的人用手机付钱。",
+     "py": "Niánqīng rén lǐ bǎi fēn zhī jiǔshí de rén yòng shǒujī fù qián.",
+     "en": "Among young people, 90% pay by phone.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "在网上买东西的人比去年少了。",
+     "py": "Zài wǎngshàng mǎi dōngxi de rén bǐ qùnián shǎo le.",
+     "en": "Fewer people shop online than last year.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "女的的奶奶经常在网上买衣服。",
+     "py": "Nǚ de de nǎinai jīngcháng zài wǎngshàng mǎi yīfu.",
+     "en": "The woman's grandma often buys clothes online.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的说在网上买东西的人多了。",
+     "py": "Nán de shuō zài wǎngshàng mǎi dōngxi de rén duō le.",
+     "en": "The man says more people shop online."
+    },
+    {
+     "zh": "女的说她奶奶也会用手机。",
+     "py": "Nǚ de shuō tā nǎinai yě huì yòng shǒujī.",
+     "en": "The woman says even her grandma can use a phone."
+    },
+    {
+     "zh": "女的说公司的商店都应该能用手机付钱。",
+     "py": "Nǚ de shuō gōngsī de shāngdiàn dōu yīnggāi néng yòng shǒujī fù qián.",
+     "en": "The woman says all the company's shops should take phone payments."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "年轻人里，百分之九十的人都用手机付钱。",
+      "py": "Niánqīng rén lǐ, bǎi fēn zhī jiǔshí de rén dōu yòng shǒujī fù qián.",
+      "en": "Among young people, 90% pay by phone."
+     },
+     {
+      "zh": "对，三分之二的人每个月都在网上买衣服。",
+      "py": "Duì, sān fēn zhī èr de rén měi ge yuè dōu zài wǎngshàng mǎi yīfu.",
+      "en": "Right: two out of every three people buy clothes online every month."
+     },
+     {
+      "zh": "看了。与去年相比，在网上买东西的人多了很多。",
+      "py": "Kàn le. Yǔ qùnián xiāngbǐ, zài wǎngshàng mǎi dōngxi de rén duō le hěn duō.",
+      "en": "Yes. Compared with last year, many more people shop online."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们最可能在做什么？",
+     "py": "Tāmen zuì kěnéng zài zuò shénme?",
+     "en": "What are they most likely doing?",
+     "opts": [
+      {
+       "zh": "谈公司的工作",
+       "py": "Tán gōngsī de gōngzuò"
+      },
+      {
+       "zh": "在商店买衣服",
+       "py": "Zài shāngdiàn mǎi yīfu"
+      },
+      {
+       "zh": "给奶奶打电话",
+       "py": "Gěi nǎinai dǎ diànhuà"
+      },
+      {
+       "zh": "在网上找工作",
+       "py": "Zài wǎngshàng zhǎo gōngzuò"
+      }
+     ],
+     "line": [
+      0,
+      6
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g4-46",
+     "opts": [
+      "g4-46",
+      "g4-9",
+      "g4-88",
+      "g4-87"
+     ],
+     "labels": [
+      "与…相比",
+      "于是",
+      "怎么都 / 也 + 不 / 没 (no matter how)",
+      "再也不 / 再也没 (never again)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g4-59",
+     "opts": [
+      "g4-59",
+      "g4-88",
+      "g4-4",
+      "g4-27"
+     ],
+     "labels": [
+      "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
+      "怎么都 / 也 + 不 / 没 (no matter how)",
+      "不管 / 无论…都…",
+      "从来 + 不 / 没"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g4-69",
+     "opts": [
+      "g4-69",
+      "g4-9",
+      "g4-42",
+      "g4-61"
+     ],
+     "labels": [
+      "question words for emphasis (谁不认识他？)",
+      "于是",
+      "对于 and 对…来说",
+      "number + 来 (about: 三十来个)"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g4-70",
+     "opts": [
+      "g4-70",
+      "g4-66",
+      "g4-79",
+      "g4-76"
+     ],
+     "labels": [
+      "double negatives for emphasis (没有人不喜欢)",
+      "passive with 叫 / 让 (自行车让朋友借走了)",
+      "无A无B (无儿无女)",
+      "就是…，也… (even if)"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g4-50",
+     "opts": [
+      "g4-50",
+      "g4-17",
+      "g4-90",
+      "g4-98"
+     ],
+     "labels": [
+      "所有, 各 and 一切",
+      "同时",
+      "X是X，Y是Y (他是他，我是我)",
+      "X就X吧 (fine, then)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-hotel",
+   "lv": 4,
+   "title": "A disappointing hotel",
+   "scene": "A couple check into a hotel room.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "这家酒店的房间真够小的。",
+     "py": "Zhè jiā jiǔdiàn de fángjiān zhēn gòu xiǎo de.",
+     "en": "This hotel room is really quite small."
+    },
+    {
+     "s": "女",
+     "zh": "还大酒店呢，连热水都没有！",
+     "py": "Hái dà jiǔdiàn ne, lián rèshuǐ dōu méiyǒu!",
+     "en": "Some big hotel this is. There isn't even any hot water!"
+    },
+    {
+     "s": "男",
+     "zh": "算了，我们只住一个晚上，有什么好生气的？",
+     "py": "Suàn le, wǒmen zhǐ zhù yí ge wǎnshang, yǒu shénme hǎo shēngqì de?",
+     "en": "Forget it, we're only staying one night. What's there to be angry about?"
+    },
+    {
+     "s": "女",
+     "zh": "你说得对。晚饭你想吃什么，说就是了。",
+     "py": "Nǐ shuō de duì. Wǎnfàn nǐ xiǎng chī shénme, shuō jiùshì le.",
+     "en": "You're right. Whatever you want for dinner, just say it."
+    },
+    {
+     "s": "男",
+     "zh": "我有点儿累，不想出去。",
+     "py": "Wǒ yǒudiǎnr lèi, bù xiǎng chūqù.",
+     "en": "I'm a bit tired. I don't want to go out."
+    },
+    {
+     "s": "女",
+     "zh": "那我自己去吃了。",
+     "py": "Nà wǒ zìjǐ qù chī le.",
+     "en": "Then I'll go and eat by myself."
+    },
+    {
+     "s": "男",
+     "zh": "好，你吃你的，我在房间里睡一会儿。",
+     "py": "Hǎo, nǐ chī nǐ de, wǒ zài fángjiān lǐ shuì yíhuìr.",
+     "en": "OK, you go ahead and eat. I'll have a nap in the room."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的觉得房间怎么样？",
+     "py": "Nán de juéde fángjiān zěnmeyàng?",
+     "en": "What does the man think of the room?",
+     "opts": [
+      {
+       "zh": "很小",
+       "py": "Hěn xiǎo"
+      },
+      {
+       "zh": "很大",
+       "py": "Hěn dà"
+      },
+      {
+       "zh": "很干净",
+       "py": "Hěn gānjìng"
+      },
+      {
+       "zh": "很安静",
+       "py": "Hěn ānjìng"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "酒店里没有什么？",
+     "py": "Jiǔdiàn lǐ méiyǒu shénme?",
+     "en": "What doesn't the hotel have?",
+     "opts": [
+      {
+       "zh": "热水",
+       "py": "Rèshuǐ"
+      },
+      {
+       "zh": "空调",
+       "py": "Kōngtiáo"
+      },
+      {
+       "zh": "电视",
+       "py": "Diànshì"
+      },
+      {
+       "zh": "早饭",
+       "py": "Zǎofàn"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "他们在这儿住多长时间？",
+     "py": "Tāmen zài zhèr zhù duō cháng shíjiān?",
+     "en": "How long are they staying here?",
+     "opts": [
+      {
+       "zh": "一个晚上",
+       "py": "Yí ge wǎnshang"
+      },
+      {
+       "zh": "两个晚上",
+       "py": "Liǎng ge wǎnshang"
+      },
+      {
+       "zh": "一个星期",
+       "py": "Yí ge xīngqī"
+      },
+      {
+       "zh": "三天",
+       "py": "Sān tiān"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的打算做什么？",
+     "py": "Nán de dǎsuan zuò shénme?",
+     "en": "What is the man going to do?",
+     "opts": [
+      {
+       "zh": "在房间里睡觉",
+       "py": "Zài fángjiān lǐ shuìjiào"
+      },
+      {
+       "zh": "出去吃饭",
+       "py": "Chūqù chī fàn"
+      },
+      {
+       "zh": "换一家酒店",
+       "py": "Huàn yì jiā jiǔdiàn"
+      },
+      {
+       "zh": "去洗澡",
+       "py": "Qù xǐzǎo"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "够",
+    "连",
+    "算",
+    "就是"
+   ],
+   "tf": [
+    {
+     "zh": "酒店里没有热水。",
+     "py": "Jiǔdiàn lǐ méiyǒu rèshuǐ.",
+     "en": "There is no hot water in the hotel.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "他们要在这儿住一个星期。",
+     "py": "Tāmen yào zài zhèr zhù yí ge xīngqī.",
+     "en": "They are staying here for a week.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的想换一家酒店。",
+     "py": "Nǚ de xiǎng huàn yì jiā jiǔdiàn.",
+     "en": "The woman wants to change hotels.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的说房间很小。",
+     "py": "Nán de shuō fángjiān hěn xiǎo.",
+     "en": "The man says the room is small."
+    },
+    {
+     "zh": "女的说酒店连热水都没有。",
+     "py": "Nǚ de shuō jiǔdiàn lián rèshuǐ dōu méiyǒu.",
+     "en": "The woman says the hotel does not even have hot water."
+    },
+    {
+     "zh": "女的自己去吃晚饭。",
+     "py": "Nǚ de zìjǐ qù chī wǎnfàn.",
+     "en": "The woman goes to dinner by herself."
+    }
+   ],
+   "next": {
+    "at": 6,
+    "opts": [
+     {
+      "zh": "好，我们一起出去吃饭吧，我一点儿也不累。",
+      "py": "Hǎo, wǒmen yìqǐ chūqù chī fàn ba, wǒ yìdiǎnr yě bú lèi.",
+      "en": "OK, let's go out to eat together; I am not tired at all."
+     },
+     {
+      "zh": "你说得对。晚饭你想吃什么，说就是了。",
+      "py": "Nǐ shuō de duì. Wǎnfàn nǐ xiǎng chī shénme, shuō jiùshì le.",
+      "en": "You're right. Whatever you want for dinner, just say it."
+     },
+     {
+      "zh": "算了，我们只住一个晚上，有什么好生气的？",
+      "py": "Suàn le, wǒmen zhǐ zhù yí ge wǎnshang, yǒu shénme hǎo shēngqì de?",
+      "en": "Forget it, we're only staying one night. What's there to be angry about?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的现在心情怎么样？",
+     "py": "Nǚ de xiànzài xīnqíng zěnmeyàng?",
+     "en": "How does the woman feel now?",
+     "opts": [
+      {
+       "zh": "有点儿生气",
+       "py": "Yǒudiǎnr shēngqì"
+      },
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      },
+      {
+       "zh": "很累",
+       "py": "Hěn lèi"
+      },
+      {
+       "zh": "很害怕",
+       "py": "Hěn hàipà"
+      }
+     ],
+     "line": [
+      1,
+      2
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 1
+    }
+   ],
+   "gram": [
+    {
+     "line": 0,
+     "pid": "g4-71",
+     "opts": [
+      "g4-71",
+      "g4-65",
+      "g4-27",
+      "g4-37"
+     ],
+     "labels": [
+      "够…的 (really, quite)",
+      "不是…，就是… (either … or)",
+      "从来 + 不 / 没",
+      "重新, 继续 and 最终"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g4-93",
+     "opts": [
+      "g4-93",
+      "g4-5",
+      "g4-87",
+      "g4-36"
+     ],
+     "labels": [
+      "还 + noun + 呢 (call that a …?)",
+      "要是…就…",
+      "再也不 / 再也没 (never again)",
+      "仍然 and 仍"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g4-1",
+     "opts": [
+      "g4-1",
+      "g4-84",
+      "g4-52",
+      "g4-20"
+     ],
+     "labels": [
+      "连…也 / 都…",
+      "(这)就是说 (that is to say)",
+      "有的…有的…",
+      "来得及 and 来不及"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g4-89",
+     "opts": [
+      "g4-89",
+      "g4-62",
+      "g4-3",
+      "g4-7"
+     ],
+     "labels": [
+      "有什么好 … 的 (there is nothing to …)",
+      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)",
+      "尽管…还是 / 但是…",
+      "否则"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g4-92",
+     "opts": [
+      "g4-92",
+      "g4-91",
+      "g4-43",
+      "g4-62"
+     ],
+     "labels": [
+      "X就是了 (just do it)",
+      "X也得X，不X也得X (like it or not)",
+      "通过",
+      "borrowed measure words and 一大碗, 一小杯 (一脸高兴)"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g4-95",
+     "opts": [
+      "g4-95",
+      "g4-90",
+      "g4-53",
+      "g4-74"
+     ],
+     "labels": [
+      "你X你的 (go ahead, don't mind me)",
+      "X是X，Y是Y (他是他，我是我)",
+      "互相 and 共同",
+      "为了…而… (for the sake of)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-sickmom",
+   "lv": 4,
+   "title": "Going home to see Mum",
+   "scene": "A man tells a colleague that his mother is ill.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "听说你妈妈病了？",
+     "py": "Tīngshuō nǐ māma bìng le?",
+     "en": "I heard your mum is ill?"
+    },
+    {
+     "s": "男",
+     "zh": "是啊，她一个人在家。我说什么也得回去看看她。",
+     "py": "Shì a, tā yí ge rén zài jiā. Wǒ shuō shénme yě děi huíqù kànkan tā.",
+     "en": "Yes, she's at home alone. Whatever happens, I have to go back and see her."
+    },
+    {
+     "s": "女",
+     "zh": "可是明天有一个很重要的会。",
+     "py": "Kěshì míngtiān yǒu yí ge hěn zhòngyào de huì.",
+     "en": "But there's a very important meeting tomorrow."
+    },
+    {
+     "s": "男",
+     "zh": "我知道。经理说这个会我来也得来，不来也得来。",
+     "py": "Wǒ zhīdào. Jīnglǐ shuō zhège huì wǒ lái yě děi lái, bù lái yě děi lái.",
+     "en": "I know. The manager says I have to come to this meeting, like it or not."
+    },
+    {
+     "s": "女",
+     "zh": "那你打算怎么办？",
+     "py": "Nà nǐ dǎsuan zěnmebàn?",
+     "en": "So what are you going to do?"
+    },
+    {
+     "s": "男",
+     "zh": "我今天晚上先回家，明天早上再回来。现在只能走一步是一步了。",
+     "py": "Wǒ jīntiān wǎnshang xiān huí jiā, míngtiān zǎoshang zài huílái. Xiànzài zhǐnéng zǒu yí bù shì yí bù le.",
+     "en": "I'll go home tonight and come back tomorrow morning. For now I can only take it one step at a time."
+    },
+    {
+     "s": "女",
+     "zh": "别太累了。今天晚上我让你休息你就休息，别想工作的事了。",
+     "py": "Bié tài lèi le. Jīntiān wǎnshang wǒ ràng nǐ xiūxi nǐ jiù xiūxi, bié xiǎng gōngzuò de shì le.",
+     "en": "Don't wear yourself out. Tonight, when I tell you to rest, you rest. Stop thinking about work."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的的妈妈怎么了？",
+     "py": "Nán de de māma zěnme le?",
+     "en": "What's wrong with the man's mother?",
+     "opts": [
+      {
+       "zh": "病了",
+       "py": "Bìng le"
+      },
+      {
+       "zh": "搬家了",
+       "py": "Bānjiā le"
+      },
+      {
+       "zh": "来公司了",
+       "py": "Lái gōngsī le"
+      },
+      {
+       "zh": "去旅游了",
+       "py": "Qù lǚyóu le"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "明天公司有什么事？",
+     "py": "Míngtiān gōngsī yǒu shénme shì?",
+     "en": "What is happening at the company tomorrow?",
+     "opts": [
+      {
+       "zh": "一个重要的会",
+       "py": "Yí ge zhòngyào de huì"
+      },
+      {
+       "zh": "一个考试",
+       "py": "Yí ge kǎoshì"
+      },
+      {
+       "zh": "一个晚会",
+       "py": "Yí ge wǎnhuì"
+      },
+      {
+       "zh": "经理要出差",
+       "py": "Jīnglǐ yào chūchāi"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的打算什么时候回家？",
+     "py": "Nán de dǎsuan shénme shíhou huí jiā?",
+     "en": "When is the man going home?",
+     "opts": [
+      {
+       "zh": "今天晚上",
+       "py": "Jīntiān wǎnshang"
+      },
+      {
+       "zh": "明天早上",
+       "py": "Míngtiān zǎoshang"
+      },
+      {
+       "zh": "明天晚上",
+       "py": "Míngtiān wǎnshang"
+      },
+      {
+       "zh": "开完会以后",
+       "py": "Kāi wán huì yǐhòu"
+      }
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的明天早上要做什么？",
+     "py": "Nán de míngtiān zǎoshang yào zuò shénme?",
+     "en": "What will the man do tomorrow morning?",
+     "opts": [
+      {
+       "zh": "回来开会",
+       "py": "Huílái kāihuì"
+      },
+      {
+       "zh": "在家照顾妈妈",
+       "py": "Zài jiā zhàogù māma"
+      },
+      {
+       "zh": "去医院",
+       "py": "Qù yīyuàn"
+      },
+      {
+       "zh": "去看医生",
+       "py": "Qù kàn yīshēng"
+      }
+     ],
+     "line": [
+      3,
+      5
+     ]
+    }
+   ],
+   "words": [
+    "步"
+   ],
+   "tf": [
+    {
+     "zh": "男的的妈妈一个人在家。",
+     "py": "Nán de de māma yí ge rén zài jiā.",
+     "en": "The man's mother is at home alone.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "经理说男的明天可以不来开会。",
+     "py": "Jīnglǐ shuō nán de míngtiān kěyǐ bù lái kāihuì.",
+     "en": "The manager says the man does not have to come to the meeting tomorrow.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "女的也要回家看妈妈。",
+     "py": "Nǚ de yě yào huí jiā kàn māma.",
+     "en": "The woman is going home to see her mother too.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的说他妈妈病了。",
+     "py": "Nán de shuō tā māma bìng le.",
+     "en": "The man says his mother is ill."
+    },
+    {
+     "zh": "男的说经理让他一定来开会。",
+     "py": "Nán de shuō jīnglǐ ràng tā yídìng lái kāihuì.",
+     "en": "The man says the manager insists he come to the meeting."
+    },
+    {
+     "zh": "女的让男的别太累了。",
+     "py": "Nǚ de ràng nán de bié tài lèi le.",
+     "en": "The woman tells the man not to wear himself out."
+    }
+   ],
+   "next": {
+    "at": 5,
+    "opts": [
+     {
+      "zh": "我明天不去开会了，经理说没关系。",
+      "py": "Wǒ míngtiān bú qù kāihuì le, jīnglǐ shuō méiguānxi.",
+      "en": "I am not going to the meeting tomorrow; the manager says it is fine."
+     },
+     {
+      "zh": "我说什么也得回去看看她。",
+      "py": "Wǒ shuō shénme yě děi huíqù kànkan tā.",
+      "en": "Whatever happens, I have to go back and see her."
+     },
+     {
+      "zh": "听说你妈妈病了？",
+      "py": "Tīngshuō nǐ māma bìng le?",
+      "en": "I heard your mum is ill?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的现在遇到了什么问题？",
+     "py": "Nán de xiànzài yùdào le shénme wèntí?",
+     "en": "What problem does the man have?",
+     "opts": [
+      {
+       "zh": "照顾妈妈和开会都很重要",
+       "py": "Zhàogù māma hé kāihuì dōu hěn zhòngyào"
+      },
+      {
+       "zh": "找不到工作",
+       "py": "Zhǎo bú dào gōngzuò"
+      },
+      {
+       "zh": "不想去开会",
+       "py": "Bù xiǎng qù kāihuì"
+      },
+      {
+       "zh": "和经理关系不好",
+       "py": "Hé jīnglǐ guānxi bù hǎo"
+      }
+     ],
+     "line": [
+      2,
+      3
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g4-97",
+     "opts": [
+      "g4-97",
+      "g4-13",
+      "g4-71",
+      "g4-8"
+     ],
+     "labels": [
+      "说什么也得X (whatever happens)",
+      "不是…而是…",
+      "够…的 (really, quite)",
+      "由于…因此…"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g4-77",
+     "opts": [
+      "g4-77",
+      "g4-36",
+      "g4-45",
+      "g4-95"
+     ],
+     "labels": [
+      "不…也… (我不睡觉也要写完)",
+      "仍然 and 仍",
+      "按照 and 作为",
+      "你X你的 (go ahead, don't mind me)"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g4-91",
+     "opts": [
+      "g4-91",
+      "g4-73",
+      "g4-84",
+      "g4-39"
+     ],
+     "labels": [
+      "X也得X，不X也得X (like it or not)",
+      "在…方面 (when it comes to)",
+      "(这)就是说 (that is to say)",
+      "多么"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g4-94",
+     "opts": [
+      "g4-94",
+      "g4-55",
+      "g4-44",
+      "g4-37"
+     ],
+     "labels": [
+      "verb + 一X是一X (过一天是一天)",
+      "从此 and 接着",
+      "随着",
+      "重新, 继续 and 最终"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g4-96",
+     "opts": [
+      "g4-96",
+      "g4-30",
+      "g4-35",
+      "g4-78"
+     ],
+     "labels": [
+      "让你X你就X (just do as you are told)",
+      "偶尔, 不断 and 老是",
+      "千万 and 无法",
+      "一A一B (一字一句, 一前一后)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-newcar",
+   "lv": 4,
+   "title": "Buying a car",
+   "scene": "A woman asks a man whether he wants a car like his brother.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你哥哥买了一辆新车，你也想买吗？",
+     "py": "Nǐ gēge mǎi le yí liàng xīn chē, nǐ yě xiǎng mǎi ma?",
+     "en": "Your brother bought a new car. Do you want to buy one too?"
+    },
+    {
+     "s": "男",
+     "zh": "他是他，我是我。我觉得坐地铁就很好。",
+     "py": "Tā shì tā, wǒ shì wǒ. Wǒ juéde zuò dìtiě jiù hěn hǎo.",
+     "en": "He is him and I am me. I think taking the metro is fine."
+    },
+    {
+     "s": "女",
+     "zh": "可是你每天上班要一个多小时。",
+     "py": "Kěshì nǐ měitiān shàngbān yào yí ge duō xiǎoshí.",
+     "en": "But it takes you over an hour to get to work every day."
+    },
+    {
+     "s": "男",
+     "zh": "这倒是。",
+     "py": "Zhè dào shì.",
+     "en": "That's true."
+    },
+    {
+     "s": "女",
+     "zh": "而且车也不太贵。",
+     "py": "Érqiě chē yě bú tài guì.",
+     "en": "And a car isn't very expensive."
+    },
+    {
+     "s": "男",
+     "zh": "那好吧，买就买吧。",
+     "py": "Nà hǎo ba, mǎi jiù mǎi ba.",
+     "en": "All right then, if I am buying, I am buying."
+    },
+    {
+     "s": "女",
+     "zh": "买了车以后，一切都会方便很多。",
+     "py": "Mǎi le chē yǐhòu, yíqiè dōu huì fāngbiàn hěn duō.",
+     "en": "Once you have a car, everything will be much easier."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的家里谁买了新车？",
+     "py": "Nán de jiā lǐ shéi mǎi le xīn chē?",
+     "en": "Who in the man's family bought a new car?",
+     "opts": [
+      {
+       "zh": "哥哥",
+       "py": "Gēge"
+      },
+      {
+       "zh": "爸爸",
+       "py": "Bàba"
+      },
+      {
+       "zh": "妈妈",
+       "py": "Māma"
+      },
+      {
+       "zh": "姐姐",
+       "py": "Jiějie"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的现在怎么上班？",
+     "py": "Nán de xiànzài zěnme shàngbān?",
+     "en": "How does the man get to work now?",
+     "opts": [
+      {
+       "zh": "坐地铁",
+       "py": "Zuò dìtiě"
+      },
+      {
+       "zh": "开车",
+       "py": "Kāichē"
+      },
+      {
+       "zh": "坐公共汽车",
+       "py": "Zuò gōnggòng qìchē"
+      },
+      {
+       "zh": "走路",
+       "py": "Zǒulù"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的每天上班要多长时间？",
+     "py": "Nán de měitiān shàngbān yào duō cháng shíjiān?",
+     "en": "How long does the man spend getting to work every day?",
+     "opts": [
+      {
+       "zh": "一个多小时",
+       "py": "Yí ge duō xiǎoshí"
+      },
+      {
+       "zh": "半个小时",
+       "py": "Bàn ge xiǎoshí"
+      },
+      {
+       "zh": "两个小时",
+       "py": "Liǎng ge xiǎoshí"
+      },
+      {
+       "zh": "二十分钟",
+       "py": "Èrshí fēnzhōng"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "最后男的决定怎么样？",
+     "py": "Zuìhòu nán de juédìng zěnmeyàng?",
+     "en": "What does the man decide in the end?",
+     "opts": [
+      {
+       "zh": "买车",
+       "py": "Mǎi chē"
+      },
+      {
+       "zh": "不买车",
+       "py": "Bù mǎi chē"
+      },
+      {
+       "zh": "和哥哥一起开车",
+       "py": "Hé gēge yìqǐ kāichē"
+      },
+      {
+       "zh": "换工作",
+       "py": "Huàn gōngzuò"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "倒",
+    "一切"
+   ],
+   "tf": [
+    {
+     "zh": "男的每天上班要一个多小时。",
+     "py": "Nán de měitiān shàngbān yào yí ge duō xiǎoshí.",
+     "en": "It takes the man over an hour to get to work every day.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的想和哥哥一样买车。",
+     "py": "Nán de xiǎng hé gēge yíyàng mǎi chē.",
+     "en": "The man wants to buy a car like his brother.",
+     "a": "错",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "女的每天开车上班。",
+     "py": "Nǚ de měitiān kāichē shàngbān.",
+     "en": "The woman drives to work every day.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的说男的的家人买了新车。",
+     "py": "Nǚ de shuō nán de de jiārén mǎi le xīn chē.",
+     "en": "The woman says someone in the man's family bought a new car."
+    },
+    {
+     "zh": "男的说坐地铁就很好。",
+     "py": "Nán de shuō zuò dìtiě jiù hěn hǎo.",
+     "en": "The man says the metro is fine."
+    },
+    {
+     "zh": "男的决定买车。",
+     "py": "Nán de juédìng mǎi chē.",
+     "en": "The man decides to buy a car."
+    }
+   ],
+   "next": {
+    "at": 5,
+    "opts": [
+     {
+      "zh": "而且车也不太贵。",
+      "py": "Érqiě chē yě bú tài guì.",
+      "en": "And a car isn't very expensive."
+     },
+     {
+      "zh": "可是你每天上班要一个多小时。",
+      "py": "Kěshì nǐ měitiān shàngbān yào yí ge duō xiǎoshí.",
+      "en": "But it takes you over an hour to get to work every day."
+     },
+     {
+      "zh": "你哥哥买了一辆新车，你也想买吗？",
+      "py": "Nǐ gēge mǎi le yí liàng xīn chē, nǐ yě xiǎng mǎi ma?",
+      "en": "Your brother bought a new car. Do you want to buy one too?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的的想法有什么变化？",
+     "py": "Nán de de xiǎngfǎ yǒu shénme biànhuà?",
+     "en": "How does the man change his mind?",
+     "opts": [
+      {
+       "zh": "开始不想买车，后来决定买",
+       "py": "Kāishǐ bù xiǎng mǎi chē, hòulái juédìng mǎi"
+      },
+      {
+       "zh": "开始想买车，后来不想买了",
+       "py": "Kāishǐ xiǎng mǎi chē, hòulái bù xiǎng mǎi le"
+      },
+      {
+       "zh": "一直想买车",
+       "py": "Yìzhí xiǎng mǎi chē"
+      },
+      {
+       "zh": "一直不想买车",
+       "py": "Yìzhí bù xiǎng mǎi chē"
+      }
+     ],
+     "line": [
+      1,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g4-90",
+     "opts": [
+      "g4-90",
+      "g4-25",
+      "g4-51",
+      "g4-97"
+     ],
+     "labels": [
+      "X是X，Y是Y (他是他，我是我)",
+      "原来 and 本来",
+      "许多, 大量, 部分, 全部 and 整个",
+      "说什么也得X (whatever happens)"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g4-98",
+     "opts": [
+      "g4-98",
+      "g4-27",
+      "g4-73",
+      "g4-34"
+     ],
+     "labels": [
+      "X就X吧 (fine, then)",
+      "从来 + 不 / 没",
+      "在…方面 (when it comes to)",
+      "也许, 恐怕, 估计 and 肯定"
      ]
     }
    ]
@@ -50994,15 +53563,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-63",
      "opts": [
       "g5-63",
-      "g5-85",
-      "g5-34",
-      "g5-75"
+      "g5-48",
+      "g5-64",
+      "g5-25"
      ],
      "labels": [
       "得了 and 不了",
-      "verb + 有 (墙上挂有一张地图)",
-      "将要",
-      "本"
+      "万一",
+      "起来, 下去, 下来 and 上",
+      "由"
      ]
     },
     {
@@ -51011,14 +53580,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-12",
       "g5-74",
-      "g5-17",
-      "g5-39"
+      "g5-39",
+      "g5-1"
      ],
      "labels": [
       "毕竟",
       "性",
-      "拿…来说",
-      "连续 and 持续"
+      "连续 and 持续",
+      "一旦…就…"
      ]
     }
    ]
@@ -51352,15 +53921,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-33",
      "opts": [
       "g5-33",
-      "g5-19",
-      "g5-80",
-      "g5-8"
+      "g5-50",
+      "g5-22",
+      "g5-59"
      ],
      "labels": [
       "可",
-      "由此 and 总之",
-      "不是…，还 / 还要… (not enough on its own)",
-      "为的是 and 以便"
+      "怎么都 / 也 + 不 / 没",
+      "依据",
+      "什么…不…的"
      ]
     },
     {
@@ -51698,13 +54267,13 @@ window.SHANLU_PASSAGES = {
       "g5-64",
       "g5-57",
       "g5-4",
-      "g5-29"
+      "g5-87"
      ],
      "labels": [
       "起来, 下去, 下来 and 上",
       "看你…的",
       "…也好，…也好",
-      "如此"
+      "没A没B (没日没夜)"
      ]
     },
     {
@@ -53421,15 +55990,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-23",
      "opts": [
       "g5-23",
-      "g5-92",
       "g5-44",
-      "g5-25"
+      "g5-25",
+      "g5-49"
      ],
      "labels": [
       "靠 and 依靠",
-      "X是它，Y也是它 (好是它，坏也是它)",
       "绝对",
-      "由"
+      "由",
+      "再也不 / 没"
      ]
     }
    ]
@@ -54043,15 +56612,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-62",
      "opts": [
       "g5-62",
-      "g5-24",
-      "g5-2",
-      "g5-95"
+      "g5-5",
+      "g5-76",
+      "g5-58"
      ],
      "labels": [
       "V得 + clause",
-      "将",
-      "因而 and 从而",
-      "真有你的 (you're amazing)"
+      "加上 and 以及",
+      "之一",
+      "X什么X"
      ]
     },
     {
@@ -54059,15 +56628,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-48",
      "opts": [
       "g5-48",
-      "g5-41",
       "g5-98",
-      "g5-49"
+      "g5-49",
+      "g5-17"
      ],
      "labels": [
       "万一",
-      "随后, 此后 and 此时",
       "verb + 什么就是什么 (说什么就是什么)",
-      "再也不 / 没"
+      "再也不 / 没",
+      "拿…来说"
      ]
     }
    ]
@@ -54373,14 +56942,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-11",
       "g5-20",
-      "g5-33",
-      "g5-89"
+      "g5-23",
+      "g5-97"
      ],
      "labels": [
       "不然 and 要不",
       "到…为止",
-      "可",
-      "A + adjective + B + amount (他高我一头)"
+      "靠 and 依靠",
+      "X来X去，都是 / 还是… (想来想去)"
      ]
     },
     {
@@ -54390,13 +56959,13 @@ window.SHANLU_PASSAGES = {
       "g5-25",
       "g5-53",
       "g5-51",
-      "g5-56"
+      "g5-65"
      ],
      "labels": [
       "由",
       "说A就A",
       "A来A去",
-      "一来…二来…"
+      "有着"
      ]
     }
    ]
@@ -54719,14 +57288,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-11",
       "g5-62",
-      "g5-22",
-      "g5-18"
+      "g5-56",
+      "g5-27"
      ],
      "labels": [
       "不然 and 要不",
       "V得 + clause",
-      "依据",
-      "在…看来"
+      "一来…二来…",
+      "令, 使 and 让"
      ]
     }
    ]
@@ -55328,14 +57897,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-9",
       "g5-57",
-      "g5-35",
-      "g5-82"
+      "g5-25",
+      "g5-81"
      ],
      "labels": [
       "以…为…",
       "看你…的",
-      "时常 and 时刻",
-      "被 / 叫 / 让 … 给 + verb (被他给洗坏了)"
+      "由",
+      "不…不… (不尝不知道, 不见不散)"
      ]
     },
     {
@@ -55343,15 +57912,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-42",
      "opts": [
       "g5-42",
-      "g5-23",
-      "g5-52",
-      "g5-22"
+      "g5-94",
+      "g5-55",
+      "g5-7"
      ],
      "labels": [
       "先后 and 陆续",
-      "靠 and 依靠",
-      "A着A着",
-      "依据"
+      "不管怎么说 (anyway)",
+      "X也不是，Y也不是",
+      "没有…就没有…"
      ]
     },
     {
@@ -55359,15 +57928,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-41",
      "opts": [
       "g5-41",
+      "g5-93",
       "g5-53",
-      "g5-15",
-      "g5-48"
+      "g5-15"
      ],
      "labels": [
       "随后, 此后 and 此时",
+      "X着也是X着 (闲着也是闲着)",
       "说A就A",
-      "似乎 and 仿佛",
-      "万一"
+      "似乎 and 仿佛"
      ]
     },
     {
@@ -55375,15 +57944,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-39",
      "opts": [
       "g5-39",
-      "g5-36",
-      "g5-63",
-      "g5-30"
+      "g5-24",
+      "g5-12",
+      "g5-48"
      ],
      "labels": [
       "连续 and 持续",
-      "立刻 and 立即",
-      "得了 and 不了",
-      "过于"
+      "将",
+      "毕竟",
+      "万一"
      ]
     },
     {
@@ -55392,14 +57961,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-16",
       "g5-92",
-      "g5-50",
-      "g5-80"
+      "g5-62",
+      "g5-50"
      ],
      "labels": [
       "从…来看",
       "X是它，Y也是它 (好是它，坏也是它)",
-      "怎么都 / 也 + 不 / 没",
-      "不是…，还 / 还要… (not enough on its own)"
+      "V得 + clause",
+      "怎么都 / 也 + 不 / 没"
      ]
     },
     {
@@ -55423,15 +57992,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-65",
      "opts": [
       "g5-65",
+      "g5-31",
       "g5-96",
-      "g5-92",
-      "g5-59"
+      "g5-26"
      ],
      "labels": [
       "有着",
+      "稍",
       "不X白不X (a waste not to)",
-      "X是它，Y也是它 (好是它，坏也是它)",
-      "什么…不…的"
+      "所 + verb + 的"
      ]
     },
     {
@@ -55455,15 +58024,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-37",
      "opts": [
       "g5-37",
-      "g5-21",
-      "g5-18",
-      "g5-81"
+      "g5-43",
+      "g5-20",
+      "g5-23"
      ],
      "labels": [
       "渐渐, 逐渐 and 逐步",
-      "凭 and 凭借",
-      "在…看来",
-      "不…不… (不尝不知道, 不见不散)"
+      "简直",
+      "到…为止",
+      "靠 and 依靠"
      ]
     }
    ]
@@ -55747,15 +58316,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-66",
      "opts": [
       "g5-66",
-      "g5-68",
-      "g5-42",
-      "g5-20"
+      "g5-20",
+      "g5-3",
+      "g5-56"
      ],
      "labels": [
       "把 + noun + 当作 / 当成 / 看作 / 变成",
-      "来了 / 丢了 + something",
-      "先后 and 陆续",
-      "到…为止"
+      "到…为止",
+      "或是…或是…",
+      "一来…二来…"
      ]
     },
     {
@@ -55763,15 +58332,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-13",
      "opts": [
       "g5-13",
-      "g5-50",
-      "g5-86",
-      "g5-65"
+      "g5-44",
+      "g5-47",
+      "g5-50"
      ],
      "labels": [
       "果然",
-      "怎么都 / 也 + 不 / 没",
-      "verb + 不得 (must not: 开不得)",
-      "有着"
+      "绝对",
+      "尽量 and 尽力",
+      "怎么都 / 也 + 不 / 没"
      ]
     },
     {
@@ -55779,15 +58348,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-45",
      "opts": [
       "g5-45",
-      "g5-10",
       "g5-39",
-      "g5-11"
+      "g5-2",
+      "g5-12"
      ],
      "labels": [
       "根本",
-      "反而",
       "连续 and 持续",
-      "不然 and 要不"
+      "因而 and 从而",
+      "毕竟"
      ]
     },
     {
@@ -55795,15 +58364,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-36",
      "opts": [
       "g5-36",
-      "g5-23",
-      "g5-64",
-      "g5-6"
+      "g5-6",
+      "g5-88",
+      "g5-8"
      ],
      "labels": [
       "立刻 and 立即",
-      "靠 and 依靠",
-      "起来, 下去, 下来 and 上",
-      "再…也…"
+      "再…也…",
+      "A的A，B的B (大的大，小的小)",
+      "为的是 and 以便"
      ]
     },
     {
@@ -55813,13 +58382,13 @@ window.SHANLU_PASSAGES = {
       "g5-77",
       "g5-89",
       "g5-64",
-      "g5-44"
+      "g5-61"
      ],
      "labels": [
       "是否",
       "A + adjective + B + amount (他高我一头)",
       "起来, 下去, 下来 and 上",
-      "绝对"
+      "极了 and 得很"
      ]
     }
    ]
@@ -56081,14 +58650,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-34",
       "g5-13",
-      "g5-39",
-      "g5-14"
+      "g5-98",
+      "g5-75"
      ],
      "labels": [
       "将要",
       "果然",
-      "连续 and 持续",
-      "居然"
+      "verb + 什么就是什么 (说什么就是什么)",
+      "本"
      ]
     },
     {
@@ -56113,14 +58682,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-79",
       "g5-27",
-      "g5-87",
-      "g5-2"
+      "g5-83",
+      "g5-87"
      ],
      "labels": [
       "哪怕…，也… (even if)",
       "令, 使 and 让",
-      "没A没B (没日没夜)",
-      "因而 and 从而"
+      "把 + thing + 一 + verb (把书包一扔)",
+      "没A没B (没日没夜)"
      ]
     },
     {
@@ -56129,14 +58698,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-30",
       "g5-54",
-      "g5-7",
-      "g5-86"
+      "g5-36",
+      "g5-7"
      ],
      "labels": [
       "过于",
       "有A有B",
-      "没有…就没有…",
-      "verb + 不得 (must not: 开不得)"
+      "立刻 and 立即",
+      "没有…就没有…"
      ]
     },
     {
@@ -56160,15 +58729,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-38",
      "opts": [
       "g5-38",
-      "g5-21",
-      "g5-68",
-      "g5-17"
+      "g5-90",
+      "g5-19",
+      "g5-64"
      ],
      "labels": [
       "始终",
-      "凭 and 凭借",
-      "来了 / 丢了 + something",
-      "拿…来说"
+      "用不着 (no need to)",
+      "由此 and 总之",
+      "起来, 下去, 下来 and 上"
      ]
     },
     {
@@ -56176,15 +58745,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-52",
      "opts": [
       "g5-52",
-      "g5-22",
-      "g5-77",
-      "g5-42"
+      "g5-40",
+      "g5-16",
+      "g5-33"
      ],
      "labels": [
       "A着A着",
-      "依据",
-      "是否",
-      "先后 and 陆续"
+      "再次",
+      "从…来看",
+      "可"
      ]
     }
    ]
@@ -56444,15 +59013,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-18",
      "opts": [
       "g5-18",
+      "g5-21",
       "g5-77",
-      "g5-32",
-      "g5-94"
+      "g5-32"
      ],
      "labels": [
       "在…看来",
+      "凭 and 凭借",
       "是否",
-      "够…的",
-      "不管怎么说 (anyway)"
+      "够…的"
      ]
     },
     {
@@ -56460,15 +59029,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-17",
      "opts": [
       "g5-17",
-      "g5-52",
-      "g5-83",
-      "g5-3"
+      "g5-43",
+      "g5-91",
+      "g5-57"
      ],
      "labels": [
       "拿…来说",
-      "A着A着",
-      "把 + thing + 一 + verb (把书包一扔)",
-      "或是…或是…"
+      "简直",
+      "X也X不得，Y也Y不得 (打也打不得)",
+      "看你…的"
      ]
     },
     {
@@ -56477,14 +59046,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-80",
       "g5-38",
-      "g5-27",
-      "g5-89"
+      "g5-89",
+      "g5-56"
      ],
      "labels": [
       "不是…，还 / 还要… (not enough on its own)",
       "始终",
-      "令, 使 and 让",
-      "A + adjective + B + amount (他高我一头)"
+      "A + adjective + B + amount (他高我一头)",
+      "一来…二来…"
      ]
     },
     {
@@ -56492,15 +59061,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-8",
      "opts": [
       "g5-8",
-      "g5-12",
-      "g5-47",
-      "g5-84"
+      "g5-84",
+      "g5-96",
+      "g5-43"
      ],
      "labels": [
       "为的是 and 以便",
-      "毕竟",
-      "尽量 and 尽力",
-      "把 + thing 1 + verb + thing 2 (把钱都买了衣服)"
+      "把 + thing 1 + verb + thing 2 (把钱都买了衣服)",
+      "不X白不X (a waste not to)",
+      "简直"
      ]
     },
     {
@@ -56508,15 +59077,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-2",
      "opts": [
       "g5-2",
-      "g5-40",
-      "g5-96",
-      "g5-1"
+      "g5-42",
+      "g5-95",
+      "g5-79"
      ],
      "labels": [
       "因而 and 从而",
-      "再次",
-      "不X白不X (a waste not to)",
-      "一旦…就…"
+      "先后 and 陆续",
+      "真有你的 (you're amazing)",
+      "哪怕…，也… (even if)"
      ]
     },
     {
@@ -56524,15 +59093,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-22",
      "opts": [
       "g5-22",
-      "g5-33",
       "g5-59",
-      "g5-36"
+      "g5-97",
+      "g5-39"
      ],
      "labels": [
       "依据",
-      "可",
       "什么…不…的",
-      "立刻 and 立即"
+      "X来X去，都是 / 还是… (想来想去)",
+      "连续 and 持续"
      ]
     },
     {
@@ -56542,13 +59111,13 @@ window.SHANLU_PASSAGES = {
       "g5-26",
       "g5-60",
       "g5-84",
-      "g5-62"
+      "g5-33"
      ],
      "labels": [
       "所 + verb + 的",
       "不得了",
       "把 + thing 1 + verb + thing 2 (把钱都买了衣服)",
-      "V得 + clause"
+      "可"
      ]
     },
     {
@@ -56557,14 +59126,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-20",
       "g5-47",
-      "g5-28",
-      "g5-75"
+      "g5-45",
+      "g5-28"
      ],
      "labels": [
       "到…为止",
       "尽量 and 尽力",
-      "彼此",
-      "本"
+      "根本",
+      "彼此"
      ]
     }
    ]
@@ -56832,15 +59401,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-83",
      "opts": [
       "g5-83",
-      "g5-29",
-      "g5-79",
-      "g5-98"
+      "g5-86",
+      "g5-63",
+      "g5-13"
      ],
      "labels": [
       "把 + thing + 一 + verb (把书包一扔)",
-      "如此",
-      "哪怕…，也… (even if)",
-      "verb + 什么就是什么 (说什么就是什么)"
+      "verb + 不得 (must not: 开不得)",
+      "得了 and 不了",
+      "果然"
      ]
     },
     {
@@ -56848,15 +59417,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-68",
      "opts": [
       "g5-68",
-      "g5-48",
-      "g5-38",
-      "g5-76"
+      "g5-37",
+      "g5-52",
+      "g5-32"
      ],
      "labels": [
       "来了 / 丢了 + something",
-      "万一",
-      "始终",
-      "之一"
+      "渐渐, 逐渐 and 逐步",
+      "A着A着",
+      "够…的"
      ]
     },
     {
@@ -56864,15 +59433,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-71",
      "opts": [
       "g5-71",
-      "g5-97",
-      "g5-90",
-      "g5-16"
+      "g5-80",
+      "g5-81",
+      "g5-60"
      ],
      "labels": [
       "跟…相比",
-      "X来X去，都是 / 还是… (想来想去)",
-      "用不着 (no need to)",
-      "从…来看"
+      "不是…，还 / 还要… (not enough on its own)",
+      "不…不… (不尝不知道, 不见不散)",
+      "不得了"
      ]
     },
     {
@@ -56896,15 +59465,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-84",
      "opts": [
       "g5-84",
-      "g5-5",
-      "g5-87",
-      "g5-14"
+      "g5-38",
+      "g5-42",
+      "g5-74"
      ],
      "labels": [
       "把 + thing 1 + verb + thing 2 (把钱都买了衣服)",
-      "加上 and 以及",
-      "没A没B (没日没夜)",
-      "居然"
+      "始终",
+      "先后 and 陆续",
+      "性"
      ]
     },
     {
@@ -56912,15 +59481,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-85",
      "opts": [
       "g5-85",
-      "g5-35",
       "g5-53",
-      "g5-66"
+      "g5-66",
+      "g5-86"
      ],
      "labels": [
       "verb + 有 (墙上挂有一张地图)",
-      "时常 and 时刻",
       "说A就A",
-      "把 + noun + 当作 / 当成 / 看作 / 变成"
+      "把 + noun + 当作 / 当成 / 看作 / 变成",
+      "verb + 不得 (must not: 开不得)"
      ]
     }
    ]
@@ -57183,15 +59752,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-40",
      "opts": [
       "g5-40",
-      "g5-4",
-      "g5-19",
-      "g5-25"
+      "g5-9",
+      "g5-66",
+      "g5-4"
      ],
      "labels": [
       "再次",
-      "…也好，…也好",
-      "由此 and 总之",
-      "由"
+      "以…为…",
+      "把 + noun + 当作 / 当成 / 看作 / 变成",
+      "…也好，…也好"
      ]
     },
     {
@@ -57199,15 +59768,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-27",
      "opts": [
       "g5-27",
+      "g5-89",
       "g5-63",
-      "g5-58",
-      "g5-45"
+      "g5-58"
      ],
      "labels": [
       "令, 使 and 让",
+      "A + adjective + B + amount (他高我一头)",
       "得了 and 不了",
-      "X什么X",
-      "根本"
+      "X什么X"
      ]
     },
     {
@@ -57231,15 +59800,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-46",
      "opts": [
       "g5-46",
-      "g5-95",
-      "g5-61",
-      "g5-51"
+      "g5-51",
+      "g5-32",
+      "g5-30"
      ],
      "labels": [
       "难以",
-      "真有你的 (you're amazing)",
-      "极了 and 得很",
-      "A来A去"
+      "A来A去",
+      "够…的",
+      "过于"
      ]
     },
     {
@@ -57247,15 +59816,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-21",
      "opts": [
       "g5-21",
-      "g5-55",
-      "g5-6",
-      "g5-23"
+      "g5-4",
+      "g5-92",
+      "g5-66"
      ],
      "labels": [
       "凭 and 凭借",
-      "X也不是，Y也不是",
-      "再…也…",
-      "靠 and 依靠"
+      "…也好，…也好",
+      "X是它，Y也是它 (好是它，坏也是它)",
+      "把 + noun + 当作 / 当成 / 看作 / 变成"
      ]
     },
     {
@@ -57279,15 +59848,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-28",
      "opts": [
       "g5-28",
-      "g5-44",
       "g5-66",
-      "g5-81"
+      "g5-11",
+      "g5-63"
      ],
      "labels": [
       "彼此",
-      "绝对",
       "把 + noun + 当作 / 当成 / 看作 / 变成",
-      "不…不… (不尝不知道, 不见不散)"
+      "不然 and 要不",
+      "得了 and 不了"
      ]
     },
     {
@@ -57295,15 +59864,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-35",
      "opts": [
       "g5-35",
+      "g5-16",
       "g5-76",
-      "g5-66",
-      "g5-93"
+      "g5-52"
      ],
      "labels": [
       "时常 and 时刻",
+      "从…来看",
       "之一",
-      "把 + noun + 当作 / 当成 / 看作 / 变成",
-      "X着也是X着 (闲着也是闲着)"
+      "A着A着"
      ]
     }
    ]
@@ -57566,13 +60135,13 @@ window.SHANLU_PASSAGES = {
       "g5-3",
       "g5-34",
       "g5-31",
-      "g5-38"
+      "g5-18"
      ],
      "labels": [
       "或是…或是…",
       "将要",
       "稍",
-      "始终"
+      "在…看来"
      ]
     },
     {
@@ -57580,15 +60149,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-4",
      "opts": [
       "g5-4",
-      "g5-27",
-      "g5-64",
-      "g5-16"
+      "g5-16",
+      "g5-86",
+      "g5-60"
      ],
      "labels": [
       "…也好，…也好",
-      "令, 使 and 让",
-      "起来, 下去, 下来 and 上",
-      "从…来看"
+      "从…来看",
+      "verb + 不得 (must not: 开不得)",
+      "不得了"
      ]
     },
     {
@@ -57596,15 +60165,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-81",
      "opts": [
       "g5-81",
+      "g5-12",
       "g5-24",
-      "g5-26",
-      "g5-83"
+      "g5-26"
      ],
      "labels": [
       "不…不… (不尝不知道, 不见不散)",
+      "毕竟",
       "将",
-      "所 + verb + 的",
-      "把 + thing + 一 + verb (把书包一扔)"
+      "所 + verb + 的"
      ]
     },
     {
@@ -57613,14 +60182,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-15",
       "g5-21",
-      "g5-49",
-      "g5-57"
+      "g5-57",
+      "g5-75"
      ],
      "labels": [
       "似乎 and 仿佛",
       "凭 and 凭借",
-      "再也不 / 没",
-      "看你…的"
+      "看你…的",
+      "本"
      ]
     },
     {
@@ -57628,15 +60197,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-74",
      "opts": [
       "g5-74",
-      "g5-43",
-      "g5-9",
-      "g5-12"
+      "g5-54",
+      "g5-29",
+      "g5-79"
      ],
      "labels": [
       "性",
-      "简直",
-      "以…为…",
-      "毕竟"
+      "有A有B",
+      "如此",
+      "哪怕…，也… (even if)"
      ]
     },
     {
@@ -57646,13 +60215,13 @@ window.SHANLU_PASSAGES = {
       "g5-44",
       "g5-56",
       "g5-55",
-      "g5-85"
+      "g5-59"
      ],
      "labels": [
       "绝对",
       "一来…二来…",
       "X也不是，Y也不是",
-      "verb + 有 (墙上挂有一张地图)"
+      "什么…不…的"
      ]
     },
     {
@@ -57661,14 +60230,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-7",
       "g5-82",
-      "g5-37",
-      "g5-13"
+      "g5-61",
+      "g5-88"
      ],
      "labels": [
       "没有…就没有…",
       "被 / 叫 / 让 … 给 + verb (被他给洗坏了)",
-      "渐渐, 逐渐 and 逐步",
-      "果然"
+      "极了 and 得很",
+      "A的A，B的B (大的大，小的小)"
      ]
     }
    ]
@@ -58240,14 +60809,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-11",
       "g5-54",
-      "g5-65",
-      "g5-3"
+      "g5-47",
+      "g5-22"
      ],
      "labels": [
       "不然 and 要不",
       "有A有B",
-      "有着",
-      "或是…或是…"
+      "尽量 and 尽力",
+      "依据"
      ]
     }
    ]
@@ -59121,15 +61690,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-47",
      "opts": [
       "g5-47",
-      "g5-2",
-      "g5-50",
-      "g5-81"
+      "g5-38",
+      "g5-95",
+      "g5-6"
      ],
      "labels": [
       "尽量 and 尽力",
-      "因而 and 从而",
-      "怎么都 / 也 + 不 / 没",
-      "不…不… (不尝不知道, 不见不散)"
+      "始终",
+      "真有你的 (you're amazing)",
+      "再…也…"
      ]
     },
     {
@@ -59408,15 +61977,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-6",
      "opts": [
       "g5-6",
-      "g5-60",
-      "g5-62",
-      "g5-45"
+      "g5-45",
+      "g5-94",
+      "g5-3"
      ],
      "labels": [
       "再…也…",
-      "不得了",
-      "V得 + clause",
-      "根本"
+      "根本",
+      "不管怎么说 (anyway)",
+      "或是…或是…"
      ]
     },
     {
@@ -59424,15 +61993,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-49",
      "opts": [
       "g5-49",
-      "g5-75",
-      "g5-51",
-      "g5-56"
+      "g5-18",
+      "g5-76",
+      "g5-14"
      ],
      "labels": [
       "再也不 / 没",
-      "本",
-      "A来A去",
-      "一来…二来…"
+      "在…看来",
+      "之一",
+      "居然"
      ]
     }
    ]
@@ -60592,13 +63161,13 @@ window.SHANLU_PASSAGES = {
       "g5-63",
       "g5-1",
       "g5-18",
-      "g5-74"
+      "g5-10"
      ],
      "labels": [
       "得了 and 不了",
       "一旦…就…",
       "在…看来",
-      "性"
+      "反而"
      ]
     },
     {
@@ -60608,13 +63177,13 @@ window.SHANLU_PASSAGES = {
       "g5-64",
       "g5-82",
       "g5-80",
-      "g5-86"
+      "g5-55"
      ],
      "labels": [
       "起来, 下去, 下来 and 上",
       "被 / 叫 / 让 … 给 + verb (被他给洗坏了)",
       "不是…，还 / 还要… (not enough on its own)",
-      "verb + 不得 (must not: 开不得)"
+      "X也不是，Y也不是"
      ]
     }
    ]
@@ -60879,15 +63448,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-10",
      "opts": [
       "g5-10",
-      "g5-47",
-      "g5-59",
-      "g5-93"
+      "g5-93",
+      "g5-29",
+      "g5-89"
      ],
      "labels": [
       "反而",
-      "尽量 and 尽力",
-      "什么…不…的",
-      "X着也是X着 (闲着也是闲着)"
+      "X着也是X着 (闲着也是闲着)",
+      "如此",
+      "A + adjective + B + amount (他高我一头)"
      ]
     },
     {
@@ -60895,15 +63464,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-11",
      "opts": [
       "g5-11",
-      "g5-35",
-      "g5-32",
-      "g5-25"
+      "g5-92",
+      "g5-82",
+      "g5-30"
      ],
      "labels": [
       "不然 and 要不",
-      "时常 and 时刻",
-      "够…的",
-      "由"
+      "X是它，Y也是它 (好是它，坏也是它)",
+      "被 / 叫 / 让 … 给 + verb (被他给洗坏了)",
+      "过于"
      ]
     }
    ]
@@ -61169,15 +63738,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-64",
      "opts": [
       "g5-64",
-      "g5-94",
-      "g5-43",
-      "g5-61"
+      "g5-55",
+      "g5-8",
+      "g5-80"
      ],
      "labels": [
       "起来, 下去, 下来 and 上",
-      "不管怎么说 (anyway)",
-      "简直",
-      "极了 and 得很"
+      "X也不是，Y也不是",
+      "为的是 and 以便",
+      "不是…，还 / 还要… (not enough on its own)"
      ]
     },
     {
@@ -61185,15 +63754,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-49",
      "opts": [
       "g5-49",
-      "g5-76",
-      "g5-88",
-      "g5-8"
+      "g5-41",
+      "g5-44",
+      "g5-19"
      ],
      "labels": [
       "再也不 / 没",
-      "之一",
-      "A的A，B的B (大的大，小的小)",
-      "为的是 and 以便"
+      "随后, 此后 and 此时",
+      "绝对",
+      "由此 and 总之"
      ]
     }
    ]
@@ -62060,15 +64629,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-63",
      "opts": [
       "g5-63",
-      "g5-24",
       "g5-5",
-      "g5-41"
+      "g5-41",
+      "g5-64"
      ],
      "labels": [
       "得了 and 不了",
-      "将",
       "加上 and 以及",
-      "随后, 此后 and 此时"
+      "随后, 此后 and 此时",
+      "起来, 下去, 下来 and 上"
      ]
     }
    ]
@@ -63188,14 +65757,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-11",
       "g5-87",
-      "g5-98",
-      "g5-58"
+      "g5-83",
+      "g5-61"
      ],
      "labels": [
       "不然 and 要不",
       "没A没B (没日没夜)",
-      "verb + 什么就是什么 (说什么就是什么)",
-      "X什么X"
+      "把 + thing + 一 + verb (把书包一扔)",
+      "极了 and 得很"
      ]
     },
     {
@@ -65248,14 +67817,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-11",
       "g5-61",
-      "g5-48",
-      "g5-33"
+      "g5-62",
+      "g5-51"
      ],
      "labels": [
       "不然 and 要不",
       "极了 and 得很",
-      "万一",
-      "可"
+      "V得 + clause",
+      "A来A去"
      ]
     },
     {
@@ -65542,15 +68111,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-64",
      "opts": [
       "g5-64",
-      "g5-55",
-      "g5-1",
-      "g5-14"
+      "g5-14",
+      "g5-58",
+      "g5-98"
      ],
      "labels": [
       "起来, 下去, 下来 and 上",
-      "X也不是，Y也不是",
-      "一旦…就…",
-      "居然"
+      "居然",
+      "X什么X",
+      "verb + 什么就是什么 (说什么就是什么)"
      ]
     },
     {
@@ -66131,15 +68700,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-10",
      "opts": [
       "g5-10",
-      "g5-29",
-      "g5-91",
-      "g5-94"
+      "g5-94",
+      "g5-81",
+      "g5-68"
      ],
      "labels": [
       "反而",
-      "如此",
-      "X也X不得，Y也Y不得 (打也打不得)",
-      "不管怎么说 (anyway)"
+      "不管怎么说 (anyway)",
+      "不…不… (不尝不知道, 不见不散)",
+      "来了 / 丢了 + something"
      ]
     },
     {
@@ -66739,6 +69308,1637 @@ window.SHANLU_PASSAGES = {
       "都: all",
       "Question words: 什么, 谁, 哪儿, 几, 多少",
       "Yes/no questions with 吗"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-examnight",
+   "lv": 5,
+   "title": "The night before the exam",
+   "scene": "A mother finds her son still studying late at night.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你怎么还在熬夜？看你累的，快去休息吧。",
+     "py": "Nǐ zěnme hái zài áoyè? Kàn nǐ lèi de, kuài qù xiūxi ba.",
+     "en": "Why are you still up so late? Look how tired you are. Go and rest."
+    },
+    {
+     "s": "男",
+     "zh": "明天就要考试了，这道题我怎么也做不出来。",
+     "py": "Míngtiān jiù yào kǎoshì le, zhè dào tí wǒ zěnme yě zuò bù chūlái.",
+     "en": "The exam is tomorrow and I just can't solve this problem however I try."
+    },
+    {
+     "s": "女",
+     "zh": "急什么急？离考试还有十几个小时呢。",
+     "py": "Jí shénme jí? Lí kǎoshì hái yǒu shí jǐ ge xiǎoshí ne.",
+     "en": "What's the hurry? There are still more than ten hours before the exam."
+    },
+    {
+     "s": "男",
+     "zh": "这几天我没日没夜地复习，可是还是很紧张。",
+     "py": "Zhè jǐ tiān wǒ méi rì méi yè de fùxí, kěshì háishi hěn jǐnzhāng.",
+     "en": "I've been revising day and night these past few days, but I'm still nervous."
+    },
+    {
+     "s": "女",
+     "zh": "不管怎么说，健康最重要。你先睡觉，明天早上再看。",
+     "py": "Bùguǎn zěnme shuō, jiànkāng zuì zhòngyào. Nǐ xiān shuìjiào, míngtiān zǎoshang zài kàn.",
+     "en": "Whatever the case, health comes first. You sleep now and look at it again tomorrow morning."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那我听您的。",
+     "py": "Hǎo ba, nà wǒ tīng nín de.",
+     "en": "All right, I'll do as you say."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的明天要做什么？",
+     "py": "Nán de míngtiān yào zuò shénme?",
+     "en": "What does the man have tomorrow?",
+     "opts": [
+      {
+       "zh": "考试",
+       "py": "Kǎoshì"
+      },
+      {
+       "zh": "面试",
+       "py": "Miànshì"
+      },
+      {
+       "zh": "上课",
+       "py": "Shàngkè"
+      },
+      {
+       "zh": "比赛",
+       "py": "Bǐsài"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "离考试还有多长时间？",
+     "py": "Lí kǎoshì hái yǒu duō cháng shíjiān?",
+     "en": "How long is it until the exam?",
+     "opts": [
+      {
+       "zh": "十几个小时",
+       "py": "Shí jǐ ge xiǎoshí"
+      },
+      {
+       "zh": "一个星期",
+       "py": "Yí ge xīngqī"
+      },
+      {
+       "zh": "两天",
+       "py": "Liǎng tiān"
+      },
+      {
+       "zh": "一个小时",
+       "py": "Yí ge xiǎoshí"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "这几天男的怎么样？",
+     "py": "Zhè jǐ tiān nán de zěnmeyàng?",
+     "en": "How has the man been these past few days?",
+     "opts": [
+      {
+       "zh": "一直在复习",
+       "py": "Yìzhí zài fùxí"
+      },
+      {
+       "zh": "一直在睡觉",
+       "py": "Yìzhí zài shuìjiào"
+      },
+      {
+       "zh": "生病了",
+       "py": "Shēngbìng le"
+      },
+      {
+       "zh": "在玩儿游戏",
+       "py": "Zài wán ér yóuxì"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的让男的怎么做？",
+     "py": "Nǚ de ràng nán de zěnme zuò?",
+     "en": "What does the woman tell the man to do?",
+     "opts": [
+      {
+       "zh": "先睡觉，明天早上再看",
+       "py": "Xiān shuìjiào, míngtiān zǎoshang zài kàn"
+      },
+      {
+       "zh": "继续做题",
+       "py": "Jìxù zuò tí"
+      },
+      {
+       "zh": "去问老师",
+       "py": "Qù wèn lǎoshī"
+      },
+      {
+       "zh": "不要考试了",
+       "py": "Búyào kǎoshì le"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "熬夜"
+   ],
+   "tf": [
+    {
+     "zh": "男的这几天一直在复习。",
+     "py": "Nán de zhè jǐ tiān yìzhí zài fùxí.",
+     "en": "The man has been revising these past few days.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "离考试只有一个小时了。",
+     "py": "Lí kǎoshì zhǐyǒu yí ge xiǎoshí le.",
+     "en": "The exam is only an hour away.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的明天要考数学。",
+     "py": "Nán de míngtiān yào kǎo shùxué.",
+     "en": "The man has a maths exam tomorrow.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的看到男的还没睡。",
+     "py": "Nǚ de kàn dào nán de hái méi shuì.",
+     "en": "The woman sees the man is still not asleep."
+    },
+    {
+     "zh": "男的说有一道题做不出来。",
+     "py": "Nán de shuō yǒu yí dào tí zuò bù chūlái.",
+     "en": "The man says he cannot solve one problem."
+    },
+    {
+     "zh": "男的同意先去睡觉。",
+     "py": "Nán de tóngyì xiān qù shuìjiào.",
+     "en": "The man agrees to go to sleep first."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "急什么急？离考试还有十几个小时呢。",
+      "py": "Jí shénme jí? Lí kǎoshì hái yǒu shí jǐ ge xiǎoshí ne.",
+      "en": "What's the hurry? There are still more than ten hours to go."
+     },
+     {
+      "zh": "那你别睡了，今天晚上一定要做完。",
+      "py": "Nà nǐ bié shuì le, jīntiān wǎnshang yídìng yào zuò wán.",
+      "en": "Then don't sleep; you must finish it tonight."
+     },
+     {
+      "zh": "你怎么还在熬夜？",
+      "py": "Nǐ zěnme hái zài áoyè?",
+      "en": "Why are you still up so late?"
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的最可能是男的的什么人？",
+     "py": "Nǚ de zuì kěnéng shì nán de de shénme rén?",
+     "en": "Who is the woman most likely to be to the man?",
+     "opts": [
+      {
+       "zh": "妈妈",
+       "py": "Māma"
+      },
+      {
+       "zh": "姐姐",
+       "py": "Jiějie"
+      },
+      {
+       "zh": "同学",
+       "py": "Tóngxué"
+      },
+      {
+       "zh": "医生",
+       "py": "Yīshēng"
+      }
+     ],
+     "line": [
+      0,
+      4
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 0
+    }
+   ],
+   "gram": [
+    {
+     "line": 0,
+     "pid": "g5-57",
+     "opts": [
+      "g5-57",
+      "g5-75",
+      "g5-85",
+      "g5-13"
+     ],
+     "labels": [
+      "看你…的",
+      "本",
+      "verb + 有 (墙上挂有一张地图)",
+      "果然"
+     ]
+    },
+    {
+     "line": 1,
+     "pid": "g5-50",
+     "opts": [
+      "g5-50",
+      "g5-68",
+      "g5-17",
+      "g5-83"
+     ],
+     "labels": [
+      "怎么都 / 也 + 不 / 没",
+      "来了 / 丢了 + something",
+      "拿…来说",
+      "把 + thing + 一 + verb (把书包一扔)"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g5-58",
+     "opts": [
+      "g5-58",
+      "g5-14",
+      "g5-65",
+      "g5-93"
+     ],
+     "labels": [
+      "X什么X",
+      "居然",
+      "有着",
+      "X着也是X着 (闲着也是闲着)"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g5-87",
+     "opts": [
+      "g5-87",
+      "g5-92",
+      "g5-35",
+      "g5-91"
+     ],
+     "labels": [
+      "没A没B (没日没夜)",
+      "X是它，Y也是它 (好是它，坏也是它)",
+      "时常 and 时刻",
+      "X也X不得，Y也Y不得 (打也打不得)"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g5-94",
+     "opts": [
+      "g5-94",
+      "g5-46",
+      "g5-52",
+      "g5-22"
+     ],
+     "labels": [
+      "不管怎么说 (anyway)",
+      "难以",
+      "A着A着",
+      "依据"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-concert",
+   "lv": 5,
+   "title": "Free concert tickets",
+   "scene": "A man invites a friend to a concert.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "我朋友给了我两张今天晚上音乐会的票，免费的，一起去吧？",
+     "py": "Wǒ péngyou gěi le wǒ liǎng zhāng jīntiān wǎnshang yīnyuèhuì de piào, miǎnfèi de, yìqǐ qù ba?",
+     "en": "A friend gave me two free tickets to a concert tonight. Shall we go together?"
+    },
+    {
+     "s": "女",
+     "zh": "好啊，不看白不看！",
+     "py": "Hǎo a, bú kàn bái bú kàn!",
+     "en": "Sure, it would be a waste not to go!"
+    },
+    {
+     "s": "男",
+     "zh": "你真是说走就走！那我们六点半在门口见。",
+     "py": "Nǐ zhēn shì shuō zǒu jiù zǒu! Nà wǒmen liù diǎn bàn zài ménkǒu jiàn.",
+     "en": "You're ready to go just like that! Then let's meet at the entrance at half past six."
+    },
+    {
+     "s": "女",
+     "zh": "这么难买的票你都能拿到，真有你的！",
+     "py": "Zhème nán mǎi de piào nǐ dōu néng ná dào, zhēn yǒu nǐ de!",
+     "en": "You managed to get tickets this hard to buy. You're amazing!"
+    },
+    {
+     "s": "男",
+     "zh": "哈哈，运气好。",
+     "py": "Hā hā, yùnqi hǎo.",
+     "en": "Ha, just good luck."
+    },
+    {
+     "s": "女",
+     "zh": "我得想想穿什么。想来想去，还是穿那条红裙子吧。",
+     "py": "Wǒ děi xiǎngxiang chuān shénme. Xiǎng lái xiǎng qù, háishi chuān nà tiáo hóng qúnzi ba.",
+     "en": "I'll have to think about what to wear. After going back and forth, I'll wear that red skirt."
+    },
+    {
+     "s": "男",
+     "zh": "红裙子很好看。六点半见，别迟到！",
+     "py": "Hóng qúnzi hěn hǎokàn. Liù diǎn bàn jiàn, bié chídào!",
+     "en": "The red skirt looks great. See you at half past six, don't be late!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "票是怎么来的？",
+     "py": "Piào shì zěnme lái de?",
+     "en": "Where did the tickets come from?",
+     "opts": [
+      {
+       "zh": "朋友给的",
+       "py": "Péngyou gěi de"
+      },
+      {
+       "zh": "男的买的",
+       "py": "Nán de mǎi de"
+      },
+      {
+       "zh": "女的买的",
+       "py": "Nǚ de mǎi de"
+      },
+      {
+       "zh": "公司发的",
+       "py": "Gōngsī fā de"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "音乐会是什么时候？",
+     "py": "Yīnyuèhuì shì shénme shíhou?",
+     "en": "When is the concert?",
+     "opts": [
+      {
+       "zh": "今天晚上",
+       "py": "Jīntiān wǎnshang"
+      },
+      {
+       "zh": "明天晚上",
+       "py": "Míngtiān wǎnshang"
+      },
+      {
+       "zh": "这个周末",
+       "py": "Zhège zhōumò"
+      },
+      {
+       "zh": "下个星期",
+       "py": "Xià ge xīngqī"
+      }
+     ],
+     "line": 0
+    },
+    {
+     "zh": "他们几点见面？",
+     "py": "Tāmen jǐ diǎn jiànmiàn?",
+     "en": "What time will they meet?",
+     "opts": [
+      {
+       "zh": "六点半",
+       "py": "Liù diǎn bàn"
+      },
+      {
+       "zh": "七点",
+       "py": "Qī diǎn"
+      },
+      {
+       "zh": "六点",
+       "py": "Liù diǎn"
+      },
+      {
+       "zh": "七点半",
+       "py": "Qī diǎn bàn"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的打算穿什么？",
+     "py": "Nǚ de dǎsuan chuān shénme?",
+     "en": "What is the woman going to wear?",
+     "opts": [
+      {
+       "zh": "红裙子",
+       "py": "Hóng qúnzi"
+      },
+      {
+       "zh": "白裙子",
+       "py": "Bái qúnzi"
+      },
+      {
+       "zh": "红衬衫",
+       "py": "Hóng chènshān"
+      },
+      {
+       "zh": "黑裤子",
+       "py": "Hēi kùzi"
+      }
+     ],
+     "line": 5
+    }
+   ],
+   "words": [
+    "白",
+    "哈",
+    "运气",
+    "红"
+   ],
+   "tf": [
+    {
+     "zh": "票是免费的。",
+     "py": "Piào shì miǎnfèi de.",
+     "en": "The tickets are free.",
+     "a": "对",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "音乐会在明天晚上。",
+     "py": "Yīnyuèhuì zài míngtiān wǎnshang.",
+     "en": "The concert is tomorrow evening.",
+     "a": "错",
+     "line": [
+      0
+     ]
+    },
+    {
+     "zh": "女的以前去过这个音乐会。",
+     "py": "Nǚ de yǐqián qù guo zhège yīnyuèhuì.",
+     "en": "The woman has been to this concert before.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的说朋友给了他两张票。",
+     "py": "Nán de shuō péngyou gěi le tā liǎng zhāng piào.",
+     "en": "The man says a friend gave him two tickets."
+    },
+    {
+     "zh": "他们说好六点半在门口见。",
+     "py": "Tāmen shuō hǎo liù diǎn bàn zài ménkǒu jiàn.",
+     "en": "They agree to meet at the entrance at half past six."
+    },
+    {
+     "zh": "女的决定穿红裙子。",
+     "py": "Nǚ de juédìng chuān hóng qúnzi.",
+     "en": "The woman decides to wear the red skirt."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "这票太贵了，我不想去。",
+      "py": "Zhè piào tài guì le, wǒ bù xiǎng qù.",
+      "en": "The tickets are too expensive; I don't want to go."
+     },
+     {
+      "zh": "好啊，不看白不看！",
+      "py": "Hǎo a, bú kàn bái bú kàn!",
+      "en": "Sure, it would be a waste not to go!"
+     },
+     {
+      "zh": "你真是说走就走！那我们六点半在门口见。",
+      "py": "Nǐ zhēn shì shuō zǒu jiù zǒu! Nà wǒmen liù diǎn bàn zài ménkǒu jiàn.",
+      "en": "You're ready to go just like that! Then let's meet at the entrance at half past six."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的听到男的的邀请以后，心情怎么样？",
+     "py": "Nǚ de tīng dào nán de de yāoqǐng yǐhòu, xīnqíng zěnmeyàng?",
+     "en": "How does the woman feel about the invitation?",
+     "opts": [
+      {
+       "zh": "很高兴",
+       "py": "Hěn gāoxìng"
+      },
+      {
+       "zh": "很失望",
+       "py": "Hěn shīwàng"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      },
+      {
+       "zh": "很担心",
+       "py": "Hěn dānxīn"
+      }
+     ],
+     "line": [
+      1,
+      3
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 2
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-96",
+     "opts": [
+      "g5-96",
+      "g5-6",
+      "g5-87",
+      "g5-1"
+     ],
+     "labels": [
+      "不X白不X (a waste not to)",
+      "再…也…",
+      "没A没B (没日没夜)",
+      "一旦…就…"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g5-53",
+     "opts": [
+      "g5-53",
+      "g5-21",
+      "g5-62",
+      "g5-71"
+     ],
+     "labels": [
+      "说A就A",
+      "凭 and 凭借",
+      "V得 + clause",
+      "跟…相比"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g5-95",
+     "opts": [
+      "g5-95",
+      "g5-77",
+      "g5-81",
+      "g5-42"
+     ],
+     "labels": [
+      "真有你的 (you're amazing)",
+      "是否",
+      "不…不… (不尝不知道, 不见不散)",
+      "先后 and 陆续"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g5-51",
+     "opts": [
+      "g5-51",
+      "g5-59",
+      "g5-50",
+      "g5-27"
+     ],
+     "labels": [
+      "A来A去",
+      "什么…不…的",
+      "怎么都 / 也 + 不 / 没",
+      "令, 使 and 让"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g5-97",
+     "opts": [
+      "g5-97",
+      "g5-25",
+      "g5-36",
+      "g5-28"
+     ],
+     "labels": [
+      "X来X去，都是 / 还是… (想来想去)",
+      "由",
+      "立刻 and 立即",
+      "彼此"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-dinnerbill",
+   "lv": 5,
+   "title": "Who pays for dinner",
+   "scene": "Two old friends finish dinner at a restaurant.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "这顿饭我来付吧。",
+     "py": "Zhè dùn fàn wǒ lái fù ba.",
+     "en": "Let me pay for this meal."
+    },
+    {
+     "s": "男",
+     "zh": "什么钱不钱的，我已经付过了。我们是老朋友了！",
+     "py": "Shénme qián bù qián de, wǒ yǐjīng fù guo le. Wǒmen shì lǎopéngyou le!",
+     "en": "Forget about money, I've already paid. We're old friends!"
+    },
+    {
+     "s": "女",
+     "zh": "那好吧。今天晚上大家有说有笑的，真开心。",
+     "py": "Nà hǎo ba. Jīntiān wǎnshang dàjiā yǒu shuō yǒu xiào de, zhēn kāixīn.",
+     "en": "All right then. Everyone was chatting and laughing tonight. It was so much fun."
+    },
+    {
+     "s": "男",
+     "zh": "是啊，这家店的菜也好吃极了。",
+     "py": "Shì a, zhè jiā diàn de cài yě hǎochī jí le.",
+     "en": "Yes, and the food here was delicious."
+    },
+    {
+     "s": "女",
+     "zh": "下次我请你，你用不着跟我客气。",
+     "py": "Xiàcì wǒ qǐng nǐ, nǐ yòngbuzháo gēn wǒ kèqi.",
+     "en": "Next time it's my treat, and you don't need to be polite with me."
+    },
+    {
+     "s": "男",
+     "zh": "好，那改天见。",
+     "py": "Hǎo, nà gǎitiān jiàn.",
+     "en": "OK, see you another day."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "谁付了这顿饭的钱？",
+     "py": "Shéi fù le zhè dùn fàn de qián?",
+     "en": "Who paid for the meal?",
+     "opts": [
+      {
+       "zh": "男的",
+       "py": "Nán de"
+      },
+      {
+       "zh": "女的",
+       "py": "Nǚ de"
+      },
+      {
+       "zh": "他们一起付",
+       "py": "Tāmen yìqǐ fù"
+      },
+      {
+       "zh": "他们的朋友",
+       "py": "Tāmen de péngyou"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "他们是什么关系？",
+     "py": "Tāmen shì shénme guānxi?",
+     "en": "What is their relationship?",
+     "opts": [
+      {
+       "zh": "老朋友",
+       "py": "Lǎopéngyou"
+      },
+      {
+       "zh": "同事",
+       "py": "Tóngshì"
+      },
+      {
+       "zh": "夫妻",
+       "py": "Fūqī"
+      },
+      {
+       "zh": "同学",
+       "py": "Tóngxué"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得这家店的菜怎么样？",
+     "py": "Nán de juéde zhè jiā diàn de cài zěnmeyàng?",
+     "en": "What did the man think of the food here?",
+     "opts": [
+      {
+       "zh": "非常好吃",
+       "py": "Fēicháng hǎochī"
+      },
+      {
+       "zh": "一般",
+       "py": "Yìbān"
+      },
+      {
+       "zh": "太贵了",
+       "py": "Tài guì le"
+      },
+      {
+       "zh": "有点儿咸",
+       "py": "Yǒudiǎnr xián"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的说下次怎么样？",
+     "py": "Nǚ de shuō xiàcì zěnmeyàng?",
+     "en": "What does the woman say about next time?",
+     "opts": [
+      {
+       "zh": "她请男的",
+       "py": "Tā qǐng nán de"
+      },
+      {
+       "zh": "男的请她",
+       "py": "Nán de qǐng tā"
+      },
+      {
+       "zh": "一起付钱",
+       "py": "Yìqǐ fù qián"
+      },
+      {
+       "zh": "换一家店",
+       "py": "Huàn yì jiā diàn"
+      }
+     ],
+     "line": 4
+    }
+   ],
+   "words": [
+    "改天"
+   ],
+   "tf": [
+    {
+     "zh": "今天晚上大家很开心。",
+     "py": "Jīntiān wǎnshang dàjiā hěn kāixīn.",
+     "en": "Everyone had a good time tonight.",
+     "a": "对",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "男的觉得这家店的菜不好吃。",
+     "py": "Nán de juéde zhè jiā diàn de cài bù hǎochī.",
+     "en": "The man thinks the food here is not good.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "他们常常来这家店。",
+     "py": "Tāmen chángcháng lái zhè jiā diàn.",
+     "en": "They often come to this restaurant.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "女的说这顿饭她来付。",
+     "py": "Nǚ de shuō zhè dùn fàn tā lái fù.",
+     "en": "The woman says she will pay for the meal."
+    },
+    {
+     "zh": "男的说他们是老朋友，不用说钱。",
+     "py": "Nán de shuō tāmen shì lǎopéngyou, búyòng shuō qián.",
+     "en": "The man says they are old friends, so there is no need to talk about money."
+    },
+    {
+     "zh": "女的说下次她请男的。",
+     "py": "Nǚ de shuō xiàcì tā qǐng nán de.",
+     "en": "The woman says next time it is her treat."
+    }
+   ],
+   "next": {
+    "at": 4,
+    "opts": [
+     {
+      "zh": "这家店的菜一点儿也不好吃。",
+      "py": "Zhè jiā diàn de cài yìdiǎnr yě bù hǎochī.",
+      "en": "The food here is not good at all."
+     },
+     {
+      "zh": "这顿饭我来付吧。",
+      "py": "Zhè dùn fàn wǒ lái fù ba.",
+      "en": "Let me pay for this meal."
+     },
+     {
+      "zh": "是啊，这家店的菜也好吃极了。",
+      "py": "Shì a, zhè jiā diàn de cài yě hǎochī jí le.",
+      "en": "Yes, and the food here was delicious."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "他们最可能在哪儿？",
+     "py": "Tāmen zuì kěnéng zài nǎr?",
+     "en": "Where are they most likely to be?",
+     "opts": [
+      {
+       "zh": "饭店",
+       "py": "Fàndiàn"
+      },
+      {
+       "zh": "商店",
+       "py": "Shāngdiàn"
+      },
+      {
+       "zh": "银行",
+       "py": "Yínháng"
+      },
+      {
+       "zh": "公司",
+       "py": "Gōngsī"
+      }
+     ],
+     "line": [
+      0,
+      1
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 1
+    },
+    {
+     "line": 4
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-59",
+     "opts": [
+      "g5-59",
+      "g5-41",
+      "g5-53",
+      "g5-27"
+     ],
+     "labels": [
+      "什么…不…的",
+      "随后, 此后 and 此时",
+      "说A就A",
+      "令, 使 and 让"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g5-54",
+     "opts": [
+      "g5-54",
+      "g5-47",
+      "g5-21",
+      "g5-34"
+     ],
+     "labels": [
+      "有A有B",
+      "尽量 and 尽力",
+      "凭 and 凭借",
+      "将要"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g5-61",
+     "opts": [
+      "g5-61",
+      "g5-17",
+      "g5-65",
+      "g5-24"
+     ],
+     "labels": [
+      "极了 and 得很",
+      "拿…来说",
+      "有着",
+      "将"
+     ]
+    },
+    {
+     "line": 4,
+     "pid": "g5-90",
+     "opts": [
+      "g5-90",
+      "g5-8",
+      "g5-95",
+      "g5-85"
+     ],
+     "labels": [
+      "用不着 (no need to)",
+      "为的是 and 以便",
+      "真有你的 (you're amazing)",
+      "verb + 有 (墙上挂有一张地图)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-interview",
+   "lv": 5,
+   "title": "Waiting for an interview",
+   "scene": "A man sees a woman pacing outside an office.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你怎么在门口走来走去的？",
+     "py": "Nǐ zěnme zài ménkǒu zǒu lái zǒu qù de?",
+     "en": "Why are you pacing up and down by the door?"
+    },
+    {
+     "s": "女",
+     "zh": "我等一会儿要面试，紧张得很。坐也不是，站也不是。",
+     "py": "Wǒ děng yíhuìr yào miànshì, jǐnzhāng de hěn. Zuò yě bú shì, zhàn yě bú shì.",
+     "en": "I have an interview in a moment and I'm very nervous. I can't sit still and I can't stand still."
+    },
+    {
+     "s": "男",
+     "zh": "别紧张。今天够冷的，进去等吧。",
+     "py": "Bié jǐnzhāng. Jīntiān gòu lěng de, jìnqù děng ba.",
+     "en": "Don't be nervous. It's pretty cold today, go in and wait."
+    },
+    {
+     "s": "女",
+     "zh": "好。我选这家公司，一来离家近，二来待遇也不错。",
+     "py": "Hǎo. Wǒ xuǎn zhè jiā gōngsī, yì lái lí jiā jìn, èr lái dàiyù yě búcuò.",
+     "en": "OK. I picked this company because, first, it's close to home, and second, the pay and benefits are good too."
+    },
+    {
+     "s": "男",
+     "zh": "那你一定能成功。",
+     "py": "Nà nǐ yídìng néng chénggōng.",
+     "en": "Then you'll definitely succeed."
+    },
+    {
+     "s": "女",
+     "zh": "谢谢。好是它，坏也是它，就它了。",
+     "py": "Xièxie. Hǎo shì tā, huài yě shì tā, jiù tā le.",
+     "en": "Thanks. For better or worse, it's this one."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么在门口？",
+     "py": "Nǚ de wèishénme zài ménkǒu?",
+     "en": "Why is the woman at the door?",
+     "opts": [
+      {
+       "zh": "她要面试",
+       "py": "Tā yào miànshì"
+      },
+      {
+       "zh": "她在等朋友",
+       "py": "Tā zài děng péngyou"
+      },
+      {
+       "zh": "她找不到办公室",
+       "py": "Tā zhǎo bú dào bàngōngshì"
+      },
+      {
+       "zh": "她来送东西",
+       "py": "Tā lái sòng dōngxi"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "今天天气怎么样？",
+     "py": "Jīntiān tiānqì zěnmeyàng?",
+     "en": "What's the weather like today?",
+     "opts": [
+      {
+       "zh": "很冷",
+       "py": "Hěn lěng"
+      },
+      {
+       "zh": "很热",
+       "py": "Hěn rè"
+      },
+      {
+       "zh": "下雨了",
+       "py": "Xiàyǔ le"
+      },
+      {
+       "zh": "很舒服",
+       "py": "Hěn shūfu"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的为什么选这家公司？",
+     "py": "Nǚ de wèishénme xuǎn zhè jiā gōngsī?",
+     "en": "Why did the woman choose this company?",
+     "opts": [
+      {
+       "zh": "离家近，待遇不错",
+       "py": "Lí jiā jìn, dàiyù búcuò"
+      },
+      {
+       "zh": "工作很轻松",
+       "py": "Gōngzuò hěn qīngsōng"
+      },
+      {
+       "zh": "朋友在这儿工作",
+       "py": "Péngyou zài zhèr gōngzuò"
+      },
+      {
+       "zh": "公司很有名",
+       "py": "Gōngsī hěn yǒumíng"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的让女的做什么？",
+     "py": "Nán de ràng nǚ de zuò shénme?",
+     "en": "What does the man tell the woman to do?",
+     "opts": [
+      {
+       "zh": "进去等",
+       "py": "Jìnqù děng"
+      },
+      {
+       "zh": "回家",
+       "py": "Huí jiā"
+      },
+      {
+       "zh": "明天再来",
+       "py": "Míngtiān zài lái"
+      },
+      {
+       "zh": "多穿点儿衣服",
+       "py": "Duō chuān diǎn ér yīfu"
+      }
+     ],
+     "line": 2
+    }
+   ],
+   "words": [
+    "待遇"
+   ],
+   "tf": [
+    {
+     "zh": "女的等一会儿要面试。",
+     "py": "Nǚ de děng yíhuìr yào miànshì.",
+     "en": "The woman has an interview in a moment.",
+     "a": "对",
+     "line": [
+      1
+     ]
+    },
+    {
+     "zh": "这家公司离女的家很远。",
+     "py": "Zhè jiā gōngsī lí nǚ de jiā hěn yuǎn.",
+     "en": "The company is far from the woman's home.",
+     "a": "错",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的也在这家公司工作。",
+     "py": "Nán de yě zài zhè jiā gōngsī gōngzuò.",
+     "en": "The man works at this company too.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的问女的为什么走来走去。",
+     "py": "Nán de wèn nǚ de wèishénme zǒu lái zǒu qù.",
+     "en": "The man asks why the woman is pacing."
+    },
+    {
+     "zh": "男的让女的进去等。",
+     "py": "Nán de ràng nǚ de jìnqù děng.",
+     "en": "The man tells the woman to go in and wait."
+    },
+    {
+     "zh": "女的说了她为什么选这家公司。",
+     "py": "Nǚ de shuō le tā wèishénme xuǎn zhè jiā gōngsī.",
+     "en": "The woman explains why she chose this company."
+    }
+   ],
+   "next": {
+    "at": 3,
+    "opts": [
+     {
+      "zh": "今天一点儿也不冷，我在外边等吧。",
+      "py": "Jīntiān yìdiǎnr yě bù lěng, wǒ zài wàibian děng ba.",
+      "en": "It is not cold at all today; I will wait outside."
+     },
+     {
+      "zh": "我等一会儿要面试，紧张得很。",
+      "py": "Wǒ děng yíhuìr yào miànshì, jǐnzhāng de hěn.",
+      "en": "I have an interview in a moment and I am very nervous."
+     },
+     {
+      "zh": "我等一会儿要面试，紧张得很。坐也不是，站也不是。",
+      "py": "Wǒ děng yíhuìr yào miànshì, jǐnzhāng de hěn. Zuò yě bú shì, zhàn yě bú shì.",
+      "en": "I have an interview in a moment and I'm very nervous. I can't sit still and I can't stand still."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "女的现在心情怎么样？",
+     "py": "Nǚ de xiànzài xīnqíng zěnmeyàng?",
+     "en": "How does the woman feel now?",
+     "opts": [
+      {
+       "zh": "很紧张",
+       "py": "Hěn jǐnzhāng"
+      },
+      {
+       "zh": "很生气",
+       "py": "Hěn shēngqì"
+      },
+      {
+       "zh": "很失望",
+       "py": "Hěn shīwàng"
+      },
+      {
+       "zh": "很轻松",
+       "py": "Hěn qīngsōng"
+      }
+     ],
+     "line": [
+      0,
+      1
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 0
+    },
+    {
+     "line": 3
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-55",
+     "opts": [
+      "g5-55",
+      "g5-34",
+      "g5-23",
+      "g5-37"
+     ],
+     "labels": [
+      "X也不是，Y也不是",
+      "将要",
+      "靠 and 依靠",
+      "渐渐, 逐渐 and 逐步"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g5-32",
+     "opts": [
+      "g5-32",
+      "g5-23",
+      "g5-48",
+      "g5-2"
+     ],
+     "labels": [
+      "够…的",
+      "靠 and 依靠",
+      "万一",
+      "因而 and 从而"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g5-56",
+     "opts": [
+      "g5-56",
+      "g5-5",
+      "g5-77",
+      "g5-9"
+     ],
+     "labels": [
+      "一来…二来…",
+      "加上 and 以及",
+      "是否",
+      "以…为…"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g5-92",
+     "opts": [
+      "g5-92",
+      "g5-36",
+      "g5-35",
+      "g5-74"
+     ],
+     "labels": [
+      "X是它，Y也是它 (好是它，坏也是它)",
+      "立刻 and 立即",
+      "时常 and 时刻",
+      "性"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5-twokids",
+   "lv": 5,
+   "title": "Two kids at home",
+   "scene": "Two parents chat about their children.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你家的两个孩子长得真快！",
+     "py": "Nǐ jiā de liǎng ge háizi zhǎng de zhēn kuài!",
+     "en": "Your two kids are growing so fast!"
+    },
+    {
+     "s": "男",
+     "zh": "是啊，哥哥现在高我一头了。",
+     "py": "Shì a, gēge xiànzài gāo wǒ yì tóu le.",
+     "en": "Yes, the older one is now a head taller than me."
+    },
+    {
+     "s": "女",
+     "zh": "不得了！他才十五岁吧？",
+     "py": "Bùdéliǎo! Tā cái shíwǔ suì ba?",
+     "en": "Wow! He's only fifteen, isn't he?"
+    },
+    {
+     "s": "男",
+     "zh": "对。可是这两个孩子大的大，小的小，每天都吵架。",
+     "py": "Duì. Kěshì zhè liǎng ge háizi dà de dà, xiǎo de xiǎo, měitiān dōu chǎo jià.",
+     "en": "Right. But the two of them, one big and one small, argue every day."
+    },
+    {
+     "s": "女",
+     "zh": "那你怎么办？",
+     "py": "Nà nǐ zěnmebàn?",
+     "en": "So what do you do?"
+    },
+    {
+     "s": "男",
+     "zh": "打也打不得，说也说不得，只能让他们自己解决。",
+     "py": "Dǎ yě dǎ bu dé, shuō yě shuō bu dé, zhǐnéng ràng tāmen zìjǐ jiějué.",
+     "en": "I can't hit them and I can't scold them. I can only let them sort it out themselves."
+    },
+    {
+     "s": "女",
+     "zh": "我家也一样。在我家，孩子妈妈说什么就是什么。",
+     "py": "Wǒ jiā yě yíyàng. Zài wǒ jiā, háizi māma shuō shénme jiùshì shénme.",
+     "en": "Same in my house. At home, whatever the kids' mum says goes."
+    },
+    {
+     "s": "男",
+     "zh": "没办法，孩子就是这样。",
+     "py": "Méi bànfǎ, háizi jiùshì zhèyàng.",
+     "en": "Nothing to be done. That is just what kids are like."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的的大孩子怎么样？",
+     "py": "Nán de de dà háizi zěnmeyàng?",
+     "en": "What about the man's older child?",
+     "opts": [
+      {
+       "zh": "比男的高",
+       "py": "Bǐ nán de gāo"
+      },
+      {
+       "zh": "比男的矮",
+       "py": "Bǐ nán de ǎi"
+      },
+      {
+       "zh": "和男的一样高",
+       "py": "Hé nán de yíyàng gāo"
+      },
+      {
+       "zh": "比弟弟矮",
+       "py": "Bǐ dìdi ǎi"
+      }
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的的大孩子多大了？",
+     "py": "Nán de de dà háizi duō dà le?",
+     "en": "How old is the man's older child?",
+     "opts": [
+      {
+       "zh": "十五岁",
+       "py": "Shíwǔ suì"
+      },
+      {
+       "zh": "十岁",
+       "py": "Shí suì"
+      },
+      {
+       "zh": "十八岁",
+       "py": "Shíbā suì"
+      },
+      {
+       "zh": "十二岁",
+       "py": "Shí'èr suì"
+      }
+     ],
+     "line": 2
+    },
+    {
+     "zh": "两个孩子每天怎么样？",
+     "py": "Liǎng ge háizi měitiān zěnmeyàng?",
+     "en": "What do the two children do every day?",
+     "opts": [
+      {
+       "zh": "吵架",
+       "py": "Chǎo jià"
+      },
+      {
+       "zh": "一起学习",
+       "py": "Yìqǐ xuéxí"
+      },
+      {
+       "zh": "一起玩儿",
+       "py": "Yìqǐ wán ér"
+      },
+      {
+       "zh": "帮妈妈做饭",
+       "py": "Bāng māma zuòfàn"
+      }
+     ],
+     "line": 3
+    },
+    {
+     "zh": "在女的家，谁说了算？",
+     "py": "Zài nǚ de jiā, shéi shuō le suàn?",
+     "en": "Who has the final say in the woman's home?",
+     "opts": [
+      {
+       "zh": "孩子的妈妈",
+       "py": "Háizi de māma"
+      },
+      {
+       "zh": "孩子的爸爸",
+       "py": "Háizi de bàba"
+      },
+      {
+       "zh": "孩子",
+       "py": "Háizi"
+      },
+      {
+       "zh": "奶奶",
+       "py": "Nǎinai"
+      }
+     ],
+     "line": 6
+    }
+   ],
+   "words": [
+    "不得了",
+    "吵",
+    "架"
+   ],
+   "tf": [
+    {
+     "zh": "两个孩子每天都吵架。",
+     "py": "Liǎng ge háizi měitiān dōu chǎo jià.",
+     "en": "The two children argue every day.",
+     "a": "对",
+     "line": [
+      3
+     ]
+    },
+    {
+     "zh": "男的的大孩子今年二十岁。",
+     "py": "Nán de de dà háizi jīnnián èrshí suì.",
+     "en": "The man's older child is twenty this year.",
+     "a": "错",
+     "line": [
+      2
+     ]
+    },
+    {
+     "zh": "女的家也有两个孩子。",
+     "py": "Nǚ de jiā yě yǒu liǎng ge háizi.",
+     "en": "The woman also has two children.",
+     "a": "没说",
+     "line": []
+    }
+   ],
+   "order": [
+    {
+     "zh": "男的说哥哥比他高一头。",
+     "py": "Nán de shuō gēge bǐ tā gāo yì tóu.",
+     "en": "The man says his older son is a head taller than him."
+    },
+    {
+     "zh": "男的说两个孩子每天吵架。",
+     "py": "Nán de shuō liǎng ge háizi měitiān chǎo jià.",
+     "en": "The man says the two children argue every day."
+    },
+    {
+     "zh": "女的说在她家孩子妈妈说了算。",
+     "py": "Nǚ de shuō zài tā jiā háizi māma shuō le suàn.",
+     "en": "The woman says the kids' mum has the final say in her house."
+    }
+   ],
+   "next": {
+    "at": 5,
+    "opts": [
+     {
+      "zh": "他们不吵架，每天都一起学习。",
+      "py": "Tāmen bù chǎo jià, měitiān dōu yìqǐ xuéxí.",
+      "en": "They don't argue; they study together every day."
+     },
+     {
+      "zh": "哥哥现在高我一头了。",
+      "py": "Gēge xiànzài gāo wǒ yì tóu le.",
+      "en": "The older one is now a head taller than me."
+     },
+     {
+      "zh": "对。可是这两个孩子大的大，小的小，每天都吵架。",
+      "py": "Duì. Kěshì zhè liǎng ge háizi dà de dà, xiǎo de xiǎo, měitiān dōu chǎo jià.",
+      "en": "Right. But the two of them, one big and one small, argue every day."
+     }
+    ]
+   },
+   "infer": [
+    {
+     "zh": "男的对孩子们吵架是什么态度？",
+     "py": "Nán de duì háizimen chǎo jià shì shénme tàidu?",
+     "en": "How does the man feel about the children arguing?",
+     "opts": [
+      {
+       "zh": "没办法，让他们自己解决",
+       "py": "Méi bànfǎ, ràng tāmen zìjǐ jiějué"
+      },
+      {
+       "zh": "很生气，每天都打他们",
+       "py": "Hěn shēngqì, měitiān dōu dǎ tāmen"
+      },
+      {
+       "zh": "一点儿也不担心",
+       "py": "Yìdiǎnr yě bù dānxīn"
+      },
+      {
+       "zh": "觉得是女的的问题",
+       "py": "Juéde shì nǚ de de wèntí"
+      }
+     ],
+     "line": [
+      3,
+      5
+     ]
+    }
+   ],
+   "who": [
+    {
+     "line": 5
+    },
+    {
+     "line": 2
+    }
+   ],
+   "gram": [
+    {
+     "line": 1,
+     "pid": "g5-89",
+     "opts": [
+      "g5-89",
+      "g5-29",
+      "g5-33",
+      "g5-3"
+     ],
+     "labels": [
+      "A + adjective + B + amount (他高我一头)",
+      "如此",
+      "可",
+      "或是…或是…"
+     ]
+    },
+    {
+     "line": 2,
+     "pid": "g5-60",
+     "opts": [
+      "g5-60",
+      "g5-76",
+      "g5-33",
+      "g5-24"
+     ],
+     "labels": [
+      "不得了",
+      "之一",
+      "可",
+      "将"
+     ]
+    },
+    {
+     "line": 3,
+     "pid": "g5-88",
+     "opts": [
+      "g5-88",
+      "g5-49",
+      "g5-18",
+      "g5-11"
+     ],
+     "labels": [
+      "A的A，B的B (大的大，小的小)",
+      "再也不 / 没",
+      "在…看来",
+      "不然 and 要不"
+     ]
+    },
+    {
+     "line": 5,
+     "pid": "g5-91",
+     "opts": [
+      "g5-91",
+      "g5-45",
+      "g5-35",
+      "g5-2"
+     ],
+     "labels": [
+      "X也X不得，Y也Y不得 (打也打不得)",
+      "根本",
+      "时常 and 时刻",
+      "因而 and 从而"
+     ]
+    },
+    {
+     "line": 6,
+     "pid": "g5-98",
+     "opts": [
+      "g5-98",
+      "g5-10",
+      "g5-84",
+      "g5-15"
+     ],
+     "labels": [
+      "verb + 什么就是什么 (说什么就是什么)",
+      "反而",
+      "把 + thing 1 + verb + thing 2 (把钱都买了衣服)",
+      "似乎 and 仿佛"
      ]
     }
    ]

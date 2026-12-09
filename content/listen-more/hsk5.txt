@@ -481,7 +481,7 @@ T 错 2 | 离考试只有一个小时了。 = The exam is only an hour away.
 T 没说 | 男的明天要考数学。 = The man has a maths exam tomorrow.
 O | 女的看到男的还没睡。 = The woman sees the man is still not asleep. | 男的说有一道题做不出来。 = The man says he cannot solve one problem. | 男的同意先去睡觉。 = The man agrees to go to sleep first.
 N 4 | 急什么急？离考试还有十几个小时呢。 = What's the hurry? There are still more than ten hours to go. | 那你别睡了，今天晚上一定要做完。 = Then don't sleep; you must finish it tonight. | 你怎么还在熬夜？ = Why are you still up so late?
-I 0,4 | 女的最可能是男的的什么人？ = Who is the woman most likely to be to the man? | 妈妈 | 老师 | 同学 | 医生
+I 0,4 | 女的最可能是男的的什么人？ = Who is the woman most likely to be to the man? | 妈妈 | 姐姐 | 同学 | 医生
 
 == p5-concert
 T 对 0 | 票是免费的。 = The tickets are free.
@@ -496,7 +496,7 @@ T 对 2 | 今天晚上大家很开心。 = Everyone had a good time tonight.
 T 错 3 | 男的觉得这家店的菜不好吃。 = The man thinks the food here is not good.
 T 没说 | 他们常常来这家店。 = They often come to this restaurant.
 O | 女的说这顿饭她来付。 = The woman says she will pay for the meal. | 男的说他们是老朋友，不用说钱。 = The man says they are old friends, so there is no need to talk about money. | 女的说下次她请男的。 = The woman says next time it is her treat.
-N 4 | 这顿饭我来付吧。 = Let me pay for this meal. | 这家店的菜一点儿也不好吃。 = The food here is not good at all. | 什么钱不钱的，我们是老朋友了！ = Forget the money, we are old friends!
+N 4 | 这顿饭我来付吧。 = Let me pay for this meal. | 这家店的菜一点儿也不好吃。 = The food here is not good at all. | 什么钱不钱的，我已经付过了。我们是老朋友了！ = Forget about money, I have already paid. We are old friends!
 I 0,1 | 他们最可能在哪儿？ = Where are they most likely to be? | 饭店 | 商店 | 银行 | 公司
 
 == p5-interview

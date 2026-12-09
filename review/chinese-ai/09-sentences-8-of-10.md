@@ -154,87 +154,87 @@ Sentences (Chinese / English):
 134. 我看见了，它在桌子下边。  /  I saw it. It is under the table.
 135. 它在房间里。  /  It is in the room.
 136. 女的现在怎么样？  /  How is the woman now?
-137. 我想买一个杯子。  /  I want to buy a cup.
-138. 我七点起床。  /  I get up at seven.
-139. 她在学校学习汉语。  /  She studies Chinese at school.
-140. 天冷了。  /  It has turned cold.
-141. 你妈妈在家吗？  /  Is your mom at home?
-142. 我想喝一杯水。  /  I want to drink a glass of water.
-143. 他不在家，他在学校。  /  He is not at home; he is at school.
-144. 我有两个哥哥。  /  I have two older brothers.
-145. 你今天忙吗？  /  Are you busy today?
-146. 我们明天去商店。  /  We are going to the shop tomorrow.
-147. 他今年十八岁。  /  He is eighteen this year.
-148. 请你坐这里。  /  Please sit here.
-149. 我昨天没去学校。  /  I did not go to school yesterday.
-150. 你喜欢吃面包吗？  /  Do you like eating bread?
-151. 妈妈在做饭呢。  /  Mom is cooking.
-152. 这个杯子多少钱？  /  How much is this cup?
-153. 我哥哥会开车。  /  My older brother can drive.
-154. 你想在哪里吃饭？  /  Where do you want to eat?
-155. 他是我的老师，也是我的朋友。  /  He is my teacher, and also my friend.
-156. 我在商店买了两件衣服。  /  I bought two pieces of clothing at the shop.
-157. 你昨天晚上几点睡觉？  /  What time did you go to sleep last night?
-158. 今天太热了，我想喝水。  /  It is too hot today; I want to drink water.
-159. 请问，你是中国人吗？  /  Excuse me, are you Chinese?
-160. 我们都喜欢看电影。  /  We all like watching films.
-161. 弟弟正在看电视。  /  My younger brother is watching TV.
-162. 我喝茶。  /  I drink tea.
-163. 哥哥吃鸡蛋。  /  My older brother eats eggs.
-164. 我们学习汉语。  /  We study Chinese.
-165. 爸爸晚上在家工作。  /  Dad works at home in the evening.
-166. 妈妈中午在家做饭。  /  Mom cooks at home at noon.
-167. 妹妹看电视。  /  My younger sister watches TV.
-168. 我在家吃饭。  /  I eat at home.
-169. 他学习汉语。  /  He studies Chinese.
-170. 我看书。  /  I read a book.
-171. 我吃米饭。  /  I eat rice.
-172. 爸爸喝水。  /  Dad drinks water.
-173. 哥哥看电影。  /  My older brother watches a film.
-174. 我学汉语。  /  I study Chinese.
-175. 我们明天在家吃饭。  /  We eat at home tomorrow.
-176. 他明天下午去商店。  /  He goes to the shop tomorrow afternoon.
-177. 爸爸晚上在家看电视。  /  Dad watches TV at home in the evening.
-178. 他明天去商店。  /  He goes to the shop tomorrow.
-179. 她不是老师。  /  She is not a teacher.
-180. 他是我哥哥。  /  He is my older brother.
-181. 他很高兴。  /  He is very happy.
-182. 这是我的手机。  /  This is my phone.
-183. 那是我妈妈的车。  /  That is my mom's car.
-184. 他是医生。  /  He is a doctor.
-185. 她不是我的同学。  /  She is not my classmate.
-186. 这个房间不大。  /  This room is not big.
-187. 这个菜太好吃了！  /  This dish is so tasty!
-188. 我妈妈很忙。  /  My mom is very busy.
-189. 这个苹果真好吃！  /  This apple is really tasty!
-190. 他家有点小。  /  His home is a bit small.
-191. 这个电影真好看！  /  This film is really good!
-192. 这个杯子太贵了！  /  This cup is too expensive!
-193. 我有点忙。  /  I am a bit busy.
-194. 这个房间有点冷。  /  This room is a bit cold.
-195. 这个包子有点贵。  /  This bun is a bit expensive.
-196. 他喜欢茶吗？  /  Does he like tea?
-197. 你想喝水吗？  /  Would you like some water?
-198. 他是你的老师吗？  /  Is he your teacher?
-199. 她是你的朋友吗？  /  Is she your friend?
-200. 你喝茶吗？  /  Do you drink tea?
-201. 你去什么学校？  /  Which school do you go to?
-202. 你在哪里学习？  /  Where do you study?
-203. 你有几个朋友？  /  How many friends do you have?
-204. 你们的老师是谁？  /  Who is your teacher?
-205. 你喝什么？  /  What do you drink?
-206. 你们几点上课？  /  What time do you have class?
-207. 你有几个孩子？  /  How many children do you have?
-208. 你们谁是学生？  /  Who among you is a student?
-209. 小明今天没上学。  /  Xiaoming did not go to school today.
-210. 我没有哥哥。  /  I don't have an older brother.
-211. 我不喝茶。  /  I don't drink tea.
-212. 我没有猫。  /  I don't have a cat.
-213. 他今天没来。  /  He did not come today.
-214. 不要在这里说话！  /  Don't talk here!
-215. 我没有手机。  /  I do not have a phone.
-216. 他昨天没去学校。  /  He did not go to school yesterday.
-217. 妈妈不在家。  /  Mom is not at home.
-218. 我没有钱。  /  I have no money.
-219. 不要说话！  /  Do not talk!
-220. 不要在这里看书。  /  Do not read here.
+137. 我去学校找朋友。  /  I'm going to school to see a friend.
+138. 今天太冷了，不要去了。  /  It's too cold today. Don't go.
+139. 我想去。我朋友在学校。  /  I want to go. My friend is at school.
+140. 你昨天去医院了，今天不要去学校。在家看书吧。  /  You went to the hospital yesterday, so don't go to school today. Stay home and read.
+141. 好吧。我能喝冷水吗？  /  All right. Can I drink cold water?
+142. 不要喝冷水，喝热水。  /  Don't drink cold water. Drink hot water.
+143. 男的想去哪里？  /  Where does the man want to go?
+144. 今天天气怎么样？  /  What's the weather like today?
+145. 男的昨天去哪里了？  /  Where did the man go yesterday?
+146. 男的可以喝什么？  /  What can the man drink?
+147. 今天很冷。  /  It is cold today.
+148. 女的说男的可以喝冷水。  /  The woman says the man can drink cold water.
+149. 男的明天去学校。  /  The man is going to school tomorrow.
+150. 男的说要去学校找朋友。  /  The man says he is going to school to see a friend.
+151. 女的说今天不要去学校。  /  The woman says not to go to school today.
+152. 男的问能不能喝冷水。  /  The man asks if he can drink cold water.
+153. 我去学校找朋友。  /  I am going to school to see a friend.
+154. 你去医院做什么？  /  What are you going to the hospital for?
+155. 女的是男的的什么人？  /  Who is the woman to the man?
+156. 我想买一个杯子。  /  I want to buy a cup.
+157. 我七点起床。  /  I get up at seven.
+158. 她在学校学习汉语。  /  She studies Chinese at school.
+159. 天冷了。  /  It has turned cold.
+160. 你妈妈在家吗？  /  Is your mom at home?
+161. 我想喝一杯水。  /  I want to drink a glass of water.
+162. 他不在家，他在学校。  /  He is not at home; he is at school.
+163. 我有两个哥哥。  /  I have two older brothers.
+164. 你今天忙吗？  /  Are you busy today?
+165. 我们明天去商店。  /  We are going to the shop tomorrow.
+166. 他今年十八岁。  /  He is eighteen this year.
+167. 请你坐这里。  /  Please sit here.
+168. 我昨天没去学校。  /  I did not go to school yesterday.
+169. 你喜欢吃面包吗？  /  Do you like eating bread?
+170. 妈妈在做饭呢。  /  Mom is cooking.
+171. 这个杯子多少钱？  /  How much is this cup?
+172. 我哥哥会开车。  /  My older brother can drive.
+173. 你想在哪里吃饭？  /  Where do you want to eat?
+174. 他是我的老师，也是我的朋友。  /  He is my teacher, and also my friend.
+175. 我在商店买了两件衣服。  /  I bought two pieces of clothing at the shop.
+176. 你昨天晚上几点睡觉？  /  What time did you go to sleep last night?
+177. 今天太热了，我想喝水。  /  It is too hot today; I want to drink water.
+178. 请问，你是中国人吗？  /  Excuse me, are you Chinese?
+179. 我们都喜欢看电影。  /  We all like watching films.
+180. 弟弟正在看电视。  /  My younger brother is watching TV.
+181. 我喝茶。  /  I drink tea.
+182. 哥哥吃鸡蛋。  /  My older brother eats eggs.
+183. 我们学习汉语。  /  We study Chinese.
+184. 爸爸晚上在家工作。  /  Dad works at home in the evening.
+185. 妈妈中午在家做饭。  /  Mom cooks at home at noon.
+186. 妹妹看电视。  /  My younger sister watches TV.
+187. 我在家吃饭。  /  I eat at home.
+188. 他学习汉语。  /  He studies Chinese.
+189. 我看书。  /  I read a book.
+190. 我吃米饭。  /  I eat rice.
+191. 爸爸喝水。  /  Dad drinks water.
+192. 哥哥看电影。  /  My older brother watches a film.
+193. 我学汉语。  /  I study Chinese.
+194. 我们明天在家吃饭。  /  We eat at home tomorrow.
+195. 他明天下午去商店。  /  He goes to the shop tomorrow afternoon.
+196. 爸爸晚上在家看电视。  /  Dad watches TV at home in the evening.
+197. 他明天去商店。  /  He goes to the shop tomorrow.
+198. 她不是老师。  /  She is not a teacher.
+199. 他是我哥哥。  /  He is my older brother.
+200. 他很高兴。  /  He is very happy.
+201. 这是我的手机。  /  This is my phone.
+202. 那是我妈妈的车。  /  That is my mom's car.
+203. 他是医生。  /  He is a doctor.
+204. 她不是我的同学。  /  She is not my classmate.
+205. 这个房间不大。  /  This room is not big.
+206. 这个菜太好吃了！  /  This dish is so tasty!
+207. 我妈妈很忙。  /  My mom is very busy.
+208. 这个苹果真好吃！  /  This apple is really tasty!
+209. 他家有点小。  /  His home is a bit small.
+210. 这个电影真好看！  /  This film is really good!
+211. 这个杯子太贵了！  /  This cup is too expensive!
+212. 我有点忙。  /  I am a bit busy.
+213. 这个房间有点冷。  /  This room is a bit cold.
+214. 这个包子有点贵。  /  This bun is a bit expensive.
+215. 他喜欢茶吗？  /  Does he like tea?
+216. 你想喝水吗？  /  Would you like some water?
+217. 他是你的老师吗？  /  Is he your teacher?
+218. 她是你的朋友吗？  /  Is she your friend?
+219. 你喝茶吗？  /  Do you drink tea?
+220. 你去什么学校？  /  Which school do you go to?

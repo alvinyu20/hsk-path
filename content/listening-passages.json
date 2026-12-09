@@ -19899,8 +19899,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p2-oldfriend",
@@ -19930,7 +19929,7 @@
     },
     {
      "s": "男",
-     "zh": "他已经有我高了！他今年十五岁，每天都快乐地去上学。",
+     "zh": "他已经有我高了！他今年十五岁，每天都高兴地去上学。",
      "en": "He's already as tall as me! He's fifteen this year and goes to school happily every day."
     },
     {
@@ -19989,8 +19988,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p3-reunion",
@@ -20079,8 +20077,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p3-history",
@@ -20169,8 +20166,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-survey",
@@ -20259,8 +20255,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-hotel",
@@ -20349,8 +20344,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-sickmom",
@@ -20390,8 +20384,8 @@
     },
     {
      "s": "女",
-     "zh": "别太累了。医生让你休息你就休息，别不听。",
-     "en": "Don't wear yourself out. If the doctor tells you to rest, then rest. Don't ignore it."
+     "zh": "别太累了。今天晚上我让你休息你就休息，别想工作的事了。",
+     "en": "Don't wear yourself out. Tonight, when I tell you to rest, you rest. Stop thinking about work."
     }
    ],
    "qs": [
@@ -20442,8 +20436,7 @@
       5
      ]
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p4-newcar",
@@ -20532,8 +20525,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-examnight",
@@ -20617,8 +20609,7 @@
      ],
      "line": 4
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-concert",
@@ -20638,8 +20629,8 @@
     },
     {
      "s": "男",
-     "zh": "那我们六点半在门口见。",
-     "en": "Then let's meet at the entrance at half past six."
+     "zh": "你真是说走就走！那我们六点半在门口见。",
+     "en": "You're ready to go just like that! Then let's meet at the entrance at half past six."
     },
     {
      "s": "女",
@@ -20658,8 +20649,8 @@
     },
     {
      "s": "男",
-     "zh": "你说走就走，我还没准备好呢！",
-     "en": "You're ready to go just like that, and I'm not even ready yet!"
+     "zh": "红裙子很好看。六点半见，别迟到！",
+     "en": "The red skirt looks great. See you at half past six, don't be late!"
     }
    ],
    "qs": [
@@ -20707,8 +20698,7 @@
      ],
      "line": 5
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-dinnerbill",
@@ -20723,8 +20713,8 @@
     },
     {
      "s": "男",
-     "zh": "什么钱不钱的，我们是老朋友了！",
-     "en": "Forget about money, we're old friends!"
+     "zh": "什么钱不钱的，我已经付过了。我们是老朋友了！",
+     "en": "Forget about money, I've already paid. We're old friends!"
     },
     {
      "s": "女",
@@ -20792,8 +20782,7 @@
      ],
      "line": 4
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-interview",
@@ -20828,8 +20817,8 @@
     },
     {
      "s": "女",
-     "zh": "谢谢。好是它，坏也是它，我就选它了。",
-     "en": "Thanks. For better or worse, it's the one I've picked."
+     "zh": "谢谢。好是它，坏也是它，就它了。",
+     "en": "Thanks. For better or worse, it's this one."
     }
    ],
    "qs": [
@@ -20877,8 +20866,7 @@
      ],
      "line": 2
     }
-   ],
-   "pending": true
+   ]
   },
   {
    "id": "p5-twokids",
@@ -20972,8 +20960,7 @@
      ],
      "line": 6
     }
-   ],
-   "pending": true
+   ]
   }
  ]
 }
