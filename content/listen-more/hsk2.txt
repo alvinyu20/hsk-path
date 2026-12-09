@@ -227,3 +227,13 @@ T 没说 | 女的去火车站买票。 = The woman is going to the railway stati
 O | 女的问坐几路车。 = The woman asks which bus to take. | 男的说路上车很多。 = The man says there is a lot of traffic. | 女的说她坐地铁。 = The woman says she will take the metro.
 N 4 | 坐三路公交车。 = Take the number three bus. | 路上车很少，太好了。 = There is little traffic; that is great. | 要坐多长时间？ = How long does it take?
 I 3,4 | 女的为什么不坐公交车？ = Why does the woman not take the bus? | 因为路上车太多了 | 因为公交车站太远了 | 因为她没有钱 | 因为她喜欢打车
+
+# ---- grammar coverage (8 Dec 2026): blocks for the new passages ----
+
+== p2-oldfriend
+T 对 4 | 男的的弟弟今年十五岁。 = The man's younger brother is fifteen this year.
+T 错 2 | 男的现在住在学校旁边。 = The man lives next to the school now.
+T 没说 | 女的的弟弟也很高。 = The woman's younger brother is tall too.
+O | 男的问女的住在哪儿。 = The man asks where the woman lives. | 男的说要请女的吃饭。 = The man says he will take the woman to dinner. | 女的问男的的弟弟多高了。 = The woman asks how tall his brother is.
+N 4 | 我住在学校旁边。 = I live next to the school. | 我还住在那儿。 = I still live there. | 明天我请你吃饭。 = Tomorrow I will take you to dinner.
+I 0,5 | 他们是朋友吗？ = Are they friends? | 是朋友 | 不认识 | 今天第一次见面 | 是老师和学生

@@ -19811,6 +19811,1169 @@
      "line": 7
     }
    ]
+  },
+  {
+   "id": "p1-cold",
+   "level": 1,
+   "title": "Too cold to go out",
+   "scene": "A mother talks to her son before he goes out.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你去哪儿？",
+     "en": "Where are you going?"
+    },
+    {
+     "s": "男",
+     "zh": "我去学校找朋友。",
+     "en": "I'm going to school to see a friend."
+    },
+    {
+     "s": "女",
+     "zh": "今天太冷了，不要去了。",
+     "en": "It's too cold today. Don't go."
+    },
+    {
+     "s": "男",
+     "zh": "我想去。我朋友在学校。",
+     "en": "I want to go. My friend is at school."
+    },
+    {
+     "s": "女",
+     "zh": "你昨天去医院了，今天不要去学校。在家看书吧。",
+     "en": "You went to the hospital yesterday, so don't go to school today. Stay home and read."
+    },
+    {
+     "s": "男",
+     "zh": "好吧。我能喝冷水吗？",
+     "en": "All right. Can I drink cold water?"
+    },
+    {
+     "s": "女",
+     "zh": "不要喝冷水，喝热水。",
+     "en": "Don't drink cold water. Drink hot water."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的想去哪儿？",
+     "en": "Where does the man want to go?",
+     "opts": [
+      "学校",
+      "医院",
+      "商店",
+      "饭店"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "今天天气怎么样？",
+     "en": "What's the weather like today?",
+     "opts": [
+      "很冷",
+      "很热",
+      "下雨了",
+      "很好"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的昨天去哪儿了？",
+     "en": "Where did the man go yesterday?",
+     "opts": [
+      "医院",
+      "学校",
+      "商店",
+      "朋友家"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "男的可以喝什么？",
+     "en": "What can the man drink?",
+     "opts": [
+      "热水",
+      "冷水",
+      "茶",
+      "牛奶"
+     ],
+     "line": 6
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p2-oldfriend",
+   "level": 2,
+   "title": "Dinner with an old friend",
+   "scene": "Two old friends talk on the phone.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "喂，你现在住在哪儿？",
+     "en": "Hello, where do you live now?"
+    },
+    {
+     "s": "女",
+     "zh": "我住在学校旁边。你呢？",
+     "en": "I live next to the school. And you?"
+    },
+    {
+     "s": "男",
+     "zh": "我还住在那儿。明天我请你吃饭，好吗？",
+     "en": "I still live there. Let me take you to dinner tomorrow, OK?"
+    },
+    {
+     "s": "女",
+     "zh": "好啊！对了，你弟弟现在多高了？",
+     "en": "Sure! Oh, how tall is your little brother now?"
+    },
+    {
+     "s": "男",
+     "zh": "他已经有我高了！他今年十五岁，每天都快乐地去上学。",
+     "en": "He's already as tall as me! He's fifteen this year and goes to school happily every day."
+    },
+    {
+     "s": "女",
+     "zh": "时间过得真快。明天我们在哪儿见？",
+     "en": "Time really flies. Where shall we meet tomorrow?"
+    },
+    {
+     "s": "男",
+     "zh": "我在饭馆门口等你。你别跑，慢慢走过来。",
+     "en": "I'll wait for you at the door of the restaurant. Don't run, take your time walking over."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的住在哪儿？",
+     "en": "Where does the woman live?",
+     "opts": [
+      "学校旁边",
+      "饭馆旁边",
+      "男的家旁边",
+      "公司旁边"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的明天要做什么？",
+     "en": "What is the man going to do tomorrow?",
+     "opts": [
+      "请女的吃饭",
+      "去学校",
+      "去医院",
+      "去看弟弟"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的的弟弟怎么样？",
+     "en": "What about the man's little brother?",
+     "opts": [
+      "有男的高",
+      "比男的高很多",
+      "没有男的高",
+      "今年十岁"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们明天在哪儿见？",
+     "en": "Where will they meet tomorrow?",
+     "opts": [
+      "饭馆门口",
+      "学校门口",
+      "女的家",
+      "男的家"
+     ],
+     "line": 6
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p3-reunion",
+   "level": 3,
+   "title": "Old classmates meet",
+   "scene": "Two old classmates run into each other.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "小明！我们三年没见面了吧？",
+     "en": "Xiaoming! We haven't seen each other for three years, have we?"
+    },
+    {
+     "s": "男",
+     "zh": "是啊！你一点儿也没变。你现在在做什么？",
+     "en": "That's right! You haven't changed a bit. What are you doing now?"
+    },
+    {
+     "s": "女",
+     "zh": "我现在是老师，在一个学校教汉语。开学已经两个星期了，我每天都很忙。",
+     "en": "I'm a teacher now, teaching Chinese at a school. School started two weeks ago, and I'm busy every day."
+    },
+    {
+     "s": "男",
+     "zh": "做老师累吗？",
+     "en": "Is being a teacher tiring?"
+    },
+    {
+     "s": "女",
+     "zh": "有点儿累，但是学生们又聪明又可爱。在工作上，同事们也给了我很多帮助。",
+     "en": "A bit, but the students are clever and lovely. At work, my colleagues have helped me a lot too."
+    },
+    {
+     "s": "男",
+     "zh": "真好。走，今天我请客，你想吃什么就吃什么。",
+     "en": "That's great. Come on, it's on me today. Eat whatever you like."
+    },
+    {
+     "s": "女",
+     "zh": "那我们去吃饺子吧！",
+     "en": "Then let's go and have dumplings!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "他们多长时间没见面了？",
+     "en": "How long haven't they seen each other?",
+     "opts": [
+      "三年",
+      "两年",
+      "两个星期",
+      "三个月"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "女的现在做什么工作？",
+     "en": "What does the woman do now?",
+     "opts": [
+      "老师",
+      "医生",
+      "学生",
+      "服务员"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的觉得她的学生怎么样？",
+     "en": "What does the woman think of her students?",
+     "opts": [
+      "又聪明又可爱",
+      "又累又忙",
+      "不太认真",
+      "有点儿难教"
+     ],
+     "line": 4
+    },
+    {
+     "zh": "他们要去吃什么？",
+     "en": "What are they going to eat?",
+     "opts": [
+      "饺子",
+      "面条",
+      "米饭",
+      "鱼"
+     ],
+     "line": 6
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p3-history",
+   "level": 3,
+   "title": "A book about history",
+   "scene": "A man asks a woman about the book she is reading.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你在看什么书？",
+     "en": "What book are you reading?"
+    },
+    {
+     "s": "女",
+     "zh": "一本关于中国历史的书。这本书不但很有意思，而且不太难。",
+     "en": "A book about Chinese history. It's not only interesting, it's also not too hard."
+    },
+    {
+     "s": "男",
+     "zh": "你看了多少了？",
+     "en": "How much have you read?"
+    },
+    {
+     "s": "女",
+     "zh": "才看了两三页，我昨天太累了。",
+     "en": "Only two or three pages. I was too tired yesterday."
+    },
+    {
+     "s": "男",
+     "zh": "这本书我明天要给朋友，你看得完吗？",
+     "en": "I have to give this book to a friend tomorrow. Can you finish it?"
+    },
+    {
+     "s": "女",
+     "zh": "着急什么啊？我今天晚上就能看完。",
+     "en": "What's the rush? I can finish it tonight."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那你看完了告诉我。",
+     "en": "All right, tell me when you have finished it."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的在看什么书？",
+     "en": "What book is the woman reading?",
+     "opts": [
+      "关于历史的书",
+      "关于音乐的书",
+      "关于电影的书",
+      "关于数学的书"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的觉得这本书怎么样？",
+     "en": "What does the woman think of the book?",
+     "opts": [
+      "有意思，不太难",
+      "有意思，但是很难",
+      "没意思，但是不难",
+      "太长了"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "女的看了多少页？",
+     "en": "How many pages has the woman read?",
+     "opts": [
+      "两三页",
+      "二三十页",
+      "一半",
+      "一页也没看"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的打算什么时候看完？",
+     "en": "When does the woman plan to finish it?",
+     "opts": [
+      "今天晚上",
+      "明天早上",
+      "下个星期",
+      "明天晚上"
+     ],
+     "line": 5
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p4-survey",
+   "level": 4,
+   "title": "Shopping survey",
+   "scene": "Two colleagues talk about the results of a survey.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你看了这次的调查结果吗？",
+     "en": "Have you seen the results of this survey?"
+    },
+    {
+     "s": "男",
+     "zh": "看了。与去年相比，在网上买东西的人多了很多。",
+     "en": "Yes. Compared with last year, many more people shop online."
+    },
+    {
+     "s": "女",
+     "zh": "对，三分之二的人每个月都在网上买衣服。",
+     "en": "Right: two out of every three people buy clothes online every month."
+    },
+    {
+     "s": "男",
+     "zh": "年轻人里，百分之九十的人都用手机付钱。",
+     "en": "Among young people, 90% pay with their phones."
+    },
+    {
+     "s": "女",
+     "zh": "现在谁不用手机啊？连我奶奶都会用。",
+     "en": "Who doesn't use a phone these days? Even my grandma can use one."
+    },
+    {
+     "s": "男",
+     "zh": "是啊，没有人不喜欢方便的东西。",
+     "en": "True, there's nobody who doesn't like convenience."
+    },
+    {
+     "s": "女",
+     "zh": "所以我们公司的所有商店都应该能用手机付钱。",
+     "en": "So all our company's shops should take phone payments."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "与去年相比，什么人多了？",
+     "en": "Compared with last year, what kind of people are there more of?",
+     "opts": [
+      "在网上买东西的人",
+      "去商店买东西的人",
+      "用电脑工作的人",
+      "不用手机的人"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "多少人每个月都在网上买衣服？",
+     "en": "How many people buy clothes online every month?",
+     "opts": [
+      "三分之二",
+      "三分之一",
+      "百分之九十",
+      "一半"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "年轻人里，多少人用手机付钱？",
+     "en": "Among young people, how many pay by phone?",
+     "opts": [
+      "百分之九十",
+      "百分之五十",
+      "三分之二",
+      "百分之九"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的觉得公司应该怎么做？",
+     "en": "What does the woman think the company should do?",
+     "opts": [
+      "所有商店都能用手机付钱",
+      "多开几家商店",
+      "再做一次调查",
+      "在网上卖衣服"
+     ],
+     "line": 6
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p4-hotel",
+   "level": 4,
+   "title": "A disappointing hotel",
+   "scene": "A couple check into a hotel room.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "这家酒店的房间真够小的。",
+     "en": "This hotel room is really quite small."
+    },
+    {
+     "s": "女",
+     "zh": "还大酒店呢，连热水都没有！",
+     "en": "Some big hotel this is. There isn't even any hot water!"
+    },
+    {
+     "s": "男",
+     "zh": "算了，我们只住一个晚上，有什么好生气的？",
+     "en": "Forget it, we're only staying one night. What's there to be angry about?"
+    },
+    {
+     "s": "女",
+     "zh": "你说得对。晚饭你想吃什么，说就是了。",
+     "en": "You're right. Whatever you want for dinner, just say it."
+    },
+    {
+     "s": "男",
+     "zh": "我有点儿累，不想出去。",
+     "en": "I'm a bit tired. I don't want to go out."
+    },
+    {
+     "s": "女",
+     "zh": "那我自己去吃了。",
+     "en": "Then I'll go and eat by myself."
+    },
+    {
+     "s": "男",
+     "zh": "好，你吃你的，我在房间里睡一会儿。",
+     "en": "OK, you go ahead and eat. I'll have a nap in the room."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的觉得房间怎么样？",
+     "en": "What does the man think of the room?",
+     "opts": [
+      "很小",
+      "很大",
+      "很干净",
+      "很安静"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "酒店里没有什么？",
+     "en": "What doesn't the hotel have?",
+     "opts": [
+      "热水",
+      "空调",
+      "电视",
+      "早饭"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "他们在这儿住多长时间？",
+     "en": "How long are they staying here?",
+     "opts": [
+      "一个晚上",
+      "两个晚上",
+      "一个星期",
+      "三天"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的打算做什么？",
+     "en": "What is the man going to do?",
+     "opts": [
+      "在房间里睡觉",
+      "出去吃饭",
+      "换一家酒店",
+      "去洗澡"
+     ],
+     "line": 6
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p4-sickmom",
+   "level": 4,
+   "title": "Going home to see Mum",
+   "scene": "A man tells a colleague that his mother is ill.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "听说你妈妈病了？",
+     "en": "I heard your mum is ill?"
+    },
+    {
+     "s": "男",
+     "zh": "是啊，她一个人在家。我说什么也得回去看看她。",
+     "en": "Yes, she's at home alone. Whatever happens, I have to go back and see her."
+    },
+    {
+     "s": "女",
+     "zh": "可是明天有一个很重要的会。",
+     "en": "But there's a very important meeting tomorrow."
+    },
+    {
+     "s": "男",
+     "zh": "我知道。经理说这个会我来也得来，不来也得来。",
+     "en": "I know. The manager says I have to come to this meeting, like it or not."
+    },
+    {
+     "s": "女",
+     "zh": "那你打算怎么办？",
+     "en": "So what are you going to do?"
+    },
+    {
+     "s": "男",
+     "zh": "我今天晚上先回家，明天早上再回来。现在只能走一步是一步了。",
+     "en": "I'll go home tonight and come back tomorrow morning. For now I can only take it one step at a time."
+    },
+    {
+     "s": "女",
+     "zh": "别太累了。医生让你休息你就休息，别不听。",
+     "en": "Don't wear yourself out. If the doctor tells you to rest, then rest. Don't ignore it."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的的妈妈怎么了？",
+     "en": "What's wrong with the man's mother?",
+     "opts": [
+      "病了",
+      "搬家了",
+      "来公司了",
+      "去旅游了"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "明天公司有什么事？",
+     "en": "What is happening at the company tomorrow?",
+     "opts": [
+      "一个重要的会",
+      "一个考试",
+      "一个晚会",
+      "经理要出差"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "男的打算什么时候回家？",
+     "en": "When is the man going home?",
+     "opts": [
+      "今天晚上",
+      "明天早上",
+      "明天晚上",
+      "开完会以后"
+     ],
+     "line": 5
+    },
+    {
+     "zh": "男的明天早上要做什么？",
+     "en": "What will the man do tomorrow morning?",
+     "opts": [
+      "回来开会",
+      "在家照顾妈妈",
+      "去医院",
+      "去看医生"
+     ],
+     "line": [
+      3,
+      5
+     ]
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p4-newcar",
+   "level": 4,
+   "title": "Buying a car",
+   "scene": "A woman asks a man whether he wants a car like his brother.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你哥哥买了一辆新车，你也想买吗？",
+     "en": "Your brother bought a new car. Do you want to buy one too?"
+    },
+    {
+     "s": "男",
+     "zh": "他是他，我是我。我觉得坐地铁就很好。",
+     "en": "He is him and I am me. I think taking the metro is fine."
+    },
+    {
+     "s": "女",
+     "zh": "可是你每天上班要一个多小时。",
+     "en": "But it takes you over an hour to get to work every day."
+    },
+    {
+     "s": "男",
+     "zh": "这倒是。",
+     "en": "That's true."
+    },
+    {
+     "s": "女",
+     "zh": "而且车也不太贵。",
+     "en": "And a car isn't very expensive."
+    },
+    {
+     "s": "男",
+     "zh": "那好吧，买就买吧。",
+     "en": "All right then, if I am buying, I am buying."
+    },
+    {
+     "s": "女",
+     "zh": "买了车以后，一切都会方便很多。",
+     "en": "Once you have a car, everything will be much easier."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的家里谁买了新车？",
+     "en": "Who in the man's family bought a new car?",
+     "opts": [
+      "哥哥",
+      "爸爸",
+      "妈妈",
+      "姐姐"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "男的现在怎么上班？",
+     "en": "How does the man get to work now?",
+     "opts": [
+      "坐地铁",
+      "开车",
+      "坐公共汽车",
+      "走路"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的每天上班要多长时间？",
+     "en": "How long does the man spend getting to work every day?",
+     "opts": [
+      "一个多小时",
+      "半个小时",
+      "两个小时",
+      "二十分钟"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "最后男的决定怎么样？",
+     "en": "What does the man decide in the end?",
+     "opts": [
+      "买车",
+      "不买车",
+      "和哥哥一起开车",
+      "换工作"
+     ],
+     "line": 5
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p5-examnight",
+   "level": 5,
+   "title": "The night before the exam",
+   "scene": "A mother finds her son still studying late at night.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你怎么还在熬夜？看你累的，快去休息吧。",
+     "en": "Why are you still up so late? Look how tired you are. Go and rest."
+    },
+    {
+     "s": "男",
+     "zh": "明天就要考试了，这道题我怎么也做不出来。",
+     "en": "The exam is tomorrow and I just can't solve this problem however I try."
+    },
+    {
+     "s": "女",
+     "zh": "急什么急？离考试还有十几个小时呢。",
+     "en": "What's the hurry? There are still more than ten hours before the exam."
+    },
+    {
+     "s": "男",
+     "zh": "这几天我没日没夜地复习，可是还是很紧张。",
+     "en": "I've been revising day and night these past few days, but I'm still nervous."
+    },
+    {
+     "s": "女",
+     "zh": "不管怎么说，健康最重要。你先睡觉，明天早上再看。",
+     "en": "Whatever the case, health comes first. You sleep now and look at it again tomorrow morning."
+    },
+    {
+     "s": "男",
+     "zh": "好吧，那我听您的。",
+     "en": "All right, I'll do as you say."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的明天要做什么？",
+     "en": "What does the man have tomorrow?",
+     "opts": [
+      "考试",
+      "面试",
+      "上课",
+      "比赛"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "离考试还有多长时间？",
+     "en": "How long is it until the exam?",
+     "opts": [
+      "十几个小时",
+      "一个星期",
+      "两天",
+      "一个小时"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "这几天男的怎么样？",
+     "en": "How has the man been these past few days?",
+     "opts": [
+      "一直在复习",
+      "一直在睡觉",
+      "生病了",
+      "在玩儿游戏"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的让男的怎么做？",
+     "en": "What does the woman tell the man to do?",
+     "opts": [
+      "先睡觉，明天早上再看",
+      "继续做题",
+      "去问老师",
+      "不要考试了"
+     ],
+     "line": 4
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p5-concert",
+   "level": 5,
+   "title": "Free concert tickets",
+   "scene": "A man invites a friend to a concert.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "我朋友给了我两张今天晚上音乐会的票，免费的，一起去吧？",
+     "en": "A friend gave me two free tickets to a concert tonight. Shall we go together?"
+    },
+    {
+     "s": "女",
+     "zh": "好啊，不看白不看！",
+     "en": "Sure, it would be a waste not to go!"
+    },
+    {
+     "s": "男",
+     "zh": "那我们六点半在门口见。",
+     "en": "Then let's meet at the entrance at half past six."
+    },
+    {
+     "s": "女",
+     "zh": "这么难买的票你都能拿到，真有你的！",
+     "en": "You managed to get tickets this hard to buy. You're amazing!"
+    },
+    {
+     "s": "男",
+     "zh": "哈哈，运气好。",
+     "en": "Ha, just good luck."
+    },
+    {
+     "s": "女",
+     "zh": "我得想想穿什么。想来想去，还是穿那条红裙子吧。",
+     "en": "I'll have to think about what to wear. After going back and forth, I'll wear that red skirt."
+    },
+    {
+     "s": "男",
+     "zh": "你说走就走，我还没准备好呢！",
+     "en": "You're ready to go just like that, and I'm not even ready yet!"
+    }
+   ],
+   "qs": [
+    {
+     "zh": "票是怎么来的？",
+     "en": "Where did the tickets come from?",
+     "opts": [
+      "朋友给的",
+      "男的买的",
+      "女的买的",
+      "公司发的"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "音乐会是什么时候？",
+     "en": "When is the concert?",
+     "opts": [
+      "今天晚上",
+      "明天晚上",
+      "这个周末",
+      "下个星期"
+     ],
+     "line": 0
+    },
+    {
+     "zh": "他们几点见面？",
+     "en": "What time will they meet?",
+     "opts": [
+      "六点半",
+      "七点",
+      "六点",
+      "七点半"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的打算穿什么？",
+     "en": "What is the woman going to wear?",
+     "opts": [
+      "红裙子",
+      "白裙子",
+      "红衬衫",
+      "黑裤子"
+     ],
+     "line": 5
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p5-dinnerbill",
+   "level": 5,
+   "title": "Who pays for dinner",
+   "scene": "Two old friends finish dinner at a restaurant.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "这顿饭我来付吧。",
+     "en": "Let me pay for this meal."
+    },
+    {
+     "s": "男",
+     "zh": "什么钱不钱的，我们是老朋友了！",
+     "en": "Forget about money, we're old friends!"
+    },
+    {
+     "s": "女",
+     "zh": "那好吧。今天晚上大家有说有笑的，真开心。",
+     "en": "All right then. Everyone was chatting and laughing tonight. It was so much fun."
+    },
+    {
+     "s": "男",
+     "zh": "是啊，这家店的菜也好吃极了。",
+     "en": "Yes, and the food here was delicious."
+    },
+    {
+     "s": "女",
+     "zh": "下次我请你，你用不着跟我客气。",
+     "en": "Next time it's my treat, and you don't need to be polite with me."
+    },
+    {
+     "s": "男",
+     "zh": "好，那改天见。",
+     "en": "OK, see you another day."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "谁付了这顿饭的钱？",
+     "en": "Who paid for the meal?",
+     "opts": [
+      "男的",
+      "女的",
+      "他们一起付",
+      "他们的朋友"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "他们是什么关系？",
+     "en": "What is their relationship?",
+     "opts": [
+      "老朋友",
+      "同事",
+      "夫妻",
+      "同学"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的觉得这家店的菜怎么样？",
+     "en": "What did the man think of the food here?",
+     "opts": [
+      "非常好吃",
+      "一般",
+      "太贵了",
+      "有点儿咸"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "女的说下次怎么样？",
+     "en": "What does the woman say about next time?",
+     "opts": [
+      "她请男的",
+      "男的请她",
+      "一起付钱",
+      "换一家店"
+     ],
+     "line": 4
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p5-interview",
+   "level": 5,
+   "title": "Waiting for an interview",
+   "scene": "A man sees a woman pacing outside an office.",
+   "lines": [
+    {
+     "s": "男",
+     "zh": "你怎么在门口走来走去的？",
+     "en": "Why are you pacing up and down by the door?"
+    },
+    {
+     "s": "女",
+     "zh": "我等一会儿要面试，紧张得很。坐也不是，站也不是。",
+     "en": "I have an interview in a moment and I'm very nervous. I can't sit still and I can't stand still."
+    },
+    {
+     "s": "男",
+     "zh": "别紧张。今天够冷的，进去等吧。",
+     "en": "Don't be nervous. It's pretty cold today, go in and wait."
+    },
+    {
+     "s": "女",
+     "zh": "好。我选这家公司，一来离家近，二来待遇也不错。",
+     "en": "OK. I picked this company because, first, it's close to home, and second, the pay and benefits are good too."
+    },
+    {
+     "s": "男",
+     "zh": "那你一定能成功。",
+     "en": "Then you'll definitely succeed."
+    },
+    {
+     "s": "女",
+     "zh": "谢谢。好是它，坏也是它，我就选它了。",
+     "en": "Thanks. For better or worse, it's the one I've picked."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "女的为什么在门口？",
+     "en": "Why is the woman at the door?",
+     "opts": [
+      "她要面试",
+      "她在等朋友",
+      "她找不到办公室",
+      "她来送东西"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "今天天气怎么样？",
+     "en": "What's the weather like today?",
+     "opts": [
+      "很冷",
+      "很热",
+      "下雨了",
+      "很舒服"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "女的为什么选这家公司？",
+     "en": "Why did the woman choose this company?",
+     "opts": [
+      "离家近，待遇不错",
+      "工作很轻松",
+      "朋友在这儿工作",
+      "公司很有名"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "男的让女的做什么？",
+     "en": "What does the man tell the woman to do?",
+     "opts": [
+      "进去等",
+      "回家",
+      "明天再来",
+      "多穿点儿衣服"
+     ],
+     "line": 2
+    }
+   ],
+   "pending": true
+  },
+  {
+   "id": "p5-twokids",
+   "level": 5,
+   "title": "Two kids at home",
+   "scene": "Two parents chat about their children.",
+   "lines": [
+    {
+     "s": "女",
+     "zh": "你家的两个孩子长得真快！",
+     "en": "Your two kids are growing so fast!"
+    },
+    {
+     "s": "男",
+     "zh": "是啊，哥哥现在高我一头了。",
+     "en": "Yes, the older one is now a head taller than me."
+    },
+    {
+     "s": "女",
+     "zh": "不得了！他才十五岁吧？",
+     "en": "Wow! He's only fifteen, isn't he?"
+    },
+    {
+     "s": "男",
+     "zh": "对。可是这两个孩子大的大，小的小，每天都吵架。",
+     "en": "Right. But the two of them, one big and one small, argue every day."
+    },
+    {
+     "s": "女",
+     "zh": "那你怎么办？",
+     "en": "So what do you do?"
+    },
+    {
+     "s": "男",
+     "zh": "打也打不得，说也说不得，只能让他们自己解决。",
+     "en": "I can't hit them and I can't scold them. I can only let them sort it out themselves."
+    },
+    {
+     "s": "女",
+     "zh": "我家也一样。在我家，孩子妈妈说什么就是什么。",
+     "en": "Same in my house. At home, whatever the kids' mum says goes."
+    },
+    {
+     "s": "男",
+     "zh": "没办法，孩子就是这样。",
+     "en": "Nothing to be done. That is just what kids are like."
+    }
+   ],
+   "qs": [
+    {
+     "zh": "男的的大孩子怎么样？",
+     "en": "What about the man's older child?",
+     "opts": [
+      "比男的高",
+      "比男的矮",
+      "和男的一样高",
+      "比弟弟矮"
+     ],
+     "line": 1
+    },
+    {
+     "zh": "男的的大孩子多大了？",
+     "en": "How old is the man's older child?",
+     "opts": [
+      "十五岁",
+      "十岁",
+      "十八岁",
+      "十二岁"
+     ],
+     "line": 2
+    },
+    {
+     "zh": "两个孩子每天怎么样？",
+     "en": "What do the two children do every day?",
+     "opts": [
+      "吵架",
+      "一起学习",
+      "一起玩儿",
+      "帮妈妈做饭"
+     ],
+     "line": 3
+    },
+    {
+     "zh": "在女的家，谁说了算？",
+     "en": "Who has the final say in the woman's home?",
+     "opts": [
+      "孩子的妈妈",
+      "孩子的爸爸",
+      "孩子",
+      "奶奶"
+     ],
+     "line": 6
+    }
+   ],
+   "pending": true
   }
  ]
 }

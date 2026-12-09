@@ -258,3 +258,21 @@ T 没说 | 男的每天开车上班。 = The man drives to work every day.
 O | 女的问新工作怎么样。 = The woman asks how the new job is. | 男的说同事们很热情。 = The man says the colleagues are warm. | 女的让他坚持一下。 = The woman tells him to keep at it.
 N 3 | 我已经习惯了。 = I am used to it already. | 新工作怎么样？ = How is the new job? | 公司离我家很近。 = The company is close to my home.
 I 6 | 女的觉得男的以后会怎么样？ = What does the woman think will happen? | 会习惯的 | 会换工作 | 会搬家 | 会生病
+
+# ---- grammar coverage (8 Dec 2026): blocks for the new passages ----
+
+== p3-reunion
+T 对 2 | 女的现在是老师。 = The woman is a teacher now.
+T 错 2 | 学校下个星期开学。 = School starts next week.
+T 没说 | 男的也是老师。 = The man is a teacher too.
+O | 他们说三年没见面了。 = They say they have not met for three years. | 女的说她的学生又聪明又可爱。 = The woman says her students are clever and lovely. | 男的说今天他请客。 = The man says dinner is on him today.
+N 4 | 我们三年没见面了。 = We have not seen each other for three years. | 我不是老师，我是医生。 = I am not a teacher; I am a doctor. | 你现在在做什么？ = What are you doing now?
+I 0,1 | 他们见面的时候怎么样？ = How are they when they meet? | 很高兴 | 很难过 | 很生气 | 很累
+
+== p3-history
+T 对 1 | 女的觉得这本书不太难。 = The woman thinks the book is not too hard.
+T 错 3 | 女的已经看了一半了。 = The woman has already read half of it.
+T 没说 | 这本书是女的买的。 = The woman bought the book.
+O | 女的说这本书是关于中国历史的。 = The woman says the book is about Chinese history. | 男的说他明天要把书给朋友。 = The man says he has to give the book to a friend tomorrow. | 女的说她今天晚上就能看完。 = The woman says she can finish it tonight.
+N 5 | 一本关于中国历史的书。 = A book about Chinese history. | 我已经看完了，昨天就看完了。 = I have finished it; I finished it yesterday. | 你看了多少了？ = How much have you read?
+I 4,5 | 女的觉得男的怎么样？ = What does the woman think of the man? | 太着急了 | 太累了 | 不喜欢看书 | 很有意思

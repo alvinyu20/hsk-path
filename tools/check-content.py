@@ -196,7 +196,8 @@ def meaning_checks(zh, en):
     if '俩' in z:
         zvals.add(2)         # 俩 = 两个
     for m in re.finditer(r'([零一二两三四五六七八九十百千]+)分之([零一二两三四五六七八九十百千]+)', zc):
-        zvals.add(parse_cn(m.group(1)))      # 三分之一: both numbers count (the English says "one third")
+        if m.group(1) != '百':                # 百分之九十 is 90%: only the 90 counts (百 alone read as 0, 8 Dec)
+            zvals.add(parse_cn(m.group(1)))      # 三分之一: both numbers count (the English says "one third")
         zvals.add(parse_cn(m.group(2)))
     zc = re.sub(r'([零一二两三四五六七八九十百千]+)分之([零一二两三四五六七八九十百千]+)', 'XXX', zc)
     zord = set()

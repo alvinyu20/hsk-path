@@ -241,6 +241,10 @@ class Engine:
             elif (t == '了' and len(parts) >= 2 and parts[-1][0] == 'w' and parts[-1][1] == '得' and parts[-2][0] == 'w'
                   and (ti + 1 >= len(toks) or toks[ti + 1] in P_MAP or toks[ti + 1] in ('吗', '呢', '吧'))):
                 parts.append(('w', t, 'liǎo'))        # verb + 得 + 了 at the end of a clause (吃得了吗, 做得了): "can", read liǎo
+            elif (t == '得' and len(parts) >= 2 and parts[-1][0] == 'w' and parts[-1][1] == '不' and parts[-2][0] == 'w'
+                  and (ti + 1 >= len(toks) or toks[ti + 1] in P_MAP)):
+                parts[-1] = ('w', '不', 'bu')
+                parts.append(('w', t, 'dé'))          # verb + 不得 at the end of a clause (错不得, 打也打不得 = must not): bu dé, not bù de (8 Dec)
             elif t == '着' and len(parts) >= 2 and parts[-1][0] == 'w' and parts[-1][1] in ('不', '得') and parts[-2][0] == 'w':
                 parts.append(('w', t, 'zháo'))        # verb + 不/得 + 着 (睡不着, 找不着, 睡得着): "can / cannot", read zháo, not zhe
             else:
@@ -454,6 +458,8 @@ class Engine:
             nxt_tone = tone_of(nxt[2]) if nxt and nxt[0] == 'w' else 0
             prev = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
             if p[1] == '不':
+                if p[2] == 'bu':
+                    continue                   # a light 不 set by a rule above (错不得 cuò bu dé) stays light
                 parts[i] = ('w', p[1], 'bú' if nxt_tone == 4 else 'bù')
             elif prev and nxt and nxt[0] == 'w' and prev == nxt[1] and prev in V1V_VERBS:
                 parts[i] = ('w', p[1], 'yi')   # V一V (走一走, 看一看): the 一 is light; not 一个一个 or 一天一天 (个, 天 are not verbs)

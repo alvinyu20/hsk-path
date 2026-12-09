@@ -2885,7 +2885,7 @@ window.HSK5_SPEAK = {
     },
     {
      "zh": "今天他过生日，打也打不得，骂也骂不得。",
-     "py": "Jīntiān tā guò shēngrì, dǎ yě dǎ bù de, mà yě mà bù de.",
+     "py": "Jīntiān tā guò shēngrì, dǎ yě dǎ bu dé, mà yě mà bu dé.",
      "en": "It is his birthday today; I must not hit him and must not scold him."
     },
     {

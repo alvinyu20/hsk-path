@@ -196,3 +196,13 @@ T 没说 | 猫昨天没吃饭。 = The cat did not eat yesterday.
 O | 女的问男的看见她的猫了吗。 = The woman asks if the man has seen her cat. | 女的看了她的衣服里。 = The woman looks in her clothes. | 他们知道猫在车里。 = They find out the cat is in the car.
 N 3 | 我看见了，它在桌子下边。 = I saw it. It is under the table. | 你看见我的猫了吗？ = Have you seen my cat? | 它在房间里。 = It is in the room.
 I 6 | 女的现在怎么样？ = How is the woman now? | 很高兴 | 生病了 | 很忙 | 很冷
+
+# ---- grammar coverage (8 Dec 2026): blocks for the new passages ----
+
+== p1-cold
+T 对 2 | 今天很冷。 = It is cold today.
+T 错 6 | 女的说男的可以喝冷水。 = The woman says the man can drink cold water.
+T 没说 | 男的明天去学校。 = The man is going to school tomorrow.
+O | 男的说要去学校找朋友。 = The man says he is going to school to see a friend. | 女的说今天不要去学校。 = The woman says not to go to school today. | 男的问能不能喝冷水。 = The man asks if he can drink cold water.
+N 2 | 我去学校找朋友。 = I am going to school to see a friend. | 你去医院做什么？ = What are you going to the hospital for? | 你去哪儿？ = Where are you going?
+I 0,4 | 女的是男的的什么人？ = Who is the woman to the man? | 妈妈 | 老师 | 医生 | 朋友

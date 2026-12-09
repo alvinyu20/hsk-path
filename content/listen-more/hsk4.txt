@@ -485,3 +485,37 @@ T 没说 | 男的是公司的经理。 = The man is the company's manager.
 O | 女的给打印机加了纸。 = The woman puts paper in the printer. | 男的把里面的纸拿出来。 = The man takes the sheet out. | 材料打出来了。 = The documents print.
 N 3 | 是不是没纸了？ = Is there no paper left? | 那你再加一点儿纸吧。 = Then you put some more paper in. | 我刚加的纸。 = I just put paper in.
 I 6 | 女的觉得男的怎么样？ = What does the woman think of the man? | 什么都会 | 什么都不会 | 太慢了 | 不爱帮忙
+
+# ---- grammar coverage (8 Dec 2026): blocks for the new passages ----
+
+== p4-survey
+T 对 3 | 年轻人里百分之九十的人用手机付钱。 = Among young people, 90% pay by phone.
+T 错 1 | 在网上买东西的人比去年少了。 = Fewer people shop online than last year.
+T 没说 | 女的的奶奶经常在网上买衣服。 = The woman's grandma often buys clothes online.
+O | 男的说在网上买东西的人多了。 = The man says more people shop online. | 女的说她奶奶也会用手机。 = The woman says even her grandma can use a phone. | 女的说公司的商店都应该能用手机付钱。 = The woman says all the company's shops should take phone payments.
+N 4 | 年轻人里，百分之九十的人都用手机付钱。 = Among young people, 90% pay by phone. | 现在没有人用手机了。 = Nobody uses phones any more. | 你看了这次的调查结果吗？ = Have you seen the results of this survey?
+I 0,6 | 他们最可能在做什么？ = What are they most likely doing? | 谈公司的工作 | 在商店买衣服 | 给奶奶打电话 | 在网上找工作
+
+== p4-hotel
+T 对 1 | 酒店里没有热水。 = There is no hot water in the hotel.
+T 错 2 | 他们要在这儿住一个星期。 = They are staying here for a week.
+T 没说 | 女的想换一家酒店。 = The woman wants to change hotels.
+O | 男的说房间很小。 = The man says the room is small. | 女的说酒店连热水都没有。 = The woman says the hotel does not even have hot water. | 女的自己去吃晚饭。 = The woman goes to dinner by herself.
+N 6 | 这家酒店的房间真够小的。 = This hotel room is really small. | 好，我们一起出去吃饭吧，我一点儿也不累。 = OK, let's go out to eat together; I am not tired at all. | 那我自己去吃了。 = Then I will go and eat by myself.
+I 1,2 | 女的现在心情怎么样？ = How does the woman feel now? | 有点儿生气 | 很高兴 | 很累 | 很害怕
+
+== p4-sickmom
+T 对 1 | 男的的妈妈一个人在家。 = The man's mother is at home alone.
+T 错 3 | 经理说男的明天可以不来开会。 = The manager says the man does not have to come to the meeting tomorrow.
+T 没说 | 女的也要回家看妈妈。 = The woman is going home to see her mother too.
+O | 男的说他妈妈病了。 = The man says his mother is ill. | 男的说经理让他一定来开会。 = The man says the manager insists he come to the meeting. | 女的让男的别太累了。 = The woman tells the man not to wear himself out.
+N 5 | 我说什么也得回去看看她。 = Whatever happens, I have to go back and see her. | 我明天不去开会了，经理说没关系。 = I am not going to the meeting tomorrow; the manager says it is fine. | 听说你妈妈病了？ = I heard your mum is ill?
+I 2,3 | 男的现在遇到了什么问题？ = What problem does the man have? | 照顾妈妈和开会都很重要 | 找不到工作 | 不想去开会 | 和经理关系不好
+
+== p4-newcar
+T 对 2 | 男的每天上班要一个多小时。 = It takes the man over an hour to get to work every day.
+T 错 1 | 男的想和哥哥一样买车。 = The man wants to buy a car like his brother.
+T 没说 | 女的每天开车上班。 = The woman drives to work every day.
+O | 女的说男的的家人买了新车。 = The woman says someone in the man's family bought a new car. | 男的说坐地铁就很好。 = The man says the metro is fine. | 男的决定买车。 = The man decides to buy a car.
+N 5 | 他是他，我是我。 = He is him and I am me. | 我哥哥没有车。 = My brother does not have a car. | 你也想买吗？ = Do you want to buy one too?
+I 1,5 | 男的的想法有什么变化？ = How does the man change his mind? | 开始不想买车，后来决定买 | 开始想买车，后来不想买了 | 一直想买车 | 一直不想买车

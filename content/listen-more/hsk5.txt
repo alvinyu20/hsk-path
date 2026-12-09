@@ -472,3 +472,45 @@ T 没说 | 那辆车是男的新买的。 = The man has just bought that car.
 O | 男的知道女的也住在这个小区。 = The man learns she lives on the estate too. | 他们说好一起开车上班。 = They agree to drive to work together. | 明天早上在小区门口见。 = They meet at the gate tomorrow morning.
 N 4 | 你每天怎么上班？ = How do you get to work every day? | 我也是坐地铁上班。 = I take the metro to work too. | 我住在五号楼。 = I live in Building 5.
 I 4 | 男的为什么让女的坐他的车？ = Why does the man offer the woman a ride in his car? | 他们正好一路 | 女的给他钱 | 他想要一杯咖啡 | 地铁坏了
+
+# ---- grammar coverage (8 Dec 2026): blocks for the new passages ----
+
+== p5-examnight
+T 对 3 | 男的这几天一直在复习。 = The man has been revising these past few days.
+T 错 2 | 离考试只有一个小时了。 = The exam is only an hour away.
+T 没说 | 男的明天要考数学。 = The man has a maths exam tomorrow.
+O | 女的看到男的还没睡。 = The woman sees the man is still not asleep. | 男的说有一道题做不出来。 = The man says he cannot solve one problem. | 男的同意先去睡觉。 = The man agrees to go to sleep first.
+N 4 | 急什么急？离考试还有十几个小时呢。 = What's the hurry? There are still more than ten hours to go. | 那你别睡了，今天晚上一定要做完。 = Then don't sleep; you must finish it tonight. | 你怎么还在熬夜？ = Why are you still up so late?
+I 0,4 | 女的最可能是男的的什么人？ = Who is the woman most likely to be to the man? | 妈妈 | 老师 | 同学 | 医生
+
+== p5-concert
+T 对 0 | 票是免费的。 = The tickets are free.
+T 错 0 | 音乐会在明天晚上。 = The concert is tomorrow evening.
+T 没说 | 女的以前去过这个音乐会。 = The woman has been to this concert before.
+O | 男的说朋友给了他两张票。 = The man says a friend gave him two tickets. | 他们说好六点半在门口见。 = They agree to meet at the entrance at half past six. | 女的决定穿红裙子。 = The woman decides to wear the red skirt.
+N 3 | 好啊，不看白不看！ = Sure, it would be a waste not to go! | 这票太贵了，我不想去。 = The tickets are too expensive; I don't want to go. | 一起去吧？ = Shall we go together?
+I 1,3 | 女的听到男的的邀请以后，心情怎么样？ = How does the woman feel about the invitation? | 很高兴 | 很失望 | 很生气 | 很担心
+
+== p5-dinnerbill
+T 对 2 | 今天晚上大家很开心。 = Everyone had a good time tonight.
+T 错 3 | 男的觉得这家店的菜不好吃。 = The man thinks the food here is not good.
+T 没说 | 他们常常来这家店。 = They often come to this restaurant.
+O | 女的说这顿饭她来付。 = The woman says she will pay for the meal. | 男的说他们是老朋友，不用说钱。 = The man says they are old friends, so there is no need to talk about money. | 女的说下次她请男的。 = The woman says next time it is her treat.
+N 4 | 这顿饭我来付吧。 = Let me pay for this meal. | 这家店的菜一点儿也不好吃。 = The food here is not good at all. | 什么钱不钱的，我们是老朋友了！ = Forget the money, we are old friends!
+I 0,1 | 他们最可能在哪儿？ = Where are they most likely to be? | 饭店 | 商店 | 银行 | 公司
+
+== p5-interview
+T 对 1 | 女的等一会儿要面试。 = The woman has an interview in a moment.
+T 错 3 | 这家公司离女的家很远。 = The company is far from the woman's home.
+T 没说 | 男的也在这家公司工作。 = The man works at this company too.
+O | 男的问女的为什么走来走去。 = The man asks why the woman is pacing. | 男的让女的进去等。 = The man tells the woman to go in and wait. | 女的说了她为什么选这家公司。 = The woman explains why she chose this company.
+N 3 | 我等一会儿要面试，紧张得很。 = I have an interview in a moment and I am very nervous. | 今天一点儿也不冷，我在外边等吧。 = It is not cold at all today; I will wait outside. | 你怎么在门口走来走去的？ = Why are you pacing by the door?
+I 0,1 | 女的现在心情怎么样？ = How does the woman feel now? | 很紧张 | 很生气 | 很失望 | 很轻松
+
+== p5-twokids
+T 对 3 | 两个孩子每天都吵架。 = The two children argue every day.
+T 错 2 | 男的的大孩子今年二十岁。 = The man's older child is twenty this year.
+T 没说 | 女的家也有两个孩子。 = The woman also has two children.
+O | 男的说哥哥比他高一头。 = The man says his older son is a head taller than him. | 男的说两个孩子每天吵架。 = The man says the two children argue every day. | 女的说在她家孩子妈妈说了算。 = The woman says the kids' mum has the final say in her house.
+N 5 | 哥哥现在高我一头了。 = The older one is now a head taller than me. | 他们不吵架，每天都一起学习。 = They don't argue; they study together every day. | 那你怎么办？ = So what do you do?
+I 3,5 | 男的对孩子们吵架是什么态度？ = How does the man feel about the children arguing? | 没办法，让他们自己解决 | 很生气，每天都打他们 | 一点儿也不担心 | 觉得是女的的问题

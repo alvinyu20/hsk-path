@@ -63,6 +63,8 @@ EAR_MASK = {            # uses of the word that are not this lesson's meaning; m
     'g5-82': [r'给(?=您|你|我|他|她|它|我们|你们|他们|对方)'],                                              # 退给您: 给 + the person who gets it, not 给 + verb
     'g1-neg': [r'不(?=好意思|客气|错|用谢)', r'(能|是|会|要|好|行|对)不\1'],                                                                           # 还是 = or / still is (its own lesson)
     'g2-25': [r'(?<=[下上这那每])次'],
+    'g4-69': [r'(请问|附近|你知道|这儿|那儿)哪儿有'],                                                   # 请问附近哪儿有超市？ is a real question, not a rhetorical one (8 Dec)
+    'g4-70': [r'(?<=会)不会(?=不)', r'(?<=能)不能(?=不)'],                                             # 会不会不高兴, 能不能不放: A-not-A + 不, not a double negative (8 Dec)
     'g3-65': [r'不(?=[但会能是要用得仅只敢可应该过太再])'],                                          # 不但不累, 会不会不高兴, 能不能不放: not 不A不B (8 Dec)                                                                    # 下次 = next time, not counting actions
 }
 EAR_ALSO = {            # signs the spotter misses that a point is in a line, so it is never a wrong option there
@@ -108,6 +110,8 @@ def heard_in(title, zh):
 def ear_ok(pid, zh, spot):
     if pid in EAR_NEVER:
         return False
+    if pid == 'g5-97' and not re.search(r'([一-鿿])来\1去[，,]?[一-鿿]{0,4}(还是|都是|都)', zh):
+        return False                                 # X来X去，还是… (thought it over, and still…), not plain pacing 走来走去, which is A来A去 (8 Dec)
     if pid not in EAR_MASK:
         return True
     if pid == 'g5-4' and zh.count('也好') < 2:   # …也好，…也好 needs both (对身体也好 = good for you too)
@@ -141,7 +145,8 @@ def gram_cands(p, spot, gpts):
         # a point whose match is part of a bigger pattern's match is not what the line shows (太贵了 is 太…了, not "了 at the end", 6 Dec)
         def size(sp): return (len(sp), sum(b - a for a, b in sp))
         def inside(sp, sp2): return any(a < d and c < b for a, b in sp for c, d in sp2)
-        mine = [pid for pid, sp in hits if not any(q != pid and inside(sp, sp2) and size(sp2) > size(sp) for q, sp2 in hits)]
+        # only a point of the same or a higher level, and not above the passage's level, can hide one (8 Dec: HSK 5 与…相比 hid HSK 4 相比; "question words" 谁…？ hid 谁不 (HSK 4), 急什么急 (HSK 5); 在 hid 住在)
+        mine = [pid for pid, sp in hits if not any(q != pid and inside(sp, sp2) and size(sp2) > size(sp) and (q not in gpts or pid not in gpts or gpts[pid]['level'] <= gpts[q]['level'] <= lv) for q, sp2 in hits)]
         cands += [(i, pid) for pid in mine if pid in gpts and gpts[pid]['level'] <= lv and ear_ok(pid, l['zh'], spot)]
         found_all.update(pid for pid, _ in hits if pid in gpts)
         found_all.update(q for q, rx in EAR_ALSO.items() if re.search(rx, l['zh']))
