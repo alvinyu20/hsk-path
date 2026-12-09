@@ -38,13 +38,13 @@ def stable(s):
 # Grammar by ear is stricter than the spotter (6 Dec, Alvin's pass): the answer must be THE pattern in the line, and no wrong option may be in it too.
 EAR_NEVER = {'g2-48'}   # topic first: not something you can pick out by ear
 EAR_MASK = {            # uses of the word that are not this lesson's meaning; masked before the point is looked for again
-    'g1-shi': [r'^是(?=[，。！])', r'是(?=[^，。！？]{1,10}的[，。！？])', r'不是[^，。！？]*，是',              # 是 = yes; 是…的; not A, (it's) B
+    'g1-shi': [r'^是(?=[，。！])', r'(?:^|(?<=[，。！？]))是(?=[啊呀])', r'是(?=[^，。！？]{1,10}的[，。！？])', r'不是[^，。！？]*，是',              # 是 = yes; 是…的; not A, (it's) B
                r'(?:(?<=特别)|(?<=尤其)|(?<=[就还可但要或总只于真老像正也]))是'],                                  # 特别是, 就是, 还是 … (other words)
     'g1-hen': [r'很(?=喜欢|想|爱|希望|要|会|能|可以|认识)'],                                             # 很 + a verb, not an adjective
     'g1-hui': [r'会(?!说|写|做|游泳|开|唱|跳|打|用|画|骑|读|一点|汉语|中文|英语|弹|修)'],                   # 会 = will, likely (不会晚的)
     'g1-he': [r'和(?=(我|你|他|她|朋友|家人|同学|妈妈|爸爸|老师)[一-鿿]{0,3}(一起|去|来|说|玩|吃|看|见|学|住))'],   # 和 = with
-    'g2-15': [r'就(?=是|在|这|那|我|你|他|她|它|们|要|一个|两|一点)'],                                    # 就 = exactly, right (there), only
-    'g1-le2': [r'了(?=吗|呢)'],   # (and a bare verb + 了 at the end, see le2_verb)
+    'g2-15': [r'就(?=是|在|这|那|我|你|他|她|它|们|要|一个|两|一点|[三四五六七八九十几百千万])'],                                    # 就 = exactly, right (there), only
+    'g1-le2': [r'了(?=吗|呢)', r'(?<=多久)了|(?<=多长时间)了', r'快[一-鿿]{1,6}了'],   # 你坚持多久了 = how long so far, not a change (8 Dec)   # (and a bare verb + 了 at the end, see le2_verb)
     'g1-measure': [r'[一两几](?=个(小时|月|星期|钟头))'],                                                   # 一个小时: a length of time                                                                       # 看见了吗: a done action, asked about
     'g1-yao': [r'要(?=[一两三四五六七八九十几半多][一-鿿]{0,3}(小时|分钟|天|星期|月|年|钟头))', r'要(?=多长|多久|多少时间)',   # 要一个小时 = it takes
                r'要(?![一两三四五六七八九十几这那个杯碗瓶本件张点什么吗。！？，])'],                                    # 要 + verb = need to, will (还要开会)
@@ -63,6 +63,11 @@ EAR_MASK = {            # uses of the word that are not this lesson's meaning; m
     'g5-82': [r'给(?=您|你|我|他|她|它|我们|你们|他们|对方)'],                                              # 退给您: 给 + the person who gets it, not 给 + verb
     'g1-neg': [r'不(?=好意思|客气|错|用谢)', r'(能|是|会|要|好|行|对)不\1'],                                                                           # 还是 = or / still is (its own lesson)
     'g2-25': [r'(?<=[下上这那每])次'],
+    'g1-de': [r'(?<=好)的(?=[，。！？,.!?]|$)', r'^的'],                                              # 好的 = OK, not belonging or describing (8 Dec)
+    'g2-38': [r'还没有(?=[一-鿿])'],                                                                     # 还没有座位 = there is no seat, not "not yet" (8 Dec)
+    'g3-6': [r'只要(?=[一二两三四五六七八九十几半0-9])'],                                                  # 只要半个小时 = only takes, not 只要…就 (8 Dec)
+    'g4-40': [r'(?<=[那这])倒是'],                                                                       # 那倒是 = that's true, not 却/倒 (8 Dec)
+    'g4-38': [r'有点儿(?=问题|事|钱|时间|东西)'],                                                        # 有点儿问题 = has a slight problem, not the adverb (8 Dec)
     'g4-69': [r'(请问|附近|你知道|这儿|那儿)哪儿有'],                                                   # 请问附近哪儿有超市？ is a real question, not a rhetorical one (8 Dec)
     'g4-70': [r'(?<=会)不会(?=不)', r'(?<=能)不能(?=不)'],                                             # 会不会不高兴, 能不能不放: A-not-A + 不, not a double negative (8 Dec)
     'g3-65': [r'不(?=[但会能是要用得仅只敢可应该过太再])'],                                          # 不但不累, 会不会不高兴, 能不能不放: not 不A不B (8 Dec)                                                                    # 下次 = next time, not counting actions
@@ -112,10 +117,25 @@ def ear_ok(pid, zh, spot):
         return False
     if pid == 'g5-97' and not re.search(r'([一-鿿])来\1去[，,]?[一-鿿]{0,4}(还是|都是|都)', zh):
         return False                                 # X来X去，还是… (thought it over, and still…), not plain pacing 走来走去, which is A来A去 (8 Dec)
+    if pid == 'g5-4' and zh.count('也好') < 2:   # …也好，…也好 needs both (对身体也好 = good for you too; this check sat below the early return until 8 Dec)
+        return False
+    if pid == 'g1-loc':                           # where things are: 在/从/到/往 + place, or place + 有/是/的 (8 Dec, Alvin: 外边下雪了 is not about position)
+        hit = spot.find(zh, only=['g1-loc'])
+        if not hit:
+            return False
+        a, b = hit[0][1][0][0], hit[0][1][-1][1]
+        if not (re.search(r'(在|从|到|往|去|回|放|住|坐|站)[一-鿿]{0,6}$', zh[max(0, a - 8):a]) or re.match(r'(有|是|的|放|坐|站|没有)', zh[b:])):
+            return False
+    if pid == 'g3-71' and not re.search(r'在[一-鿿]{0,6}(学习|工作|生活|方面|问题|过程|比赛|考试|心里|思想|经济|文化|历史|教育|技术|管理|社会|家庭|感情|时间)(上|中)', zh) and '中' not in ''.join(re.findall(r'在[一-鿿]{1,6}中', zh)):
+        return False                                 # 在…上 is the abstract one (在学习上), not literally on something (在飞机上) (8 Dec)
+    if pid == 'g5-93' and not re.search(r'([一-鿿])着也是\1着', zh):
+        return False                                 # X着也是X着 needs the verb twice (闲着也是闲着) (8 Dec)
+    if pid == 'g4-43' and not re.search(r'通过[一-鿿]{2,12}[，,]', zh):
+        return False                                 # 通过 = by means of (通过看电影，他…), not "pass" (考试又没有通过) (8 Dec)
+    if pid == 'g5-24' and not re.search(r'将(这|那|它|他|她|我|你|书|东西|门|窗|[一-鿿]{1,4}(放|送|交|带|拿|寄|改|变|分|翻译|写|告诉|看作|当作))', zh):
+        return False                                 # 将 = 把 (请将书放在桌子上), not the future 将 (列车将晚点) (8 Dec)
     if pid not in EAR_MASK:
         return True
-    if pid == 'g5-4' and zh.count('也好') < 2:   # …也好，…也好 needs both (对身体也好 = good for you too)
-        return False
     m = le2_verb(zh) if pid == 'g1-le2' else zh
     for rx in EAR_MASK[pid]:
         m = re.sub(rx, lambda x: '〇' * len(x.group()), m)
@@ -151,6 +171,32 @@ def gram_cands(p, spot, gpts):
         found_all.update(pid for pid, _ in hits if pid in gpts)
         found_all.update(q for q, rx in EAR_ALSO.items() if re.search(rx, l['zh']))
     return cands, found_all
+
+
+def next_opts(p, k, hand, extra=()):
+    """The 3 wrong lines of "what comes next" (8 Dec, Alvin: "the answer is very often the longest sentence"). The real next line was the longest
+    option in about 80% of items (hand-written wrong lines are short). Wrong lines may also be lines already heard, said again word for word
+    (they clash: they were already said). Each item gets a target rank for the answer by length (shortest, 2nd, 3rd, longest, spread evenly by
+    passage), and the wrong lines are picked to hit it: hand-written ones first, then repeats close to the answer's length."""
+    real = p['lines'][k]['zh']
+    n = lambda z: len(HAN.findall(z))
+    L = n(real)
+    seen = {o['zh'] for o in list(hand) + list(extra)} | {real}
+    rep = []
+    for j in range(k):
+        z = p['lines'][j]['zh']
+        if z not in seen and n(z) >= 4:
+            seen.add(z); rep.append({'zh': z, 'en': p['lines'][j]['en'], '_r': 1})
+    pool = [dict(o, _r=0) for o in list(hand) + list(extra)] + rep
+    want = stable(p['id'] + 'nrank') % 4
+    short = sorted([o for o in pool if n(o['zh']) < L], key=lambda o: (o['_r'], L - n(o['zh'])))
+    longx = sorted([o for o in pool if n(o['zh']) >= L], key=lambda o: (o['_r'], n(o['zh']) - L))
+    best = None
+    for r in sorted(range(4), key=lambda r: abs(r - want)):   # r = how many wrong lines are shorter than the answer
+        if len(short) >= r and len(longx) >= 3 - r:
+            best = short[:r] + longx[:3 - r]; break
+    out = best or hand
+    return [{'zh': o['zh'], 'en': o['en']} for o in out]
 
 
 GRAM_PER = 2   # grammar-by-ear questions every passage gets; then rounds go on (no cap, 8 Dec) while some passage can add an own-level point no passage asks yet. One try asks one: the point the person was asked least (app.js gearPick)
@@ -221,6 +267,11 @@ def main():
         else:
             for k in m: m[k]['_off'] = True
             more.update({k: dict(v) for k, v in m.items()})
+    xwrong = {}
+    for n in FILES:
+        pend, m, pr = listen_more.extra_wrong(n)
+        problems += pr
+        if listen_more.included(pend): xwrong.update(m)
     more_written = {n for n in FILES if os.path.exists(os.path.join(ROOT, 'content', 'listen-more', 'hsk%d.txt' % n))}
     for k in more:
         if not any(p.get('id') == k for p in src['passages']): problems.append('listen-more: no passage ' + k)
@@ -286,6 +337,9 @@ def main():
                     real = p['lines'][k]['zh']
                     o3 = m['next']['opts']
                     if len(o3) != 3 or len({o['zh'] for o in o3} | {real}) != 4: problems.append(w0 + ': N needs 3 different wrong lines')
+                    for o in xwrong.get(pid, []):
+                        if o['zh'] == real or o['zh'] in {x['zh'] for x in o3}: problems.append(w0 + ': a W line repeats the answer or an N line')
+                    o3 = next_opts(p, k, o3, xwrong.get(pid, []))
                     nx = {'at': k, 'opts': [{'zh': o['zh'], 'py': sent(o['zh']), 'en': o['en']} for o in o3]}
             infer = []
             for j, q in enumerate(m['infer']):

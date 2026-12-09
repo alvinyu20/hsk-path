@@ -1,0 +1,26 @@
+# pending
+# Longer wrong lines for "what comes next" (8 Dec 2026): each clashes with something already heard. tools/listen_more.py extra_wrong() says the format.
+
+== p1-food
+W 我们不吃米饭和鸡蛋了，我们想去商店。 = We are not having rice and eggs any more; we want to go to the shop.
+
+== p1-sick
+W 我没有生病，我今天很好，不想去医院。 = I am not ill. I am fine today and do not want to go to the hospital.
+
+== p1-movie
+W 我不想去电影院，星期天我想在家看书。 = I do not want to go to the cinema. On Sunday I want to read at home.
+
+== p1-dogs
+W 我家没有狗，有两只猫，一只大，一只小。 = There are no dogs at my home, there are two cats, one big and one small.
+
+== p1-lunch
+W 好，那我们都去学校里吃面条儿吧，你也很喜欢面条儿。 = OK, then let us both have noodles at school. You like noodles too.
+
+== p1-worklate
+W 我下班了，现在在家里，今天公司没有什么事，我不忙。 = I have finished work and am at home now. There was not much on at the company today, I am not busy.
+
+== p1-snow
+W 外边没有下雪，今天天气很热，我们去外边玩吧。 = It is not snowing outside. It is hot today, let us go and play outside.
+
+== p1-cat
+W 我看见你的猫了，它在桌子下边睡觉，你去看看吧。 = I saw your cat. It is sleeping under the table; go and have a look.

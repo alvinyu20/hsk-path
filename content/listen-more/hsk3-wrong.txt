@@ -1,0 +1,20 @@
+# pending
+# Longer wrong lines for "what comes next" (8 Dec 2026): each clashes with something already heard. tools/listen_more.py extra_wrong() says the format.
+
+== p3-weight
+W 我没有瘦，还胖了五公斤，最近每天晚上都吃很多米饭。 = I have not lost weight; I have put on five kilos. I eat a lot of rice every evening lately.
+
+== p3-maths
+W 我考得非常好，考了一百分，这次的数学题一点儿也不难。 = I did really well and got a hundred. The maths questions were not hard at all this time.
+
+== p3-running
+W 我从来不跑步，我最近瘦了是因为每天晚上都不吃饭。 = I never run. I have lost weight lately because I do not eat in the evening.
+
+== p3-university
+W 我没考上大学，明年我还要再考一次。 = I did not get into university. I will take the exam again next year.
+
+== p3-neighbour
+W 我们楼里没有来新邻居，你说的那个高高的男人是我哥哥。 = No new neighbour has moved into our building. The tall man you mean is my brother.
+
+== p3-panda
+W 大熊猫不在动物园里，那儿一个人也没有，我们回家吧。 = The pandas are not at the zoo and there is nobody there. Let us go home.

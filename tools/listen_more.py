@@ -87,5 +87,29 @@ def read(kind, level):
     return pending, out, probs
 
 
+def extra_wrong(level):
+    """content/listen-more/hskN-wrong.txt (8 Dec): more wrong lines for "what comes next", longer ones, so the real next line is not always the
+    longest option. Blocks: "== <passage id>" then "W <wrong line> = English" (each must clash with something already heard). A first line
+    "# pending" keeps the file off the site until its review. -> (pending, {id: [{zh, en}]}, problems)"""
+    path = os.path.join(ROOT, 'content', 'listen-more', 'hsk%d-wrong.txt' % level)
+    if not os.path.exists(path):
+        return False, {}, []
+    text = open(path, encoding='utf-8').read().split('\n')
+    pending = bool(text) and text[0].strip() == '# pending'
+    out, probs, cur = {}, [], None
+    for n, raw in enumerate(text, 1):
+        line = raw.strip()
+        where = '%s line %d' % (os.path.relpath(path, ROOT), n)
+        if not line or line.startswith('#'):
+            continue
+        if line.startswith('=='):
+            cur = line[2:].strip(); out.setdefault(cur, []); continue
+        if cur is None or not line.startswith('W '):
+            probs.append(where + ': expected "== id" or "W line = English"'); continue
+        p = _pair(line[2:], where, probs)
+        if p: out[cur].append(p)
+    return pending, out, probs
+
+
 def included(pending):
     return not pending or os.environ.get('SHANLU_PENDING') == '1'

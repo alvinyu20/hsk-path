@@ -1,0 +1,47 @@
+# pending
+# Longer wrong lines for "what comes next" (8 Dec 2026): each clashes with something already heard. tools/listen_more.py extra_wrong() says the format.
+
+== p4-checkup
+W 我上个月没去体检，我每天都去健身房运动，身体好得很。 = I did not have a check-up last month. I go to the gym every day and I am in great shape.
+
+== p4-meeting
+W 会议没有推迟，还是明天上午九点，在三楼的会议室开。 = The meeting has not been put off; it is still tomorrow at nine in the morning, in the third-floor meeting room.
+
+== p4-plastic
+W 你说得对，超市的袋子都是免费的，所以用一次就扔也没关系。 = You are right. The supermarket bags are free, so it does not matter if you throw them away after one use.
+
+== p4-forest
+W 那我们别去了，下雪的时候森林里一点儿也不漂亮，我也不喜欢森林。 = Then let us not go. The forest is not pretty at all when it snows, and I do not like forests anyway.
+
+== p4-lost-wallet
+W 我没有坐出租车，我是坐公共汽车去的医院，钱包也已经找到了。 = I did not take a taxi. I went to the hospital by bus, and I have already found my wallet.
+
+== p4-doctor
+W 你不发烧，也不咳嗽，晚上也睡得很好，所以不用吃药。 = You have no fever and no cough, and you sleep well at night, so you do not need any medicine.
+
+== p4-market
+W 我从来没去过那个市场，听说那儿人特别少，只卖衣服，一点儿吃的都没有。 = I have never been to that market. I hear there are very few people there and it only sells clothes, with nothing to eat at all.
+
+== p4-dumplings
+W 你妹妹这几天每天都在家吃很多饭，一点儿也不饿，她一个饺子都没吃。 = Your sister has been eating a lot at home every day lately, she is not hungry at all, and she did not eat a single dumpling.
+
+== p4-chores
+W 我昨天一点儿也不累，很早就下班了，回来以后就把厨房打扫得非常干净了。 = I was not tired at all yesterday. I left work early and cleaned the kitchen really well when I got back.
+
+== p4-haircut
+W 我还没去理发，打算明天下午再去，你觉得短一点儿好看吗？ = I have not had my hair cut yet; I plan to go tomorrow afternoon. Do you think shorter looks good?
+
+== p4-traffic
+W 我是坐地铁来的，路上一点儿也没堵车，我还早到了十分钟呢。 = I came by metro, there was no traffic at all, and I even got here ten minutes early.
+
+== p4-umbrella
+W 我这儿只有一把伞，不能借给你，你等雨停了以后再走吧。 = I only have one umbrella here, so I cannot lend you one. Wait until the rain stops before you leave.
+
+== p4-driving
+W 我昨天的考试通过了，下个星期就可以自己开车了。 = I passed my test yesterday, so from next week I can drive on my own.
+
+== p4-beach
+W 上次你的脸一点儿也没疼，而且手机上说周末很凉快，不用担心太阳。 = Last time your face did not hurt at all, and the phone says it will be cool this weekend, so no need to worry about the sun.
+
+== p4-lostdog
+W 黑色的大狗吗？我刚才看见它在公园门口，没穿衣服，一个人在玩。 = A big black dog? I just saw it at the park gate, with no coat on, playing by itself.

@@ -1,0 +1,44 @@
+# pending
+# Longer wrong lines for "what comes next" (8 Dec 2026): each clashes with something already heard. tools/listen_more.py extra_wrong() says the format.
+
+== p5-noise
+W 我还没给物业打过电话，而且楼上的邻居家里也没有孩子，晚上挺安静的。 = I have not called the property management yet, and the neighbours upstairs have no children; it is quite quiet at night.
+
+== p5-sleep
+W 所以年轻人每天睡四五个小时就够了，熬夜玩手机对身体一点儿影响也没有。 = So young people only need four or five hours of sleep a day, and staying up on their phones does not affect their health at all.
+
+== p5-museum
+W 这个城市只有两百年的历史，所以博物馆里没有什么古代的东西。 = This city is only 200 years old, so there is nothing ancient in the museum.
+
+== p5-online-class
+W 我觉得网上上课没有一点儿好处，学生每天还是要花很多时间在路上。 = I do not think online classes have any advantage at all; students still spend a lot of time on the road every day.
+
+== p5-exchange
+W 我的申请没有通过，所以我不去国外了，还是在国内读书，费用也不用担心。 = My application was not accepted, so I am not going abroad; I will keep studying here, and I do not need to worry about the cost.
+
+== p5-lost-boy
+W 一位爸爸在一楼卖鞋的商店附近找不到他八岁的女儿了，请大家帮忙。 = A father cannot find his eight-year-old daughter near the shoe shop on the first floor. Please help.
+
+== p5-no-hot-water
+W 灯不亮，那就是没电了，你家的水应该是热的，不用找人来修。 = If the light is off, then there is no power. Your water should be hot, so there is no need to get it repaired.
+
+== p5-allergy
+W 我们店的菜都不放花生，炒鸡肉里也没有，你放心吃吧，一点儿问题都没有。 = None of our dishes have peanuts, not even the fried chicken. Just eat without worry, there is no problem at all.
+
+== p5-ebook
+W 电子书对眼睛很好，我看多久眼睛都没问题，以后我只用手机看书了。 = E-books are good for the eyes. My eyes have no problem however long I read, so from now on I will only read on my phone.
+
+== p5-piano
+W 她很喜欢钢琴，每天都主动练，从来不用我催，我们一点儿也不担心。 = She loves the piano and practises every day on her own. I never have to push her, so we are not worried at all.
+
+== p5-reunion
+W 我不是小张，你认错人了，我们以前从来没见过面，我也不认识你。 = I am not Xiao Zhang, you have the wrong person. We have never met before and I do not know you.
+
+== p5-exhibition
+W 这张七十年代的照片里，街上都是汽车，一辆自行车也没有。 = In this photo from the 70s the street is full of cars, without a single bicycle.
+
+== p5-bikeshare
+W 我从来没骑过共享自行车，听说一次要十块钱，比坐出租车还贵呢。 = I have never ridden a shared bike. I hear it costs ten kuai a ride, even more than a taxi.
+
+== p5-smoking
+W 我一根烟也不抽，而且我才咳嗽了一天，明天就会好的。 = I do not smoke a single cigarette, and I have only been coughing for one day. I will be better tomorrow.

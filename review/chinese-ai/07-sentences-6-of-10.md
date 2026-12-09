@@ -132,8 +132,8 @@ Sentences (Chinese / English):
 112. 女的看到男的家人。  /  The woman sees the man's family.
 113. 女的问小朋友是谁。  /  The woman asks who the child is.
 114. 男的说妹妹八岁。  /  The man says his sister is eight.
-115. 这是我妈妈。  /  This is my mum.
-116. 是，这是我的家人。  /  Yes, this is my family.
+115. 是，这是我的家人。  /  Yes, this is my family.
+116. 这是我妈妈。  /  This is my mum.
 117. 我八岁。  /  I am eight.
 118. 他们在说谁？  /  Who are they talking about?
 119. 你明天几点起床？  /  What time do you get up tomorrow?
@@ -219,22 +219,22 @@ Sentences (Chinese / English):
 199. 男的问她爸爸在哪里工作。  /  The man asks where her dad works.
 200. 男的问她爸爸忙不忙。  /  The man asks if her dad is busy.
 201. 女的说他晚上九点下班。  /  She says he finishes at nine in the evening.
-202. 他在学校工作，他是老师。  /  He works at a school; he is a teacher.
-203. 他不工作，他在家。  /  He does not work; he is at home.
-204. 我也是医生。  /  I am a doctor too.
-205. 女的爸爸晚上回家早吗？  /  Does her dad get home early in the evening?
-206. 今天天气怎么样？  /  What is the weather like today?
-207. 很冷。明天下雨。  /  Very cold. Tomorrow it will rain.
-208. 明天冷吗？  /  Will it be cold tomorrow?
-209. 明天不冷，很热。  /  Tomorrow it will not be cold; it will be hot.
-210. 明天天气怎么样？  /  What will the weather be like tomorrow?
-211. 今天很冷。  /  Today is very cold.
-212. 明天也很冷。  /  Tomorrow is very cold too.
-213. 后天天气很好。  /  The day after tomorrow the weather is good.
-214. 女的问今天的天气。  /  The woman asks about today's weather.
-215. 男的说明天下雨。  /  The man says it will rain tomorrow.
-216. 男的说明天很热。  /  The man says tomorrow will be hot.
+202. 他不工作，他在家。  /  He does not work; he is at home.
+203. 他在学校工作，他是老师。  /  He works at a school; he is a teacher.
+204. 女的爸爸晚上回家早吗？  /  Does her dad get home early in the evening?
+205. 今天天气怎么样？  /  What is the weather like today?
+206. 很冷。明天下雨。  /  Very cold. Tomorrow it will rain.
+207. 明天冷吗？  /  Will it be cold tomorrow?
+208. 明天不冷，很热。  /  Tomorrow it will not be cold; it will be hot.
+209. 明天天气怎么样？  /  What will the weather be like tomorrow?
+210. 今天很冷。  /  Today is very cold.
+211. 明天也很冷。  /  Tomorrow is very cold too.
+212. 后天天气很好。  /  The day after tomorrow the weather is good.
+213. 女的问今天的天气。  /  The woman asks about today's weather.
+214. 男的说明天下雨。  /  The man says it will rain tomorrow.
+215. 男的说明天很热。  /  The man says tomorrow will be hot.
+216. 明天不下雨。  /  It will not rain tomorrow.
 217. 今天不冷，很热。  /  Today is not cold; it is hot.
-218. 明天不下雨。  /  It will not rain tomorrow.
-219. 我不喜欢下雨。  /  I do not like rain.
-220. 哪天要多穿衣服？  /  Which day do you need to wear more clothes?
+218. 哪天要多穿衣服？  /  Which day do you need to wear more clothes?
+219. 你怎么了？  /  What is wrong with you?
+220. 我生病了。  /  I am ill.
