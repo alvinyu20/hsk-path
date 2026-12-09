@@ -1,4 +1,3 @@
-# pending
 # Longer wrong lines for "what comes next" (8 Dec 2026): each clashes with something already heard. tools/listen_more.py extra_wrong() says the format.
 
 == p4-checkup
@@ -41,7 +40,7 @@ W 我这儿只有一把伞，不能借给你，你等雨停了以后再走吧。
 W 我昨天的考试通过了，下个星期就可以自己开车了。 = I passed my test yesterday, so from next week I can drive on my own.
 
 == p4-beach
-W 上次你的脸一点儿也没疼，而且手机上说周末很凉快，不用担心太阳。 = Last time your face did not hurt at all, and the phone says it will be cool this weekend, so no need to worry about the sun.
+W 上次你的脸一点儿也没疼，而且手机上说周末很凉快，不用担心太阳太大。 = Last time your face did not hurt at all, and the phone says it will be cool this weekend, so no need to worry about the sun being too strong.
 
 == p4-lostdog
 W 黑色的大狗吗？我刚才看见它在公园门口，没穿衣服，一个人在玩。 = A big black dog? I just saw it at the park gate, with no coat on, playing by itself.

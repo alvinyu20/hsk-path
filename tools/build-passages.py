@@ -130,6 +130,12 @@ def ear_ok(pid, zh, spot):
         return False                                 # 在…上 is the abstract one (在学习上), not literally on something (在飞机上) (8 Dec)
     if pid == 'g5-93' and not re.search(r'([一-鿿])着也是\1着', zh):
         return False                                 # X着也是X着 needs the verb twice (闲着也是闲着) (8 Dec)
+    if pid == 'g4-14' and not ('首先' in zh and re.search(r'其次|然后|再|最后', zh)):
+        return False                                 # 首先…其次… needs both halves, not 首先 alone (DeepSeek, 9 Dec)
+    if pid == 'g5-3' and zh.count('或是') < 2:
+        return False                                 # 或是…或是… needs two (火锅或是饺子 is plain "or") (DeepSeek, 9 Dec)
+    if pid == 'g4-77' and re.search(r'不([一-鿿])也得\1', zh):
+        return False                                 # 不来也得来 is X也得X，不X也得X, not 不…也… (DeepSeek, 9 Dec)
     if pid == 'g4-43' and not re.search(r'通过[一-鿿]{2,12}[，,]', zh):
         return False                                 # 通过 = by means of (通过看电影，他…), not "pass" (考试又没有通过) (8 Dec)
     if pid == 'g5-24' and not re.search(r'将(这|那|它|他|她|我|你|书|东西|门|窗|[一-鿿]{1,4}(放|送|交|带|拿|寄|改|变|分|翻译|写|告诉|看作|当作))', zh):

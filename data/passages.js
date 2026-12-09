@@ -1285,9 +1285,9 @@ window.SHANLU_PASSAGES = {
       "en": "We are not having rice."
      },
      {
-      "zh": "我想去商店。",
-      "py": "Wǒ xiǎng qù shāngdiàn.",
-      "en": "I want to go to the shop."
+      "zh": "我们不吃米饭和鸡蛋了，我们想去商店。",
+      "py": "Wǒmen bù chī mǐfàn hé jīdàn le, wǒmen xiǎng qù shāngdiàn.",
+      "en": "We are not having rice and eggs any more; we want to go to the shop."
      }
     ]
    },
@@ -2074,9 +2074,9 @@ window.SHANLU_PASSAGES = {
       "en": "I am not ill."
      },
      {
-      "zh": "我想吃米饭。",
-      "py": "Wǒ xiǎng chī mǐfàn.",
-      "en": "I want to eat rice."
+      "zh": "我没有生病，我今天很好，不想去医院。",
+      "py": "Wǒ méiyǒu shēngbìng, wǒ jīntiān hěn hǎo, bù xiǎng qù yīyuàn.",
+      "en": "I am not ill. I am fine today and do not want to go to the hospital."
      }
     ]
    },
@@ -2614,9 +2614,9 @@ window.SHANLU_PASSAGES = {
       "en": "Let us go to school."
      },
      {
-      "zh": "星期一上午。",
-      "py": "Xīngqīyī shàngwǔ.",
-      "en": "Monday morning."
+      "zh": "我不想去电影院，星期天我想在家看书。",
+      "py": "Wǒ bù xiǎng qù diànyǐngyuàn, xīngqītiān wǒ xiǎng zài jiā kàn shū.",
+      "en": "I do not want to go to the cinema. On Sunday I want to read at home."
      }
     ]
    },
@@ -2889,9 +2889,9 @@ window.SHANLU_PASSAGES = {
       "en": "Is your cat big?"
      },
      {
-      "zh": "你家有狗吗？",
-      "py": "Nǐ jiā yǒu gǒu ma?",
-      "en": "Do you have dogs at home?"
+      "zh": "你家有两只猫，一只大，一只小，我也喜欢猫。",
+      "py": "Nǐ jiā yǒu liǎng zhī māo, yì zhī dà, yì zhī xiǎo, wǒ yě xǐhuan māo.",
+      "en": "You have two cats, one big and one small. I like cats too."
      }
     ]
    },
@@ -5801,9 +5801,9 @@ window.SHANLU_PASSAGES = {
       "en": "I do not like noodles either."
      },
      {
-      "zh": "你想吃什么？",
-      "py": "Nǐ xiǎng chī shénme?",
-      "en": "What do you want to eat?"
+      "zh": "好，那我们都去学校里吃面条儿吧，你也很喜欢面条儿。",
+      "py": "Hǎo, nà wǒmen dōu qù xuéxiào lǐ chī miàntiáor ba, nǐ yě hěn xǐhuan miàntiáor.",
+      "en": "OK, then let us both have noodles at school. You like noodles too."
      }
     ]
    },
@@ -6799,9 +6799,9 @@ window.SHANLU_PASSAGES = {
       "en": "What time will you come home?"
      },
      {
-      "zh": "今天我不忙。",
-      "py": "Jīntiān wǒ bù máng.",
-      "en": "I am not busy today."
+      "zh": "我下班了，现在在家里，今天公司没有什么事，我不忙。",
+      "py": "Wǒ xiàbān le, xiànzài zài jiā lǐ, jīntiān gōngsī méiyǒu shénme shì, wǒ bù máng.",
+      "en": "I have finished work and am at home now. There was not much on at the company today, I am not busy."
      }
     ]
    },
@@ -7453,9 +7453,9 @@ window.SHANLU_PASSAGES = {
       "en": "It is not snowing outside."
      },
      {
-      "zh": "今天很热。",
-      "py": "Jīntiān hěn rè.",
-      "en": "It is hot today."
+      "zh": "外边没有下雪，今天天气很热，我们去外边玩吧。",
+      "py": "Wàibian méiyǒu xià xuě, jīntiān tiānqì hěn rè, wǒmen qù wàibian wán ba.",
+      "en": "It is not snowing outside. It is hot today, let us go and play outside."
      }
     ]
    },
@@ -7775,9 +7775,9 @@ window.SHANLU_PASSAGES = {
       "en": "Have you seen my cat?"
      },
      {
-      "zh": "它在房间里。",
-      "py": "Tā zài fángjiān lǐ.",
-      "en": "It is in the room."
+      "zh": "我看见你的猫了，它在桌子下边睡觉，你去看看吧。",
+      "py": "Wǒ kànjiàn nǐ de māo le, tā zài zhuōzi xiàbian shuìjiào, nǐ qù kànkan ba.",
+      "en": "I saw your cat. It is sleeping under the table; go and have a look."
      }
     ]
    },
@@ -13490,9 +13490,9 @@ window.SHANLU_PASSAGES = {
       "en": "I have not arranged anything with my classmate."
      },
      {
-      "zh": "那你别出门了。",
-      "py": "Nà nǐ bié chūmén le.",
-      "en": "Then you should not go out."
+      "zh": "今天是晴天，不会下雨，我可以走路去车站。",
+      "py": "Jīntiān shì qíngtiān, bú huì xiàyǔ, wǒ kěyǐ zǒulù qù chēzhàn.",
+      "en": "It is sunny today and it will not rain, so I can walk to the station."
      }
     ]
    },
@@ -13792,9 +13792,9 @@ window.SHANLU_PASSAGES = {
       "en": "How old are you today?"
      },
      {
-      "zh": "生日快乐！",
-      "py": "Shēngrì kuàilè!",
-      "en": "Happy birthday!"
+      "zh": "今天不是我的生日，这些花也不是送给我的。",
+      "py": "Jīntiān bú shì wǒ de shēngrì, zhèxiē huā yě bú shì sòng gěi wǒ de.",
+      "en": "It is not my birthday today, and these flowers are not for me either."
      }
     ]
    },
@@ -14099,9 +14099,9 @@ window.SHANLU_PASSAGES = {
       "en": "He is our new teacher."
      },
      {
-      "zh": "他是谁？",
-      "py": "Tā shì shéi?",
-      "en": "Who is he?"
+      "zh": "他不是我们班的同学，他是我们学校的新老师，我也不知道他姓什么。",
+      "py": "Tā bú shì wǒmen bān de tóngxué, tā shì wǒmen xuéxiào de xīn lǎoshī, wǒ yě bù zhīdào tā xìng shénme.",
+      "en": "He is not a classmate in our class; he is a new teacher at our school, and I do not know his surname either."
      }
     ]
    },
@@ -18018,9 +18018,9 @@ window.SHANLU_PASSAGES = {
       "en": "How did you do it?"
      },
      {
-      "zh": "我瘦了十公斤。",
-      "py": "Wǒ shòu le shí gōngjīn.",
-      "en": "I lost ten kilos."
+      "zh": "我没有瘦，还胖了五公斤，最近每天晚上都吃很多米饭。",
+      "py": "Wǒ méiyǒu shòu, hái pàng le wǔ gōngjīn, zuìjìn měitiān wǎnshang dōu chī hěn duō mǐfàn.",
+      "en": "I have not lost weight; I have put on five kilos. I eat a lot of rice every evening lately."
      }
     ]
    },
@@ -19761,9 +19761,9 @@ window.SHANLU_PASSAGES = {
       "en": "I got ninety."
      },
      {
-      "zh": "我考得很好。",
-      "py": "Wǒ kǎo de hěn hǎo.",
-      "en": "I did very well."
+      "zh": "我考得非常好，考了一百分，这次的数学题一点儿也不难。",
+      "py": "Wǒ kǎo de fēicháng hǎo, kǎo le yì bǎi fēn, zhè cì de shùxué tí yìdiǎnr yě bù nán.",
+      "en": "I did really well and got a hundred. The maths questions were not hard at all this time."
      }
     ]
    },
@@ -21943,9 +21943,9 @@ window.SHANLU_PASSAGES = {
       "en": "I only started running last week."
      },
      {
-      "zh": "我今天没跑步。",
-      "py": "Wǒ jīntiān méi pǎobù.",
-      "en": "I did not run today."
+      "zh": "我从来不跑步，我最近瘦了是因为每天晚上都不吃饭。",
+      "py": "Wǒ cónglái bù pǎobù, wǒ zuìjìn shòu le shì yīnwèi měitiān wǎnshang dōu bù chī fàn.",
+      "en": "I never run. I have lost weight lately because I do not eat in the evening."
      }
     ]
    },
@@ -22307,9 +22307,9 @@ window.SHANLU_PASSAGES = {
       "en": "I did not get into university."
      },
      {
-      "zh": "我还没考试。",
-      "py": "Wǒ hái méi kǎoshì.",
-      "en": "I have not taken the exam yet."
+      "zh": "我没考上大学，明年我还要再考一次。",
+      "py": "Wǒ méi kǎo shàng dàxué, míngnián wǒ hái yào zài kǎo yí cì.",
+      "en": "I did not get into university. I will take the exam again next year."
      }
     ]
    },
@@ -22674,9 +22674,9 @@ window.SHANLU_PASSAGES = {
       "en": "There is no new neighbour in our building."
      },
      {
-      "zh": "你说的新邻居是谁？",
-      "py": "Nǐ shuō de xīn línjū shì shéi?",
-      "en": "Who is the new neighbour you mean?"
+      "zh": "我们楼里没有新邻居，你说的那个高高的男人是我哥哥。",
+      "py": "Wǒmen lóu lǐ méiyǒu xīn línjū, nǐ shuō de nàge gāo gāo de nánrén shì wǒ gēge.",
+      "en": "There is no new neighbour in our building. The tall man you mean is my brother."
      }
     ]
    },
@@ -23092,9 +23092,9 @@ window.SHANLU_PASSAGES = {
       "en": "There is nobody there at all."
      },
      {
-      "zh": "我们找了半天了。",
-      "py": "Wǒmen zhǎo le bàntiān le.",
-      "en": "We have been looking for ages."
+      "zh": "大熊猫不在动物园里，那儿一个人也没有，我们回家吧。",
+      "py": "Dàxióngmāo bú zài dòngwùyuán lǐ, nàr yí ge rén yě méiyǒu, wǒmen huí jiā ba.",
+      "en": "The pandas are not at the zoo and there is nobody there. Let us go home."
      }
     ]
    },
@@ -30339,6 +30339,11 @@ window.SHANLU_PASSAGES = {
     "at": 3,
     "opts": [
      {
+      "zh": "我上个月没去体检，我每天都去健身房运动，身体好得很。",
+      "py": "Wǒ shàng ge yuè méi qù tǐjiǎn, wǒ měitiān dōu qù jiànshēnfáng yùndòng, shēntǐ hǎo de hěn.",
+      "en": "I did not have a check-up last month. I go to the gym every day and I am in great shape."
+     },
+     {
       "zh": "我最近每天都有时间。",
       "py": "Wǒ zuìjìn měitiān dōu yǒu shíjiān.",
       "en": "I have had time every day lately."
@@ -30347,11 +30352,6 @@ window.SHANLU_PASSAGES = {
       "zh": "我每天都去健身房。",
       "py": "Wǒ měitiān dōu qù jiànshēnfáng.",
       "en": "I go to the gym every day."
-     },
-     {
-      "zh": "我还没去体检。",
-      "py": "Wǒ hái méi qù tǐjiǎn.",
-      "en": "I have not had the check-up yet."
      }
     ]
    },
@@ -30637,9 +30637,9 @@ window.SHANLU_PASSAGES = {
       "en": "The meeting is still tomorrow."
      },
      {
-      "zh": "会议已经开完了。",
-      "py": "Huìyì yǐjīng kāi wán le.",
-      "en": "The meeting is already over."
+      "zh": "会议没有推迟，还是明天上午九点，在三楼的会议室开。",
+      "py": "Huìyì méiyǒu tuīchí, háishi míngtiān shàngwǔ jiǔ diǎn, zài sān lóu de huìyì shì kāi.",
+      "en": "The meeting has not been put off; it is still tomorrow at nine in the morning, in the third-floor meeting room."
      }
     ]
    },
@@ -31494,6 +31494,11 @@ window.SHANLU_PASSAGES = {
     "at": 4,
     "opts": [
      {
+      "zh": "你说得对，超市的袋子都是免费的，所以用一次就扔也没关系。",
+      "py": "Nǐ shuō de duì, chāoshì de dàizi dōu shì miǎnfèi de, suǒyǐ yòng yí cì jiù rēng yě méiguānxi.",
+      "en": "You are right. The supermarket bags are free, so it does not matter if you throw them away after one use."
+     },
+     {
       "zh": "这种袋子可以用很多次。",
       "py": "Zhè zhǒng dàizi kěyǐ yòng hěn duō cì.",
       "en": "These bags can be used many times."
@@ -31502,11 +31507,6 @@ window.SHANLU_PASSAGES = {
       "zh": "超市的袋子不要钱。",
       "py": "Chāoshì de dàizi búyào qián.",
       "en": "The supermarket's bags do not cost money."
-     },
-     {
-      "zh": "你今天带袋子了。",
-      "py": "Nǐ jīntiān dài dàizi le.",
-      "en": "You brought a bag today."
      }
     ]
    },
@@ -31791,9 +31791,9 @@ window.SHANLU_PASSAGES = {
       "en": "It will not snow at the weekend."
      },
      {
-      "zh": "我不喜欢森林。",
-      "py": "Wǒ bù xǐhuan sēnlín.",
-      "en": "I do not like forests."
+      "zh": "那我们别去了，下雪的时候森林里一点儿也不漂亮，我也不喜欢森林。",
+      "py": "Nà wǒmen bié qù le, xià xuě de shíhou sēnlín lǐ yìdiǎnr yě bú piàoliang, wǒ yě bù xǐhuan sēnlín.",
+      "en": "Then let us not go. The forest is not pretty at all when it snows, and I do not like forests anyway."
      }
     ]
    },
@@ -32394,6 +32394,11 @@ window.SHANLU_PASSAGES = {
     "at": 3,
     "opts": [
      {
+      "zh": "我没有坐出租车，我是坐公共汽车去的医院，钱包也已经找到了。",
+      "py": "Wǒ méiyǒu zuò chūzūchē, wǒ shì zuò gōnggòng qìchē qù de yīyuàn, qiánbāo yě yǐjīng zhǎo dào le.",
+      "en": "I did not take a taxi. I went to the hospital by bus, and I have already found my wallet."
+     },
+     {
       "zh": "我把钱包忘在公共汽车上了。",
       "py": "Wǒ bǎ qiánbāo wàng zài gōnggòng qìchē shàng le.",
       "en": "I left my wallet on a bus."
@@ -32402,11 +32407,6 @@ window.SHANLU_PASSAGES = {
       "zh": "我的钱包已经找到了。",
       "py": "Wǒ de qiánbāo yǐjīng zhǎo dào le.",
       "en": "I have already found my wallet."
-     },
-     {
-      "zh": "我没坐出租车。",
-      "py": "Wǒ méi zuò chūzūchē.",
-      "en": "I did not take a taxi."
      }
     ]
    },
@@ -33726,6 +33726,11 @@ window.SHANLU_PASSAGES = {
     "at": 5,
     "opts": [
      {
+      "zh": "你不发烧，也不咳嗽，晚上也睡得很好，所以不用吃药。",
+      "py": "Nǐ bù fāshāo, yě bù késou, wǎnshang yě shuì de hěn hǎo, suǒyǐ búyòng chī yào.",
+      "en": "You have no fever and no cough, and you sleep well at night, so you do not need any medicine."
+     },
+     {
       "zh": "你不发烧，也不咳嗽，没问题。",
       "py": "Nǐ bù fāshāo, yě bù késou, méi wèntí.",
       "en": "You have no fever and no cough; you are fine."
@@ -33734,11 +33739,6 @@ window.SHANLU_PASSAGES = {
       "zh": "你应该多吃辣的东西。",
       "py": "Nǐ yīnggāi duō chī là de dōngxi.",
       "en": "You should eat more spicy food."
-     },
-     {
-      "zh": "你哪儿不舒服？",
-      "py": "Nǐ nǎr bù shūfu?",
-      "en": "Where do you not feel well?"
      }
     ]
    },
@@ -35180,13 +35180,13 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-10",
      "opts": [
       "g4-10",
-      "g4-76",
+      "g4-48",
       "g4-93",
       "g4-22"
      ],
      "labels": [
       "然而 and 不过",
-      "就是…，也… (even if)",
+      "一…就…",
       "还 + noun + 呢 (call that a …?)",
       "难道…吗"
      ]
@@ -35824,14 +35824,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-15",
       "g4-56",
-      "g4-72",
-      "g4-41"
+      "g4-61",
+      "g4-72"
      ],
      "labels": [
       "另外 and 此外",
       "相同 and 同样",
-      "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
-      "更加 and 不如"
+      "number + 来 (about: 三十来个)",
+      "一 + measure word + 比 + 一 + measure word (一天比一天冷)"
      ]
     }
    ]
@@ -36421,13 +36421,13 @@ window.SHANLU_PASSAGES = {
       "g4-44",
       "g4-67",
       "g4-3",
-      "g4-53"
+      "g4-37"
      ],
      "labels": [
       "随着",
       "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)",
       "尽管…还是 / 但是…",
-      "互相 and 共同"
+      "重新, 继续 and 最终"
      ]
     },
     {
@@ -36437,13 +36437,13 @@ window.SHANLU_PASSAGES = {
       "g4-72",
       "g4-96",
       "g4-35",
-      "g4-74"
+      "g4-91"
      ],
      "labels": [
       "一 + measure word + 比 + 一 + measure word (一天比一天冷)",
       "让你X你就X (just do as you are told)",
       "千万 and 无法",
-      "为了…而… (for the sake of)"
+      "X也得X，不X也得X (like it or not)"
      ]
     },
     {
@@ -36453,13 +36453,13 @@ window.SHANLU_PASSAGES = {
       "g4-60",
       "g4-33",
       "g4-89",
-      "g4-81"
+      "g4-73"
      ],
      "labels": [
       "multiples with 倍 (两倍, 多了一倍)",
       "尤其 and 其中",
       "有什么好 … 的 (there is nothing to …)",
-      "有的是 (plenty of)"
+      "在…方面 (when it comes to)"
      ]
     },
     {
@@ -36467,15 +36467,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-63",
      "opts": [
       "g4-63",
-      "g4-99",
-      "g4-14",
-      "g4-2"
+      "g4-76",
+      "g4-2",
+      "g4-5"
      ],
      "labels": [
       "不仅 / 不光…，还 / 而且… (not only … but also)",
-      "X是X，就是 / 可是… (便宜是便宜，就是…)",
-      "首先…其次…",
-      "即使…也…"
+      "就是…，也… (even if)",
+      "即使…也…",
+      "要是…就…"
      ]
     },
     {
@@ -36483,13 +36483,13 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-8",
      "opts": [
       "g4-8",
-      "g4-26",
+      "g4-77",
       "g4-65",
       "g4-84"
      ],
      "labels": [
       "由于…因此…",
-      "确实, 实在, 完全 and 十分",
+      "不…也… (我不睡觉也要写完)",
       "不是…，就是… (either … or)",
       "(这)就是说 (that is to say)"
      ]
@@ -36788,7 +36788,7 @@ window.SHANLU_PASSAGES = {
    ],
    "gram": [
     {
-     "line": 0,
+     "line": 1,
      "pid": "g4-14",
      "opts": [
       "g4-14",
@@ -37188,15 +37188,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-31",
      "opts": [
       "g4-31",
-      "g4-37",
       "g4-57",
-      "g4-4"
+      "g4-4",
+      "g4-41"
      ],
      "labels": [
       "差点儿",
-      "重新, 继续 and 最终",
       "说明, 表示 and 成为",
-      "不管 / 无论…都…"
+      "不管 / 无论…都…",
+      "更加 and 不如"
      ]
     },
     {
@@ -37204,15 +37204,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-24",
      "opts": [
       "g4-24",
-      "g4-33",
       "g4-17",
-      "g4-96"
+      "g4-96",
+      "g4-98"
      ],
      "labels": [
       "竟然",
-      "尤其 and 其中",
       "同时",
-      "让你X你就X (just do as you are told)"
+      "让你X你就X (just do as you are told)",
+      "X就X吧 (fine, then)"
      ]
     }
    ]
@@ -37440,9 +37440,9 @@ window.SHANLU_PASSAGES = {
       "en": "I go there every weekend."
      },
      {
-      "zh": "那儿人太少了。",
-      "py": "Nàr rén tài shǎo le.",
-      "en": "There are too few people there."
+      "zh": "我从来没去过那个市场，听说那儿人特别少，只卖衣服，一点儿吃的都没有。",
+      "py": "Wǒ cónglái méi qù guo nàge shìchǎng, tīngshuō nàr rén tèbié shǎo, zhǐ mài yīfu, yìdiǎnr chī de dōu méiyǒu.",
+      "en": "I have never been to that market. I hear there are very few people there and it only sells clothes, with nothing to eat at all."
      }
     ]
    },
@@ -37489,15 +37489,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-52",
      "opts": [
       "g4-52",
+      "g4-8",
       "g4-34",
-      "g4-11",
-      "g4-91"
+      "g4-11"
      ],
      "labels": [
       "有的…有的…",
+      "由于…因此…",
       "也许, 恐怕, 估计 and 肯定",
-      "并且 and 而",
-      "X也得X，不X也得X (like it or not)"
+      "并且 and 而"
      ]
     },
     {
@@ -37521,13 +37521,13 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-33",
      "opts": [
       "g4-33",
-      "g4-38",
+      "g4-44",
       "g4-7",
       "g4-32"
      ],
      "labels": [
       "尤其 and 其中",
-      "稍微 and 有点儿",
+      "随着",
       "否则",
       "至少, 左右 and 大约"
      ]
@@ -37570,14 +37570,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-39",
       "g4-76",
-      "g4-65",
-      "g4-56"
+      "g4-8",
+      "g4-65"
      ],
      "labels": [
       "多么",
       "就是…，也… (even if)",
-      "不是…，就是… (either … or)",
-      "相同 and 同样"
+      "由于…因此…",
+      "不是…，就是… (either … or)"
      ]
     }
    ]
@@ -37804,9 +37804,9 @@ window.SHANLU_PASSAGES = {
       "en": "Did your sister not eat a single one?"
      },
      {
-      "zh": "你做了一百个饺子吗？",
-      "py": "Nǐ zuò le yì bǎi ge jiǎozi ma?",
-      "en": "Did you make a hundred dumplings?"
+      "zh": "你妹妹这几天每天都在家吃很多饭，一点儿也不饿，她一个饺子都没吃。",
+      "py": "Nǐ mèimei zhè jǐ tiān měitiān dōu zài jiā chī hěn duō fàn, yìdiǎnr yě bú è, tā yí ge jiǎozi dōu méi chī.",
+      "en": "Your sister has been eating a lot at home every day lately, she is not hungry at all, and she did not eat a single dumpling."
      }
     ]
    },
@@ -37853,15 +37853,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-66",
      "opts": [
       "g4-66",
+      "g4-55",
       "g4-88",
-      "g4-97",
-      "g4-40"
+      "g4-97"
      ],
      "labels": [
       "passive with 叫 / 让 (自行车让朋友借走了)",
+      "从此 and 接着",
       "怎么都 / 也 + 不 / 没 (no matter how)",
-      "说什么也得X (whatever happens)",
-      "却 and 倒"
+      "说什么也得X (whatever happens)"
      ]
     },
     {
@@ -37871,13 +37871,13 @@ window.SHANLU_PASSAGES = {
       "g4-62",
       "g4-35",
       "g4-4",
-      "g4-98"
+      "g4-38"
      ],
      "labels": [
       "borrowed measure words and 一大碗, 一小杯 (一脸高兴)",
       "千万 and 无法",
       "不管 / 无论…都…",
-      "X就X吧 (fine, then)"
+      "稍微 and 有点儿"
      ]
     },
     {
@@ -37933,15 +37933,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-83",
      "opts": [
       "g4-83",
-      "g4-85",
-      "g4-55",
-      "g4-12"
+      "g4-7",
+      "g4-36",
+      "g4-85"
      ],
      "labels": [
       "不怎么 + verb / adjective (not much)",
-      "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)",
-      "从此 and 接着",
-      "既…又…"
+      "否则",
+      "仍然 and 仍",
+      "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)"
      ]
     },
     {
@@ -37950,14 +37950,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-81",
       "g4-86",
-      "g4-23",
-      "g4-32"
+      "g4-91",
+      "g4-23"
      ],
      "labels": [
       "有的是 (plenty of)",
       "verb + 得了 / 不了 (can manage or not)",
-      "到底 and 究竟",
-      "至少, 左右 and 大约"
+      "X也得X，不X也得X (like it or not)",
+      "到底 and 究竟"
      ]
     },
     {
@@ -37965,14 +37965,14 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-82",
      "opts": [
       "g4-82",
-      "g4-98",
       "g4-53",
+      "g4-12",
       "g4-48"
      ],
      "labels": [
       "说不定 (maybe)",
-      "X就X吧 (fine, then)",
       "互相 and 共同",
+      "既…又…",
       "一…就…"
      ]
     },
@@ -37981,15 +37981,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-67",
      "opts": [
       "g4-67",
+      "g4-84",
       "g4-57",
-      "g4-52",
-      "g4-14"
+      "g4-52"
      ],
      "labels": [
       "more 把 sentences (把衣服洗一洗, 把密码忘了, 把他批评了一顿)",
+      "(这)就是说 (that is to say)",
       "说明, 表示 and 成为",
-      "有的…有的…",
-      "首先…其次…"
+      "有的…有的…"
      ]
     }
    ]
@@ -38281,13 +38281,13 @@ window.SHANLU_PASSAGES = {
       "g4-6",
       "g4-16",
       "g4-95",
-      "g4-8"
+      "g4-39"
      ],
      "labels": [
       "既然…就…",
       "例如 and 比如",
       "你X你的 (go ahead, don't mind me)",
-      "由于…因此…"
+      "多么"
      ]
     },
     {
@@ -38328,14 +38328,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-9",
       "g4-78",
-      "g4-47",
-      "g4-26"
+      "g4-36",
+      "g4-47"
      ],
      "labels": [
       "于是",
       "一A一B (一字一句, 一前一后)",
-      "使",
-      "确实, 实在, 完全 and 十分"
+      "仍然 and 仍",
+      "使"
      ]
     },
     {
@@ -38639,14 +38639,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-75",
       "g4-34",
-      "g4-18",
-      "g4-96"
+      "g4-96",
+      "g4-30"
      ],
      "labels": [
       "拿…来说 (take … for example)",
       "也许, 恐怕, 估计 and 肯定",
-      "甚至",
-      "让你X你就X (just do as you are told)"
+      "让你X你就X (just do as you are told)",
+      "偶尔, 不断 and 老是"
      ]
     },
     {
@@ -38656,13 +38656,13 @@ window.SHANLU_PASSAGES = {
       "g4-78",
       "g4-44",
       "g4-47",
-      "g4-36"
+      "g4-90"
      ],
      "labels": [
       "一A一B (一字一句, 一前一后)",
       "随着",
       "使",
-      "仍然 and 仍"
+      "X是X，Y是Y (他是他，我是我)"
      ]
     },
     {
@@ -38672,13 +38672,13 @@ window.SHANLU_PASSAGES = {
       "g4-85",
       "g4-47",
       "g4-70",
-      "g4-16"
+      "g4-10"
      ],
      "labels": [
       "表扬 / 批评 / 选 + person + verb (老师表扬我考得好, 选他当经理)",
       "使",
       "double negatives for emphasis (没有人不喜欢)",
-      "例如 and 比如"
+      "然而 and 不过"
      ]
     },
     {
@@ -39003,15 +39003,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-79",
      "opts": [
       "g4-79",
-      "g4-90",
-      "g4-91",
-      "g4-60"
+      "g4-98",
+      "g4-42",
+      "g4-92"
      ],
      "labels": [
       "无A无B (无儿无女)",
-      "X是X，Y是Y (他是他，我是我)",
-      "X也得X，不X也得X (like it or not)",
-      "multiples with 倍 (两倍, 多了一倍)"
+      "X就X吧 (fine, then)",
+      "对于 and 对…来说",
+      "X就是了 (just do it)"
      ]
     },
     {
@@ -39021,13 +39021,13 @@ window.SHANLU_PASSAGES = {
       "g4-80",
       "g4-71",
       "g4-19",
-      "g4-15"
+      "g4-78"
      ],
      "labels": [
       "有A有B (有说有笑)",
       "够…的 (really, quite)",
       "不得不 and 只好",
-      "另外 and 此外"
+      "一A一B (一字一句, 一前一后)"
      ]
     },
     {
@@ -39064,18 +39064,34 @@ window.SHANLU_PASSAGES = {
     },
     {
      "line": 5,
+     "pid": "g4-77",
+     "opts": [
+      "g4-77",
+      "g4-14",
+      "g4-16",
+      "g4-60"
+     ],
+     "labels": [
+      "不…也… (我不睡觉也要写完)",
+      "首先…其次…",
+      "例如 and 比如",
+      "multiples with 倍 (两倍, 多了一倍)"
+     ]
+    },
+    {
+     "line": 5,
      "pid": "g4-88",
      "opts": [
       "g4-88",
-      "g4-5",
-      "g4-75",
-      "g4-78"
+      "g4-64",
+      "g4-74",
+      "g4-68"
      ],
      "labels": [
       "怎么都 / 也 + 不 / 没 (no matter how)",
-      "要是…就…",
-      "拿…来说 (take … for example)",
-      "一A一B (一字一句, 一前一后)"
+      "一方面…，另一方面… (on the one hand … on the other)",
+      "为了…而… (for the sake of)",
+      "adjective + 死了 / 得厉害 (累死了)"
      ]
     },
     {
@@ -39085,13 +39101,13 @@ window.SHANLU_PASSAGES = {
       "g4-56",
       "g4-20",
       "g4-24",
-      "g4-61"
+      "g4-45"
      ],
      "labels": [
       "相同 and 同样",
       "来得及 and 来不及",
       "竟然",
-      "number + 来 (about: 三十来个)"
+      "按照 and 作为"
      ]
     },
     {
@@ -39631,9 +39647,9 @@ window.SHANLU_PASSAGES = {
       "en": "Was it not your turn to clean yesterday?"
      },
      {
-      "zh": "厨房又这么脏！",
-      "py": "Chúfáng yòu zhème zāng!",
-      "en": "The kitchen is dirty again!"
+      "zh": "我昨天一点儿也不累，很早就下班了，回来以后就把厨房打扫得非常干净了。",
+      "py": "Wǒ zuótiān yìdiǎnr yě bú lèi, hěn zǎo jiù xiàbān le, huílái yǐhòu jiù bǎ chúfáng dǎsǎo de fēicháng gānjìng le.",
+      "en": "I was not tired at all yesterday. I left work early and cleaned the kitchen really well when I got back."
      }
     ]
    },
@@ -40279,15 +40295,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-21",
      "opts": [
       "g4-21",
+      "g4-6",
       "g4-93",
-      "g4-29",
-      "g4-10"
+      "g4-29"
      ],
      "labels": [
       "赶快 and 赶紧",
+      "既然…就…",
       "还 + noun + 呢 (call that a …?)",
-      "往往",
-      "然而 and 不过"
+      "往往"
      ]
     }
    ]
@@ -41101,9 +41117,9 @@ window.SHANLU_PASSAGES = {
       "en": "I have not been yet; I am going tomorrow."
      },
      {
-      "zh": "你去理发了？",
-      "py": "Nǐ qù lǐfà le?",
-      "en": "Have you had a haircut?"
+      "zh": "我还没去理发，打算明天下午再去，你觉得短一点儿好看吗？",
+      "py": "Wǒ hái méi qù lǐfà, dǎsuan míngtiān xiàwǔ zài qù, nǐ juéde duǎn yìdiǎnr hǎokàn ma?",
+      "en": "I have not had my hair cut yet; I plan to go tomorrow afternoon. Do you think shorter looks good?"
      }
     ]
    },
@@ -41397,9 +41413,9 @@ window.SHANLU_PASSAGES = {
       "en": "There was no traffic jam at all."
      },
      {
-      "zh": "我是坐地铁来的。",
-      "py": "Wǒ shì zuò dìtiě lái de.",
-      "en": "I came by metro."
+      "zh": "我是坐地铁来的，路上一点儿也没堵车，我还早到了十分钟呢。",
+      "py": "Wǒ shì zuò dìtiě lái de, lùshang yìdiǎnr yě méi dǔchē, wǒ hái zǎo dào le shí fēnzhōng ne.",
+      "en": "I came by metro, there was no traffic at all, and I even got here ten minutes early."
      }
     ]
    },
@@ -41447,14 +41463,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-31",
       "g4-57",
-      "g4-77",
-      "g4-6"
+      "g4-89",
+      "g4-15"
      ],
      "labels": [
       "差点儿",
       "说明, 表示 and 成为",
-      "不…也… (我不睡觉也要写完)",
-      "既然…就…"
+      "有什么好 … 的 (there is nothing to …)",
+      "另外 and 此外"
      ]
     },
     {
@@ -42937,15 +42953,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-10",
      "opts": [
       "g4-10",
+      "g4-26",
       "g4-14",
-      "g4-46",
-      "g4-48"
+      "g4-46"
      ],
      "labels": [
       "然而 and 不过",
+      "确实, 实在, 完全 and 十分",
       "首先…其次…",
-      "与…相比",
-      "一…就…"
+      "与…相比"
      ]
     }
    ]
@@ -44051,9 +44067,9 @@ window.SHANLU_PASSAGES = {
       "en": "I will be sure to give it back to you tomorrow."
      },
      {
-      "zh": "外面没下雨啊。",
-      "py": "Wàimiàn méi xiàyǔ a.",
-      "en": "It is not raining outside."
+      "zh": "我这儿只有一把伞，不能借给你，你等雨停了以后再走吧。",
+      "py": "Wǒ zhèr zhǐyǒu yì bǎ sǎn, bù néng jiè gěi nǐ, nǐ děng yǔ tíng le yǐhòu zài zǒu ba.",
+      "en": "I only have one umbrella here, so I cannot lend you one. Wait until the rain stops before you leave."
      }
     ]
    },
@@ -44117,13 +44133,13 @@ window.SHANLU_PASSAGES = {
       "g4-25",
       "g4-79",
       "g4-82",
-      "g4-28"
+      "g4-69"
      ],
      "labels": [
       "原来 and 本来",
       "无A无B (无儿无女)",
       "说不定 (maybe)",
-      "并 + 不 / 没"
+      "question words for emphasis (谁不认识他？)"
      ]
     }
    ]
@@ -45286,15 +45302,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-99",
      "opts": [
       "g4-99",
+      "g4-35",
       "g4-73",
-      "g4-69",
-      "g4-89"
+      "g4-69"
      ],
      "labels": [
       "X是X，就是 / 可是… (便宜是便宜，就是…)",
+      "千万 and 无法",
       "在…方面 (when it comes to)",
-      "question words for emphasis (谁不认识他？)",
-      "有什么好 … 的 (there is nothing to …)"
+      "question words for emphasis (谁不认识他？)"
      ]
     },
     {
@@ -45303,14 +45319,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g4-10",
       "g4-71",
-      "g4-80",
-      "g4-66"
+      "g4-66",
+      "g4-76"
      ],
      "labels": [
       "然而 and 不过",
       "够…的 (really, quite)",
-      "有A有B (有说有笑)",
-      "passive with 叫 / 让 (自行车让朋友借走了)"
+      "passive with 叫 / 让 (自行车让朋友借走了)",
+      "就是…，也… (even if)"
      ]
     }
    ]
@@ -45831,9 +45847,9 @@ window.SHANLU_PASSAGES = {
       "en": "I passed yesterday!"
      },
      {
-      "zh": "我还没开始学。",
-      "py": "Wǒ hái méi kāishǐ xué.",
-      "en": "I have not started learning yet."
+      "zh": "我昨天的考试通过了，下个星期就可以自己开车了。",
+      "py": "Wǒ zuótiān de kǎoshì tōngguò le, xià ge xīngqī jiù kěyǐ zìjǐ kāichē le.",
+      "en": "I passed my test yesterday, so from next week I can drive on my own."
      }
     ]
    },
@@ -46124,9 +46140,9 @@ window.SHANLU_PASSAGES = {
       "en": "It will be cool at the weekend; do not worry."
      },
      {
-      "zh": "去啊，正好可以游泳。",
-      "py": "Qù a, zhènghǎo kěyǐ yóuyǒng.",
-      "en": "Of course; it is perfect for swimming."
+      "zh": "上次你的脸一点儿也没疼，而且手机上说周末很凉快，不用担心太阳太大。",
+      "py": "Shàngcì nǐ de liǎn yìdiǎnr yě méi téng, érqiě shǒujī shàng shuō zhōumò hěn liángkuai, búyòng dānxīn tàiyáng tài dà.",
+      "en": "Last time your face did not hurt at all, and the phone says it will be cool this weekend, so no need to worry about the sun being too strong."
      }
     ]
    },
@@ -47596,9 +47612,9 @@ window.SHANLU_PASSAGES = {
       "en": "Black? I have not seen it."
      },
      {
-      "zh": "它没穿衣服吧？",
-      "py": "Tā méi chuān yīfu ba?",
-      "en": "It is not wearing anything, is it?"
+      "zh": "黑色的大狗吗？我刚才看见它在公园门口，没穿衣服，一个人在玩。",
+      "py": "Hēisè de dà gǒu ma? Wǒ gāngcái kànjiàn tā zài gōngyuán ménkǒu, méi chuān yīfu, yí ge rén zài wán.",
+      "en": "A big black dog? I just saw it at the park gate, with no coat on, playing by itself."
      }
     ]
    },
@@ -47660,15 +47676,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-5",
      "opts": [
       "g4-5",
+      "g4-95",
       "g4-16",
-      "g4-68",
-      "g4-69"
+      "g4-68"
      ],
      "labels": [
       "要是…就…",
+      "你X你的 (go ahead, don't mind me)",
       "例如 and 比如",
-      "adjective + 死了 / 得厉害 (累死了)",
-      "question words for emphasis (谁不认识他？)"
+      "adjective + 死了 / 得厉害 (累死了)"
      ]
     }
    ]
@@ -48835,15 +48851,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-59",
      "opts": [
       "g4-59",
-      "g4-88",
       "g4-4",
-      "g4-27"
+      "g4-27",
+      "g4-33"
      ],
      "labels": [
       "fractions, percentages, decimals (三分之一, 百分之二十, 零点五)",
-      "怎么都 / 也 + 不 / 没 (no matter how)",
       "不管 / 无论…都…",
-      "从来 + 不 / 没"
+      "从来 + 不 / 没",
+      "尤其 and 其中"
      ]
     },
     {
@@ -48867,15 +48883,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-70",
      "opts": [
       "g4-70",
+      "g4-74",
       "g4-66",
-      "g4-79",
-      "g4-76"
+      "g4-79"
      ],
      "labels": [
       "double negatives for emphasis (没有人不喜欢)",
+      "为了…而… (for the sake of)",
       "passive with 叫 / 让 (自行车让朋友借走了)",
-      "无A无B (无儿无女)",
-      "就是…，也… (even if)"
+      "无A无B (无儿无女)"
      ]
     },
     {
@@ -49188,15 +49204,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-1",
      "opts": [
       "g4-1",
-      "g4-84",
       "g4-52",
-      "g4-20"
+      "g4-20",
+      "g4-75"
      ],
      "labels": [
       "连…也 / 都…",
-      "(这)就是说 (that is to say)",
       "有的…有的…",
-      "来得及 and 来不及"
+      "来得及 and 来不及",
+      "拿…来说 (take … for example)"
      ]
     },
     {
@@ -49204,15 +49220,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-89",
      "opts": [
       "g4-89",
+      "g4-56",
       "g4-62",
-      "g4-3",
-      "g4-7"
+      "g4-3"
      ],
      "labels": [
       "有什么好 … 的 (there is nothing to …)",
+      "相同 and 同样",
       "borrowed measure words and 一大碗, 一小杯 (一脸高兴)",
-      "尽管…还是 / 但是…",
-      "否则"
+      "尽管…还是 / 但是…"
      ]
     },
     {
@@ -49238,13 +49254,13 @@ window.SHANLU_PASSAGES = {
       "g4-95",
       "g4-90",
       "g4-53",
-      "g4-74"
+      "g4-37"
      ],
      "labels": [
       "你X你的 (go ahead, don't mind me)",
       "X是X，Y是Y (他是他，我是我)",
       "互相 and 共同",
-      "为了…而… (for the sake of)"
+      "重新, 继续 and 最终"
      ]
     }
    ]
@@ -49509,31 +49525,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-97",
      "opts": [
       "g4-97",
+      "g4-40",
       "g4-13",
-      "g4-71",
-      "g4-8"
+      "g4-71"
      ],
      "labels": [
       "说什么也得X (whatever happens)",
+      "却 and 倒",
       "不是…而是…",
-      "够…的 (really, quite)",
-      "由于…因此…"
-     ]
-    },
-    {
-     "line": 3,
-     "pid": "g4-77",
-     "opts": [
-      "g4-77",
-      "g4-36",
-      "g4-45",
-      "g4-95"
-     ],
-     "labels": [
-      "不…也… (我不睡觉也要写完)",
-      "仍然 and 仍",
-      "按照 and 作为",
-      "你X你的 (go ahead, don't mind me)"
+      "够…的 (really, quite)"
      ]
     },
     {
@@ -49541,15 +49541,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-91",
      "opts": [
       "g4-91",
-      "g4-73",
       "g4-84",
-      "g4-39"
+      "g4-78",
+      "g4-99"
      ],
      "labels": [
       "X也得X，不X也得X (like it or not)",
-      "在…方面 (when it comes to)",
       "(这)就是说 (that is to say)",
-      "多么"
+      "一A一B (一字一句, 一前一后)",
+      "X是X，就是 / 可是… (便宜是便宜，就是…)"
      ]
     },
     {
@@ -49557,15 +49557,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-94",
      "opts": [
       "g4-94",
-      "g4-55",
-      "g4-44",
-      "g4-37"
+      "g4-18",
+      "g4-88",
+      "g4-26"
      ],
      "labels": [
       "verb + 一X是一X (过一天是一天)",
-      "从此 and 接着",
-      "随着",
-      "重新, 继续 and 最终"
+      "甚至",
+      "怎么都 / 也 + 不 / 没 (no matter how)",
+      "确实, 实在, 完全 and 十分"
      ]
     },
     {
@@ -49573,15 +49573,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g4-96",
      "opts": [
       "g4-96",
-      "g4-30",
-      "g4-35",
-      "g4-78"
+      "g4-28",
+      "g4-80",
+      "g4-53"
      ],
      "labels": [
       "让你X你就X (just do as you are told)",
-      "偶尔, 不断 and 老是",
-      "千万 and 无法",
-      "一A一B (一字一句, 一前一后)"
+      "并 + 不 / 没",
+      "有A有B (有说有笑)",
+      "互相 and 共同"
      ]
     }
    ]
@@ -52300,9 +52300,9 @@ window.SHANLU_PASSAGES = {
       "en": "I have not been to see the neighbours upstairs yet."
      },
      {
-      "zh": "楼上的邻居家里没有孩子。",
-      "py": "Lóushàng de línjū jiā lǐ méiyǒu háizi.",
-      "en": "The neighbours upstairs have no children."
+      "zh": "我还没给物业打过电话，而且楼上的邻居家里也没有孩子，晚上挺安静的。",
+      "py": "Wǒ hái méi gěi wùyè dǎ guo diànhuà, érqiě lóushàng de línjū jiā lǐ yě méiyǒu háizi, wǎnshang tǐng ānjìng de.",
+      "en": "I have not called the property management yet, and the neighbours upstairs have no children; it is quite quiet at night."
      }
     ]
    },
@@ -52601,9 +52601,9 @@ window.SHANLU_PASSAGES = {
       "en": "It is best to drink strong tea before bed."
      },
      {
-      "zh": "年轻人不用睡觉。",
-      "py": "Niánqīng rén búyòng shuìjiào.",
-      "en": "Young people do not need sleep."
+      "zh": "所以年轻人每天睡四五个小时就够了，熬夜玩手机对身体一点儿影响也没有。",
+      "py": "Suǒyǐ niánqīng rén měitiān shuì sì wǔ ge xiǎoshí jiù gòu le, áoyè wán shǒujī duì shēntǐ yìdiǎnr yǐngxiǎng yě méiyǒu.",
+      "en": "So young people only need four or five hours of sleep a day, and staying up on their phones does not affect their health at all."
      }
     ]
    },
@@ -53214,9 +53214,9 @@ window.SHANLU_PASSAGES = {
       "en": "The museum is closed now."
      },
      {
-      "zh": "二楼没有东西。",
-      "py": "Èr lóu méiyǒu dōngxi.",
-      "en": "There is nothing on the second floor."
+      "zh": "这个城市只有两百年的历史，所以博物馆里没有什么古代的东西。",
+      "py": "Zhège chéngshì zhǐyǒu liǎng bǎi nián de lìshǐ, suǒyǐ bówùguǎn lǐ méiyǒu shénme gǔdài de dōngxi.",
+      "en": "This city is only 200 years old, so there is nothing ancient in the museum."
      }
     ]
    },
@@ -54536,6 +54536,11 @@ window.SHANLU_PASSAGES = {
     "at": 3,
     "opts": [
      {
+      "zh": "我觉得网上上课没有一点儿好处，学生每天还是要花很多时间在路上。",
+      "py": "Wǒ juéde wǎngshàng shàngkè méiyǒu yìdiǎnr hǎochù, xuésheng měitiān háishi yào huā hěn duō shíjiān zài lùshang.",
+      "en": "I do not think online classes have any advantage at all; students still spend a lot of time on the road every day."
+     },
+     {
       "zh": "我觉得网上上课没有一点儿好处。",
       "py": "Wǒ juéde wǎngshàng shàngkè méiyǒu yìdiǎnr hǎochù.",
       "en": "I think online classes have no advantages at all."
@@ -54544,11 +54549,6 @@ window.SHANLU_PASSAGES = {
       "zh": "学生每天要花很多时间在路上。",
       "py": "Xuésheng měitiān yào huā hěn duō shíjiān zài lùshang.",
       "en": "Students spend a lot of time travelling every day."
-     },
-     {
-      "zh": "最大的好处是方便。",
-      "py": "Zuì dà de hǎochù shì fāngbiàn.",
-      "en": "The biggest advantage is convenience."
      }
     ]
    },
@@ -55925,9 +55925,9 @@ window.SHANLU_PASSAGES = {
       "en": "I will study there for three years."
      },
      {
-      "zh": "我还没申请。",
-      "py": "Wǒ hái méi shēnqǐng.",
-      "en": "I have not applied yet."
+      "zh": "我的申请没有通过，所以我不去国外了，还是在国内读书，费用也不用担心。",
+      "py": "Wǒ de shēnqǐng méiyǒu tōngguò, suǒyǐ wǒ bú qù guówài le, háishi zài guónèi dúshū, fèiyong yě búyòng dānxīn.",
+      "en": "My application was not accepted, so I am not going abroad; I will keep studying here, and I do not need to worry about the cost."
      }
     ]
    },
@@ -56241,9 +56241,9 @@ window.SHANLU_PASSAGES = {
       "en": "The child has been found; thank you, everyone."
      },
      {
-      "zh": "请大家快点离开商场。",
-      "py": "Qǐng dàjiā kuài diǎn líkāi shāngchǎng.",
-      "en": "Everyone please leave the shopping centre quickly."
+      "zh": "一位爸爸在一楼卖鞋的商店附近找不到他八岁的女儿了，请大家帮忙。",
+      "py": "Yí wèi bàba zài yì lóu mài xié de shāngdiàn fùjìn zhǎo bú dào tā bā suì de nǚ'ér le, qǐng dàjiā bāngmáng.",
+      "en": "A father cannot find his eight-year-old daughter near the shoe shop on the first floor. Please help."
      }
     ]
    },
@@ -56892,9 +56892,9 @@ window.SHANLU_PASSAGES = {
       "en": "The light is off, so there is no power."
      },
      {
-      "zh": "你家的水是热的吧？",
-      "py": "Nǐ jiā de shuǐ shì rè de ba?",
-      "en": "Your water is hot, I suppose?"
+      "zh": "灯不亮，那就是没电了，你家的水应该是热的，不用找人来修。",
+      "py": "Dēng bú liàng, nà jiùshì méi diàn le, nǐ jiā de shuǐ yīnggāi shì rè de, búyòng zhǎo rén lái xiū.",
+      "en": "If the light is off, then there is no power. Your water should be hot, so there is no need to get it repaired."
      }
     ]
    },
@@ -59126,14 +59126,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-20",
       "g5-47",
-      "g5-45",
-      "g5-28"
+      "g5-28",
+      "g5-75"
      ],
      "labels": [
       "到…为止",
       "尽量 and 尽力",
-      "根本",
-      "彼此"
+      "彼此",
+      "本"
      ]
     }
    ]
@@ -59768,15 +59768,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-27",
      "opts": [
       "g5-27",
-      "g5-89",
       "g5-63",
-      "g5-58"
+      "g5-58",
+      "g5-45"
      ],
      "labels": [
       "令, 使 and 让",
-      "A + adjective + B + amount (他高我一头)",
       "得了 and 不了",
-      "X什么X"
+      "X什么X",
+      "根本"
      ]
     },
     {
@@ -60129,22 +60129,6 @@ window.SHANLU_PASSAGES = {
    ],
    "gram": [
     {
-     "line": 0,
-     "pid": "g5-3",
-     "opts": [
-      "g5-3",
-      "g5-34",
-      "g5-31",
-      "g5-18"
-     ],
-     "labels": [
-      "或是…或是…",
-      "将要",
-      "稍",
-      "在…看来"
-     ]
-    },
-    {
      "line": 1,
      "pid": "g5-4",
      "opts": [
@@ -60165,15 +60149,15 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-81",
      "opts": [
       "g5-81",
+      "g5-89",
       "g5-12",
-      "g5-24",
-      "g5-26"
+      "g5-24"
      ],
      "labels": [
       "不…不… (不尝不知道, 不见不散)",
+      "A + adjective + B + amount (他高我一头)",
       "毕竟",
-      "将",
-      "所 + verb + 的"
+      "将"
      ]
     },
     {
@@ -60182,14 +60166,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-15",
       "g5-21",
-      "g5-57",
-      "g5-75"
+      "g5-85",
+      "g5-57"
      ],
      "labels": [
       "似乎 and 仿佛",
       "凭 and 凭借",
-      "看你…的",
-      "本"
+      "verb + 有 (墙上挂有一张地图)",
+      "看你…的"
      ]
     },
     {
@@ -61039,9 +61023,9 @@ window.SHANLU_PASSAGES = {
       "en": "The chicken has peanuts."
      },
      {
-      "zh": "我对花生过敏。",
-      "py": "Wǒ duì huāshēng guòmǐn.",
-      "en": "I am allergic to peanuts."
+      "zh": "我们店的菜都不放花生，炒鸡肉里也没有，你放心吃吧，一点儿问题都没有。",
+      "py": "Wǒmen diàn de cài dōu bú fàng huāshēng, chǎo jī ròu lǐ yě méiyǒu, nǐ fàngxīn chī ba, yìdiǎnr wèntí dōu méiyǒu.",
+      "en": "None of our dishes have peanuts, not even the fried chicken. Don't worry, you just go ahead and eat; there is no problem at all."
      }
     ]
    },
@@ -61993,14 +61977,14 @@ window.SHANLU_PASSAGES = {
      "pid": "g5-49",
      "opts": [
       "g5-49",
+      "g5-51",
       "g5-18",
-      "g5-76",
       "g5-14"
      ],
      "labels": [
       "再也不 / 没",
+      "A来A去",
       "在…看来",
-      "之一",
       "居然"
      ]
     }
@@ -63111,9 +63095,9 @@ window.SHANLU_PASSAGES = {
       "en": "Why are you still reading paper books?"
      },
      {
-      "zh": "电子书对眼睛很好。",
-      "py": "Diànzǐshū duì yǎnjing hěn hǎo.",
-      "en": "E-books are good for the eyes."
+      "zh": "电子书对眼睛很好，我看多久眼睛都没问题，以后我只用手机看书了。",
+      "py": "Diànzǐshū duì yǎnjing hěn hǎo, wǒ kàn duō jiǔ yǎnjing dōu méi wèntí, yǐhòu wǒ zhǐ yòng shǒujī kàn shū le.",
+      "en": "E-books are good for the eyes. My eyes have no problem however long I read, so from now on I will only read on my phone."
      }
     ]
    },
@@ -63390,6 +63374,11 @@ window.SHANLU_PASSAGES = {
     "at": 3,
     "opts": [
      {
+      "zh": "她很喜欢钢琴，每天都主动练，从来不用我催，我们一点儿也不担心。",
+      "py": "Tā hěn xǐhuan gāngqín, měitiān dōu zhǔdòng liàn, cónglái búyòng wǒ cuī, wǒmen yìdiǎnr yě bù dānxīn.",
+      "en": "She loves the piano and practises every day on her own. I never have to push her, so we are not worried at all."
+     },
+     {
       "zh": "你女儿学钢琴学了几年了？",
       "py": "Nǐ nǚ'ér xué gāngqín xué le jǐ nián le?",
       "en": "How long has your daughter been learning piano?"
@@ -63398,11 +63387,6 @@ window.SHANLU_PASSAGES = {
       "zh": "她很喜欢钢琴，每天都想练。",
       "py": "Tā hěn xǐhuan gāngqín, měitiān dōu xiǎng liàn.",
       "en": "She loves the piano and wants to practise every day."
-     },
-     {
-      "zh": "我女儿学了五年了。",
-      "py": "Wǒ nǚ'ér xué le wǔ nián le.",
-      "en": "My daughter has been learning for five years."
      }
     ]
    },
@@ -64263,6 +64247,11 @@ window.SHANLU_PASSAGES = {
     "at": 3,
     "opts": [
      {
+      "zh": "我不是小张，你认错人了，我们以前从来没见过面，我也不认识你。",
+      "py": "Wǒ bú shì Xiǎo Zhāng, nǐ rèn cuò rén le, wǒmen yǐqián cónglái méi jiàn guo miàn, wǒ yě bú rènshi nǐ.",
+      "en": "I am not Xiao Zhang, you have the wrong person. We have never met before and I do not know you."
+     },
+     {
       "zh": "我不是小张，你认错人了。",
       "py": "Wǒ bú shì Xiǎo Zhāng, nǐ rèn cuò rén le.",
       "en": "I am not Xiao Zhang; you have the wrong person."
@@ -64271,11 +64260,6 @@ window.SHANLU_PASSAGES = {
       "zh": "你倒是一点儿没变。",
       "py": "Nǐ dào shì yìdiǎnr méi biàn.",
       "en": "You have not changed at all."
-     },
-     {
-      "zh": "你现在在哪儿工作？",
-      "py": "Nǐ xiànzài zài nǎr gōngzuò?",
-      "en": "Where do you work now?"
      }
     ]
    },
@@ -64840,6 +64824,11 @@ window.SHANLU_PASSAGES = {
     "at": 3,
     "opts": [
      {
+      "zh": "这张七十年代的照片里，街上都是汽车，一辆自行车也没有。",
+      "py": "Zhè zhāng qīshí niándài de zhàopiàn lǐ, jiē shàng dōu shì qìchē, yí liàng zìxíngchē yě méiyǒu.",
+      "en": "In this photo from the 70s the street is full of cars, without a single bicycle."
+     },
+     {
       "zh": "这张照片里一辆自行车也没有。",
       "py": "Zhè zhāng zhàopiàn lǐ yí liàng zìxíngchē yě méiyǒu.",
       "en": "There is not a single bike in this photo."
@@ -64848,11 +64837,6 @@ window.SHANLU_PASSAGES = {
       "zh": "这些照片都是一位老人拍的。",
       "py": "Zhèxiē zhàopiàn dōu shì yí wèi lǎorén pāi de.",
       "en": "These photos were all taken by one old man."
-     },
-     {
-      "zh": "那时候街上都是汽车。",
-      "py": "Nà shíhou jiē shàng dōu shì qìchē.",
-      "en": "Back then the streets were full of cars."
      }
     ]
    },
@@ -65414,6 +65398,11 @@ window.SHANLU_PASSAGES = {
     "at": 3,
     "opts": [
      {
+      "zh": "我从来没骑过共享自行车，听说一次要十块钱，比坐出租车还贵呢。",
+      "py": "Wǒ cónglái méi qí guo gòngxiǎng zìxíngchē, tīngshuō yí cì yào shí kuài qián, bǐ zuò chūzūchē hái guì ne.",
+      "en": "I have never ridden a shared bike. I hear it costs ten kuai a ride, even more than a taxi."
+     },
+     {
       "zh": "现在街上到处都是共享自行车。",
       "py": "Xiànzài jiē shàng dàochù dōu shì gòngxiǎng zìxíngchē.",
       "en": "Shared bikes are everywhere now."
@@ -65422,11 +65411,6 @@ window.SHANLU_PASSAGES = {
       "zh": "我从来没骑过。",
       "py": "Wǒ cónglái méi qí guo.",
       "en": "I have never ridden one."
-     },
-     {
-      "zh": "一次要十块钱。",
-      "py": "Yí cì yào shí kuài qián.",
-      "en": "A ride costs ten kuai."
      }
     ]
    },
@@ -66348,14 +66332,14 @@ window.SHANLU_PASSAGES = {
      "opts": [
       "g5-62",
       "g5-42",
-      "g5-85",
-      "g5-95"
+      "g5-95",
+      "g5-76"
      ],
      "labels": [
       "V得 + clause",
       "先后 and 陆续",
-      "verb + 有 (墙上挂有一张地图)",
-      "真有你的 (you're amazing)"
+      "真有你的 (you're amazing)",
+      "之一"
      ]
     },
     {
@@ -67171,9 +67155,9 @@ window.SHANLU_PASSAGES = {
       "en": "I do not smoke a single cigarette."
      },
      {
-      "zh": "我才咳嗽了一天。",
-      "py": "Wǒ cái késou le yì tiān.",
-      "en": "I have only been coughing for a day."
+      "zh": "我一根烟也不抽，而且我才咳嗽了一天，明天就会好的。",
+      "py": "Wǒ yì gēn yān yě bù chōu, érqiě wǒ cái késou le yì tiān, míngtiān jiù huì hǎo de.",
+      "en": "I do not smoke a single cigarette, and I have only been coughing for one day. I will be better tomorrow."
      }
     ]
    },
@@ -67818,13 +67802,13 @@ window.SHANLU_PASSAGES = {
       "g5-11",
       "g5-61",
       "g5-62",
-      "g5-51"
+      "g5-75"
      ],
      "labels": [
       "不然 and 要不",
       "极了 and 得很",
       "V得 + clause",
-      "A来A去"
+      "本"
      ]
     },
     {

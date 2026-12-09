@@ -205,7 +205,7 @@ Sentences (Chinese / English):
 185. 男的问她们喝什么。  /  The man asks what they will drink.
 186. 我们想吃米饭和鸡蛋。  /  We want rice and eggs.
 187. 我们不吃米饭。  /  We are not having rice.
-188. 我想去商店。  /  I want to go to the shop.
+188. 我们不吃米饭和鸡蛋了，我们想去商店。  /  We are not having rice and eggs any more; we want to go to the shop.
 189. 男的在哪里工作？  /  Where does the man work?
 190. 你爸爸在哪里工作？  /  Where does your dad work?
 191. 他忙吗？  /  Is he busy?

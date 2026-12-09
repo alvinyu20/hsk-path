@@ -1,8 +1,7 @@
-# pending
 # Longer wrong lines for "what comes next" (8 Dec 2026): each clashes with something already heard. tools/listen_more.py extra_wrong() says the format.
 
 == p2-cloudy
-W 今天是晴天，不会下雨，你可以走路去车站。 = It is sunny today and it will not rain, so you can walk to the station.
+W 今天是晴天，不会下雨，我可以走路去车站。 = It is sunny today and it will not rain, so I can walk to the station.
 
 == p2-party
 W 今天不是我的生日，这些花也不是送给我的。 = It is not my birthday today, and these flowers are not for me either.

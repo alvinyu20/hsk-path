@@ -15,7 +15,7 @@ Each file asks the model to report **problems only**, so the answers stay short.
 | 08-sentences-7-of-10.md | 220 example, exercise and script sentences |
 | 09-sentences-8-of-10.md | 220 example, exercise and script sentences |
 | 10-sentences-9-of-10.md | 220 example, exercise and script sentences |
-| 11-sentences-10-of-10.md | 180 example, exercise and script sentences |
+| 11-sentences-10-of-10.md | 183 example, exercise and script sentences |
 | 12-exam.md | the mock exam sentences and picture questions |
 
 The 13 questions from before are in review/ask-a-chinese-ai.md (already answered).
