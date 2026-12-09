@@ -1,0 +1,38 @@
+# Grammar by ear audit (8 Dec 2026): every grammar-by-ear question, live and pending, checked by Qwen (tools/audit-gram.js).
+# Started by hand only (DashScope key, a few cents a run). The report is printed in the log and the job summary.
+name: Grammar audit
+
+on:
+  workflow_dispatch:
+    inputs:
+      level:
+        description: 'one level (1-5), or empty for all'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install pypinyin==0.55.0 jieba==0.42.1
+      - name: Build the passages with the pending ones
+        run: SHANLU_PENDING=1 python3 -W ignore tools/build-passages.py
+      - name: Ask Qwen about every question
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          LV: ${{ inputs.level }}
+        run: node tools/audit-gram.js ${LV:+--level "$LV"} --out gram-audit.md
+      - name: Report in the summary
+        if: always()
+        run: '[ -f gram-audit.md ] && cat gram-audit.md >> "$GITHUB_STEP_SUMMARY" || true'
