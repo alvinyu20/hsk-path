@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=e052f26bf7 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=a077018053 data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=0ffdcb0047 data/hsk3-words.js?v=255fb1e5bb data/hsk3-grammar.js?v=d8fd2864a0 data/hsk3-webs.js?v=6aec53b0fa data/hsk3-speak.js?v=8f7a6a62c0 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=4cac3e835a data/hsk4-words.js?v=7238b92cd6 data/hsk4-grammar.js?v=3de55398fa data/hsk4-webs.js?v=8bb2ca73cb data/hsk4-speak.js?v=059587e3c0 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=dbbedc1097 data/hsk5-words.js?v=6d0b8d5f95 data/hsk5-grammar.js?v=a9a1dc144a data/hsk5-webs.js?v=b46499cf49 data/hsk5-speak.js?v=9602d3e725 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=fc51f959de data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=be18aef774">
-<meta name="shanlu-version" content="fd788e5e46">
+<meta name="shanlu-version" content="2a1be3f142">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=787e2e084a">
+<link rel="stylesheet" href="styles.css?v=0208efa79a">
 </head>
 <body>
 <div id="app"></div>
@@ -481,12 +481,18 @@
   </section>
   </sc-if>
   <sc-if value="{{recapShow}}" hint-placeholder-val="{{ false }}">
-  <section class="card wr" aria-label="Your week">
-    <div class="wr-top"><h2 class="h2">{{recapTitle}}</h2><button type="button" class="btn sm wr-x" data-on-click="{{recapClose}}">Got it</button></div>
-    <div class="wr-g">
-      <sc-for list="{{recapTiles}}" as="t" hint-placeholder-count="4"><div class="{{t.cls}}"><b>{{t.v}}</b><span>{{t.l}}</span><sc-if value="{{t.d}}" hint-placeholder-val="{{ true }}"><i>{{t.d}}</i></sc-if></div></sc-for>
+  <section class="card wr wrb" aria-label="Your week: {{recapTitle}}">
+    <div class="wrb-in">
+      <div class="wr-top"><div><div lang="zh-Hans" class="zh wrb-zh">周报</div><div class="wrb-sub">Last week · {{recapRange}}</div></div><button type="button" class="btn sm wr-x" data-on-click="{{recapClose}}">Got it</button></div>
+      <div class="wrb-head">
+        <div class="wrb-seal" aria-hidden="true"><b>{{recapDays}}</b><span lang="zh-Hans" class="zh">天</span></div>
+        <div><div class="wrb-big">{{recapDays}} of 7 days <sc-if value="{{recapDaysS}}" hint-placeholder-val="{{ true }}"><span class="{{recapDaysCls}}">{{recapDaysS}}</span></sc-if></div><sc-if value="{{recapHasBest}}" hint-placeholder-val="{{ true }}"><div class="wrb-best">Best day: {{recapBestShort}}</div></sc-if>
+          <div class="wrb-dots"><sc-for list="{{recapWeek}}" as="d" hint-placeholder-count="7"><span class="{{d.cls}}" title="{{d.tip}}">{{d.lbl}}</span></sc-for></div></div>
+      </div>
+      <div class="wrb-ledger">
+        <sc-for list="{{recapAll}}" as="t" hint-placeholder-count="5"><div class="wrb-row"><span lang="zh-Hans" class="zh wrb-g">{{t.g}}</span><span class="wrb-l">{{t.l}}</span><i class="wrb-dot"></i><b>{{t.v}}</b><span class="{{t.sc}}">{{t.s}}</span></div></sc-for>
+      </div>
     </div>
-    <sc-if value="{{recapBest}}" hint-placeholder-val="{{ true }}"><p class="muted wr-b">{{recapBest}}</p></sc-if>
   </section>
   </sc-if>
   <div class="hgrid2">
@@ -4148,6 +4154,6 @@
 <script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="fwmark.js?v=73fc51fa6f"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=ff320e6e78"></script>
+<script defer src="app.js?v=4605eb4f85"></script>
 </body>
 </html>

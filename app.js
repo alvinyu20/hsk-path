@@ -469,17 +469,23 @@
     const fmt = (d) => { const x = new Date(d + 'T12:00:00'); return x.getDate() + ' ' + x.toLocaleString('en-US', { month:'short' }); };
     const ch = (x, y, unit) => y > 0 || x > 0 ? (x === y ? 'same as the week before' : (x > y ? '+' : '−') + Math.abs(x - y).toLocaleString('en-US') + (unit || '') + ' on the week before') : '';
     const up = (x, y) => x > y ? 'up' : x < y ? 'down' : '';
+    // the change in a few characters, for the arrows: ▲55, ▼3, = (nothing when both weeks are 0)
+    const sh = (x, y) => (y > 0 || x > 0 ? (x === y ? '=' : (x > y ? '▲' : '▼') + Math.abs(x - y).toLocaleString('en-US')) : '');
+    // k: what it is, g: a character that stands for it, l: the label, s: the short change
     const tiles = [
-      { v:a.days + '/7', l:'days you studied', d:ch(a.days, b.days), c:up(a.days, b.days), on:true },
-      { v:a.min.toLocaleString('en-US'), l:'minutes', d:ch(a.min, b.min), c:up(a.min, b.min), on:true },
-      { v:a.ans.toLocaleString('en-US'), l:'words answered' + (a.ans ? ' · ' + Math.round(100 * a.ok / a.ans) + '% right' : ''), d:ch(a.ans, b.ans), c:up(a.ans, b.ans), on:true },
-      { v:String(a.neww), l:'new words', d:ch(a.neww, b.neww), c:up(a.neww, b.neww), on:a.neww > 0 || b.neww > 0 },
-      { v:String(a.say), l:'lines said right out loud', d:ch(a.say, b.say), c:up(a.say, b.say), on:a.say > 0 || b.say > 0 },
-      { v:String(a.sayw), l:'new words said right out loud', d:ch(a.sayw, b.sayw), c:up(a.sayw, b.sayw), on:a.sayw > 0 || b.sayw > 0 },
-      { v:a.gramok + '/' + a.gram, l:'grammar by ear right', d:'', c:'', on:a.gram > 0 },
-      { v:String(a.cpm), l:'characters a minute, best sprint', d:b.cpm ? ch(a.cpm, b.cpm) : '', c:b.cpm ? up(a.cpm, b.cpm) : '', on:a.cpm > 0 },
+      { k:'days', g:'日', v:a.days + '/7', l:'days you studied', d:ch(a.days, b.days), s:sh(a.days, b.days), c:up(a.days, b.days), on:true },
+      { k:'min', g:'时', v:a.min.toLocaleString('en-US'), l:'minutes', d:ch(a.min, b.min), s:sh(a.min, b.min), c:up(a.min, b.min), on:true },
+      { k:'ans', g:'答', v:a.ans.toLocaleString('en-US'), l:'words answered' + (a.ans ? ' · ' + Math.round(100 * a.ok / a.ans) + '% right' : ''), d:ch(a.ans, b.ans), s:sh(a.ans, b.ans), c:up(a.ans, b.ans), on:true },
+      { k:'new', g:'新', v:String(a.neww), l:'new words', d:ch(a.neww, b.neww), s:sh(a.neww, b.neww), c:up(a.neww, b.neww), on:a.neww > 0 || b.neww > 0 },
+      { k:'say', g:'说', v:String(a.say), l:'lines said right out loud', d:ch(a.say, b.say), s:sh(a.say, b.say), c:up(a.say, b.say), on:a.say > 0 || b.say > 0 },
+      { k:'sayw', g:'念', v:String(a.sayw), l:'new words said right out loud', d:ch(a.sayw, b.sayw), s:sh(a.sayw, b.sayw), c:up(a.sayw, b.sayw), on:a.sayw > 0 || b.sayw > 0 },
+      { k:'gram', g:'听', v:a.gramok + '/' + a.gram, l:'grammar by ear right', d:'', s:'', c:'', on:a.gram > 0 },
+      { k:'cpm', g:'快', v:String(a.cpm), l:'characters a minute, best sprint', d:b.cpm ? ch(a.cpm, b.cpm) : '', s:b.cpm ? sh(a.cpm, b.cpm) : '', c:b.cpm ? up(a.cpm, b.cpm) : '', on:a.cpm > 0 },
     ].filter(t => t.on);
-    const v = { mon:W1[0], has:a.days > 0, title:'Last week · ' + fmt(W1[0]) + ' – ' + fmt(W1[6]), tiles,
+    // the seven days for the dots: studied or not, minutes, the best day
+    const week = W1.map((d, i) => ({ d, lbl:'MTWTFSS'.charAt(i), min:Math.round(mins[d] || 0), on:!!act[d], best:d === a.best.d }));
+    const v = { mon:W1[0], has:a.days > 0, title:'Last week · ' + fmt(W1[0]) + ' – ' + fmt(W1[6]), range:fmt(W1[0]) + ' – ' + fmt(W1[6]), tiles, week, days:a.days, daysS:sh(a.days, b.days), daysC:up(a.days, b.days),
+      bestShort:a.best.d ? new Date(a.best.d + 'T12:00:00').toLocaleString('en-US', { weekday:'long' }) + ', ' + a.best.m + ' min' : '',
       best:a.best.d ? 'Best day: ' + new Date(a.best.d + 'T12:00:00').toLocaleString('en-US', { weekday:'long' }) + ', ' + a.best.m + ' minutes.' : '' };
     wrCache = { k:ck, v };
     return v;
@@ -9145,7 +9151,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         youFriends:!!(FR && FR.enabled()), youFriendsCls:'ylink' + (curScreen === 'friends' ? ' on' : ''), youSetCls:'ylink' + (curScreen === 'voice' ? ' on' : ''), youGuideCls:'ylink' + (curScreen === 'guide' ? ' on' : ''), youAchCls:'ylink' + (curScreen === 'ach' ? ' on' : ''),
         goSettings:() => this.go('voice'), goAch:() => this.go('ach'),
         goStreak:() => this.go('home'), goMem:() => this.go('words'),
-        recapShow, recapTitle:wr ? wr.title : '', recapBest:wr ? wr.best : '', recapTiles:wr ? wr.tiles.map(t => ({ v:t.v, l:t.l, d:t.d, cls:'wr-t' + (t.c ? ' ' + t.c : '') })) : [], recapCan:!!(wr && wr.has), recapLink:!!(wr && wr.has && !recapShow), recapClose:this.recapClose, recapToggle:this.recapToggle,
+        recapShow, recapTitle:wr ? wr.title : '', 
+        recapRange:wr ? wr.range : '', recapDays:wr ? wr.days : 0, recapDaysS:wr ? wr.daysS : '', recapDaysCls:wr && wr.daysC ? 'wr-ch ' + wr.daysC : 'wr-ch', recapBestShort:wr ? wr.bestShort : '', recapHasBest:!!(wr && wr.bestShort),
+        recapWeek:wr ? wr.week.map(d => ({ lbl:d.lbl, cls:'wr-day' + (d.on ? ' on' : '') + (d.best ? ' best' : ''), tip:new Date(d.d + 'T12:00:00').toLocaleString('en-US', { weekday:'short' }) + ': ' + (d.on ? d.min + ' min' : 'no study') })) : [],
+        recapAll:wr ? wr.tiles.filter(t => t.k !== 'days').map(t => ({ v:t.v, l:t.l, s:t.s, g:t.g, sc:'wr-ch' + (t.c ? ' ' + t.c : ''), hasS:!!t.s })) : [], recapCan:!!(wr && wr.has), recapLink:!!(wr && wr.has && !recapShow), recapClose:this.recapClose, recapToggle:this.recapToggle,
         homeHero:!startShow && !dayDone, planShow:!dayDone, dayDone, ...finV, planGo, planGoText, planGoCls:'btn big today-go' + (startShow ? '' : ' pri'), greetZh:greet[0], greetPy:greet[1], greetEn:greet[2], moreWays, climbPct:climbN + '%', climbN, climbTitle:'Climb to ' + (ALL ? 'the top' : 'the HSK ' + LV + ' summit'),
         climbNote:ALL ? 'Each level has its own exam, at the top of its path.' : EXAMBANK ? (LVL.levelPassed(LV) ? LVN + ' is behind you.' : climbN >= 80 ? 'The exam is waiting at the top of your path.' : 'The ' + LVN + ' exam sits at the top of your path. It opens at 80%.') : 'The exam for ' + LVN + ' is not built yet.',
         artToday:artUri('banner', 'today'), artLibrary:artUri('banner', 'library'), artReview:artUri('banner', 'review'), artTalk:artUri('banner', 'talk'), artJourney:artUri('banner', 'journey'), artPath:artUri('banner', 'path'), artSummit:artUri('summit'),

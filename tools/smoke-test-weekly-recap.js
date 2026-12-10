@@ -43,14 +43,14 @@ const wday = (back, i) => { const d = new Date(); d.setHours(12, 0, 0, 0); d.set
   const card = page.locator('.card.wr');
   check(await card.count() === 1, 'the recap card shows on Today');
   const txt = (await card.count()) ? await card.innerText() : '';
-  check(/Last week/.test(txt), 'with a title that names the week (' + txt.split('\n')[0] + ')');
-  check(/3\/7/.test(txt) && /days you studied/.test(txt), '3 of 7 days studied');
-  check(/\b75\b/.test(txt) && /\+55 minutes? on the week before|\+55 on the week before/.test(txt), '75 minutes, 55 more than the week before');
-  check(/\b6\b[\s\S]*words answered · 83% right/.test(txt), '6 words answered, 83% right');
-  check(/2\s*lines said right/.test(txt), '2 lines said right out loud');
-  check(/2\/3\s*grammar by ear right/.test(txt), 'grammar by ear 2 of 3 right');
-  check(/41\s*characters a minute/.test(txt), 'best sprint 41 characters a minute');
-  check(/Best day: \w+day, 40 minutes/.test(txt), 'the best day is named (40 minutes)');
+  check(/周报/.test(txt) && /Last week · \d+ \w+ – \d+ \w+/.test(txt), 'with 周报 and the week\'s dates');
+  check(/3 of 7 days/.test(txt) && await card.locator('.wrb-seal b').innerText() === '3' && await card.locator('.wrb-dots .wr-day.on').count() === 3, '3 of 7 days studied: the seal, and three lit day dots');
+  check(/minutes\s*75\s*▲55/.test(txt) && await card.locator('.wr-ch.up').count() >= 2, '75 minutes, ▲55 on the week before');
+  check(/words answered · 83% right\s*6/.test(txt), '6 words answered, 83% right');
+  check(/lines said right out loud\s*2/.test(txt), '2 lines said right out loud');
+  check(/grammar by ear right\s*2\/3/.test(txt), 'grammar by ear 2 of 3 right');
+  check(/characters a minute, best sprint\s*41/.test(txt), 'best sprint 41 characters a minute');
+  check(/Best day: \w+day, 40 min/.test(txt) && await card.locator('.wrb-dots .wr-day.best').count() === 1, 'the best day is named (40 minutes) and its dot is marked');
   // Got it hides it for the week; the lanterns bring it back
   await page.locator('.wr-x').click(); await page.waitForTimeout(100);
   check(await page.locator('.card.wr').count() === 0, 'Got it hides the card');
@@ -59,7 +59,7 @@ const wday = (back, i) => { const d = new Date(); d.setHours(12, 0, 0, 0); d.set
   await page.locator('.wr-open').click(); await page.waitForTimeout(100);
   check(await page.locator('.card.wr').count() === 1 && await page.locator('.wr-open').count() === 0, 'the Last week button on the Today card opens it again');
   await page.locator('.card.wr').scrollIntoViewIfNeeded(); await page.screenshot({ path: '/tmp/recap.png' }).catch(() => {});
-  await page.locator('.wr-x').click(); await page.waitForTimeout(100);
+  await page.locator('.wr-x').click(); await page.waitForSelector('.wr-open', { timeout: 3000 }).catch(() => {});
   check(await page.locator('.card.wr').count() === 0 && await page.locator('.wr-open').count() === 1, 'and Got it closes it again');
   // the day log: a grammar-by-ear answer and a line said right are counted today
   const today = ymd(new Date());
