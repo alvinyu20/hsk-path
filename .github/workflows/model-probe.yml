@@ -1,0 +1,29 @@
+# Which chat models the DashScope key can call (10 Dec 2026: choosing the model that marks the mock exam writing). Started by hand; one tiny request per model.
+name: Model probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: 'space-separated model names'
+        required: false
+        default: 'qwen-plus qwen-max qwen3-max deepseek-v4-flash deepseek-v4-pro deepseek-v3.2'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Ask each model one short question
+        env:
+          KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          MODELS: ${{ inputs.models }}
+        run: |
+          for m in $MODELS; do
+            r=$(curl -s -m 60 https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions -H "Authorization: Bearer $KEY" -H 'content-type: application/json' \
+              -d "{\"model\":\"$m\",\"max_tokens\":30,\"messages\":[{\"role\":\"user\",\"content\":\"请用一句话说：这句话对吗？我昨天去了商店买东西了。\"}]}")
+            echo "== $m: $(echo "$r" | head -c 400)"
+          done
