@@ -126,7 +126,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.evaluate(() => { const S = window.shanlu.state; window.shanlu.spQPick(S.sq.ord[1].indexOf(0) === 0 ? 1 : 0); });
   await page.locator('.sp-q .psg-ansb .btn.pri').click();
   const sum = await text();
-  check(/caught 4 of 5 of her lines/.test(sum) && /1 of 2 questions right/.test(sum) && /Listen to these again/.test(sum) && sum.includes(first), 'the summary counts lines caught and questions, and lists the lost line to hear again');
+  check(/4\/5\s*her lines heard/.test(sum) && /1\/2\s*questions/.test(sum) && /Listen again/i.test(sum) && sum.includes(first), 'the summary counts lines caught and questions, and lists the lost line to hear again');
   check(await page.evaluate(() => typeof window.shanlu.state.sres.cafe === 'number'), 'the scene is done (its receipt is the time)');
 
   // start over (Settings > Backups and storage)

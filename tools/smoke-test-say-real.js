@@ -20,7 +20,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const hear = (t) => page.evaluate((t) => { window.SHANLU_SPK_FAKE = t; }, t);
   const hearLine = (i) => page.evaluate((i) => { window.SHANLU_SPK_FAKE = (c) => (c.targets[i] || c.targets[0]).zh; }, i || 0);
   const box = () => page.locator('.spkx').innerText();
-  const inView = (sel) => page.evaluate((sel) => { const e = document.querySelector(sel); if (!e) return false; const r = e.getBoundingClientRect(), nav = document.querySelector('.tabbar, .bnav, nav.bottom'); const lim = nav ? nav.getBoundingClientRect().top : innerHeight; return r.top >= 0 && r.bottom <= lim + 1; }, sel);
+  const inView = (sel) => page.evaluate((sel) => { const e = document.querySelector(sel); if (!e) return false; const r = e.getBoundingClientRect(), nav = document.querySelector('.tabbar, .bnav, nav.bottom, .bottomnav'); const card = e.closest('.chat, .role-chat'); const lim = Math.min(nav ? nav.getBoundingClientRect().top : innerHeight, card ? card.getBoundingClientRect().bottom : innerHeight); return r.top >= 0 && r.bottom <= lim + 1; }, sel);
   const rate = async () => { const r = page.locator('.sp-rates .btn.pri'); if (await r.count()) { await r.first().click(); await page.waitForTimeout(60); } };
 
   // ---- S1: Play a Part ----
@@ -57,8 +57,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const st = await S(); const sum = await page.locator('.sp-sum').innerText();
   const rightN = n - 1, qn = (st.sq && st.sq.ans || []).length;
   const coins = 10 + qn * 2 + 2 + (rightN - 1) * 3;   // the first line had a hint (2), the skipped one pays nothing
-  check(st.sdone && new RegExp('said ' + rightN + ' of ' + n + ' of your lines right').test(sum) && st.sgain === coins, 'the summary counts your lines said right, and they pay coins (' + st.sgain + ' = ' + coins + ')');
-  check(/Say these again/.test(sum) && /Skipped/.test(sum), 'the skipped line is listed to say again');
+  check(st.sdone && new RegExp(rightN + '/' + n + '\\s*said right').test(sum) && new RegExp('\\+' + coins + '\\s*coins').test(sum) && st.sgain === coins, 'the summary counts your lines said right, and they pay coins (' + st.sgain + ' = ' + coins + ')');
+  check(/Say again/i.test(sum) && /Skipped/.test(sum), 'the skipped line is listed to say again');
+  check(await inView('.chat .dock .btn.pri') && await page.locator('.chat .msgs').isHidden(), 'on a phone the summary shows on its own, with Practice again on screen (10 Dec: it was below the screen)');
 
   // a turn with a choice: say the second line, and Mingming answers that one
   await page.evaluate(() => { const a = window.shanlu; a.pickScenario(window.HSK1_SPEAK.scenarios.findIndex(s => s.id === 'fruit')); });
@@ -71,7 +72,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(/十个苹果，二十块钱/.test(await page.locator('.msgs').innerText()), 'and Mingming answers the line you said');
 
   // the AI's second opinion: only when the plain check is not Right; pass makes it Right, close lifts a Not quite, fix keeps it, an error says so
-  await page.evaluate(() => { const a = window.shanlu; window.__ai = []; window.SHANLU_SAYAI_FAKE = async (c, heard) => { window.__ai.push([c.prev, heard, c.targets.map(t => t.zh)]); const v = window.__aiv; if (v === 'err') throw new Error('test error'); return { verdict: v, line: 1, reason: v === 'pass' ? 'You used 要 instead of 想.' : 'Missing the drink.' }; };
+  await page.evaluate(() => { const a = window.shanlu; window.__ai = []; window.SHANLU_SAYAI_FAKE = async (c, heard) => { window.__ai.push([c.prev, heard, c.targets.map(t => t.zh)]); const v = window.__aiv; if (v === 'err') throw new Error('test error'); return { verdict: v, line: 1, reason: v === 'pass' ? 'You used 要 instead of 想.' : window.__long ? "Used '开快一点' (drive faster) instead of '快一点' (faster) for the general request, changing the meaning to specifically about driving, which is not what the line asks." : 'Missing the drink.' }; };
     a.pickScenario(window.HSK1_SPEAK.scenarios.findIndex(s => s.id === 'cafe')); });
   await page.waitForTimeout(80); await rate();
   const her0 = await page.evaluate(() => window.HSK1_SPEAK.scenarios.find(s => s.id === 'cafe').ai[0].zh);
@@ -85,6 +86,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(/Right! You said it a different way/.test(res) && /AI: You used 要/.test(res) && await page.locator('.spk-line .miss').count() === 0 && ai0 && ai0[0] === her0 && ai0[1] === '我要喝一杯茶', 'said another way: the AI is asked (with her line before yours) and its pass makes it Right, with its note');
   await page.evaluate(() => { window.__aiv = 'close'; window.SHANLU_SPK_FAKE = '我要'; }); await page.locator('.spk-mic').click(); await page.waitForTimeout(80);
   check(/^Close/.test(await page.locator('.spk-res').innerText()), 'the AI\'s close lifts a Not quite to Close');
+  await page.evaluate(() => { window.__long = 1; }); await page.locator('.spk-mic').click(); await page.waitForTimeout(80);
+  check(await inView('.spk-next') && await inView('.spk-mic') && await inView('.spk-res'), 'a Close with a long AI note still has Try again and Next on a phone screen (10 Dec: they were below it)');
+  await page.evaluate(() => { window.__long = 0; });
   await page.evaluate(() => { window.__aiv = 'fix'; window.SHANLU_SPK_FAKE = '我不知道'; }); await page.locator('.spk-mic').click(); await page.waitForTimeout(80);
   res = await page.locator('.spk-res').innerText();
   check(/^Not quite/.test(res) && /AI: Missing the drink/.test(res), 'the AI\'s fix keeps Not quite and says why');

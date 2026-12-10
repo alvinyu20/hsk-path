@@ -54,6 +54,22 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(errors.length === 0, it + ': no page errors' + (errors.length ? ': ' + errors[0] : ''));
     await ctx.close();
   }
+  // the chip over the card (10 Dec): a new word in its learning steps shows its step, not an older word's mastery; it is not kept across a reload
+  {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 763 }, isMobile: true, hasTouch: true });
+    await ctx.addInitScript(() => { window.SHANLU_MUTE_SFX = true; });
+    const page = await ctx.newPage(); await page.goto(site); await page.waitForSelector('.app'); await page.waitForTimeout(300);
+    const r = await page.evaluate(() => { const s = window.shanlu; return [s.rLastOf('车站', { lrn: { 车站: { st: 1 } }, from: 0, to: 0 }), s.rLastOf('高兴', { lrn: {}, from: 53, to: 54 })]; });
+    check(r[0].step === 1 && r[0].of === 2 && r[1].from === 53 && r[1].to === 54 && r[1].of === undefined, 'a learning word gets its step, a word in memory its mastery change');
+    await page.evaluate(() => { const s = window.shanlu; s.go('review'); s.setState({ rlast: { zh: '车站', step: 1, of: 2 } }); });
+    await page.waitForTimeout(150);
+    const t = await page.evaluate(() => window.shanlu.renderVals().rlastText);
+    check(/车站: new word, recalled 1 of 2/.test(t), 'the chip says so (' + t + ')');
+    await page.evaluate(() => window.shanlu.setState({ rlast: { zh: '高兴', from: 53, to: 54 } })); await page.waitForTimeout(400);
+    await page.reload(); await page.waitForSelector('.app'); await page.waitForTimeout(300);
+    check(!(await page.evaluate(() => window.shanlu.state.rlast)), 'after a reload no old chip comes back');
+    await ctx.close();
+  }
   await browser.close(); server.close();
   console.log(failures ? failures + ' review fit check(s) failed' : 'all review fit checks passed');
   process.exit(failures ? 1 : 0);

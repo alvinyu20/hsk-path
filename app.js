@@ -946,7 +946,7 @@
   const daysAgo = (n) => { const d = new Date(); d.setDate(d.getDate() - n); return ymd(d); };
 
   const PERSIST = ['sys', 'mins', 'theme', 'xp', 'xpDev', 'xpBase', 'dayXp', 'dayMin', 'streak', 'lastActive', 'activity', 'day', 'gres', 'gpt', 'sres', 'nlimit', 'voiceId', 'speed', 'ascView', 'clipBest', 'mbest', 'misses', 'testHistory', 'ws',
-    'rq', 'rtotal', 'rdone', 'rxp', 'rcomplete', 'rcounts', 'rlast', 'gdone', 'grdone', 'tdone', 'ldone', 'spokeToday', 'webCredited', 'pbase', 'wlearned', 'wrated', 'wdelta', 'wreveal', 'spy', 'sen', 'shint', 'szh', 'exams', 'aiDays', 'rpy', 'mem0', 'minLog', 'minDev', 'dayAct', 'lrn', 'rlog', 'epoch', 'dcN', 'dcPaid', 'dcAmt'];
+    'rq', 'rtotal', 'rdone', 'rxp', 'rcomplete', 'rcounts', 'gdone', 'grdone', 'tdone', 'ldone', 'spokeToday', 'webCredited', 'pbase', 'wlearned', 'wrated', 'wdelta', 'wreveal', 'spy', 'sen', 'shint', 'szh', 'exams', 'aiDays', 'rpy', 'mem0', 'minLog', 'minDev', 'dayAct', 'lrn', 'rlog', 'epoch', 'dcN', 'dcPaid', 'dcAmt'];
 
   // Settings that belong to the person, not the device: kept as person preferences ('set.<name>', 'level', 'erhua') so every device ends up with the same ones.
   // (The browser voice stays on the device: the voices on a phone and a laptop are different ones.)
@@ -1046,7 +1046,7 @@
     if (S.wlearned) Object.keys(S.wlearned).forEach(z => { if (!BANK[z]) delete S.wlearned[z]; });
     // words already added today (before this fix) still count towards the "learn new words" goal
     if (!S.webCredited && S.wlearned && Object.keys(S.wlearned).length >= Math.min(4, limitOf(S)) && Object.keys(S.wlearned).length > 0) S.webCredited = true;
-    if (S.rlast && !BANK[S.rlast.zh]) S.rlast = null;
+    S.rlast = null;   // the "mastery 53% → 54%" chip is about the card just answered, never kept across a reload (10 Dec)
   }
 
   const aliasGres = (gres, n) => {
@@ -4851,6 +4851,13 @@
       patch.ws = ws; patch.from = from; patch.to = wMastery(ws[zh]); patch.gain = gain; patch.again = again; patch.at = at; patch.done = done;
       return patch;
     };
+    // the chip over the next card about the card just answered (10 Dec: it used to keep an old word's chip while new words were being learned,
+    // and it was saved, so it came back after a reload): a word in memory shows its mastery change, a new word its learning step
+    rLastOf = (zh, g) => {
+      const lr = (g.lrn || this.state.lrn || {})[zh];
+      if (lr) return { zh, step:Math.max(0, lr.st || 0), of:LEARN_STEPS };
+      return { zh, from:g.from, to:g.to };
+    };
     // after an answer: take the card off the queue (or put it back), count it, and finish the session when the queue is empty
     rAdvance = (g) => {
       const S = this.state;
@@ -4868,7 +4875,7 @@
       this.setState({
         rq:q, rflip:false, rpy:false, rdone:S.rdone + (g.done && !g.again ? 1 : 0), rstep:S.rstep + 1, rrun:g.rate ? ((g.rate === 'again' || g.rate === 'hard') ? 0 : (S.rrun || 0) + 1) : (S.rrun || 0), rmiss:!anc && (cr === 'again' || cr === 'hard') && (S.rmiss || []).indexOf(itemOf(it).zh) < 0 ? (S.rmiss || []).concat(itemOf(it).zh).slice(0, 8) : (S.rmiss || []), rxp:S.rxp + g.gain, rcomplete:finished, rcounts:counts,
         xp:S.xp + g.gain, dayXp:S.dayXp + g.gain, dayMin:S.dayMin + (finished ? Math.max(1, Math.round(S.rtotal * 0.5)) : 0),
-        ws:g.ws, lrn:g.lrn || S.lrn, rlog:g.rlog.length ? g.rlog : S.rlog, woff:0, rlast:g.rate && !anc ? { zh:itemOf(it).zh, from:g.from, to:g.to } : S.rlast,
+        ws:g.ws, lrn:g.lrn || S.lrn, rlog:g.rlog.length ? g.rlog : S.rlog, woff:0, rlast:anc ? null : this.rLastOf(itemOf(it).zh, g),
         qchecked:false, qchoice:null, qtyped:'', qpicked:[], qcorrect:false, qfeed:''
       });
       if (finished && onbRead().s === 'go') this.onbSet({ s:'done', d:ymd(new Date()) });   // the Start here session is over
@@ -6230,6 +6237,7 @@
       const saidOk = said.filter(k => S.sline[k].v === 'right').length;
       const sayAgain = said.filter(k => S.sline[k].v !== 'right').map(k => { const l = scnLine(sc.you[k], scnPick(S, sc, k)); return { zh:l.zh, py:l.py, en:l.en, tag:{ close:'Close', miss:'Not quite', skip:'Skipped' }[S.sline[k].v] || '', pc:S.playing === 'sy' + k ? 'on' : '', play:() => this.say(l.zh, 'sy' + k) }; });
       Object.assign(out, {
+        spStats:[{ v:got + '/' + rated.length, l:'her lines heard' }].concat(said.length ? [{ v:saidOk + '/' + said.length, l:'said right' }] : [], q && q.done ? [{ v:q.ans.filter(Boolean).length + '/' + q.ans.length, l:'questions' }] : [], [{ v:'+' + (S.sgain || 10), l:'coins' }]),
         spSumShow:S.sdone, spSumText:'You caught ' + got + ' of ' + rated.length + ' of her lines the first time' + (said.length ? ', said ' + saidOk + ' of ' + said.length + ' of your lines right' : '') + (q && q.done ? ', and got ' + q.ans.filter(Boolean).length + ' of ' + q.ans.length + ' questions right' : '') + '. +' + (S.sgain || 10) + ' coins.',
         spMine:sayAgain, spHasMine:S.sdone && sayAgain.length > 0,
         spLost:lost.map(k => { const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); return { zh:l.zh, py:l.py, en:l.en, tag:{ p:'Partly', l:'Lost it' }[S.srate[k]], pc:S.playing === 'sl' + k ? 'on' : '', play:() => this.say(l.zh, 'sl' + k) }; }),
@@ -9238,7 +9246,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         topicCta:topicNow.cta, goTopic:() => this.go(topicNow.to),
         lrnBanner:lrnLive(S.ws, S.lrn).length > 0 || !!S.lrnNote, lrnBannerText:S.lrnNote || (lrnLive(S.ws, S.lrn).length + ' new word' + (lrnLive(S.ws, S.lrn).length === 1 ? ' is' : 's are') + ' waiting in Review. Adding a word does not mean you know it yet: Review will have you recall it.'), goLearn:() => { this.go('review'); if (!this.state.rq.length || this.state.rcomplete) this.reviewMore(); },
         hasGlast:S.qmode === 'greview' && !!S.glast, glastText:S.glast ? S.glast.title + ', ' + S.glast.dim + ': ' + S.glast.from + '% → ' + S.glast.to + '%' : '', glastCls:S.glast && S.glast.to < S.glast.from ? 'down' : 'up',
-        hasRlast:!!S.rlast, rlastText:S.rlast ? S.rlast.zh + ': mastery ' + S.rlast.from + '% → ' + S.rlast.to + '%' : '', rlastCls:S.rlast && S.rlast.to < S.rlast.from ? 'down' : 'up',
+        hasRlast:!!S.rlast, rlastText:!S.rlast ? '' : S.rlast.of ? S.rlast.zh + ': new word, recalled ' + S.rlast.step + ' of ' + S.rlast.of : S.rlast.zh + ': mastery ' + S.rlast.from + '% → ' + S.rlast.to + '%', rlastCls:S.rlast && S.rlast.to < S.rlast.from ? 'down' : 'up',
         gardenStages:lvKeys.map(k => ({ key:k, label:({ new:'New', learning:'Learning', familiar:'Familiar', strong:'Strong', mastered:'Mastered' })[k], n:lvCount[k], cls:S.wfilter === k ? 'on' : '', fn:() => this.setState({ wfilter:S.wfilter === k ? 'all' : k, wshow:wPage() }) })),
         thirstCls:dueAllN > 0 ? '' : 'ok', thirstTitle:dueAllN > 0 ? dueAllN + (dueAllN === 1 ? ' word is thirsty' : ' words are thirsty') : 'The garden is watered', thirstSub:dueAllN > 0 ? 'A short review waters them before they fade.' : 'Nothing is due right now.',
         wordsSumLine:lvNow('mastered') + ' mastered · ' + lvNow('strong') + ' strong · ' + lvNow('familiar') + ' familiar · ' + lvNow('learning') + ' learning · ' + lvNow('new') + ' new',
@@ -9486,7 +9494,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         spChoice:canTalk && !!target.alt, spPlain:!(canTalk && target.alt), spOptA:target, spOptB:target.alt || target, spSayA:() => this.sayIt(false), spSayB:() => this.sayIt(true),
         aiStageStyle:aiSceneOf(S) ? '--sc:' + aiSceneOf(S).c + ';--scene:url("' + aiSceneOf(S).u + '")' : '', aiStageCls:(aiSceneOf(S) ? 'staged' : '') + (S.aiMis && S.aiMis.fin ? ' fin-mode' : '') + (S.aiVoiceOnly && !S.aiTyping ? ' vo' : ''),
         aiSitLabel:S.aiMis && S.aiMis.fin && finAll()[S.aiMis.fin] ? 'Finale: ' + finAll()[S.aiMis.fin].can : S.aiScn >= 0 && SCEN[S.aiScn] ? SCEN[S.aiScn].title : 'Free chat', aiPickOpen:!!S.aiPick, aiPickToggle:() => this.setState({ aiPick:!this.state.aiPick }), aiPickClose:() => this.setState({ aiPick:false }), aiSitImg:scnImg(aiSceneOf(S)),
-        spShowPy:S.spy, spShowEn:S.sen, spQCls2:S.sq && !S.sq.done && !S.sdone ? 'sp-qmode' : '',
+        spShowPy:S.spy, spShowEn:S.sen, spQCls2:S.sq && !S.sq.done && !S.sdone ? 'sp-qmode' : S.sdone ? 'sp-summode' : (S.spk && S.spk.st === 'done' ? 'sp-resmode ' : '') + (S.sturn > 0 || Object.keys(S.srate || {}).length ? 'sp-going' : ''),   // phone layouts (10 Dec, Alvin was stuck with Next below the screen): sp-going hides the day switch, sp-resmode lets the chat shrink to make room for the result, sp-summode shows the summary on its own
         spNeedRate, spRateG:() => this.spRate('g'), spRateP:() => this.spRate('p'), spRateL:() => this.spRate('l'), spSlow:this.spSlow, spHearNow:() => { const k = S.sturn; const l = scnLine(sc.ai[k], k > 0 && scnPick(S, sc, k - 1)); if (l) this.say(l.zh, 'ai' + k); },
         ...this.spQVals(S, sc), ...this.spkVals(S), ...this.roleVals(S), ...this.sprVals(S), ...this.cdVals(S),
         msgs, typing:false, canTalk, sdone:S.sdone, target, goals, wchips, scenarios, chatGlyph:sc.glyph, chatTitle:sc.title, chatSub:sc.sub, turnsText:turns + ' turns',
