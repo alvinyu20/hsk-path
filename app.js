@@ -3795,7 +3795,7 @@
       this.setState({ exm:Object.assign({}, m, { stage:'result', results, bonus, passed }), exams:sittings.slice(-20), dayMin:this.state.dayMin + (m.mode === 'full' ? 30 : 15), xp:this.state.xp + gain, dayXp:this.state.dayXp + gain });
       try { window.scrollTo(0, 0); } catch (e) {}
     };
-    // free writing: the AI marks the sentences in one call and each long text in its own, side by side (about half a minute with DeepSeek)
+    // free writing: the AI marks the sentences in one call and each long text in its own, side by side (about a minute with DeepSeek: 55 s for five sentences, 30-40 s an essay, measured 10 Dec)
     exMarkTok = 0;
     exMark = async () => {
       const m0 = this.state.exm; if (!m0) return;
@@ -8294,7 +8294,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         startFull:() => this.startExam('full'), startListening:() => this.startExam('listening'), startReading:() => this.startExam('reading'), startWriting:() => this.startExam('writing'), examHasWriting:HAS_WRITING, exWriteBtn:wMarkable() ? 'Writing only' : 'Writing practice',
         exMarking:!!m && m.stage === 'marking', exMarkFail:!!m && m.stage === 'markfail', exMarkErr:m && m.markErr ? m.markErr : '', exMarkAgain:this.exMark, exMarkSkip:this.exMarkSkip,
         exMarkSkipLabel:m && m.mode === 'full' ? 'Finish without writing' : 'Leave it', exMarkSkipNote:m && m.mode === 'full' ? 'Finishing without writing saves your listening and reading. Writing then has to be taken again on its own for the seal.' : 'Leaving drops this writing; nothing is saved.',
-        exMarkText:'The AI is reading what you wrote and checking every sentence. This takes about half a minute, sometimes a minute. Your answers are kept while you wait.',
+        exMarkText:'The AI is reading what you wrote and checking every sentence. This takes about a minute. Your answers are kept while you wait.',
         histChart:chartAll, hasChart:chartAll.length > 0, chartNote:chartAll.length > 1 ? (chartAll[chartAll.length - 1].pct >= chartAll[0].pct ? '+' : '') + (chartAll[chartAll.length - 1].pct - chartAll[0].pct) + ' points since ' + chartAll[0].date : 'Your first full exam is on the chart.',
         histRows:hist, hasHist:hist.length > 0, noHist:hist.length === 0, exClose:this.exClose, exContinue:this.exContinue
       };
