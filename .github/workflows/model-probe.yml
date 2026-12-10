@@ -23,13 +23,14 @@ jobs:
           KEY: ${{ secrets.DASHSCOPE_API_KEY }}
           MODELS: ${{ inputs.models }}
         run: |
+          set +e
           SYS='You mark a learner essay for the HSK 4 exam (topic: 我的周末). Reply with JSON only: {"errors":[{"quote":"exact words from the essay","fix":"corrected words","why":"short English reason","major":true}],"content":0-20,"range":0-10,"note":"one English sentence"}. Quote only words that really are wrong.'
           ESSAY='我的周末很有意思。星期六早上我去了公园跑步了，然后和朋友一起吃饭。下午我们去看电影，电影非常好看。晚上我在家里学习汉语，因为下个月我要参加考试。星期天我休息，打扫房间，还给妈妈打电话。我觉得周末过得很快，但是很开心。'
           for m in $MODELS; do
             for th in false true; do
               body=$(python3 -c "import json,sys; print(json.dumps({'model':sys.argv[1],'max_tokens':800,'enable_thinking':sys.argv[2]=='true','messages':[{'role':'system','content':sys.argv[3]},{'role':'user','content':sys.argv[4]}]}))" "$m" "$th" "$SYS" "$ESSAY")
               t0=$(date +%s.%N)
-              r=$(curl -s -m 170 https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions -H "Authorization: Bearer $KEY" -H 'content-type: application/json' -d "$body")
+              r=$(curl -s -m 150 https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions -H "Authorization: Bearer $KEY" -H 'content-type: application/json' -d "$body")
               t1=$(date +%s.%N)
               echo "== $m thinking=$th $(python3 -c "print(round($t1-$t0,1))")s: $(echo "$r" | python3 -c "import json,sys
           try:
