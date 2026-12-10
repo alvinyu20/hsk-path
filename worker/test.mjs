@@ -378,6 +378,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const sn = await sraw('/api/ai/tts', { text: '你好', voice: 'Cherry' });
   check(sn.status === 200 && /json/.test(sn.type) && !sseen[3].sse, 'without stream the voice still comes back as one link');
   check((await cs('GET', '/api/ai/status', { token: TS })).json.used === 4, 'streamed calls count like any other');
+  // marking free writing (10 Dec): DeepSeek V4 Pro with thinking, more tokens, no JSON mode while thinking; other models and features stay out
+  const gr = await sraw('/api/ai/chat', { feature: 'grade', body: { model: 'deepseek-v4-pro', enable_thinking: true, max_tokens: 99999, messages: [{ role: 'user', content: 'u' }], response_format: { type: 'json_object' } } });
+  check(gr.status === 200 && sseen[4].body.model === 'deepseek-v4-pro' && sseen[4].body.enable_thinking === true && sseen[4].body.max_tokens === 6000 && !sseen[4].body.response_format, 'a writing mark goes to DeepSeek with thinking on and room for it');
+  check((await sraw('/api/ai/chat', { feature: 'meaning', body: { model: 'deepseek-v4-pro', messages: [{ role: 'user', content: 'u' }] } })).status === 400, 'DeepSeek is only for marking writing');
+  check((await sraw('/api/ai/chat', { feature: 'grade', body: { model: 'qwen-max', messages: [{ role: 'user', content: 'u' }] } })).status === 400, 'marking takes only the listed models');
   await sw.dispose();
 
   // ---- phone reminders (Web Push): the message must decrypt on the phone's side, carry a valid VAPID signature, and go out once a day at the hour asked

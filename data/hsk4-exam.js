@@ -11580,5 +11580,7 @@ window.HSK4_EXAM = {
    "py": "Tā duì zhège jiéguǒ hěn shīwàng.",
    "en": "She is very disappointed with this result."
   }
- ]
+ ],
+ "W3": [],
+ "W4": []
 };

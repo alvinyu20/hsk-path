@@ -1,0 +1,37 @@
+# Real-AI check of the free-writing marks in the HSK 4 and HSK 5 mock exams (10 Dec 2026). Started by hand only: it calls DeepSeek V4 Pro
+# with the DashScope key (a few cents a run). See tools/grade-check.js. The report is printed in the log and the job summary.
+name: Writing marks check
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: 'deepseek-v4-pro or qwen-plus'
+        required: false
+        default: 'deepseek-v4-pro'
+      think:
+        description: 'thinking on (yes / no)'
+        required: false
+        default: 'yes'
+
+permissions:
+  contents: read
+
+jobs:
+  grade-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Mark known answers with the real AI
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          MODEL: ${{ inputs.model }}
+          THINK: ${{ inputs.think }}
+        run: node tools/grade-check.js --model "$MODEL" $([ "$THINK" = no ] && echo --no-think) --out grade-check.md
+      - name: Report in the summary
+        if: always()
+        run: '[ -f grade-check.md ] && cat grade-check.md >> "$GITHUB_STEP_SUMMARY" || true'

@@ -108,6 +108,13 @@ if (EXAM && level === '5') {
   EXAM.W1.forEach((e, i) => add('exam:W1:' + i, e.zh, e.py, e.en, { fragment: true }));
   EXAM.W2.forEach((e, i) => add('exam:W2:' + i, e.full, e.py, e.en));
 }
+// free writing (W3/W4, HSK 4 and HSK 5): the model answers, the essay topics and tasks, cut into sentences (the English is for the whole text, so it is left off)
+const freeW = (EX) => {
+  const cut = (t) => (t.match(/[^。！？]+[。！？]?/g) || []).map(x => x.trim()).filter(Boolean);
+  (EX.W3 || []).forEach((e, i) => cut(e.model).forEach((z, k) => add('exam:W3:' + i + '.' + k, z, '', '')));
+  (EX.W4 || []).forEach((e, i) => { add('exam:W4:' + i + ':topic', e.zh, e.py, e.en, { fragment: true }); cut(e.task).forEach((z, k) => add('exam:W4:' + i + ':task' + k, z, '', '')); cut(e.model).forEach((z, k) => add('exam:W4:' + i + '.' + k, z, '', '')); });
+};
+if (EXAM && (level === '4' || level === '5')) freeW(EXAM);
 if (EXAM && level === '1') {
   ['L1', 'R1'].forEach(p => EXAM[p].forEach((e, i) => add('exam:' + p + ':' + i, e.zh, e.py, e.en, { fragment: true })));
   EXAM.L2.forEach((e, i) => add('exam:L2:' + i, e.zh, e.py, e.en));

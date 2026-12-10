@@ -4819,3 +4819,48 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .pl-sayres.mid{color:var(--amber)}
 .pl-sayres.bad{color:var(--seal)}
 .pl-sayhint{font-size:14.5px}
+/* free writing in the HSK 4 and HSK 5 mock exams (10 Dec) */
+.fw{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.fw-cap{margin:-4px 0 0;text-align:center;font-size:15px}
+.fw-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.fw-pic{margin:0;position:relative;display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--muted);text-align:center}
+.fw-pic b{position:absolute;top:4px;left:6px;font-size:13px;color:var(--ink);background:var(--card,#fff);border-radius:8px;padding:0 6px}
+.fw-word{font-size:16px}
+.fw-word b{font-size:26px;margin:0 4px}
+.fw-topic{display:flex;flex-direction:column;gap:2px}
+.fw-topic>b{font-size:24px}
+.fw-task{margin:6px 0 0;font-size:18px;line-height:1.5}
+.fw-task-en{margin:0;font-size:14.5px}
+.fw-ta{width:100%;box-sizing:border-box;font-size:19px;line-height:1.6;resize:vertical;min-height:84px}
+.fw-count{font-size:14px;color:var(--muted);text-align:right}
+.fw-count.ok{color:var(--green,#1b6b3a);font-weight:600}
+.fw-mark{text-align:center}
+.fw-spin{width:38px;height:38px;margin:4px auto 12px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--ink);animation:fwspin 1s linear infinite}
+@keyframes fwspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.fw-spin{animation:none}}
+.fw-res{display:grid;gap:14px}
+.fwr{padding:14px 16px;border-radius:16px;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.fwr.good{border-color:var(--ink)}
+.fwr-pts{font-weight:700;color:var(--ink);white-space:nowrap}
+.fwr.low .fwr-pts{color:var(--red,#b3261e)}
+.fwr-img{width:min(200px,60%)}
+.fwr-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;max-width:420px}
+.fwr-k{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-top:4px}
+.fwr-yours,.fwr-better{font-size:19px;line-height:1.6}
+.fwr-better{color:var(--green,#1b6b3a)}
+.fwr-len,.fwr-why{font-size:14.5px}
+.fwr-why{font-weight:600}
+.fwr-bits{font-size:14.5px;font-weight:600}
+.fwr-errs{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.fwr-errs li{font-size:17px}
+.fwr-errs li .muted{font-size:14.5px}
+.fwr-errs s{color:var(--red,#b3261e)}
+.fwr-tag{display:inline-block;font-size:12px;font-weight:700;border-radius:8px;padding:1px 7px;vertical-align:2px;border:1px solid currentColor}
+.fwr-tag.big{color:var(--red,#b3261e)}
+.fwr-tag.small{color:var(--muted)}
+.fwr-ok{color:var(--green,#1b6b3a);font-weight:600}
+.fwr-note{font-size:15px}
+.fwr-model summary{cursor:pointer;font-weight:600;font-size:15px}
+.fwr-model>div{margin-top:4px}
+.fwr-model .zh{font-size:18px;line-height:1.6}
+.fw-word .py{display:inline;margin-left:2px}

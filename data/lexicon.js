@@ -249,5 +249,6 @@ window.SHANLU_LEXICON = {
 "片子": "piānzi",
 "记号": "jìhao",
 "人行道": "rénxíngdào",
-"解渴": "jiěkě"
+"解渴": "jiěkě",
+"声调": "shēngdiào"
 };

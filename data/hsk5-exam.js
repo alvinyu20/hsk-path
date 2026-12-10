@@ -12761,5 +12761,7 @@ window.HSK5_EXAM = {
    "py": "Zhè cì bǐsài, wǒmen bān de le dì yī míng.",
    "en": "In this competition our class came first."
   }
- ]
+ ],
+ "W3": [],
+ "W4": []
 };

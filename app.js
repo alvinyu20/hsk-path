@@ -1678,6 +1678,44 @@
     if (i < 0 || j <= i) throw new Error('the reply was not in the expected format');
     return JSON.parse(text.slice(i, j + 1));
   }
+  // ---- Free writing in the HSK 4 and HSK 5 mock exams (W3/W4, 10 Dec): marked by an AI, counted toward the pass ----
+  // The AI only finds the evidence (mistakes, quoted from the learner's text, and two judgements); the app works out the points, so the same
+  // mistakes always cost the same. A mistake whose quote is not in the learner's text is dropped (no points lost for something not written).
+  // Model: DeepSeek V4 Pro with thinking (through the shared AI as feature 'grade', or an own Alibaba key); with an own Claude key, Sonnet.
+  // A Worker older than 10 Dec refuses 'grade': then qwen-plus marks it as 'grammar'.
+  const GRADE_MODEL = 'deepseek-v4-pro';
+  async function gradeJson(system, user) {
+    if (typeof window.SHANLU_GRADE_FAKE === 'function') return window.SHANLU_GRADE_FAKE(system, user);   // tests
+    user = bareZh(user);
+    const pick = (text) => { const i = text.indexOf('{'), j = text.lastIndexOf('}'); if (i < 0 || j <= i) throw new Error('the marking came back in the wrong format'); return JSON.parse(text.slice(i, j + 1)); };
+    if (AICFG.key && aiProviderNow() !== 'alibaba') {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 120000);
+      let res;
+      try {
+        res = await fetch('https://api.anthropic.com/v1/messages', { method:'POST', signal:ctl.signal,
+          headers:{ 'x-api-key':AICFG.key, 'anthropic-version':'2023-06-01', 'anthropic-dangerous-direct-browser-access':'true', 'content-type':'application/json' },
+          body:JSON.stringify({ model:'claude-sonnet-5-5', max_tokens:2500, system, messages:[{ role:'user', content:user }] }) });
+      } catch (e) { throw new Error('could not reach the AI'); } finally { clearTimeout(tm); }
+      if (!res.ok) throw new Error('the AI service answered ' + res.status);
+      const d = await res.json(); return pick((d.content || []).filter(b => b.type === 'text').map(b => b.text).join(''));
+    }
+    if (!aliUsable()) throw new Error('no AI is set up');
+    const body = { model:GRADE_MODEL, enable_thinking:true, max_tokens:6000, messages:[{ role:'system', content:system }, { role:'user', content:user }] };
+    const quick = () => aiJson(system, user, 2500, 'grammar');   // qwen-plus, when DeepSeek cannot be used
+    if (aliOwn()) {
+      try { return pick(aiText(await aliPost(body, 'grade'))); }
+      catch (e) { if (e.status === 400 || e.status === 404) return quick(); throw e; }
+    }
+    let r;
+    try { r = await FR.aiChat('grade', body); }
+    catch (e) { if (e && (e.code === 'bad_model' || e.code === 'bad_request')) return quick(); throw relayError(e); }
+    relayUsed(r.ai);
+    return pick(aiText(r.data));
+  }
+  const FW = window.ShanluFW;   // fwmark.js: the marking prompts and the points (shared with tools/grade-check.js, which runs them on the real AI)
+  const { hanCount, fwNorm, fwErrors, scoreSentence, scoreLong } = FW;
+  async function gradeSentences(qs, texts) { const p = FW.sentPrompt(qs, texts); return FW.sentItems(await gradeJson(p.system, p.user), qs); }
+  async function gradeLong(q, text, lv) { const p = FW.longPrompt(q, text, lv); return gradeJson(p.system, p.user); }
   // P1 goal check (6 Dec, second fix): a separate short check over the whole chat decides the goals. It must name the learner's line and
   // quote the words that do the goal; the app then checks the quote really is in that line (no credit for Mingming's lines, a bare 对 / 好,
   // or a line copied from the hint). The chat reply's own "used" is no longer trusted: it ticked goals Alvin never said.
@@ -2338,6 +2376,14 @@
   // HSK 3 also has a writing section; the site treats it as practice (it is not part of the 200 points or the seal)
   const HAS_WRITING = !!(EXAMBANK && EXAMBANK.meta && EXAMBANK.meta.writing);
   if (HAS_WRITING) { EXAM_MIN.writing = EXAMBANK.meta.writing.minutes; EXAM_N.writing = EXAMBANK.meta.writing.questions; }
+  // HSK 4 and HSK 5 free writing (10 Dec): with an AI to mark it, the writing section is a picture sentence / story and an essay, and it counts
+  // toward the pass (level.js needW). Without an AI it stays the tap-and-type practice above. 'shanlu-wmark' tells level.js which it is.
+  const FREE = EXAMBANK && EXAMBANK.meta && EXAMBANK.meta.free && EXAMBANK.W3 && EXAMBANK.W3.length && EXAMBANK.W4 && EXAMBANK.W4.length ? EXAMBANK.meta.free : null;
+  const canMark = () => aiReadyNow() || typeof window.SHANLU_GRADE_FAKE === 'function';
+  const wMarkable = () => !!FREE && canMark();
+  const wmarkFlag = () => { const v = canMark() ? '1' : '0'; try { if (localStorage.getItem('shanlu-wmark') !== v) lsSet('shanlu-wmark', v); } catch (e) {} };
+  const passSecs = (n) => (LVL.needW && LVL.needW(n) ? 'listening, reading and writing' : 'listening and reading');
+  const FW_N = LV === 4 ? 6 : 2;   // free-writing tasks per sitting (HSK 4: 5 sentences + an essay; HSK 5: a story + an essay)
   // each section is worth 100 points, shared evenly by its questions (5 each at HSK 1; 100/35 and 4 each at HSK 2)
   const secPts = (correct, total) => Math.round(100 * correct / total);
   const PART_1 = {
@@ -2379,7 +2425,9 @@
     R2:{ sec:'reading', n:2, inst:'Tap the three pieces in the right order to make a sentence. Tap a piece again to take it back.' },
     R3:{ sec:'reading', n:3, inst:'Read the passage. Choose the answer to the question.' },
     W1:{ sec:'writing', n:1, inst:'Tap the words in the right order to make a sentence. Tap a word again to take it back.' },
-    W2:{ sec:'writing', n:2, inst:'Type the missing character. The pinyin under the sentence tells you how it sounds.' }
+    W2:{ sec:'writing', n:2, inst:'Type the missing character. The pinyin under the sentence tells you how it sounds.' },
+    W3:{ sec:'writing', n:1, inst:'Look at the picture. Write one sentence that uses the word given.' },
+    W4:{ sec:'writing', n:2, inst:'Write a short essay on the topic: at least 80 characters.' }
   };
   const PART_5 = {
     L1:{ sec:'listening', n:1, inst:'Listen to the short conversation and the question. Choose the answer.' },
@@ -2388,7 +2436,9 @@
     R2:{ sec:'reading', n:2, inst:'Read the passage. Choose the sentence that matches it.' },
     R3:{ sec:'reading', n:3, inst:'Read the passage. Choose the answer to the question.' },
     W1:{ sec:'writing', n:1, inst:'Tap the words in the right order to make a sentence. Tap a word again to take it back.' },
-    W2:{ sec:'writing', n:2, inst:'Type the missing character. The pinyin under the sentence tells you how it sounds.' }
+    W2:{ sec:'writing', n:2, inst:'Type the missing character. The pinyin under the sentence tells you how it sounds.' },
+    W3:{ sec:'writing', n:1, inst:'Look at the four pictures. Write a short story that follows them: about 100 characters (80 at least).' },
+    W4:{ sec:'writing', n:2, inst:'Write an essay on the topic: at least 150 characters.' }
   };
   const PART = LV === 1 ? PART_1 : LV === 2 ? PART_2 : LV === 3 ? PART_3 : LV === 4 ? PART_4 : PART_5;
   const LETTERS = 'ABCDEF';
@@ -2539,8 +2589,18 @@
     }
     return out;
   };
-  const examQs = (sec) => {
+  // free writing (W3/W4): marked by the AI after the section (exMark)
+  const examQsFree = () => {
+    const out = [], E = EXAMBANK;
+    const add = (part, q) => { out.push(Object.assign({ part, id:part + '-' + out.length, sec:'writing', opts:[] }, q)); };
+    if (LV === 4) pickF('W3', E.W3, 5).forEach(e => add('W3', { kind:'wsent', pic:e.pic, cap:e.cap, word:e.word, wpy:e.wpy, model:e.model, mpy:e.py, men:e.en, pts:10 }));
+    else pickF('W3', E.W3, 1).forEach(e => add('W3', { kind:'wstory', pics:e.pics, model:e.model, mpy:e.py, men:e.en, pts:40, min:FREE.story || 80 }));
+    pickF('W4', E.W4, 1).forEach(e => add('W4', { kind:'wessay', zh:e.zh, py:e.py, en:e.en, task:e.task, tpy:e.tpy, task_en:e.task_en, model:e.model, mpy:e.mpy, men:e.model_en, pts:LV === 4 ? 50 : 60, min:FREE.min }));
+    return out;
+  };
+  const examQs = (sec, free) => {
     EX_DRAWN = [];   // what this draw takes (see freshOrder)
+    if (free && sec === 'writing' && FREE) return examQsFree();
     if (LV === 5) return examQsL5(sec);
     if (LV === 2) return examQsL2(sec);
     if (LV === 3) return examQsL3(sec);
@@ -2883,7 +2943,7 @@
         if (out.ws && window.ShanluSync) out.ws = window.ShanluSync.compactWs(out.ws);   // only started words are stored; mergeSaved() fills the rest in
         lsSet(KEY, JSON.stringify(out));
         if (ALL) this.persistSplit();
-        else if (LVL.passedList(this.state.exams || [])) LVL.markPassed(LV);   // passing both sections (together or one at a time) opens the next level
+        else if (LVL.passedList(this.state.exams || [], LV)) LVL.markPassed(LV);   // passing both sections (together or one at a time) opens the next level
       } catch (e) {}
       // a save that failed is tried again every 10 seconds until it works (the next action also saves, as usual); nothing is retried once it has worked
       clearTimeout(this.saveRetry); this.saveRetry = null;
@@ -3100,7 +3160,7 @@
         if (!SY.same(m, SY.merge(local[k], local[k]))) changed = true;
       });
       if (changed) {
-        levels.forEach(n => { if (merged[n]) { const st = readStore(n) || {}; lsSet(storeKey(n), JSON.stringify(SY.applyMerged(st, merged[n]))); if (LVL.passedList(merged[n].exams || [])) LVL.markPassed(n); } });
+        levels.forEach(n => { if (merged[n]) { const st = readStore(n) || {}; lsSet(storeKey(n), JSON.stringify(SY.applyMerged(st, merged[n]))); if (LVL.passedList(merged[n].exams || [], n)) LVL.markPassed(n); } });
         // bring this view up to date
         let patch;
         if (ALL) { const tmp = Object.assign({}, this.state, readSplit()); fillWs(tmp.ws); carryOverErhua(tmp); patch = {}; SPLIT.forEach(k => { patch[k] = tmp[k]; }); }
@@ -3564,11 +3624,12 @@
     };
     // ----- the mock exam -----
     exTimer = null;
-    examDraw = (sec) => examQs(sec);   // used by the browser test
-    startExam = (mode) => { if (!EXAMBANK) return; this.exBegin({ mode, sec:mode === 'reading' ? 'reading' : mode === 'writing' ? 'writing' : 'listening', results:{} }); };
+    examDraw = (sec, free) => examQs(sec, free);   // used by the browser test
+    startExam = (mode) => { if (!EXAMBANK) return; wmarkFlag(); this.exBegin({ mode, sec:mode === 'reading' ? 'reading' : mode === 'writing' ? 'writing' : 'listening', results:{}, wfree:(mode === 'full' || mode === 'writing') && wMarkable() }); };
     exBegin = (base) => {
-      const qs = examQs(base.sec);
-      const exm = Object.assign({}, base, { stage:'run', qs, drawn:EX_DRAWN, ans:{}, picks:{}, typed:{}, i:0, plays:{}, confirm:false, endAt:Date.now() + EXAM_MIN[base.sec] * 60000 });
+      const free = base.sec === 'writing' && !!base.wfree;
+      const qs = examQs(base.sec, free);
+      const exm = Object.assign({}, base, { stage:'run', free, qs, drawn:EX_DRAWN, ans:{}, picks:{}, typed:{}, i:0, plays:{}, confirm:false, marks:null, markErr:'', endAt:Date.now() + (free ? FREE.minutes : EXAM_MIN[base.sec]) * 60000 });
       clearInterval(this.exTimer);
       this.exTimer = setInterval(() => {
         const m = this.state.exm;
@@ -3600,6 +3661,12 @@
       const m = this.state.exm; if (!m || m.stage !== 'run') return;
       const q = m.qs[m.i]; const raw = String(e.target.value || ''); const val = raw.replace(/\s/g, '');
       const ans = Object.assign({}, m.ans); if (val) ans[q.id] = val; else delete ans[q.id];
+      this.exPatch({ ans, typed:Object.assign({}, m.typed, { [q.id]:raw }), confirm:false });
+    };
+    exWrite = (e) => {   // free writing: a sentence, a story or an essay
+      const m = this.state.exm; if (!m || m.stage !== 'run') return;
+      const q = m.qs[m.i]; const raw = String(e.target.value || '').slice(0, 1200);
+      const ans = Object.assign({}, m.ans); if (raw.trim()) ans[q.id] = raw; else delete ans[q.id];
       this.exPatch({ ans, typed:Object.assign({}, m.typed, { [q.id]:raw }), confirm:false });
     };
     exGo = (i) => { const m = this.state.exm; if (!m) return; try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} this.exPatch({ i:Math.max(0, Math.min(m.qs.length - 1, i)), confirm:false }); };
@@ -3691,6 +3758,7 @@
       clearInterval(this.exTimer);
       try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
       exRemember(m.drawn);   // these come last on the next sitting
+      if (m.sec === 'writing' && m.free) { this.exMark(); return; }
       const byPart = {};
       const wrong = [];
       let correct = 0;
@@ -3707,19 +3775,60 @@
         try { window.scrollTo(0, 0); } catch (e) {}
         return;
       }
-      if (m.mode === 'full' && m.sec === 'listening') { this.exPatch({ stage:'break', results }); return; }
+      if (m.mode === 'full' && (m.sec === 'listening' || (m.sec === 'reading' && m.wfree))) { this.exPatch({ stage:'break', results }); return; }
+      this.exSave(m, results, Math.round(correct * 2));
+    };
+    // saves the sitting: passing every section needed (together or one at a time) opens the next level straight away, and pays PASS_COINS once for
+    // this level (the person pref 'lvlpass.N' is the receipt; it travels with the person, so a second device or a reset cannot pay it again)
+    exSave = (m, results, coins) => {
+      const W = results.writing && results.writing.free ? results.writing : null;
       const entry = { at:Date.now(), mode:m.mode, l:results.listening ? results.listening.correct : null, r:results.reading ? results.reading.correct : null, lt:results.listening ? results.listening.total : null, rt:results.reading ? results.reading.total : null };
+      if (W) Object.assign(entry, { w:W.correct, wt:W.total, wm:1 });
+      if (m.mode === 'writing') { delete entry.l; delete entry.r; delete entry.lt; delete entry.rt; }
       const sittings = this.state.exams.concat([entry]);
-      // passing both sections (together or one at a time) opens the next level straight away, and pays PASS_COINS once for this level (the person pref 'lvlpass.N' is the receipt; it travels with the person, so a second device or a reset cannot pay it again)
+      wmarkFlag();
+      const passed = LVL.passedList(sittings, LV);
       const bonus = LVL.passBonus(LV, sittings, prefGet('lvlpass.' + LV, 0));
-      if (LVL.passedList(sittings)) LVL.markPassed(LV);
+      if (passed) LVL.markPassed(LV);
       if (bonus > 0) prefSet('lvlpass.' + LV, Date.now());
-      const gain = Math.round(correct * 2) + bonus;
-      this.setState({ exm:Object.assign({}, m, { stage:'result', results, bonus }), exams:sittings.slice(-20), dayMin:this.state.dayMin + (m.mode === 'full' ? 30 : 15), xp:this.state.xp + gain, dayXp:this.state.dayXp + gain });
+      const gain = coins + bonus;
+      this.setState({ exm:Object.assign({}, m, { stage:'result', results, bonus, passed }), exams:sittings.slice(-20), dayMin:this.state.dayMin + (m.mode === 'full' ? 30 : 15), xp:this.state.xp + gain, dayXp:this.state.dayXp + gain });
       try { window.scrollTo(0, 0); } catch (e) {}
     };
-    exContinue = () => { const m = this.state.exm; if (m) this.exBegin({ mode:'full', sec:'reading', results:m.results }); };
-    exClose = () => { clearInterval(this.exTimer); this.setState({ exm:null }); try { window.scrollTo(0, 0); } catch (e) {} };
+    // free writing: the AI marks the sentences in one call and each long text in its own, side by side (about half a minute with DeepSeek)
+    exMarkTok = 0;
+    exMark = async () => {
+      const m0 = this.state.exm; if (!m0) return;
+      const tok = ++this.exMarkTok;
+      clearInterval(this.exTimer);
+      this.exPatch({ stage:'marking', markErr:'', markAt:Date.now() });
+      const txt = (q) => String(m0.ans[q.id] || '');
+      const sent = m0.qs.filter(q => q.kind === 'wsent'), long = m0.qs.filter(q => q.kind !== 'wsent');
+      try {
+        const [sm, lm] = await Promise.all([
+          sent.length && sent.some(q => hanCount(txt(q))) ? gradeSentences(sent, sent.map(txt)) : Promise.resolve(sent.map(() => ({}))),
+          Promise.all(long.map(q => (hanCount(txt(q)) ? gradeLong(q, txt(q), LV) : Promise.resolve({}))))
+        ]);
+        const m = this.state.exm; if (tok !== this.exMarkTok || !m) return;
+        const marks = {}, byPart = {}; let pts = 0;
+        sent.forEach((q, i) => { marks[q.id] = Object.assign({ max:q.pts }, scoreSentence(q, txt(q), sm[i])); });
+        long.forEach((q, i) => { marks[q.id] = Object.assign({ max:q.pts }, scoreLong(q.pts, q.min, txt(q), lm[i])); });
+        m.qs.forEach(q => { const k = marks[q.id]; byPart[q.part] = byPart[q.part] || { c:0, t:0 }; byPart[q.part].c += k.pts; byPart[q.part].t += k.max; pts += k.pts; });
+        const results = Object.assign({}, m.results, { writing:{ sec:'writing', correct:pts, total:100, byPart, wrong:[], free:true, auto:false } });
+        this.exSave(Object.assign({}, m, { marks }), results, Math.round(pts / 4));
+      } catch (e) {
+        if (tok === this.exMarkTok && this.state.exm) this.exPatch({ stage:'markfail', markErr:(e && e.message) || 'The marking did not work.' });
+      }
+    };
+    // the marking failed and will not be tried again: a full exam is saved with listening and reading only; a writing sitting is dropped
+    exMarkSkip = () => {
+      const m = this.state.exm; if (!m) return;
+      this.exMarkTok++;
+      if (m.mode === 'full') { const results = Object.assign({}, m.results); delete results.writing; this.exSave(m, results, 0); }
+      else this.exClose();
+    };
+    exContinue = () => { const m = this.state.exm; if (m) this.exBegin({ mode:'full', sec:m.results.reading ? 'writing' : 'reading', results:m.results, wfree:m.wfree }); };
+    exClose = () => { clearInterval(this.exTimer); this.exMarkTok++; this.setState({ exm:null }); try { window.scrollTo(0, 0); } catch (e) {} };
 
     // ----- talk with AI -----
     setAiMode = (on) => { this.setState({ aiMode:on }); if (on && this.state.aiOn && !this.state.aim.length) this.aiStart(this.state.aiScn); };
@@ -5877,7 +5986,7 @@
       const S = this.state; const today = ymd(new Date());
       const started = (w) => !!w && DIMS.some(k => w[k] && w[k].s > 0);
       const m = { streak:(S.lastActive === today || S.lastActive === daysAgo(1) || (S.lastActive && streakCovered(S.lastActive, today))) ? S.streak : 0, words:memOf(S.ws).words, lessons:LESSONS.filter(L => (S.gres[L.id] || 0) >= 80).length,
-        gmastered:Object.keys(S.gpt || {}).filter(id => gptInfo(S.gpt[id]).mastered).length, exams:LVL.passedList(S.exams || []) ? 1 : 0, gwrote:0, topic:false, goalRun:0, lv:{}, ev:{}, frMembers:0, frLeader:false, jy:this.jyCounts(), pathStops:0, pathUnits:0, pathLevels:0, fullDay:false, pyDone:0, pyTotal:0, meanings:0, scenes:0, scenesAll:false, clips:0, hubs:0 };
+        gmastered:Object.keys(S.gpt || {}).filter(id => gptInfo(S.gpt[id]).mastered).length, exams:LVL.passedList(S.exams || [], LV) ? 1 : 0, gwrote:0, topic:false, goalRun:0, lv:{}, ev:{}, frMembers:0, frLeader:false, jy:this.jyCounts(), pathStops:0, pathUnits:0, pathLevels:0, fullDay:false, pyDone:0, pyTotal:0, meanings:0, scenes:0, scenesAll:false, clips:0, hubs:0 };
       let words = 0, lessons = 0, gm = 0, scenesSaved = 0, clipsSaved = 0, hubsSaved = 0;
       for (let n = 1; n <= LVL.MAX_LEVEL; n++) {
         const I = levelInfo(n), W = I.words;
@@ -7300,7 +7409,7 @@
           out.pthSummit = true;
           out.smt = {
             cls:passed ? 'passed' : open ? 'open' : 'locked', passed, locked:!open, unlocked:open, title:nm + ' level exam',
-            sub:passed ? nm + ' is behind you.' + (lv < LVL.MAX_LEVEL ? ' HSK ' + (lv + 1) + ' is open.' : '') : open ? 'You are near the top. Pass listening and reading (' + LVL.PASS_PCT + '% in each) to plant the flag' + (lv < LVL.MAX_LEVEL ? ' and open HSK ' + (lv + 1) + '.' : '.') : 'The summit opens when the path is 80% done. You are at ' + Math.round(frac * 100) + '%.',
+            sub:passed ? nm + ' is behind you.' + (lv < LVL.MAX_LEVEL ? ' HSK ' + (lv + 1) + ' is open.' : '') : open ? 'You are near the top. Pass ' + passSecs(lv) + ' (' + LVL.PASS_PCT + '% in each) to plant the flag' + (lv < LVL.MAX_LEVEL ? ' and open HSK ' + (lv + 1) + '.' : '.') : 'The summit opens when the path is 80% done. You are at ' + Math.round(frac * 100) + '%.',
             btn:passed ? 'Take it again' : 'See the exam', go:() => this.examAt(lv), early:() => this.examAt(lv), art:artUri('summit'), pct:Math.round(frac * 100) + '%', hint:open ? '' : 'Open it early'
           };
         }
@@ -8171,25 +8280,31 @@
       const S = this.state, m = S.exm;
       const secName = (s) => (s === 'listening' ? 'Listening' : s === 'writing' ? 'Writing' : 'Reading');
       const hist = (S.exams || []).slice(-5).reverse().map(h => {
-        const pts = (h.l != null ? secPts(h.l, h.lt || 20) : 0) + (h.r != null ? secPts(h.r, h.rt || 20) : 0);
-        const what = h.mode === 'full' ? 'Full exam' : h.mode === 'writing' ? 'Writing practice' : secName(h.mode);
+        const pts = (h.l != null ? secPts(h.l, h.lt || 20) : 0) + (h.r != null ? secPts(h.r, h.rt || 20) : 0) + (h.wm && h.w != null ? secPts(h.w, h.wt || 100) : 0);
+        const what = h.mode === 'full' ? 'Full exam' : h.mode === 'writing' ? (h.wm ? 'Writing' : 'Writing practice') : secName(h.mode);
         const parts = [];
         if (h.l !== null && h.l !== undefined) parts.push('Listening ' + h.l + '/' + (h.lt || 20));
         if (h.r !== null && h.r !== undefined) parts.push('Reading ' + h.r + '/' + (h.rt || 20));
         if (h.w !== null && h.w !== undefined) parts.push('Writing ' + h.w + '/' + (h.wt || 10));
-        return { text:new Date(h.at).toLocaleDateString('en-US', { month:'short', day:'numeric' }) + ' · ' + what, score:h.mode === 'full' ? pts + ' / 200' : parts.join(' '), detail:h.mode === 'full' ? parts.join(' · ') : '' };
+        return { text:new Date(h.at).toLocaleDateString('en-US', { month:'short', day:'numeric' }) + ' · ' + what, score:h.mode === 'full' ? pts + ' / ' + (h.wm ? 300 : 200) : parts.join(' '), detail:h.mode === 'full' ? parts.join(' · ') : '' };
       });
-const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h => { const pts = (h.l != null ? secPts(h.l, h.lt || 20) : 0) + (h.r != null ? secPts(h.r, h.rt || 20) : 0); const pct = Math.round(pts / 2); return { pct, label:pct + '%', date:new Date(h.at).toLocaleDateString('en-US', { month:'short', day:'numeric' }), barH:Math.round(pct * 1.6) + 'px', cls:pct >= 60 ? 'pass' : '' }; });
+const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h => { const pts = (h.l != null ? secPts(h.l, h.lt || 20) : 0) + (h.r != null ? secPts(h.r, h.rt || 20) : 0) + (h.wm && h.w != null ? secPts(h.w, h.wt || 100) : 0); const pct = Math.round(pts / (h.wm ? 3 : 2)); return { pct, label:pct + '%', date:new Date(h.at).toLocaleDateString('en-US', { month:'short', day:'numeric' }), barH:Math.round(pct * 1.6) + 'px', cls:pct >= 60 ? 'pass' : '' }; });
       const v = {
         examAvailable:!!EXAMBANK, exHome:!m, exRun:!!m && m.stage === 'run', exBreak:!!m && m.stage === 'break', exResult:!!m && m.stage === 'result',
-        startFull:() => this.startExam('full'), startListening:() => this.startExam('listening'), startReading:() => this.startExam('reading'), startWriting:() => this.startExam('writing'), examHasWriting:HAS_WRITING,
+        startFull:() => this.startExam('full'), startListening:() => this.startExam('listening'), startReading:() => this.startExam('reading'), startWriting:() => this.startExam('writing'), examHasWriting:HAS_WRITING, exWriteBtn:wMarkable() ? 'Writing only' : 'Writing practice',
+        exMarking:!!m && m.stage === 'marking', exMarkFail:!!m && m.stage === 'markfail', exMarkErr:m && m.markErr ? m.markErr : '', exMarkAgain:this.exMark, exMarkSkip:this.exMarkSkip,
+        exMarkSkipLabel:m && m.mode === 'full' ? 'Finish without writing' : 'Leave it', exMarkSkipNote:m && m.mode === 'full' ? 'Finishing without writing saves your listening and reading. Writing then has to be taken again on its own for the seal.' : 'Leaving drops this writing; nothing is saved.',
+        exMarkText:'The AI is reading what you wrote and checking every sentence. This takes about half a minute, sometimes a minute. Your answers are kept while you wait.',
         histChart:chartAll, hasChart:chartAll.length > 0, chartNote:chartAll.length > 1 ? (chartAll[chartAll.length - 1].pct >= chartAll[0].pct ? '+' : '') + (chartAll[chartAll.length - 1].pct - chartAll[0].pct) + ' points since ' + chartAll[0].date : 'Your first full exam is on the chart.',
         histRows:hist, hasHist:hist.length > 0, noHist:hist.length === 0, exClose:this.exClose, exContinue:this.exContinue
       };
       if (!m) return v;
       if (m.stage === 'break') {
         const l = m.results.listening;
-        v.exBreakText = 'Listening finished: ' + l.correct + ' of ' + l.total + ' right. Next is Reading: ' + EXAM_N.reading + ' questions, ' + EXAM_MIN.reading + ' minutes. Take a breath first.';
+        const rd = m.results.reading;
+        v.exBreakH = rd ? 'Reading is done' : 'Listening is done'; v.exBreakGo = rd ? 'Start Writing' : 'Start Reading';
+        v.exBreakText = rd ? 'Reading finished: ' + rd.correct + ' of ' + rd.total + ' right. Next is Writing: ' + FW_N + ' tasks, ' + (FREE ? FREE.minutes : 30) + ' minutes, typed and then marked by the AI. Take a breath first.'
+          : 'Listening finished: ' + l.correct + ' of ' + l.total + ' right. Next is Reading: ' + EXAM_N.reading + ' questions, ' + EXAM_MIN.reading + ' minutes. Take a breath first.';
       }
       if (m.stage === 'run') {
         const q = m.qs[m.i];
@@ -8205,6 +8320,12 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
           exListen:!!q.audio, exPlaysLeft:2 - used, exCanPlay:used < 2, exPlayDis:used < 2 ? 'false' : 'true', exPlayCls:S.playing === 'exq' ? 'on' : '', exPlay:this.exPlay,
           exHasPic:!!q.pic && !exPhoto(q.pic), exPic:q.pic || '', exHasPhoto:!!exPhoto(q.pic), exPhoto:exPhoto(q.pic) ? exPhoto(q.pic).u : '', exPhotoAlt:exPhoto(q.pic) ? exPhoto(q.pic).a : '', exHasText:!!q.text, exText:q.text || '',
           exHasHint:!!q.hint, exHint:q.hint ? 'Pinyin: ' + q.hint : '', exIsType:q.kind === 'type', exTypedVal:(m.typed && m.typed[q.id]) || '', exType:this.exType,
+          exIsFree:/^w(sent|story|essay)$/.test(q.kind), exWriteVal:(m.typed && m.typed[q.id]) || '', exWrite:this.exWrite,
+          exWPh:q.kind === 'wsent' ? 'Write one sentence with ' + q.word : q.kind === 'wstory' ? 'Write your story here' : 'Write your essay here',
+          exWRows:q.kind === 'wsent' ? 3 : 9, exHasWord:q.kind === 'wsent', exWord:q.word || '', exWordPy:q.wpy || '', exCap:q.cap || '', exHasCap:!!q.cap,
+          exHasPics:q.kind === 'wstory', exPics:(q.pics || []).map((p, k) => ({ n:k + 1, img:exPhoto(p[0]) ? exPhoto(p[0]).u : '', has:!!exPhoto(p[0]), emo:p[0], cap:p[1] })),
+          exHasTopic:q.kind === 'wessay', exTopic:q.zh || '', exTopicPy:q.py || '', exTopicEn:q.en || '', exTask:q.task || '', exTaskEn:q.task_en || '',
+          exCount:q.min ? hanCount((m.typed && m.typed[q.id]) || '') + ' characters · at least ' + q.min : hanCount((m.typed && m.typed[q.id]) || '') + ' characters', exCountCls:q.min && hanCount((m.typed && m.typed[q.id]) || '') >= q.min ? 'ok' : '', exHasCount:/^w(sent|story|essay)$/.test(q.kind),
           exIsOrder:q.kind === 'order', exBuilt:picks.map(k => q.opts[k].label).join('') || '＿＿＿＿', exClear:this.exClearPicks, exCanClear:picks.length > 0,
           exOpts:q.opts.map((o, k) => ({ letter:(q.kind === 'tf' || q.kind === 'order') ? '' : LETTERS[k], label:o.label, emo:!!o.emoji, hasImg:!!(o.emoji && exPhoto(o.label)), noImg:!(o.emoji && exPhoto(o.label)), img:o.emoji && exPhoto(o.label) ? exPhoto(o.label).u : '', alt:o.emoji && exPhoto(o.label) ? exPhoto(o.label).a : '', big:(q.kind === 'pic' || o.emoji) ? 'true' : '',
             cls:((q.kind === 'order' ? picks.indexOf(o.v) >= 0 : chosen === o.v) ? 'on ' : '') + (taken[o.v] ? 'used ' : ''), pick:() => this.exPick(o.v) })),
@@ -8217,21 +8338,37 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (m.stage === 'result') {
         const secs = ['listening', 'reading', 'writing'].filter(s => m.results[s]).map(s => {
           const r = m.results[s]; const pct = Math.round(100 * r.correct / r.total);
-          return { name:secName(s), text:r.correct + ' of ' + r.total, pts:secPts(r.correct, r.total) + ' / 100', pct:pct + '%', ok:pct >= LVL.PASS_PCT, cls:pct >= LVL.PASS_PCT ? 'good' : 'low', auto:r.auto,
+          return { name:secName(s), text:r.free ? 'Marked by the AI' : r.correct + ' of ' + r.total + ' right', pts:secPts(r.correct, r.total) + ' / 100', pct:pct + '%', ok:pct >= LVL.PASS_PCT, cls:pct >= LVL.PASS_PCT ? 'good' : 'low', auto:r.auto,
             parts:Object.keys(r.byPart).map(p => ({ name:'Part ' + PART[p].n, score:r.byPart[p].c + ' / ' + r.byPart[p].t, cls:r.byPart[p].c === r.byPart[p].t ? 'good' : '' })) };
         });
-        const total = ['listening', 'reading'].reduce((n, s) => n + (m.results[s] ? secPts(m.results[s].correct, m.results[s].total) : 0), 0);
-        const seal = m.mode !== 'writing' && secs.length > 0 && secs.every(s => s.ok);
+        const fwr = m.results.writing && m.results.writing.free ? m.results.writing : null;
+        const total = ['listening', 'reading'].concat(fwr ? ['writing'] : []).reduce((n, s) => n + (m.results[s] ? secPts(m.results[s].correct, m.results[s].total) : 0), 0);
+        const outOf = fwr && m.mode === 'full' ? 300 : 200, passMark = outOf === 300 ? 180 : 120;
+        const seal = (m.mode !== 'writing' || (!!fwr && !!m.passed)) && secs.length > 0 && secs.every(s => s.ok);
+        const fwq = fwr && m.marks ? m.qs.filter(q => m.marks[q.id]) : [];
         const wrong = [];
         ['listening', 'reading', 'writing'].forEach(s => { if (m.results[s]) m.results[s].wrong.forEach(w => wrong.push(w)); });
         Object.assign(v, {
-          exSecs:secs, exFull:m.mode === 'full', exSingle:m.mode !== 'full', exTotal200:total + ' / 200', exPassReal:total >= 120,
-          exVerdict:m.mode === 'writing' ? 'Writing is practice here. The site cannot mark handwriting, so it is not part of the 200 points or the seal.' : m.mode === 'full' ? (total >= 120 ? 'At or above 120 of 200, the pass mark of the official ' + LVN + ' test.' : 'Below 120 of 200, the pass mark of the official ' + LVN + ' test.') : 'One section only. The official pass mark is on the total of both sections.',
-          exUnlock:seal && m.mode === 'full' && LV < LVL.MAX_LEVEL, exUnlockText:'You passed the ' + LVN + ' level exam. HSK ' + (LV + 1) + ' is now open.', exUnlockGo:() => this.switchLevel(LV + 1), exUnlockGoText:'Go to HSK ' + (LV + 1),
-          exBonus:(m.bonus || 0) > 0, exBonusText:'+' + (m.bonus || 0).toLocaleString('en-US') + ' coins for passing ' + LVN + '.', exSealZh:'一二三四五六'.charAt(LV - 1) || '一', exSeal:seal, exNoSeal:!seal, exSealText:m.mode === 'writing' ? 'Writing practice does not count toward the seal. The seal needs ' + LVL.PASS_PCT + '% in listening and in reading.' : seal ? (m.mode === 'full' ? 'You reached ' + LVL.PASS_PCT + '% in every section. That is this site\'s bar for the ' + LVN + ' seal.' : 'You reached ' + LVL.PASS_PCT + '% in the section you took. Take the full exam to open the next level.') : 'The seal here needs 80% in every section. Review the questions below and try again.',
+          exSecs:secs, exFull:m.mode === 'full', exSingle:m.mode !== 'full', exTotal200:total + ' / ' + outOf, exPassReal:total >= passMark,
+          exVerdict:m.mode === 'writing' ? (fwr ? 'Marked by the AI. It is a careful guide, not an official score: read the corrections below, and say so if one looks wrong to you.' : 'Writing is practice here. It is not part of the 200 points or the seal.') : m.mode === 'full' ? (total >= passMark ? 'At or above ' + passMark + ' of ' + outOf + ', the pass mark of the official ' + LVN + ' test.' : 'Below ' + passMark + ' of ' + outOf + ', the pass mark of the official ' + LVN + ' test.') + (fwr ? ' Writing was marked by the AI: a careful guide, not an official score.' : '') : 'One section only. The official pass mark is on the total of all sections.',
+          exUnlock:((seal && m.mode === 'full') || (!!fwr && !!m.passed)) && LV < LVL.MAX_LEVEL, exUnlockText:'You passed the ' + LVN + ' level exam. HSK ' + (LV + 1) + ' is now open.', exUnlockGo:() => this.switchLevel(LV + 1), exUnlockGoText:'Go to HSK ' + (LV + 1),
+          exBonus:(m.bonus || 0) > 0, exBonusText:'+' + (m.bonus || 0).toLocaleString('en-US') + ' coins for passing ' + LVN + '.', exSealZh:'一二三四五六'.charAt(LV - 1) || '一', exSeal:seal, exNoSeal:!seal, exSealText:m.mode === 'writing' && !fwr ? 'Writing practice does not count toward the seal. The seal needs ' + LVL.PASS_PCT + '% in ' + passSecs(LV) + '.' : m.mode === 'writing' ? (seal ? 'You reached ' + LVL.PASS_PCT + '% in writing. With your best listening and reading, that passes ' + LVN + '.' : secs.every(s => s.ok) ? 'You reached ' + LVL.PASS_PCT + '% in writing. The seal also needs ' + LVL.PASS_PCT + '% in listening and in reading (your best result in each counts).' : 'Writing needs ' + LVL.PASS_PCT + '% for the seal. Read the corrections below and try another topic.') : seal ? (m.mode === 'full' ? 'You reached ' + LVL.PASS_PCT + '% in every section. That is this site\'s bar for the ' + LVN + ' seal.' : 'You reached ' + LVL.PASS_PCT + '% in the section you took. Take the full exam to open the next level.') : 'The seal here needs 80% in every section. Review the questions below and try again.',
           exWrong:wrong.map(w => ({ n:w.n, part:'Part ' + PART[w.q.part].n, zh:w.q.rev.zh, py:w.q.rev.py, en:w.q.rev.en, pic:w.q.rev.pic || '', hasPic:!!w.q.rev.pic && !exPhoto(w.q.rev.pic), hasPhoto:!!exPhoto(w.q.rev.pic), photo:exPhoto(w.q.rev.pic) ? exPhoto(w.q.rev.pic).u : '', photoAlt:exPhoto(w.q.rev.pic) ? exPhoto(w.q.rev.pic).a : '',
-            right:w.q.right, yours:w.yours === undefined ? 'No answer' : (w.q.kind === 'order' || w.q.kind === 'type') ? String(w.yours) : (w.q.opts.find(o => o.v === w.yours) || { label:'' }).label })), hasWrong:wrong.length > 0, perfect:wrong.length === 0,
-          exAgain:() => this.startExam(m.mode)
+            right:w.q.right, yours:w.yours === undefined ? 'No answer' : (w.q.kind === 'order' || w.q.kind === 'type') ? String(w.yours) : (w.q.opts.find(o => o.v === w.yours) || { label:'' }).label })), hasWrong:wrong.length > 0, perfect:wrong.length === 0 && !(fwr && m.mode === 'writing'),
+          exAgain:() => this.startExam(m.mode),
+          exHasFw:fwq.length > 0, exFw:fwq.map((q, k) => {
+            const mk = m.marks[q.id], yours = String(m.ans[q.id] || '').trim();
+            const better = String(mk.better || '').trim();
+            const scoreBits = q.kind === 'wsent' ? [] : mk.n ? ['Content ' + mk.content + '/10', 'Language ' + mk.lang + '/10', 'Range ' + mk.range + '/10'] : [];
+            return { n:k + 1, part:'Part ' + PART[q.part].n, pts:mk.pts + ' / ' + mk.max, cls:mk.pts >= 0.8 * mk.max ? 'good' : mk.pts >= 0.5 * mk.max ? '' : 'low',
+              hasPic:!!q.pic && !!exPhoto(q.pic), pic:q.pic && exPhoto(q.pic) ? exPhoto(q.pic).u : '', picAlt:q.cap || '', hasPics:q.kind === 'wstory', pics:(q.pics || []).map(p => ({ img:exPhoto(p[0]) ? exPhoto(p[0]).u : '', alt:p[1] })),
+              ask:q.kind === 'wsent' ? 'Use ' + q.word + ' (' + q.wpy + '): ' + q.cap : q.kind === 'wstory' ? 'A story about the four pictures' : q.zh + ' · ' + q.en,
+              yours:yours || 'No answer', why:mk.why || '', hasWhy:!!mk.why, bits:scoreBits.join(' · '), hasBits:scoreBits.length > 0,
+              len:mk.n && q.min ? mk.n + ' characters (at least ' + q.min + ' asked' + (mk.short ? ', so the mark was scaled down' : '') + ')' : '', hasLen:!!(mk.n && q.min),
+              cwhy:mk.contentWhy || '', hasCwhy:!!mk.contentWhy, note:mk.note || '', hasNote:!!mk.note,
+              errs:(mk.errs || []).map(e => ({ quote:e.quote, fix:e.fix, why:e.why, tag:e.major ? 'Big' : 'Small', cls:e.major ? 'big' : 'small' })), hasErrs:!!(mk.errs && mk.errs.length), noErrs:!!yours && !(mk.errs && mk.errs.length),
+              better, hasBetter:!!better && fwNorm(better) !== fwNorm(yours), model:q.model, mpy:q.mpy, men:q.men };
+          })
         });
       }
       return v;
@@ -9211,15 +9348,15 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         exIntro:LV === 5 ? 'Built like the HSK 5 sample papers of the 2012 test: 45 listening questions in two parts and 45 reading questions in three parts, about 80 minutes. Every question has four choices. No hints and no pinyin while you answer. Writing is separate practice. Each exam is drawn from a bank of 190+ questions, so it is different every time.' : LV === 1 ? 'Built like the official HSK 1 sample papers: 20 listening and 20 reading questions in four parts each, about 35 minutes. No hints and no pinyin while you answer. Each exam is drawn from a bank of 120+ questions, so it is different every time.' : LV === 4 ? 'Built like the HSK 4 sample papers of the 2012 test: 45 listening questions in three parts and 40 reading questions in three parts, about 75 minutes. Every question has four choices. No hints and no pinyin while you answer (the real paper has pinyin). Writing is separate practice. Each exam is drawn from a bank of 150+ questions, so it is different every time.' : LV === 3 ? 'Built like the HSK 3 sample papers of the 2012 test: 40 listening questions in four parts and 30 reading questions in three parts, about 65 minutes. No hints and no pinyin while you answer (the real paper has pinyin). Writing is separate practice. Each exam is drawn from a bank of 130+ questions, so it is different every time.' : 'Built like the HSK 2 sample papers of the 2012 test: 35 listening and 25 reading questions in four parts each, about 47 minutes. No hints and no pinyin while you answer (the real paper has pinyin). Each exam is drawn from a bank of 140+ questions, so it is different every time.',
         exListenT:'Listening · ' + EXAM_N.listening + ' questions · ' + EXAM_MIN.listening + ' min',
         exListenD:LV === 5 ? 'Part 1 (20): a short conversation, a question, four answers. Part 2 (25): a longer conversation, a question, four answers. Each clip can be played twice.' : LV === 1 ? 'Part 1: does the picture match? Part 2: pick the picture for a sentence. Part 3: match five conversations to pictures. Part 4: a conversation, a question, three answers. Each clip can be played twice.' : LV === 4 ? 'Part 1 (10): does the sentence match the passage? Part 2 (15): a short conversation, a question, four answers. Part 3 (20): a longer conversation, a question, four answers. Each clip can be played twice.' : LV === 3 ? 'Part 1 (10): match conversations to pictures. Part 2 (10): does the sentence match the passage? Part 3 (10): a short conversation, a question, three answers. Part 4 (10): a longer conversation, a question, three answers. Each clip can be played twice.' : 'Part 1 (10): does the picture match the sentence? Part 2 (10): match conversations to pictures. Part 3 (10): a short conversation, a question, three answers. Part 4 (5): a longer conversation, a question, three answers. Each clip can be played twice.',
-        exWriteT:HAS_WRITING ? 'Writing · ' + EXAM_N.writing + ' questions · ' + EXAM_MIN.writing + ' min · practice' : '',
-        exWriteD:(LV >= 4 ? 'Part 1 (10): tap the words in the right order. Part 2 (5): type the missing character.' : 'Part 1 (5): tap the words in the right order. Part 2 (5): type the missing character.') + ' Practice only: it does not count toward the 200 points or the seal.',
+        exWriteT:wMarkable() ? 'Writing · ' + FW_N + ' tasks · ' + FREE.minutes + ' min · marked by the AI' : HAS_WRITING ? 'Writing · ' + EXAM_N.writing + ' questions · ' + EXAM_MIN.writing + ' min · practice' : '',
+        exWriteD:wMarkable() ? (LV === 4 ? 'Part 1 (5): a picture and a word; write one sentence with the word. Part 2 (1): an essay on a topic, at least 80 characters. ' : 'Part 1: write a short story about four pictures, about 100 characters. Part 2: an essay on a topic, at least 150 characters. ') + 'You type your answers; the AI marks them and shows each correction. It counts toward the seal: ' + LVL.PASS_PCT + '% like the other sections.' : (LV >= 4 ? 'Part 1 (10): tap the words in the right order. Part 2 (5): type the missing character.' : 'Part 1 (5): tap the words in the right order. Part 2 (5): type the missing character.') + ' Practice only: it does not count toward the 200 points or the seal.',
         exReadT:'Reading · ' + EXAM_N.reading + ' questions · ' + EXAM_MIN.reading + ' min',
         exReadD:LV === 5 ? 'Part 1 (15): read three passages and fill five numbered blanks in each. Part 2 (10): read a short passage and choose the sentence that matches it. Part 3 (20): read a passage and answer a question with four choices.' : LV === 1 ? 'Part 1: does the picture match the words? Part 2: match five sentences to pictures. Part 3: match five questions to answers. Part 4: fill five blanks from a word list.' : LV === 4 ? 'Part 1 (10): fill blanks from word lists. Part 2 (10): put three pieces in the right order to make a sentence. Part 3 (20): read a passage and answer a question with four choices.' : LV === 3 ? 'Part 1 (10): choose the reply that fits each sentence. Part 2 (10): fill blanks from a word list. Part 3 (10): read a passage and answer a question.' : 'Part 1 (5): match sentences to pictures. Part 2 (5): fill blanks from a word list. Part 3 (5): do two sentences mean the same? Part 4 (10): match questions to answers.',
         exCreditsOn:Object.keys(EXAM_MEDIA).length > 0, exCredits:Object.keys(EXAM_MEDIA).map(k => ({ a:EXAM_MEDIA[k].a, c:EXAM_MEDIA[k].c })),
         exNote:LV === 5 ? 'There are no pictures in this exam. This layout follows the 2012 (HSK 2.0) HSK 5 sample papers (45 listening, 45 reading, 10 writing questions). The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand and includes writing a short passage; here you tap and type 15 practice questions, and the site cannot judge a hand-written character or a free text.' : LV === 4 ? 'The real test has no pictures in its sample papers, and none here. This layout follows the 2012 (HSK 2.0) HSK 4 sample papers (45 listening, 40 reading, 15 writing questions). The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand; here you tap and type, and the site cannot judge a hand-written character or a free sentence.' : LV === 1 ? 'The real test has pictures; here ' + exPicNote() + '. The official 2025 test is said to have 20 listening questions (about 12 minutes of audio) and 20 reading questions (20 minutes); the part-by-part layout above is from the official sample papers, and the 2025 version may differ in the details. Listening gets 15 minutes here because you press play yourself.' : LV === 3 ? 'The real test has pictures; here ' + exPicNote() + '. This layout follows the 2012 (HSK 2.0) sample papers. The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand; here you tap and type, and the site cannot judge a hand-written character.' : 'The real test has pictures; here ' + exPicNote() + '. This layout follows the 2012 (HSK 2.0) sample papers. The new 2025 exam may be laid out differently. Listening gets 25 minutes because you press play yourself.',
-        exScore:(LV === 5 ? 'Each section is worth 100 points, shared evenly by its questions (about 2.2 points a question in listening and in reading), so the total is out of 200. Writing practice is not scored in points.' : LV === 1 ? 'Each question is worth 5 points, so each section is out of 100 and the total out of 200.' : LV === 4 ? 'Each section is worth 100 points, shared evenly by its questions (listening about 2.2 points a question, reading 2.5), so the total is out of 200. Writing practice is not scored in points.' : LV === 3 ? 'Each section is worth 100 points, shared evenly by its questions (listening 2.5 points a question, reading about 3.3), so the total is out of 200. Writing practice is not scored in points.' : 'Each section is worth 100 points, shared evenly by its questions (listening about 2.9 points a question, reading 4), so the total is out of 200.') + ' The official ' + LVN + ' pass mark is ' + (LV >= 3 ? '180 of 300, which is 60% and so 120 of the 200 here' : '120 of 200') + ' (the 2025 version may have changed it). This site\'s ' + LVN + ' seal is stricter: ' + LVL.PASS_PCT + '% in listening and in reading (your best result in each section counts), and it opens ' + (LV < LVL.MAX_LEVEL ? 'HSK ' + (LV + 1) : 'the next level') + '.',
+        exScore:wMarkable() ? 'Listening and reading are each worth 100 points, shared evenly by their questions. Writing is worth 100 too: ' + (LV === 4 ? 'five sentences of 10 points each and an essay of 50' : 'a story of 40 points and an essay of 60') + '. The AI finds the mistakes and judges content and range; the site turns that into points the same way every time (a big mistake costs more than a small one, and a text shorter than asked is scaled down). A full exam is out of 300. The official ' + LVN + ' pass mark is 180 of 300 (the 2025 version may have changed it). This site\'s seal is stricter: ' + LVL.PASS_PCT + '% in listening, reading and writing (your best result in each section counts), and it opens ' + (LV < LVL.MAX_LEVEL ? 'HSK ' + (LV + 1) : 'the next level') + '.' : (LV === 5 ? 'Each section is worth 100 points, shared evenly by its questions (about 2.2 points a question in listening and in reading), so the total is out of 200. Writing practice is not scored in points.' : LV === 1 ? 'Each question is worth 5 points, so each section is out of 100 and the total out of 200.' : LV === 4 ? 'Each section is worth 100 points, shared evenly by its questions (listening about 2.2 points a question, reading 2.5), so the total is out of 200. Writing practice is not scored in points.' : LV === 3 ? 'Each section is worth 100 points, shared evenly by its questions (listening 2.5 points a question, reading about 3.3), so the total is out of 200. Writing practice is not scored in points.' : 'Each section is worth 100 points, shared evenly by its questions (listening about 2.9 points a question, reading 4), so the total is out of 200.') + ' The official ' + LVN + ' pass mark is ' + (LV >= 3 ? '180 of 300, which is 60% and so 120 of the 200 here' : '120 of 200') + ' (the 2025 version may have changed it). This site\'s ' + LVN + ' seal is stricter: ' + LVL.PASS_PCT + '% in ' + passSecs(LV) + ' (your best result in each section counts), and it opens ' + (LV < LVL.MAX_LEVEL ? 'HSK ' + (LV + 1) : 'the next level') + '.',
         chatVocab:KNOWN_LISTS + ' vocabulary only', lvName:LVN, nextLvName:'HSK ' + (TOPL + 1), lvIs1:TOPL === 1, lvIs2:TOPL !== 1, hasExamCard:!!EXAMBANK, noExamCard:!EXAMBANK,
-        examCardTitle:ALL ? 'Level exams' : EXAMBANK ? LVN + ' level exam' : LVN + ' progress', examCardNote:ALL ? 'Each level has its own exam. Switch to that level in the header to take it; passing it opens the next level. The rings show your progress across all the levels shown here.' : EXAMBANK ? (LVL.levelPassed(LV) ? LVN + ' exam passed.' + (LV < LVL.MAX_LEVEL ? ' HSK ' + (LV + 1) + ' is open.' : '') : (LV < LVL.MAX_LEVEL ? 'Pass the full exam (' + LVL.PASS_PCT + '% in listening and in reading) to open HSK ' + (LV + 1) + '. The rings show how ready you are.' : 'Reach ' + LVL.PASS_PCT + '% in listening and in reading to pass.')) : 'The ' + LVN + ' level exam, listening lab and practice scripts are not built yet. These rings show the parts that are.',
+        examCardTitle:ALL ? 'Level exams' : EXAMBANK ? LVN + ' level exam' : LVN + ' progress', examCardNote:ALL ? 'Each level has its own exam. Switch to that level in the header to take it; passing it opens the next level. The rings show your progress across all the levels shown here.' : EXAMBANK ? (LVL.levelPassed(LV) ? LVN + ' exam passed.' + (LV < LVL.MAX_LEVEL ? ' HSK ' + (LV + 1) + ' is open.' : '') : (LV < LVL.MAX_LEVEL ? 'Pass the full exam (' + LVL.PASS_PCT + '% in ' + passSecs(LV) + ') to open HSK ' + (LV + 1) + '. The rings show how ready you are.' : 'Reach ' + LVL.PASS_PCT + '% in ' + passSecs(LV) + ' to pass.')) : 'The ' + LVN + ' level exam, listening lab and practice scripts are not built yet. These rings show the parts that are.',
         examBtnText:'See the ' + LVN + ' level exam',
         examNaTitle:ALL ? 'Level exams are taken one level at a time' : LVN + ' mock exam: not built yet',
         examNaText:ALL ? 'Each mock exam belongs to one level. Switch to that level in the header, take its exam there, and passing it opens the next level. Everything else on this page mixes all the levels you have unlocked.' : 'The mock exam is modelled on the official HSK 1 sample papers and exists for HSK 1 only so far. For ' + LVN + ', the Tests screen gives mixed questions from the words you have started, and Grammar has practice for every lesson.',
@@ -9411,7 +9548,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { dlogAdd, pwJudge, recapReset:() => { wrCache = { k:'', v:null }; }, scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, makeStretch, pcm16, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS, winfo:winfo0, gmNudge, dueIn, gptReg };   // for the browser tests
+  app.testApi = { dlogAdd, pwJudge, scoreSentence, scoreLong, fwErrors, hanCount, wMarkable, recapReset:() => { wrCache = { k:'', v:null }; }, scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, makeStretch, pcm16, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS, winfo:winfo0, gmNudge, dueIn, gptReg };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

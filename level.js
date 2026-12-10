@@ -1,7 +1,7 @@
 /* Shanlu: which level this page shows, and which levels are unlocked. Runs before the data files and app.js.
  * The level is chosen in the header or in Settings, saved in this browser, and applied by reloading. A ?level=2 address works too
  * (used by the tests) but only if that level is unlocked. Level 0 means "All levels" (needs two unlocked levels).
- * Unlocking: level N+1 opens when level N's mock exam has been passed: 80% in listening AND 80% in reading. Each section can be sat on its own and
+ * Unlocking: level N+1 opens when level N's mock exam has been passed: 80% in listening AND 80% in reading (and, from HSK 4, 80% in writing when an AI can mark it). Each section can be sat on its own and
  * retaken: the best saved result of each section counts. That bar is the site's own (stricter than the official 60%); change PASS_PCT to change it.
  * The level check (placement.js) can also open levels: see placed() below. The lock can be switched to "open" in Settings (a person's preference, saved with the rest in 'shanlu-person'): every level opens, and passing the
  * exam only earns the level's seal. */
@@ -13,6 +13,10 @@
   var PASS_PCT = 80;
   var PASS_COINS = 5000;                        // coins for passing a level exam, paid once per level (app.js remembers it in the person pref 'lvlpass.N')
   var DEFAULT_SIZE = { l: 20, r: 20 };          // exam entries saved before the totals were recorded were HSK 1: 20 + 20 questions
+  // Free writing (10 Dec): from HSK 4 the exam has a writing section marked by an AI (entries with wm: 1, w points of wt). It counts toward the pass
+  // only for someone who can have it marked: app.js writes 'shanlu-wmark' = '1' while an AI is set up. Without one, listening and reading decide, as before.
+  var WRITE_FROM = 4, WMARK_KEY = 'shanlu-wmark';
+  function needW(n) { var f = null; try { f = localStorage.getItem(WMARK_KEY); } catch (e) {} return n >= WRITE_FROM && f === '1'; }
 
   function read(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
   // read-only use: the parsed copy is kept while the saved text is the same (B3: a screen draw asked for the person's settings 300+ times,
@@ -26,29 +30,31 @@
   }
   function write(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {} }
 
-  // one saved sitting of the mock exam: { mode, l, r, lt, rt } (correct answers and totals per section)
-  function passedEntry(e) {
+  // one saved sitting of the mock exam: { mode, l, r, lt, rt } (correct answers and totals per section; w, wt, wm for marked writing)
+  function passedEntry(e, n) {
     if (!e || e.mode !== 'full' || e.l == null || e.r == null) return false;
     var lt = e.lt || DEFAULT_SIZE.l, rt = e.rt || DEFAULT_SIZE.r;
-    return 100 * e.l / lt >= PASS_PCT && 100 * e.r / rt >= PASS_PCT;
+    return 100 * e.l / lt >= PASS_PCT && 100 * e.r / rt >= PASS_PCT && (!needW(n) || (e.wm && e.w != null && 100 * e.w / (e.wt || 100) >= PASS_PCT));
   }
   // the best saved result of each section, as a percentage (-1 = never sat). A full sitting and a single-section sitting both count.
   function bestSections(list) {
-    var l = -1, r = -1;
+    var l = -1, r = -1, w = -1;
     (list || []).forEach(function (e) {
       if (!e) return;
       if (e.l != null) l = Math.max(l, 100 * e.l / (e.lt || DEFAULT_SIZE.l));
       if (e.r != null) r = Math.max(r, 100 * e.r / (e.rt || DEFAULT_SIZE.r));
+      if (e.wm && e.w != null) w = Math.max(w, 100 * e.w / (e.wt || 100));
     });
-    return { l: l, r: r };
+    return { l: l, r: r, w: w };
   }
-  function passedList(list) { var b = bestSections(list); return b.l >= PASS_PCT && b.r >= PASS_PCT; }
+  // n (the level) decides whether marked writing is needed too; without n only listening and reading count
+  function passedList(list, n) { var b = bestSections(list); return b.l >= PASS_PCT && b.r >= PASS_PCT && (!n || !needW(n) || b.w >= PASS_PCT); }
   function levelPassed(n) {
     var memo = readC(PASSED_KEY) || {};
     if (memo[n]) return true;
     var saved = readC(PROGRESS_KEYS[n]);
     var list = saved && Array.isArray(saved.exams) ? saved.exams : [];
-    if (passedList(list)) { markPassed(n); return true; }
+    if (passedList(list, n)) { markPassed(n); return true; }
     return false;
   }
   // "open" lock: every level can be studied; the exam only earns the seal (a person's setting, saved by app.js in 'shanlu-person')
@@ -61,7 +67,7 @@
   // Levels up to the one after it are open. It opens levels, it does not count as passing an exam, so it earns no seal.
   function placed() { var p = readC('shanlu-person'); var v = p && p.prefs && p.prefs.placed && p.prefs.placed.v; return typeof v === 'number' && v > 0 ? Math.min(Math.floor(v), MAX_LEVEL) : 0; }
   // the coins owed for a level exam: PASS_COINS the first time the saved sittings in `list` pass level n, 0 when it was paid before (paidAt is the saved time of that payment) or the level is not open to learners
-  function passBonus(n, list, paidAt) { return n >= 1 && n <= MAX_LEVEL && !paidAt && passedList(list) ? PASS_COINS : 0; }
+  function passBonus(n, list, paidAt) { return n >= 1 && n <= MAX_LEVEL && !paidAt && passedList(list, n) ? PASS_COINS : 0; }
   function unlocked(n) { return n <= 1 || (n <= MAX_LEVEL && (softLock() || n <= placed() + 1 || levelPassed(n - 1))); }
 
   function unlockedLevels() { var out = []; for (var n = 1; n <= MAX_LEVEL; n++) if (unlocked(n)) out.push(n); return out; }
@@ -90,7 +96,7 @@
   window.SHANLU_LEVEL = level;
   window.SHANLU_LEVELS = level === 0 ? all : [level];   // the levels whose content this page shows
   window.SHANLU_LOCKED = wanted > level && level > 0 ? wanted : 0;   // the level that was asked for but is still locked
-  window.ShanluLevel = { MAX_LEVEL: MAX_LEVEL, PASS_PCT: PASS_PCT, PASS_COINS: PASS_COINS, passBonus: passBonus, passedEntry: passedEntry, passedList: passedList, bestSections: bestSections, softLock: softLock, levelPassed: levelPassed, markPassed: markPassed, unlocked: unlocked, placed: placed, unlockedLevels: unlockedLevels, PROGRESS_KEYS: PROGRESS_KEYS };
+  window.ShanluLevel = { MAX_LEVEL: MAX_LEVEL, PASS_PCT: PASS_PCT, WRITE_FROM: WRITE_FROM, needW: needW, PASS_COINS: PASS_COINS, passBonus: passBonus, passedEntry: passedEntry, passedList: passedList, bestSections: bestSections, softLock: softLock, levelPassed: levelPassed, markPassed: markPassed, unlocked: unlocked, placed: placed, unlockedLevels: unlockedLevels, PROGRESS_KEYS: PROGRESS_KEYS };
 
   // ---- the level files: only the level(s) this page shows are loaded at start ----
   // Each level has six files (data/hskN-words.js, -grammar, -webs, -speak, -listen, -exam). index.html names them in <meta name="shanlu-data">

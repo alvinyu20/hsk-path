@@ -50,7 +50,10 @@ const JOIN_TRIES_PER_IP = 8, JOIN_TRIES_ALL = 60, TRY_WINDOW_MS = 36e5, INVITE_L
 const OPEN_JOINS_PER_IP = 20, OPEN_JOINS_ALL = 200;   // open joining: people who joined in the last hour (a household or a class on one network is fine)
 
 // ---- shared AI (the relay to Alibaba Qwen) ----
-const AI_FEATURES = ['chat', 'grammar', 'meaning', 'asr', 'tts', 'ask'];            // what a call is counted under (the admin report shows each)
+const AI_FEATURES = ['chat', 'grammar', 'meaning', 'asr', 'tts', 'ask', 'grade'];   // what a call is counted under (the admin report shows each)
+// grade (10 Dec): marking free writing in the HSK 4 and HSK 5 mock exams. DeepSeek V4 Pro with thinking on (it caught a doubled 了 that the
+// quick models missed; about 35 s an essay), so it gets a longer wait and more tokens; qwen-plus is allowed too.
+const AI_GRADE_MODELS = ['deepseek-v4-pro', 'qwen-plus'], AI_GRADE_TOKENS = 6000, AI_GRADE_WAIT_MS = 150000;
 const AI_CHAT_MODELS = ['qwen-flash', 'qwen-plus'], AI_ASR_MODEL = 'qwen3-asr-flash', AI_TTS_MODEL = 'qwen3-tts-flash';
 const AI_VOICES = ['Cherry', 'Serena', 'Maia', 'Neil', 'Kai'];
 const AI_MAX_TOKENS = 800, AI_CHAT_BYTES = 60000, AI_ASR_BYTES = 1500000, AI_TTS_CHARS = 600, AI_KEEP_DAYS = 90;
@@ -405,12 +408,13 @@ async function handle(req, env) {
       if (isChat) {
         feature = String(doc.feature || '');
         const b = doc.body;
-        if (!['chat', 'grammar', 'meaning', 'asr', 'ask'].includes(feature) || !b || typeof b !== 'object' || !Array.isArray(b.messages) || b.messages.length < 1 || b.messages.length > 40) return fail(req, env, 400, 'bad_request');
-        if (feature === 'asr' ? b.model !== AI_ASR_MODEL : !AI_CHAT_MODELS.includes(b.model)) return fail(req, env, 400, 'bad_model');
+        if (!['chat', 'grammar', 'meaning', 'asr', 'ask', 'grade'].includes(feature) || !b || typeof b !== 'object' || !Array.isArray(b.messages) || b.messages.length < 1 || b.messages.length > 40) return fail(req, env, 400, 'bad_request');
+        if (feature === 'asr' ? b.model !== AI_ASR_MODEL : feature === 'grade' ? !AI_GRADE_MODELS.includes(b.model) : !AI_CHAT_MODELS.includes(b.model)) return fail(req, env, 400, 'bad_model');
         if (feature !== 'asr' && text.length > AI_CHAT_BYTES) return fail(req, env, 413, 'too_big');
         upstreamBody = { model: b.model, messages: b.messages, stream };
-        if (feature !== 'asr') upstreamBody.max_tokens = Math.max(1, Math.min(AI_MAX_TOKENS, Math.round(Number(b.max_tokens)) || 300));
-        if (b.response_format && b.response_format.type === 'json_object') upstreamBody.response_format = { type: 'json_object' };
+        if (feature !== 'asr') upstreamBody.max_tokens = Math.max(1, Math.min(feature === 'grade' ? AI_GRADE_TOKENS : AI_MAX_TOKENS, Math.round(Number(b.max_tokens)) || 300));
+        if (feature === 'grade') upstreamBody.enable_thinking = b.enable_thinking === true;
+        if (b.response_format && b.response_format.type === 'json_object' && !upstreamBody.enable_thinking) upstreamBody.response_format = { type: 'json_object' };
         if (feature === 'asr' && b.asr_options && typeof b.asr_options === 'object') upstreamBody.asr_options = { enable_itn: false, language: b.asr_options.language === 'zh' ? 'zh' : undefined };
         upstreamUrl = aiBase(env) + '/compatible-mode/v1/chat/completions';
       } else {
@@ -428,7 +432,7 @@ async function handle(req, env) {
         return fail(req, env, 429, mine >= lim.person ? 'ai_limit' : 'ai_busy');
       }
       const refund = () => env.DB.prepare('UPDATE ai_usage SET n = MAX(0, n - 1) WHERE member_id = ? AND day = ? AND feature = ?').bind(me.id, day, feature).run();
-      const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 25000);
+      const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), feature === 'grade' ? AI_GRADE_WAIT_MS : 25000);
       let up, data = null;
       const upHeaders = { Authorization: 'Bearer ' + env.ALI_KEY, 'Content-Type': 'application/json' };
       if (stream && isTts) upHeaders['X-DashScope-SSE'] = 'enable';
