@@ -4908,3 +4908,4 @@ button.gs:hover{background:rgba(192,57,43,.08)}
   .app.am .chat.sp-summode .sp-donehint .muted{display:none}
   .app.am .sp-sum .sp-lost .zh{font-size:20px}
 }
+.role-sum .sp-stats,.spr-sum .sp-stats{margin:6px 0 0}

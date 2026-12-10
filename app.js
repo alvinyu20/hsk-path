@@ -6604,6 +6604,9 @@
         sprRounds:p.rounds.map((x, i) => ({ head:'Round ' + (i + 1) + ' · ' + x.secs + ' s', cpm:x.cpm + ' characters a minute', words:x.words + ' different words', text:x.text })),
         sprHasRounds:p.rounds.length > 0,
         sprSum:warm ? (done ? 'Warmed up: ' + (p.rounds[0] ? p.rounds[0].cpm + ' characters a minute. ' : '') + '+' + p.gain + ' coins. Now use it with Mingming.' : '') : done ? (growth > 0 ? 'You got ' + growth + ' characters a minute faster from round 1 to round 3.' : 'Round 3 was not faster than round 1 this time. That happens; it gets easier with the same topic.') + ' +' + p.gain + ' coins.' : '',
+        // the same as chips (10 Dec: short numbers instead of a sentence); sprSum stays as the chips' label for screen readers
+        sprStats:!done ? [] : warm ? [{ v:String(p.rounds[0] ? p.rounds[0].cpm : 0), l:'characters a minute' }, { v:'+' + p.gain, l:'coins' }]
+          : [{ v:(p.rounds[0] ? p.rounds[0].cpm : 0) + ' → ' + (p.rounds[2] ? p.rounds[2].cpm : 0), l:'a minute, round 1 → 3' }, { v:(growth > 0 ? '+' : '') + growth, l:growth > 0 ? 'faster' : 'not faster this time' }, { v:'+' + p.gain, l:'coins' }],
         sprBest:done && !!p.best, sprNoteBusy:p.noteSt === 'busy', sprHasNote:!!p.note, sprNote:p.note ? 'AI: ' + p.note : '', sprNoteErr:p.noteSt === 'err',
         sprHasHist:!warm && tops.length >= 2, sprHistPath:path, sprHistDots:pts.map(q => ({ x:q[0].toFixed(1), y:q[1].toFixed(1) })), sprHistText:'Your fastest round, the last ' + tops.length + ' sprints (best ever: ' + (h.best || 0) + ' a minute)',
         sprErr:p.err, sprHasErr:!!p.err, sprStart:this.sprStart, sprDoneFn:this.sprDone, sprNewTopic:this.sprNewTopic, sprSame:() => this.sprAgain(true), sprOther:() => this.sprAgain(false)
@@ -6651,7 +6654,7 @@
       const rightN = mineK.filter(k => (R.res[k] || {}).v === 'right').length;
       const again = mineK.filter(k => (R.res[k] || {}).v !== 'right').map(k => ({ zh:p.lines[k].zh, py:p.lines[k].py, en:p.lines[k].en, pc:S.playing === 'rl' + k ? 'on' : '', play:() => { this.ttsUnlock(); this.speakLines(this.psgLines(p, k), 'rl' + k, 1); } }));
       return { roleOn:true, roleTitle:p.title, roleScene:p.scene || '', rolePicking:!R.me, roleShowScene:!!R.me && !!p.scene, roleWho:who, roleBack:this.roleBack, roleMsgs:msgs,
-        roleDone:!!R.done, roleSum:'You said ' + rightN + ' of ' + mineK.length + ' of your lines right. +' + (R.gain || 0) + ' coins.',
+        roleDone:!!R.done, roleSum:'You said ' + rightN + ' of ' + mineK.length + ' of your lines right. +' + (R.gain || 0) + ' coins.', roleStats:[{ v:rightN + '/' + mineK.length, l:'said right' }, { v:'+' + (R.gain || 0), l:'coins' }],
         roleAgainLines:again, roleHasAgain:R.done && again.length > 0, roleAllRight:R.done && !again.length,
         roleAgain:() => this.roleAgain(false), roleSwap:() => this.roleAgain(true), roleSwapText:R.me === '女' ? 'Now be the man' : 'Now be the woman', roleCanSwap:who.length > 1,
         roleBusy:S.playing === 'rolel' };
@@ -7091,9 +7094,9 @@
           gmScore:g.right + ' / ' + n, gmScorePct:Math.round(g.right / n * 100) + '%',
           gmCoins:'+' + g.gain, gmCoinWhy:parts.join(', ') + (cn.again ? ' (played again today: half)' : '') + (cn.dayBonus ? ' · Game of the day +' + cn.dayBonus : ''),
           gmBreak:brk.map(b => ({ zh:b.zh, t:b.r + '/' + b.t, cls:b.r === b.t ? 'ok' : 'miss' })), gmHasBreak:brk.length > 0, gmNoBreak:!brk.length,
-          gmWatch:g.kind === 'qf' ? (g.right >= QF_PASS ? (g.right === n ? 'Every one right.' : 'Good ears.') + ' ' + (this.qfNextTitle(g.id) ? 'That opens ' + this.qfNextTitle(g.id) + '.' : 'Try it faster next time.') : 'Get ' + QF_PASS + ' of ' + n + ' to open the next step.')
-: weak ? weak.zh + ' is the one to watch. ' + (g.kind === 'ta' || g.kind === 'fs' ? 'The cards you missed come first next time.' : 'Pairs you miss come back sooner.') : 'Every one right. Nicely done.',
-          gmMissed:missed.map(c => ({ zh:c.zh, en:g.kind === 'fs' ? c.en + ' (' + c.a + ')' : c.audio ? c.a + ' · ' + c.py + (c.typed ? ' (you typed ' + c.typed + ')' : '') : c.en, why:c.why || '' })), gmHasMissed:missed.length > 0, gmNudged:(g.nudged || []).length ? 'Back in your word Review soon: ' + g.nudged.join(', ') + '.' : '', gmHasNudged:!!(g.nudged || []).length,
+          gmWatch:g.kind === 'qf' ? (g.right >= QF_PASS ? (g.right === n ? 'Every one right' : 'Good ears') + (this.qfNextTitle(g.id) ? ' · ' + this.qfNextTitle(g.id) + ' is open' : ' · try it faster next time') : QF_PASS + ' of ' + n + ' opens the next step')
+: weak ? 'To watch: ' + weak.zh + ' · ' + (g.kind === 'ta' || g.kind === 'fs' ? 'misses come first next time' : 'misses come back sooner') : 'Every one right',
+          gmMissed:missed.map(c => ({ zh:c.zh, en:g.kind === 'fs' ? c.en + ' (' + c.a + ')' : c.audio ? c.a + ' · ' + c.py + (c.typed ? ' (you typed ' + c.typed + ')' : '') : c.en, why:c.why || '' })), gmHasMissed:missed.length > 0, gmNudged:(g.nudged || []).length ? 'Back in Review soon: ' + g.nudged.join(', ') : '', gmHasNudged:!!(g.nudged || []).length,
           gmAgain:this.gmAgain });
         return out;
       }
@@ -7502,11 +7505,11 @@
             title:stopTitle(st), isW:st.k === 'w', isG:st.k === 'g', isS:st.k === 's', isDone:state === 'done',
             goalList:SC ? SC.goals.map(t => ({ t })) : [],
             words:ws.map(z => ({ zh:z, py:BANK[z].py, en:BANK[z].en, mark:wStarted(S, z) ? 'learned' : '', cls:wStarted(S, z) ? 'on' : '' })),
-            sub:PS ? PS.scene + ' Listen to the conversation (as often as you like), then answer ' + psgQN(PS) + ' questions of different kinds. About 5 minutes.' : SC ? 'You say your lines out loud and Mingming answers. About 5 minutes. Nothing listens to you, so it is practice, not a test.' : L ? L.catBlurb || L.cat || '' : (state === 'done' ? 'You have met these words. Practise them again whenever you like.' : 'About ' + Math.max(3, Math.round(ws.filter(z => !wStarted(S, z)).length * 0.8 + 1)) + ' minutes. You meet the words, answer a few easy questions, then they join your Review.'),
+            sub:PS ? PS.scene + ' Listen as often as you like, then ' + psgQN(PS) + ' questions · about 5 min' : SC ? 'Say your lines out loud, Mingming answers · about 5 min' : L ? L.catBlurb || L.cat || '' : (state === 'done' ? 'Met already · practise any time' : 'About ' + Math.max(3, Math.round(ws.filter(z => !wStarted(S, z)).length * 0.8 + 1)) + ' min · meet the words, a few quick questions, then into Review'),
             cta:st.k === 'l' ? (state === 'done' ? 'Listen again' : 'Start listening') : st.k === 's' ? (state === 'done' ? 'Say it again' : 'Step into the scene') : st.k === 'g' ? (state === 'done' ? 'Open the lesson again' : 'Open the lesson') : state === 'done' ? 'Practise again' : state === 'part' ? 'Continue' : 'Start',
             go:() => this.pathStart(st.id),
             hasNote:!!S.plNote, note:S.plNote, hasAlt:!!S.plAlt, altText:S.plAlt === 'review' ? 'Go to Review' : 'Open Settings',
-            hasBest:(!!L && (S.gres[L.id] || 0) > 0) || (!!PS && !!psgRes(PS.id)), best:L ? 'Best score so far: ' + (S.gres[L.id] || 0) + '%. You pass at 80%.' : PS && psgRes(PS.id) ? 'Best so far: ' + psgBestT(PS.id) + ' right.' + (psgRung(psgRes(PS.id)) ? ' Speed rung: ' + rungX(psgRung(psgRes(PS.id))) + '.' : '') : ''
+            hasBest:(!!L && (S.gres[L.id] || 0) > 0) || (!!PS && !!psgRes(PS.id)), best:L ? 'Best ' + (S.gres[L.id] || 0) + '% · pass at 80%' : PS && psgRes(PS.id) ? 'Best ' + psgBestT(PS.id) + ' right' + (psgRung(psgRes(PS.id)) ? ' · ' + rungX(psgRung(psgRes(PS.id))) + ' rung' : '') : ''
           };
         }
       }
@@ -7536,9 +7539,9 @@
         out.plRes = {
           n:pl.fresh.length, gain:pl.gain, hasGain:pl.gain > 0, replay:pl.replay,
           words:words.map(z => ({ zh:z, py:BANK[z].py, en:BANK[z].en, cls:pl.missed[z] ? 'miss' : 'ok' })),
-          hasMissed:missed.length > 0, missedText:'Worth another look: ' + missed.join(' · ') + '. Review will bring ' + (missed.length === 1 ? 'it' : 'them') + ' back soon.',
+          hasMissed:missed.length > 0, missedText:'Worth another look: ' + missed.join(' · '),
           headline:pl.replay ? 'Practice done' : 'Stop complete',
-          sub:pl.replay ? 'Nice. These words were already yours.' : pl.fresh.length + (pl.fresh.length === 1 ? ' new word is' : ' new words are') + ' now in your Review. You will be asked for ' + (pl.fresh.length === 1 ? 'it' : 'them') + ' again soon, which is what makes ' + (pl.fresh.length === 1 ? 'it' : 'them') + ' stay.',
+          sub:pl.replay ? 'These words were already yours.' : pl.fresh.length + (pl.fresh.length === 1 ? ' new word' : ' new words') + ' now in Review',
           hasNext:!!nx, nextText:nx ? 'Next: ' + stopTitle(nx.st) : '', nextCls:'btn big' + (pl.onbDone ? '' : ' pri'), onb:!!pl.onbDone, jyShow:false, jyText:'', jyBtn:''
         };
         if (pl.onbDone) {   // a new person's first stop: what next, and the Journey stop the 50 coins just paid for
@@ -8308,7 +8311,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         startFull:() => this.startExam('full'), startListening:() => this.startExam('listening'), startReading:() => this.startExam('reading'), startWriting:() => this.startExam('writing'), examHasWriting:HAS_WRITING, exWriteBtn:wMarkable() ? 'Writing only' : 'Writing practice',
         exMarking:!!m && m.stage === 'marking', exMarkFail:!!m && m.stage === 'markfail', exMarkErr:m && m.markErr ? m.markErr : '', exMarkAgain:this.exMark, exMarkSkip:this.exMarkSkip,
         exMarkSkipLabel:m && m.mode === 'full' ? 'Finish without writing' : 'Leave it', exMarkSkipNote:m && m.mode === 'full' ? 'Finishing without writing saves your listening and reading. Writing then has to be taken again on its own for the seal.' : 'Leaving drops this writing; nothing is saved.',
-        exMarkText:'The AI is reading what you wrote and checking every sentence. This takes about a minute. Your answers are kept while you wait.',
+        exMarkText:'The AI is checking every sentence: about a minute. Your answers are kept.',
         histChart:chartAll, hasChart:chartAll.length > 0, chartNote:chartAll.length > 1 ? (chartAll[chartAll.length - 1].pct >= chartAll[0].pct ? '+' : '') + (chartAll[chartAll.length - 1].pct - chartAll[0].pct) + ' points since ' + chartAll[0].date : 'Your first full exam is on the chart.',
         histRows:hist, hasHist:hist.length > 0, noHist:hist.length === 0, exClose:this.exClose, exContinue:this.exContinue
       };
@@ -8317,8 +8320,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         const l = m.results.listening;
         const rd = m.results.reading;
         v.exBreakH = rd ? 'Reading is done' : 'Listening is done'; v.exBreakGo = rd ? 'Start Writing' : 'Start Reading';
-        v.exBreakText = rd ? 'Reading finished: ' + rd.correct + ' of ' + rd.total + ' right. Next is Writing: ' + FW_N + ' tasks, ' + (FREE ? FREE.minutes : 30) + ' minutes, typed and then marked by the AI. Take a breath first.'
-          : 'Listening finished: ' + l.correct + ' of ' + l.total + ' right. Next is Reading: ' + EXAM_N.reading + ' questions, ' + EXAM_MIN.reading + ' minutes. Take a breath first.';
+        v.exBreakText = rd ? rd.correct + '/' + rd.total + ' right · Next: Writing, ' + FW_N + ' tasks, ' + (FREE ? FREE.minutes : 30) + ' min, marked by the AI'
+          : l.correct + '/' + l.total + ' right · Next: Reading, ' + EXAM_N.reading + ' questions, ' + EXAM_MIN.reading + ' min';
       }
       if (m.stage === 'run') {
         const q = m.qs[m.i];

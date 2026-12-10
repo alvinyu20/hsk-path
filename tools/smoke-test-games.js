@@ -73,9 +73,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     const day = await page.evaluate(() => window.shanlu.gmOfDay(window.shanlu.state));
     const dayB = day && day.key === 'ta.dou-ye' ? 15 : 0;
     check(/7 \/ 8/.test(t) && (await xp()) - xp0 === 28 + dayB && /7 right × 4 coins/.test(t), 'the end shows 7 / 8 and pays 4 a right card (' + ((await xp()) - xp0) + ')' + tag);
-    check(await page.locator('.gm-b').count() >= 1 && /one to watch/.test(t) && await page.locator('.gm-m').count() === 1, 'it breaks the score down by pattern, names the one to watch and lists the miss' + tag);
+    check(await page.locator('.gm-b').count() >= 1 && /To watch: /.test(t) && await page.locator('.gm-m').count() === 1, 'it breaks the score down by pattern, names the one to watch and lists the miss' + tag);
     const nud = await page.evaluate(() => ['都', '也'].map(z => { const w = window.shanlu.state.ws[z]; return { nu: !!w.see.nu, due: window.shanlu.testApi.winfo(w).dueN <= 0 }; }));
-    check(nud.every(x => x.nu && x.due) && /Back in your word Review soon: (都, 也|也, 都)\./.test(t), 'the miss brings 都 and 也 back to word Review now, and the end says so (' + JSON.stringify(nud) + ')' + tag);
+    check(nud.every(x => x.nu && x.due) && /Back in Review soon: (都, 也|也, 都)/.test(t), 'the miss brings 都 and 也 back to word Review now, and the end says so (' + JSON.stringify(nud) + ')' + tag);
     const tp = await pref('ta.dou-ye');
     check(tp && tp.b === 7 && tp.t === 8 && tp.n === 1 && tp.m.length === 1, 'the result is saved with the person (best 7 of 8, one miss)' + tag);
     // again the same day: the missed card is in it, and it pays half

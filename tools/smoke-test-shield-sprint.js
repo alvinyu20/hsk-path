@@ -93,7 +93,7 @@ const ago = (n) => { const d = new Date(); d.setDate(d.getDate() - n); return ym
   check(st.spr.r === 3 && rs.length === 3 && rs[0].cpm === Math.round(rs[0].chars / 30 * 60) && rs[2].chars > rs[0].chars && rs.every(x => x.words > 0), 'three rounds: characters a minute and different words each (' + rs.map(x => x.cpm + '/' + x.words).join(', ') + ')');
   await page.waitForTimeout(150);
   const sum = await page.locator('.spr-sum').innerText();
-  check(/faster from round 1 to round 3/.test(sum) && /New personal best/.test(sum) && /AI: Try 玩得很开心/.test(sum) && st.xp - xp0 === 20, 'the summary: faster, a personal best, the AI note, 20 coins');
+  check(/\+\d+\s*faster/.test(sum) && /round 1 → 3/.test(sum) && /New personal best/.test(sum) && /AI: Try 玩得很开心/.test(sum) && st.xp - xp0 === 20, 'the summary: faster, a personal best, the AI note, 20 coins');
   const h = await page.evaluate(() => window.shanlu.testApi.prefGet('sprint'));
   check(h.runs.length === 2 && h.best === Math.max.apply(null, rs.map(x => x.cpm)) && await page.locator('.spr-chart .spr-dot').count() === 2, 'the run is saved and the chart shows the last sprints');
   await page.locator('.spr .btn', { hasText: 'Same topic again' }).click();

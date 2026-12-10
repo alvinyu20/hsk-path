@@ -127,7 +127,7 @@ const STORY = '小明的闹钟坏了，早上没有响。他醒来的时候，�
     check(await page.locator('.lob h2').innerText() === 'Listening is done', 'after listening comes the break');
     await tap(page.locator('.lob button', { hasText: 'Start Reading' }));
     await page.waitForSelector('.exrun'); await submitAll(); await page.waitForSelector('.lob h2');
-    check(await page.locator('.lob h2').innerText() === 'Reading is done' && /Writing: 2 tasks, 40 minutes/.test(await page.locator('.lob p').innerText()), 'after reading comes a second break, then writing');
+    check(await page.locator('.lob h2').innerText() === 'Reading is done' && /Writing, 2 tasks, 40 min/.test(await page.locator('.lob p').innerText()), 'after reading comes a second break, then writing');
     await tap(page.locator('.lob button', { hasText: 'Start Writing' }));
     await page.waitForSelector('#ex-write');
     check(await page.locator('.fw-pics .fw-pic').count() === 4 && await page.locator('.fw-pics img').count() === 4, 'the HSK 5 story shows its four pictures');

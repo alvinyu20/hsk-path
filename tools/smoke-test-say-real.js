@@ -125,8 +125,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.locator('.spk-next').click(); await page.waitForTimeout(60);
   }
   const R = (await S()).role;
-  check(R.done && /You said 1 of 2 of your lines right/.test(await page.locator('.role-sum').innerText().catch(() => '')) || (R.done && new RegExp('You said ' + said + ' of ' + man).test(await page.locator('.role-sum').innerText())), 'at the end it counts your lines said right');
-  check(/Say these again/.test(await page.locator('.role-sum').innerText()) && (await page.locator('.role-sum').innerText()).includes(P[1].zh), 'and lists the line to say again');
+  check(R.done && new RegExp(said + '/' + man + '\\s*said right').test(await page.locator('.role-sum').innerText().catch(() => '')), 'at the end it counts your lines said right');
+  check(/Say again/i.test(await page.locator('.role-sum').innerText()) && (await page.locator('.role-sum').innerText()).includes(P[1].zh), 'and lists the line to say again');
   const pref = await page.evaluate(() => window.shanlu.testApi.prefGet('role.p1-family'));
   check(pref && pref['男'] && pref['男'].b === said && pref['男'].n === man, 'your best per role is saved with you (' + JSON.stringify(pref) + ')');
   const g1 = R.gain;
