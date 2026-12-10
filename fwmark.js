@@ -15,7 +15,8 @@
   const RULES = [
     'Flag only real mistakes a teacher would correct: wrong grammar or word order, a wrong or misused word, a wrong character, a missing word the sentence needs. Never flag something that is correct, a correct alternative way of saying it, punctuation, or style.',
     '"major": the grammar is clearly wrong or the meaning is unclear. Not major: a small slip (a wrong character, a missing 的, a measure word).',
-    'Copy each mistake\'s exact words from the learner\'s text into "quote" (as short as possible, but enough to find it); each mistake once.'
+    'Copy each mistake\'s exact words from the learner\'s text into "quote" (as short as possible, but enough to find it); each mistake once.',
+    'Before you list a mistake, check that your fix is really needed: if a native speaker would accept the learner\'s words as they are, leave them out. Be especially careful with 了: 我买了水果和面包 and 我吃了饭 are correct; flag 了 only when it is truly wrong (doubled, or in a sentence that cannot take it).'
   ].join('\n');
   // the mistakes the AI found, kept only where the quote is really in the text (and once each)
   function fwErrors(list, text) {
