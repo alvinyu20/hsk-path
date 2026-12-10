@@ -420,6 +420,70 @@
   // Grammar by ear (8 Dec, Alvin: "exposure to as many grammar points as possible"): of a passage's grammar questions, ask the point you have been
   // asked least (person pref `gear` = {point: times asked}, any passage and level; merged per point in sync.js); ties are random. So replays go through
   // every point a dialogue has before one comes back.
+  // H6 (10 Dec): a small day log for the weekly recap, for things no other record keeps by day. Person pref `dlog` = {'<ymd>|<what>': count}
+  // (say = lines said right, gram / gramok = grammar-by-ear questions answered / right); flat keys so sync merges it per key (mergeLapse, max).
+  const dlogAdd = (what, n) => {
+    try {
+      const d = ymd(new Date()), k = d + '|' + what, cur = Object.assign({}, prefGet('dlog', {}) || {});
+      cur[k] = (+cur[k] || 0) + (n || 1);
+      const cut = ymd(new Date(Date.now() - 70 * 864e5));
+      Object.keys(cur).forEach(x => { if (x.slice(0, 10) < cut) delete cur[x]; });
+      prefSet('dlog', cur);
+    } catch (e) {}
+  };
+  // H6 (10 Dec): the weekly recap. Last week (Monday to Sunday) beside the week before, from what is kept by day: activity and minLog in every
+  // level's store, the answer log (rlog, newest 800 a level), the sprint history and the day log above. Worked out once a day (wrCache).
+  let wrCache = { k:'', v:null };
+  const weekRecap = (extra) => {
+    const now = new Date(), today = ymd(now);
+    const dlog = prefGet('dlog', {}) || {}, sp = ((prefGet('sprint', {}) || {}).runs) || [];
+    const ck = today + '|' + Object.keys(dlog).length + '|' + sp.length + '|' + (extra || '');   // extra: coins and sync epoch, so new study or synced data shows
+    if (wrCache.k === ck) return wrCache.v;
+    const mon = new Date(now); mon.setHours(12, 0, 0, 0); mon.setDate(now.getDate() - ((now.getDay() + 6) % 7));
+    const wk = (back) => { const a = new Date(mon); a.setDate(mon.getDate() - 7 * back); const days = []; for (let i = 0; i < 7; i++) { const d = new Date(a); d.setDate(a.getDate() + i); days.push(ymd(d)); } return days; };
+    const W1 = wk(1), W2 = wk(2);
+    const stores = readAllStores().filter(Boolean);
+    const act = {}, mins = {}, log = [];
+    stores.forEach(st => {
+      Object.keys(st.activity || {}).forEach(d => { if (st.activity[d]) act[d] = 1; });
+      Object.keys(st.minLog || {}).forEach(d => { mins[d] = (mins[d] || 0) + (Number(st.minLog[d]) || 0); });
+      (Array.isArray(st.rlog) ? st.rlog : []).forEach(e => { if (Array.isArray(e)) log.push(e); });
+    });
+    const first = {};   // the first logged answer of each word: a word first answered in the week counts as new that week
+    log.forEach(e => { const d = ymd(new Date(e[0])); if (!first[e[1]] || d < first[e[1]]) first[e[1]] = d; });
+    const sum = (days, f) => days.reduce((a, d) => a + (f(d) || 0), 0);
+    const one = (days) => {
+      const set = new Set(days);
+      const ans = log.filter(e => set.has(ymd(new Date(e[0]))));
+      return {
+        days:days.filter(d => act[d]).length,
+        min:Math.round(sum(days, d => mins[d])),
+        ans:ans.length, ok:ans.filter(e => e[3] !== 'a').length,
+        neww:Object.keys(first).filter(z => set.has(first[z])).length,
+        say:sum(days, d => +dlog[d + '|say']), sayw:sum(days, d => +dlog[d + '|sayw']), gram:sum(days, d => +dlog[d + '|gram']), gramok:sum(days, d => +dlog[d + '|gramok']),
+        cpm:Math.max(0, ...sp.filter(r => set.has(r.d)).map(r => Math.max(0, ...(r.c || [0])))),
+        best:days.reduce((b, d) => (mins[d] || 0) > (b.m || 0) ? { d, m:Math.round(mins[d]) } : b, {}),
+      };
+    };
+    const a = one(W1), b = one(W2);
+    const fmt = (d) => { const x = new Date(d + 'T12:00:00'); return x.getDate() + ' ' + x.toLocaleString('en-US', { month:'short' }); };
+    const ch = (x, y, unit) => y > 0 || x > 0 ? (x === y ? 'same as the week before' : (x > y ? '+' : '−') + Math.abs(x - y).toLocaleString('en-US') + (unit || '') + ' on the week before') : '';
+    const up = (x, y) => x > y ? 'up' : x < y ? 'down' : '';
+    const tiles = [
+      { v:a.days + '/7', l:'days you studied', d:ch(a.days, b.days), c:up(a.days, b.days), on:true },
+      { v:a.min.toLocaleString('en-US'), l:'minutes', d:ch(a.min, b.min), c:up(a.min, b.min), on:true },
+      { v:a.ans.toLocaleString('en-US'), l:'words answered' + (a.ans ? ' · ' + Math.round(100 * a.ok / a.ans) + '% right' : ''), d:ch(a.ans, b.ans), c:up(a.ans, b.ans), on:true },
+      { v:String(a.neww), l:'new words', d:ch(a.neww, b.neww), c:up(a.neww, b.neww), on:a.neww > 0 || b.neww > 0 },
+      { v:String(a.say), l:'lines said right out loud', d:ch(a.say, b.say), c:up(a.say, b.say), on:a.say > 0 || b.say > 0 },
+      { v:String(a.sayw), l:'new words said right out loud', d:ch(a.sayw, b.sayw), c:up(a.sayw, b.sayw), on:a.sayw > 0 || b.sayw > 0 },
+      { v:a.gramok + '/' + a.gram, l:'grammar by ear right', d:'', c:'', on:a.gram > 0 },
+      { v:String(a.cpm), l:'characters a minute, best sprint', d:b.cpm ? ch(a.cpm, b.cpm) : '', c:b.cpm ? up(a.cpm, b.cpm) : '', on:a.cpm > 0 },
+    ].filter(t => t.on);
+    const v = { mon:W1[0], has:a.days > 0, title:'Last week · ' + fmt(W1[0]) + ' – ' + fmt(W1[6]), tiles,
+      best:a.best.d ? 'Best day: ' + new Date(a.best.d + 'T12:00:00').toLocaleString('en-US', { weekday:'long' }) + ', ' + a.best.m + ' minutes.' : '' };
+    wrCache = { k:ck, v };
+    return v;
+  };
   const gearPick = (list) => {
     if (!list || !list.length) return [];
     const seen = prefGet('gear', {}) || {}; const n = (g) => +seen[g.pid] || 0;
@@ -644,6 +708,40 @@
   const isSsay = (it) => String(it).charAt(0) === '%';
   const ssayWord = (it) => String(it).slice(1);
   const isXtra = (it) => isAnc(it) || isSsay(it);   // a Review card that is not a word's own card
+  // H4 (10 Dec): is a word said right? A recogniser often writes a word as a homophone (是 heard as 事), so for one word the check goes by sound:
+  // the toneless pinyin of what was heard against the word's own. Readings of a character come from the one-character words of every loaded
+  // level; a longer word's pinyin is cut into syllables with those readings. Right: the word, or its sounds in a row; close: half of them.
+  let PW_READ = null, PW_SYL = null;
+  const pwNorm = (py) => String(py || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ü|u:/g, 'v').toLowerCase().replace(/[^a-z]/g, '');
+  const pwInit = () => {
+    if (PW_READ) return;
+    PW_READ = {}; PW_SYL = new Set();
+    for (let n = 1; n <= 9; n++) (window['HSK' + n + '_WORDS'] || []).forEach(w => {
+      const z = bareZh(w.zh); if (z.length !== 1 || !w.py) return;
+      const y = pwNorm(w.py); if (!y) return;
+      (PW_READ[z] = PW_READ[z] || new Set()).add(y); PW_SYL.add(y);
+    });
+  };
+  const pwSplit = (y) => {   // toneless pinyin -> syllables (the longest known syllable first, backing off when the rest will not split)
+    const go = (i) => { if (i === y.length) return []; for (let L = Math.min(6, y.length - i); L >= 1; L--) { const t = y.slice(i, i + L); if (PW_SYL.has(t)) { const r = go(i + L); if (r) return [t].concat(r); } } return null; };
+    return go(0);
+  };
+  const pwJudge = (heard, zh, py) => {
+    pwInit();
+    const H = (String(heard || '').match(/[\u4e00-\u9fff]/g) || []), W = bareZh(zh).split('');
+    const miss = { v:'miss', segs:[{ t:bareZh(zh), miss:true }], i:0, heard:H.join('') };
+    if (!H.length) return miss;
+    if (H.join('').indexOf(W.join('')) >= 0) return { v:'right', segs:[{ t:bareZh(zh), miss:false }], i:0, heard:H.join('') };
+    const syl = pwSplit(pwNorm(py)) || [];
+    const n = W.length; let best = 0;
+    for (let j = 0; j + n <= H.length || (j === 0 && H.length < n); j++) {
+      let sc = 0;
+      for (let i = 0; i < n; i++) { const h = H[j + i]; if (!h) continue; if (h === W[i] || (syl.length === n && PW_READ[h] && PW_READ[h].has(syl[i]))) sc++; }
+      best = Math.max(best, sc); if (j + n >= H.length) break;
+    }
+    const v = best === n ? 'right' : n > 1 && best * 2 >= n ? 'close' : 'miss';
+    return { v, segs:[{ t:bareZh(zh), miss:v !== 'right' }], i:0, heard:H.join(''), sound:v === 'right' };
+  };
   const ssayCan = () => window.SHANLU_SPK_FAKE != null || aliUsable() || !!(window.webkitSpeechRecognition || window.SpeechRecognition);
   const ssayEx = (zh) => { const L = EXS[zh] || []; if (!L.length) return null; const e = ((prefGet('ssay', {}) || {})[zh]) || {}; return L[(e.n || 0) % L.length]; };
   const xtraOk = (it) => (isAnc(it) ? !!ancPt(it) : !!(BANK[ssayWord(it)] && ssayEx(ssayWord(it))));
@@ -4534,6 +4632,8 @@
     toggleRpy = () => { this.setState({ rpy:!this.state.rpy }); };   // a peek at this card only: it is switched off again for the next card
     // every answer is logged: [time, word, skill (s/p/h), grade (a/h/g/e), kind (f flip, c choice, t typed, a audio)]; the newest 800 are kept
     logAnswer = (zh, dim, r, kind) => { const e = [Date.now(), zh, dim === 'prod' ? 'p' : dim === 'hear' ? 'h' : 's', { again:'a', hard:'h', good:'g', easy:'e' }[r], kind]; return (this.state.rlog || []).concat([e]).slice(-800); };
+    recapClose = () => { const wr = weekRecap(); prefSet('recapSeen', wr.mon); this.setState({ recapOpen:false }); };
+    recapToggle = () => { const wr = weekRecap(); if (!wr.has) return; const shown = this.state.recapOpen || prefGet('recapSeen', '') !== wr.mon; if (shown) this.recapClose(); else this.setState({ recapOpen:true }); };
     lapsed = {}; glapsed = {}; rvKey = null;   // glapsed: grammar points missed this page load (each counted once in pref glapse)
     // the card on top of the queue: which kind of card it is. Stable for a given card (a hash), so a re-render does not change it.
     rKind = (it) => {
@@ -6053,6 +6153,10 @@
         const q = this.quizQs[0]; if (!q || q.type !== 'ssay' || q.rit !== S.rq[0]) return null;
         return { k:'v:' + S.rq[0] + ':' + S.rstep, kind:'rsay', targets:[q.ssay], choice:false, need:ssayWord(S.rq[0]) };
       }
+      if (S.screen === 'plesson' && S.pl && !S.pl.done) {   // H4: say a new word once on its Path card (no grade, Next is always there)
+        const st = S.pl.steps[S.pl.i]; if (!st || st.t !== 'meet') return null;
+        const w = BANK[st.zh]; return { k:'w:' + S.pl.id + ':' + S.pl.i, kind:'pword', targets:[{ zh:st.zh, py:(w && w.py) || st.py || '', en:(w && w.en) || st.en || '' }], choice:false, prev:'' };
+      }
       if (S.screen === 'listen' && S.lmode === 'psg' && S.role && S.role.me && !S.role.done) {
         const p = PSG_BY[S.role.id]; const l = p && p.lines[S.role.i]; if (!l || l.s !== S.role.me) return null;
         const pl = S.role.i > 0 ? p.lines[S.role.i - 1] : null;
@@ -6064,11 +6168,11 @@
     spkPut = (ctx, patch) => { if (!ctx) return; this.setState({ spk:Object.assign({}, this.spkNow(ctx), patch) }); };
     spkHint = () => { const ctx = this.spkCtx(); if (!ctx) return; const sp = this.spkNow(ctx); if (sp.st === 'done' || sp.hint >= 2) return; this.spkPut(ctx, { hint:sp.hint + 1 }); };
     spkJudge = async (ctx, text) => {
-      if (!ctx || !window.ShanluSpeak) return;
-      const r = window.ShanluSpeak.best(text, ctx.targets.map(t => t.zh));
+      if (!ctx || (!window.ShanluSpeak && ctx.kind !== 'pword')) return;
+      const r = ctx.kind === 'pword' ? pwJudge(text, ctx.targets[0].zh, ctx.targets[0].py) : window.ShanluSpeak.best(text, ctx.targets.map(t => t.zh));
       const sp = this.spkNow(ctx);
       let out = { v:r.v, segs:r.segs, i:r.i, ai:null, aiErr:'' };
-      if (r.v !== 'right' && r.heard && (aiReadyNow() || typeof window.SHANLU_SAYAI_FAKE === 'function')) {   // not word for word: ask the AI whether it is right anyway
+      if (ctx.kind !== 'pword' && r.v !== 'right' && r.heard && (aiReadyNow() || typeof window.SHANLU_SAYAI_FAKE === 'function')) {   // not word for word: ask the AI whether it is right anyway
         this.spkPut(ctx, { st:'busy', heard:r.heard, err:'' });
         try {
           const a = await sayAiCheck(ctx, r.heard);
@@ -6081,6 +6185,7 @@
       }
       this.spkPut(ctx, { st:'done', heard:r.heard, v:out.v, segs:out.segs, i:out.i, ai:out.ai, aiErr:out.aiErr, tries:sp.tries + 1, err:'' });
       const rv = out.v;
+      if (rv === 'right' && sp.v !== 'right') dlogAdd(ctx.kind === 'pword' ? 'sayw' : 'say');   // H6: lines said right (once per line: not again on a retry after a right one), for the weekly recap
       if (ctx.kind === 'rsay' && !this.state.qchecked) {   // S4: the first try is the grade (Try again is practice): right good (hard with a hint), close hard, else again
         const S = this.state; const grade = rv === 'right' ? (sp.hint ? 'hard' : 'good') : rv === 'close' ? 'hard' : 'again';
         const g = this.rGrade(S.rq[0], grade, 'v'); g.rate = grade; this.rLast = g;
@@ -6507,8 +6612,9 @@
       const cur = pl.steps[pl.i];
       if (cur.t === 'q' && !pl.checked) return;
       const i = pl.i + 1;
+      if (this.spkStopRec && S.spk && S.spk.st === 'rec') this.spkStopRec(true);
       if (i >= pl.steps.length) { this.plFinish(); return; }
-      this.setState({ pl:Object.assign({}, pl, { i, pick:null, checked:false }) });
+      this.setState({ pl:Object.assign({}, pl, { i, pick:null, checked:false }), spk:null });
       this.plSay(pl.steps[i]);
       try { window.scrollTo(0, 0); } catch (e) {}
     };
@@ -7010,7 +7116,7 @@
       const g = this.state.psg; const it = this.psgCur(); if (!it || g.checked || g.stage !== 'qs') return;
       if (it.t === 'order') return;
       const n = it.t === 'tf' ? 3 : it.t === 'who' ? 2 : 4; if (k < 0 || k >= n) return;
-      if (it.t === 'gram' && it.g.pid) { const seen = Object.assign({}, prefGet('gear', {}) || {}); seen[it.g.pid] = (+seen[it.g.pid] || 0) + 1; prefSet('gear', seen); }
+      if (it.t === 'gram' && it.g.pid) { const seen = Object.assign({}, prefGet('gear', {}) || {}); seen[it.g.pid] = (+seen[it.g.pid] || 0) + 1; prefSet('gear', seen); dlogAdd('gram'); if (k === this.psgRight(it)) dlogAdd('gramok'); }
       this.psgDone1(k === this.psgRight(it), { pick:k });
     };
     // put the events in order: tap to add, tap a placed one to take it back
@@ -7289,6 +7395,7 @@
       const emptyQ = { kicker:'', prompt:'', hasBig:false, big:'', bigCls:'', hasSub:false, sub:'', isListen:false };
       const out = {
         plOn:!!pl && S.screen === 'plesson', plInside:!!pl && !pl.done, plTitle:'', plPhase:'', plPct:'0%', plIsMeet:false, plIsQ:false, plIsDone:false, plAsk:false,
+        plSayOn:false, plSayTip:true, plSayBtn:'Say it', plSayCls:'btn sm pri pl-saybtn', plSayRes:'', plSayResCls:'pl-sayres', plSayHas:false, plSayTipShort:false, plSay:this.spkSay,
         plMeet:emptyMeet, plQuest:emptyQ, plOpts:[], plOptsCls:'', plChecked:false, plFbCls:'', plFbTitle:'', plFbZh:'', plFbPyEn:'', plFbMore:'', plHasFbMore:false,
         plHearCls:S.playing === 'pl' ? 'on' : '', plHearExCls:S.playing === 'plx' ? 'on' : '',
         plNext:this.plNext, plHear:this.plHear, plHearEx:this.plHearEx, plClose:this.plClose, plKeep:this.plStay, plExit:this.plLeave, plAfter:this.plAfter,
@@ -7323,6 +7430,18 @@
         const built = st.zh.length > 1 ? st.zh.split('').map(ch => ({ ch, en:KB[ch] && KB[ch].en ? KB[ch].en : (CHAR_GLOSS[ch] || '') })) : [];
         const parts = ex.zh && ex.zh.indexOf(st.zh) >= 0 ? ex.zh.split(st.zh).reduce((acc, seg, i, arr) => { if (seg) acc.push({ t:seg, cls:'' }); if (i < arr.length - 1) acc.push({ t:st.zh, cls:'hl' }); return acc; }, []) : [{ t:ex.zh, cls:'' }];
         out.plIsMeet = true; out.plPhase = 'Meet the words';
+        { // H4: say it once (no grade; Next is always there)
+          const ctx = this.spkCtx(S); const sp = ctx ? this.spkNow(ctx) : null; const can = ssayCan();
+          out.plSayOn = !!(ctx && can); out.plSayTip = !out.plSayOn;
+          if (sp) {
+            const done = sp.st === 'done';
+            out.plSayBtn = sp.st === 'rec' ? 'Stop' : sp.st === 'busy' ? 'Checking…' : done ? 'Say it again' : 'Say it';
+            out.plSayCls = 'btn sm pl-saybtn' + (sp.st === 'rec' ? ' rec' : '') + (done ? '' : ' pri');
+            out.plSayRes = done ? (sp.v === 'right' ? 'Right' : sp.v === 'close' ? 'Close' : 'Not quite') + (sp.heard ? ' · heard ' + sp.heard : ' · heard nothing') : sp.err || '';
+            out.plSayResCls = 'pl-sayres ' + (done ? (sp.v === 'right' ? 'ok' : sp.v === 'close' ? 'mid' : 'bad') : '');
+            out.plSayHas = !!out.plSayRes; out.plSayTipShort = !out.plSayHas;
+          }
+        }
         out.plMeet = { zh:st.zh, py:b.py, en:b.en, pos:POS_NAME[b.pos] || b.pos, exParts:parts, exPy:ex.py, exEn:ex.en, hasEx:!!ex.zh, hasNote:!!NOTE[st.zh], note:NOTE[st.zh] || '',
           hasBuilt:built.some(x => x.en), built:built.map(x => ({ ch:x.ch, en:x.en || '', hasEn:!!x.en })), count:'Word ' + st.n + ' of ' + st.of };
         return out;
@@ -8344,6 +8463,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         return { l, cls:S.activity[key] ? 'd' : sh ? 'sh' : (key === today ? 't' : ''), img:artUri('lantern', S.activity[key] ? 'on' : 'off'), sh, lan:!sh };
       });
 
+      // H6: the weekly recap card (Home, from Monday until dismissed; the lanterns open it again)
+      const wr = S.screen === 'home' ? weekRecap(S.xp + '|' + S.epoch) : null;
+      const recapShow = !!(wr && wr.has && (S.recapOpen || prefGet('recapSeen', '') !== wr.mon));
+
       // home
       const C = 2 * Math.PI * 46;
       const ringDash = (Math.min(S.dayMin / S.mins, 1) * C).toFixed(1) + 'px ' + C.toFixed(1) + 'px';
@@ -8885,6 +9008,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         youFriends:!!(FR && FR.enabled()), youFriendsCls:'ylink' + (curScreen === 'friends' ? ' on' : ''), youSetCls:'ylink' + (curScreen === 'voice' ? ' on' : ''), youGuideCls:'ylink' + (curScreen === 'guide' ? ' on' : ''), youAchCls:'ylink' + (curScreen === 'ach' ? ' on' : ''),
         goSettings:() => this.go('voice'), goAch:() => this.go('ach'),
         goStreak:() => this.go('home'), goMem:() => this.go('words'),
+        recapShow, recapTitle:wr ? wr.title : '', recapBest:wr ? wr.best : '', recapTiles:wr ? wr.tiles.map(t => ({ v:t.v, l:t.l, d:t.d, cls:'wr-t' + (t.c ? ' ' + t.c : '') })) : [], recapCan:!!(wr && wr.has), recapLink:!!(wr && wr.has && !recapShow), recapClose:this.recapClose, recapToggle:this.recapToggle,
         homeHero:!startShow && !dayDone, planShow:!dayDone, dayDone, ...finV, planGo, planGoText, planGoCls:'btn big today-go' + (startShow ? '' : ' pri'), greetZh:greet[0], greetPy:greet[1], greetEn:greet[2], moreWays, climbPct:climbN + '%', climbN, climbTitle:'Climb to ' + (ALL ? 'the top' : 'the HSK ' + LV + ' summit'),
         climbNote:ALL ? 'Each level has its own exam, at the top of its path.' : EXAMBANK ? (LVL.levelPassed(LV) ? LVN + ' is behind you.' : climbN >= 80 ? 'The exam is waiting at the top of your path.' : 'The ' + LVN + ' exam sits at the top of your path. It opens at 80%.') : 'The exam for ' + LVN + ' is not built yet.',
         artToday:artUri('banner', 'today'), artLibrary:artUri('banner', 'library'), artReview:artUri('banner', 'review'), artTalk:artUri('banner', 'talk'), artJourney:artUri('banner', 'journey'), artPath:artUri('banner', 'path'), artSummit:artUri('summit'),
@@ -9287,7 +9411,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       if (window.requestAnimationFrame) requestAnimationFrame(() => setTimeout(go, 0)); else setTimeout(go, 0);
     });
     app.lateReady = () => p; }
-  app.testApi = { scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, makeStretch, pcm16, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS, winfo:winfo0, gmNudge, dueIn, gptReg };   // for the browser tests
+  app.testApi = { dlogAdd, pwJudge, recapReset:() => { wrCache = { k:'', v:null }; }, scen:() => SCEN, prefSet, prefGet, ttsSplit, asrTrim, makeStretch, pcm16, collectFriendStats, shieldGet, ancQueue, withAnc, ANC_DAY, staleNew, comparePinyin, toneInfo, checkTyped, qSayIt, hasRival, cueOf, rivalWords:() => Object.keys(BANK).filter(hasRival), bankSize:() => Object.keys(BANK).length, bump, buildQueue, itemOf, retK, retention, segHsk, aiPinyin, plChoices, confusers, choiceOptions, exRemember, exDrawn:() => EX_DRAWN.slice(), ffTier, jyFinds, jyRead, SV_SETS, winfo:winfo0, gmNudge, dueIn, gptReg };   // for the browser tests
   window.shanlu = app;
   // an exam photo that does not load (offline, blocked, removed) is dropped and its emoji shows instead
   document.addEventListener('error', (ev) => {

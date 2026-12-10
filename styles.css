@@ -4793,3 +4793,29 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 }
 .fnl-bar{flex-wrap:wrap;row-gap:6px}
 .fnl-bar .fin-goals{flex:1 1 100%;margin-top:0}
+
+/* H6 weekly recap (10 Dec): a Home card from Monday until "Got it"; the lanterns open it again */
+.th-lan{cursor:pointer}
+.card.wr{margin-bottom:14px}
+.wr-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.wr-top .h2{margin:0}
+.wr-x{margin-left:auto;white-space:nowrap;flex:0 0 auto}
+.wr-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.wr-t{background:var(--panel2);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.wr-t b{font-size:24px;line-height:1.15;color:var(--ink)}
+.wr-t span{font-size:14.5px;color:var(--muted)}
+.wr-t i{font-style:normal;font-size:13.5px;color:var(--muted)}
+.wr-t.up i{color:var(--jade)}
+.wr-t.down i{color:var(--amber)}
+.wr-b{margin:10px 0 0;font-size:15px}
+.today-top .wr-open{margin-left:auto}
+
+/* H4 Path word cards: say the new word once (10 Dec) */
+.pl-say{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pl-saybtn{display:inline-flex;align-items:center;gap:6px}
+.pl-saybtn.rec{background:var(--seal);color:var(--on-seal);border-color:var(--seal)}
+.pl-sayres{font-size:15.5px;font-weight:600}
+.pl-sayres.ok{color:var(--jade)}
+.pl-sayres.mid{color:var(--amber)}
+.pl-sayres.bad{color:var(--seal)}
+.pl-sayhint{font-size:14.5px}

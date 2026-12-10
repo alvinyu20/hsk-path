@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=e052f26bf7 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=a077018053 data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=0ffdcb0047 data/hsk3-words.js?v=255fb1e5bb data/hsk3-grammar.js?v=d8fd2864a0 data/hsk3-webs.js?v=6aec53b0fa data/hsk3-speak.js?v=8f7a6a62c0 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=4cac3e835a data/hsk4-words.js?v=7238b92cd6 data/hsk4-grammar.js?v=3de55398fa data/hsk4-webs.js?v=8bb2ca73cb data/hsk4-speak.js?v=059587e3c0 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=eb34de1a78 data/hsk5-words.js?v=6d0b8d5f95 data/hsk5-grammar.js?v=a9a1dc144a data/hsk5-webs.js?v=b46499cf49 data/hsk5-speak.js?v=9602d3e725 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=4701a40d53 data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=be18aef774">
-<meta name="shanlu-version" content="5aff4fa099">
+<meta name="shanlu-version" content="150dc7c2fd">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=72a8ff2aca">
+<link rel="stylesheet" href="styles.css?v=999cfafbf3">
 </head>
 <body>
 <div id="app"></div>
@@ -474,16 +474,25 @@
     <div class="th-in">
       <img class="th-ming" src="{{mingWave}}" alt="" width="104" height="109">
       <div class="th-t"><div lang="zh-Hans" class="th-zh zh">{{greetZh}}</div><div class="th-py">{{greetPy}} · {{greetEn}}</div></div>
-      <div class="th-lan" role="img" aria-label="Days you studied this week">
+      <div class="th-lan" role="button" tabindex="0" aria-label="Days you studied this week. Tap for your weekly recap" data-on-click="{{recapToggle}}">
         <sc-for list="{{week}}" as="d" hint-placeholder-count="7"><span class="lan {{d.cls}}"><sc-if value="{{d.lan}}" hint-placeholder-val="{{ true }}"><img src="{{d.img}}" alt="" width="26" height="38"></sc-if><sc-if value="{{d.sh}}" hint-placeholder-val="{{ false }}"><svg class="lan-sh" viewBox="0 0 26 38" width="26" height="38" role="img" aria-label="Covered by a streak shield"><path d="M13 9l8 3v7c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-7z"/><path d="M9.5 19l2.5 2.5 4.5-5"/></svg></sc-if><i>{{d.l}}</i></span></sc-for>
       </div>
     </div>
   </section>
   </sc-if>
+  <sc-if value="{{recapShow}}" hint-placeholder-val="{{ false }}">
+  <section class="card wr" aria-label="Your week">
+    <div class="wr-top"><h2 class="h2">{{recapTitle}}</h2><button type="button" class="btn sm wr-x" data-on-click="{{recapClose}}">Got it</button></div>
+    <div class="wr-g">
+      <sc-for list="{{recapTiles}}" as="t" hint-placeholder-count="4"><div class="{{t.cls}}"><b>{{t.v}}</b><span>{{t.l}}</span><sc-if value="{{t.d}}" hint-placeholder-val="{{ true }}"><i>{{t.d}}</i></sc-if></div></sc-for>
+    </div>
+    <sc-if value="{{recapBest}}" hint-placeholder-val="{{ true }}"><p class="muted wr-b">{{recapBest}}</p></sc-if>
+  </section>
+  </sc-if>
   <div class="hgrid2">
     <sc-if value="{{planShow}}" hint-placeholder-val="{{ true }}">
     <section class="card">
-      <div class="today-top"><h2 class="h2">Today</h2><span class="muted">{{todayShort}}</span></div>
+      <div class="today-top"><h2 class="h2">Today</h2><span class="muted">{{todayShort}}</span><sc-if value="{{recapLink}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn sm wr-open" data-on-click="{{recapToggle}}">Last week</button></sc-if></div>
       <button class="{{planGoCls}}" data-on-click="{{planGo}}">{{planGoText}}</button>
       <sc-if value="{{todayBarShow}}" hint-placeholder-val="{{ true }}"><div class="abar jade" style="margin:12px 0 8px"><i style="width: {{todayPct}}"></i></div></sc-if>
       <div class="tasks2">
@@ -2564,7 +2573,13 @@
             </div>
           </sc-if>
           <sc-if value="{{plMeet.hasNote}}" hint-placeholder-val="{{ false }}"><div class="exnote">{{plMeet.note}}</div></sc-if>
-          <p class="muted pl-tip">Say it out loud, then tap Next.</p>
+          <sc-if value="{{plSayTip}}" hint-placeholder-val="{{ false }}"><p class="muted pl-tip">Say it out loud, then tap Next.</p></sc-if>
+          <sc-if value="{{plSayOn}}" hint-placeholder-val="{{ true }}">
+            <div class="pl-say"><button type="button" class="{{plSayCls}}" data-on-click="{{plSay}}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>{{plSayBtn}}</button>
+              <sc-if value="{{plSayHas}}" hint-placeholder-val="{{ false }}"><span lang="zh-Hans" class="{{plSayResCls}}">{{plSayRes}}</span></sc-if>
+              <sc-if value="{{plSayTipShort}}" hint-placeholder-val="{{ true }}"><span class="muted pl-sayhint">Say it out loud. Optional.</span></sc-if>
+            </div>
+          </sc-if>
         </div>
         <button class="btn pri big" style="align-self:flex-end" data-on-click="{{plNext}}">Next</button>
       </sc-if>
@@ -4046,7 +4061,7 @@
 <script defer src="data/hsk5-preview.js?v=7cc0706b86"></script>
 <script defer src="ascent.js?v=d2ca2a4903"></script>
 <script defer src="secrets.js?v=abc49c1923"></script>
-<script defer src="sync.js?v=51134fe0fa"></script>
+<script defer src="sync.js?v=aa0ae4fcb9"></script>
 <script defer src="data/audio-manifest.js?v=c19f0dcd3a"></script>
 <script defer src="audiolist.js?v=bba834ddb7"></script>
 <script defer src="noise.js?v=8dabf13048"></script>
@@ -4075,6 +4090,6 @@
 <script defer src="data/finales.js?v=180ddbdff0"></script>
 <script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=f3503c90e2"></script>
+<script defer src="app.js?v=8b95b080a6"></script>
 </body>
 </html>
