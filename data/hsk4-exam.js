@@ -13,6 +13,11 @@ window.HSK4_EXAM = {
   "writing": {
    "questions": 15,
    "minutes": 25
+  },
+  "free": {
+   "minutes": 30,
+   "min": 80,
+   "story": 0
   }
  },
  "L1": [
@@ -11581,6 +11586,312 @@ window.HSK4_EXAM = {
    "en": "She is very disappointed with this result."
   }
  ],
- "W3": [],
- "W4": []
+ "W3": [
+  {
+   "pic": "🏊",
+   "cap": "a man swimming in a pool",
+   "word": "坚持",
+   "wpy": "jiānchí",
+   "model": "他每天都坚持游泳，身体越来越好。",
+   "py": "Tā měitiān dōu jiānchí yóuyǒng, shēntǐ yuè lái yuè hǎo.",
+   "en": "He keeps up swimming every day, and his health keeps getting better."
+  },
+  {
+   "pic": "📱",
+   "cap": "a mobile phone showing a reminder",
+   "word": "提醒",
+   "wpy": "tíxǐng",
+   "model": "手机提醒我明天早上九点要开会。",
+   "py": "Shǒujī tíxǐng wǒ míngtiān zǎoshang jiǔ diǎn yào kāihuì.",
+   "en": "My phone reminds me that I have a meeting at nine tomorrow morning."
+  },
+  {
+   "pic": "🎂",
+   "cap": "a birthday cake",
+   "word": "庆祝",
+   "wpy": "qìngzhù",
+   "model": "我们买了一个大蛋糕，庆祝妈妈的生日。",
+   "py": "Wǒmen mǎi le yí ge dà dàngāo, qìngzhù māma de shēngrì.",
+   "en": "We bought a big cake to celebrate Mum's birthday."
+  },
+  {
+   "pic": "🧳",
+   "cap": "a suitcase",
+   "word": "收拾",
+   "wpy": "shōushi",
+   "model": "他正在收拾行李，明天要去旅行。",
+   "py": "Tā zhèngzài shōushi xíngli, míngtiān yào qù lǚxíng.",
+   "en": "He is packing his luggage; tomorrow he is going on a trip."
+  },
+  {
+   "pic": "☂",
+   "cap": "an umbrella on a rainy day",
+   "word": "记得",
+   "wpy": "jìde",
+   "model": "外面在下雨，出门的时候记得带伞。",
+   "py": "Wàimiàn zài xiàyǔ, chūmén de shíhou jìde dài sǎn.",
+   "en": "It is raining outside; remember to take an umbrella when you go out."
+  },
+  {
+   "pic": "🚕",
+   "cap": "a taxi",
+   "word": "来不及",
+   "wpy": "láibují",
+   "model": "快来不及了，我们打车去机场吧。",
+   "py": "Kuài láibují le, wǒmen dǎchē qù jīchǎng ba.",
+   "en": "We are about to run out of time; let us take a taxi to the airport."
+  },
+  {
+   "pic": "💊",
+   "cap": "some medicine",
+   "word": "按时",
+   "wpy": "ànshí",
+   "model": "医生说你一定要按时吃药。",
+   "py": "Yīshēng shuō nǐ yídìng yào ànshí chī yào.",
+   "en": "The doctor says you must take your medicine on time."
+  },
+  {
+   "pic": "📚",
+   "cap": "a pile of books",
+   "word": "整理",
+   "wpy": "zhěnglǐ",
+   "model": "她花了一个下午整理房间里的书。",
+   "py": "Tā huā le yí ge xiàwǔ zhěnglǐ fángjiān lǐ de shū.",
+   "en": "She spent an afternoon sorting out the books in her room."
+  },
+  {
+   "pic": "🐶",
+   "cap": "a dog on a walk",
+   "word": "散步",
+   "wpy": "sànbù",
+   "model": "我每天晚上都带小狗出去散步。",
+   "py": "Wǒ měitiān wǎnshang dōu dài xiǎo gǒu chūqù sànbù.",
+   "en": "Every evening I take the dog out for a walk."
+  },
+  {
+   "pic": "🍜",
+   "cap": "a bowl of noodles",
+   "word": "味道",
+   "wpy": "wèidào",
+   "model": "这家店的面条味道特别好。",
+   "py": "Zhè jiā diàn de miàntiáo wèidào tèbié hǎo.",
+   "en": "The noodles at this shop taste especially good."
+  },
+  {
+   "pic": "🚲",
+   "cap": "a man riding a bicycle fast",
+   "word": "速度",
+   "wpy": "sùdù",
+   "model": "他骑车的速度太快了，很危险。",
+   "py": "Tā qí chē de sùdù tài kuài le, hěn wēixiǎn.",
+   "en": "He rides his bike too fast; it is dangerous."
+  },
+  {
+   "pic": "💰",
+   "cap": "a bag of money",
+   "word": "浪费",
+   "wpy": "làngfèi",
+   "model": "我们应该节约用钱，不要浪费。",
+   "py": "Wǒmen yīnggāi jiéyuē yòng qián, búyào làngfèi.",
+   "en": "We should be careful with money and not waste it."
+  },
+  {
+   "pic": "📷",
+   "cap": "a camera",
+   "word": "照片",
+   "wpy": "zhàopiàn",
+   "model": "他用相机拍了很多漂亮的照片。",
+   "py": "Tā yòng xiàngjī pāi le hěn duō piàoliang de zhàopiàn.",
+   "en": "He took lots of beautiful photos with his camera."
+  },
+  {
+   "pic": "⚽",
+   "cap": "a football match",
+   "word": "精彩",
+   "wpy": "jīngcǎi",
+   "model": "昨天晚上的足球比赛非常精彩。",
+   "py": "Zuótiān wǎnshang de zúqiú bǐsài fēicháng jīngcǎi.",
+   "en": "Last night's football match was really exciting."
+  },
+  {
+   "pic": "❄",
+   "cap": "snow falling",
+   "word": "温度",
+   "wpy": "wēndù",
+   "model": "今天的温度很低，外面下雪了。",
+   "py": "Jīntiān de wēndù hěn dī, wàimiàn xià xuě le.",
+   "en": "The temperature is very low today; it is snowing outside."
+  },
+  {
+   "pic": "🛏",
+   "cap": "a bed",
+   "word": "躺",
+   "wpy": "tǎng",
+   "model": "他太累了，一回家就躺在床上睡着了。",
+   "py": "Tā tài lèi le, yì huí jiā jiù tǎng zài chuáng shàng shuìzháo le.",
+   "en": "He was so tired that he lay down on the bed and fell asleep as soon as he got home."
+  },
+  {
+   "pic": "🎵",
+   "cap": "music playing",
+   "word": "放松",
+   "wpy": "fàngsōng",
+   "model": "累的时候听听音乐，可以让人放松。",
+   "py": "Lèi de shíhou tīngting yīnyuè, kěyǐ ràng rén fàngsōng.",
+   "en": "Listening to some music when you are tired helps you relax."
+  },
+  {
+   "pic": "💻",
+   "cap": "a broken laptop",
+   "word": "修",
+   "wpy": "xiū",
+   "model": "我的电脑坏了，明天得拿去修一下。",
+   "py": "Wǒ de diànnǎo huài le, míngtiān děi ná qù xiū yíxià.",
+   "en": "My computer is broken; tomorrow I have to take it to be repaired."
+  },
+  {
+   "pic": "🍳",
+   "cap": "a fried egg",
+   "word": "尝",
+   "wpy": "cháng",
+   "model": "这是我第一次做菜，你尝一尝吧。",
+   "py": "Zhè shì wǒ dì yī cì zuò cài, nǐ cháng yi cháng ba.",
+   "en": "This is the first time I have cooked; have a taste."
+  },
+  {
+   "pic": "🌸",
+   "cap": "flowers in spring",
+   "word": "季节",
+   "wpy": "jìjié",
+   "model": "春天是我最喜欢的季节，花都开了。",
+   "py": "Chūntiān shì wǒ zuì xǐhuan de jìjié, huā dōu kāi le.",
+   "en": "Spring is my favourite season; all the flowers are out."
+  },
+  {
+   "pic": "🚌",
+   "cap": "a bus in heavy traffic",
+   "word": "堵车",
+   "wpy": "dǔchē",
+   "model": "今天路上堵车，我上班迟到了。",
+   "py": "Jīntiān lùshang dǔchē, wǒ shàngbān chídào le.",
+   "en": "There was a traffic jam today, so I was late for work."
+  },
+  {
+   "pic": "🛒",
+   "cap": "a shopping cart",
+   "word": "购物",
+   "wpy": "gòuwù",
+   "model": "周末我常常和朋友一起去超市购物。",
+   "py": "Zhōumò wǒ chángcháng hé péngyou yìqǐ qù chāoshì gòuwù.",
+   "en": "At the weekend I often go shopping at the supermarket with friends."
+  },
+  {
+   "pic": "🕘",
+   "cap": "a clock showing nine o'clock",
+   "word": "准时",
+   "wpy": "zhǔnshí",
+   "model": "会议九点开始，请大家准时到。",
+   "py": "Huìyì jiǔ diǎn kāishǐ, qǐng dàjiā zhǔnshí dào.",
+   "en": "The meeting starts at nine; please all arrive on time."
+  },
+  {
+   "pic": "💃",
+   "cap": "a woman dancing on a stage",
+   "word": "表演",
+   "wpy": "biǎoyǎn",
+   "model": "她今天晚上有表演，所以一直在练习跳舞。",
+   "py": "Tā jīntiān wǎnshang yǒu biǎoyǎn, suǒyǐ yìzhí zài liànxí tiàowǔ.",
+   "en": "She has a performance tonight, so she has been practising her dancing all along."
+  }
+ ],
+ "W4": [
+  {
+   "zh": "我的周末",
+   "py": "Wǒ de zhōumò",
+   "en": "My weekend",
+   "task": "写一写你的周末一般做什么，你觉得周末怎么过最好。",
+   "tpy": "Xiě yi xiě nǐ de zhōumò yìbān zuò shénme, nǐ juéde zhōumò zěnme guo zuìhǎo.",
+   "task_en": "Write about what you usually do at the weekend and how you think a weekend is best spent.",
+   "model": "我的周末一般过得很轻松。星期六早上，我常常去公园跑步，然后和朋友一起吃午饭。下午我会在家里看书或者看电影。星期天我打扫房间，还给父母打电话。我觉得周末最好不要安排太多事情，应该好好休息，这样下个星期工作才不会太累。",
+   "mpy": "Wǒ de zhōumò yìbān guò de hěn qīngsōng. Xīngqīliù zǎoshang, wǒ chángcháng qù gōngyuán pǎobù, ránhòu hé péngyou yìqǐ chī wǔfàn. Xiàwǔ wǒ huì zài jiā lǐ kàn shū huòzhě kàn diànyǐng. Xīngqītiān wǒ dǎsǎo fángjiān, huángěi fùmǔ dǎ diànhuà. Wǒ juéde zhōumò zuìhǎo búyào ānpái tài duō shìqing, yīnggāi hǎohǎo xiūxi, zhèyàng xià ge xīngqī gōngzuò cái bú huì tài lèi.",
+   "model_en": "My weekends are usually relaxed. On Saturday mornings I often go running in the park and then have lunch with friends. In the afternoon I read or watch a film at home. On Sunday I clean my room and call my parents. I think it is best not to plan too much at the weekend; you should rest properly, so that work the next week is not too tiring."
+  },
+  {
+   "zh": "我最喜欢的季节",
+   "py": "Wǒ zuì xǐhuan de jìjié",
+   "en": "My favourite season",
+   "task": "写一写你最喜欢哪个季节，为什么。",
+   "tpy": "Xiě yi xiě nǐ zuì xǐhuan nǎge jìjié, wèishénme.",
+   "task_en": "Write about which season you like best, and why.",
+   "model": "我最喜欢秋天。秋天的天气不冷也不热，非常舒服。这个季节的水果特别多，也特别好吃。周末的时候，我喜欢和家人一起去爬山，山上的风景漂亮极了。而且秋天天气好，很适合出去旅游。所以秋天是我最喜欢的季节。",
+   "mpy": "Wǒ zuì xǐhuan qiūtiān. Qiūtiān de tiānqì bù lěng yě bú rè, fēicháng shūfu. Zhège jìjié de shuǐguǒ tèbié duō, yě tèbié hǎochī. Zhōumò de shíhou, wǒ xǐhuan hé jiārén yìqǐ qù pá shān, shān shàng de fēngjǐng piàoliang jí le. Érqiě qiūtiān tiānqì hǎo, hěn shìhé chūqù lǚyóu. Suǒyǐ qiūtiān shì wǒ zuì xǐhuan de jìjié.",
+   "model_en": "I like autumn best. The weather in autumn is neither cold nor hot, which is very comfortable. There is lots of fruit in this season, and it is especially tasty. At weekends I like to go climbing mountains with my family; the views on the mountain are extremely beautiful. And the weather is good in autumn, which is ideal for travelling. So autumn is my favourite season."
+  },
+  {
+   "zh": "一次难忘的旅行",
+   "py": "Yí cì nánwàng de lǚxíng",
+   "en": "An unforgettable trip",
+   "task": "写一写你的一次旅行：去了哪儿，做了什么，为什么难忘。",
+   "tpy": "Xiě yi xiě nǐ de yí cì lǚxíng: qù le nǎr, zuò le shénme, wèishénme nánwàng.",
+   "task_en": "Write about a trip you took: where you went, what you did, and why you cannot forget it.",
+   "model": "去年夏天，我和两个朋友一起去了海边。我们每天早上去游泳，晚上在海边散步、吃东西。有一天下大雨，我们没办法出去，就在宾馆里聊了一整天，聊得很开心。虽然那天哪儿也没去，但是我觉得那是这次旅行最有意思的一天。这次旅行让我很难忘。",
+   "mpy": "Qùnián xiàtiān, wǒ hé liǎng ge péngyou yìqǐ qù le hǎibiān. Wǒmen měitiān zǎoshang qù yóuyǒng, wǎnshang zài hǎibiān sànbù, chī dōngxi. Yǒu yì tiān xià dà yǔ, wǒmen méi bànfǎ chūqù, jiù zài bīnguǎn lǐ liáo le yì zhěng tiān, liáo de hěn kāixīn. Suīrán nà tiān nǎr yě méi qù, dànshì wǒ juéde nà shì zhè cì lǚxíng zuì yǒuyìsi de yì tiān. Zhè cì lǚxíng ràng wǒ hěn nánwàng.",
+   "model_en": "Last summer I went to the seaside with two friends. Every morning we went swimming, and in the evening we walked along the beach and ate. One day it rained heavily and we could not go out, so we chatted in the hotel all day and had a great time. Although we went nowhere that day, I think it was the most interesting day of the trip. I will never forget this trip."
+  },
+  {
+   "zh": "我的好朋友",
+   "py": "Wǒ de hǎo péngyou",
+   "en": "My good friend",
+   "task": "介绍一个你的好朋友：你们怎么认识的，他（她）是一个怎么样的人。",
+   "tpy": "Jièshào yí ge nǐ de hǎo péngyou: nǐmen zěnme rènshi de, tā ( tā ) shì yí ge zěnmeyàng de rén.",
+   "task_en": "Introduce a good friend of yours: how you met and what kind of person he or she is.",
+   "model": "我的好朋友叫小张，我们是在大学认识的。他个子很高，性格很好，总是笑。小张做事非常认真，每次考试前都会帮我复习。有一次我生病了，他每天给我送饭，还帮我记笔记。我觉得有这样的朋友，真是太好了。现在我们虽然在不同的城市工作，但是还经常联系。",
+   "mpy": "Wǒ de hǎo péngyou jiào Xiǎo Zhāng, wǒmen shì zài dàxué rènshi de. Tā gèzi hěn gāo, xìnggé hěn hǎo, zǒngshì xiào. Xiǎo Zhāng zuò shì fēicháng rènzhēn, měi cì kǎoshì qián dōu huì bāng wǒ fùxí. Yǒu yí cì wǒ shēngbìng le, tā měitiān gěi wǒ sòng fàn, hái bāng wǒ jì bǐjì. Wǒ juéde yǒu zhèyàng de péngyou, zhēn shì tài hǎo le. Xiànzài wǒmen suīrán zài bùtóng de chéngshì gōngzuò, dànshì hái jīngcháng liánxì.",
+   "model_en": "My good friend is called Xiao Zhang; we met at university. He is tall, has a lovely personality and is always smiling. Xiao Zhang is very conscientious, and he always helped me revise before exams. Once when I was ill he brought me meals every day and took notes for me too. I think having a friend like this is wonderful. Although we now work in different cities, we are still often in touch."
+  },
+  {
+   "zh": "怎样让身体更健康",
+   "py": "Zěnyàng ràng shēntǐ gèng jiànkāng",
+   "en": "How to be healthier",
+   "task": "写一写你觉得怎样才能让身体更健康，你自己是怎么做的。",
+   "tpy": "Xiě yi xiě nǐ juéde zěnyàng cái néng ràng shēntǐ gèng jiànkāng, nǐ zìjǐ shì zěnme zuò de.",
+   "task_en": "Write about what you think makes a person healthier, and what you do yourself.",
+   "model": "我觉得想让身体更健康，最重要的是养成好习惯。第一，要按时吃饭，少吃太甜太咸的东西。第二，要经常锻炼，比如跑步、游泳或者打篮球。第三，要早睡早起，不要睡得太晚。我自己每天晚上十一点以前睡觉，每个星期游泳三次。现在我很少感冒，身体也比以前好多了。",
+   "mpy": "Wǒ juéde xiǎng ràng shēntǐ gèng jiànkāng, zuì zhòngyào de shì yǎngchéng hǎo xíguàn. Dì yī, yào ànshí chī fàn, shǎo chī tài tián tài xián de dōngxi. Dì èr, yào jīngcháng duànliàn, bǐrú pǎobù, yóuyǒng huòzhě dǎ lánqiú. Dì sān, yào zǎo shuì zǎo qǐ, búyào shuì de tài wǎn. Wǒ zìjǐ měitiān wǎnshang shíyī diǎn yǐqián shuìjiào, měi ge xīngqī yóuyǒng sān cì. Xiànzài wǒ hěn shǎo gǎnmào, shēntǐ yě bǐ yǐqián hǎoduō le.",
+   "model_en": "I think the most important thing for better health is to build good habits. First, eat at regular times and eat less very sweet or salty food. Second, exercise often, for example running, swimming or playing basketball. Third, go to bed early and get up early, and do not go to bed too late. I go to bed before eleven every night and go swimming three times a week. Now I rarely catch colds, and I am much healthier than before."
+  },
+  {
+   "zh": "网上购物",
+   "py": "Wǎngshàng gòuwù",
+   "en": "Shopping online",
+   "task": "写一写网上购物有什么好处和坏处，你自己喜欢在网上买东西吗。",
+   "tpy": "Xiě yi xiě wǎngshàng gòuwù yǒu shénme hǎochù hé huàichù, nǐ zìjǐ xǐhuan zài wǎngshàng mǎi dōngxi ma.",
+   "task_en": "Write about the good and bad sides of shopping online, and whether you like buying things online yourself.",
+   "model": "现在越来越多的人喜欢在网上购物。网上购物的好处很多：东西很多，价格比商店便宜，而且不用出门，非常方便。但是网上购物也有坏处，比如买以前只能看照片，不知道东西到底怎么样，买的衣服有时候不合适，很麻烦。我自己常常在网上买书和吃的东西，但是买衣服的时候，我还是更喜欢去商店。",
+   "mpy": "Xiànzài yuè lái yuè duō de rén xǐhuan zài wǎngshàng gòuwù. Wǎngshàng gòuwù de hǎochù hěn duō: dōngxi hěn duō, jiàgé bǐ shāngdiàn piányi, érqiě búyòng chūmén, fēicháng fāngbiàn. Dànshì wǎngshàng gòuwù yě yǒu huàichù, bǐrú mǎi yǐqián zhǐnéng kàn zhàopiàn, bù zhīdào dōngxi dàodǐ zěnmeyàng, mǎi de yīfu yǒu shíhou bù héshì, hěn máfan. Wǒ zìjǐ chángcháng zài wǎngshàng mǎi shū hé chī de dōngxi, dànshì mǎi yīfu de shíhou, wǒ háishi gèng xǐhuan qù shāngdiàn.",
+   "model_en": "More and more people now like to shop online. Online shopping has many advantages: there are lots of goods, prices are cheaper than in shops, and you do not have to go out, which is very convenient. But it also has disadvantages, for example, before buying you can only look at photos and do not know what the item is really like, and clothes you buy sometimes do not fit, which is a nuisance. I often buy books and food online, but when I buy clothes I still prefer to go to a shop."
+  },
+  {
+   "zh": "我学习汉语的方法",
+   "py": "Wǒ xuéxí Hànyǔ de fāngfǎ",
+   "en": "How I learn Chinese",
+   "task": "写一写你是怎么学习汉语的，哪个方法最有用。",
+   "tpy": "Xiě yi xiě nǐ shì zěnme xuéxí Hànyǔ de, nǎge fāngfǎ zuì yǒuyòng.",
+   "task_en": "Write about how you learn Chinese and which method is most useful.",
+   "model": "我学习汉语已经两年了。我觉得最有用的方法是每天坚持。每天早上，我会花二十分钟复习生词；晚上，我会听一段中文对话。周末的时候，我常常和中国朋友聊天，遇到不懂的地方就问他们。虽然汉语很难，但是只要每天进步一点儿，就一定能学好。",
+   "mpy": "Wǒ xuéxí Hànyǔ yǐjīng liǎng nián le. Wǒ juéde zuì yǒuyòng de fāngfǎ shì měitiān jiānchí. Měitiān zǎoshang, wǒ huì huā èrshí fēnzhōng fùxí shēngcí; wǎnshang, wǒ huì tīng yí duàn Zhōngwén duìhuà. Zhōumò de shíhou, wǒ chángcháng hé Zhōngguó péngyou liáo tiān, yùdào bù dǒng de dìfang jiù wèn tāmen. Suīrán Hànyǔ hěn nán, dànshì zhǐyào měitiān jìn bù yìdiǎnr, jiù yídìng néng xué hǎo.",
+   "model_en": "I have been learning Chinese for two years. I think the most useful method is to keep at it every day. Every morning I spend twenty minutes reviewing new words; in the evening I listen to a Chinese dialogue. At weekends I often chat with Chinese friends, and when I come across something I do not understand I ask them. Although Chinese is hard, as long as you improve a little every day, you will certainly learn it well."
+  },
+  {
+   "zh": "我的城市",
+   "py": "Wǒ de chéngshì",
+   "en": "My city",
+   "task": "介绍一下你住的城市：它有什么特点，你喜欢它什么。",
+   "tpy": "Jièshào yíxià nǐ zhù de chéngshì: tā yǒu shénme tèdiǎn, nǐ xǐhuan tā shénme.",
+   "task_en": "Introduce the city you live in: what is special about it and what you like about it.",
+   "model": "我住的城市不大，但是很漂亮。城市旁边有一条河，河边有很多树和花，晚上很多人在那儿散步。这里的交通很方便，坐地铁可以去很多地方。我最喜欢这里的小吃，又便宜又好吃。这里的人也很热情，你问路的时候，他们总是很愿意帮忙。我很喜欢住在这个城市。",
+   "mpy": "Wǒ zhù de chéngshì bú dà, dànshì hěn piàoliang. Chéngshì pángbiān yǒu yì tiáo hé, hé biān yǒu hěn duō shù hé huā, wǎnshang hěn duō rén zài nàr sànbù. Zhèlǐ de jiāotōng hěn fāngbiàn, zuò dìtiě kěyǐ qù hěn duō dìfang. Wǒ zuì xǐhuan zhèlǐ de xiǎochī, yòu piányi yòu hǎochī. Zhèlǐ de rén yě hěn rèqíng, nǐ wèn lù de shíhou, tāmen zǒngshì hěn yuànyì bāngmáng. Wǒ hěn xǐhuan zhù zài zhège chéngshì.",
+   "model_en": "The city I live in is not big, but it is very beautiful. There is a river beside the city with lots of trees and flowers along it, and in the evening many people go for walks there. Transport here is very convenient; you can get to lots of places by metro. What I like most is the street food here, cheap and tasty. The people here are also very warm; when you ask the way they are always happy to help. I really like living in this city."
+  }
+ ]
 };

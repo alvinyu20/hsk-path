@@ -13,6 +13,11 @@ window.HSK5_EXAM = {
   "writing": {
    "questions": 15,
    "minutes": 30
+  },
+  "free": {
+   "minutes": 40,
+   "min": 150,
+   "story": 80
   }
  },
  "L1": [
@@ -12762,6 +12767,280 @@ window.HSK5_EXAM = {
    "en": "In this competition our class came first."
   }
  ],
- "W3": [],
- "W4": []
+ "W3": [
+  {
+   "pics": [
+    [
+     "⏰",
+     "an alarm clock"
+    ],
+    [
+     "😴",
+     "a man still asleep"
+    ],
+    [
+     "🚕",
+     "a taxi"
+    ],
+    [
+     "🏫",
+     "a school"
+    ]
+   ],
+   "model": "小明的闹钟坏了，早上没有响。他醒来的时候，已经八点多了。他急忙穿好衣服，连早饭也没来得及吃，就打了一辆出租车去学校。可是路上堵车，到学校的时候第一节课已经开始了。从那以后，他每天晚上都会检查一下闹钟。",
+   "py": "Xiǎomíng de nàozhōng huài le, zǎoshang méiyǒu xiǎng. Tā xǐng lái de shíhou, yǐjīng bā diǎn duō le. Tā jímáng chuān hǎo yīfu, lián zǎofàn yě méi láidejí chī, jiù dǎ le yí liàng chūzūchē qù xuéxiào. Kěshì lùshang dǔchē, dào xuéxiào de shíhou dì yī jié kè yǐjīng kāishǐ le. Cóng nà yǐhòu, tā měitiān wǎnshang dōu huì jiǎnchá yíxià nàozhōng.",
+   "en": "Xiao Ming's alarm clock was broken and did not ring in the morning. When he woke up it was already after eight. He hurried to get dressed, without even time for breakfast, and took a taxi to school. But there was a traffic jam, and when he got to school the first lesson had already started. Since then he checks his alarm clock every night."
+  },
+  {
+   "pics": [
+    [
+     "🌧",
+     "heavy rain"
+    ],
+    [
+     "☂",
+     "an umbrella"
+    ],
+    [
+     "🚌",
+     "a bus stop"
+    ],
+    [
+     "🍵",
+     "a cup of hot tea"
+    ]
+   ],
+   "model": "下班的时候突然下起了大雨，小高没带伞，只好在公司门口等。这时，一位同事走过来，说可以和他一起打伞去车站。两个人一边走一边聊，很快就到了公共汽车站。回到家以后，小高喝了一杯热茶，心里非常感动。第二天，他专门买了两杯咖啡感谢那位同事。",
+   "py": "Xiàbān de shíhou tūrán xià qǐ le dà yǔ, Xiǎo Gāo méi dài sǎn, zhǐhǎo zài gōngsī ménkǒu děng. Zhè shí, yí wèi tóngshì zǒu guòlái, shuō kěyǐ hé tā yìqǐ dǎ sǎn qù chēzhàn. Liǎng ge rén yìbiān zǒu yìbiān liáo, hěn kuài jiù dào le gōnggòng qìchē zhàn. Huí dào jiā yǐhòu, Xiǎo Gāo hē le yì bēi rè chá, xīnlǐ fēicháng gǎndòng. Dì èr tiān, tā zhuānmén mǎi le liǎng bēi kāfēi gǎnxiè nà wèi tóngshì.",
+   "en": "It suddenly started pouring as Xiao Gao left work, and he had no umbrella, so he had to wait at the office door. Then a colleague came over and offered to share his umbrella to the stop. The two chatted as they walked and soon reached the bus stop. Back home, Xiao Gao drank a cup of hot tea and was really touched. The next day he made a point of buying two coffees to thank that colleague."
+  },
+  {
+   "pics": [
+    [
+     "🛒",
+     "a shopping cart"
+    ],
+    [
+     "🍳",
+     "cooking"
+    ],
+    [
+     "🎂",
+     "a birthday cake"
+    ],
+    [
+     "📷",
+     "a camera"
+    ]
+   ],
+   "model": "今天是妈妈的生日，我想给她一个惊喜。上午我去超市买了很多菜，下午在厨房里忙了三个小时，做了妈妈最爱吃的几个菜，还买了一个生日蛋糕。妈妈下班回到家，看到一桌子菜，高兴得不得了。最后，我们一家人一起拍了一张照片，留下了这个美好的晚上。",
+   "py": "Jīntiān shì māma de shēngrì, wǒ xiǎng gěi tā yí ge jīngxǐ. Shàngwǔ wǒ qù chāoshì mǎi le hěn duō cài, xiàwǔ zài chúfáng lǐ máng le sān ge xiǎoshí, zuò le māma zuì ài chī de jǐ ge cài, hái mǎi le yí ge shēngrì dàngāo. Māma xiàbān huí dào jiā, kàn dào yì zhuōzi cài, gāoxìng de bùdéliǎo. Zuìhòu, wǒmen yìjiārén yìqǐ pāi le yì zhāng zhàopiàn, liúxia le zhège měihǎo de wǎnshang.",
+   "en": "Today was Mum's birthday, and I wanted to give her a surprise. In the morning I went to the supermarket and bought lots of food, and in the afternoon I was busy in the kitchen for three hours making several of her favourite dishes, and I bought a birthday cake too. When Mum came home from work and saw the table full of food, she was overjoyed. In the end our family took a photo together to remember this lovely evening."
+  },
+  {
+   "pics": [
+    [
+     "🧳",
+     "a suitcase"
+    ],
+    [
+     "✈",
+     "an airplane"
+    ],
+    [
+     "🍜",
+     "a bowl of noodles"
+    ],
+    [
+     "📷",
+     "a camera"
+    ]
+   ],
+   "model": "放暑假的时候，我收拾好行李，坐飞机去了一座有名的古城。一下飞机，我就去吃了当地有名的面条，味道果然不错。接下来的几天，我参观了很多有名的地方，用相机拍了好几百张照片。这次旅行不但让我了解了很多历史，而且让我爱上了这座城市。",
+   "py": "Fàng shǔjià de shíhou, wǒ shōushi hǎo xíngli, zuò fēijī qù le yí zuò yǒumíng de gǔ chéng. Yíxià fēijī, wǒ jiù qù chī le dāngdì yǒumíng de miàntiáo, wèidào guǒrán búcuò. Jiē xiàlái de jǐ tiān, wǒ cānguān le hěn duō yǒumíng de dìfang, yòng xiàngjī pāi le hǎo jǐ bǎi zhāng zhàopiàn. Zhè cì lǚxíng búdàn ràng wǒ liǎojiě le hěn duō lìshǐ, érqiě ràng wǒ ài shàng le zhè zuò chéngshì.",
+   "en": "In the summer holidays I packed my bags and flew to a famous old city. As soon as I got off the plane, I went to eat the famous local noodles, and they really were good. Over the next few days I visited many famous places and took several hundred photos with my camera. This trip not only taught me a lot of history but also made me fall in love with the city."
+  },
+  {
+   "pics": [
+    [
+     "🥶",
+     "a man shivering with cold"
+    ],
+    [
+     "💊",
+     "some medicine"
+    ],
+    [
+     "🛏",
+     "a bed"
+    ],
+    [
+     "📖",
+     "an open book"
+    ]
+   ],
+   "model": "上个星期天气突然变冷，我没有及时加衣服，结果感冒了，又咳嗽又发烧。医生给我开了一些药，让我在家好好休息。那几天我每天都躺在床上，按时吃药，多喝热水。病好一点儿以后，我开始看一本一直想看的小说。没想到，生病也让我有了读书的时间。",
+   "py": "Shàng ge xīngqī tiānqì tūrán biàn lěng, wǒ méiyǒu jíshí jiā yīfu, jiéguǒ gǎnmào le, yòu késou yòu fāshāo. Yīshēng gěi wǒ kāi le yìxiē yào, ràng wǒ zài jiā hǎohǎo xiūxi. Nà jǐ tiān wǒ měitiān dōu tǎng zài chuáng shàng, ànshí chī yào, duō hē rèshuǐ. Bìng hǎo yìdiǎnr yǐhòu, wǒ kāishǐ kàn yì běn yìzhí xiǎng kàn de xiǎoshuō. Méi xiǎng dào, shēngbìng yě ràng wǒ yǒu le dúshū de shíjiān.",
+   "en": "Last week the weather suddenly turned cold and I did not put on more clothes in time, so I caught a cold, with a cough and a fever. The doctor gave me some medicine and told me to rest at home. For those few days I lay in bed, took my medicine on time and drank lots of hot water. Once I felt a bit better, I started reading a novel I had long wanted to read. I never thought being ill would give me time to read."
+  },
+  {
+   "pics": [
+    [
+     "💻",
+     "a laptop"
+    ],
+    [
+     "📚",
+     "a pile of books"
+    ],
+    [
+     "🕐",
+     "a clock showing one o'clock"
+    ],
+    [
+     "😴",
+     "a student asleep on a desk"
+    ]
+   ],
+   "model": "下周就要考试了，小马每天晚上都在电脑前复习。桌子上放满了书和笔记，他一直学到夜里一点多。有一天，他实在太困了，坐在桌子前就睡着了，第二天早上醒来，全身都不舒服。他这才明白，熬夜复习效果并不好，还是应该按时睡觉。",
+   "py": "Xià zhōu jiù yào kǎoshì le, Xiǎo Mǎ měitiān wǎnshang dōu zài diànnǎo qián fùxí. Zhuōzi shàng fàng mǎn le shū hé bǐjì, tā yìzhí xué dào yè lǐ yì diǎn duō. Yǒu yì tiān, tā shízài tài kùn le, zuò zài zhuōzi qián jiù shuìzháo le, dì èr tiān zǎoshang xǐng lái, quánshēn dōu bù shūfu. Tā zhè cái míngbai, áoyè fùxí xiàoguǒ bìng bù hǎo, háishi yīnggāi ànshí shuìjiào.",
+   "en": "The exam was next week, and Xiao Ma revised at his computer every night. The desk was covered with books and notes, and he studied until after one in the morning. One day he was so sleepy that he fell asleep sitting at the desk, and when he woke up the next morning he felt awful all over. Only then did he realise that revising late into the night does not work well, and that he really should go to bed at a regular time."
+  },
+  {
+   "pics": [
+    [
+     "🚲",
+     "a bicycle"
+    ],
+    [
+     "🌧",
+     "rain"
+    ],
+    [
+     "🏪",
+     "a small shop"
+    ],
+    [
+     "🍵",
+     "a cup of tea"
+    ]
+   ],
+   "model": "周末，我骑自行车去郊区玩。骑到一半，天突然下起雨来，我只好到路边的一家小商店里躲雨。商店的老板很热情，给我倒了一杯热茶，还跟我聊了很多当地的事情。雨停了以后，我感谢了老板，继续往前骑。这次虽然被雨打乱了计划，但是认识了一位好心人，我觉得很值得。",
+   "py": "Zhōumò, wǒ qí zìxíngchē qù jiāoqū wán. Qí dào yíbàn, tiān tūrán xià qǐ yǔ lái, wǒ zhǐhǎo dào lùbiān de yì jiā xiǎo shāngdiàn lǐ duǒ yǔ. Shāngdiàn de lǎobǎn hěn rèqíng, gěi wǒ dào le yì bēi rè chá, hái gēn wǒ liáo le hěn duō dāngdì de shìqing. Yǔ tíng le yǐhòu, wǒ gǎnxiè le lǎobǎn, jìxù wǎng qián qí. Zhè cì suīrán bèi yǔ dǎ luàn le jìhuà, dànshì rènshi le yí wèi hǎoxīnrén, wǒ juéde hěn zhídé.",
+   "en": "At the weekend I cycled out to the countryside. Halfway there it suddenly started raining, so I had to shelter in a little shop by the road. The owner was very welcoming, poured me a cup of hot tea and told me lots about the local area. When the rain stopped, I thanked him and rode on. Although the rain upset my plans this time, I met a kind person, so I think it was worth it."
+  },
+  {
+   "pics": [
+    [
+     "📱",
+     "a mobile phone"
+    ],
+    [
+     "🎬",
+     "a film"
+    ],
+    [
+     "🍜",
+     "a bowl of noodles"
+    ],
+    [
+     "🌙",
+     "the moon at night"
+    ]
+   ],
+   "model": "晚上下班前，朋友给我发信息，约我一起去看电影。那部电影非常好看，我们看得都忘了时间。电影结束以后，我们都饿了，就在电影院旁边的小店吃了一碗面条。吃完以后，我们在月光下慢慢走回家，一路上聊得很开心。我觉得忙了一天，这样放松一下真好。",
+   "py": "Wǎnshang xiàbān qián, péngyou gěi wǒ fā xìnxī, yuē wǒ yìqǐ qù kàn diànyǐng. Nà bù diànyǐng fēicháng hǎokàn, wǒmen kàn de dōu wàng le shíjiān. Diànyǐng jiéshù yǐhòu, wǒmen dōu è le, jiù zài diànyǐngyuàn pángbiān de xiǎo diàn chī le yì wǎn miàntiáo. Chī wán yǐhòu, wǒmen zài yuè guāng xià mànmàn zǒu huí jiā, yílù shàng liáo de hěn kāixīn. Wǒ juéde máng le yì tiān, zhèyàng fàngsōng yíxià zhēn hǎo.",
+   "en": "Before I finished work in the evening, a friend messaged me to go to a film together. The film was great, and we were so absorbed we forgot the time. After it ended we were both hungry, so we had a bowl of noodles at a little place next to the cinema. Afterwards we walked home slowly in the moonlight, chatting happily all the way. After a busy day, it felt really good to relax like that."
+  }
+ ],
+ "W4": [
+  {
+   "zh": "网络对生活的影响",
+   "py": "Wǎngluò duì shēnghuó de yǐngxiǎng",
+   "en": "How the internet affects our lives",
+   "task": "谈谈网络给人们的生活带来了哪些好处和问题，你怎么看。",
+   "tpy": "Tántan wǎngluò gěi rénmen de shēnghuó dài lái le nǎxiē hǎochù hé wèntí, nǐ zěnme kàn.",
+   "task_en": "Discuss the benefits and problems the internet brings to people's lives, and give your view.",
+   "model": "现在网络已经成为我们生活中不可缺少的一部分。网络给我们带来了很多方便：我们可以在网上买东西、看新闻、学习知识，还可以跟远方的朋友视频聊天。但是网络也带来了一些问题。有的人每天花太多时间玩手机，影响了学习和工作，也减少了和家人交流的时间。还有的人在网上看到不真实的信息，很容易上当。我认为，网络本身没有好坏，关键在于我们怎么使用它。我们应该合理安排上网的时间，学会判断信息的真假，让网络真正为我们的生活服务。",
+   "mpy": "Xiànzài wǎngluò yǐjīng chéngwéi wǒmen shēnghuó zhōng bù kě quēshǎo de yí bùfen. Wǎngluò gěi wǒmen dài lái le hěn duō fāngbiàn: wǒmen kěyǐ zài wǎngshàng mǎi dōngxi, kàn xīnwén, xuéxí zhīshi, hái kěyǐ gēn yuǎnfāng de péngyou shìpín liáo tiān. Dànshì wǎngluò yě dài lái le yìxiē wèntí. Yǒude rén měitiān huā tài duō shíjiān wán shǒujī, yǐngxiǎng le xuéxí hé gōngzuò, yě jiǎnshǎo le hé jiārén jiāoliú de shíjiān. Hái yǒude rén zài wǎngshàng kàn dào bù zhēnshí de xìnxī, hěn róngyì shàngdàng. Wǒ rènwéi, wǎngluò běn shēn méiyǒu hǎohuài, guānjiàn zàiyú wǒmen zěnme shǐyòng tā. Wǒmen yīnggāi hélǐ ānpái shàngwǎng de shíjiān, xuéhuì pànduàn xìnxī de zhēnjiǎ, ràng wǎngluò zhēnzhèng wèi wǒmen de shēnghuó fúwù.",
+   "model_en": "The internet has now become an indispensable part of our lives. It brings us great convenience: we can shop, read the news and learn online, and video chat with friends far away. But it also brings problems. Some people spend too much time on their phones every day, which affects their study and work and cuts down the time they talk with their families. Others see untrue information online and are easily fooled. I think the internet itself is neither good nor bad; the key is how we use it. We should plan our time online sensibly and learn to judge whether information is true, so that the internet really serves our lives."
+  },
+  {
+   "zh": "怎样面对压力",
+   "py": "Zěnyàng miànduì yālì",
+   "en": "How to deal with stress",
+   "task": "谈谈你生活或者工作中的压力，以及你是怎么面对压力的。",
+   "tpy": "Tántan nǐ shēnghuó huòzhě gōngzuò zhōng de yālì, yǐjí nǐ shì zěnme miànduì yālì de.",
+   "task_en": "Talk about the stress in your life or work, and how you deal with it.",
+   "model": "在现代社会，几乎每个人都有压力。学生有考试的压力，上班的人有工作的压力。我刚开始工作的时候，每天都很紧张，常常加班到很晚，晚上也休息不好。后来我发现，压力太大的时候，最重要的是学会放松。现在我每天下班以后会去跑半个小时的步，周末和朋友一起爬山或者看电影。遇到问题的时候，我也会主动跟同事和家人商量，而不是一个人着急。我觉得适当的压力能让人进步，但是我们一定要学会调整自己的心情。",
+   "mpy": "Zài xiàndài shèhuì, jīhū měi ge rén dōu yǒu yālì. Xuésheng yǒu kǎoshì de yālì, shàngbān de rén yǒu gōngzuò de yālì. Wǒ gāng kāishǐ gōngzuò de shíhou, měitiān dōu hěn jǐnzhāng, chángcháng jiābān dào hěn wǎn, wǎnshang yě xiūxi bù hǎo. Hòulái wǒ fāxiàn, yālì tài dà de shíhou, zuì zhòngyào de shì xuéhuì fàngsōng. Xiànzài wǒ měitiān xiàbān yǐhòu huì qù pǎo bàn ge xiǎoshí de bù, zhōumò hé péngyou yìqǐ pá shān huòzhě kàn diànyǐng. Yùdào wèntí de shíhou, wǒ yě huì zhǔdòng gēn tóngshì hé jiārén shāngliang, ér bú shì yí ge rén zháojí. Wǒ juéde shìdàng de yālì néng ràng rén jìnbù, dànshì wǒmen yídìng yào xuéhuì tiáozhěng zìjǐ de xīnqíng.",
+   "model_en": "In modern society almost everyone is under stress. Students have exam stress and working people have work stress. When I first started working I was tense every day, often worked late and could not rest well at night. Later I found that when the pressure is too great, the most important thing is to learn to relax. Now I go for a half-hour run every day after work, and at weekends I go climbing or see a film with friends. When I run into a problem I also talk it over with colleagues and family instead of worrying alone. I think the right amount of stress helps people improve, but we must learn to adjust our mood."
+  },
+  {
+   "zh": "保护环境从我做起",
+   "py": "Bǎohù huánjìng cóng wǒ zuò qǐ",
+   "en": "Protecting the environment starts with me",
+   "task": "谈谈环境保护的重要性，以及我们每个人在生活中能做些什么。",
+   "tpy": "Tántan huánjìng bǎohù de zhòngyàoxìng, yǐjí wǒmen měi ge rén zài shēnghuó zhōng néng zuò xiē shénme.",
+   "task_en": "Discuss why protecting the environment matters and what each of us can do in daily life.",
+   "model": "随着经济的发展，环境问题越来越严重，空气污染、垃圾太多等问题都影响着我们的健康。保护环境不只是政府的事情，也是我们每个人的责任。其实，在日常生活中，我们能做的事情有很多。比如，出门的时候尽量坐公共汽车或者骑自行车，少开车；去超市买东西的时候自己带包，少用一次性的东西；离开房间的时候随手关灯，节约用电和用水。这些事情虽然很小，但是如果每个人都能坚持去做，我们的环境一定会越来越好。",
+   "mpy": "Suízhe jīngjì de fāzhǎn, huánjìng wèntí yuè lái yuè yánzhòng, kōngqì wūrǎn, lājī tài duō děng wèntí dōu yǐngxiǎng zhe wǒmen de jiànkāng. Bǎohù huánjìng bù zhǐshì zhèngfǔ de shìqing, yě shì wǒmen měi ge rén de zérèn. Qíshí, zài rìcháng shēnghuó zhōng, wǒmen néng zuò de shìqing yǒu hěn duō. Bǐrú, chūmén de shíhou jǐnliàng zuò gōnggòng qìchē huòzhě qí zìxíngchē, shǎo kāichē; qù chāoshì mǎi dōngxi de shíhou zìjǐ dài bāo, shǎo yòng yícìxìng de dōngxi; líkāi fángjiān de shíhou suíshǒu guān dēng, jiéyuē yòng diàn hé yòng shuǐ. Zhèxiē shìqing suīrán hěn xiǎo, dànshì rúguǒ měi ge rén dōu néng jiānchí qù zuò, wǒmen de huánjìng yídìng huì yuè lái yuè hǎo.",
+   "model_en": "With economic development, environmental problems are getting worse, and air pollution and too much rubbish affect our health. Protecting the environment is not just the government's job; it is every person's responsibility. In fact, there is a lot we can do in daily life. For example, take the bus or cycle when going out and drive less; bring your own bag to the supermarket and use fewer throwaway things; turn off the light when leaving a room, and save electricity and water. These things are small, but if everyone keeps doing them, our environment will certainly get better and better."
+  },
+  {
+   "zh": "一个对我影响很大的人",
+   "py": "Yí ge duì wǒ yǐngxiǎng hěn dà de rén",
+   "en": "A person who has influenced me a lot",
+   "task": "介绍一个对你影响很大的人，说说他（她）是怎样影响你的。",
+   "tpy": "Jièshào yí ge duì nǐ yǐngxiǎng hěn dà de rén, shuōshuo tā ( tā ) shì zěnyàng yǐngxiǎng nǐ de.",
+   "task_en": "Introduce a person who has had a big influence on you, and explain how.",
+   "model": "对我影响最大的人是我的中学老师张老师。那时候我的数学成绩很差，对学习也没有信心。张老师没有批评我，而是每天放学以后留下来，耐心地给我讲题。他常常对我说：\"只要你愿意努力，就没有学不会的东西。\"在他的鼓励下，我的成绩慢慢提高了，后来还考上了理想的大学。更重要的是，他让我明白了坚持的意义。现在每当遇到困难的时候，我都会想起张老师的话，告诉自己不要放弃。",
+   "mpy": "Duì wǒ yǐngxiǎng zuì dà de rén shì wǒ de zhōngxué lǎoshī Zhāng lǎoshī. Nà shíhou wǒ de shùxué chéngjì hěn chà, duì xuéxí yě méiyǒu xìnxīn. Zhāng lǎoshī méiyǒu pīpíng wǒ, ér shì měitiān fàngxué yǐhòu liúxia lái, nàixīn de gěi wǒ jiǎng tí. Tā chángcháng duì wǒ shuō: \" zhǐyào nǐ yuànyì nǔlì, jiù méiyǒu xué bú huì de dōngxi. \" zài tā de gǔlì xià, wǒ de chéngjì mànmàn tígāo le, hòulái hái kǎo shàng le lǐxiǎng de dàxué. Gèng zhòngyào de shì, tā ràng wǒ míngbai le jiānchí de yìyì. Xiànzài měi dāng yùdào kùnnan de shíhou, wǒ dōu huì xiǎng qǐ Zhāng lǎoshī dehuà, gàosu zìjǐ búyào fàngqì.",
+   "model_en": "The person who influenced me most was my secondary school teacher, Mr Zhang. At the time my maths grades were very poor and I had no confidence in my studies. Mr Zhang did not criticise me; instead he stayed after school every day and patiently went through problems with me. He often said to me: \"As long as you are willing to work hard, there is nothing you cannot learn.\" With his encouragement my grades slowly improved, and I later got into the university I wanted. More importantly, he taught me the meaning of perseverance. Now whenever I meet a difficulty, I remember his words and tell myself not to give up."
+  },
+  {
+   "zh": "运动的好处",
+   "py": "Yùndòng de hǎochù",
+   "en": "The benefits of exercise",
+   "task": "谈谈运动对身体和心情有什么好处，以及你喜欢的运动。",
+   "tpy": "Tántan yùndòng duì shēntǐ hé xīnqíng yǒu shénme hǎochù, yǐjí nǐ xǐhuan de yùndòng.",
+   "task_en": "Discuss how exercise benefits body and mood, and the sport you like.",
+   "model": "我认为运动对每个人都非常重要。首先，经常运动可以让身体更健康，不容易生病。其次，运动能让人心情变好。工作累了的时候，出去跑跑步，出一身汗，烦恼好像也跟着消失了。另外，运动还能帮助我们认识新朋友。我最喜欢的运动是打羽毛球，每个星期都和同事打两次。刚开始的时候我打得很差，经过一年的练习，现在已经可以参加公司的比赛了。所以，不管工作多忙，我都会抽时间运动。",
+   "mpy": "Wǒ rènwéi yùndòng duì měi ge rén dōu fēicháng zhòngyào. Shǒuxiān, jīngcháng yùndòng kěyǐ ràng shēntǐ gèng jiànkāng, bù róngyì shēngbìng. Qícì, yùndòng néng ràng rén xīnqíng biàn hǎo. Gōngzuò lèi le de shíhou, chūqù pǎo pǎobù, chū yì shēn hàn, fánnǎo hǎoxiàng yě gēn zhe xiāoshī le. Lìngwài, yùndòng hái néng bāngzhù wǒmen rènshi xīn péngyou. Wǒ zuì xǐhuan de yùndòng shì dǎ yǔmáoqiú, měi ge xīngqī dōu hé tóngshì dǎ liǎng cì. Gāng kāishǐ de shíhou wǒ dǎ de hěn chà, jīngguò yì nián de liànxí, xiànzài yǐjīng kěyǐ cānjiā gōngsī de bǐsài le. Suǒyǐ, bùguǎn gōngzuò duō máng, wǒ dōu huì chōu shíjiān yùndòng.",
+   "model_en": "I think exercise is very important for everyone. First, regular exercise makes the body healthier and less likely to get ill. Second, exercise improves your mood. When I am tired from work, going out for a run and working up a sweat seems to make my worries disappear too. Also, exercise helps us meet new friends. My favourite sport is badminton, and I play twice a week with colleagues. At first I played badly, but after a year of practice I can now take part in the company tournament. So however busy work is, I always make time to exercise."
+  },
+  {
+   "zh": "城市生活和农村生活",
+   "py": "Chéngshì shēnghuó hé nóngcūn shēnghuó",
+   "en": "City life and country life",
+   "task": "比较一下城市生活和农村生活，说说你更喜欢哪一种，为什么。",
+   "tpy": "Bǐjiào yíxià chéngshì shēnghuó hé nóngcūn shēnghuó, shuōshuo nǐ gèng xǐhuan nǎ yì zhǒng, wèishénme.",
+   "task_en": "Compare life in the city and in the countryside, and say which you prefer and why.",
+   "model": "城市生活和农村生活各有各的特点。在城市里，交通方便，商店、医院、学校都很多，工作的机会也比较多。但是城市的人太多，房子很贵，生活也很紧张，很多人每天都觉得很累。农村的空气新鲜，环境安静，邻居之间的关系也比较亲近，生活压力相对小一些。不过，农村的交通和医疗条件还不如城市。对我来说，年轻的时候我更愿意在城市里工作，积累经验；等老了以后，我希望能搬到农村，过安静的生活。",
+   "mpy": "Chéngshì shēnghuó hé nóngcūn shēnghuó gè yǒu gè de tèdiǎn. Zài chéngshì lǐ, jiāotōng fāngbiàn, shāngdiàn, yīyuàn, xuéxiào dōu hěn duō, gōngzuò de jīhuì yě bǐjiào duō. Dànshì chéngshì de rén tài duō, fángzi hěn guì, shēnghuó yě hěn jǐnzhāng, hěn duō rén měitiān dōu juéde hěn lèi. Nóngcūn de kōngqì xīnxiān, huánjìng ānjìng, línjū zhījiān de guānxi yě bǐjiào qīn jìn, shēnghuó yālì xiāngduì xiǎo yìxiē. Búguò, nóngcūn de jiāotōng hé yīliáo tiáojiàn hái bùrú chéngshì. Duì wǒ lái shuō, niánqīng de shíhou wǒ gèng yuànyì zài chéngshì lǐ gōngzuò, jīlěi jīngyàn; děng lǎo le yǐhòu, wǒ xīwàng néng bān dào nóngcūn, guò ānjìng de shēnghuó.",
+   "model_en": "City life and country life each have their own features. In the city transport is convenient, there are plenty of shops, hospitals and schools, and more job opportunities. But cities are crowded, housing is expensive and life is stressful; many people feel tired every day. In the countryside the air is fresh, the surroundings quiet, neighbours are closer, and life is relatively less stressful. However, transport and medical care in the countryside are still not as good as in the city. For me, while I am young I would rather work in the city and gain experience; when I am old, I hope to move to the countryside and live a quiet life."
+  },
+  {
+   "zh": "兴趣和工作",
+   "py": "Xìngqù hé gōngzuò",
+   "en": "Interests and work",
+   "task": "有人说\"最好把兴趣变成工作\"，你同意吗？谈谈你的看法。",
+   "tpy": "Yǒu rén shuō \" zuìhǎo bǎ xìngqù biànchéng gōngzuò \", nǐ tóngyì ma? Tántan nǐ de kànfǎ.",
+   "task_en": "Some say \"it is best to turn your interest into your job\". Do you agree? Give your view.",
+   "model": "有人认为，把兴趣变成工作是最幸福的事情，因为做自己喜欢的事情，就不会觉得累。我部分同意这种说法。如果一个人对自己的工作有兴趣，他就会更积极、更认真，也更容易取得成功。但是，兴趣变成工作以后，也可能带来压力。比如，我的朋友很喜欢画画，后来做了设计工作，每天都要按照客户的要求画，慢慢地，他反而不那么喜欢画画了。所以我觉得，选择工作的时候应该考虑兴趣，但也要保留一些让自己开心的爱好。",
+   "mpy": "Yǒu rén rènwéi, bǎ xìngqù biànchéng gōngzuò shì zuì xìngfú de shìqing, yīnwèi zuò zìjǐ xǐhuan de shìqing, jiù bú huì juéde lèi. Wǒ bùfen tóngyì zhè zhǒng shuōfǎ. Rúguǒ yí ge rén duì zìjǐ de gōngzuò yǒu xìngqù, tā jiù huì gèng jījí, gèng rènzhēn, yě gèng róngyì qǔdé chénggōng. Dànshì, xìngqù biànchéng gōngzuò yǐhòu, yě kěnéng dài lái yālì. Bǐrú, wǒ de péngyou hěn xǐhuan huàhua, hòulái zuò le shèjì gōngzuò, měitiān dōu yào ànzhào kèhù de yāoqiú huà, mànmàn de, tā fǎn'ér bú nàme xǐhuan huàhua le. Suǒyǐ wǒ juéde, xuǎnzé gōngzuò de shíhou yīnggāi kǎolǜ xìngqù, dàn yě yào bǎoliú yìxiē ràng zìjǐ kāixīn de àihào.",
+   "model_en": "Some people think turning your interest into your job is the happiest thing, because doing what you like never feels tiring. I partly agree. If someone is interested in their job, they will be more positive and conscientious, and more likely to succeed. But once an interest becomes a job, it can also bring pressure. For example, a friend of mine loved drawing and later went into design work; he has to draw to clients' requirements every day, and gradually he came to like drawing less. So I think you should consider your interests when choosing a job, but also keep some hobbies just for your own enjoyment."
+  },
+  {
+   "zh": "学习外语的经验",
+   "py": "Xuéxí wàiyǔ de jīngyàn",
+   "en": "My experience of learning a foreign language",
+   "task": "谈谈你学习外语的经验，有哪些好方法，遇到过什么困难。",
+   "tpy": "Tántan nǐ xuéxí wàiyǔ de jīngyàn, yǒu nǎxiē hǎo fāngfǎ, yùdào guo shénme kùnnan.",
+   "task_en": "Talk about your experience of learning a foreign language: good methods and difficulties you have met.",
+   "model": "我学习汉语已经三年多了，在这个过程中，我积累了一些经验。我觉得最重要的是多听多说。刚开始的时候，我不敢开口，怕说错了别人笑话我。后来，我的老师鼓励我每天跟中国朋友聊天，哪怕只聊几分钟也好。慢慢地，我的口语有了很大的进步。另外，我还养成了每天记生词的习惯，并且常常看中文电影。当然，学习过程中也遇到过不少困难，比如汉字很难记，声调也常常说错。但是只要坚持下去，就一定会有收获。",
+   "mpy": "Wǒ xuéxí Hànyǔ yǐjīng sān nián duō le, zài zhège guòchéng zhōng, wǒ jīlěi le yìxiē jīngyàn. Wǒ juéde zuì zhòngyào de shì duō tīng duō shuō. Gāng kāishǐ de shíhou, wǒ bù gǎn kāi kǒu, pà shuō cuò le biérén xiàohua wǒ. Hòulái, wǒ de lǎoshī gǔlì wǒ měitiān gēn Zhōngguó péngyou liáo tiān, nǎpà zhǐ liáo jǐ fēnzhōng yě hǎo. Mànmàn de, wǒ de kǒuyǔ yǒu le hěn dà de jìnbù. Lìngwài, wǒ hái yǎngchéng le měitiān jì shēngcí de xíguàn, bìngqiě chángcháng kàn Zhōngwén diànyǐng. Dāngrán, xuéxí guòchéng zhōng yě yùdào guo bù shǎo kùnnan, bǐrú hànzì hěn nán jì, shēngdiào yě chángcháng shuō cuò. Dànshì zhǐyào jiānchí xiàqù, jiù yídìng huì yǒu shōuhuò.",
+   "model_en": "I have been learning Chinese for over three years, and along the way I have built up some experience. I think the most important thing is to listen and speak a lot. At first I did not dare to speak, afraid people would laugh at my mistakes. Later my teacher encouraged me to chat with Chinese friends every day, even if only for a few minutes. Gradually my speaking improved a great deal. I also got into the habit of learning new words every day and often watch Chinese films. Of course I have met plenty of difficulties, for example characters are hard to remember and I often get tones wrong. But as long as you keep going, you will certainly see results."
+  }
+ ]
 };
