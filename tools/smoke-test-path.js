@@ -139,13 +139,24 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await page.locator('.pl-res .pth-wl li').count() === nWords, 'the result lists all ' + nWords + ' words');
     const after1 = await st(page);
     check(after1.lrn === nWords, 'the ' + nWords + ' words are now in Review as new words');
-    check(await page.evaluate(() => Object.values(window.shanlu.state.lrn).every(o => o.st === 0 || o.st === -1)), 'they start as new words in the Review queue');
+    check(/back in Review tomorrow/.test(res), 'the stop result says the words come back tomorrow');
     check((await page.locator('.pl-res .btn.pri').innerText()).includes('Next:'), 'the result offers the next stop');
     // the coins and the stop are saved once
     const coins1 = await page.evaluate(() => window.shanlu.state.xp);
     await page.locator('.pl-res button', { hasText: 'Back to the path' }).click(); await page.waitForTimeout(150);
     check(await page.locator('.pth').count() === 1 && /1 of 121 stops done/.test(await page.locator('.pth-head').innerText()), 'back on the path, one stop is done');
     check(await page.locator('.pth-node.done').count() === 1, 'the stop shows as done');
+    // next-day first review (10 Dec): words answered right on the stop wait for tomorrow and then need one right answer
+    const nd = await page.evaluate(() => { const a = window.shanlu, S = a.state, L = Object.values(S.lrn); const d = new Date(); d.setHours(24, 0, 0, 0);
+      a.go('review'); const v = a.renderVals();
+      return { waits: L.every(o => o.st === 1 && o.nb && o.nb > Date.now() && o.nb - Date.now() <= 864e5 + 3600e3), inQ: (a.state.rq || []).filter(z => /#l$/.test(z)).length, caught: v.caughtUp, txt: v.nextDueText, more: v.hasMoreDue }; });
+    check(nd.waits, 'words answered right on the stop wait for the next study day (one recall left)');
+    check(nd.inQ === 0 && !nd.more && nd.caught && /come back tomorrow|from the Path tomorrow/.test(nd.txt), 'so Review has nothing for them today and says they come back tomorrow (' + nd.txt + ')');
+    const nd2 = await page.evaluate(() => { const a = window.shanlu, S = a.state; const lrn = {}; Object.keys(S.lrn).forEach(z => { lrn[z] = Object.assign({}, S.lrn[z], { nb: Date.now() - 1000 }); }); a.setState({ lrn });
+      a.reviewMore(); const z = Object.keys(lrn)[0]; const inQ = a.state.rq.filter(x => /#l$/.test(x)).length; const g = a.rGrade(z + '#l', 'good', 'type');
+      return { inQ, grad: !g.lrn[z] && g.ws[z].see.s === 2.5, n: Object.keys(lrn).length }; });
+    check(nd2.inQ === nd2.n && nd2.grad, 'the next day they are in Review, and one right answer makes a word learned (with a day of memory behind it)');
+    await page.evaluate(() => window.shanlu.go('path')); await page.waitForTimeout(150);
 
     // replaying a done stop is practice only: no new words, no coins again
     await page.locator('.pth-node.done').first().click(); await page.waitForTimeout(100);
@@ -165,7 +176,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await page.locator('.pl-res').count() === 1, 'even with mistakes the lesson can be finished');
     const res2 = await page.locator('.pl-res').innerText();
     check(res2.includes('Worth another look'), 'the result names the words that were missed');
-    check(await page.evaluate(() => Object.values(window.shanlu.state.lrn).some(o => o.st === -1)), 'words missed in the checkpoint start Review as still learning');
+    check(await page.evaluate(() => Object.values(window.shanlu.state.lrn).some(o => o.st === -1 && !o.nb)), 'words missed in the checkpoint start Review as still learning, today');
     // go on to the next stop from the result
     await page.locator('.pl-res .btn.pri').click(); await page.waitForTimeout(150);
     check((await st(page)).screen === 'plesson' || (await st(page)).pstop !== '' || (await st(page)).screen === 'path', 'Next goes on to the next stop (or tells why not)');

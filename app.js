@@ -665,9 +665,15 @@
   // the words really waiting in their learning phase: a word that is already learned (it has an interval, e.g. marked as known elsewhere) or is not in this view's list
   // can never be served as a new card, so it must not count (it made "Learn N new words" appear after a finished session and used up the 12-word limit)
   const lrnLive = (ws, lrn) => Object.keys(lrn || {}).filter(z => BANK[z] && ws && ws[z] && !(ws[z].see && ws[z].see.s > 0));
+  // Next-day first review (10 Dec, Alvin asked): a word answered right on its Path stop already had its same-day recall there, so it waits for tomorrow
+  // (lrn[zh].nb = the start of the next study day) and then needs one right answer (st = LEARN_STEPS - 1) before it gets real intervals. Same-day repeats
+  // help today's memory but add little long-term; the best first gap for weeks of memory is about a day. Words missed on the stop still come today.
+  const lrnWaits = (e) => !!(e && e.nb && e.nb > Date.now());
+  const lrnReady = (ws, lrn) => lrnLive(ws, lrn).filter(z => !lrnWaits(lrn[z]));   // in Review today (lrnLive also counts the ones waiting for tomorrow, for the LRN_MAX room)
+  const waitNew = (z, lrn) => { const m = itemOf(z); return m.t === 'l' && lrnWaits((lrn || {})[m.zh]); };
   const lrnPrune = (ws, lrn) => { const o = {}; Object.keys(lrn || {}).forEach(z => { if (!(ws && ws[z] && ws[z].see && ws[z].see.s > 0)) o[z] = lrn[z]; }); return o; };
   const buildQueue = (ws, anyway, lrn) => {
-    const fresh = Object.keys(lrn || {}).filter(zh => BANK[zh] && ws[zh] && !(ws[zh].see && ws[zh].see.s > 0)).map(zh => zh + '#l');
+    const fresh = Object.keys(lrn || {}).filter(zh => BANK[zh] && ws[zh] && !(ws[zh].see && ws[zh].see.s > 0) && !lrnWaits(lrn[zh])).map(zh => zh + '#l');
     const see = [], prod = [], hear = [];
     Object.keys(ws).forEach(zh => {
       const w = ws[zh];
@@ -1041,7 +1047,7 @@
       if (Array.isArray(S.rq)) S.rq = S.rq.map(z => { const m = itemOf(z); return m.zh === f ? t + (m.t === 's' ? '' : '#' + m.t) : z; }).filter((z, i, arr) => arr.indexOf(z) === i);
     });
     // anything still pointing at a word that is not in this mode's list (the dropped twins) is left out of today's lists
-    if (Array.isArray(S.rq)) S.rq = S.rq.filter(z => isXtra(z) ? xtraOk(z) : (BANK[itemOf(z).zh] && !staleNew(z, S.ws, S.lrn)));   // queue items are a word, or word#l / #p / #h for a new, typed or heard card
+    if (Array.isArray(S.rq)) S.rq = S.rq.filter(z => isXtra(z) ? xtraOk(z) : (BANK[itemOf(z).zh] && !staleNew(z, S.ws, S.lrn) && !waitNew(z, S.lrn)));   // queue items are a word, or word#l / #p / #h for a new, typed or heard card
     if (S.lrn) S.lrn = lrnPrune(S.ws, S.lrn);   // a word that is already learned is not "learning" any more
     if (S.wlearned) Object.keys(S.wlearned).forEach(z => { if (!BANK[z]) delete S.wlearned[z]; });
     // words already added today (before this fix) still count towards the "learn new words" goal
@@ -2938,7 +2944,7 @@
       this.saveTimer = setTimeout(() => this.persistNow(), 250);
     }
     // the Review queue after a sync or an import: drop words that no longer exist, keep the word#l / #p / #h cards (a sync that dropped them emptied the queue mid-session and Continue did nothing)
-    cleanQueue = (rq, ws, lrn) => (rq || []).filter(z => BANK[itemOf(z).zh] && !staleNew(z, ws, lrn));
+    cleanQueue = (rq, ws, lrn) => (rq || []).filter(z => BANK[itemOf(z).zh] && !staleNew(z, ws, lrn) && !waitNew(z, lrn));
     frozen = false;   // set while the page is being reloaded after a reset, so the leaving page does not write the old progress back
     persistNow() {
       if (this.frozen) return;
@@ -4827,8 +4833,8 @@
         if (e.st < 0) { lrn[zh] = { st:0, m:e.m || 0, at:Date.now() }; at = 3; done = false; gain = 0; }   // met it: the first recall comes a few cards later
         else if (r === 'good' || r === 'easy') {
           if (e.st + 1 >= LEARN_STEPS) {   // recalled twice: it graduates with a real interval and now counts in "words in memory"
-            const cur = S.ws[zh]; const miss = (e.m || 0) > 0;
-            ws = Object.assign({}, S.ws); ws[zh] = { see:{ s:miss ? 1 : 1.5, t:Date.now(), d:5 }, hear:cur.hear, prod:{ s:miss ? 0.6 : 1, t:Date.now(), d:5 } };
+            const cur = S.ws[zh]; const miss = (e.m || 0) > 0; const slept = !miss && !!e.nb;   // recalled after a night away (next-day first review): it has already lasted a day
+            ws = Object.assign({}, S.ws); ws[zh] = { see:{ s:miss ? 1 : slept ? 2.5 : 1.5, t:Date.now(), d:5 }, hear:cur.hear, prod:{ s:miss ? 0.6 : slept ? 1.5 : 1, t:Date.now(), d:5 } };
             delete lrn[zh]; gain = 5;
           } else { lrn[zh] = { st:e.st + 1, m:e.m || 0, at:Date.now() }; again = true; gain = 3; done = false; }
         } else { lrn[zh] = { st:0, m:(e.m || 0) + 1, at:Date.now() }; at = 2; done = false; gain = 0; }
@@ -6707,7 +6713,7 @@
       if (fresh.length) {
         const lim = limitOf(S);
         if (Object.keys(S.wlearned).length + fresh.length > lim) { this.setState({ pstop:id, plNote:'That would go past your limit of ' + lim + ' new words for today. Raise the limit in Settings, or come back tomorrow.', plAlt:'settings' }); return; }
-        if (this.lrnRoom() < fresh.length) { this.setState({ pstop:id, plNote:'You already have ' + lrnLive(S.ws, S.lrn).length + ' words from the Path waiting in Review. Review those first, then come back for these.', plAlt:'review' }); return; }
+        if (this.lrnRoom() < fresh.length) { this.setState({ pstop:id, plNote:'You already have ' + lrnLive(S.ws, S.lrn).length + ' words from the Path waiting in Review. Review those first, then come back for these. Words from today\'s stops come back tomorrow.', plAlt:'review' }); return; }
       }
       const steps = plBuild(fresh.length ? fresh : words, fresh.length ? known : []);
       this.setState({ screen:'plesson', pstop:'', plNote:'', plAlt:'', pl:{ id, steps, i:0, pick:null, checked:false, ok:0, bad:0, missed:{}, fresh, replay:!fresh.length, leave:false, done:false, gain:0 } });
@@ -6750,7 +6756,8 @@
       const first = !prefGet('pth.' + pl.id, 0); const now = Date.now();
       const onbFirst = first && pl.fresh.length > 0 && onbRead().s === 'go';   // a new person's first session: it pays more and ends with what to do next
       const lrn = Object.assign({}, S.lrn); const wl = Object.assign({}, S.wlearned);
-      pl.fresh.forEach(zh => { lrn[zh] = { st:pl.missed[zh] === 'final' ? -1 : 0, m:0, at:now }; wl[zh] = true; });
+      const tmr = dayStartMs() + 864e5;   // the next study day
+      pl.fresh.forEach(zh => { lrn[zh] = pl.missed[zh] ? { st:pl.missed[zh] === 'final' ? -1 : 0, m:0, at:now } : { st:LEARN_STEPS - 1, m:0, at:now, nb:tmr }; wl[zh] = true; });
       prefSet('pth.' + pl.id, now);
       const coins = onbFirst ? FIRST_SESSION_COINS : STOP_COINS;
       const patch = { lrn, wlearned:wl, webCredited:true, lrnNote:'', pl:Object.assign({}, pl, { done:true, gain:first ? coins : 0, onbDone:onbFirst }) };
@@ -7541,7 +7548,8 @@
           words:words.map(z => ({ zh:z, py:BANK[z].py, en:BANK[z].en, cls:pl.missed[z] ? 'miss' : 'ok' })),
           hasMissed:missed.length > 0, missedText:'Worth another look: ' + missed.join(' · '),
           headline:pl.replay ? 'Practice done' : 'Stop complete',
-          sub:pl.replay ? 'These words were already yours.' : pl.fresh.length + (pl.fresh.length === 1 ? ' new word' : ' new words') + ' now in Review',
+          sub:pl.replay ? 'These words were already yours.' : (() => { const tm = pl.fresh.filter(z => !pl.missed[z]).length, td = pl.fresh.length - tm;
+            return [tm ? tm + (tm === 1 ? ' new word' : ' new words') + ' back in Review tomorrow' : '', td ? td + ' to review today (missed here)' : ''].filter(Boolean).join(' · '); })(),
           hasNext:!!nx, nextText:nx ? 'Next: ' + stopTitle(nx.st) : '', nextCls:'btn big' + (pl.onbDone ? '' : ' pri'), onb:!!pl.onbDone, jyShow:false, jyText:'', jyBtn:''
         };
         if (pl.onbDone) {   // a new person's first stop: what next, and the Journey stop the 50 coins just paid for
@@ -8634,7 +8642,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const pathDoneToday = Math.max(0, pathDoneCount(S) - (S.pbase == null ? pathDoneCount(S) : S.pbase));
       const stopMeta = (st) => st.k === 'w' ? (() => { const n = stopWords(st).filter(z => !wStarted(S, z)).length; return n === 1 ? '1 new word' : n + ' new words'; })() : st.k === 's' ? 'Speaking scene' : st.k === 'l' ? 'Listening' : 'Grammar lesson';
       const dueWordsN = BANK_KEYS.filter(zh => { const i = winfo(S.ws[zh], 0); return i.started && i.dueN <= 0; }).length;   // the same count My words shows: words, not the cards left in this session
-      const pathNewN = lrnLive(S.ws, S.lrn).length;   // words just learned on the Path (or added from Word webs): they are part of word review, first in the queue
+      const pathNewN = lrnReady(S.ws, S.lrn).length;   // words just learned on the Path (or added from Word webs) that are in Review today: they come first in the queue
       const toReviewN = dueWordsN + pathNewN;
       // How many Path steps today's plan asks for: the daily goal minus the time the due reviews will take, at about 5 minutes a step. Reviews are counted from what was due when the day began
       // (about 18 seconds each, a rough average of a word and a grammar point), so the number does not move while you review. At least 1, at most 4; a big backlog (40+ due) keeps it at 1.
@@ -8781,7 +8789,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
           if (autoKey && autoText && prefGet('autoplay', true) !== false) setTimeout(() => { if (this.autoKey === autoKey) this.sayAi(autoText, autoSlot); }, 200);
         }
       }
-      const lrnCount = lrnLive(S.ws, S.lrn).length;
+      const lrnCount = lrnReady(S.ws, S.lrn).length, lrnAll = lrnLive(S.ws, S.lrn).length, lrnTmr = lrnAll - lrnCount;
       const cal = (() => { let fN = 0, fOk = 0, aN = 0, aOk = 0; (S.rlog || []).slice(-300).forEach(e => { const ok = e[3] === 'g' || e[3] === 'e'; if (e[4] === 'f') { fN++; if (ok) fOk++; } else { aN++; if (ok) aOk++; } }); return { fN, fOk, aN, aOk }; })();
       const calGap = cal.fN >= 6 && cal.aN >= 6 ? 100 * cal.fOk / cal.fN - 100 * cal.aOk / cal.aN : 0;
       const calText = calGap >= 15 ? 'You rated ' + Math.round(100 * cal.fOk / cal.fN) + '% of flip cards Good or Easy, but got ' + Math.round(100 * cal.aOk / cal.aN) + '% right on the checked ones. When unsure, tap Again or Hard.' : '';   // shown only when the self-ratings run well ahead of the checked cards
@@ -8795,10 +8803,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         { key:'good', label:'Good', cls:'' },
         { key:'easy', label:'Easy', cls:'easy' }
       ].map(r => Object.assign({}, r, { hint:r.key === 'again' ? 'Later today' : fmtInterval(bump(S.ws[rzh].see, r.key, { relearn:!!this.lapsed[rzh + '#see'] }).s), fn:() => this.rate(r.key) }));
-      let nextDueText = '';
+      let nextDueText = lrnTmr && !startedCount ? lrnTmr + ' new word' + (lrnTmr === 1 ? '' : 's') + ' from the Path come back tomorrow.' : '';
       if (startedCount > 0) {
         const soon = infos.filter(i => i.started).sort((a, b) => a.dueN - b.dueN)[0];
-        nextDueText = 'Next word to review: ' + soon.due.toLowerCase() + '.';
+        nextDueText = 'Next word to review: ' + soon.due.toLowerCase() + '.' + (lrnTmr ? ' ' + lrnTmr + ' new word' + (lrnTmr === 1 ? '' : 's') + ' from the Path tomorrow.' : '');
       }
 
       // quiz
@@ -9005,7 +9013,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
       const matchRank = (r) => (!qWords ? 0 : (r.zh === qWords || r.en.toLowerCase() === qWords || r.en.toLowerCase().split(/[,;(]\s*/)[0].trim() === qWords ? 0 : 1));
       const rowsFiltered = rowsAll.filter(r => (S.wfilter === 'all' || r.lv === S.wfilter) && matchRow(r)).sort((a, b) => matchRank(a) - matchRank(b) || sorters[S.wsort](a, b));
       const rowsShown = rowsFiltered.slice(0, Math.max(S.wshow, wPage())).map(r => { const n = r.lv === 'new' ? 0 : Math.max(1, Math.min(5, Math.ceil((parseFloat(r.mW) || 0) / 20))); return Object.assign({}, r, lvInfo(r.zh), { dots:[0, 1, 2, 3, 4].map(i => ({ cls:i < n ? 'on' : '' })) }); });
-      const dueAllN = dueStartedN + lrnLive(S.ws, S.lrn).filter(z => !(BANK[z] && S.ws[z] && winfo(S.ws[z], S.woff).started)).length;   // due words plus the ones just learned on the Path
+      const dueAllN = dueStartedN + lrnReady(S.ws, S.lrn).filter(z => !(BANK[z] && S.ws[z] && winfo(S.ws[z], S.woff).started)).length;   // due words plus the ones just learned on the Path
       // Library: look a word up by Chinese, pinyin or English
       const libQ = S.screen === 'library' ? String(S.lq || '').trim().toLowerCase() : '', libPlain = toneless(libQ);
       const libMatches = !libQ ? [] : rowsAll.filter(r => r.zh.indexOf(libQ) >= 0 || r.en.toLowerCase().indexOf(libQ) >= 0 || (libPlain.length > 0 && toneless(r.py).indexOf(libPlain) >= 0)).slice(0, 8)
@@ -9237,9 +9245,9 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         webCountText:limitOf(S) === Infinity ? webCount + ' added today' : webCount + ' of ' + S.nlimit + ' added today', capNote:capReached, capCount:S.nlimit, capOpts,
         hubHasNew:hubNew > 0 && !capReached && this.lrnRoom() > 0, hubAddAllText:(hubNew <= this.lrnRoom() ? 'Add all ' + hubNew : 'Add ' + this.lrnRoom() + ' of ' + hubNew) + ' new word' + (hubNew === 1 ? '' : 's'), hubAddAll:() => this.learnMany(hubNow.words.map(w => w.zh)),
         topicHasNew:topicNew > 0 && !capReached && this.lrnRoom() > 0, topicAddAllText:(topicNew <= this.lrnRoom() ? 'Add all ' + topicNew : 'Add ' + this.lrnRoom() + ' of ' + topicNew) + ' new word' + (topicNew === 1 ? '' : 's'), topicAddAll:() => this.learnMany(topicNow.words),
-        moreDue:!S.rcomplete && S.rq.length === 0 && (dueLeft > 0 || lrnLive(S.ws, S.lrn).length > 0), hasMoreDue:dueLeft > 0 || lrnLive(S.ws, S.lrn).length > 0, reviewMore:this.reviewMore,
-        moreDueText:'Review ' + (dueLeft + lrnLive(S.ws, S.lrn).length) + ' word' + (dueLeft + lrnLive(S.ws, S.lrn).length === 1 ? '' : 's'),
-        dueLeftText:(() => { const n = lrnLive(S.ws, S.lrn).length; const all = dueLeft + n;
+        moreDue:!S.rcomplete && S.rq.length === 0 && (dueLeft > 0 || lrnCount > 0), hasMoreDue:dueLeft > 0 || lrnCount > 0, reviewMore:this.reviewMore,
+        moreDueText:'Review ' + (dueLeft + lrnCount) + ' word' + (dueLeft + lrnCount === 1 ? '' : 's'),
+        dueLeftText:(() => { const n = lrnCount; const all = dueLeft + n;
           return n && dueLeft ? all + ' words are ready: ' + n + ' new and ' + dueLeft + ' due.' : n ? n + ' new word' + (n === 1 ? ' is' : 's are') + ' ready.' : dueLeft + ' word' + (dueLeft === 1 ? ' is' : 's are') + ' due.'; })(), topicProgress:topicStarted + ' of ' + topicNow.words.length + ' started',
         hubCards, hubSum, hubTiles, hubZh:hubNow.hub, hubPy:hubNow.py, hubEn:hubNow.en,
         fillEn:gapNow.en, fillZh:gapNow.zh, gapOpts, gapDone, gapOptsCls:gapDone ? 'locked' : '', fillLine, gapNext:this.gapNext,
@@ -9247,7 +9255,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         oppRows, topicChips, topicOpts, topicGroups, topicName:topicNow.name, wtq:S.wtq, onTopicSearch:(e) => this.setState({ wtq:e.target.value }), topicNoMatch, topicPos:(S.wtopic + 1) + ' of ' + TOPICS.length, topicMenuOpen:S.wtmenu ? 'true' : 'false', topicMenuShow:S.wtmenu, toggleTopicMenu:() => this.setState({ wtmenu:!this.state.wtmenu }), topicPrev:() => this.pickTopic((S.wtopic + TOPICS.length - 1) % TOPICS.length), topicNext:() => this.pickTopic((S.wtopic + 1) % TOPICS.length), tsZh:topicNow.sentence.zh, tsPy:topicNow.sentence.py, tsEn:topicNow.sentence.en,
         tsReport:report('Topic sentence', topicNow.sentence.zh + ' ' + topicNow.sentence.en),
         topicCta:topicNow.cta, goTopic:() => this.go(topicNow.to),
-        lrnBanner:lrnLive(S.ws, S.lrn).length > 0 || !!S.lrnNote, lrnBannerText:S.lrnNote || (lrnLive(S.ws, S.lrn).length + ' new word' + (lrnLive(S.ws, S.lrn).length === 1 ? ' is' : 's are') + ' waiting in Review. Adding a word does not mean you know it yet: Review will have you recall it.'), goLearn:() => { this.go('review'); if (!this.state.rq.length || this.state.rcomplete) this.reviewMore(); },
+        lrnBanner:lrnReady(S.ws, S.lrn).length > 0 || !!S.lrnNote, lrnBannerText:S.lrnNote || (lrnReady(S.ws, S.lrn).length + ' new word' + (lrnReady(S.ws, S.lrn).length === 1 ? ' is' : 's are') + ' waiting in Review. Adding a word does not mean you know it yet: Review will have you recall it.'), goLearn:() => { this.go('review'); if (!this.state.rq.length || this.state.rcomplete) this.reviewMore(); },
         hasGlast:S.qmode === 'greview' && !!S.glast, glastText:S.glast ? S.glast.title + ', ' + S.glast.dim + ': ' + S.glast.from + '% → ' + S.glast.to + '%' : '', glastCls:S.glast && S.glast.to < S.glast.from ? 'down' : 'up',
         hasRlast:!!S.rlast, rlastText:!S.rlast ? '' : S.rlast.of ? S.rlast.zh + ': new word, recalled ' + S.rlast.step + ' of ' + S.rlast.of : S.rlast.zh + ': mastery ' + S.rlast.from + '% → ' + S.rlast.to + '%', rlastCls:S.rlast && S.rlast.to < S.rlast.from ? 'down' : 'up',
         gardenStages:lvKeys.map(k => ({ key:k, label:({ new:'New', learning:'Learning', familiar:'Familiar', strong:'Strong', mastered:'Mastered' })[k], n:lvCount[k], cls:S.wfilter === k ? 'on' : '', fn:() => this.setState({ wfilter:S.wfilter === k ? 'all' : k, wshow:wPage() }) })),
@@ -9456,9 +9464,9 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         rmissList:(S.rmiss || []).map(zh => ({ zh })), hasRmiss:(S.rmiss || []).length > 0,
         toneNote:tonesOptional() ? 'Tones are optional for you in typed pinyin.' : 'Tones count in typed pinyin: nǐ or ni3.', toneNoteCls:tonesOptional() ? 'opt' : '', qToneShow:S.qmode === 'greview' && isTyped,   // only where you type pinyin
         rrunShow:(S.rrun || 0) >= 3, rrunText:(S.rrun || 0) + ' right in a row',
-        emptyNew:!S.rcomplete && S.rq.length === 0 && startedCount === 0 && lrnCount === 0,
+        emptyNew:!S.rcomplete && S.rq.length === 0 && startedCount === 0 && lrnAll === 0,
         hasCalib:!!calText, calText,
-        caughtUp:!S.rcomplete && S.rq.length === 0 && startedCount > 0 && dueLeft === 0 && lrnCount === 0, nextDueText, practiceAnyway:this.practiceAnyway,
+        caughtUp:!S.rcomplete && S.rq.length === 0 && (startedCount > 0 || lrnAll > 0) && dueLeft === 0 && lrnCount === 0, nextDueText, practiceAnyway:this.practiceAnyway,
         card, flip:this.flip, rflip:rflipV, flipCls:rflipV ? 'flip' : '', flipLabel:rflipV ? 'Flip the card back' : 'Show the answer',
         kbHint:S.rcomplete ? '' : rkind === 'flip' ? (S.rflip ? 'Keys: 1 Again · 2 Hard · 3 Good · 4 Easy · Space = Good · H hear word · S hear sentence' : 'Keys: Space show answer · 1 Again · 2 Hard · 3 Good · 4 Easy · P pinyin') : rkind === 'intro' ? 'Keys: Space or Enter = got it' : S.qchecked ? 'Keys: Space or Enter = continue' : rkind === 'type' ? 'Keys: type your answer, Enter to check' : rkind === 'audio' ? 'Keys: 1-4 to answer · P play again' : 'Keys: 1-4 to answer',
         rIsFlip:rkind === 'flip' || rkind === 'intro', rIsAuto:rAuto, rIsIntro:rkind === 'intro', rIsPlain:rkind === 'flip', rIntroDone:this.rIntroDone,

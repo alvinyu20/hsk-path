@@ -145,7 +145,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.locator('.pl-res button', { hasText: 'Travel to it' }).click();
     check(await page.evaluate(() => window.shanlu.state.screen) === 'journey' && /Travel to the next stop/.test(await page.locator('.jy-go').innerText()), 'it opens the Journey with a stop ready');
     // the new words in Review: a session of only new words, all right, scores as right first time (it used to say 0%)
-    await page.evaluate(() => { window.shanlu.go('review'); window.shanlu.reviewMore(); });
+    // (they wait for the next day since 10 Dec: Review is empty today; move them to tomorrow)
+    check(await page.evaluate(() => { const a = window.shanlu; a.go('review'); return !(a.state.rq || []).some(z => /#l$/.test(z)) && a.renderVals().caughtUp; }), 'today Review has none of them: they come back tomorrow');
+    await page.evaluate(() => { const a = window.shanlu; const lrn = {}; Object.keys(a.state.lrn).forEach(z => { lrn[z] = Object.assign({}, a.state.lrn[z], { nb: Date.now() - 1000 }); }); a.setState({ lrn }); a.reviewMore(); });
     for (let i = 0; i < 60 && !(await main(page)).includes('cards done'); i++) await drive(page);
     t = await main(page);
     check(/100%\s+right first time/.test(t) && !/Tough one/.test(t), 'a Review session of new words, all right, says 100% right first time: ' + (/(\d+)%\s+right first time/.exec(t) || [''])[0].replace(/\s+/g, ' '));

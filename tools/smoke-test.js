@@ -744,7 +744,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   await answerAll(true);
   await page.locator('button', { hasText: 'Submit listening' }).click();
   await page.waitForTimeout(80);
-  check((await text()).includes('Listening is done') && (await text()).includes('20 of 20'), 'finishing the listening section of the full exam shows a break with the score');
+  check((await text()).includes('Listening is done') && (await text()).includes('20/20 right'), 'finishing the listening section of the full exam shows a break with the score');
   await page.locator('button', { hasText: 'Start Reading' }).click();
   check((await text()).includes('Reading') && (await text()).includes('Question 1 of 20'), 'the full exam goes on to reading');
   await answerAll(true);
