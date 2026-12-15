@@ -1,8 +1,26 @@
 # Handoff: 7 Dec 2026
 
+## Since 2026-12-07 (added 2026-12-15)
+
+Commits after this handoff (6322a2f), through 7467344 on 2026-12-10. The rest of this file is unchanged from 2026-12-07 (except the pointer in the first bullet below), so where it disagrees with this list, this list wins. Per-feature notes moved from `CLAUDE.md` to `docs/AGENT-REFERENCE.md` on 2026-12-15; `CLAUDE.md` is now a short entry point.
+
+- **2026-12-07 (later that day):**
+  - Games: a missed card nudges its words back into word Review (cb4a0d6); Tell them apart and measure-word sentences recorded (audio scope `games`). New workflow "AI check" (`tools/ai-check.js`, real Qwen) for finales and missions; browser tests now go through `tools/pw.js`.
+  - **H3 built:** a Speak row in Today's plan every day (89ca8df); on 2026-12-08 it stopped opening new Path scenes, so speaking can't tick the Path row (81fe6be). Finale judge refuses filler quotes; number goals need a number. Missions use a separate grammar check.
+  - Same-meaning sweep round 2 (88 groups) and **E5 second readings** (16 cards, e.g. 还 huán, 行 háng): DeepSeek review applied, 10 of 12 points (11b6d61); second readings live (61b035c).
+  - **B6 built:** Safari (WebKit) CI, `safari.yml` (269f44d); today-plan, `smoke-test.js` and `smoke-test-l5.js` left out for now (526c70a).
+- **2026-12-08 to 12-09:** grammar by ear planned across each level, every own-level point heard in a dialogue gets a question, accuracy pass (2aae257, 191f557, a1cc8d9); 13 new grammar-coverage dialogues live after DeepSeek review (fb8cbdc); workflow "Grammar audit" (Qwen, report only) and the DeepSeek pack script `tools/make-review-gram.py`; DeepSeek review of all grammar-by-ear questions and the longer "what comes next" wrong lines applied (1ca5152). Passage audio recorded by the Qwen audio workflow.
+- **2026-12-10:**
+  - **H6 built:** weekly recap card on Today (3bb4777), restyled as the 周报 postcard Alvin picked (2544e1c). **H4 built:** Say the new word on Path word cards.
+  - **C2 built:** free writing in the HSK 4–5 mock exams, typed and marked by DeepSeek V4 Pro with thinking via the Worker feature `grade` (922e250); counts toward the pass once an AI is set up. DeepSeek review of the tasks applied, live (a0bc453). New workflows "Model probe" and "Writing marks check" (`tools/grade-check.js`); pack script `tools/make-review-exam-writing.py`.
+  - **Worker changed** (922e250, feature `grade`): Alvin needs to paste it; an older Worker falls back to qwen-plus. Unconfirmed whether he has (from chats).
+  - Play a Part fits a phone; Review's chip follows new words (7e384ad). Shorter wording around the practice (ed8e180). Path words answered right come back in Review the next day (7467344).
+- **Section 4 items now done:** H3, H4, H6/F7, C2, B6, two of the three Games follow-ups (misses into Review, recorded audio; timing real play for coin rates is still open), two of the E5 items (second readings, same-meaning round 2; Fill it beyond the classic pairs and real time-on-task are still open).
+- **Still open from this file:** the DeepSeek review of HSK 3 `newterm` Q2 (她问的是谁？; checked 2026-12-15: it is in no pack yet), reminders setup, and the phone checks in section 7, plus the new ones above (weekly recap, Say the new word, free-writing marking, Play a Part on a phone). Nothing in `content/` is marked pending (checked 2026-12-15).
+
 This is for the next agent working on Shanlu (this repo). It covers what the project is, what's built, what's still open, and what Alvin has already decided.
 
-- **Read `CLAUDE.md` first.** It has the file map, commands, content formats and traps. Every feature built since November has a line there with its state names, prefs and test.
+- **Read `CLAUDE.md` first.** It has the file map, commands, content formats and traps. Every feature built since November has a line with its state names, prefs and test in `docs/AGENT-REFERENCE.md` (moved there from `CLAUDE.md` on 2026-12-15).
 - **Adding a level (HSK 6 is the next one):** follow `ADDING-A-LEVEL.md` (updated today with the steps the December features added). Section 5 below has the short version.
 - The detailed history is in Alvin's claude.ai Project docs (`claude/session-*.md`, `claude/deepseek-review-*.md`, `claude/hsk5-progress.md`, `claude/review-2026-12-04-learning-and-fun.md`). You may not be able to read those; this file has what you need from them.
 

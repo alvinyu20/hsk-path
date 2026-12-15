@@ -34,7 +34,7 @@ Throughout, **N** is the new level (6) and **P** the one before it (5). `content
 - `content/example-parts.tsv`: a colour cut for **every** grammar example (`build-grammar.py` dies on a line that doesn't join back into its example).
 - `env LEVEL=N python3 -W ignore tools/build-grammar.py` and `tools/check-grammar-vocab.py`.
 - Lesson ids must be unique across levels.
-- Since December, also per point (CLAUDE.md has the details):
+- Since December, also per point (`docs/AGENT-REFERENCE.md` has the details):
   - `content/lN/gwrite-sit.tsv`: Write it situations (`# pending` first line until reviewed).
   - `content/grammar-spots.tsv`: the patterns for Show grammar and chat missions. Then run `tools/build-grammar-spots.py`; `tools/test-grammar-spots-js.js` wants 90%+ of the points' own sentences matched in the browser.
   - `content/grammar-anchors.tsv`: one Review anchor per point, from `tools/make-grammar-anchors.py`.
@@ -44,7 +44,7 @@ Throughout, **N** is the new level (6) and **P** the one before it (5). `content
 
 ### 5. Listening and speaking
 - `content/lN/listening.json` (clips) and `content/lN/speaking.json` (scenes; ids unique across levels; a scene can have `alt` lines and a `bad` version). `env LEVEL=N python3 -W ignore tools/build-speech.py`.
-- Listening passages: add level-N entries to `content/listening-passages.json` with `"pending": true`, then review (CLAUDE.md, E4 steps).
+- Listening passages: add level-N entries to `content/listening-passages.json` with `"pending": true`, then review (`docs/AGENT-REFERENCE.md`, "Commands", the E4 steps).
 - Speaking backdrops: `tools/speak-scenes.js`.
 - Dialogue questions beyond the detail ones: `content/listen-more/hskN.txt` (T / O / N / I blocks, `# pending` first line until reviewed; format in `tools/listen_more.py`). Who-said-it and grammar-by-ear questions are made by `build-passages.py`: read the new `gram` questions.
 - Play a Part questions: `content/speak-more/hskN.txt`.
@@ -102,7 +102,7 @@ Search for `[1, 2, 3, 4, 5]`, `range(1, 6)`, `<= 5` and `l5` before opening the 
 - Dry run: `python3 -W ignore tools/make-audio.py --scope all --level N --dry-run`. Then dispatch `audio.yml` with `level=N` (one level at a time; wait for it). New files go straight to the R2 bucket. Then run the `Audio verify` workflow and look at the flagged ones in `review/audio-check.html`.
 
 ### 15. Afterwards
-- README feature list, `CLAUDE.md` (file map, level lists), the Project note (`claude/hsk6-progress.md`, like `claude/hsk5-progress.md`), and the handoff when Alvin asks.
+- The feature list in `docs/FEATURES.md`, `CLAUDE.md` and `docs/AGENT-REFERENCE.md` (file map, level lists), the Project note (`claude/hsk6-progress.md`, like `claude/hsk5-progress.md`), and the handoff when Alvin asks.
 
 ---
 
