@@ -61,6 +61,24 @@ const check = (ok, msg) => { console.log((ok ? 'ok   ' : 'FAIL ') + msg); if (!o
   check(r.plainYidian, 'in plain style the listed 儿 words are plain too (一点, not 一点儿)');
   check(r.avoidOk, 'the Path\'s multiple-choice gaps never offer an "also" word as a wrong answer');
   check(!errors.length, 'no page errors (' + errors.join('; ') + ')');
+  // also-right pairs (content/also-right.tsv, 17 Dec): 怎么样 typed on 怎样's card is right with a note, and the other way round; a wrong tone is close
+  {
+    const ctx = await browser.newContext(); await ctx.addInitScript(() => { localStorage.setItem('shanlu-passed', JSON.stringify({ 1: 1, 2: 1 })); });
+    const p3 = await ctx.newPage(); p3.on('pageerror', (e) => errors.push(e.message));
+    await p3.goto(site + '?level=3'); await p3.waitForSelector('.app');
+    const a = await p3.evaluate(() => {
+      const T = window.shanlu.testApi; const card = (zh, py, en) => ({ type: 'type', exp: { zh, py }, accepts: [], sayEn: en });
+      const zy = card('怎样', 'zěnyàng', 'how; what kind'), zmy = card('怎么样', 'zěnmeyàng', 'how about it, how is it');
+      return { num: T.checkTyped(zy, 'zen3meyang4'), hz: T.checkTyped(zy, '怎么样'), back: T.checkTyped(zmy, 'zěnyàng'), tone: T.checkTyped(zy, 'zen1meyang1'), own: T.checkTyped(zy, 'zen3yang4'), other: T.checkTyped(zy, 'zen3me5') };
+    });
+    check(a.num.ok && a.num.grade === 'good' && /Also right: 怎么样/.test(a.num.note) && /formal/.test(a.num.note), '怎么样 typed (zen3meyang4) on the 怎样 card counts as right, with a note: ' + a.num.note);
+    check(a.hz.ok && a.back.ok && /Also right: 怎样/.test(a.back.note), 'the characters count too, and it works the other way round');
+    check(!a.tone.ok && a.tone.grade === 'hard', 'with a wrong tone it is close (Hard)');
+    check(a.own.ok && !a.own.note && !a.other.ok, 'the card\'s own answer is still plain right, and 怎么 alone is still not');
+    const opts = await p3.evaluate(() => (window.SHANLU_CONFUSERS.same || []).some((g) => g.indexOf('怎样') >= 0 && g.indexOf('怎么样') >= 0));
+    check(opts, '怎样 and 怎么样 are a same-meaning pair (never a wrong answer for each other)');
+    await ctx.close();
+  }
   await browser.close(); server.close();
   console.log(fails ? fails + ' FAILED' : 'all cloze-alts checks passed');
   process.exit(fails ? 1 : 0);

@@ -1231,6 +1231,18 @@
   const sensesOf = (en) => senseSet(en).split('|').filter(Boolean);
   const sharedSense = (a, b) => { const x = sensesOf(a); return sensesOf(b).some(v => x.indexOf(v) >= 0); };
   const pyOk = (typed, z) => comparePinyin(typed, BANK[z].py, tonesOptional()).ok || (!!NEUTRAL_ALT[z] && comparePinyin(typed, NEUTRAL_ALT[z], tonesOptional()).ok);   // also with the characters' own tones (data/neutral-alt.js)
+  // a typed answer that is right on another word's card too (content/also-right.tsv via data/confusers.js `also`): full marks, or Hard with a wrong tone
+  const alsoRight = (q, typed) => {
+    const list = (CONF.also || {})[bareZh(q.exp.zh)] || [];
+    for (const [w, note, wpy] of list) {
+      const py = String(wpy || (BANK[w] && BANK[w].py) || '').split('/')[0].trim();   // the other word may be on another level's page (not in BANK)
+      const ask = q.exp.zh + ' (' + q.exp.py.split('/')[0].trim() + ')';
+      const c = py ? comparePinyin(typed, py, tonesOptional()) : { ok:false };
+      if (typed === w || c.ok || (BANK[w] && pyOk(typed, w))) return { ok:true, grade:'good', note:'Also right: ' + w + (py ? ' (' + py + ')' : '') + '. ' + note + ' This card asked for ' + ask + '.' };
+      if (c.grade === 'hard') return { ok:false, grade:'hard', note:w + ' (' + py + ') is right here too, but check the tone. ' + note };
+    }
+    return null;
+  };
   const synonymOf = (q, typed, soft) => {
     if (!q.sayEn) return '';
     const want = senseSet(q.sayEn);
@@ -1258,6 +1270,8 @@
       if (near) return { ok:false, grade:'hard', note:near.w + ' (' + near.py + ') fits this gap too, but check the tone. This sentence used ' + ask + '.' };
     }
     if (r.ok || r.grade === 'hard') return r;
+    const alsoR = alsoRight(q, t);   // content/also-right.tsv (怎样 / 怎么样, 17 Dec): right, with its own note
+    if (alsoR) return alsoR;
     const syn = synonymOf(q, t);
     if (syn) return { ok:true, grade:'good', note:'Also right: ' + syn + ' (' + BANK[syn].py.split('/')[0].trim() + ') means the same. This card was asking for ' + q.exp.zh + ' (' + q.exp.py.split('/')[0].trim() + ').' };
     if (q.sayEn && q.exp.zh.length > 1) {   // a single syllable or character from inside the answer (店 for 商店): close, with a note

@@ -1,0 +1,4 @@
+# Typed answers that count as right for another word's card (since 17 Dec), because the two are used the same way at this level.
+# Columns: word, other word, note (plain English, shown after "Also right: other (pinyin)."). Each line works both ways.
+# Checked by tools/build-confusers.py (both words must be on the HSK 1-5 lists); the pair also never shows up as wrong answers for each other.
+怎样	怎么样	They mean the same. 怎样 is a little more formal; 怎么样 is the everyday one (and only 不怎么样 means "not great").
