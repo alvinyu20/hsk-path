@@ -1,4 +1,50 @@
 # Typed answers that count as right for another word's card (since 17 Dec), because the two are used the same way at this level.
-# Columns: word, other word, note (plain English, shown after "Also right: other (pinyin)."). Each line works both ways.
+# Columns: word, other word, note (plain English, shown after "Also right: other (pinyin)."). Each line works both ways, unless a 4th column says "one way": then only the first word's card takes the second (its sentences don't all fit the other way).
 # Checked by tools/build-confusers.py (both words must be on the HSK 1-5 lists); the pair also never shows up as wrong answers for each other.
 怎样	怎么样	They mean the same. 怎样 is a little more formal; 怎么样 is the everyday one (and only 不怎么样 means "not great").
+# DeepSeek round of 17 Dec (review/chinese-ai-new-items/also-right-1-of-1.md, reply in also-right-reply.txt), each checked against every example sentence on both cards
+常	时常	They mean the same. 时常 is a little more formal and written.
+常常	时常	They mean the same. 时常 is a little more formal and written.
+经常	时常	They mean the same. 时常 is a little more formal and written.
+刚	刚刚	Both mean "just" before a verb (刚到, 刚刚到). 刚刚 is a little more emphatic.
+曾	曾经	They mean the same. 曾 is shorter and more written.
+仍	仍然	They mean the same. 仍 is shorter and more written.
+仍	依然	They mean the same. 依然 stresses "just as before" and is more written.
+仍然	依然	They mean the same. 依然 stresses "just as before" and is a little more written.
+马上	立刻	They mean the same. 立刻 is a little more formal and stronger.
+马上	立即	They mean the same. 立即 is more formal and written.
+立刻	立即	They mean the same. 立即 is more formal and written.
+如果	假如	They mean the same. 假如 is a little more formal.
+要是	假如	They mean the same. 要是 is spoken; 假如 is more formal.
+但是	但	They mean the same. 但 is shorter and a little more written.
+可是	但	They mean the same. 可是 is more spoken; 但 is neutral.
+不过	但	They mean the same. 不过 is softer and more conversational.
+但	然而	They mean the same. 然而 is formal and written.
+或者	或	They mean the same. 或 is shorter and more written.
+然后	接着	Both mean "then, next". 接着 stresses that it follows right after.
+以前	之前	They mean the same. 之前 is a little more formal.
+之后	以后	Both mean "after". Only 以后 on its own means "in the future" (以后我想去中国).	one way
+好像	似乎	They mean the same. 似乎 is more formal and written.
+一共	总共	They mean the same. 总共 is a little more formal.
+对不起	抱歉	Both say sorry. 抱歉 is a little more formal, and only 抱歉 goes after 很 (很抱歉).	one way
+遇见	碰见	They mean the same. 碰见 is more spoken.
+照相	拍照	They mean the same. 拍照 is more common today.
+厕所	洗手间	They mean the same. 洗手间 is more polite.
+厕所	卫生间	They mean the same. 卫生间 is more polite.
+洗手间	卫生间	They mean the same. 卫生间 is a little more formal.
+早上	早晨	They mean the same. 早晨 is a little more written.
+毛	角	Both are a tenth of a yuan. 毛 is spoken; 角 is the written word (and also means "corner").
+高兴	开心	They mean the same. 开心 is a little more spoken.
+饭馆	餐厅	Both are places to eat. 餐厅 is a little more formal, and only 餐厅 is a school or office dining hall.	one way
+父亲	爸爸	They mean the same. 父亲 is formal and written; 爸爸 is everyday.
+母亲	妈妈	They mean the same. 母亲 is formal and written; 妈妈 is everyday.
+上下	左右	Both mean "about" after a number. 左右 is more common, and only 左右 works with clock times (八点左右).	one way
+将要	即将	They mean the same. 即将 is more formal and written.
+晚饭	晚餐	They mean the same. 晚餐 is more formal and written.
+即使	哪怕	They mean the same. 哪怕 is more spoken and a little stronger.
+不得不	只好	Both mean "have no choice but to". 不得不 stresses being forced; 只好 is settling for the only option.
+有意思	有趣	They mean the same. 有趣 is a little more written.
+不用	不必	They mean the same. 不必 is a little more formal.
+赶紧	赶快	They mean the same. 赶快 is often used to tell someone to hurry.
+旅游	旅行	Both mean "to travel". 旅游 is sightseeing for fun; 旅行 is any trip.
+与	跟	Both mean "with, and". 与 is written; only 跟 also means "follow" (跟我来).	one way

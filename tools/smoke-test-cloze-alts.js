@@ -77,6 +77,13 @@ const check = (ok, msg) => { console.log((ok ? 'ok   ' : 'FAIL ') + msg); if (!o
     check(a.own.ok && !a.own.note && !a.other.ok, 'the card\'s own answer is still plain right, and 怎么 alone is still not');
     const opts = await p3.evaluate(() => (window.SHANLU_CONFUSERS.same || []).some((g) => g.indexOf('怎样') >= 0 && g.indexOf('怎么样') >= 0));
     check(opts, '怎样 and 怎么样 are a same-meaning pair (never a wrong answer for each other)');
+    // a "one way" pair: 以后 is right on the 之后 card, but 之后 is not right on the 以后 card (以后我想去中国 needs 以后)
+    const w = await p3.evaluate(() => {
+      const T = window.shanlu.testApi; const card = (zh, py, en) => ({ type: 'type', exp: { zh, py }, accepts: [], sayEn: en });
+      return { fwd: T.checkTyped(card('之后', 'zhīhòu', 'after'), 'yi3hou4'), back: T.checkTyped(card('以后', 'yǐhòu', 'after; later'), '之后') };
+    });
+    check(w.fwd.ok && /Also right: 以后 \(yǐhòu\)/.test(w.fwd.note), 'one way: 以后 typed on the 之后 card is right (' + w.fwd.note + ')');
+    check(!w.back.ok, '... but 之后 typed on the 以后 card is not');
     await ctx.close();
   }
   await browser.close(); server.close();

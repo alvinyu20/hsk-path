@@ -1,0 +1,146 @@
+1 | 是 | They mean the same; 时常 is a little more formal/written.
+2 | 是 | They mean the same; 时常 is a little more formal/written.
+3 | 是 | They mean the same; 时常 is a little more formal/written.
+4 | 是 | Both mean "just now"; 刚刚 is a little more emphatic/spoken.
+5 | 否 | 刚才 is a time word; 刚刚 is an adverb before a verb.
+6 | 是 | They mean the same; 曾 is more written/concise.
+7 | 是 | They mean the same; 仍 is more written/concise.
+8 | 是 | They mean the same; 依然 emphasizes "as before" and is more written.
+9 | 是 | They mean the same; 依然 is more written/emphatic "as before".
+10 | 否 | 忽然 is adverb only; 突然 can also be an adjective (很突然).
+11 | 是 | They mean the same; 立刻 is a little more formal/emphatic.
+12 | 是 | They mean the same; 立即 is more written/formal.
+13 | 是 | They mean the same; 立即 is more written/formal.
+14 | 是 | They mean the same; 假如 is a little more formal/hypothetical.
+15 | 是 | They mean the same; 假如 is more formal/written, 要是 is spoken.
+16 | 是 | They mean the same; 但 is more concise/written.
+17 | 是 | They mean the same; 可是 is more spoken/emphatic, 但 is neutral.
+18 | 是 | They mean the same; 不过 is softer/more conversational.
+19 | 是 | They mean the same; 然而 is more formal/written.
+20 | 是 | They mean the same; 或 is more written/concise.
+21 | 是 | They mean the same; 接着 emphasizes immediately following/continuing.
+22 | 否 | 最后 can mean "last" before nouns; 最终 means "in the end/final outcome".
+23 | 是 | They mean the same; 之前 is a little more formal.
+24 | 是 | They mean the same; 之后 is a little more formal.
+25 | 否 | 究竟 is mostly for questions; 到底 can also mean "to the end".
+26 | 否 | 一定 can mean "must"; 肯定 means "certainly/sure".
+27 | 否 | 可能 also means "possible/possibility"; 也许 is only adverb "perhaps".
+28 | 否 | 或许 is adverb/formal; 可能 also means "possible/possibility".
+29 | 否 | 大概 can mean "probably"; 大约 is mainly "approximately" before numbers.
+30 | 是 | They mean the same; 似乎 is more written/formal.
+31 | 否 | 更加 is formal and usually before longer words; 更 works with single-character adjectives.
+32 | 是 | They mean the same; 总共 is a little more formal.
+33 | 否 | 所有 must precede a noun; 全部 can stand alone/adverb.
+34 | 否 | 别的 can stand alone; 其他 usually needs a noun or 的.
+35 | 否 | 另外 is adverbial "besides"; 另 means "another" before nouns/verbs.
+36 | 否 | 不要紧 also means "not serious"; 没关系 means "it doesn't matter".
+37 | 是 | They mean the same; 抱歉 is a little more formal.
+38 | 否 | 不好意思 also means embarrassed/shy; 对不起 is an apology.
+39 | 否 | 不好意思 also means embarrassed; 抱歉 is a more formal apology.
+40 | 否 | 遇见 usually people; 遇到 can also encounter problems/situations.
+41 | 是 | They mean the same; 碰见 is more colloquial/spoken.
+42 | 否 | 碰见 usually people; 遇到 can also be situations/problems.
+43 | 否 | 睡觉 is the separable activity/go to bed; 睡 is the bare verb with duration/complements.
+44 | 否 | 学 can mean learn/imitate and is colloquial; 学习 can be a noun/formal.
+45 | 否 | 考试 is noun and verb; 考 is verb only.
+46 | 是 | They mean the same; 拍照 is more common today.
+47 | 否 | 网络 can mean any network; 互联网 specifically the Internet.
+48 | 否 | 表 is ambiguous (watch/table/chart); 手表 specifically wristwatch.
+49 | 否 | 站 also means "to stand"; 车站 is the station/stop.
+50 | 是 | They mean the same; 洗手间 is more polite.
+51 | 是 | They mean the same; 卫生间 is more polite.
+52 | 是 | They mean the same; 卫生间 is a little more formal.
+53 | 否 | 作业 is assigned homework; 功课 can mean all schoolwork/lessons.
+54 | 否 | 国 is bound in compounds; 国家 is the standalone word.
+55 | 否 | 左 is used before nouns/compounds; 左边 is the side/location.
+56 | 否 | 右 is used before nouns/compounds; 右边 is the side/location.
+57 | 是 | They mean the same; 早晨 is a little more written/early.
+58 | 是 | They mean the same; 角 is more formal/written for money, 毛 is colloquial.
+59 | 否 | 伤心 is stronger/deeper (heartbroken); 难过 is general sad/upset.
+60 | 否 | 怕 also means worry/perhaps; 害怕 is just "afraid".
+61 | 否 | 喜爱 is stronger/more formal than 喜欢.
+62 | 是 | They mean the same; 开心 is a little more colloquial.
+63 | 否 | 快乐 is for lasting happiness/wishes; 高兴 is glad about something now.
+64 | 否 | 快乐 is more for wishes/lasting happiness; 开心 is everyday mood.
+65 | 否 | 美丽 is written/literary; 漂亮 is everyday and can mean "well done".
+66 | 否 | 感觉 can be a noun/physical feeling; 觉得 is "think/feel that".
+67 | 否 | 感到 is used with feelings/states; 觉得 is for opinions.
+68 | 否 | 认为 is more formal/reasoned; 觉得 also means physically feel.
+69 | 否 | 感觉 can be a noun "feeling"; 感到 is a verb used with feelings.
+70 | 否 | 感觉 is feeling/sensing; 认为 is opinion/judgment.
+71 | 否 | 感到 is feel (emotion/state); 认为 is think/consider.
+72 | 否 | 懂 means understand/know (language/skill); 明白 means understand/realize clearly.
+73 | 否 | 帮助 can be a noun/formal; 帮 is verb/colloquial.
+74 | 否 | 屋子 can mean room or house (colloquial); 房间 specifically a room.
+75 | 否 | 饭店 can also mean hotel in names; 餐厅 is restaurant/dining hall.
+76 | 是 | They mean the same; 饭馆 is smaller/more everyday.
+77 | 是 | They mean the same; 店 is shorter/more colloquial and often in compounds.
+78 | 否 | 目前 is formal "currently" for situations; 现在 is general "now".
+79 | 否 | 如今 means "nowadays/these days"; 现在 is general "now".
+80 | 否 | 目前 = currently (formal); 如今 = nowadays/these days.
+81 | 否 | 姓名 is formal full name; 名字 is everyday name.
+82 | 是 | They mean the same; 父亲 is more formal/written, 爸爸 is everyday.
+83 | 是 | They mean the same; 母亲 is more formal/written, 妈妈 is everyday.
+84 | 否 | 太太 can mean Mrs/lady; 妻子 specifically wife.
+85 | 否 | 太太 can mean lady/Mrs; 老婆 only casual "wife".
+86 | 否 | 先生 also means Mr/sir; 丈夫 specifically husband.
+87 | 否 | 先生 means Mr/sir (and husband); 老公 only casual "husband".
+88 | 否 | 有些 also means "some" before nouns; 有点儿 is adverb "a bit".
+89 | 否 | 有些 often means "some (of them)" or "somewhat"; 一些 is "some/a few".
+90 | 否 | 怎么 can mean "why"; 怎样 asks "how/what kind".
+91 | 否 | 游 is the bare verb with complements/duration; 游泳 is the activity/sport.
+92 | 否 | 里 must follow a noun; 里面 can stand alone.
+93 | 否 | 里头 can stand alone and is colloquial; 里 must follow a noun.
+94 | 否 | 出 is used with a place/object (出门); 出去 can stand alone.
+95 | 否 | 外出 is formal and stands alone; 出 needs a place/object.
+96 | 否 | 大约 comes before the number; 左右 comes after it.
+97 | 否 | 上下 follows a number; 大约 precedes it.
+98 | 是 | They mean the same; 上下 is a little more formal/limited, both after numbers.
+99 | 否 | 快要 is spoken and usually takes 了; 将要 is written and doesn't need 了.
+100 | 否 | 快要 is spoken and takes 了; 即将 is formal/written.
+101 | 是 | They mean the same; 即将 is more formal/written.
+102 | 否 | 根据 is based on facts/information; 按照 follows rules/plans.
+103 | 否 | 据 is written and used with sources (据报道); 根据 is general.
+104 | 否 | 按照 follows rules/plans; 据 cites a source.
+105 | 是 | They mean the same; 准确 is more formal.
+106 | 否 | 全部 can modify nouns; 全都 is an adverb before verbs/adjectives.
+107 | 否 | 全都 is an adverb before verbs; 所有 modifies nouns.
+108 | 否 | 到来 is for events/times; 到达 is for reaching a place.
+109 | 否 | 请求 asks for help/favor; 询问 asks for information.
+110 | 否 | 一边 pairs with 一边 for simultaneous actions; 同时 means "at the same time/also".
+111 | 否 | 无聊 can mean "bored"; 没意思 means "not interesting".
+112 | 否 | 细心 describes a careful nature; 仔细 describes being thorough in an action.
+113 | 否 | 继续 is continue an action; 持续 is last/continue over time.
+114 | 是 | They mean the same; 晚餐 is more formal/written.
+115 | 否 | 商量 is informal talk to decide together; 讨论 is formal discussion of a topic.
+116 | 否 | 赚 can mean make a profit; 挣 is earn by working (colloquial).
+117 | 否 | 效果 is result/how well it works; 作用 is function/role/effect.
+118 | 是 | They mean the same; 哪怕 is more colloquial/emphatic.
+119 | 否 | 优秀 is for people/work; 优良 is for quality/tradition.
+120 | 否 | 激动 can mean emotionally moved/agitated; 兴奋 is happy excitement/energy.
+121 | 否 | 解释 clarifies meaning/why; 说明 makes clear/shows (also noun "instructions").
+122 | 否 | 完 is a result complement after a verb; 完成 is a full verb.
+123 | 否 | 幸福 is lasting happiness/a happy life; 高兴 is glad about something now.
+124 | 否 | 愉快 describes a pleasant time/experience; 高兴 is glad now.
+125 | 否 | 快乐 is for wishes/happiness; 幸福 is a happy life/lasting happiness.
+126 | 否 | 快乐 is standard in wishes; 愉快 describes a pleasant time/experience.
+127 | 否 | 幸福 is happiness/a happy life; 愉快 is a pleasant time/experience.
+128 | 是 | They mean the same; 只好 is a bit more "just have to/reluctantly".
+129 | 否 | 想法 is a thought/opinion; 主意 is an idea/plan for action.
+130 | 是 | They mean the same; 有趣 is a little more written.
+131 | 是 | They mean the same; 男性 is more formal.
+132 | 是 | They mean the same; 女性 is more formal.
+133 | 否 | 管 is colloquial "mind/take care of"; 管理 is formal "manage/run".
+134 | 是 | They mean the same; 不必 is a little more formal.
+135 | 否 | 新闻 is news reports/media; 消息 is a piece of news/message.
+136 | 否 | 获得 is for prizes/success; 获取 is for information/data.
+137 | 否 | 获得 is for awards/things gained; 取得 is for results/progress.
+138 | 否 | 获取 is for information/data; 取得 is for results/progress.
+139 | 否 | 按时 means at the scheduled time (do regularly); 准时 means punctual/not late.
+140 | 是 | They mean the same; 赶快 is often used in commands, both mean hurry.
+141 | 否 | 原因 is cause (why it happened); 理由 is justification/reason for an action.
+142 | 否 | 记得 means "remember" (state); 记 is "memorize/note down".
+143 | 否 | 尊敬 is for people older/above; 尊重 is broader (rights, opinions, people).
+144 | 否 | 参加 is join an event/group; 参与 is be involved in a plan/project.
+145 | 是 | They mean the same; 旅行 is a bit more general/journey.
+146 | 是 | They mean the same; 与 is more written/formal.
