@@ -162,7 +162,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
       const st = await page.evaluate(() => { const pl = window.shanlu.state.pl; const s = pl.steps[pl.i]; return { zh: s.zh, opts: s.opts }; });
       await page.locator('.q-card .opt').nth(st.opts.indexOf(st.zh)).click(); await page.locator('.fb button:has-text("Continue")').click();
     }
-    await page.evaluate(() => { window.shanlu.go('review'); window.shanlu.reviewMore(); });
+    // Path words come back in Review the next day (lrn[zh].nb); move that into the past, as if it were tomorrow
+    await page.evaluate(() => { const a = window.shanlu; const lrn = {}; Object.keys(a.state.lrn).forEach(z => { lrn[z] = Object.assign({}, a.state.lrn[z], { nb: Date.now() - 1000 }); }); a.setState({ lrn }); a.go('review'); a.reviewMore(); });
     // go through cards until the first typed question
     let guard = 0;
     while (guard++ < 40) {
