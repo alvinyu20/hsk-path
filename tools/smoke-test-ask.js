@@ -140,7 +140,7 @@ const fakeAi = () => {
       check((await admin('/api/admin/ask')).answers[0].bad === 1, '...and the shared answer is no longer handed out');
       // the AI says the card is wrong: queued on its own
       await B2.page.fill('.ask-inp', 'Is the card wrong?'); await B2.page.keyboard.press('Enter');
-      await B2.page.waitForFunction(() => /review list/.test((document.querySelector('.ask-flag-s') || {}).textContent || ''));
+      await B2.page.waitForFunction(() => /^(Sent|Could not)/.test((document.querySelector('.ask-flag-s') || {}).textContent || ''));   // not "Sending it to the review list…" (the send is still on its way; a slow WebKit run checked too early)
       open = (await admin('/api/admin/reports')).reports;
       check(open.length === 2 && open[1].why === 'ai' && open[1].note.includes('should say hello'), 'when the AI thinks the card is wrong, it goes on the queue by itself');
       check(/Sent to Alvin.s review list/.test((await B2.page.locator('.ask-flag-s').textContent()).replace(/\s+/g, ' ')), '...and the sheet says so');   // (textContent: WebKit's innerText broke the line)
