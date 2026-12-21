@@ -1233,8 +1233,11 @@
   const pyOk = (typed, z) => comparePinyin(typed, BANK[z].py, tonesOptional()).ok || (!!NEUTRAL_ALT[z] && comparePinyin(typed, NEUTRAL_ALT[z], tonesOptional()).ok);   // also with the characters' own tones (data/neutral-alt.js)
   // a typed answer that is right on another word's card too (content/also-right.tsv via data/confusers.js `also`): full marks, or Hard with a wrong tone
   const alsoRight = (q, typed) => {
+    const meaningCard = !!q.sayEn && q.type !== 'cloze';   // the card shows just the English (Say it); "Type the pinyin" cards show the word itself, so another word is never right there
+    if (!meaningCard && q.type !== 'cloze') return null;
     const list = (CONF.also || {})[bareZh(q.exp.zh)] || [];
-    for (const [w, note, wpy] of list) {
+    for (const [w, note, wpy, only] of list) {
+      if (only === 'm' && !meaningCard) continue;   // "meaning cards" pairs (回 / 回去): the grammar differs, so Fill it gaps stay strict
       const py = String(wpy || (BANK[w] && BANK[w].py) || '').split('/')[0].trim();   // the other word may be on another level's page (not in BANK)
       const ask = q.exp.zh + ' (' + q.exp.py.split('/')[0].trim() + ')';
       const c = py ? comparePinyin(typed, py, tonesOptional()) : { ok:false };

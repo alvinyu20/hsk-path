@@ -1,5 +1,5 @@
 # Typed answers that count as right for another word's card (since 17 Dec), because the two are used the same way at this level.
-# Columns: word, other word, note (plain English, shown after "Also right: other (pinyin)."). Each line works both ways, unless a 4th column says "one way": then only the first word's card takes the second (its sentences don't all fit the other way).
+# Columns: word, other word, note (plain English, shown after "Also right: other (pinyin)."). Each line works both ways, unless a 4th column says "one way" (then only the first word's card takes the second: its sentences don't all fit the other way) or "meaning cards" (only the first word's card, and only on cards that show just the English; Fill it gaps stay strict).
 # Checked by tools/build-confusers.py (both words must be on the HSK 1-5 lists); the pair also never shows up as wrong answers for each other.
 怎样	怎么样	They mean the same. 怎样 is a little more formal; 怎么样 is the everyday one (and only 不怎么样 means "not great").
 # DeepSeek round of 17 Dec (review/chinese-ai-new-items/also-right-1-of-1.md, reply in also-right-reply.txt), each checked against every example sentence on both cards
@@ -48,3 +48,99 @@
 赶紧	赶快	They mean the same. 赶快 is often used to tell someone to hurry.
 旅游	旅行	Both mean "to travel". 旅游 is sightseeing for fun; 旅行 is any trip.
 与	跟	Both mean "with, and". 与 is written; only 跟 also means "follow" (跟我来).	one way
+# DeepSeek round of 21 Dec (review/chinese-ai-new-items/meaning-cards-1-of-1.md, reply in meaning-cards-reply.txt): right only on cards that show just the English, because the grammar differs (回 takes a place: 回家; 回去 stands alone)
+回	回去	回去 is "go back (there)" and stands alone (我回去了); 回 takes a place: 回家.	meaning cards
+出	出去	出去 is "go out" and stands alone; 出 takes a place or thing: 出门, 出国.	meaning cards
+出	出来	出来 is "come out" (toward the speaker); 出 takes a place or thing: 出门.	meaning cards
+出	出门	出门 is "go out, leave home"; 出 takes a place or thing: 出国.	meaning cards
+进	进去	进去 is "go in" and stands alone; 进 takes a place: 进教室.	meaning cards
+进	进来	进来 is "come in" (toward the speaker); 进 takes a place: 进教室.	meaning cards
+起	起来	起来 is "get up, stand up" and stands alone; 起 is mostly in words like 起床.	meaning cards
+睡	睡觉	睡觉 is "go to bed, sleep" as an activity; 睡 is the verb with a time or result: 睡八个小时.	meaning cards
+游	游泳	游泳 is swimming as an activity; 游 is the verb with how or how far: 游了一千米.	meaning cards
+跑	跑步	跑步 is running as exercise; 跑 is the verb with where or how: 跑过去.	meaning cards
+走	走路	走路 is "walk (on foot)"; 走 also means "go" or "leave".	meaning cards
+说	说话	说话 is "talk, speak" on its own; 说 takes what is said: 说汉语.	meaning cards
+见	见面	见面 is "meet (each other)": 我们见面吧; 见 takes a person: 见朋友.	meaning cards
+见	看见	看见 is "see, catch sight of"; 见 also means "meet".	meaning cards
+帮	帮忙	帮忙 is "help out, do a favor" on its own; 帮 takes a person: 帮我.	meaning cards
+帮	帮助	帮助 is a little more formal and is also the noun "help"; 帮 is the everyday verb.	meaning cards
+学	学习	学习 is "study" and is a little more formal; 学 is the everyday "learn": 学汉语.	meaning cards
+考	考试	考试 is "exam" or "take an exam" on its own; 考 takes a subject or result: 考数学.	meaning cards
+练	练习	练习 is "practise" and also "exercise" (the noun); 练 is the short verb.	meaning cards
+读	阅读	阅读 is "read" (more written); 读 also means "read aloud" or "study".	meaning cards
+记	记得	记得 is "remember, still know"; 记 is more "memorize, note down".	meaning cards
+懂	懂得	懂得 is "understand, know (how)", a little more formal; 懂 is the everyday word.	meaning cards
+完	完成	完成 is "complete (a task)" as a full verb; 完 comes after a verb: 做完.	meaning cards
+选	选择	选择 is "choose" and also "choice" (the noun); 选 is the short everyday verb.	meaning cards
+试	尝试	尝试 is "try, attempt" (more formal); 试 is the everyday "try".	meaning cards
+停	停止	停止 is "stop" (formal); 停 is everyday and also means "park".	meaning cards
+受	受到	受到 is "receive, be given" (praise, care); 受 also means "suffer".	meaning cards
+丢	丢失	丢失 is "lose, be lost" (formal); 丢 is everyday and also means "throw away".	meaning cards
+变	改变	改变 is "change (something)"; 变 is "become different" on its own.	meaning cards
+发	发送	发送 is "send" for messages, files and email; 发 is the short everyday verb.	meaning cards
+关	关闭	关闭 is "close, shut down" (formal); 关 is everyday and also means "turn off".	meaning cards
+留	留下	留下 is "leave behind, stay" with a result; 留 is the short verb.	meaning cards
+修	修理	修理 is "repair"; 修 is the short spoken verb.	meaning cards
+缺	缺少	缺少 is "lack, be short of"; 缺 is the short verb.	meaning cards
+赢	赢得	赢得 takes what is won: 赢得比赛; 赢 can stand alone: 我们赢了.	meaning cards
+演	表演	表演 is "perform" and also "a show"; 演 is "act, play (a part)".	meaning cards
+找	寻找	寻找 is "look for" in written Chinese; 找 is the everyday word.	meaning cards
+住	居住	居住 is "reside" (formal); 住 is the everyday "live, stay".	meaning cards
+国	国家	国家 is the full word "country"; 国 is mostly inside words like 中国, 出国.	meaning cards
+词	词语	词语 is "word, term" (more written); 词 is the everyday word.	meaning cards
+图	图片	图片 is "picture, image"; 图 also means "chart, diagram".	meaning cards
+事	事情	事情 is the full word "matter, thing"; 事 is shorter and common in set phrases: 有事.	meaning cards
+时	时候	时候 is "time, moment" (什么时候); 时 is shorter and more written.	meaning cards
+时	时间	时间 is "time" (an amount, free time); 时 is shorter and more written.	meaning cards
+河	河流	河流 is "river(s)" (more formal); 河 is the everyday word.	meaning cards
+市	城市	城市 is "city" (the full word); 市 is the city as a unit: 北京市.	meaning cards
+店	商店	商店 is "shop" (the full word); 店 is shorter and often in words: 书店.	meaning cards
+夜	夜晚	夜晚 is "night, evening" (written); 夜 is the short word.	meaning cards
+里	里面	里面 is "inside" and stands alone; 里 follows a noun: 房间里.	meaning cards
+里	里头	里头 is "inside" (casual) and stands alone; 里 follows a noun: 房间里.	meaning cards
+左	左边	左边 is "the left (side)" and stands alone; 左 goes before a noun: 左手.	meaning cards
+右	右边	右边 is "the right (side)" and stands alone; 右 goes before a noun: 右手.	meaning cards
+上	上面	上面 is "on top, above" and stands alone; 上 follows a noun: 桌子上.	meaning cards
+前	前面	前面 is "in front" and stands alone; 前 is shorter: 门前, 三天前.	meaning cards
+后	后面	后面 is "behind" and stands alone; 后 is shorter: 门后, 三天后.	meaning cards
+静	安静	安静 is "quiet" (everyday); 静 is the short written word.	meaning cards
+怪	奇怪	奇怪 is "strange" (the full word); 怪 is spoken and also means "blame".	meaning cards
+鲜	新鲜	新鲜 is "fresh" (the full word); 鲜 is short and also "tasty" (fish, soup).	meaning cards
+急	着急	着急 is "anxious, worried, in a hurry"; 急 is short and also means "urgent".	meaning cards
+更	更加	更加 is "even more", more written and before longer words; 更 is everyday.	meaning cards
+总	总是	总是 is "always" (the full word); 总 is shorter.	meaning cards
+共	总共	总共 is "altogether"; 共 is the short written word.	meaning cards
+必	必须	必须 is "must, have to" (the full word); 必 is short and written.	meaning cards
+需	需要	需要 is "need" (the full word); 需 is short and written.	meaning cards
+够	足够	足够 is "enough, sufficient"; 够 is everyday and also means "reach".	meaning cards
+全	全部	全部 is "all, the whole"; 全 is shorter: 全家, 全国.	meaning cards
+都	全都	全都 is "all, without exception", a stronger 都.	meaning cards
+准	准确	准确 is "accurate, exact"; 准 is short, spoken and also means "on time".	meaning cards
+快	快速	快速 is "fast, rapid" (formal, before a verb or noun); 快 is everyday.	meaning cards
+多	许多	许多 is "many, a lot of" (a little written, before a noun); 多 is everyday.	meaning cards
+男	男性	男性 is "male, men" (formal noun); 男 goes before a noun: 男老师.	meaning cards
+女	女性	女性 is "female, women" (formal noun); 女 goes before a noun: 女老师.	meaning cards
+据	根据	根据 is "according to, based on"; 据 is the short written form: 据说.	meaning cards
+按	按照	按照 is "according to (a plan, rules)"; 按 is shorter and also means "press".	meaning cards
+黑	黑色	黑色 is "black" (the colour); 黑 is shorter and also means "dark".	meaning cards
+问	询问	询问 is "ask, enquire" (formal, for information); 问 is everyday.	meaning cards
+所有	全部	全部 can stand alone (我全部吃了); 所有 goes before a noun: 所有的人.	meaning cards
+全部	所有	所有 goes before a noun: 所有的人; 全部 can also stand alone.	meaning cards
+别的	其他	其他 is "other, the rest" (a little formal); 别的 is spoken.	meaning cards
+其他	别的	别的 is "other, else" (spoken); 其他 is a little more formal.	meaning cards
+另	另外	另外 is also "besides, in addition"; 另 is only "another" (另一个).	meaning cards
+全部	全都	全都 goes before a verb (我们全都去); 全部 can also go before a noun or stand alone.	meaning cards
+全都	全部	全部 can go before a noun or stand alone; 全都 goes before a verb (我们全都去).	meaning cards
+可能	也许	也许 is "perhaps"; 可能 also means "possible".	meaning cards
+也许	可能	可能 is "maybe" and also means "possible"; 也许 is only "perhaps".	meaning cards
+大概	大约	大约 is "about" before a number (大约十个); 大概 is also "probably".	meaning cards
+大约	大概	大概 is "probably, roughly"; 大约 is mostly "about" before a number.	meaning cards
+快要	将要	将要 is "about to" (written); 快要 is spoken and often ends with 了.	meaning cards
+将要	快要	快要 is spoken and often ends with 了 (快要下雨了); 将要 is written.	meaning cards
+快要	即将	即将 is "about to" (formal, written); 快要 is spoken and often ends with 了.	meaning cards
+即将	快要	快要 is spoken and often ends with 了 (快要下雨了); 即将 is formal.	meaning cards
+左右	大约	大约 goes before the number (大约十点); 左右 goes after it (十点左右).	meaning cards
+大约	左右	左右 goes after the number (十点左右); 大约 goes before it (大约十点).	meaning cards
+一定	肯定	肯定 is "certainly, sure"; 一定 also means "must".	meaning cards
+肯定	一定	一定 is "certainly" and also "must"; 肯定 is "sure, definitely".	meaning cards

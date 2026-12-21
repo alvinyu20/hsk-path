@@ -84,6 +84,19 @@ const check = (ok, msg) => { console.log((ok ? 'ok   ' : 'FAIL ') + msg); if (!o
     });
     check(w.fwd.ok && /Also right: 以后 \(yǐhòu\)/.test(w.fwd.note), 'one way: 以后 typed on the 之后 card is right (' + w.fwd.note + ')');
     check(!w.back.ok, '... but 之后 typed on the 以后 card is not');
+    // "meaning cards" pairs (21 Dec): 回去 is right on the 回 card that shows the English, not in a Fill it gap; no pair counts on "Type the pinyin" cards
+    const m = await p3.evaluate(() => {
+      const T = window.shanlu.testApi;
+      const say = { type: 'type', exp: { zh: '回', py: 'huí' }, accepts: [], sayEn: 'to go back, to return' };
+      const gap = { type: 'cloze', exp: { zh: '回', py: 'huí' }, accepts: [], cl: [] };
+      const pyCard = { type: 'type', exp: { zh: '怎样', py: 'zěnyàng' }, accepts: [] };
+      return { say: T.checkTyped(say, 'hui2qu4'), sayBack: T.checkTyped({ type: 'type', exp: { zh: '回去', py: 'huíqù' }, accepts: [], sayEn: 'to go back (there; can stand alone)' }, '回去'),
+        gap: T.checkTyped(gap, '回去'), py: T.checkTyped(pyCard, 'zen3meyang4'), gapZy: T.checkTyped({ type: 'cloze', exp: { zh: '怎样', py: 'zěnyàng' }, accepts: [], cl: [] }, '怎么样') };
+    });
+    check(m.say.ok && /Also right: 回去 \(huíqù\)/.test(m.say.note) && /回家/.test(m.say.note), 'meaning cards: 回去 on the English card for 回 is right (' + m.say.note + ')');
+    check(!m.gap.ok, '... but not in a Fill it gap for 回 (我六点___家)');
+    check(!m.py.ok, 'no also-right pair counts on a "Type the pinyin" card (怎么样 for the shown 怎样)');
+    check(m.gapZy.ok, '... while a both-ways pair still counts in a Fill it gap (怎么样 for 怎样)');
     await ctx.close();
   }
   await browser.close(); server.close();

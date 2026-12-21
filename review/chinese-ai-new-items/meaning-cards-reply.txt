@@ -1,0 +1,114 @@
+1 | 是 | 回去 = go back (there) and can stand alone; 回 takes a place (回家).
+2 | 否 | 回来 = come back (toward speaker), not go back.
+3 | 是 | 出去 = go out and can stand alone; 出 takes a place/object.
+4 | 是 | 出来 = come out (toward speaker); 出 takes a place/object.
+5 | 是 | 出门 = leave home/go out; 出 takes a place/object.
+6 | 是 | 进去 = go in and stands alone; 进 takes a place.
+7 | 是 | 进来 = come in (toward speaker); 进 takes a place.
+8 | 否 | 上去 only means go up, not on/above.
+9 | 否 | 下去 only means go down, not under/below.
+10 | 是 | 起来 = get up/stand up and can stand alone; 起 is used in compounds.
+11 | 否 | 起床 specifically means get out of bed; 起 is general rise/start.
+12 | 是 | 睡觉 = go to bed/sleep (separable activity); 睡 is the bare verb with duration/complements.
+13 | 是 | 游泳 = swim as activity/sport; 游 takes complements.
+14 | 是 | 跑步 = jog/run as activity; 跑 is bare verb with complements.
+15 | 是 | 走路 = walk on foot (activity); 走 also means leave/go.
+16 | 是 | 说话 = talk/speak (separable); 说 takes an object/quote.
+17 | 是 | 见面 = meet each other (separable); 见 takes a person.
+18 | 是 | 看见 = see (perceive); 见 also means meet.
+19 | 是 | 帮忙 = help/do a favor (separable); 帮 takes a person/action.
+20 | 是 | 帮助 = help (also noun), more formal; 帮 is colloquial verb.
+21 | 是 | 学习 = study/learn (also noun), more formal; 学 is colloquial.
+22 | 是 | 考试 = exam/take an exam (noun/verb); 考 is verb only.
+23 | 是 | 练习 = practise/exercise (noun); 练 is verb.
+24 | 是 | 阅读 = read (formal/written); 读 also read aloud/study.
+25 | 是 | 记得 = still remember; 记 = memorize/note down.
+26 | 是 | 懂得 = understand/know how; 懂 = general understand.
+27 | 是 | 完成 = complete a task (full verb); 完 is a result complement.
+28 | 是 | 选择 = choose/choice (noun); 选 is verb.
+29 | 是 | 尝试 = try/attempt (more formal); 试 = try/test.
+30 | 否 | 检查 = inspect/examine; 查 also means look up.
+31 | 是 | 停止 = stop/cease (formal); 停 also means park.
+32 | 否 | 收到 = receive something sent; 收 also collect/put away.
+33 | 是 | 受到 = receive/be given (praise/care); 受 also suffer.
+34 | 是 | 丢失 = lose/be lost (formal); 丢 also throw away.
+35 | 是 | 改变 = change/transform (often transitive); 变 = become different.
+36 | 否 | 改变 = transform/change; 改 also means correct.
+37 | 是 | 发送 = send a message/file/email; 发 also issue/send.
+38 | 是 | 关闭 = close/shut down (formal); 关 also turn off.
+39 | 是 | 留下 = leave behind/stay; 留 = leave/keep/stay.
+40 | 是 | 修理 = repair; 修 is colloquial repair.
+41 | 是 | 缺少 = lack/be short of; 缺 = lack/be short.
+42 | 是 | 赢得 takes an object (win a match/praise); 赢 can stand alone.
+43 | 是 | 表演 = perform/show; 演 = act/perform.
+44 | 是 | 寻找 = look for (written); 找 is everyday.
+45 | 是 | 居住 = reside (formal); 住 = live/stay.
+46 | 是 | 国 is bound in compounds; 国家 is the full word.
+47 | 否 | 汽车 specifically car; 车 can mean any vehicle.
+48 | 否 | 马路 is a traffic road/street; 路 is road/way.
+49 | 否 | 手表 specifically wristwatch; 表 also table/chart.
+50 | 否 | 车站 is bus/train station; 站 also means stand.
+51 | 是 | 词语 = word/term (written); 词 = word.
+52 | 是 | 图片 = picture/image; 图 also chart/diagram.
+53 | 否 | 身体 = body/health; 身 also on one's person.
+54 | 是 | 事情 = matter/thing; 事 is often in compounds.
+55 | 是 | 时候 = time/moment (什么时候); 时 is written/compounds.
+56 | 是 | 时间 = time/free time; 时 is written/compounds.
+57 | 否 | 梦想 = dream/ambition; 梦 = dream in sleep.
+58 | 是 | 河流 = river/rivers (formal); 河 is everyday.
+59 | 否 | 花园 = garden; 园 also park in compounds.
+60 | 否 | 公园 = park; 园 also garden in compounds.
+61 | 是 | 城市 = city/town (full word); 市 is administrative/compounds.
+62 | 是 | 商店 = shop; 店 is shorter/compounds.
+63 | 否 | 球队 = ball-game team; 队 also line/team.
+64 | 否 | 数字 = number/digit; 数 is mathematical number.
+65 | 是 | 夜晚 = night/evening (written); 夜 = night.
+66 | 是 | 里面 can stand alone; 里 must follow a noun.
+67 | 是 | 里头 is casual/spoken and can stand alone; 里 follows a noun.
+68 | 是 | 左边 = left side/location; 左 is used before nouns/compounds.
+69 | 是 | 右边 = right side/location; 右 is used before nouns/compounds.
+70 | 是 | 上面 can stand alone; 上 follows a noun.
+71 | 是 | 前面 = in front; 前 = front/before.
+72 | 是 | 后面 = behind; 后 = back/after.
+73 | 是 | 安静 = quiet/peaceful; 静 = quiet/still (written).
+74 | 是 | 奇怪 = strange/odd; 怪 also means blame.
+75 | 是 | 新鲜 = fresh; 鲜 = fresh/tasty (fish/soup).
+76 | 是 | 着急 = anxious/worried/in a hurry; 急 = urgent/anxious.
+77 | 是 | 更加 is formal before longer words; 更 is general.
+78 | 是 | 总是 = always; 总 = always/anyway.
+79 | 是 | 总共 = altogether/in all; 共 is formal/written.
+80 | 是 | 必须 = must/have to; 必 is written must/certainly.
+81 | 是 | 需要 = need/require; 需 is written.
+82 | 是 | 足够 = enough/sufficient; 够 = enough/reach.
+83 | 是 | 全部 = all/whole; 全 = whole/all.
+84 | 是 | 全都 = all without exception; 都 = all/both.
+85 | 是 | 准确 = accurate/exact; 准 = accurate/on time.
+86 | 是 | 快速 = fast/rapid (formal); 快 = fast/soon.
+87 | 是 | 许多 = many/a lot (written); 多 = many/much.
+88 | 是 | 男性 = male/men (formal); 男 is before a noun.
+89 | 是 | 女性 = female/women (formal); 女 is before a noun.
+90 | 是 | 根据 = according to facts; 据 is written at start/source.
+91 | 是 | 按照 = according to plan/rules; 按 also means press.
+92 | 是 | 黑色 = black (color); 黑 = black/dark.
+93 | 否 | 白色 = white; 白 here means in vain/for nothing.
+94 | 是 | 询问 = enquire (formal); 问 = ask.
+95 | 是 | 全部 = all/whole; 所有 must precede a noun.
+96 | 是 | 所有 = all before a noun; 全部 can stand alone.
+97 | 是 | 其他 = other/rest; 别的 = other/else (spoken).
+98 | 是 | 别的 = other/else (spoken); 其他 = other/rest.
+99 | 是 | 另外 = besides/in addition/another; 另 = another/other.
+100 | 是 | 另 = another/other; 另外 = besides/in addition/another.
+101 | 是 | 全都 = all without exception (adverb); 全部 can modify a noun/stand alone.
+102 | 是 | 全部 can modify a noun/stand alone; 全都 is an adverb before verbs.
+103 | 是 | 也许 = perhaps/maybe; 可能 also means possible/possibility.
+104 | 是 | 可能 also means possible/possibility; 也许 = perhaps/maybe.
+105 | 是 | 大约 = about before a number; 大概 = probably/roughly.
+106 | 是 | 大概 = probably/roughly; 大约 = about before a number.
+107 | 是 | 快要 = spoken and often with 了; 将要 = written.
+108 | 是 | 将要 = written; 快要 = spoken with 了.
+109 | 是 | 即将 = formal/written; 快要 = spoken with 了.
+110 | 是 | 快要 = spoken with 了; 即将 = formal/written.
+111 | 是 | 大约 comes before the number; 左右 comes after it.
+112 | 是 | 左右 comes after the number; 大约 comes before it.
+113 | 是 | 一定 = certainly/must; 肯定 = certainly/sure.
+114 | 是 | 肯定 = certainly/sure; 一定 = certainly/must.
