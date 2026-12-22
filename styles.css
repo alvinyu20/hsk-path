@@ -4320,7 +4320,7 @@ button.task2:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .nb-trg-i .formula{margin:0}
 .gm-row.gm-mix{border:1.5px dashed var(--amber);border-radius:14px;padding-left:12px;padding-right:12px}
 /* Write it (GR3): Say it, check yourself */
-.wr-tools{display:flex;justify-content:flex-start;margin-top:10px}
+.wr-tools{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:8px;margin-top:10px}
 .wr-mic{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:7px 14px 7px 10px;font:600 14.5px 'Source Sans 3',sans-serif;cursor:pointer}
 .wr-mic .ic{width:18px;height:18px}
 .wr-mic.on{border-color:var(--seal);color:var(--seal);animation:wrpulse 1.2s ease-in-out infinite}
@@ -4909,3 +4909,8 @@ button.gs:hover{background:rgba(192,57,43,.08)}
   .app.am .sp-sum .sp-lost .zh{font-size:20px}
 }
 .role-sum .sp-stats,.spr-sum .sp-stats{margin:6px 0 0}
+
+/* Start over (21 Dec): while recording, throw the take away and record again at once */
+.btn.mic-redo{display:inline-flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+.btn.mic-redo .ic{width:17px;height:17px;flex:none}
+.wr-tools .btn.mic-redo{border-radius:99px;padding:7px 14px 7px 10px;min-height:0;font:600 14.5px 'Source Sans 3',sans-serif}

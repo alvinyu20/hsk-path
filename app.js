@@ -234,7 +234,7 @@
       sayMine:res ? sayPath(res.curve) : '', sayModelPath:model ? sayPath(model) : (it ? sayIdeal(it.t) : ''), sayModelLabel:model ? 'Dashed: the recording' : 'Dashed: the tone shape',
       sayCut:res && res.cuts && res.cuts.length > 2 ? (10 + res.cuts[1] * 300).toFixed(1) : '', sayHasCut:!!(res && res.cuts && res.cuts.length > 2),
       sayStats:S.sayTotal ? S.sayRight + ' of ' + S.sayTotal + ' right' : '', hasSayStats:S.sayTotal > 0,
-      sayStart:app.sayStart, sayDone:app.sayDone, sayHear:app.sayHear, sayNextFn:app.sayNext, sayHearCls:S.playing === 'sayit' ? 'on' : ''
+      sayStart:app.sayStart, sayDone:app.sayDone, sayRedo:app.sayRedo, sayHear:app.sayHear, sayNextFn:app.sayNext, sayHearCls:S.playing === 'sayit' ? 'on' : ''
     };
   };
   const { scenarios:SCEN, phrases:PHRASES } = (ALL ? { scenarios:JOIN('SPEAK', 'scenarios'), phrases:JOIN('SPEAK', 'phrases') } : LV_DATA('SPEAK')) || { scenarios:[], phrases:[] };
@@ -4320,12 +4320,15 @@
       if (this.state.aiListen) { try { this.recog && this.recog.stop(); } catch (e) {} return; }
       const lastM = this.state.aim[this.state.aim.length - 1];
       const hint = lastM && lastM.who === 'ai' && lastM.sug && lastM.sug.open ? lastM.sug.zh : '';
-      let silence = null, cap = null, heard = false;
+      let silence = null, cap = null, heard = false, dropped = false;
       try {
         this.micPrep(); const r = new SR(); this.recog = r;
         r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 5;
         const done = () => { clearTimeout(silence); clearTimeout(cap); try { r.stop(); } catch (e) {} };
+        // Start over (21 Dec): this take is thrown away; its late result, error and end events change nothing (a new take may be running)
+        this.recogDrop = () => { dropped = true; clearTimeout(silence); clearTimeout(cap); try { r.abort(); } catch (e) {} };
         r.onresult = (e) => {
+          if (dropped) return;
           heard = true;
           let fin = '', interim = '', alts = [], finals = 0;
           for (let i = 0; i < e.results.length; i++) {
@@ -4336,12 +4339,12 @@
           clearTimeout(silence); const pm = micPause(); if (pm) silence = setTimeout(done, interim ? pm + 1200 : pm);   // stop on its own after a natural pause (not at all in tap mode)
         };
         r.onerror = (ev) => {
-          clearTimeout(silence); clearTimeout(cap);
+          clearTimeout(silence); clearTimeout(cap); if (dropped) return;
           const err = ev && ev.error;
           if (err === 'no-speech' || err === 'aborted') { this.setState({ aiListen:false }); return; }
           this.setState({ aiListen:false, aiErr:'The microphone did not work. Check the browser permission, or type instead.' });
         };
-        r.onend = () => { clearTimeout(silence); clearTimeout(cap); this.setState({ aiListen:false }); this.aiAutoSend(); };
+        r.onend = () => { clearTimeout(silence); clearTimeout(cap); if (dropped) return; this.setState({ aiListen:false }); this.aiAutoSend(); };
         this.setState({ aiListen:true, aiErr:'', aiAlts:[] });
         r.start();
         cap = setTimeout(done, micPause() ? 20000 : 60000);
@@ -4655,7 +4658,11 @@
             else { this.setState({ aiInput:text, asrBusy:false, aiAlts:[], aiErr:miss }); this.aiAutoSend(); }
           } catch (e) { this.setState({ asrBusy:false, [EK]:(e && e.message) || 'The recording could not be read.' }); }
         };
-        const stop = (byHand) => { if (stopped) return; stopped = true; manual = !!byHand; clearInterval(timer); finish(); };
+        const stop = (byHand) => {
+          if (stopped) return; stopped = true; clearInterval(timer);
+          if (byHand === 'drop') { release(); this.recStop = null; this.setState({ [LK]:false }); return; }   // Start over: nothing is sent
+          manual = !!byHand; finish();
+        };
         const timer = setInterval(() => {
           an.getFloatTimeDomainData(buf); let sum = 0; for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
           const now = Date.now();
@@ -4668,6 +4675,19 @@
       } catch (e) { release(); this.setState({ [LK]:false, [EK]:'The microphone could not start. Type instead.' }); }
     };
 
+    // Start over (21 Dec): throw the recording in progress away and record again at once (inside the tap, which phones need for the microphone)
+    aiRedo = () => {
+      if (!this.state.aiListen) return;
+      if (this.state.asrMode === 'alibaba') { if (this.recStop) this.recStop('drop'); }
+      else { if (this.recogDrop) this.recogDrop(); this.recogDrop = null; this.setState({ aiListen:false, aiInput:'', aiAlts:[] }); }
+      this.aiMic();
+    };
+    wrRedo = () => {
+      if (!this.state.wrListen || this.state.qchecked) return;
+      if (this.state.asrMode === 'alibaba') { if (this.recStop) this.recStop('drop'); }
+      else if (this.wrDrop) { const f = this.wrDrop; this.wrDrop = null; f(); }
+      this.wrMic();
+    };
     goVoice = () => this.go('voice');
     // Settings opens one row at a time; a row that opens is scrolled to the top if the rows above it moved
     setSec = (id) => {
@@ -6184,14 +6204,17 @@
       try {
         this.micPrep(); const r = new SR(); this.wrRecog = r; const before = (S.qtyped || '').trim();
         r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
-        let silence = null; const cap = setTimeout(() => { try { r.stop(); } catch (e) {} }, 20000);
+        let silence = null, dropped = false; const cap = setTimeout(() => { try { r.stop(); } catch (e) {} }, 20000);
+        // Start over: the words of this take come out of the box again (what was typed before it stays)
+        this.wrDrop = () => { dropped = true; clearTimeout(silence); clearTimeout(cap); try { r.abort(); } catch (e) {} if (this.wrRecog === r) this.wrRecog = null; this.setState({ wrListen:false, qtyped:before }); };
         r.onresult = (e) => {
+          if (dropped) return;
           let t = ''; for (let i = 0; i < e.results.length; i++) if (e.results[i][0]) t += e.results[i][0].transcript;
           if (!this.state.qchecked) this.setState({ qtyped:(before ? before + ' ' : '') + t });
           clearTimeout(silence); const pm = micPause(); if (pm) silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, pm);
         };
-        r.onerror = (ev) => { const err = ev && ev.error; if (err !== 'no-speech' && err !== 'aborted') this.setState({ qerr:'The microphone did not work. Check the browser permission, or type instead.' }); };
-        r.onend = () => { clearTimeout(silence); clearTimeout(cap); this.wrRecog = null; this.setState({ wrListen:false }); };
+        r.onerror = (ev) => { const err = ev && ev.error; if (dropped) return; if (err !== 'no-speech' && err !== 'aborted') this.setState({ qerr:'The microphone did not work. Check the browser permission, or type instead.' }); };
+        r.onend = () => { clearTimeout(silence); clearTimeout(cap); if (dropped) return; this.wrRecog = null; this.wrDrop = null; this.setState({ wrListen:false }); };
         this.setState({ wrListen:true, qerr:'' });
         r.start();
       } catch (e) { this.setState({ wrListen:false, qerr:'The microphone could not start. Type instead.' }); }
@@ -6357,16 +6380,20 @@
       const SR = window.webkitSpeechRecognition || window.SpeechRecognition;
       if (!SR) { this.spkPut(ctx, { st:'nomic', hint:2 }); return; }
       try {
-        this.micPrep(); const r = new SR(); this.spkRecog = r; let said = '', ended = false;
+        this.micPrep(); const r = new SR(); this.spkRecog = r; let said = '', ended = false, dropped = false;
         r.lang = 'zh-CN'; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
         let silence = null; const cap = setTimeout(() => { try { r.stop(); } catch (e) {} }, 20000);
         r.onresult = (e) => { let t = ''; for (let i = 0; i < e.results.length; i++) if (e.results[i][0]) t += e.results[i][0].transcript; said = t; clearTimeout(silence); const pm = micPause(); if (pm) silence = setTimeout(() => { try { r.stop(); } catch (er) {} }, pm); };
         r.onerror = (ev) => { const err = ev && ev.error; if (err !== 'no-speech' && err !== 'aborted') { ended = true; this.spkPut(ctx, { st:'idle', err:'The microphone did not work. Check the browser permission for this site.' }); } };
-        r.onend = () => { clearTimeout(silence); clearTimeout(cap); this.spkRecog = null; this.spkStopRec = null; if (ended) return; ended = true;
+        r.onend = () => { clearTimeout(silence); clearTimeout(cap); if (dropped) return; this.spkRecog = null; this.spkStopRec = null; if (ended) return; ended = true;
           if (this.spkNow(ctx).k !== ctx.k) return;
           if (!said.trim()) { this.spkPut(ctx, { st:'idle', err:'I did not hear anything. Tap Say it and try again.' }); return; }
           this.spkJudge(ctx, said); };
-        this.spkStopRec = () => { try { r.stop(); } catch (e) {} };
+        this.spkStopRec = (why) => {
+          if (why !== 'drop') { try { r.stop(); } catch (e) {} return; }
+          dropped = true; ended = true; clearTimeout(silence); clearTimeout(cap); try { r.abort(); } catch (e) {}   // Start over: this take is thrown away
+          if (this.spkRecog === r) this.spkRecog = null; this.spkStopRec = null; this.spkPut(ctx, { st:'idle', err:'' });
+        };
         this.spkPut(ctx, { st:'rec', err:'' });
         r.start();
       } catch (e) { this.spkPut(ctx, { st:'idle', err:'The microphone could not start.' }); }
@@ -6404,7 +6431,11 @@
             this.spkJudge(ctx, text);
           } catch (e) { this.spkPut(ctx, { st:'idle', err:(e && e.message) || 'The recording could not be checked.' }); }
         };
-        const stop = (byHand) => { if (stopped) return; stopped = true; clearInterval(timer); finish(byHand); };
+        const stop = (byHand) => {
+          if (stopped) return; stopped = true; clearInterval(timer);
+          if (byHand === 'drop') { release(); this.spkStopRec = null; this.spkPut(ctx, { st:'idle', err:'' }); return; }   // Start over: nothing is checked
+          finish(byHand);
+        };
         const timer = setInterval(() => {
           an.getFloatTimeDomainData(buf); let sum = 0; for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
           const now = Date.now();
@@ -6415,6 +6446,10 @@
         this.spkStopRec = stop;
         this.spkPut(ctx, { st:'rec', err:'' });
       } catch (e) { release(); this.spkPut(ctx, { st:'idle', err:'The microphone could not start.' }); }
+    };
+    spkRedo = () => {   // Start over (21 Dec): throw this take away and record again at once
+      const ctx = this.spkCtx(); if (!ctx || this.spkNow(ctx).st !== 'rec' || !this.spkStopRec) return;
+      this.spkStopRec('drop'); this.spkSay();
     };
     spkHear = () => {   // the line as it should sound
       const ctx = this.spkCtx(); if (!ctx) return; const sp = this.spkNow(ctx); const t = ctx.targets[sp.i] || ctx.targets[0];
@@ -6462,7 +6497,7 @@
         spkSayText:sp.st === 'rec' ? 'Listening… tap when done' : sp.st === 'busy' ? 'Checking…' : done ? 'Try again' : sp.tries ? 'Say it again' : 'Say it',
         spkSayCls:(sp.st === 'rec' ? 'rec ' : '') + (done ? '' : 'pri'), spkCanSay:!nomic,
         spkHasHint:!done && !nomic && sp.hint < 2, spkShowSkip:!done && !nomic && sp.st !== 'rec' && sp.st !== 'busy', spkCanNext:done || nomic, spkHintText:sp.hint === 0 ? 'Show pinyin' : 'Show the line',
-        spkErr:sp.err, spkHasErr:!!sp.err, spkSay:this.spkSay, spkHint:this.spkHint, spkHear:this.spkHear, spkNext:() => this.spkNext(false), spkSkip:this.spkSkip,
+        spkErr:sp.err, spkHasErr:!!sp.err, spkSay:this.spkSay, spkRec:sp.st === 'rec', spkRedo:this.spkRedo, spkHint:this.spkHint, spkHear:this.spkHear, spkNext:() => this.spkNext(false), spkSkip:this.spkSkip,
         spkNextCls:done && right ? 'pri' : '', spkNoMicText:'This browser cannot listen. Say the line out loud, compare it with the line above, then go on.'
       };
     };
@@ -7753,6 +7788,10 @@
       this.setState({ shrec:'wait', shurl:'', shnote:'', shcurve:null });
       this.sayAi(clip.zh, 'clip', S.drate, () => { if (this.state.shrec === 'wait' && CLIPS[this.state.dclip] === clip) this.shRecord(clip); });
     };
+    shRedo = () => {   // Start over (21 Dec): throw this take away and record again at once (the clip is not played again)
+      const S = this.state; const clip = CLIPS[S.dclip]; if (S.shrec !== 'rec' || !clip) return;
+      this.shReset(); this.shRecord(clip);
+    };
     shRecord = async (clip) => {
       let stream;
       // (the browser tests use a fake microphone that plays a steady tone, which noise suppression would remove: SHANLU_SH_RAW turns it off)
@@ -7998,6 +8037,7 @@
       } catch (e) { release(); this.sayPatch({ rec:'idle', note:'The microphone could not start here.' }); }
     };
     sayDone = () => { if (this.sayStop) this.sayStop('hand'); };
+    sayRedo = () => { const g = this.state.say; if (!g || g.rec !== 'rec') return; this.sayReset(); this.sayPatch({ rec:'idle' }); this.sayStart(); };   // Start over (21 Dec)
     sayPatch = (p) => { const g = this.state.say; if (g) this.setState({ say:Object.assign({}, g, p) }); };
     // your try: track the pitch, judge each syllable against its tone (a 3 before a 3 may be said as a 2: tone change), and count it
     sayJudge = (pcm, rate) => {
@@ -8300,7 +8340,7 @@
         aiMisHasOpen:!!mo, aiMisOpenZh:mo ? (mo.ex || mo.zh) : '', aiMisOpenPy:mo ? mo.py : '', aiMisOpenEn:mo ? (mo.t ? mo.t + (mo.en ? ' · ' + mo.en : '') : mo.en) : '', aiMisOpenTag:mo ? (mo.t ? 'Grammar · for example' : 'Word') + (mo.ok ? ' · used' : '') : '',
         aiNoKey:aiEff && !S.aiOn, aiReady:aiEff && S.aiOn, aiMsgs:msgs, aiBusy:S.aiBusy, aiErr:S.aiErr, hasAiErr:!!S.aiErr,
         aiInput:S.aiInput, onAiInput:(e) => this.setState({ aiInput:e.target.value }), onAiKey:(e) => { if (e.key === 'Enter') this.aiSend(); },
-        aiSend:this.aiSend, aiMic:this.aiMic, aiHasMic:hasMic, aiNoMic:!hasMic, aiMicLabel:S.asrBusy ? 'Transcribing…' : (S.aiListen ? (micPause() ? 'Listening… tap to stop' : 'Listening… tap when done') : 'Speak'),
+        aiSend:this.aiSend, aiMic:this.aiMic, aiRec:!!S.aiListen && !S.asrBusy, aiRedo:this.aiRedo, aiHasMic:hasMic, aiNoMic:!hasMic, aiMicLabel:S.asrBusy ? 'Transcribing…' : (S.aiListen ? (micPause() ? 'Listening… tap to stop' : 'Listening… tap when done') : 'Speak'),
         aiPauseLabel:'Mic waits: ' + ({ quick:'1.5 s', relaxed:'3 s', tap:'until you tap' })[Object.prototype.hasOwnProperty.call(MIC_PAUSE, AICFG.pause) ? AICFG.pause : 'relaxed'], aiPauseToggle:this.aiPauseToggle, aiMoreOn:S.aiMore ? 'true' : 'false', aiMoreLabel:S.aiMore ? 'Less' : 'More', aiMoreToggle:() => this.setState({ aiMore:!S.aiMore }), aiDockCls:S.aiMore ? 'more' : '',
         aiTimeLine:S.aiTime ? (() => {   // averages over the logged turns (one line to copy), then the last turn's total
           const L = aitGet(); const avg = (k) => { const v = L.map(x => x && x[k]).filter(x => typeof x === 'number'); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length * 10) / 10 : null; };
@@ -9296,7 +9336,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         shCanGo:!shDone && S.shrec !== 'wait' && S.shrec !== 'rec', shDone, shGoLabel:S.shurl ? (S.shround === 2 ? 'Finish' : 'Next round') : 'I said it',
         shGoCls:S.shurl ? 'pri' : (this.shCanRec() ? '' : 'pri'),
         shadowGo:this.shadowGo, shadowNext:this.shadowNext,
-        shMic:this.shCanRec() && !shDone && S.shrec !== 'rec', shStart:this.shStart, shDoneRec:this.shDone, shBoth:this.shBoth, shMine:() => this.shMine(false),
+        shMic:this.shCanRec() && !shDone && S.shrec !== 'rec', shStart:this.shStart, shRec:S.shrec === 'rec', shRedo:this.shRedo, shDoneRec:this.shDone, shBoth:this.shBoth, shMine:() => this.shMine(false),
         shStartLabel:S.shrec === 'wait' ? 'Listen…' : S.shurl ? 'Try it again' : 'Hear it, then say it',
         shStartCls:(S.shurl ? '' : 'pri') + (S.shrec === 'wait' ? ' on' : ''), shStartOff:S.shrec === 'wait' || S.shrec === 'rec',
         shRecOn:S.shrec === 'rec', shHasMine:!!S.shurl && S.shrec !== 'rec' && S.shrec !== 'wait',
@@ -9549,7 +9589,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         fbMine:S.qchecked && !S.qcorrect ? this.quizYours(q0, q0.type === 'order' && /[\u3400-\u9fff]/.test((q0.tiles || []).join('')) ? '' : ' ') : '', hasFbMine:!!(S.qchecked && !S.qcorrect && this.quizYours(q0, '')),
         showCheck:!S.qchecked && !S.qself, checkLabel:S.qbusy ? 'Checking…' : q0.type === 'ssay' ? (((S.spk || {}).st === 'rec') ? 'Listening… tap when done' : ((S.spk || {}).st === 'busy') ? 'Checking…' : 'Say it') : q0.type === 'gsay' ? 'Show it' : (q0.type === 'write' && !aiReadyNow() && !String(S.qtyped || '').trim()) ? 'Show the answer' : 'Check',
         // Write it (GR3): Say it, check yourself (no AI, or the AI could not be reached), the situation's plain meaning after the answer
-        wrIs:q0.type === 'write', wrMicShow:q0.type === 'write' && !S.qchecked && !S.qself && this.hasMicNow(), wrMic:this.wrMic, wrMicCls:S.wrListen ? 'on' : '', wrMicLabel:S.wrListen ? 'Listening… tap to stop' : (S.asrBusy && q0.type === 'write') ? 'Working it out…' : 'Say it',
+        wrIs:q0.type === 'write', wrMicShow:q0.type === 'write' && !S.qchecked && !S.qself && this.hasMicNow(), wrMic:this.wrMic, wrRec:!!S.wrListen, wrRedo:this.wrRedo, wrMicCls:S.wrListen ? 'on' : '', wrMicLabel:S.wrListen ? 'Listening… tap to stop' : (S.asrBusy && q0.type === 'write') ? 'Working it out…' : 'Say it',
         wrSelfNote:q0.type === 'write' && !S.qchecked && !S.qself && !aiReadyNow(), wrSelfOffer:q0.type === 'write' && !!S.qerr && !S.qchecked && !S.qself && aiReadyNow() && !!String(S.qtyped || '').trim(), wrSelfGo:this.writeSelfStart,
         qself:!!S.qself && q0.type === 'write', wrModel:q0.model || '', wrModelPy:q0.model ? aiPinyin(segHsk(q0.model)) : '', wrModelEn:q0.en || '', wrMine:String(S.qtyped || '').trim(), wrHasMine:!!String(S.qtyped || '').trim(),
         wrHear:() => this.sayAi(q0.model || '', 'wself'), wrHearCls:pc('wself'), wrYes:() => this.writeSelf(true), wrNo:() => this.writeSelf(false), wrNeed:q0.need ? 'It should use ' + q0.need.split('|').map(alt => alt.split('+').join(' and ')).join(' or ') + '.' : '', hasQerr:!!S.qerr, qerr:S.qerr || '', checkCls:(canCheck && !S.qbusy) ? '' : 'dis', checkAria:canCheck ? 'false' : 'true', check:this.check,
