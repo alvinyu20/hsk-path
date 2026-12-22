@@ -6158,7 +6158,13 @@
       if (local) { this.writeDone(q, false, local, q.model, ''); return; }
       if (!aiReadyNow()) { this.writeSelfStart(q); return; }
       this.setState({ qbusy:true, qerr:'' });
-      try { const r = await gAiCheck(q, text); this.writeDone(q, r.verdict === 'pass', r.reason, r.verdict === 'pass' ? '' : (r.better || q.model), r.by === 'qwen' ? 'Checked by Qwen, which is a little less strict than Claude.' : ''); }
+      try {
+        const r = await gAiCheck(q, text);
+        // a "fix" whose corrected sentence is the learner's own sentence corrects nothing (Qwen marked Huochedaole wrong and offered 火车到了, 21 Dec): it counts as right
+        const selfFix = r.verdict === 'fix' && !!r.better && writeSame({ model:r.better }, text);
+        const pass = r.verdict === 'pass' || selfFix;
+        this.writeDone(q, pass, selfFix ? 'Right. The checker\'s own fix was your sentence.' + (r.reason ? ' Its note: ' + r.reason : '') : r.reason, pass ? '' : (r.better || q.model), r.by === 'qwen' ? 'Checked by Qwen, which is a little less strict than Claude.' : '');
+      }
       catch (e) { this.setState({ qbusy:false, qerr:(e && e.message) || 'Could not check it.' }); }
     };
     // check yourself: the model answer shows (with its pinyin and sound), and you say whether yours does the same job

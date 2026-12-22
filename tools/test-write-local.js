@@ -51,6 +51,21 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   check(r2.checked && r2.correct && sent.length === 1, 'a run-on pinyin answer is sent to the AI and its pass shows ' + JSON.stringify(r2));
   check(/Ba ba rang wo mai yao/.test(sent[0] || ''), 'the AI is given the answer split into syllables: ' + (sent[0] || '').split('\n').slice(-2).join(' | '));
   check(/Bàba ràng wǒ qù mǎi yào/.test(sent[0] || ''), 'the AI is given the pinyin of the model answer');
+  // a "fix" whose corrected sentence is the learner's own (in characters or the same pinyin) counts as right (21 Dec: Huochedaole, "fixed" to 火车到了)
+  let reply = '';
+  await p2.unroute('**/chat/completions');
+  await p2.route('**/chat/completions', (route) => route.fulfill({ status:200, contentType:'application/json', body:JSON.stringify({ choices:[{ message:{ content:reply } }] }) }));
+  const fixRun = (typed, better) => { reply = JSON.stringify({ verdict:'fix', better, reason:'Use 到 with a place.' }); return p2.evaluate(async (typed) => {
+    const a = window.shanlu; const q = { type:'write', big:'x', sit:'The train pulls in. Tell her it has arrived.', en:'The train has arrived at the station.', gtitle:'到 + place', model:'火车到站了。', need:'到', pt:'g1-svo', gdim:'w' };
+    a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:false, qbusy:false, qerr:'', qtyped:typed, qcorrect:false });
+    await a.checkWrite(q); return { checked:a.state.qchecked, correct:a.state.qcorrect, feed:a.state.qfeed };
+  }, typed); };
+  const f1 = await fixRun('Huochedaole', '火车到了。');
+  check(f1.checked && f1.correct && /own fix was your sentence/.test(f1.feed), 'a "fix" that hands back the same sentence (pinyin answer) counts as right: ' + f1.feed);
+  const f2 = await fixRun('火车到了', '火车到了。');
+  check(f2.checked && f2.correct, '... and for an answer in characters');
+  const f3 = await fixRun('Huochedaole', '火车到站了。');
+  check(f3.checked && !f3.correct, '... but a real fix (火车到站了) still marks it not quite');
   await ctx2.close();
   // the Report a mistake link on a written answer carries what was typed and the verdict
   await page.evaluate(() => {
