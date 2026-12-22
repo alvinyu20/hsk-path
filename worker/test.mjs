@@ -343,6 +343,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     check(open.length === 2 && open[0].name === 'P' && open[0].why === 'answer' && open[1].why === 'ai' && open[1].status === 'open', 'the admin sees the open reports with who sent them');
     await ck('POST', '/api/admin/reports/mark', { headers: AH, body: { ids: [open[0].id], status: 'sent' } });
     check((await ck('GET', '/api/admin/reports', { headers: AH })).json.reports.length === 1 && (await ck('GET', '/api/admin/reports?status=all', { headers: AH })).json.reports.length === 2, 'marked reports leave the open list');
+    // "I think mine's right" (22 Dec): a learner's typed answer marked wrong, sent for review
+    check((await ck('POST', '/api/ai/report', { token: P1, body: { why: 'right', kind: 'review', title: '怎样 · you answered zěnmeyàng', ctx: 'Review card', q: 'zěnmeyàng', a: '怎样 zěnyàng', note: 'The learner thinks their answer should count as right.' } })).status === 201, 'a learner can send an answer they think is right');
+    const rr = (await ck('GET', '/api/admin/reports', { headers: AH })).json.reports.find(r => r.why === 'right');
+    check(rr && rr.q === 'zěnmeyàng' && rr.a === '怎样 zěnyàng', 'it is in the queue with what was typed and the site\'s answer');
+    if (rr) await ck('POST', '/api/admin/reports/mark', { headers: AH, body: { ids: [rr.id], status: 'sent' } });
     check((await ck('GET', '/api/admin/ask', { headers: AH })).json.answers[0].bad === 1, 'the admin can list the shared answers');
     let lim = 0; for (let i = 0; i < 41; i++) { const r = await ck('POST', '/api/ai/report', { token: P2, body: { why: 'card', kind: 'k', title: 't' + i, ctx: 'c', q: 'q', a: 'a' } }); if (r.status === 429) lim++; }
     check(lim >= 1, 'one person can send at most 40 reports a day');

@@ -241,7 +241,7 @@ async function handle(req, env) {
   const url = new URL(req.url);
   const path = url.pathname.replace(/\/+$/, '') || '/';
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(req, env) });
-  if (path === '/api/health') return reply(req, env, { ok: true });
+  if (path === '/api/health') return reply(req, env, { ok: true, v: String(env.WORKER_SHA || '') });   // v: the commit a GitHub deploy put live (22 Dec); empty for a pasted Worker
   if (!env.DB) return fail(req, env, 500, 'no_database');
   await ensureSchema(env);
   const now = Date.now();
@@ -380,8 +380,9 @@ async function handle(req, env) {
           .bind(k, str(doc.kind, 40), str(doc.title, 200), str(doc.q, 300), JSON.stringify(keep), str(doc.by, 30), now, now).run();
         return reply(req, env, { ok: true });
       }
-      // a report: why = card (a person thinks the card is wrong), answer (a person thinks the AI's answer is wrong) or ai (the AI thinks the card is wrong)
-      const why = ['card', 'answer', 'ai'].includes(doc.why) ? doc.why : '';
+      // a report: why = card (a person thinks the card is wrong), answer (a person thinks the AI's answer is wrong), ai (the AI thinks the card is wrong)
+      // or right (22 Dec: a person thinks their typed answer, marked wrong, is right; q = what they typed, a = the site's answer)
+      const why = ['card', 'answer', 'ai', 'right'].includes(doc.why) ? doc.why : '';
       if (!why) return fail(req, env, 400, 'bad_request');
       const since = now - DAY_MS;
       const mine = (await env.DB.prepare('SELECT COUNT(*) AS n FROM ai_reports WHERE member_id = ? AND at > ?').bind(me.id, since).first()).n;

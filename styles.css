@@ -4914,3 +4914,6 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .btn.mic-redo{display:inline-flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);color:var(--ink)}
 .btn.mic-redo .ic{width:17px;height:17px;flex:none}
 .wr-tools .btn.mic-redo{border-radius:99px;padding:7px 14px 7px 10px;min-height:0;font:600 14.5px 'Source Sans 3',sans-serif}
+
+/* "I think mine's right" (22 Dec): send a typed answer marked wrong to the review queue */
+.dsp-s{display:block;font-size:14.5px;color:var(--muted);margin:2px 0 4px}

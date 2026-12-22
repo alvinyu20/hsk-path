@@ -54,7 +54,7 @@ The app's **Ask** button (top bar) and the **Why? Ask the AI** link under a wron
 
 - **Shared answers.** The first question someone asks about a screen (say "Why was my answer wrong?" after picking 您 for 再见) is kept, and the next person in the group with the same mistake and question gets that answer straight away, with no AI call. An answer someone marks "This answer seems wrong" is not handed out again.
 - **The report queue.** When the AI thinks a card itself is wrong it is queued on its own; a learner can also queue "Something wrong with this card?" with a note, or "This answer seems wrong". Each person can send 40 reports a day.
-- **Getting the reports:** the **AI reports** workflow (Actions tab; it also runs every Monday) turns the open reports into a review pack in `review/ai-reports/` to paste into DeepSeek or Qwen, and marks them sent. It needs the repo secret **`SHANLU_ADMIN_KEY`** = this Worker's `ADMIN_KEY` (GitHub: Settings → Secrets and variables → Actions). Or look yourself: `curl -H "X-Admin-Key: YOUR_ADMIN_KEY" https://YOUR-WORKER.workers.dev/api/admin/reports` (add `?status=all` for the sent ones too), and `/api/admin/ask` lists the shared answers.
+- **Getting the reports:** the **AI reports** workflow (Actions tab; it also runs every Monday) turns the open reports into a review pack in `review/ai-reports/`, sends it to DeepSeek (reply in `review/ai-reports/replies/`, 22 Dec), and marks them sent. Reports include "I think mine's right" (why `right`: a typed answer marked wrong; `q` = what was typed, `a` = the site's answer). It needs the repo secret **`SHANLU_ADMIN_KEY`** = this Worker's `ADMIN_KEY` (GitHub: Settings → Secrets and variables → Actions). Or look yourself: `curl -H "X-Admin-Key: YOUR_ADMIN_KEY" https://YOUR-WORKER.workers.dev/api/admin/reports` (add `?status=all` for the sent ones too), and `/api/admin/ask` lists the shared answers.
 
 Nothing to set up beyond pasting the new `worker.js` (the two tables are made on their own). "Ask" calls through the shared AI count against the same daily allowance as the other AI features; reading a shared answer and sending a report do not. Until the new `worker.js` is pasted, the app still works: it skips the shared answers and the queue (reports go to GitHub instead) and its AI calls are counted as chat.
 
@@ -77,7 +77,12 @@ Paste the new `worker.js` too (it adds the `push_subs` table by itself). On an i
 
 ## Updating a Worker you already set up
 
-Whenever `worker.js` changes, paste the whole new file over the old one (**Edit code**) and **Deploy**. Nothing else changes: the variables, the database and everyone's links stay.
+**From GitHub, by itself (22 Dec 2026).** The **worker deploy** workflow runs the Worker tests on every push that changes `worker/` and, if they pass, puts `worker.js` live with [`wrangler.toml`](wrangler.toml) (the database, `keep_vars` so the dashboard's variables stay, no cron or routes so the reminder schedule and the workers.dev address stay; secrets are never touched). Afterwards it asks `/api/health` which commit is live (`v`) and fails if it is not the new one. One-time setup, two repo secrets (GitHub: Settings → Secrets and variables → Actions):
+- **`CLOUDFLARE_API_TOKEN`**: Cloudflare dashboard → My Profile → API Tokens → Create Token → template **Edit Cloudflare Workers** → for your account (and All zones, or none) → Create. Copy it straight into the GitHub secret.
+- **`CLOUDFLARE_ACCOUNT_ID`**: the Account ID on the right of the Workers & Pages overview page.
+Then run **worker deploy** once from the Actions tab. Until the secrets are there, the job says so and nothing changes.
+
+**By hand:** paste the whole new file over the old one (**Edit code**) and **Deploy**. Nothing else changes: the variables, the database and everyone's links stay.
 
 **Moving to open joining (the site's join form no longer asks for an invite code):** after pasting the new `worker.js`, delete the `INVITE_CODE` secret (Settings → Variables and Secrets). While `INVITE_CODE` is still set, the site's join form is refused with "closed to new people". Open joining is limited to 20 joins an hour per network address and 200 an hour for the whole server, and the group stops at `MAX_MEMBERS`.
 

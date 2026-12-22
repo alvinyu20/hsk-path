@@ -4,7 +4,8 @@
 The queue (Worker table ai_reports) holds:
   - ai:     the AI, answering a learner, said the card itself looks wrong (its card_note says what);
   - card:   a learner wrote what looks wrong with a card ("Something wrong with this card?");
-  - answer: a learner thinks the AI's answer was wrong (that shared answer is no longer handed out).
+  - answer: a learner thinks the AI's answer was wrong (that shared answer is no longer handed out);
+  - right:  a learner thinks their typed answer, marked wrong, is right ("I think mine's right", 22 Dec; q = what they typed, a = the site's answer).
 
 Writes review/ai-reports/reports-YYYY-MM-DD.md: a pack to paste into DeepSeek or Qwen (as with the other review packs), then hand the reply to
 Claude, who checks each claim before changing anything (CLAUDE.md, "DeepSeek review workflow"). With --mark, the reports put in the pack are
@@ -17,7 +18,8 @@ The "AI reports" workflow (.github/workflows/ai-reports.yml) runs this every Mon
 import datetime, json, os, re, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WHY = {'ai': 'The AI thinks the card is wrong', 'card': 'A learner says the card is wrong', 'answer': 'A learner thinks the AI\'s explanation is wrong'}
+WHY = {'ai': 'The AI thinks the card is wrong', 'card': 'A learner says the card is wrong', 'answer': 'A learner thinks the AI\'s explanation is wrong',
+       'right': 'A learner thinks their answer should count as right'}
 HEAD = '''Hello! These are problem reports from an HSK study site (HSK 1 to 5, the HSK 3.0 syllabus, simplified characters). Learners asked an AI
 about a card or a question on the site, and either the AI or the learner thought something was wrong. Please act as a native speaker and Chinese
 teacher and judge each one.
@@ -26,6 +28,9 @@ For each report, say:
 1) Is the site's card (the question, its right answer, the pinyin, the English) actually correct? If not, what exactly should it say?
 2) For "the AI's explanation is wrong" reports: is the explanation right or wrong, and why?
 3) Should the learner's answer also count as right?
+For "a learner thinks their answer should count as right" reports, start your answer with one line: `Report N | 是/否 | one short English note`
+(是 = the learner's answer is also right for this question; the note is shown to learners and should say how the two differ, like
+"回去 stands alone; 回 takes a place: 回家"). Then say if the card itself needs fixing.
 
 Please judge by natural modern Mandarin. Do not judge word levels (the site uses its own HSK 3.0 lists). Answer report by report, using the numbers.
 '''
@@ -49,6 +54,10 @@ def pack(reports, day):
     for i, r in enumerate(reports, 1):
         out += ['---', '', '## Report %d: %s' % (i, WHY.get(r['why'], r['why'])), '',
                 '**What was on the screen:**', '', '```', r['ctx'].strip(), '```', '']
+        if r['why'] == 'right':
+            out += ['**The learner typed:** ' + (r.get('q') or ''), '', '**The site wanted:** ' + (r.get('a') or ''), '']
+            out += ['**Question:** should the learner\'s answer count as right here? (`Report %d | 是/否 | note`)' % i, '']
+            continue
         if r.get('q'): out += ['**The learner asked:** ' + r['q'], '']
         if r.get('a'): out += ['**The AI answered:** ' + r['a'], '']
         if r.get('note'): out += ['**' + ('What the AI says is wrong' if r['why'] == 'ai' else 'The learner\'s note') + ':** ' + r['note'], '']

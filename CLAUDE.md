@@ -14,7 +14,7 @@
 ## Stack and key files
 - No framework. `index.html` = one template with every screen; `runtime.js` renders it (morphdom); `app.js` (~0.9 MB: grep it, never read it whole) holds state `S`, handlers and `renderVals()`. Also `level.js` (`MAX_LEVEL` 5, `PASS_PCT` 80), `sync.js` (pref merging), `friends.js` (Worker client).
 - `content/` (hand-edited, Chinese + English, **never pinyin**; HSK 1 at top level, `content/l2`…`l5`) → Python builders `tools/build-*.py` (pinyin via `tools/pinyin_engine.py`) → `data/*.js`.
-- `worker/worker.js`: Cloudflare Worker + D1 (friends, sync, AI relay, reminders, answer log). **Alvin pastes it into Cloudflare himself**: after a change run `cd worker && node test.mjs`, update `worker/README.md`, and tell him it needs pasting.
+- `worker/worker.js`: Cloudflare Worker + D1 (friends, sync, AI relay, reminders, answer log). **Deployed by GitHub** (`worker-deploy.yml`, since 22 Dec): a push to `worker/` runs its tests and puts it live (`worker/wrangler.toml` keeps the live setup); `/api/health` answers `v` = the live commit. Needs the secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID; until Alvin adds them the job warns and Alvin pastes it by hand. After a change: `cd worker && node test.mjs`, update `worker/README.md`.
 - Audio: over 25,000 Qwen recordings in a Cloudflare R2 bucket (`audio/r2.json` has `only: true`); `audio/index.json` is the record.
 - `review/`: review packs and replies. `tools/`: builders, checks, `test-*.js` (unit), `smoke-test-*.js` (browser, Playwright via `tools/pw.js`).
 
@@ -24,9 +24,9 @@
 - Which check:
   - `sh tools/check-quick.sh ui` for app.js / index.html / styles.css (long; stops at the first failure).
   - `sh tools/check-quick.sh l2|l3|l4|l5 ../hsk-dataset/complete.json` for one level's content; `content` for several levels; `full` before a big release.
-  - One browser test: `NODE_PATH="$(npm root -g)" node tools/smoke-test-<name>.js`. Run the feature's own test too: `ui` lacks e.g. `weekly-recap`, `path-say`, `exam-writing`, `finale`, `today-plan`.
+  - **Every test is in `tools/tests.json`** (the one list, 22 Dec): CI, Safari, `npm run test:unit` and check-quick all run from it via `tools/run-tests.js` (`--unit`, `--group <g>`, `--quick`, `--list [--webkit]`, or file names). A new test file must go on it (`test-tests-list.js` fails otherwise), with a group, and `webkit: false` + `why` if Safari can't run it. One test: `node tools/run-tests.js smoke-test-<name>`. `ui` runs only tests marked `quick`: run the feature's own test too.
   - Full content run: `bash tools/check-all.sh ../hsk-dataset/complete.json --no-browser` (dataset path first). ~10 min; commit everything it rebuilds or CI's content job fails ("a fresh build changed committed files").
-- CI (`ci.yml` "checks": stamp, unit, Worker, content rebuild, Chromium browser tests; `safari.yml`: WebKit) runs on every push and daily. From the sandbox use `gh api` (REST); `gh workflow run` fails. Deploy = push to `main`; no staging.
+- CI (`ci.yml` "checks": stamp, unit, Worker, content rebuild, every browser test by group in Chromium; `safari.yml`: the same groups in WebKit) runs on every push and daily. From the sandbox use `gh api` (REST); `gh workflow run` fails. Deploy = push to `main`; no staging.
 
 ## Rules that break things if missed
 - **Round-trip formats** or you get a huge diff: `content/topics.json`, `content/l*/gmore.json` = `json.dumps(d, ensure_ascii=False, indent=1) + '\n'`; `content/path-theme.json` indent=2; `content/path.json` hand-formatted (edit as text); `content/l*/exam-*.json` (HSK 3–5) indent=1, no trailing newline.
@@ -45,7 +45,8 @@
 
 ## DeepSeek review workflow
 For each claim: verify it before applying (level list, pinyin engine, web for place facts), keep the card's headword, and run the level check. Report to Alvin what was applied and what was rejected, with the reason. DeepSeek judges levels by HSK 2.0 even when told otherwise, so its level claims are usually wrong. Log each round in `CONTENT-CHECKS.md` plus a **short new** Project note; don't rewrite the long Project docs.
-- Alvin pastes packs into DeepSeek from his phone: **send packs as files**. What DeepSeek doesn't mention counts as approved. Qwen is less accurate; its audits are a first look only. (from chats)
+- **Packs go to DeepSeek by themselves** (22 Dec): pushing a pack to `review/chinese-ai-new-items/` runs the "deepseek review" workflow (`tools/deepseek-review.js`, DeepSeek V4 Pro with thinking, secret DASHSCOPE_API_KEY), which commits the reply as `review/chinese-ai-new-items/replies/<pack>.txt` (`[no deepseek]` in the commit message skips it; by hand: dispatch with `packs`). Pull, then check claim by claim as below. Alvin no longer pastes packs; send him a pack only if the job failed. What DeepSeek doesn't mention counts as approved. Qwen is less accurate; its audits are a first look only. (from chats)
+- The Monday "AI reports" workflow also sends its pack (Report a mistake, "I think mine's right") to DeepSeek; reply in `review/ai-reports/replies/`.
 - Packs go in `review/chinese-ai-new-items/` (scripts: HANDOFF.md section 8).
 
 ## Working with Alvin
@@ -60,10 +61,10 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - Newest (2026-12-07 to 12-10): HSK 4–5 free writing marked by DeepSeek, weekly recap, Say the new word, Speak row, second readings, Safari CI. Full list: top of HANDOFF.md.
 
 ## Known issues
-- Free-writing marks need the Worker of 2026-12-10 (feature `grade`); an older Worker falls back to qwen-plus. Whether Alvin has pasted it is unconfirmed. (from chats)
+- Free-writing marks need the Worker of 2026-12-10 (feature `grade`); an older Worker falls back to qwen-plus. Checked 22 Dec: the live Worker was last changed 7 Dec, so it was never pasted; the first GitHub deploy (once the Cloudflare secrets are in) puts it live.
 - One small HSK 3 Play a Part question (`newterm` Q2, 她问的是谁？) has had no DeepSeek review; it is in no pack yet.
 - Reminders: VAPID keys and cron on the Worker unconfirmed (HANDOFF.md section 3).
-- Test gaps: `smoke-test-today-plan.js` and `ai-stream` run in no workflow; `finale`, `ai-pace`, `bars`, `grv-start` only in WebKit; `safari.yml` lacks the newest tests. Run them by hand when you touch those areas.
+- Tests left out of WebKit, each with its reason: `node tools/run-tests.js --list --webkit` (the HSK 1 to 5 passes, fake-microphone tests, pwa, remind, friends, ai-stream, today-plan).
 - Locally `smoke-test-say-tones.js` fails "pitch curve dashed" (sandbox can't reach the bucket); CI passes it.
 - The speaking checks (Say it for real, Take a role, Say the sentence), the sprint and free-writing marking have had little real-phone use; ask Alvin how they feel before building on them.
 

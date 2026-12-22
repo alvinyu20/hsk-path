@@ -3881,6 +3881,20 @@
     // the Worker's queue (/api/ai/report), which the "AI reports" workflow turns into a review pack. Without the friends board both are skipped.
     askLast = null; askTok = 0;
     askMember = () => !!(FR && FR.enabled() && FR.identity());
+    // "I think mine's right" (22 Dec): send a typed answer that was marked wrong to the review queue (Worker /api/ai/report, why "right"). The Monday
+    // "AI reports" workflow puts it in a pack, DeepSeek judges it, and a yes becomes an also-right pair or a fixed card. State dsp = the answer sent.
+    dspKey = () => { const S = this.state; return [S.screen, S.qi, String(S.qtyped || '').trim(), (this.quizQs[S.qi] || {}).prompt || ''].join('|'); };
+    dispute = async () => {
+      const c = this.askMistakeCtx(); const k = this.dspKey();
+      if (!c || !this.askMember() || this.state.dsp === k) return;
+      this.setState({ dsp:k, dspMsg:'Sending…' });
+      try {
+        await FR.report({ why:'right', k:'', kind:c.kind, title:c.title, ctx:c.text, q:String(c.yours || '').slice(0, 300), a:String(c.right || '').slice(0, 600), note:'The learner thinks their answer should count as right.' });
+        if (this.state.dsp === k) this.setState({ dspMsg:'Sent. It gets checked, and if your answer is right, it will count from then on.' });
+      } catch (e) {
+        if (this.state.dsp === k) this.setState({ dsp:k + '!', dspMsg:'Could not send it (' + (e && e.message ? e.message : 'no connection') + '). Try again in a moment.' });
+      }
+    };
     // ---- Mistake notebook (Review > Mistakes): every wrong answer in Review, the Path and tests, kept with the same context the Ask sheet
     // uses, so it can be asked about later. The same mistake again counts up (n) and comes back to the top; "Got it" puts it away.
     nbLog = (c0) => {
@@ -8890,6 +8904,11 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
               '\nVerdict: ' + (S.qchecked ? (S.qcorrect ? 'marked right' : 'marked wrong') : 'not checked yet') + (S.qfeed ? '\nWhat the checker said: ' + S.qfeed : ''))
           : report((isG(S.qmode) ? 'Grammar practice' : 'Test') + ' question ' + (S.qi + 1), q0.prompt + ' / ' + q0.reveal)
       };
+      // "I think mine's right" (22 Dec): a typed answer marked wrong goes to the review queue with one tap (needs the friends board)
+      if (isTyped && S.qchecked && !S.qcorrect && String(S.qtyped || '').trim() && this.askMember()) {
+        const dk = this.dspKey();
+        q.canDispute = S.dsp !== dk; q.dspDone = S.dsp === dk || S.dsp === dk + '!'; q.dspText = S.dsp === dk || S.dsp === dk + '!' ? S.dspMsg || '' : ''; q.dispute = this.dispute;
+      }
       const opts = (isChoice ? q0.options : []).map((o, oi) => {
         let cls = '';
         if (S.qchecked) { if (o.id === q0.correct) cls = 'right'; else if (o.id === S.qchoice) cls = 'wrong'; }

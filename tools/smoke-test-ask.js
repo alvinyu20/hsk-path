@@ -153,6 +153,23 @@ const fakeAi = () => {
       open = (await admin('/api/admin/reports')).reports;
       check(open.length === 3 && open[2].why === 'card' && open[2].note === 'The pinyin is wrong', '"Something wrong with this card?" sends the person\'s note to the queue');
     } else check(false, 'the second person did not get the same first question (' + st2.zh + ' vs ' + s1.zh + ')');
+    // "I think mine's right" (22 Dec): a typed answer marked wrong goes on the queue with one tap, with what was typed and the site's answer
+    {
+      const P = B1.page;
+      await P.evaluate(() => {
+        const a = window.shanlu; if (a.state.ask) a.askClose(); const q = { type:'type', kicker:'Say it', prompt:'Type the Chinese', big:'to go back, to return', sayEn:'to go back, to return', exp:{ zh:'回', py:'huí' }, accepts:[], reveal:'回', py:'huí', explain:'' };
+        a.quizQs = [q]; a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:true, qcorrect:false, qtyped:'huiqu', qfeed:'So close', qbusy:false, qerr:'', dsp:'', dspMsg:'' });
+      });
+      await P.waitForTimeout(150);
+      check(await P.locator('.dsp-btn').count() === 1, '"I think mine\'s right" shows on a typed answer marked wrong');
+      await P.locator('.dsp-btn').click();
+      await P.waitForFunction(() => /^(Sent|Could not)/.test((document.querySelector('.dsp-s') || {}).textContent || ''));
+      const mine = (await admin('/api/admin/reports')).reports.filter(r => r.why === 'right');
+      check(mine.length === 1 && mine[0].q === 'huiqu' && /回/.test(mine[0].a) && /to go back/.test(mine[0].ctx), 'it goes on the queue with what was typed, the site\'s answer and the card (' + JSON.stringify(mine[0] || {}).slice(0, 160) + ')');
+      check(/^Sent/.test(await P.locator('.dsp-s').textContent()) && await P.locator('.dsp-btn').count() === 0, '...the button becomes "Sent", once');
+      await P.evaluate(() => window.shanlu.setState({ qcorrect:true })); await P.waitForTimeout(80);
+      check(await P.locator('.dsp-btn').count() === 0 && await P.locator('.dsp-s').count() === 0, 'nothing of it on an answer marked right');
+    }
     check(B1.errors.length === 0 && B2.errors.length === 0, 'no page errors with the friends board: ' + B1.errors.concat(B2.errors).join(' | '));
     await mf.dispose();
   }

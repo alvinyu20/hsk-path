@@ -35,6 +35,21 @@ jobs:
           git commit -m "AI reports: new review pack (made by the AI reports workflow)"
           git pull --rebase -q
           git push
+      # 22 Dec: the new pack goes straight to DeepSeek (tools/deepseek-review.js); its reply is committed in review/ai-reports/replies/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Ask DeepSeek about the new pack
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+        run: |
+          new=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'review/ai-reports/*.md' 2>/dev/null || true)
+          if [ -z "$new" ] || [ -z "$DASHSCOPE_API_KEY" ]; then echo "no new pack (or no DASHSCOPE_API_KEY)"; exit 0; fi
+          node tools/deepseek-review.js $new || echo "::warning::DeepSeek gave no full reply; paste the pack by hand"
+          git add review/ai-reports/replies 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "AI reports: DeepSeek's reply [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
       - name: Mark the reports in the pack as sent
         env:
           SHANLU_ADMIN_KEY: ${{ secrets.SHANLU_ADMIN_KEY }}

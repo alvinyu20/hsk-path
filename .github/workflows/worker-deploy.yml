@@ -1,0 +1,58 @@
+# Worker deploys (22 Dec 2026): a push that changes worker/ runs the Worker tests and, if they pass, puts worker/worker.js live on Cloudflare,
+# in place of Alvin pasting it into the dashboard. worker/wrangler.toml keeps the live setup (database, dashboard settings, reminder schedule,
+# address); secrets stay in Cloudflare. Needs two GitHub secrets that Alvin adds once: CLOUDFLARE_API_TOKEN (a token from the template
+# "Edit Cloudflare Workers") and CLOUDFLARE_ACCOUNT_ID. Without them the job says so and stops, and nothing changes.
+# After the deploy it asks the live Worker which commit it runs (/api/health "v") and fails if that is not this one.
+name: worker deploy
+
+on:
+  push:
+    branches: [main]
+    paths: ['worker/**', '.github/workflows/worker-deploy.yml']
+  workflow_dispatch:
+
+concurrency:
+  group: worker-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix worker
+      - name: Worker tests
+        run: cd worker && node test.mjs
+      - name: Is the Cloudflare token set
+        id: token
+        env:
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$T" ] || [ -z "$A" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID is not set: the Worker was NOT deployed (paste it by hand, or add the secrets)"
+            echo "ok=no" >> "$GITHUB_OUTPUT"
+          else echo "ok=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Deploy
+        if: steps.token.outputs.ok == 'yes'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: cd worker && npx --yes wrangler@4 deploy --var "WORKER_SHA:${GITHUB_SHA::7}"
+      - name: The live Worker runs this commit
+        if: steps.token.outputs.ok == 'yes'
+        run: |
+          want="${GITHUB_SHA::7}"
+          for i in 1 2 3 4 5 6; do
+            got=$(curl -s https://shanlu-friends.alvinyu20.workers.dev/api/health | sed -n 's/.*"v":"\([^"]*\)".*/\1/p')
+            [ "$got" = "$want" ] && { echo "live: $got"; echo "### Worker live at $got" >> "$GITHUB_STEP_SUMMARY"; exit 0; }
+            sleep 10
+          done
+          echo "the live Worker says v=$got, expected $want"; exit 1

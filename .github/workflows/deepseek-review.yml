@@ -1,0 +1,65 @@
+# DeepSeek reviews (22 Dec 2026): a pushed review pack goes to DeepSeek V4 Pro (thinking on) and its reply comes back as a commit, in place of
+# Alvin pasting packs into DeepSeek on his phone. tools/deepseek-review.js does the asking; replies land in review/chinese-ai-new-items/replies/.
+# Runs on a push that adds or changes a pack (review/chinese-ai-new-items/*.md), unless the commit message has [no deepseek]; or by hand with
+# the pack names. Uses the DASHSCOPE_API_KEY secret (the same key as the "Writing marks check"). Nothing is applied: the replies are checked
+# claim by claim first, as before (CLAUDE.md, "DeepSeek review workflow").
+name: deepseek review
+
+on:
+  push:
+    branches: [main]
+    paths: ['review/chinese-ai-new-items/*.md']
+  workflow_dispatch:
+    inputs:
+      packs:
+        description: 'pack file names in review/chinese-ai-new-items, space-separated (e.g. gwrite-audit-1-of-5.md gwrite-audit-2-of-5.md)'
+        required: true
+
+concurrency:
+  group: deepseek-review
+  cancel-in-progress: false   # a second push waits; replies are never thrown away
+
+permissions:
+  contents: write
+
+jobs:
+  review:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[no deepseek]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Which packs
+        id: packs
+        env:
+          INPUT: ${{ inputs.packs }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ]; then
+            list=$(for p in $INPUT; do echo "review/chinese-ai-new-items/$(basename "$p")"; done)
+          else
+            list=$(git diff --name-only --diff-filter=AM "$BEFORE" "$GITHUB_SHA" -- 'review/chinese-ai-new-items/*.md')
+          fi
+          echo "$list"
+          echo "list=$(echo $list)" >> "$GITHUB_OUTPUT"
+      - name: Ask DeepSeek
+        if: steps.packs.outputs.list != ''
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+        run: node tools/deepseek-review.js ${{ steps.packs.outputs.list }}
+      - name: Commit the replies
+        if: always() && steps.packs.outputs.list != ''
+        run: |
+          git config user.name "deepseek-review"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add review/chinese-ai-new-items/replies/ 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no replies to commit"; exit 0; fi
+          names=$(git diff --cached --name-only | xargs -n1 basename | sed 's/\.txt$//' | tr '\n' ' ')
+          git commit -q -m "DeepSeek replies: $names[skip ci]"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          echo "### DeepSeek replied: $names" >> "$GITHUB_STEP_SUMMARY"
