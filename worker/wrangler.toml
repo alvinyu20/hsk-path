@@ -1,15 +1,19 @@
 # The live Worker's setup, for deploys from GitHub (22 Dec 2026, .github/workflows/worker-deploy.yml). Nothing here is secret: the database id
 # only names the database, and the secrets (INVITE_CODE, ADMIN_KEY, ALI_KEY, VAPID_*) stay in Cloudflare, which a deploy never touches.
 # keep_vars: the plain settings set in the Cloudflare dashboard (GROUP_NAME, ALLOWED_ORIGINS, MAX_MEMBERS, AI_*...) stay as they are.
-# No [triggers] on purpose: a deploy then leaves the reminder schedule (cron) set in the dashboard in place. No routes: the workers.dev address
+# The reminder schedule (cron) is set here: hourly at :07, as it was in the dashboard (22 Dec). No routes: the workers.dev address
 # (https://shanlu-friends.alvinyu20.workers.dev, config.js) stays.
 name = "shanlu-friends"
 main = "worker.js"
-compatibility_date = "2024-09-01"
+compatibility_date = "2026-11-03"   # the live Worker's date (22 Dec: the first deploy had 2024-09-01 by mistake)
 keep_vars = true
 workers_dev = true
+preview_urls = false
 
 [[d1_databases]]
 binding = "DB"
 database_name = "shanlu-friends"
 database_id = "f0476a17-aa7f-419a-9e78-6b884287d1ce"
+
+[triggers]
+crons = ["7 * * * *"]

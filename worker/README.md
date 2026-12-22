@@ -82,6 +82,8 @@ Paste the new `worker.js` too (it adds the `push_subs` table by itself). On an i
 - **`CLOUDFLARE_ACCOUNT_ID`**: the Account ID on the right of the Workers & Pages overview page.
 Then run **worker deploy** once from the Actions tab. Until the secrets are there, the job says so and nothing changes.
 
+**Keys must be of type Secret, not Text** (Settings → Variables and Secrets): `ALI_KEY`, `ADMIN_KEY`, `INVITE_CODE`, `VAPID_PRIVATE_KEY`. A Text variable is readable by anyone who can see the Worker's settings, and wrangler prints Text variables in its deploy output (22 Dec 2026: the first GitHub deploy put three of them in the public Actions log; they were replaced). The workflow now hides wrangler's output, but keep keys as secrets anyway. Plain settings (`GROUP_NAME`, `ALLOWED_ORIGINS`, `MAX_MEMBERS`, `VAPID_PUBLIC_KEY`) can stay Text.
+
 **By hand:** paste the whole new file over the old one (**Edit code**) and **Deploy**. Nothing else changes: the variables, the database and everyone's links stay.
 
 **Moving to open joining (the site's join form no longer asks for an invite code):** after pasting the new `worker.js`, delete the `INVITE_CODE` secret (Settings → Variables and Secrets). While `INVITE_CODE` is still set, the site's join form is refused with "closed to new people". Open joining is limited to 20 joins an hour per network address and 200 an hour for the whole server, and the group stops at `MAX_MEMBERS`.

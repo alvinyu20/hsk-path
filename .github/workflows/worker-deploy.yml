@@ -45,7 +45,13 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: cd worker && npx --yes wrangler@4 deploy --var "WORKER_SHA:${GITHUB_SHA::7}"
+        # wrangler prints a before/after of the dashboard settings, values included: a plain-text variable there would land in this public log
+        # (22 Dec: it did). So its output goes to a file and only lines that carry no setting are shown.
+        run: |
+          cd worker
+          set +e; npx --yes wrangler@4 deploy --var "WORKER_SHA:${GITHUB_SHA::7}" > "$RUNNER_TEMP/wrangler.log" 2>&1; code=$?; set -e
+          grep -E '^(Uploaded|Deployed|Current Version ID|Total Upload|.*ERROR.*Authentication|.*✘)' "$RUNNER_TEMP/wrangler.log" | grep -viE 'key|token|secret|vapid|"[A-Za-z0-9_-]{20,}"' || true
+          [ $code -eq 0 ] || { echo "wrangler deploy failed (exit $code); its full output is not shown because it can contain settings"; exit $code; }
       - name: The live Worker runs this commit
         if: steps.token.outputs.ok == 'yes'
         run: |
