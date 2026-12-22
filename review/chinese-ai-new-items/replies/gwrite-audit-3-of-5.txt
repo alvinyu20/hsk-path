@@ -1,158 +1,216 @@
-3-195 | 可以说“很合适”避开“不大不小” | Your friend tries on a shirt and asks “Is it too big or too small?” You say it’s neither big nor small. | 不变
-3-196 | 可以说“天气很舒服”避开“不冷不热” | Your friend asks “Is it cold or hot outside?” Tell them it’s neither cold nor hot. | 不变
-3-197 | 可以说“准时”避开“不早不晚” | Your boss asks “Did he arrive early or late?” You say he arrived exactly on time. | 他来得不早不晚。
-3-198 | 可以说“他很累”避开“看上去” | Your friend asks how your dad seemed after his trip, but you only saw his face. Say he looked tired. | 他看上去很累。
-3-199 | 可以说“她很年轻”避开“看上去” | Your friend is surprised that your aunt is fifty because her appearance is so young. Say she looks young. | 她看上去很年轻。
-3-200 | 可以说“这些菜都很好吃”避开“看上去” | You walk into a buffet and see the dishes, but haven’t tasted them yet. Tell your friend how they look. | 这些菜看上去都很好吃。
-3-201 | 可以说“早上锻炼比较好”避开“一般来说” | A friend asks when is the best time to exercise, but you want to give a general rule, not just your own habit. Say generally the morning is better. | 一般来说，早上锻炼比较好。
-3-202 | 可以说“周末人比较多”避开“一般来说” | Your friend wants to visit the museum. Warn them about weekends in general: there are more people. | 一般来说，周末人比较多。
-3-203 | 可以说“孩子都喜欢动物”避开“一般来说” | A friend wonders if their kids will enjoy the zoo. Give a general statement about children and animals. | 一般来说，孩子都喜欢动物。
-3-204 | 可以说“他很快就来了”避开“不一会儿” | You called your brother and he arrived surprisingly quickly. Use a phrase meaning "before long". | 不一会儿，他就来了。
-3-205 | 可以说“客人很快就到了”避开“不一会儿” | Just after you finished cleaning, the guests arrived much sooner than expected. Say that part with “不一会儿”. | 不一会儿，客人就到了。
-3-206 | 可以说“菜很快就做好了”避开“不一会儿” | Your friend asks how fast your mom cooks. You are impressed she was done before long. | 不一会儿，菜就做好了。
-3-207 | 可以说“这个电影不好看”避开“不怎么样” | Your friend asks if the film was good. You want to say it wasn't great without being too direct. Use 不怎么样. | 这个电影不怎么样。
-3-208 | 可以说“菜不好吃”避开“不怎么样” | A colleague wants to try the new restaurant. You tried it and thought the food was not great. | 这家饭店的菜不怎么样。
-3-209 | 可以说“照片不太好”避开“不怎么样” | Your friend shows you holiday photos and wants your real opinion. Use a mild way to say they’re not great. | 我觉得这些照片不怎么样。
-3-210 | 可以说“我明天开始跑步”避开“从…起” | You want to stress the starting point of your new habit. Tell your friend that from tomorrow on you’ll run every morning. | 从明天起，我每天早上跑步。
-3-211 | 可以说“我今天开始不喝酒了”避开“从…起” | You want to emphasise that today is the first day of your decision. Tell your friend from today on you’re not drinking. | 从今天起，我不喝酒了。
-3-212 | 可以说“我要努力学习”避开“从…起” | You failed a test and want to stress that right now a new phase begins. Tell your parents from now on you’ll study hard. | 从现在起，我要努力学习。
-3-213 | 可以说“老师帮我很多学习”避开“在…上” | Someone asks in what area your teacher helped you. Say she gave you a lot of help with your studies. | 在学习上，老师给了我很多帮助。
-3-214 | 可以说“他工作很认真”避开“在…上” | A friend asks what your boss is like. You want to talk about his work specifically. Say in work he is very serious. | 在工作上，他很认真。
-3-215 | 可以说“这件事我同意你”避开“在…上” | You and your friend usually disagree, but this time you want to say about this specific matter, you agree. | 在这件事情上，我同意你。
-3-216 | 可以说“这个机会很重要”避开“对…来说” | Your friend asks why you are nervous. Make it personal: for you this chance is very important. | 对我来说，这个机会非常重要。
-3-217 | 可以说“这本书对孩子太难了”避开“对…来说” | A parent wants to buy a book for an eight-year-old. Explain that from the child's perspective it’s too hard. | 对孩子来说，这本书太难了。
-3-218 | 可以说“健康最重要”避开“对…来说” | Your friend asks why you quit your stressful job. Say that for you personally, health matters most. | 对我来说，健康最重要。
-3-219 | 可以说“我的新裤子在哪儿？昨天买的”避开复杂定语 | You can't find your new trousers and need to specify which ones. Ask your roommate where the pair you bought yesterday is. | 我昨天买的那条裤子在哪儿？
-3-220 | 可以说“那个穿红衣服的女孩是谁”避开定语顺序 | At a party you notice a girl who is wearing red clothes. Ask your friend who that girl is, using the description before the noun. | 那个穿红色衣服的女孩儿是谁？
-3-221 | 可以说“我喜欢你送给我的书”避开复杂定语 | You meet the friend who gave you a book for your birthday. Tell them you really like the book they gave you. | 我很喜欢你送给我的那本书。
-3-222 | 可以说“我手机在这儿”避开结果补语“到” | You've been searching for your phone and now it’s in your hand. Use the resultative verb to tell your friend you found it. | 我找到我的手机了。
-3-223 | 可以说“请记得这个号码”避开“住” | You give your new colleague the boss's number. Ask them to remember it firmly, using a result complement. | 请记住这个号码。
-3-224 | 可以说“我没买到票”本身就是语法点，不易避开；但也可说“我没拿到票” | 不变 | 不变 (原句自然，不易避开则无问题)
-3-225 | 可以说“他上大学了”避开“考上” | A neighbour asks how your son's exams went. Say he succeeded in getting into university, emphasising the result. | 他考上大学了。
-3-226 | 可以说“我们终于吃饭了”避开“上” | After a long day of travel you finally managed to eat. Use 上 to show the success after waiting. | 我们终于吃上饭了。
-3-227 | 可以说“他喜欢一个中国女孩儿”避开“上” | Your friend asks why your cousin is staying in China. Say he fell in love with a Chinese girl (use 上 to show the start of love). | 他爱上了一个中国女孩儿。
-4-1 | 可以说“他不知道我的名字”避开“连…都” | He doesn't even know the most basic thing: your name. Express your frustration using 连…都. | 他连我的名字都不知道。
-4-2 | 可以说“他不喝水”避开“连…都” | Your friend is so busy he skips even the simplest things like drinking water. Express this using 连…都. | 他连水都不喝。
-4-3 | 可以说“我没有手机”避开“连…也” | Your friend asks for your phone number, but you don't even have a phone. Emphasise this. | 我连手机也没有。
-4-4 | 可以说“虽然贵我也会买”避开“即使…也” | Even if the ticket is expensive, you are determined to buy it. Use 即使…也. | 即使很贵，我也会买。
-4-5 | 可以说“下雨我们也去”避开“即使…也” | Your friend worries about rain. Use 即使…也 to say you'll still go to the park even if it rains. | 即使下雨，我们也去公园。
-4-6 | 可以说“他虽然忙，也会来看你”避开“即使…也” | Reassure your sick friend that his busy brother will come even if he is busy. Use 即使…也. | 即使他很忙，他也会来看你。
-4-7 | 可以说“虽然很晚，他还在工作”避开“尽管…还是” | Although it's very late, he is still working. Use 尽管…还是 to express an unexpected situation. | 尽管很晚，他还是在工作。
-4-8 | 可以说“他虽然七十岁，还是常常踢足球”避开“尽管…还是” | Your grandfather is seventy and still plays football every week. Express contrast with 尽管…还是. | 尽管他已经七十岁了，还是常常踢足球。
-4-9 | 可以说“虽然很难，她没有放弃”避开“尽管…还是” | Despite the exam being hard, she didn't give up. Use 尽管…还是. | 尽管很难，她还是没有放弃。
-4-10 | 可以说“他说什么我都不信”避开“不管…都” | Whatever he says, you won't believe it. Use 不管…都. | 不管他说什么，我都不相信。
-4-11 | 可以说“多累他都去上课”避开“不管…都” | He never misses class, no matter how exhausted he is. Use 不管…都. | 不管多累，他都去上课。
-4-12 | 可以说“谁来我们都很高兴”避开“不管…都” | You don't mind who turns up; whoever comes, you'll be happy. Use 不管…都. | 不管谁来，我们都很高兴。
-4-13 | 可以说“有空就来看我”避开“要是…就” | If you are free, come and see me. Use the conditional 要是…就. | 要是你有空，就来看我。
-4-14 | 可以说“冷的话多穿一点”避开“要是…就” | If it's cold, put on more clothes. Use 要是…就. | 要是冷，就多穿一点儿衣服。
-4-15 | 可以说“不贵我就买”避开“要是…就” | You'll buy the jacket if it is not expensive. Use 要是…就. | 要是不贵，我就买。
-4-16 | 可以说“你来了，跟我们一起吃吧”避开“既然…就” | A friend drops by while you are having dinner. Since they are here, invite them to eat. Use 既然…就. | 既然你来了，就跟我们一起吃吧。
-4-17 | 可以说“喜欢就买吧”避开“既然…就” | Your friend likes a shirt and you want to say since they like it, they should buy it. Use 既然…就. | 既然你喜欢，就买吧。
-4-18 | 可以说“下雨了，别出去了”避开“既然…就” | It has started raining. Since it's raining, tell your roommate not to go. Use 既然…就. | 既然下雨了，就别出去了。
-4-19 | 可以说“不然你会冷”避开“否则” | It's snowing and your friend wears a T-shirt. Warn them to put on more clothes, otherwise they'll be cold. Use 否则. | 多穿一点儿衣服，否则你会冷。
-4-20 | 可以说“不然不能通过”避开“否则” | He is playing games before a big exam. Tell him to study hard, otherwise he won't pass. Use 否则. | 要努力学习，否则不能通过考试。
-4-21 | 可以说“不然没座位”避开“否则” | Seats go fast. Tell your friend to come earlier, otherwise there will be no seat. Use 否则. | 明天早一点来，否则你会没有座位。
-4-22 | 可以说“他生病了，所以不能来”避开“由于…因此” | Explain to the teacher the reason and result: because he is ill, therefore he can't come. Use 由于…因此. | 由于他生病了，因此不能来学校。
-4-23 | 可以说“人很多，所以等了很久”避开“由于…因此” | Explain the reason and result: Because there were lots of people, therefore you waited a long time. Use 由于…因此. | 由于人很多，因此我们等了很久。
-4-24 | 可以说“太热了，所以没出去”避开“由于…因此” | Explain why you stayed inside: because it was too hot, therefore you didn't go out. Use 由于…因此. | 由于太热，因此我们没有出去。
-4-25 | 可以说“他很渴就喝了一点水”避开“于是” | Describe your brother's actions: he was thirsty, so he drank some water. Use 于是 for the result. | 他很渴，于是喝了一点儿水。
-4-26 | 可以说“我很累就睡觉了”避开“于是” | You were tired, so you went to bed. Use 于是. | 我很累，于是去睡觉了。
-4-27 | 可以说“天很冷我就多穿了一件”避开“于是” | You felt how cold it was in the morning, so you put on another layer. Use 于是. | 天很冷，于是我多穿了一件衣服。
-4-28 | 可以说“但是太贵了”避开“不过” | You see a coat you love, but the price is high. Use 不过 to mean "but". | 我想买，不过太贵了。
-4-29 | 可以说“但是还是来看我”避开“不过” | He works long hours, but still visits you. Use 不过. | 他很忙，不过还是来看我。
-4-30 | 可以说“但是人太多了”避开“然而” | The food was good, but it was far too crowded. Use formal 然而. | 菜很好吃，然而人太多了。
-4-31 | 可以说“也很好”避开“并且” | Describe your new colleague: she is kind, and moreover she works hard. Use 并且. | 她很好，并且很努力。
-4-32 | 可以说“我喝咖啡，他喝茶”避开“而” | You have coffee, while he has tea. Use 而 to contrast. | 我喝咖啡，而他喝茶。
-4-33 | 可以说“姐姐喜欢猫，我喜欢狗”避开“而” | She likes cats, while you like dogs. Use 而. | 我姐姐喜欢猫，而我喜欢狗。
-4-34 | 可以说“她又漂亮又聪明”避开“既” | She is pretty and also clever at the same time. Use 既…又…. | 她既漂亮又聪明。
-4-35 | 可以说“这本书又有意思又有用”避开“既” | The book is both interesting and useful. Use 既…又…. | 这本书既有意思又有用。
-4-36 | 可以说“她又累又饿”避开“既” | Your sister is both tired and hungry after a long day. Use 既…又…. | 她既累又饿。
-4-37 | 可以说“今天是星期二”避开“不是…而是” | Your friend thinks today is Monday. Correct him using 不是…而是. | 今天不是星期一，而是星期二。
-4-38 | 可以说“我不是生气，是累了”避开“而是” | You're not angry, just tired. Use 不是…而是 to clarify. | 我不是生气，而是累了。
-4-39 | 可以说“他是医生”避开“不是…而是” | Someone thinks he is a student. Correct them using 不是…而是. | 他不是学生，而是医生。
-4-40 | 原答案“首先要洗手，其次要吃饭”不自然 | A teacher tells the class two steps before lunch: first wash hands, second eat. | 首先要洗手，其次要吃饭。
-4-41 | 原答案生硬 | Your friend asks what you must do before going out; reply with two tasks: first finish homework, second tidy the room. | 不变
-4-42 | 原答案勉强自然，可以保留 | Your friend dreams of travelling. Tell him the two requirements: first have money, second have time. | 不变
-4-43 | 可以说“而且很便宜”避开“另外” | The shirt looks nice, and on top of that it's cheap. Use 另外. | 这件衣服很好看；另外，也很便宜。
-4-44 | 可以说“也会写汉字”避开“此外” | He speaks Chinese, and in addition he can write characters. Use 此外. | 他会说汉语；此外，他也会写汉字。
-4-45 | 可以说“而且很干净”避开“此外” | The hotel room is big, and on top of that it's clean. Use 此外. | 这个房间很大；此外，也很干净。
-4-46 | 可以说“比如苹果”避开“例如” | You like fruit, for example apples. Use formal 例如. | 我喜欢水果，例如苹果。
-4-47 | 可以说“像看书和游泳”避开“比如” | You have lots of hobbies, for example reading and swimming. Use 比如. | 我有很多爱好，比如看书和游泳。
-4-48 | 可以说“可以去公园和图书馆”避开“比如” | Your friend says there's nowhere to go. Give examples like the park and the library. Use 比如. | 有很多地方可以去，比如公园和图书馆。
-4-49 | 可以说“他一边工作一边学习”避开“同时” | He has a job and studies at the same time. Use 同时. | 他同时工作和学习。
-4-50 | 可以说“这个办法又便宜又好”避开“同时” | The plan is cheap and also good. Use 同时. | 这个办法很便宜，同时也很好。
-4-51 | 可以说“我一边看电视一边吃饭”避开“同时” | You are watching TV and eating at the same time. Use 同时. | 我在看电视，同时也在吃饭。
-4-52 | 可以说“忘了吃饭”避开“甚至” | Your day was so busy that you even forgot to eat. Use 甚至. | 我很忙，甚至忘了吃饭。
-4-53 | 可以说“下雪了”避开“甚至” | It's so cold that it has even snowed. Use 甚至. | 天很冷，甚至下雪了。
-4-54 | 可以说“我不想吃饭”避开“甚至” | With the summer heat, you don't even want to eat. Use 甚至. | 天气很热，我甚至不想吃饭。
-4-55 | 可以说“必须休息”避开“不得不” | After a long hike you are too tired and have no choice but to rest. Use 不得不. | 我太累了，不得不休息。
-4-56 | 可以说“只能回家”避开“只好” | The shop is closed so you have no option but to go home. Use 只好. | 商店关门了，我们只好回家。
-4-57 | 可以说“只能走路”避开“只好” | The bus didn't come, so you had to walk. Use 只好. | 公共汽车没来，我们只好走路。
-4-58 | 可以说“还赶得上”避开“来得及” | If she goes now she can still make it in time. Use 来得及. | 现在去，还来得及。
-4-59 | 可以说“没时间吃饭”避开“来不及” | Your meeting starts in two minutes so there's no time to eat now. Use 来不及. | 我现在来不及吃饭。
-4-60 | 可以说“还赶得上”避开“来得及” | Run faster and you'll still make the train in time. Use 来得及. | 跑快一点，还来得及。
-4-61 | 可以说“快点儿来”避开“赶快” | Your friend is hurt; ask someone to come quickly. Use 赶快. | 请你赶快来。
-4-62 | 可以说“马上去看医生”避开“赶紧” | Your friend felt ill and quickly went to see a doctor. Use 赶紧. | 他赶紧去看医生了。
-4-63 | 可以说“你快吃吧”避开“赶快” | The food is getting cold; tell your friend to hurry up and eat. Use 赶快. | 你赶快吃吧。
-4-64 | 可以说“你不来吗”避开“难道” | Ask in disbelief: Could it be that you are not coming? Use 难道…吗. | 难道你不来吗？
-4-65 | 可以说“你不认识他吗”避开“难道” | Ask in surprise: Could it be that you really don't know him? Use 难道…吗. | 难道你不认识他吗？
-4-66 | 可以说“这么难吗”避开“难道” | Your classmate complains; ask in surprise: Can it really be that hard? Use 难道…吗. | 难道这么难吗？
-4-67 | 可以说“你在做什么”避开“到底” | You want to know what on earth he's doing at midnight. Use 到底. | 你到底在做什么？
-4-68 | 可以说“他是谁”避开“究竟” | A stranger has waited an hour; ask who on earth he is. Use 究竟. | 他究竟是谁？
-4-69 | 可以说“我的手机在哪儿”避开“到底” | You've searched the whole flat; ask yourself where on earth it is. Use 到底. | 我的手机到底在哪儿？
-4-70 | 可以说“她忘了带手机”避开“竟然” | Express surprise: she actually forgot her phone unexpectedly. Use 竟然. | 她竟然忘了带手机。
-4-71 | 可以说“他五点就起床了”避开“竟然” | Your brother, who usually sleeps till noon, got up at five. Express surprise with 竟然. | 他竟然五点就起床了。
-4-72 | 可以说“他走路来了”避开“竟然” | Your colleague lives far but came on foot today. Express surprise with 竟然. | 他竟然走路来了。
-4-73 | 可以说“你是他的哥哥啊”避开“原来” | You just found out he is your friend's brother. Express this realisation with 原来. | 原来你是他的哥哥。
-4-74 | 可以说“我想买，可是太贵了”避开“本来” | At first you wanted to buy it, but it was too expensive. Use 本来. | 我本来想买，可是太贵了。
-4-75 | 可以说“是你给我打的电话啊”避开“原来” | You now find out your friend phoned. Express the realisation with 原来. | 原来是你给我打的电话。
-4-76 | 可以说“他说得很对”避开“完全” | Your friend gave the correct answer. Say he's completely right. Use 完全. | 他说得完全对。
-4-77 | 可以说“她今天很高兴”避开“十分” | Your sister is smiling all day. Say she is extremely happy. Use 十分. | 她今天十分高兴。
-4-78 | 可以说“我真的没时间”避开“实在” | You truly have no time today. Use 实在. | 我实在没有时间。
-4-79 | 可以说“他不说谢谢”避开“从来” | Your friend's son never thanks anyone. Use 从来…不. | 他从来不说谢谢。
-4-80 | 可以说“我没吃过这个”避开“从来” | You've never tasted this dish before. Use 从来…没. | 我从来没吃过这个。
-4-81 | 可以说“我没去过那个城市”避开“从来” | You've never been to that city. Use 从来…没. | 我从来没去过那个城市。
-4-82 | 可以说“我不生气”避开“并” | You are not angry at all (contrary to what they think). Use 并…不. | 我并不生气。
-4-83 | 可以说“今天不热”避开“并” | She thought it would be hot, but it's not hot at all. Use 并…不. | 今天并不热。
-4-84 | 可以说“这不贵”避开“并” | Your mom worries about the cost. Say it isn't expensive at all. Use 并…不. | 这并不贵。
-4-85 | 可以说“夏天人们吃得很少”避开“往往” | Describe a general tendency: in summer people tend to eat less. Use 往往. | 夏天人们往往吃得很少。
-4-86 | 可以说“周末他起得很晚”避开“往往” | Describe his habit on weekends: he usually sleeps late. Use 往往. | 周末他往往起得很晚。
-4-87 | 可以说“星期一他迟到”避开“往往” | He tends to be late on Mondays. Use 往往. | 星期一他往往迟到。
-4-88 | 可以说“她有时候给妈妈打电话”避开“偶尔” | She calls her mom now and then (not frequently). Use 偶尔. | 她偶尔给妈妈打电话。
-4-89 | 可以说“他总是玩游戏”避开“老是” | Complain: he's always playing games. Use 老是. | 他老是玩游戏。
-4-90 | 可以说“我有时候在外面吃饭”避开“偶尔” | You eat out only once in a while. Use 偶尔. | 我偶尔在外面吃饭。
-4-91 | 可以说“我差一点忘了作业”避开“差点儿” | You remembered at the last moment; you almost forgot. Use 差点儿. | 我差点儿忘了作业。
-4-92 | 可以说“我差一点丢了手机”避开“差点儿” | Your phone nearly fell out of your pocket; you almost lost it. Use 差点儿. | 我差点儿丢了手机。
-4-93 | 可以说“她差一点哭了”避开“差点儿” | Her eyes filled with tears; she almost cried. Use 差点儿. | 她差点儿哭了。
-4-94 | 可以说“我需要十分钟”避开“至少” | Say you need a minimum of ten minutes to get ready. Use 至少. | 我至少需要十分钟。
-4-95 | 可以说“有四十个人左右”避开“大约” | Give a rough number: around forty people. Use 大约. | 大约有四十个人。
-4-96 | 可以说“要半个小时左右”避开“大约” | The walk takes roughly half an hour. Use 大约. | 大约要半个小时。
-4-97 | 可以说“最喜欢西瓜”避开“尤其” | You like fruit, especially watermelon. Use 尤其. | 我喜欢水果，尤其是西瓜。
-4-98 | 可以说“两个是医生”避开“其中” | There are six people, two of whom are doctors. Use 其中. | 这里有六个人，其中两个是医生。
-4-99 | 可以说“最喜欢面条”避开“尤其” | You like Chinese food, noodles above all. Use 尤其. | 我喜欢中国菜，尤其是面条。
-4-100 | 可以说“他可能在学校”避开“也许” | Guess that he might be at school. Use 也许. | 他也许在学校。
-4-101 | 可以说“他可能会迟到”避开“估计” | Your friend hasn't left home and the train leaves soon. Give your guess: he'll be late. Use 估计. | 我估计他会迟到。
-4-102 | 可以说“我可能不能去”避开“恐怕” | You have exams so you're afraid you can't go. Use 恐怕. | 恐怕我不能去。
-4-103 | 可以说“一定别迟到”避开“千万” | He absolutely must not be late for the interview. Use 千万. | 千万别迟到。
-4-104 | 可以说“今天回不了家”避开“无法” | Due to a storm all trains are cancelled; you have no way to get home. Use 无法. | 今天我无法回家。
-4-105 | 可以说“一定带上钥匙”避开“千万” | She absolutely must take the key. Use 千万. | 千万要带上钥匙。
-4-106 | 可以说“她还跟爸妈住在一起”避开“仍然” | She has not moved out yet; she still lives with your parents. Use 仍然. | 她仍然跟爸爸妈妈住在一起。
-4-107 | 可以说“外面还在下雨”避开“仍然” | The rain has not stopped; it is still raining. Use 仍然. | 外面仍然在下雨。
-4-108 | 可以说“商店还开着门”避开“仍然” | It’s 10 p.m. but the shop is still open. Use 仍然. | 商店仍然开着门。
-4-109 | 可以说“我们明天再开会吧”避开“继续” | The meeting isn't finished. Suggest carrying on tomorrow. Use 继续. | 我们明天继续吧。
-4-110 | 可以说“我想再做一次”避开“重新” | You want to start the drawing again from the beginning. Use 重新. | 我想重新做一次。
-4-111 | 可以说“他最后找到了手机”避开“最终” | After searching all day he finally found it. Use 最终. | 他最终找到了手机。
-4-112 | 可以说“我有点累”避开“有点儿” （儿化差别） | You feel a little tired after work. Use 有点儿. | 我有点儿累。
-4-113 | 可以说“请等一下”避开“稍微” | Ask your friend to wait a short moment. Use 稍微. | 请你稍微等一等。
-4-114 | 可以说“请说慢一点”避开“稍微” | The guide speaks too fast; ask her to speak a little slower. Use 稍微. | 请稍微说慢一点。
-4-115 | 可以说“今天好冷啊”避开“多么” | Exclaim how extremely cold it is today. Use 多么. | 今天多么冷啊！
-4-116 | 可以说“他真聪明”避开“多么” | Exclaim how clever he is. Use 多么. | 他多么聪明啊！
-4-117 | 可以说“这个菜真好吃”避开“多么” | Exclaim how delicious the dish is. Use 多么. | 这个菜多么好吃啊！
-4-118 | 可以说“他很有钱，但是不高兴”避开“却” | He is rich but unhappy; emphasise the contrast with 却. | 他很有钱，却不高兴。
-4-119 | 可以说“我喜欢，妈妈不喜欢”避开“却” | You love a dress, but your mother doesn't. Use 却. | 我喜欢，妈妈却不喜欢。
-4-120 | 可以说“我打电话，他没接”避开“却” | You phoned but he didn't pick up. Use 却. | 我打了电话，他却没接。
-4-121 | 可以说“我的汉语没他好”避开“不如” | Your Chinese isn't as good as his. Use 不如. | 我的汉语不如他好。
-4-122 | 可以说“今天更热了”避开“更加” | Today is even hotter than yesterday. Use 更加. | 今天更加热了。
-4-123 | 可以说“这本书没那本有意思”避开“不如” | This book isn't as interesting as that one. Use 不如. | 这本书不如那本有意思。
-4-124 | 可以说“我觉得汉语不难”避开“对…来说” | As for you personally, Chinese isn't difficult. Use 对…来说. | 对我来说，汉语不难。
-4-125 | 可以说“老人用这个手机太小了”避开“对…来说” |
+3-195 | 学习者可以说“这件衣服很合适”不用“不大不小” | Your friend tried on a shirt and asks, “Is it too big or too small?” Say it is neither. | 不变
+3-196 | 学习者可以说“今天不冷”或“不用穿外套”不用“不冷不热” | Your friend asks if they need a coat today and adds, “Is it cold or hot outside?” Say it is neither cold nor hot. | 不变
+3-197 | 学习者可以说“他来得正好”不用“不早不晚” | Your boss asks whether your colleague arrived early, late, or exactly on time. Say he arrived neither early nor late. | 不变
+3-198 | 学习者可以说“他很累”不用“看上去” | Your friend looks at a photo of your dad after his trip and asks, “How does he look?” Say he looks tired. | 不变
+3-199 | 学习者可以说“她很年轻”不用“看上去” | Your friend sees your aunt and says, “She doesn’t look fifty. How does she look?” Say she looks young. | 不变
+3-200 | 学习者可以说“这些菜都很好吃”不用“看上去” | You and your friend walk into a buffet. Your friend asks, “How do the dishes look?” Say they all look delicious. | 不变
+3-201 | 学习者可以说“早上锻炼比较好”不用“一般来说” | A friend says evening is the best time to exercise. Disagree and state the general rule: morning is better. | 不变
+3-202 | 学习者可以说“周末人比较多”不用“一般来说” | Your friend thinks the museum will be quiet on Saturday. Warn that, generally speaking, weekends are busier. | 不变
+3-203 | 学习者可以说“孩子都喜欢动物”不用“一般来说” | Your friend wonders if the zoo is a good idea for the kids. Say that, generally speaking, children love animals. | 不变
+3-204 | 学习者可以说“他很快就来了”不用“不一会儿” | You’re telling a story about waiting for your brother. After you called him, he arrived in no time at all. | 不变
+3-205 | 学习者可以说“客人很快就到了”不用“不一会儿” | You’re telling a story about your party. You’d just finished cleaning, and in no time the guests arrived. | 不变
+3-206 | 学习者可以说“菜很快就做好了”不用“不一会儿” | Your friend asks how fast your mom cooks. Say that in no time at all, the food was ready. | 不变
+3-207 | 学习者可以说“不太好”不用“不怎么样” | Your friend heard the film was great and asks your honest opinion. You think it was nothing special. | 不变
+3-208 | 学习者可以说“菜不好吃”不用“不怎么样” | A colleague wants to try the new restaurant and asks about the food. You think the food is nothing special. | 不变
+3-209 | 学习者可以说“照片拍得不好”不用“不怎么样” | Your friend shows you holiday photos and asks, “Aren’t they great?” Honestly, you think they’re nothing special. | 不变
+3-210 | 学习者可以说“明天开始我每天早上跑步”不用“从…起” | You’ve decided to get fit. Tell your friend that starting from tomorrow, you’ll run every morning. | 不变
+3-211 | 学习者可以说“今天开始我不喝酒了”不用“从…起” | Your friend offers you a beer. Refuse by saying that from today on, you’ve stopped drinking. | 不变
+3-212 | 学习者可以说“以后我要努力学习”不用“从…起” | You failed a test. Promise your parents that from now on you will study hard. | 不变
+3-213 | 学习者可以说“老师在学习方面帮助我很多”不用“在…上” | Your friend asks, “In what aspect did your teacher help you?” Answer: in my studies. | 在学习上，老师给了我很多帮助。
+3-214 | 学习者可以说“他工作很认真”不用“在…上” | Your friend asks, “What is your boss like at work?” Say that at work he is very serious. | 在工作上，他很认真。
+3-215 | 学习者可以说“这件事我同意你”不用“在…上” | Your friend is surprised you share the same view on a specific issue. Say on this matter you agree. | 不变
+3-216 | 学习者可以说“这个机会对我很重要”不用“对…来说” | Your friend asks, “Is this opportunity important for you?” Say yes, for you it is very important. | 不变
+3-217 | 学习者可以说“这本书对孩子太难了”不用“对…来说” | A parent asks, “Is this book suitable for an eight-year-old?” Say that for children, it is too hard. | 不变
+3-218 | 学习者可以说“健康对我最重要”不用“对…来说” | Your friend asks why you quit your stressful job. Say that for you, health matters most. | 不变
+3-219 | 学习者可以说“我昨天买了条裤子，它在哪儿？”拆分句子不用复杂定语 | Your roommate is tidying up. Ask in one sentence where the trousers you bought yesterday are. | 不变
+3-220 | 学习者可以说“那个女孩儿穿红衣服，她是谁？”拆句不用复杂定语 | At a party, you notice a girl in red. Ask your friend in one sentence who that girl is. | 不变
+3-221 | 学习者可以说“你送我的那本书我很喜欢”或拆句不用复杂定语 | You meet the friend who gave you a book for your birthday. In one sentence, tell them you really like the book they gave you. | 不变
+3-226 | 学习者可以说“我们终于吃饭了”不用“上” | You were travelling all day without food. Tell your friend that in the evening you finally managed to eat. | 不变
+4-1 | 学习者可以说“他甚至不知道我的名字”或“他不知道我的名字”不用“连…也/都” | Your new classmate keeps calling you the wrong name. Complain that he doesn’t even know your name. | 不变
+4-2 | 学习者可以说“他甚至不喝水”不用“连…也/都” | Your friend is so busy that he skips everything. Say he doesn’t even drink water. | 不变
+4-3 | 学习者可以说“我甚至没有手机”不用“连…也/都” | A friend asks for your phone number. Explain you don’t even have a phone. | 不变
+4-4 | 学习者可以说“再贵我也买”不用“即使…也” | Your friend says the concert tickets are expensive. Say you will buy one even if they are pricey. | 不变
+4-5 | 学习者可以说“下雨我们也去公园”不用“即使…也” | Your friend worries about rain for the park trip. Say you’ll still go even if it rains. | 不变
+4-6 | 学习者可以说“再忙他也会来”不用“即使…也” | Your friend is sick and thinks his busy brother won’t visit. Reassure him that even if his brother is busy, he will come. | 不变
+4-7 | 学习者可以说“虽然很晚，他还在工作”不用“尽管” | Your mother says, “It’s so late, why isn’t he sleeping?” You say despite the late hour, he is still working. | 尽管很晚，他还是在工作。
+4-8 | 学习者可以说“虽然七十岁了，还是常常踢球”不用“尽管” | Your grandfather is seventy and still plays football every week. Tell a friend despite his age, he still plays. | 不变
+4-9 | 学习者可以说“虽然很难，她也没放弃”不用“尽管” | Your sister found the exam very hard. Say that despite it being hard, she didn’t give up. | 不变
+4-10 | 学习者可以说“他说什么我都不信”不用“不管/无论” | Your friend keeps making excuses. Say whatever he says, you won’t believe it. | 不变
+4-11 | 学习者可以说“再累他都去上课”不用“不管/无论” | Your classmate never misses class, even when exhausted. Describe him. | 不变
+4-12 | 学习者可以说“谁来了我们都高兴”不用“不管/无论” | You’re planning a party and don’t mind who turns up. Say you’ll be happy whoever comes. | 不变
+4-13 | 学习者可以说“有空就来看我”不用“要是…就” | You’re saying goodbye to a friend. Casually invite them: if you’re free, come and see me. | 不变
+4-14 | 学习者可以说“冷就多穿点”不用“要是…就” | Your little brother is going out in the cold. Tell him if it’s cold, he should put on more clothes. | 不变
+4-15 | 学习者可以说“不贵我就买”不用“要是…就” | You’re looking at a jacket in a shop. Tell your friend you’ll buy it if it’s not expensive. | 不变
+4-16 | 学习者可以说“你来了就跟我们吃吧”不用“既然…就” | A friend drops by just as you’re having dinner. Since they’re here, invite them to eat with you. | 不变
+4-17 | 学习者可以说“喜欢就买吧”不用“既然…就” | Your friend keeps picking up the same shirt. Since they like it, tell them to buy it. | 不变
+4-18 | 学习者可以说“下雨了就别出去了”不用“既然…就” | Your roommate wants to go out, but it has started raining. Since it’s raining, tell them not to go. | 不变
+4-19 | 学习者可以说“不然你会冷”不用“否则” | It’s snowing and your friend is in a T-shirt. Tell them to wear more, otherwise they’ll be cold. | 不变
+4-20 | 学习者可以说“不然不能通过考试”不用“否则” | Your cousin is playing games before a big exam. Tell him to study hard, otherwise he won’t pass. | 不变
+4-21 | 学习者可以说“要不然会没有座位”不用“否则” | Seats go fast at tomorrow’s talk. Tell your friend to come earlier, otherwise there’ll be no seat. | 不变
+4-22 | 学习者可以说“他生病了，所以不能来”不用“由于…因此” | Explain to the teacher why your classmate isn’t at school: he is ill. Use “due to… so”. | 不变
+4-23 | 学习者可以说“人很多，所以等了很久”不用“由于…因此” | Tell your friend why you were so late: there were lots of people and you had to wait a long time. | 不变
+4-24 | 学习者可以说“太热了，所以没出去”不用“由于…因此” | Explain why you all stayed inside yesterday: it was too hot. | 不变
+4-25 | 学习者可以说“他很渴，所以喝了点水”不用“于是” | Describe what your brother did after his run: he was thirsty, so he drank some water. | 不变
+4-26 | 学习者可以说“我很累，所以去睡觉了”不用“于是” | Tell your friend why you didn’t reply last night: you were tired, so you went to bed. | 不变
+4-27 | 学习者可以说“天很冷，所以我多穿了一件”不用“于是” | Describe what you did this morning when you felt how cold it was: you put on another layer. | 不变
+4-28 | 学习者可以说“我想买，但是太贵了”不用“不过/然而” | You see a coat you love, but the price tag is high. Tell your friend using 不过 or 然而. | 不变
+4-29 | 学习者可以说“他很忙，但还是来看我”不用“不过/然而” | Your friend works long hours but still visits you. Tell someone about him. | 不变
+4-30 | 学习者可以说“菜很好吃，但是人太多了”不用“然而/不过” | You tried a popular restaurant. The food was good, but it was far too crowded. | 不变
+4-31 | 学习者可以说“她很好，也很努力”不用“并且” | Describe your new colleague: she is kind, and she works hard too. | 不变
+4-32 | 学习者可以说“我喝咖啡，他喝茶”不用“而” | You and your friend order at a café: you have coffee, while he has tea. Describe it. | 不变
+4-33 | 学习者可以说“我姐姐喜欢猫，我喜欢狗”不用“而” | Your sister and you disagree about pets. Say she likes cats, while you like dogs. | 不变
+4-34 | 学习者可以说“她又漂亮又聪明”不用“既…又” | Describe your friend’s girlfriend: she is both pretty and clever. Use 既…又 to stress both. | 不变
+4-35 | 学习者可以说“这本书又好玩又有用”不用“既…又” | Recommend a book you read: it is both interesting and useful. | 不变
+4-36 | 学习者可以说“她又累又饿”不用“既…又” | Your sister has just come home after a long day without food. Describe how she feels. | 不变
+4-37 | 学习者可以说“今天不是星期一，是星期二”不用“而是” | Your friend thinks today is Monday. Correct him: it’s Tuesday. | 不变
+4-38 | 学习者可以说“我不是生气，是累了”不用“而是” | Your friend asks if you’re angry because you’re quiet. Explain you’re not angry, just tired. | 不变
+4-39 | 学习者可以说“他不是学生，是医生”不用“而是” | Someone thinks the man in the white coat is a student. Correct them: he’s a doctor. | 不变
+4-40 | 参考答案“首先要洗手，其次要吃饭”对孩子说话不太自然，通常说“先洗手再吃饭” | Tell a child the order of things before dinner, using the words for “first… second…”. | 首先洗手，其次吃饭。
+4-41 | 学习者可以说“先做作业再打扫房间”不用“首先…其次” | Your friend asks you to go out. List what you must do: first homework, then tidy your room. | 不变
+4-42 | 学习者可以说“要有钱，还要有时间”不用“首先…其次” | Your friend wants to travel the world. Tell him what he needs: first money, then time. | 不变
+4-43 | 学习者可以说“这件衣服很好看，而且很便宜”不用“另外/此外” | Tell your friend why you bought this shirt: it looks nice, and on top of that it’s cheap. | 不变
+4-44 | 学习者可以说“他会说汉语，也会写汉字”不用“另外/此外” | Recommend a classmate for a job: he speaks Chinese, and in addition he can write characters. | 不变
+4-45 | 学习者可以说“这个房间很大，也很干净”不用“另外/此外” | Describe the hotel room you just saw: it’s big, and on top of that it’s clean. | 不变
+4-46 | 学习者可以说“我喜欢水果，像苹果”不用“例如/比如” | Your host asks what fruits you like. Give apples as an example. | 不变
+4-47 | 学习者可以说“我有很多爱好，像看书和游泳”不用“例如/比如” | A new friend asks about your hobbies. Give examples, like reading and swimming. | 不变
+4-48 | 学习者可以说“有很多地方可以去，像公园和图书馆”不用“例如/比如” | Your bored friend says there’s nowhere to go. Give examples: the park and the library. | 不变
+4-49 | 学习者可以说“他一边工作一边学习”不用“同时” | Describe your cousin’s busy life: he works and studies at the same time. | 不变
+4-50 | 参考答案“这个办法很便宜”不自然，“办法”不能说“便宜”，应该说“省钱”或“花很少钱” | You suggest a plan to your team. Say it’s cheap and also good. | 这个办法很省钱，同时也很好。
+4-51 | 学习者可以说“我在一边看电视一边吃饭”不用“同时” | Your mom calls and asks what you’re doing. You’re watching TV and eating at the same time. | 不变
+4-52 | 学习者可以说“我忙得忘了吃饭”不用“甚至” | Explain how busy your day was: you even forgot to eat. | 不变
+4-53 | 学习者可以说“天冷得都下雪了”不用“甚至” | Describe the weather back home: it’s so cold it has even snowed. | 不变
+4-54 | 学习者可以说“天气热得我不想吃饭”不用“甚至” | In the summer heat you’ve lost your appetite. Say you don’t even want to eat. | 不变
+4-55 | 学习者可以说“我必须休息”不用“不得不/只好” | After a long hike, your friend wants to keep going. Say you’re too tired and have to rest. | 不变
+4-56 | 学习者可以说“只能回家”不用“不得不/只好” | You arrive at the shop and it’s closed. Tell your friend you’ll have to go home. | 不变
+4-57 | 学习者可以说“只能走路”不用“不得不/只好” | Explain why you’re late: the bus didn’t come, so you had to walk. | 不变
+4-58 | 学习者可以说“现在去还能赶上”不用“来得及” | Your friend thinks it’s too late to catch the film. Tell her that if she goes now she’ll still make it. | 不变
+4-59 | 学习者可以说“我现在没时间吃饭”不用“来不及” | A colleague invites you to lunch, but your meeting starts in two minutes. Say you don’t have time to eat now. | 不变
+4-60 | 学习者可以说“跑快一点，还能赶上”不用“来得及” | You and your friend are running for a train. Tell him to run faster and you’ll still make it. | 不变
+4-61 | 学习者可以说“请你快点来”不用“赶快/赶紧” | Your friend is hurt and you need help right away. Ask someone to come quickly. | 不变
+4-62 | 学习者可以说“他马上去看医生了”不用“赶快/赶紧” | Your friend felt ill this morning. Say he quickly went to see a doctor. | 不变
+4-63 | 学习者可以说“你快吃吧”不用“赶快/赶紧” | The food is getting cold and you need to leave soon. Tell your friend to hurry up and eat. | 不变
+4-64 | 学习者可以说“你真的不来吗”不用“难道” | Your friend says he might skip your birthday party. Ask in disbelief whether he’s really not coming. | 不变
+4-65 | 学习者可以说“你不认识他吗”不用“难道” | Your friend walks right past your famous neighbour. Ask in surprise whether she really doesn’t know him. | 不变
+4-66 | 学习者可以说“这真这么难吗”不用“难道” | Your classmate complains about an easy exercise. Ask whether it can really be that hard. | 不变
+4-67 | 学习者可以说“你在做什么呀”不用“到底/究竟” | Your roommate is making a terrible noise at midnight. Ask what on earth he’s doing. | 不变
+4-68 | 学习者可以说“他是谁呀”不用“到底/究竟” | A stranger has been waiting outside your door for an hour. Ask who on earth he is. | 不变
+4-69 | 学习者可以说“我的手机在哪儿呀”不用“到底/究竟” | You’ve searched the whole flat for your phone. Ask yourself where on earth it is. | 不变
+4-70 | 学习者可以说“她居然忘了带手机”不用“竟然” | Your sister went out and left her phone at home. Express surprise. | 不变
+4-71 | 学习者可以说“他居然五点就起床了”不用“竟然” | Your brother, who usually sleeps till noon, was up at five. Express surprise. | 不变
+4-72 | 学习者可以说“他居然走路来了”不用“竟然” | Your colleague lives very far away, but he came on foot today. Express surprise. | 不变
+4-73 | 学习者可以说“你是他的哥哥啊”不用“原来” | You just found out the man you’ve been chatting with is your friend’s brother. Express your realisation. | 不变
+4-74 | 学习者可以说“我之前想买，但太贵了”不用“本来” | Explain why you didn’t buy the camera: you wanted to at first, but it was too expensive. | 不变
+4-75 | 学习者可以说“打电话的是你啊”不用“原来” | You’ve been wondering who phoned you. Now you find out it was your friend. Express your realisation. | 不变
+4-76 | 学习者可以说“他说得很对”不用“完全” | Your friend gave the correct answer in class. Say he’s completely right. | 不变
+4-77 | 学习者可以说“她今天很高兴”不用“十分” | Your sister got good news and is smiling all day. Describe how she is today. | 不变
+4-78 | 学习者可以说“我真的没有时间”不用“实在” | Your friend wants you to help with something today. Say you truly have no time. | 不变
+4-79 | 学习者可以说“他从不谢谢”不用“从来+不/没” | Your friend’s son never thanks anyone. Complain that he never says thank you. | 不变
+4-80 | 学习者可以说“我没吃过这个”不用“从来+不/没” | You’re offered a dish you’ve never tasted. Say you’ve never eaten it before. | 不变
+4-81 | 学习者可以说“我没去过那个城市”不用“从来+不/没” | A friend asks if you know a certain city. Say you’ve never been there. | 不变
+4-82 | 学习者可以说“我不生气”不用“并+不/没” | Your friend apologises, thinking you’re upset. Say you’re not angry at all. | 不变
+4-83 | 学习者可以说“今天不热”不用“并+不/没” | Your friend packed shorts because she thought today would be hot. Tell her it’s not hot at all. | 不变
+4-84 | 学习者可以说“这不贵”不用“并+不/没” | Your mom worries a gift cost too much. Say it isn’t expensive at all. | 不变
+4-85 | 学习者可以说“夏天人们一般吃得很少”不用“往往” | Explain a habit you’ve noticed: in summer people tend to eat less. | 不变
+4-86 | 学习者可以说“周末他常常起得很晚”不用“往往” | Describe your roommate’s weekend habit: he usually sleeps in late. | 不变
+4-87 | 学习者可以说“星期一他常常迟到”不用“往往” | Your boss asks about a colleague. Say he tends to be late on Mondays. | 不变
+4-88 | 学习者可以说“她有时候给妈妈打电话”不用“偶尔” | A friend asks how often your sister calls home. Say she calls her mom now and then. | 不变
+4-89 | 学习者可以说“他总是玩游戏”不用“老是” | Complain about your little brother: he’s always playing games. | 不变
+4-90 | 学习者可以说“我有时候在外面吃饭”不用“偶尔” | A friend asks if you eat out a lot. Say only once in a while. | 不变
+4-91 | 学习者可以说“我几乎忘了作业”不用“差点儿” | You remembered your homework at the last moment. Say you almost forgot it. | 不变
+4-92 | 学习者可以说“我几乎丢了手机”不用“差点儿” | Your phone nearly fell out of your pocket on the bus. Say you almost lost it. | 不变
+4-93 | 学习者可以说“她几乎哭了”不用“差点儿” | Your sister heard sad news and her eyes filled with tears. Say she almost cried. | 不变
+4-94 | 学习者可以说“我需要十分钟”不用“至少” | Your friend is waiting at the door and asks how long. Say you need a minimum of ten minutes. | 不变
+4-95 | 学习者可以说“大概有四十人”不用“至少/左右/大约” | Your teacher asks how many people came. Say about forty, using one of the target approximate expressions. | 不变
+4-96 | 学习者可以说“大概要半个小时”不用“至少/左右/大约” | A tourist asks how long the walk takes. Say about half an hour. | 不变
+4-97 | 学习者可以说“我喜欢水果，特别是西瓜”不用“尤其” | Your host asks which fruit you like best. Say you like fruit, especially watermelon. | 不变
+4-98 | 学习者可以说“六个人里面有两个医生”不用“其中” | Describe the group at the table: six people, two of whom are doctors. | 不变
+4-99 | 学习者可以说“我喜欢中国菜，特别是面条”不用“尤其” | Your friend asks about your favourite food. Say you like Chinese food, noodles above all. | 不变
+4-100 | 学习者可以说“他可能在学校”不用“也许/恐怕/估计/肯定” | Someone is looking for your brother. Guess that he might be at school. | 不变
+4-101 | 学习者可以说“我觉得他会迟到”不用“估计” | Your friend still hasn’t left home and the train is in ten minutes. Estimate that he’ll be late. | 不变
+4-102 | 学习者可以说“我可能去不了”不用“恐怕” | Your friend invites you on a trip, but you have exams. Say you’re afraid you can’t go. | 不变
+4-103 | 学习者可以说“一定别迟到”不用“千万” | Your friend has an important interview tomorrow. Warn him not to be late, whatever happens. | 不变
+4-104 | 学习者可以说“今天回不了家”不用“无法” | There’s a big storm and all trains are cancelled. Say you have no way to get home today. | 不变
+4-105 | 学习者可以说“一定要带上钥匙”不用“千万” | Your roommate is leaving and you’ll be out. Tell her she absolutely must take the key. | 不变
+4-106 | 学习者可以说“她还跟爸爸妈妈住在一起”不用“仍然” | Your friend asks if your sister has moved out. Say she still lives with your parents. | 不变
+4-107 | 学习者可以说“外面还在下雨”不用“仍然” | Your friend wants to go out and asks if the rain has stopped. Say it’s still raining. | 不变
+4-108 | 学习者可以说“商店还开着门”不用“仍然” | It’s 10 p.m. and you thought the shop would be shut. Say it’s still open. | 不变
+4-109 | 学习者可以说“我们明天再开吧”不用“继续” | It’s late and the meeting isn’t finished. Suggest carrying on tomorrow. | 不变
+4-110 | 学习者可以说“我想再做一次”不用“重新” | You’re unhappy with the drawing you made. Say you want to do it again from the start. | 不变
+4-111 | 学习者可以说“他终于找到了手机”不用“最终” | Your friend searched for his phone all day. Say in the end he found it. | 不变
+4-112 | 学习者可以说“我有些累”不用“有点儿” | Your friend asks how you feel after work. Say you’re a little tired. | 不变
+4-113 | 学习者可以说“请稍等一下”不用“稍微” | You need a minute before you’re ready. Ask your friend to wait a moment. | 不变
+4-114 | 学习者可以说“请说慢一点”不用“稍微” | The tour guide is speaking too fast for you. Ask her politely to speak a bit slower. | 不变
+4-115 | 学习者可以说“今天好冷啊”不用“多么” | You step outside on a freezing morning. Exclaim how cold it is today. | 不变
+4-116 | 学习者可以说“他真聪明啊”不用“多么” | Your friend solved a hard puzzle in seconds. Exclaim how clever he is. | 不变
+4-117 | 学习者可以说“这个菜真好吃啊”不用“多么” | You taste your friend’s cooking. Exclaim how delicious the dish is. | 不变
+4-118 | 学习者可以说“他很有钱，但是不高兴”不用“却” | Your rich neighbour always looks sad. Point out that he’s rich but unhappy. | 不变
+4-119 | 学习者可以说“我喜欢，但是妈妈不喜欢”不用“却” | You love a dress, but your mother doesn’t. Describe the situation. | 不变
+4-120 | 学习者可以说“我打了电话，但是他没有接”不用“却” | You phoned your friend, but he didn’t pick up. Tell someone. | 不变
+4-121 | 学习者可以说“我的汉语没他好”不用“不如” | A friend thinks your Chinese is better than your classmate’s. Say yours isn’t as good as his. | 不变
+4-122 | 学习者可以说“今天更热了”不用“更加” | Yesterday was hot, and today is even worse. Comment on the weather. | 不变
+4-123 | 学习者可以说“这本书没有那本有意思”不用“不如” | Your friend asks which book to borrow. Say this one isn’t as interesting as that one. | 不变
+4-124 | 学习者可以说“我觉得汉语不难”不用“对…来说” | Your friend asks, “Is Chinese difficult for you?” Say for you personally it isn’t. | 不变
+4-125 | 学习者可以说“这个手机对老人太小了”或“老人用这个手机太小”不用“对…来说” | Your grandmother can’t read the text on her phone. Say that for older people this phone is too small. | 不变
+4-126 | 学习者可以说“这件事我不太清楚”不用“对于” | Someone asks your view on a company decision. Say that regarding this matter, you’re not very clear. | 不变
+4-127 | 学习者可以说“我听音乐学汉语”不用“通过” | Your friend asks how you study Chinese. Explain you do it by listening to music. | 不变
+4-128 | 学习者可以说“他考过了”不用“通过” | Your brother got his exam results. Say he passed. | 不变
+4-129 | 学习者可以说“我看电视提高汉语水平”不用“通过” | Explain how you improve your Chinese: by watching TV. | 不变
+4-130 | 学习者可以说“天气变热了，我们常常去游泳”不用“随着” | Describe what your family does in summer: as the weather gets hot, you often go swimming. | 不变
+4-131 | 学习者可以说“城市变大，车越来越多”不用“随着” | Your hometown has grown fast. Say that as the city grows, there are more and more cars. | 不变
+4-132 | 学习者可以说“时间过去，我越来越想家”不用“随着” | You’ve been abroad for a year. Say that as time passes you miss home more and more. | 不变
+4-133 | 学习者可以说“请跟着地图走”不用“按照” | Your friend is getting lost in a new city. Tell him to follow the map. | 不变
+4-134 | 学习者可以说“当妈妈的她很爱孩子”不用“作为” | Describe your friend’s attitude to her kids: as a mother she loves them very much. | 不变
+4-135 | 学习者可以说“老朋友的我，想帮助你”或“我是老朋友，想帮你”不用“作为” | Your old friend is in trouble. Offer help as an old friend. | 不变
+4-136 | 学习者可以说“这个比那个贵，那个便宜一点”不用“与…相比” | Your friend is choosing between two phones. Say that compared with this one, that one is a bit cheaper. | 不变
+4-137 | 学习者可以说“去年我没这么忙”不用“与…相比” | Your friend asks how your year is going. Say that compared with last year, you’re busier. | 不变
+4-138 | 学习者可以说“上个月很忙，这个月不太忙”不用“与…相比” | A colleague asks if you’re still swamped. Say that compared with last month you’re not very busy. | 不变
+4-139 | 学习者可以说“她听到这个消息很难过”不用“使” | Your friend heard bad news about her exam. Say the news made her sad. | 不变
+4-140 | 学习者可以说“我听音乐很高兴”不用“使” | Explain why you always listen to songs on the way to work: music makes you happy. | 不变
+4-141 | 学习者可以说“这首歌让我想家了”不用“使” | You hear a song from your hometown. Say it makes you think of home. | 不变
+4-142 | 学习者可以说“我起床后马上喝水”不用“一…就” | Your doctor asks about your morning routine. Say you drink water as soon as you get up. | 不变
+4-143 | 学习者可以说“他看到我就笑”或“看到我他马上笑”不用“一…就” | Describe your little nephew: he laughs as soon as he sees you. | 不变
+4-144 | 学习者可以说“下课我们就回家了”不用“一…就” | Describe your class’s routine: as soon as class ends, everyone goes home. | 不变
+4-145 | 学习者可以说“所有学生都可以来”不用“任何” | A visitor asks if only top students can join the club. Say any student can come. | 不变
+4-146 | 学习者可以说“你想吃什么就吃什么”不用“随便” | Your guest is shy at the dinner table. Tell her to eat whatever she likes. | 不变
+4-147 | 学习者可以说“你想坐哪儿就坐哪儿”不用“随便” | Your guest is standing in the living room. Tell him to sit wherever he likes. | 不变
+4-148 | 学习者可以说“书都在这儿”不用“所有” | Your classmate is looking for the textbooks. Say all the books are here. | 不变
+4-149 | 学习者可以说“都准备好了”不用“一切” | Your boss asks if the meeting room is ready. Say everything is ready. | 不变
+4-150 | 学习者可以说“学生都喜欢她”不用“所有” | Describe the new teacher’s popularity: all the students like her. | 不变
+4-151 | 学习者可以说“公园里人很多”不用“许多” | It’s a sunny Sunday. Describe the park: lots of people. | 不变
+4-152 | 学习者可以说“我看完了这本书”不用“整个” | Your friend asks if you finished the novel. Say you read the whole thing. | 不变
+4-153 | 学习者可以说“我睡了一下午”不用“整个” | Your friend asks what you did after lunch. Say you slept the whole afternoon. | 不变
+4-154 | 学习者可以说“一些人喜欢鱼，一些人喜欢肉”不用“有的…有的” | At a restaurant, your friends can’t agree. Say some like fish and others like meat. | 不变
+4-155 | 学习者可以说“我朋友有些是老师，有些是医生”不用“有的…有的” | Someone asks what your friends do for work. Say some are teachers and some are doctors. | 不变
+4-156 | 学习者可以说“一些商店开门，一些关门”不用“有的…有的” | You walk down the street at 8 a.m. Describe the shops: some open, some closed. | 不变
+4-157 | 学习者可以说“我们彼此学习”或“他教我，我教他”不用“互相” | Your friend asks how you and your language partner work. Say you learn from each other. | 不变
+4-158 | 学习者可以说“我们一起努力”不用“共同” | Your team faces a hard task. Encourage everyone to work hard together. | 不变
+4-159 | 学习者可以说“我们彼此尊重”不用“互相” | Someone asks why you and your roommate get on well. Say you respect each other. | 不变
+4-160 | 学习者可以说“考试前我要睡好”不用“之前” | Your friend wants to go out tonight, but your exam is tomorrow. Say that before the exam you must sleep well. | 不变
+4-161 | 学习者可以说“下班后我回家”不用“之后” | Your friend asks what you do in the evening. Say you go home after work. | 不变
+4-162 | 学习者可以说“吃饭前要洗手”不用“之前” | Explain your rule to a child: wash hands before eating. | 不变
+4-163 | 学习者可以说“她做完工作就回家了”不用“接着” | Describe your sister’s evening: she finished work, then went home. | 不变
+4-164 | 学习者可以说“他来到城市就住在这里了”不用“从此” | Your friend asks why your uncle lives in this city. Say he came here and has lived here ever since. | 不变
+4-165 | 学习者可以说“从那以后他不喝咖啡了”不用“从此” | Your friend had a bad night after drinking coffee. Since then, he stopped drinking it. | 不变
+4-166 | 学习者可以说“这两个包一样”不用“相同” | Your friend can’t tell which bag is hers. Say the two bags are the same. | 不变
+4-167 | 学习者可以说“他们的问题一样”不用“同样” | Two classmates both can’t open the same file. Say they have the same problem. | 不变
+4-168 | 学习者可以说“我的手机跟你的一样”不用“同样” | Your friend shows you her new phone, and you have the same model. Tell her. | 不变
+4-169 | 学习者可以说“她现在是一名医生”不用“成为” | Tell someone what your cousin does now: she became a doctor. | 不变
+4-170 | 学习者可以说“请解释一下这个词”不用“说明” | You don’t understand a word in the text. Ask the teacher to explain it. | 不变
+4-171 | 学习者可以说“他现在是我的好朋友”不用“成为” | Describe how you met your best friend: you were colleagues, and he became a good friend. | 不变
+4-172 | 学习者可以说“这个周末你有时间吗”不用“空” | You want to invite your friend to a film. Ask if he has free time this weekend, using the common spoken word for “free”. | 不变
+4-181 | 学习者可以说“大约三十个学生”不用“来” | Your friend asks the class size. You quickly count and say about thirty students. | 不变
+4-182 | 学习者可以说“他看上去大约四十岁”不用“来” | Describe the new teacher’s age: he looks about forty. | 不变
+4-183 | 学习者可以说“这个西瓜大约十公斤”不用“来” | Describe the giant watermelon at the market: around ten kilos. | 不变
+4-184 | 学习者可以说“我吃了很多米饭”不用“一大碗” | Your mom asks how much rice you ate. Say a big bowl. | 不变
+4-185 | 学习者可以说“他喝了一点咖啡”不用“一小杯” | Your friend asks if your dad drank much coffee. Say just a small cup. | 不变
+4-186 | 学习者可以说“她很高兴地跑了进来”不用“一脸” | Describe how your sister came in after good news: she ran in with a big smile all over her face. | 不变
+4-187 | 学习者可以说“我会说汉语，也会写汉字”不用“不仅…还” | A friend asks about your Chinese. Say you can not only speak it but also write characters. | 不变
+4-188 | 学习者可以说“他是我的同事，也是好朋友”不用“不仅…还” | Introduce a colleague at dinner: he’s not just your colleague but also a good friend. | 不变
+4-189 | 学习者可以说“这个菜便宜而且好吃”不用“不仅…而且” | Recommend a dish: it’s not only cheap but tasty too. | 不变
+4-190 | 学习者可以说“我想去，但是没有时间”不用“一方面…另一方面” | Your friend invites you to a concert. Explain: you want to go, but you have no time. | 不变
+4-191 | 学习者可以说“学汉语很有意思，也很有用”不用“一方面…另一方面” | Your friend asks why you study Chinese. Say it’s both interesting and useful. | 不变
+4-192 | 学习者可以说“努力学习，但也要注意休息”不用“一方面…另一方面” | Give your friend advice before exams: study hard, but also make sure to rest. | 不变
+4-193 | 学习者可以说“周末他要么在家，要么在公园”不用“不是…就是” | Your friend asks where your dad is on weekends. Say he’s either at home or in the park. | 不变
+4-194 | 学习者可以说“他每天要么工作，要么学习”不用“不是…就是” | Describe your hard-working cousin: every day he’s either working or studying. | 不变
+4-195 | 学习者可以说“这几天要么刮风，要么下雨”不用“不是…就是” | Complain about this week’s weather: if it isn’t windy, it’s raining. | 不变
+4-196 | 学习者可以说“朋友把我的自行车借走了”不用“叫/让”被动 | Your classmate asks why you walked to school. Explain your bike was borrowed by a friend, using the spoken passive with 让. | 不变

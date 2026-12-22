@@ -1,56 +1,165 @@
-5-130 | 可以说“不是真的”而不用“绝对” | Your friend heard a rumour and seems half-convinced. Reassure him in the strongest terms that it’s not true. | 不变
-5-131 | 可以说“可以相信他”而不用“绝对” | Your friend is hesitating, saying “Maybe I shouldn’t lend him money.” Emphasise that she can absolutely trust him. | 不变
-5-132 | 可以说“是好主意”而不用“绝对” | Your friend suggests a picnic when everyone is down. Respond enthusiastically that it’s absolutely a good plan. | 不变
-5-133 | 可以说“不知道这件事”而不用“根本” | Your boss blames you for not acting on the news. Stress that you had no knowledge of it at all. | 不变
-5-134 | 可以说“他没来”而不用“根本” | Someone insists he came to the meeting. Contradict firmly: he didn’t come at all. | 不变
-5-135 | 可以说“她不喜欢运动”而不用“根本” | Your friend is insisting on taking your sister to the gym. Stress that she doesn’t like sports in the slightest. | 不变
-5-136 | 可以说“很难解决”而不用“难以” | After weeks of effort, express in a serious tone that the problem is truly hard to solve. | 不变
-5-137 | 可以说“很难相信”而不用“难以” | He told a tall tale. Say his words are truly hard to believe. | 不变
-5-138 | 可以说“很难接受”而不用“难以” | Your colleague proposes something harsh. Say his idea is genuinely hard to accept. | 不变
-5-139 | 可以说“早点来”而不用“尽量” | You need help setting up a party. Ask him to come as early as he possibly can. | 不变
-5-140 | 可以说“我会帮你”而不用“尽力” | Your friend is stressed about moving house. Promise that you will do your very best to help. | 不变
-5-141 | 可以说“多走路”而不用“尽量” | Your doctor told you to move more. Promise you’ll walk as much as you possibly can. | 不变
-5-142 | 可以说“如果下雨就在家”而不用“万一” | You’re planning a picnic, but the sky looks grey. Mention the small off-chance of rain and your backup plan. | 不变
-5-143 | 可以说“找不到我就打电话”而不用“万一” | You’re meeting in a huge square. Tell her in the off chance she doesn’t find you, to call. | 不变
-5-144 | 可以说“如果我迟到请等我”而不用“万一” | Your train might be delayed. In case you happen to be late, ask your friend to wait. | 不变
-5-145 | 可以说“我不会再相信他”而不用“再也不” | Your friend lied to you again. Say that from now on you will never trust him again. | 不变
-5-146 | 可以说“他没回来过”而不用“再也没” | Your neighbour moved away ten years ago. Say he never came back after that. | 不变
-5-147 | 可以说“我不喝咖啡了”而不用“再也不” | Coffee keeps you awake at night. Decide you will never drink it again from now on. | 不变
-5-148 | 可以说“打不开门”而不用“怎么也” | You’re standing outside your flat with your key. No matter how you try, the door just won’t open. | 不变
-5-149 | 可以说“我想不起来名字”而不用“怎么也” | At a party you meet someone you know. No matter how hard you rack your brain, you just can’t recall his name. | 不变
-5-150 | 可以说“我记不住这个词”而不用“怎么也” | You keep forgetting a new word. No matter how you try, you just can’t remember it. | 不变
-5-151 | 可以说“来回走”而不用“走来走去” | Describe your nervous friend before the interview: he is pacing back and forth in his room nonstop. | 不变
-5-152 | 可以说“反复想”而不用“想来想去” | You weren’t sure about the trip. After going back and forth in your mind, you finally decided to go. | 不变
-5-153 | 可以说“来回跑”而不用“跑来跑去” | Describe the children in the garden: they are running back and forth happily. | 不变
-5-154 | 可以说“看电视时睡着了”而不用“看着看着” | Your dad was watching TV on the sofa. Describe how, as he was watching, he gradually fell asleep. | 不变
-5-155 | 可以说“走路时下雨了”而不用“走着走着” | You were out for a walk with a friend. Describe how, as you were walking along, it started raining. | 不变
-5-156 | 可以说“聊天时笑了”而不用“聊着聊着” | Describe your friends at dinner: as they were talking away, they suddenly burst out laughing. | 不变
-5-157 | 可以说“决定走马上就走”而不用“说走就走” | Your brother is spontaneous. He leaves the very moment he says he will. | 不变
-5-158 | 可以说“马上开始干”而不用“说干就干” | Your team has finally agreed. Say: we’ve said we’ll do it, so let’s do it right now! | 不变
-5-159 | 可以说“决定买就马上去买”而不用“说买就买” | Describe your sister’s shopping urge: the minute she says she’ll buy something, she buys it. | 不变
-5-160 | 可以说“有山和水”而不用“有山有水” | Recommend your hometown: mountains and rivers, it has both. | 不变
-5-161 | 可以说“一边说一边笑”而不用“有说有笑” | Describe how your friends came into the restaurant: chatting and laughing as they entered. | 不变
-5-162 | 可以说“有花和树”而不用“有花有树” | Describe your grandmother’s garden: flowers and trees, it has both. | 不变
-5-163 | 可以说“不知道该坐还是站”而不用“坐也不是站也不是” | At a party where you know nobody, you felt awkward and torn between sitting and standing. | 不变
-5-164 | 可以说“不知道该不该说”而不用“说也不是不说也不是” | Your friend broke your vase. You’re torn: speaking up feels wrong, staying silent feels wrong too. | 不变
-5-165 | 可以说“不知道该去还是留”而不用“去也不是留也不是” | You’re invited to a party you don’t want to go to, but refusing would be rude. Going or staying both feel wrong. | 不变
-5-166 | 可以说“因为太远而且累了”而不用“一来…二来…” | Your friend invites you to a faraway party. Give two clear reasons you’re not going, marking them as first and second. | 不变
-5-167 | 可以说“因为漂亮人又好”而不用“一来…二来…” | Explain why you like your new city, giving two structured reasons: first, it’s pretty; second, the people are kind. | 不变
-5-168 | 可以说“太贵而且不需要”而不用“一来…二来…” | Your friend says you should buy the new phone. Give two structured reasons not to: first, it’s expensive; second, you don’t need it. | 不变
-5-169 | 可以说“你真累”而不用“看你累的” | Your friend stumbles in after a long hike barely able to stand. Exclaim about how terribly tired she looks. | 不变
-5-170 | 可以说“你好急”而不用“看你急的” | Your friend is frantically rushing because his train leaves soon. Comment on how extremely worried he looks. | 不变
-5-171 | 可以说“你好饿”而不用“看你饿的” | Your little brother is wolfing down his food. Exclaim about how incredibly hungry he seems. | 不变
-5-172 | 可以说“别着急”而不用“急什么急” | Your friend is rushing you for a film that starts in two hours. Dismiss the rush with the strong rhetorical form. | 不变
-5-173 | 可以说“别怕”而不用“怕什么怕” | Your friend is scared of a tiny spider. Ask dismissively what there is to be afraid of. | 不变
-5-174 | 可以说“别等了”而不用“等什么等” | Your friend keeps saying “let’s wait” about visiting the museum. Dismiss the waiting strongly and say go now. | 不变
-5-175 | 可以说“别提钱”而不用“什么钱不钱的” | Your friend insists on paying you back for lunch. Brush it off by saying between friends, money doesn’t matter. | 不变
-5-176 | 可以说“不麻烦”而不用“什么麻烦不麻烦的” | Your neighbour apologises for asking you a small favour. Brush it off by saying trouble is nothing between you. | 不变
-5-177 | 可以说“不远”而不用“什么远不远的” | Your friend worries the shop is too far. Brush it off by saying distance doesn’t matter. | 不变
-5-178 | 可以说“非常高兴”而不用“高兴得不得了” | Describe your brother’s reaction when he passed his driving test: he was extremely happy, to an unbearable degree. | 不变
-5-179 | 可以说“非常热”而不用“热得不得了” | You walk outside at noon in July. Comment that the heat is simply unbearable. | 不变
-5-180 | 可以说“非常忙”而不用“忙得不得了” | Your mom asks about your sister. Say she’s extremely busy, to an unbearable extreme. | 不变
-5-181 | 可以说“风景很美”而不用“美极了” | You reach the top of the mountain. Exclaim that the view is absolutely stunning in an extreme way. | 不变
-5-182 | 可以说“他很累”而不用“累得很” | Your colleague just finished a night shift. Say he’s very tired using the 得很 structure. | 不变
-5-183 | 可以说“很好看”而不用“好看极了” | Your friend asks about the film. Say it was extremely good in the strongest term. | 不变
-5-184 | 可以说“太高兴了跳起来”而不用“高兴得跳了起来” | Your friend got the job he wanted. Describe: his happiness was such that he jumped up. | 不变
-5-185 | 可以说“太忙了没时间吃饭”而不用“忙得没有时间吃饭” | Your colleague had back-to-back meetings. Describe: he was so busy that he had no time to eat.
+5-130 | 可以不说“绝对”，只回答“这不是真的”也正确。 | Your friend insists a rumour about you is true; you know for certain it is completely false. Emphasise there’s absolutely no truth to it. | 不变
+5-131 | 可以只说“你可以相信他”，不用“绝对”。 | Your friend is wavering about lending money; remind her that her brother has never let her down. Tell her she can trust him 100%, without any doubt. | 不变
+5-132 | 可以只说“这是个好主意”，不用“绝对”。 | Your friend suggests a risky plan that you believe is the one perfect idea. Say it is absolutely the right idea, no question. | 不变
+5-133 | 可以只说“我不知道这件事”，省略“根本”。 | Your boss is angry you ignored an announcement. Explain you had zero knowledge of it – you never heard it at all. | 不变
+5-134 | 可以只说“他没来”，省略“根本”。 | Your colleague insists he was at the meeting, but you clearly remember he wasn't there. Say he never showed up at all. | 不变
+5-135 | 可以只说“她不喜欢运动”，不用“根本”。 | Your friend wants to sign your sister up for a gym class. Tell him she has no interest in sport whatsoever. | 不变
+5-136 | 可以说“这个问题很难解决”，不用“难以”。 | Your team has tried everything for weeks. Say the problem is hard to solve. | 不变
+5-137 | 可以说“他的话让人很难相信”，不用“难以”。 | Your friend claims he ran a marathon without training. Say his story is hard to believe. | 不变
+5-138 | 可以说“他的想法不能接受”，不用“难以”。 | Your boss suggests cutting everyone’s salary by half. Say the idea is hard to accept. | 不变
+5-139 | 可以说“请你早点来”，不用“尽量”。 | You need help setting up the party. Ask your friend to come as early as he possibly can. | 不变
+5-140 | 可以说“我会好好帮你”，不用“尽力”。 | Your friend is moving and looks stressed. Promise you will do your very best to help. | 不变
+5-141 | 可以说“我会多走路”，不用“尽量”。 | The doctor said you must be more active. Say you will walk as much as you possibly can every day. | 不变
+5-142 | 可以说“如果下雨，我们就在家”，不用“万一”。 | The sky looks grey but you still hope for a picnic. Say in case it rains, you’ll stay home. | 不变
+5-143 | 可以说“要是找不到我，就给我打电话”，不用“万一”。 | You are meeting in a huge crowd. Tell her just in case she can’t find you, she should call. | 不变
+5-144 | 可以说“如果我迟到，请等我”，不用“万一”。 | Your train is often delayed. Ask your friend to wait in case you arrive late. | 不变
+5-145 | 可以说“我不会再相信他了”，不用“再也”。 | Your friend has lied many times. Say from now on, you will never trust him again, not once. | 不变
+5-146 | 可以说“他没再回来过”，不用“再也”。 | Your neighbour left ten years ago and you’ve seen nothing since. Say he never came back. | 不变
+5-147 | 可以说“我不喝咖啡了”，没有“再也”。 | Coffee always keeps you awake. Say you have decided never to drink it again. | 不变
+5-148 | 可以说“我用钥匙打不开门”，不用“怎么…也…”。 | You are trying everything to unlock your door but it won’t budge. Say no matter how you try, it won’t open. | 不变
+5-149 | 可以说“我想不起他的名字”，不用“怎么都…”。 | You see a familiar face but just can’t recall the name. Say however hard you try, you can’t remember. | 不变
+5-150 | 可以说“这个词我记不住”，不用“怎么…也…”。 | You keep forgetting a new word even after writing it ten times. Say no matter what you do, you can’t remember it. | 不变
+5-151 | 可以说“他在房间里来回走”，不用“走来走去”。 | Describe your nervous friend: he is walking back and forth in his room. Use a pattern like 走来走去. | 他在房间里走来走去。
+5-152 | 可以说“我想了很久，决定去了”，不用“想来想去”。 | You were unsure about the trip. Describe your mental process: you turned the idea over and over, then decided to go. | 不变
+5-153 | 可以说“孩子们在花园里来回跑”，不用“跑来跑去”。 | Describe the children in the garden running back and forth. Use a pattern like 跑来跑去. | 孩子们在花园里跑来跑去。
+5-154 | 可以说“他看电视时睡着了”，不用“看着看着”。 | Your dad was watching TV. Describe how he gradually fell asleep in front of it. Use 着 twice. | 不变
+5-155 | 可以说“我们散步时，下雨了”，不用“走着走着”。 | You were out walking. Describe how rain suddenly started while you were walking. | 不变
+5-156 | 可以说“他们聊天时笑了”，不用“聊着聊着”。 | Describe your friends at dinner: as they kept talking, they suddenly started laughing. | 不变
+5-157 | 可以说“他一决定就走”，不用“说走就走”。 | Your brother is very spontaneous; he leaves the second he says he will. Use a pattern like 说…就…. | 不变
+5-158 | 可以说“我们马上开始”，不用“说干就干”。 | The team has finally decided on a plan. Tell them to start right away, the moment we say so. | 不变
+5-159 | 可以说“她一决定买就买”，不用“说买就买”。 | Your sister shops impulsively: the moment she says she wants something, she buys it. | 不变
+5-160 | 可以说“这里有山和河”，不用“有山有水”。 | Recommend your hometown: it has both mountains and water. Use 有…有…. | 不变
+5-161 | 可以说“他们边聊边笑走进来”，不用“有说有笑”。 | Describe your friends entering the restaurant chatting and laughing. Use 有…有…. | 不变
+5-162 | 可以说“花园里有花和树”，不用“有花有树”。 | Describe Grandma’s garden: it has both flowers and trees. Use 有…有…. | 不变
+5-163 | 可以说“我不知道该坐着还是站着”，不用“坐也不是，站也不是”。 | You’re at a party alone. You don’t know whether to sit or stand. Say sitting feels wrong, standing feels wrong too. | 不变
+5-164 | 可以说“说也不好，不说也不好”，不用“说也不是，不说也不是”。 | You know your friend broke the vase. You’re unsure whether to tell her mother. Say speaking feels wrong, keeping quiet feels wrong. | 不变
+5-165 | 可以说“去不好，不去也不好”，不用“去也不是，留也不是”。 | You are invited but don’t want to go; refusing is rude. Say going feels wrong, staying feels wrong. | 不变
+5-166 | 可以说“因为太远，而且我累了”，不用“一来…二来…”。 | Give two reasons for refusing the party invitation: first, it’s too far; second, you’re tired. Use 一来…二来…. | 不变
+5-167 | 可以说“因为这个城市漂亮，人也很好”，不用“一来…二来…”。 | Explain why you love your new city: first, it’s pretty; second, the people are kind. Use 一来…二来…. | 不变
+5-168 | 可以说“太贵了，而且我不需要”，不用“一来…二来…”。 | Your friend says you should buy the phone. Give two reasons not to: first, it’s expensive; second, you don’t need it. Use 一来…二来…. | 不变
+5-169 | 可以说“你看起来很累”，不用“看你累的”。 | Your friend just finished a long hike and looks exhausted. Comment on how tired she looks, using 看你…的. | 不变
+5-170 | 可以说“你看起来很着急”，不用“看你急的”。 | Your friend is frantically looking for his ticket. Comment on how worried he looks with 看你…的. | 不变
+5-171 | 可以说“你看起来很饿”，不用“看你饿的”。 | Your brother is eating as if he hasn’t eaten for days. Comment using 看你…的. | 不变
+5-172 | 可以说“别急，时间还早”，不用“急什么急”。 | Your friend rushes you two hours before the film. Tell her there’s no need to hurry, using 什么. | 不变
+5-173 | 可以说“这有什么好怕的”，不用“怕什么怕”。 | Your friend screams at a tiny spider. Ask what there is to be afraid of, using 什么. | 不变
+5-174 | 可以说“别等了”，不用“等什么等”。 | Your friend keeps saying “let’s wait”. Tell him not to wait, go now, using 什么. | 不变
+5-175 | 可以说“别提钱，我们是朋友”，不用“什么钱不钱的”。 | Your friend wants to pay you back for coffee. Brush it off: you’re friends. Use 什么…不…的. | 不变
+5-176 | 可以说“不麻烦，这是小事”，不用“什么麻烦不麻烦的”。 | Your neighbour apologises for asking a small favour. Say it’s no trouble at all, using 什么…不…的. | 不变
+5-177 | 可以说“不远，我去”，不用“什么远不远的”。 | Your friend worries a shop is too far for you to go. Brush it off using 什么…不…的. | 不变
+5-178 | 可以说“他非常高兴”，不用“高兴得不得了”。 | Your brother passed his test. Describe how extremely happy he was, using 不得了. | 不变
+5-179 | 可以说“今天很热”，不用“热得不得了”。 | You step outside into extreme July heat. Comment on how unbearably hot it is. | 不变
+5-180 | 可以说“她很忙”，不用“忙得不得了”。 | Your mum asks about your sister. Say she’s extremely busy. | 不变
+5-181 | 可以说“风景很美”，不用“美极了”。 | You reach the mountain top. Describe the amazingly beautiful view, using 极了. | 不变
+5-182 | 可以说“他很累”，不用“累得很”。 | Your colleague finished a night shift. Say he is very tired, using 得很. | 不变
+5-183 | 可以说“电影很好”，不用“好看极了”。 | Your friend asks about the film. Say it was extremely good. | 不变
+5-184 | 可以说“他太高兴了，跳了起来”，不用“高兴得跳了起来”。 | Your friend got his dream job. Say he was so happy he jumped. Use V得 sentence. | 不变
+5-185 | 可以说“他太忙了，没时间吃饭”，不用“忙得没时间吃饭”。 | Your colleague had back-to-back meetings. Say he was so busy he had no time to eat, using V得. | 不变
+5-186 | 可以说“他太累了，马上就睡着了”，不用“累得马上就睡着了”。 | Your son was so tired after the trip that he fell asleep instantly. Use V得. | 不变
+5-187 | 可以说“我吃不完”，不用“吃不了”。 | Your host keeps putting food on your plate. Say there’s too much to finish, using 不了. | 不变
+5-188 | 可以说“你拿得动吗”，不用“拿得了吗”。 | Your friend picks up three heavy suitcases. Ask if he can manage them, using 得了. | 不变
+5-189 | 可以说“你吃得完吗”，不用“吃得了吗”。 | Your brother ordered five plates of dumplings. Ask if he can eat all that, using 得了. | 不变
+5-190 | 可以说“天气开始变热了”，不用“热起来了”。 | It’s May and the heat is just beginning. Say the weather is getting hot, using 起来. | 不变
+5-191 | 可以说“请继续讲”，不用“说下去”。 | Your friend pauses her story. Ask her to keep talking, using 下去. | 不变
+5-192 | 可以说“请写一下”，不用“写下来”。 | Someone tells you a name you must remember. Ask them to write it down, using 下来. | 不变
+5-193 | 可以说“这座城市有很长的历史”，不用“有着”。 | Introduce your hometown to a visitor: it has a long history. Use 有着. | 不变
+5-194 | 可以说“他有丰富的经验”，不用“有着”。 | Recommend a doctor: he has rich experience. Use 有着. | 不变
+5-195 | 可以说“他对年轻人有很大的影响”，不用“有着”。 | Describe a famous writer: he has a big influence on young people. Use 有着. | 不变
+5-196 | 可以说“他当我是朋友”，不用“把我当作”。 | Describe your neighbour: he treats you as a friend, using 把…当作. | 不变
+5-197 | 可以说“我们当他是老师”，不用“把他看作”。 | Your classmate explains everything well. Say you all regard him as a teacher, using 把…看作. | 不变
+5-198 | 可以说“老房子变成了学校”，不用“把…变成”。 | Tell a visitor what happened to the old house: they turned it into a school, using 把…变成. | 不变
+5-199 | 可以说“饭好了”，没有用动词被动。 | The family is waiting at the table. Announce that the meal is ready (has been cooked). | 饭做好了。
+5-200 | 可以说“已经解决了”，省略了“问题”。 | Your boss asks about the computer issue. Say it has been solved. | 问题解决了。
+5-201 | 可以说“做完了”，省略了“工作”。 | Your friend asks if you can go out. Say the work is done. | 工作做完了。
+5-202 | 可以说“一位新同学到我们班了”，不用“来了”。 | Your friend asks what’s new at school. Say a new classmate has arrived. | 我们班来了一位新同学。
+5-203 | 可以说“我的一本书丢了”，不用“丢了+something”语序。 | You’re searching your bag. Say you’ve lost a book. | 我丢了一本书。
+5-204 | 可以说“钥匙丢了”，不用“丢了+something”语序。 | You can’t get in your flat. Explain you’ve lost your keys. | 我丢了钥匙。
+5-205 | 可以只说“我们在学校门口见面”，不包含时间状语。 | You’re arranging to meet tomorrow. Tell your friend both the time (tomorrow) and the place (school gate) in one sentence. | 不变
+5-206 | 可以只说“孩子们在院子里玩”，省略方式状语。 | Describe the children playing happily in the yard. Include both the place and the manner in one sentence. | 不变
+5-207 | 可以只说“他在公园跑步”，省略时间状语。 | Describe your neighbour’s morning routine: every morning he runs in the park. Include both time and place. | 不变
+5-208 | 可以说“我去商店，买东西”，分成两句。 | Your mum asks where you’re going. Answer in one sentence: you’re going to the shop to buy things. | 不变
+5-209 | 可以说“他去上海是坐飞机的”，不用连动。 | Your friend asks how your boss travels to Shanghai. Say in one sentence: he goes by plane. | 他坐飞机去上海。
+5-210 | 可以说“他上班是坐公共汽车的”，不用连动。 | Your friend asks how your dad gets to work. Say in one sentence: he goes by bus. | 他坐公共汽车去上班。
+5-211 | 可以说“今年雨比去年多”，不用“跟…相比”。 | Compare this year’s weather with last year’s using 跟…相比: there’s more rain. | 不变
+5-212 | 可以说“我的汉语比他差一点”，不用“跟…相比”。 | Compare your Chinese with your classmate’s using 跟…相比: yours is a bit worse. | 不变
+5-213 | 可以说“价格比上个月低了”，不用“跟…相比”。 | Compare vegetable prices now with last month using 跟…相比: they’re lower. | 不变
+5-214 | 可以说“他比我大三岁”，但依然用了数量补语，可能可接受。但为了安全调整情景确保用该结构。暂不报。 |  | 
+5-215 | 可以说“这本书比那本贵一点”，用了比字句+数量，不易避开。不报。 |  | 
+5-216 | 不易避开，不报。 |  | 
+5-217 | 可以说“桌子上有一枝花”，不用量词“朵”。 | Point at a single flower on the dinner table and describe it using the measure word 朵. | 桌子上有一朵花。
+5-218 | 可以说“墙上有一张画”，不用量词“幅”。 | Describe the painting on the living room wall using the measure word 幅. | 墙上挂着一幅画。
+5-219 | “马”的量词只能用“匹”，不易避开。不报。 |  | 
+5-220 | 可以说“安全很重要”，不用“安全性”。 | In a formal talk, stress that the property of safety is very important. Use 安全性. | 安全性很重要。
+5-221 | 可以说“这个可能很小”，不用“可能性”。 | Say the chance of plane cancellation is small, using 可能性. | 这个可能性很小。
+5-222 | 可以说“下雨的可能很小”，不用“可能性”。 | Say the chance of rain is small, using 可能性. | 不变
+5-223 | 可以说“欢迎来到我们公司”，不用“本公司”。 | Welcome visitors to the company with a sign saying “Welcome to our company”. Use 本公司. | 欢迎来到本公司。
+5-224 | 可以说“这个月我们很忙”，不用“本月”。 | A formal notice says your company is very busy this month. Use 本月. | 不变
+5-225 | 可以说“我们店每天都开门”，不用“本店”。 | Write a notice on the shop door: “We are open every day”. Use 本店. | 不变
+5-226 | 可以说“他是我最好的朋友中的一个”，不用“之一”。 | Introduce your friend: he is one of your best friends. Use 之一. | 他是我最好的朋友之一。
+5-227 | 可以说“上海是中国最大的城市里的一个”，不用“之一”。 | Tell a visitor that Shanghai is one of China’s biggest cities. Use 之一. | 不变
+5-228 | 可以说“这是我最喜欢的歌里的一个”，不用“之一”。 | Say this song is one of your favourites. Use 之一. | 不变
+5-229 | 可以说“我不知道他同不同意”，不用“是否”。 | You’re asked whether the boss agrees. Say you don’t know whether he agrees, using 是否. | 我不知道他是否同意。
+5-230 | 可以说“请告诉我你有没有空”，不用“是否”。 | Ask your friend to let you know whether she’s free, using 是否. | 不变
+5-231 | 可以说“我不知道她在不在家”，不用“是否”。 | Someone asks if your sister is at home. Say you don’t know whether she is, using 是否. | 不变
+5-232 | 可以说“请数一下有几本书”，不用动词重叠。 | You want the student to count the books using the verb twice (数数). | 请数数有几本书。
+5-233 | 可以说“他给鱼食物”，不用“喂”。 | Describe your brother’s evening job: he gives food to the fish. Use the verb 喂. | 他每天晚上喂鱼。
+5-234 | 可以说“请给我一杯水”，不用“倒”。 | You’re thirsty; ask your friend to pour you a glass of water. Use 倒. | 请给我倒一杯水。
+5-235 | 可以说“即使只有一天，我也想去”，不用“哪怕”。 | Your friend says one day off isn’t worth the beach trip. Say even if it’s only one day, you want to go. Use 哪怕. | 不变
+5-236 | 可以说“就算下雨也要去”，不用“哪怕”。 | The forecast says rain, but you are determined. Say even if it rains, you will go. Use 哪怕. | 不变
+5-237 | 可以说“即使很难也不放弃”，不用“哪怕”。 | Your homework is very hard. Say even if it’s hard, you won’t give up. Use 哪怕. | 不变
+5-238 | 可以说“有目标还不够，还要行动”，不用“不是…还…”。 | Tell your friend that having a goal alone isn’t enough; he must also act. Use 不是…，还…. | 不变
+5-239 | 可以说“光努力不够，还要有好方法”，不用“不是…还…”。 | Hard work alone isn’t enough; you also need a good method. Use 不是…，还…. | 不变
+5-240 | 可以说“会说还不够，还要会写”，不用“不是…还…”。 | Speaking Chinese isn’t enough; you must also write. Use 不是…，还…. | 不变
+5-241 | 可以说“你尝了才知道”，不用“不尝不知道”。 | Your friend refuses durian. Use a fixed phrase meaning “you won’t know unless you try”. | 不尝不知道。
+5-242 | 可以说“我会一直等你”，不用“不见不散”。 | Arrange to meet at eight tomorrow. Promise you’ll stay until she arrives. Use the idiom. | 明天八点，不见不散。
+5-243 | 可以说“这件事一定要做”，不用“不做不行”。 | Your colleague wants to skip a task. Use a fixed phrase meaning it must be done. | 这件事不做不行。
+5-244 | 可以说“他弄坏了我的手机”，不用“被…给…”。 | Your phone stopped working after your friend borrowed it. Say he broke it, using 被…给…. | 不变
+5-245 | 可以说“弟弟打坏了杯子”，不用“被…给…”。 | Come home to a smashed cup. Say it was broken by your little brother, using 被…给…. | 不变
+5-246 | 可以说“有人骑走了我的自行车”，不用“让…给…”。 | Your bike is gone from outside the shop. Say someone rode off on it, using 让…给…. | 不变
+5-247 | 可以说“他一放下书就出去了”，不用“把…一…”。 | Describe how your dad put down the book and immediately went out. Use 把…一…，就…. | 不变
+5-248 | 可以说“她扔下手机就哭了”，不用“把…一…”。 | Describe your sister’s reaction: she threw down her phone and burst into tears. Use 把…一…. | 不变
+5-249 | 可以说“妈妈一开门就看见了我”，不用“把…一…”。 | Describe Mum opening the door and instantly seeing you. Use 把…一…. | 不变
+5-250 | 可以说“他用所有钱买了衣服”，不用“把钱都买了衣服”。 | He got paid and spent every penny on clothes. Say it using 把…都买了…. | 不变
+5-251 | 可以说“他把所有钱花在了书上”，也可能不用“把钱都买了书”。仍可能回避。 | Your cousin spent all his money on books. Use the pattern 把钱都买了…. | 他把钱都买了书。
+5-252 | 可以说“她把所有的钱都用来买礼物”，避开“把钱都买了礼物”。 | Describe your sister before New Year: she spent all her money on presents. Use 把钱都买了…. | 不变
+5-253 | 可以说“墙上有一张地图”，不用“挂有”。 | Describe the classroom wall: a map hangs on it. Use the pattern verb + 有. | 不变
+5-254 | 可以说“桌子上有一些书”，不用“放有”。 | Describe your desk: there are some books on it. Use verb + 有. | 不变
+5-255 | 可以说“黑板上写了几个字”，不用“写有”。 | Describe the blackboard: a few characters are written on it. Use verb + 有. | 不变
+5-256 | 可以说“不能开这种玩笑”，不用“开不得”。 | Your friend jokes about a serious topic. Say this kind of joke mustn’t be made, using 不得. | 不变
+5-257 | 可以说“这个药不能多吃”，不用“多吃不得”。 | Your brother wants to double his dose. Warn him using 不得. | 不变
+5-258 | 可以说“这件事不能急”，不用“急不得”。 | Your friend wants to finish a huge project in one night. Tell him it mustn’t be rushed, using 不得. | 不变
+5-259 | 可以说“他日夜工作”，不用“没日没夜”。 | Describe your father before the deadline: he works day and night. Use the idiom 没日没夜. | 不变
+5-260 | 可以说“他日夜学习”，不用“没日没夜”。 | Describe your cousin before the exam: he studies day and night. Use 没日没夜. | 不变
+5-261 | 可以说“你别日夜工作”，不用“没日没夜”。 | Your friend has worked all night for a week. Tell him not to work day and night. Use 没日没夜. | 不变
+5-262 | 可以说“这些字有大有小”，不用“大的大，小的小”。 | The teacher looks at handwriting: some characters big, some small. Use A的A，B的B. | 不变
+5-263 | 可以说“有的哭，有的笑”，不用“哭的哭，笑的笑”。 | Describe the children after the film: some are crying, some are laughing. Use A的A，B的B. | 不变
+5-264 | 可以说“有人忙，有人休息”，不用“忙的忙，休息的休息”。 | Describe the office: some busy, some resting. Use A的A，B的B. | 不变
+5-265 | 可以说“他比我高一个头”，不用“高我一头”。 | Your friend is very tall. Say he is a head taller than you, using the pattern without 比. | 他高我一头。
+5-266 | 可以说“她比我大三岁”，不用“大我三岁”。 | Tell someone your friend is three years older than you, without using 比. | 她大我三岁。
+5-267 | 可以说“哥哥比我大五岁”，不用“大我五岁”。 | Introduce your brother: he is five years older than you, without 比. | 哥哥大我五岁。
+5-268 | 可以说“这么小的病，不需要去医院”，不用“用不着”。 | Your friend has a mild cold and wants to see a doctor. Say there’s no need, using 用不着. | 不变
+5-269 | 可以说“你不必担心”，不用“用不着”。 | Your mum is worried about your trip. Tell her there’s no need to worry, using 用不着. | 不变
+5-270 | 可以说“不用这么急”，不用“用不着”。 | Your friend rushes to the station two hours early. Tell him there’s no need to hurry, using 用不着. | 不变
+5-271 | 可以说“对他打也不行，说也不行”，不用“打也打不得，说也说不得”。 | The parent can’t hit or scold the spoiled child. Use X也X不得，Y也Y不得. | 不变
+5-272 | 可以说“不能骂，也不能打”，不用“骂也骂不得，打也打不得”。 | You love your cat too much to scold or hit her. Use X也X不得，Y也Y不得. | 不变
+5-273 | 可以说“打也不行，说也不行”，不用“打也打不得，说也说不得”。 | Describe the father’s dilemma with his naughty son. Use X也X不得，Y也Y不得. | 不变
+5-274 | 可以说“不管好坏，就是这个了”，不用“好是它，坏也是它”。 | You bought the only affordable flat. Say whether it’s good or bad, this is it. Use X是它，Y也是它. | 不变
+5-275 | 可以说“不管好坏，没有别的选择”，不用“好是它，坏也是它”。 | Your friend complains about the only bus. Say good or bad, it’s the only choice. Use X是它，Y也是它. | 不变
+5-276 | 可以说“不管对错，就是这个了”，不用“对是它，错也是它”。 | The team picked a final answer. Say right or wrong, this is it. Use X是它，Y也是它. | 不变
+5-277 | 可以说“反正闲着，我来帮你”，不用“闲着也是闲着”。 | You have nothing to do while your friend cleans. Offer to help, since being idle is idle anyway. Use X着也是X着. | 不变
+5-278 | 可以说“反正等着，聊聊天吧”，不用“等着也是等着”。 | You’re stuck waiting for a delayed train. Suggest chatting, since waiting is waiting anyway. Use X着也是X着. | 不变
+5-279 | 可以说“反正坐着，看电视吧”，不用“坐着也是坐着”。 | You’re sitting at home bored. Suggest watching TV, since sitting is sitting anyway. Use X着也是X着. | 不变
+5-280 | 可以说“反正健康最重要”，不用“不管怎么说”。 | Your friend is stressed about failing an exam. Say no matter what you say, health matters most. Use 不管怎么说. | 不变
+5-281 | 可以说“反正他是你爸爸”，不用“不管怎么说”。 | Your friend is angry at his dad. Say no matter what, he’s still your dad. Use 不管怎么说. | 不变
+5-282 | 可以说“反正都应该试试”，不用“不管怎么说”。 | The team isn’t sure about the plan. Say anyway you should try. Use 不管怎么说. | 不变
+5-283 | 可以说“你真厉害”，不用“真有你的”。 | Your friend solved the hardest problem. Praise her using 真有你的. | 不变
+5-284 | 可以说“你真聪明”，不用“真有你的”。 | Your friend had a brilliant idea. Praise him with 真有你的. | 不变
+5-285 | 可以说“你太棒了”，不用“真有你的”。 | Your friend finished the job in ten minutes. Praise him with 真有你的. | 不变
+5-286 | 可以说“免费票不去浪费了”，不用“不看白不看”。 | Your company gave you free concert tickets. Say it would be a waste not to go. Use 不…白不…. | 不变
+5-287 | 可以说“免费的不拿白不拿”，但这是目标句。可能自然。不过可改情景。 | A shop is giving away free pens. Say it’s a waste not to take some, using 不…白不…. | 不变
+5-288 | 可以说“免费的不用白不用”，同上。暂不报。 |  | 
+5-289 | 可以说“想了很多，还是这个办法最好”，不用“想来想去，还是……”。 | After thinking of many ideas, conclude that this one is still the best. Use X来X去，还是…. | 不变
+5-290 | 可以说“听了很多，都是差不多的意见”，不用“听来听去，都是…”。 | You listened to everyone at the meeting. Say after all that listening, the opinions were similar. Use X来X去，都是…. | 不变
+5-291 | 可以说“争了半天，还是没有结果”，不用“争来争去，还是…”。 | You argued for an hour with no result. Use X来X去，还是…. | 不变
+5-292 | 可以说“父母决定一切”，不用“说什么就是什么”。 | At his home, whatever the parents say goes. Use verb + 什么就是什么. | 不变
+5-293 | 可以说“老师的决定不能改”，不用“说什么就是什么”。 | Your classmate wants to argue. Say whatever the teacher says goes. Use verb + 什么就是什么. | 不变
+5-294 | 可以说“妈妈的决定最重要”，不用“说什么就是什么”。 | At your home, whatever Mom says goes. Use verb + 什么就是什么. | 不变

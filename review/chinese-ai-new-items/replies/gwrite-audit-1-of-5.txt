@@ -1,0 +1,110 @@
+1-10 | 不用“很”也可以说“我今天忙”。 | A friend asks if you can chat today, and you want to say no because you have a lot to do. Tell them you are really too busy. | 我今天太忙了。
+1-12 | 可以只说“这个菜好吃”，不加“很”。 | The cook hopes you love the dish. Smile and say this dish is truly tasty! | 这个菜真好吃！
+1-14 | 可以只说“我冷”，不加“有点儿”。 | The window is open and you feel uncomfortable. Tell your friend you are a bit cold. (Make sure you say “a bit” so they don’t think you are freezing.) | 不变
+1-17 | 可以用“你喜不喜欢茶？”不用“吗”。 | You are about to make tea for a guest. Use the polite question with 吗 to ask if they like tea. | 不变（情景可明确要求用“吗”，但这里是新情景）
+1-18 | 可以用“她是不是你的朋友？”不用“吗”。 | A girl waves at your classmate. Ask your classmate with 吗 whether she is their friend. | 不变
+1-19 | 可以用“你喜不喜欢猫？”不用“吗”。 | You want to show a new friend photos of your cat. First, use a 吗 question to ask if they like cats. | 不变
+1-20 | 可以用“你妈妈在不在家？”不用“吗”。 | You call your friend’s home. Use a 吗 question to ask if their mom is home. | 不变
+1-29 | 可以用“别在这儿说话！”不用“不要”。 | In the library a child starts talking loudly. Tell them it’s not allowed to talk here. (Use the formal “do not” pattern.) | 不变
+1-30 | 可以用“别在这儿吃饭。”不用“不要”。 | Your little brother is eating on your bed, which is not allowed. Tell him strictly not to eat here. | 不变
+1-31 | 可以用“别给我打电话。”不用“不要”。 | You will be in class all afternoon. Tell your friend strongly not to call you. | 不变
+1-35 | 可以说“这是我妹妹”，不用“她”。 | Your teacher sees you with a younger girl and asks who she is. Using “she”, tell the teacher she is your younger sister. | 不变
+1-41 | 可以说“我想买书”，不加量词“一本”。 | At a bookshop the assistant asks what you want. Tell them you want to buy one book, making clear the number. | 我想买一本书。
+1-42 | 可以说“我有猫”，不加量词“一只”。 | A friend asks if you have pets. Tell them you have one cat. | 我有一只猫。
+1-66 | 可以用“我要吃米饭”不用“想”。 | Your mom asks what you’d like for dinner. Express your wish using 想. | 不变
+1-67 | 可以用“我不想去学校”或“我不要去学校”。 | It’s a cold Monday morning. Tell your mom you don’t feel like going to school (use 想). | 不变
+1-68 | 可以用“我要睡觉”不用“想”。 | It’s late and you are tired. Tell your friend you’d like to sleep (use 想). | 不变
+1-69 | 可以用“你要吃什么？”不用“想”。 | You are cooking for a friend. Ask what they’d like to eat (use 想). | 不变
+1-70 | 可以用“我想喝一杯水”不用“要”。 | At a café the waiter asks what you’d like. Answer with 要 to order a glass of water. | 不变
+1-71 | 可以用“我想点两杯茶”不用“要”。 | You and a friend sit down at a teahouse. Order two cups of tea with 要. | 不变
+1-72 | 可以用“我想吃一个包子”不用“要”。 | At a breakfast stall, order one bun with 要. | 不变
+1-73 | 可以用“你能说汉语吗？”不用“会”。 | You meet someone at a party and want to know if they have the skill of speaking Chinese. Use 会. | 不变
+1-75 | 可以用“我明天不可以去”不用“能”。 | A friend invites you to the cinema today, but you have to work. Use 能 to say you are not able to go today. | 不变
+1-76 | 可以用“你明天可以来吗？”不用“能”。 | You need help moving tomorrow. Ask your friend with 能 whether they are able to come tomorrow. | 不变
+1-77 | 可以用“我明天可以去”不用“能”。 | Your friend asks if you are able to make it to her party tomorrow. Answer with 能 that you can go. | 不变
+1-78 | 可以用“我能在这儿看书吗？”不用“可以”。 | You find a quiet café and want to stay and read. Politely ask the owner for permission using 可以. | 不变
+1-79 | 可以用“你能坐这儿”不用“可以”。 | A classmate is looking for a seat. Give permission using 可以: tell them they may sit here. | 不变
+1-80 | 可以用“我能问一个问题吗？”不用“可以”。 | In class you don’t understand something. Ask the teacher for permission using 可以. | 不变
+1-96 | 可以回答“我很忙，你忙吗？”不用“呢”。 | Your friend asks if you are busy. Say you’re very busy, and bounce the question back with 呢. | 不变
+1-97 | 可以回答“我的书在哪儿？”不用“呢”。 | You come back to your desk and your book is gone. Ask where it is using 呢. | 不变
+1-98 | 可以回答“我是学生，你是做什么的？”不用“呢”。 | A stranger asks what you do. Say you’re a student, and ask back with 呢. | 不变
+1-99 | 可以只说“姐姐看书”，不用“在/正在/呢”。 | Mom asks what your older sister is doing right now. Say she is reading with 在. | 不变
+1-100 | 可以只说“爸爸工作”，不用“在/正在/呢”。 | Your friend wants to talk to your dad right now. Tell them he is working at the moment with 在. | 不变
+1-102 | 可以用句末“了”：“我吃两个包子了”。 | Mom asks what you had for breakfast. Tell her you ate two buns, with 了 right after the verb. | 不变
+1-103 | 可以说“他买手机了”，不用动词后“了”。 | Your friend asks what your brother bought at the shop. Say he bought a phone, with 了 right after the verb. | 不变
+1-104 | 可以说“我买两本书了”，不用动词后“了”。 | You come back from the bookshop. Tell your roommate you bought two books, with 了 right after the verb. | 不变
+1-108 | 可以说“爸爸、妈妈在家”，不用“和”。 | A friend asks who is at home tonight. Use 和 to say Dad and Mom are at home. | 不变
+1-109 | 可以说“我喜欢茶、牛奶”，不用“和”。 | A new friend asks what you like to drink. Use 和 to say tea and milk. | 不变
+1-115 | 可以说“我送你一杯茶”，不用“给”。 | A guest sits down at your home. Say you’ll give them a cup of tea, using 给. | 不变
+1-119 | 可以说“你好，你叫什么名字？”，不用“请问”。 | You want to know a stranger’s name. Ask politely using 请问. | 不变
+1-120 | 可以说“你好，你妈妈在家吗？”，不用“喂”。 | You phone your friend’s home. Answer the call properly with 喂 and ask if their mom is home. | 不变
+1-121 | 可以用动词重叠“我想看看”，不用“一下”。 | In a shop you’d like to look at a phone for just a moment. Use 一下 to tell the assistant. | 不变
+1-122 | 可以用“我问问妈妈”，不用“一下”。 | A friend invites you to stay over. Say you’ll quickly ask Mom with 一下. | 不变
+1-123 | 可以用“请你听听”，不用“一下”。 | You want your friend to listen to a new song for just a moment. Use 一下 to ask them. | 不变
+1-124 | 可以说“桌子上有书”，不加“一些”。 | Your roommate asks what’s on the table. Say there are some books, using 一些. | 不变
+1-125 | 可以说“我想喝水”，不加“一点儿”。 | After a long walk, tell your host you’d like to drink a little water, with 一点儿. | 不变
+2-20 | 可以说“我八点到五点工作”，省略“从”。 | A friend asks about your working hours. Use the full 从…到… to say you work from eight to five. | 不变
+2-21 | 可以说“我星期一到星期五上班”，省略“从”。 | Someone asks which days you work. Use the full 从…到… to say Monday to Friday. | 不变
+2-22 | 可以说“这儿到学校很远”，省略“从”。 | A tourist wants to walk to the school from where you’re standing. Use 从…到… to say that it’s far from here to the school. | 不变
+2-26 | 可以说“妈妈六点回家了”，不用“到+place”。 | Your dad asks when Mom arrived home. Use 到 + place to say she got home at six. | 不变
+2-27 | 可以说“我们十点去商店”，不用“到+place”。 | Your friend asks when you’ll arrive at the shop. Use 到 + place to say you’ll get to the shop at ten. | 不变
+2-28 | 情景不需要地点，“火车到了”自然正确；参考答案“火车到火车站了”不自然。 | You and your grandma are at the station. The train is pulling in. Tell her the train has arrived at the station. | 火车到站了。
+2-29 | 可以说“我住医院旁边”或“我在医院旁边住”，不用“verb+在”。 | A new colleague asks where you live. Use 住在 to say you live next to the hospital. | 不变
+2-30 | 可以说“我在学校住”，不用“住在”。 | Your friend asks if you live with your parents. Use 住在 to say you live at school. | 不变
+2-31 | 可以说“她在门口站”，不用“站在”。 | Your mom is looking for your sister. Use 站在 to tell her she is standing at the door. | 不变
+2-38 | 可以说“车快来了”，省略“要”。 | Your friend is still buying a drink at the bus stop. Use 快要…了 to say the bus is about to come. | 不变
+2-39 | 可以说“快下雨了”，省略“要”。 | Dark clouds are coming. Use 快要…了 to say it’s about to rain. | 不变
+2-40 | 可以说“我们快吃饭了”，省略“就要”。 | Your little brother wants a snack. Use 就要…了 to tell him you are about to eat. | 不变
+2-41 | 可以说“她回家了”，不加“已经”。 | Someone at the office asks for your colleague. Use 已经…了 to say she has already gone home. | 不变
+2-42 | 可以说“电影开始了”，不加“已经”。 | Your friend arrives late at the cinema. Use 已经…了 to say the film has already started. | 不变
+2-43 | 可以说“我看过这本书了”，不加“已经”。 | A friend wants to lend you a book you’ve read. Use 已经…了 to say you’ve already read it. | 不变
+2-47 | 可以用“不要在这里打电话”不用“别”。 | Someone is on the phone in the quiet library. Use 别 to tell them not to make calls here. | 不变
+2-48 | 可以用“不要说了”不用“别”。 | Your friend keeps chatting while you work. Use 别 to tell them to stop talking because you’re busy. | 不变
+2-49 | 可以用“不要喝咖啡了”不用“别”。 | It’s late at night and your friend wants another coffee. Use 别 to tell them to stop drinking coffee. | 不变
+2-50 | 可以只说“因为下雨，我不去”，不用“所以”。 | A friend invites you to the park, but it’s raining. Use 因为…所以… to explain why you won’t go. | 不变
+2-51 | 可以只说“因为我生病了，我不去学校”，不用“所以”。 | You call your teacher in the morning. Use 因为…所以… to say you’re not coming because you’re ill. | 不变
+2-52 | 可以只说“因为很热，我喝水”，不用“所以”。 | Your friend asks why you are drinking water. Use 因为…所以… to explain it’s because it’s hot. | 不变
+2-53 | 可以只说“虽然很远，我走路去”，不用“但是”。 | A friend is surprised you walk to work. Use 虽然…但是… to say that although it’s far, you walk. | 不变
+2-54 | 可以只说“虽然很冷，我很高兴”，不用“但是”。 | At a snowy park a friend asks if you’re OK. Use 虽然…但是… to say it’s cold but you’re happy. | 不变
+2-55 | 可以只说“虽然很晚，他还在工作”，不用“但是”。 | It’s midnight and your mom asks about your dad. Use 虽然…但是… to say that although it’s late, he’s still working. | 不变
+2-59 | 可以说“她写字很好”，不用“得”。 | The teacher asks what you think of your classmate’s writing. Use 得 to say she writes very well. | 不变
+2-60 | 可以说“她跑步很慢”，不用“得”。 | Your coach asks about the new girl. Use 得 to say she runs very slowly. | 不变
+2-61 | 可以说“他开车很快”，不用“得”。 | Your friend’s dad offers you a ride. Use 得 to warn that he drives very fast. | 不变
+2-62 | 可以说“妹妹高兴笑了”，省略“地”。 | Tell a friend how your little sister reacted: she smiled happily. Use 地. | 不变
+2-63 | 可以说“他慢慢说”，省略“地”。 | Your friend asks how the teacher spoke so you could understand. Use 地 to say he spoke slowly. | 不变
+2-64 | 可以说“孩子们高兴玩”，省略“地”。 | Your mom asks how the children are doing. Use 地 to say they’re playing happily. | 不变
+2-65 | 可以用“爸爸叫我去买药”不用“让”。 | A friend asks why you’re going to the pharmacy. Use 让 to say Dad asked you to buy medicine. | 不变
+2-66 | 可以用“老师叫我们回家”不用“让”。 | Your mom is surprised you’re home early. Use 让 to say the teacher let you go home. | 不变
+2-67 | 可以用“医生叫他多喝水”不用“让”。 | Someone asks what the doctor said. Use 让 to say the doctor told him to drink more water. | 不变
+2-68 | 可以说“他每天坐地铁”，省略“都”。 | A friend asks how your brother gets to work. Use 每…都… to say he takes the subway every day. | 不变
+2-69 | 可以说“每个人喜欢这个电影”，省略“都”。 | A friend asks if the new film is any good. Use 每…都… to say everyone likes it. | 不变
+2-70 | 可以说“我每天去学校”，省略“都”。 | A neighbour asks if you study at home. Use 每…都… to say you go to school every day. | 不变
+2-74 | 可以用“请再说一遍”不用“次”。 | Your teacher said something you didn’t catch. Use 次 to ask her to say it once more. | 不变
+2-75 | 可以用“我去过两回中国”不用“次”。 | A new friend asks if you’ve been to China. Use 次 to say you’ve been twice. | 不变
+2-76 | 可以用“请再来一遍”不用“次”。 | Your friend did a magic trick and you want to see it again. Use 次 to ask them to do it once more. | 不变
+2-84 | 可以说“我和哥哥一起踢足球”不用“跟”。 | A classmate asks who you play football with. Use 跟…一起 to say you play with your older brother. | 不变
+2-85 | 可以说“我们明天一起去看电影吧”缺少“跟”，或不用“一起”。 | You want to see a film with your friend tomorrow. Use 跟…一起 to suggest it. | 不变
+2-86 | 可以说“你想和我一起看电视吗？”不用“跟”。 | Your roommate looks bored. Use 跟…一起 to ask if they want to watch TV with you. | 不变
+2-87 | 可以说“我打车来的”，省略“是”。 | Your host asks how you got to the party. Use 是…的 to say you came by taxi. | 不变
+2-88 | 可以说“你什么时候到的？”，省略“是”。 | You meet a friend who just moved here. Use 是…的 to ask when they arrived. | 不变
+2-89 | 可以说“你跟谁一起来的？”，省略“是”。 | You see a friend at a party. Use 是…的 to ask who they came with. | 不变
+2-92 | 可以说“房间里没有什么”，不用“都”。 | You open the door of your new flat and it’s empty. Use 什么…都 to say there’s nothing in the room. | 不变
+2-93 | 可以说“他在睡觉吧”，不用“可能”。 | Your friend isn’t answering the phone and it’s very early. Use 可能 to say he might be sleeping. | 不变
+2-94 | 可以说“今天要下雨吧”，不用“可能”。 | Your friend wants to go to the park. Look at the sky and use 可能 to say it might rain today. | 不变
+2-95 | 可以说“他明天不来吧”，不用“可能”。 | Your teacher asks if your sick classmate will be back tomorrow. Use 可能 to say he might not come. | 不变
+2-99 | 可以说“我打算明天回家”，不用“准备”。 | A classmate asks about your plans. Use 准备 to say you plan to go home tomorrow. | 不变
+2-100 | 可以说“他在复习考试”，不用“准备考试”。 | Someone asks why your brother is always in his room. Use 准备 to say he’s preparing for an exam. | 不变
+2-101 | 可以说“她要出去”，不用“准备出去”。 | Your dad asks why your sister is putting on her coat. Use 准备 to say she’s getting ready to go out. | 不变
+2-102 | 可以说“这个老师教汉语”，不用“位”。 | A friend asks what the new teacher teaches. Use 位 to say this teacher teaches Chinese. | 不变
+2-103 | 可以说“我认识那个老师”，不用“位”。 | Your classmate doesn’t know the teacher at the door. Use 位 to say you know that teacher. | 不变
+2-106 | 可以说“这里有二十几个学生”，不用“多”。 | Your mom asks how big your class is. Use 多 to say there are more than twenty students. | 不变
+2-111 | 可以说“吃饭别看手机”，不加“的时候”。 | Your little brother is on his phone at dinner. Use …的时候 to tell him not to look at his phone while eating. | 不变
+2-112 | 可以说“我小时候喜欢喝牛奶”，省略“的”。 | A friend sees you drinking milk. Use …的时候 to say you liked drinking milk when you were small. | 不变
+2-113 | 可以说“天热我喝水”，不用“的时候”。 | A friend asks what you drink on hot days. Use …的时候 to say when it’s hot you drink water. | 不变
+2-117 | 可以说“他下课就回家”，不用“一…就…”。 | A friend asks if your brother hangs out after class. Use 一…就… to say he goes home as soon as class is over. | 不变
+2-118 | 可以说“我到家就给你打电话”，不用“一…就…”。 | Your friend wants to hear from you tonight. Use 一…就… to promise to call as soon as you get home. | 不变
+2-119 | 可以说“他累就头疼”，不用“一…就…”。 | Your friend asks why your dad takes medicine so often. Use 一…就… to say he gets a headache whenever he’s tired. | 不变
+2-120 | 可以说“他还没起床”，省略“呢”。 | Your brother’s friend calls at nine. Use 还没…呢 to say he hasn’t got up yet. | 不变
+2-121 | 可以说“电影还没开始”，省略“呢”。 | Your friend rushes into the cinema thinking she’s late. Use 还没…呢 to tell her the film hasn’t started yet. | 不变
+2-122 | 可以说“我还没吃饭”，省略“呢”。 | It’s 8 p.m. and your friend asks if you’ve eaten. Use 还没…呢 to say you haven’t eaten yet. | 不变
+2-123 | 可以说“十二点了，快睡吧”，省略“都”。 | It’s midnight and your little brother is still playing. Use 都…了 to tell him it’s already twelve and he should sleep. | 不变
