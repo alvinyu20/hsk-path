@@ -1,0 +1,197 @@
+4-197 | 学习者可以说“弟弟吃了蛋糕”，不用被动。 | Your little brother ate the cake, but your mom thinks it was you. Defend yourself by saying the cake was eaten by your little brother. | 蛋糕叫弟弟吃了。
+4-198 | 可以说“弟弟打破了杯子”，不用被动。 | Your mom asks who broke the cup. Point at your brother and say it was broken by him. (Make sure the sentence must include 让/叫.) | 不变
+4-199 | 可以说“你洗一洗衣服”，不用把字句。 | Your son’s clothes are dirty. Tell him to wash them. (He must use 把 to sound like a real instruction.) | 不变
+4-200 | 可以说“我忘了银行卡密码”，不用把字句。 | You can’t take money from the machine because you forgot the PIN. Say that you forgot the PIN, using 把. | 不变
+4-201 | 可以说“别往地上扔垃圾”，不用把字句。 | A child is about to throw rubbish on the ground. Use 把 to tell him not to. | 不变
+4-202 | 可以说“我很累”，不用死了/得厉害。 | After a 12‑hour shift, tell your friend you are so tired you could die. | 不变
+4-203 | 可以说“我很紧张”，不用死了。 | Your friend asks about the exam. Say you were so nervous you felt like dying. | 不变
+4-204 | 可以说“他头疼得很”，不用得厉害。 | Your brother stayed in bed because his headache was really severe. Say how bad it was using 得厉害. | 不变
+4-205 | 可以说“大家都认识他”，不用反问。 | A friend thinks people won’t recognise the star. Ask rhetorically who doesn’t know him. | 不变
+4-206 | 可以说“我不知道”，不用反问。 | Someone asks where your roommate went. Answer with a rhetorical question that means “How should I know?” | 不变
+4-207 | 可以说“大家都喜欢”，不用反问。 | Your friend wonders if guests will like the dishes. Use a rhetorical question: who wouldn’t like such tasty food? | 不变
+4-208 | 可以说“大家都喜欢放假”，不用双重否定。 | Your friend asks if people will be happy about the long weekend. Say NOBODY dislikes holidays, using double negative. | 不变
+4-209 | 可以说“所有学生都喜欢他”，不用双重否定。 | Describe the new teacher: there is not a single student who dislikes him. | 不变
+4-210 | 可以说“我必须告诉他”，不用双重否定。 | Your friend asks if you’ll tell your boss. Say you have NO CHOICE but to tell him, using double negative. | 不变
+4-211 | 可以说“房间很大”，不用够…的。 | Walk into a friend’s new flat. It is really surprisingly big. Comment using 够…的. | 不变
+4-212 | 可以说“今天很冷”，不用够…的。 | Step outside in winter and feel the cold is stronger than expected. Comment using 够…的. | 不变
+4-213 | 可以说“你很忙”，不用够…的。 | Your friend has three jobs. You think she is way too busy. Use 够…的. | 不变
+4-214 | 可以说“越来越冷”，不用一…比一…。 | Late autumn. Use the 一…比一… pattern to say the weather gets colder day by day. | 天气一天比一天冷。
+4-215 | 可以说“越来越好”，不用一…比一…。 | Your classmate’s Chinese has improved every year over three years. Use 一年比一年. | 他的汉语一年比一年好。
+4-216 | 可以说“越来越好”，不用一…比一…。 | Your student’s results keep improving. Use 一次比一次好. | 他的成绩一次比一次好。
+4-217 | 可以说“他工作很有经验”，不用在…方面。 | Recommend a colleague: when it comes to work experience, he has a lot. Use 在…方面. | 不变
+4-218 | 可以说“他在语言上是我的老师”，不用在…方面。 | Your friend speaks four languages. Say that in the aspect of languages, he is your teacher. | 不变
+4-219 | 可以说“他工作很认真”，不用在…方面。 | Describe your colleague: in terms of work attitude, he is very serious. | 不变
+4-220 | 可以说“为了健康每天跑步”，不用而。 | Explain why your dad runs every morning: for the sake of health, he does it. Use 为了…而… | 他为了健康而每天跑步。
+4-221 | 可以说“为了家人努力工作”，不用而。 | Explain why your uncle works so hard: for his family’s sake. | 他为了家人而努力工作。
+4-222 | 可以说“为了学汉语来到中国”，不用而。 | Your friend came to China for the sake of learning Chinese. | 她为了学汉语而来到中国。
+4-223 | 可以说“比如我，每天都跑步”，不用拿…来说。 | Someone says nobody exercises. Take yourself as an example: you run every day. Use 拿…来说. | 不变
+4-224 | 可以说“比如吃饭，南方人爱吃米饭”，不用拿…来说。 | Discussing regional differences, take food as an example: southerners love rice. | 不变
+4-225 | 可以说“我不太喜欢运动”，不用拿…来说。 | Someone says everyone loves sport. Use yourself as a counter‑example. | 不变
+4-226 | 可以说“我不睡觉也要写完”，省掉就是。 | Your homework is due tomorrow. Say even IF you don’t sleep tonight, you’ll finish it. Use 就是…也… | 我今天晚上就是不睡觉，也要把作业写完。
+4-227 | 可以说“明天下雨我也要去”，省掉就是。 | Your friend says it might rain on trip day. Say EVEN IF it rains tomorrow, you will go. | 就是明天下雨，我也要去。
+4-228 | 可以说“没人帮我我也能做完”，省掉就是。 | Your friend offers help. Say even IF nobody helps you, you can finish it. | 就是没有人帮我，我也能做完。
+4-229 | 可以说“就算你不说，我也会知道”，不用不…也。 | Your friend is hiding good news. Say you’ll know even if he doesn’t tell you, using 不…也. | 不变
+4-230 | 可以说“他不吃饭也会看完”，不用不…也。 | Your son is reading a great book. Say he’ll finish it even if he skips the meal, using 不…也. | 不变
+4-231 | 可以说“即使你不告诉我，我也知道”，不用不…也。 | Your friend refuses to tell you the present. Say you know anyway, using 不…也. | 不变
+4-232 | 可以说“她每个字每句话都说得很清楚”，不用一字一句。 | Praise how the teacher speaks: every single word and every single sentence is clear. Use 一字一句. | 不变
+4-233 | 可以说“他们一个在前一个在后”，不用一前一后。 | The two classmates came in, one in front and one behind. Describe using 一前一后. | 不变
+4-234 | 可以说“一只大一只小”，不用一大一小。 | You have two dogs: a big one and a small one. | 不变
+4-235 | 可以说“他没有孩子”，不用无儿无女。 | Describe the old man next door: he has no children. Use 无儿无女. | 不变
+4-236 | 同上。 | Same as above. | 不变
+4-237 | 同上。 | Same. | 不变
+4-238 | 可以说“同学们笑着聊天走出来”，不用有说有笑。 | Describe the students leaving class chatting and laughing. Use 有说有笑. | 不变
+4-239 | 可以说“这里有山有水，很漂亮”可能被看作已用，但也可说“这里有山也有水”。强制用有A有B。 | Recommend your hometown’s countryside: it has both mountains and rivers. | 这里有山有水，很漂亮。
+4-240 | 可以说“有很多吃的喝的”，不用有吃有喝。 | Describe New Year at grandparents’: there is plenty to eat and drink. | 不变
+4-241 | 可以说“我们有很多时间”，不用有的是。 | Your friend is rushing. Tell her you have plenty of time. | 不变
+4-242 | 可以说“以后还有很多机会”，不用有的是。 | Your friend missed a job. Comfort him: there’ll be plenty of chances. | 不变
+4-243 | 可以说“他有很多办法”，不用有的是。 | Your uncle is great at fixing things. Say he has plenty of ways. | 不变
+4-244 | 可以说“他可能已经到家了”，不用说不定。 | Your friend left an hour ago. You guess he may be home already. Use 说不定. | 不变
+4-245 | 可以说“明天可能会下雨”，不用说不定。 | Planning a picnic. You are not sure about the weather. Say it might rain. | 不变
+4-246 | 可以说“客人还不一定来”，不用说不定。 | Your mom asks if guests are coming. Say it’s still uncertain. | 不变
+4-247 | 可以说“我不太喜欢喝咖啡”，不用不怎么。 | Your host offers coffee. Say politely you don’t really like it. | 不变
+4-248 | 可以说“这个菜不太好吃”，不用不怎么。 | The new restaurant’s dish wasn’t very good. Say so using 不怎么. | 不变
+4-249 | 可以说“我不常看电视”，不用不怎么。 | Say you don’t watch TV much. | 不变
+4-250 | 可以说“所以，你还有机会”，不用这就是说。 | Your friend was knocked out but there’s a second round. Spell out what this means: he still has a chance. Use 这就是说. | 不变
+4-251 | 可以说“所以我们得重新开始”，不用这就是说。 | The computer lost your work. Spell out: you have to start again. | 不变
+4-252 | 可以说“说明他不同意”，不用这就是说。 | Dad’s silence means he doesn’t agree. Use 这就是说. | 不变
+4-253 | 可以说“老师表扬了我”，不用兼语。 | The teacher praised you for doing well in the exam. Use 表扬…考得好. | 不变
+4-254 | 可以说“妈妈批评了他回家太晚的事”，不用兼语。 | Mom told your brother off for coming home too late. Use 批评…回家太晚. | 不变
+4-255 | 可以说“大家选他做经理”，仍接近。用“大家选他当经理”即可。 | Explain how your colleague became manager: everyone chose him to be manager. | 不变
+4-256 | 可以说“明天我不能去”，不用V不了的。 | You have to work so you can’t go to dinner. Use 去不了. | 不变
+4-257 | 可以说“能吃完吗”，不用吃得了。 | You ordered eight dishes for two. Ask whether you can finish all that. | 不变
+4-258 | 可以说“他不能解决”，不用解决不了。 | Your colleague is stuck on a problem. Say he can’t solve it. | 不变
+4-259 | 可以说“我保证以后不迟到了”，省掉再也。 | Promise your teacher you’ll never be late again. Use 再也不. | 不变
+4-260 | 可以说“后来我从没见过他”，省掉再也。 | You met someone on a trip years ago and never saw him again. | 不变
+4-261 | 可以说“我不喝酒了”，省掉再也。 | After a bad hangover, promise never to drink again. | 不变
+4-262 | 可以说“我想不起来他的名字”，不用怎么也。 | You meet someone but can’t recall his name. Say you just can’t remember it no matter how hard you try. | 不变
+4-263 | 可以说“我打不开这个门”，不用怎么也。 | You’ve been pushing the door for minutes. Say you just can’t open it. | 不变
+4-264 | 可以说“我记不住这个字”，不用怎么也。 | You keep forgetting a character. Say you can’t remember it no matter how hard you try. | 不变
+4-265 | 可以说“别害怕”，不用有什么好…的。 | Your friend is nervous about an interview. Ask what there is to be afraid of. | 不变
+4-266 | 可以说“别担心”，不用有什么好…的。 | Your mom keeps worrying about your trip. Ask what there is to worry about. | 不变
+4-267 | 可以说“这个不好看”，不用有什么好…的。 | Your friend is excited about a boring film. Ask what’s so great about it. | 不变
+4-268 | 可以说“我和他不一样”，不用X是X。 | Your friend keeps comparing you with your brother. Say: he is himself, and I am myself. | 不变
+4-269 | 可以说“工作和生活要分开”，不用X是X。 | Remind your friend who checks emails at dinner: work is work, life is life. | 不变
+4-270 | 可以说“我们不一样”，不用X是X。 | Your sister wants you to dress like her. Say: you are you, and I am me. | 不变
+4-271 | 可以说“你必须去”，不用X也得X。 | Your friend doesn’t want to go to the wedding. Tell him he has to go, like it or not. | 不变
+4-272 | 可以说“你必须吃”，不用X也得X。 | Your son refuses medicine. Tell him he has to take it. | 不变
+4-273 | 可以说“你必须来”，不用X也得X。 | Colleague wants to skip meeting. Tell him he has to come. | 不变
+4-274 | 可以说“直接说吧”，不用X就是了。 | Your friend hesitates to speak. Tell her to just say it. | 不变
+4-275 | 可以说“我会做的”，不用X就是了。 | Mom keeps reminding you to do dishes. Tell her to relax, you’ll do it. | 不变
+4-276 | 可以说“那就别去”，不用X就是了。 | Your friend doesn’t want to go to the party. Tell him to just not go. | 不变
+4-277 | 可以说“这个大饭店的菜好难吃”，不用还…呢。 | Went to a fancy restaurant; food was awful. Complain sarcastically using 还…呢. | 不变
+4-278 | 可以说“你是我好朋友，却忘了我的生日”，不用还…呢。 | Best friend forgot your birthday. Complain sarcastically. | 不变
+4-279 | 可以说“你可是大学生，这么简单的字都不认识”，不用还…呢。 | A university student can’t read an easy character. Tease him sarcastically. | 不变
+4-280 | 可以说“我们只能一步一步来”，不用走一步是一步。 | Plan has fallen apart. Say you can only take it one step at a time. | 不变
+4-281 | 可以说“现在只能一天一天过”，不用过一天是一天。 | Going through a hard time. Say all you can do is live day by day. | 不变
+4-282 | 可以说“一步一步来吧”，不用走一步是一步。 | Friend asks how you’ll handle the new job. Say you’ll take it one step at a time. | 不变
+4-283 | 可以说“你先吃吧”，不用你X你的。 | Friend waits to eat until you’re ready, but you’re not hungry. Tell him to go ahead and eat. | 不变
+4-284 | 可以说“你继续忙吧，别管我”，不用你X你的。 | Visit a busy friend. Tell him to carry on and not mind you. | 不变
+4-285 | 可以说“你们去玩吧”，不用你X你的。 | You need to rest but children wait for you to play. Tell them to go ahead. | 不变
+4-286 | 可以说“听老师的，多练练”，不用让你X你就X。 | Student complains about teacher’s advice. Tell him to just do it. | 不变
+4-287 | 可以说“你就休息吧”，不用让你X你就X。 | Mom keeps cleaning instead of resting. Tell her to just rest. | 不变
+4-288 | 可以说“听医生的话，吃药吧”，不用让你X你就X。 | Brother doesn’t want to take medicine. Tell him to just take it. | 不变
+4-289 | 可以说“我一定得去看看他”，不用说什么也。 | Friend is in hospital. Say whatever happens, you must visit him. | 不变
+4-290 | 可以说“这次我必须去”，不用说什么也。 | You missed last reunions. Say this time you’ll definitely go. | 不变
+4-291 | 可以说“他坚决不同意”，不用说什么也。 | Dad is stubborn. Say whatever you say, he won’t agree. | 不变
+4-292 | 可以说“好吧，买吧”，不用X就X吧。 | Friend can’t stop looking at a jacket. Give in: fine, buy it. | 不变
+4-293 | 可以说“行，去吧”，不用X就X吧。 | Friend begs you to go to a party. Give in: all right, let’s go. | 不变
+4-294 | 可以说“好吧，吃吧”，不用X就X吧。 | Friend wants to eat now even though it’s early. Agree since you’re hungry too. | 不变
+4-295 | 可以说“这些衣服虽然便宜，但质量不好”，不用X是X。 | Agree the clothes are cheap, but say quality isn’t great. | 不变
+4-296 | 可以说“这个手机虽然好，但太贵”，不用X是X。 | Admit the phone is good, but say it’s too expensive. | 不变
+4-297 | 可以说“这家饭店虽然近，但菜不好吃”，不用X是X。 | Agree the restaurant is close, but say the food isn’t good. | 不变
+5-1 | 可以说“如果下雨，我们就回家”，不用一旦。 | You and your friends plan for the picnic: the moment it rains, you’ll leave. Use 一旦…就… | 不变
+5-2 | 可以说“学会以后，你不会忘”，不用一旦。 | Encourage a friend learning to ride a bike: once she’s learned it, she’ll never forget. | 不变
+5-3 | 可以说“考完试我就休息”，不用一旦。 | Friend asks about your plans. Say once the exam is over, you’ll rest. | 不变
+5-4 | 可以说“他很努力，所以通过了”，不用因而。 | Explain why your classmate passed: he worked hard, and that is the reason. Use 因而. | 不变
+5-5 | 可以说“她经常运动，所以身体很好”，不用因而。 | Aunt is healthy because she exercises a lot. Use 因而. | 不变
+5-6 | 可以说“他每天学习，所以进步了很多”，不用因而。 | Colleague’s Chinese improved. Reason: he studied every day. Use 因而. | 不变
+5-7 | 可以说“周末我看书或者看电影”，不用或是…或是。 | Say on weekends you either read or watch films. Use 或是…或是. | 不变
+5-8 | 可以说“我们坐车或者走路去”，不用或是…或是。 | You’ll either take a car or walk to the museum. | 不变
+5-9 | 可以说“晚上她做饭或看书”，不用或是…或是。 | Describe sister’s evenings: either cooking or reading. | 不变
+5-10 | 可以说“不管下不下雨，我都去”，不用…也好…也好。 | Say you’ll come rain or shine. Use 下雨也好，不下雨也好. | 不变
+5-11 | 可以说“米饭和面条我都喜欢”，不用…也好…也好。 | Host asks rice or noodles. Say you like both. | 不变
+5-12 | 可以说“不管冷热，他每天都跑步”，不用…也好…也好。 | Dad runs every day, hot or cold. | 不变
+5-13 | 可以说“天气冷，而且时间晚，我沒去”，不用加上。 | Explain why you skipped party: cold, and on top of that it was late. | 不变
+5-14 | 可以说“我买了苹果、香蕉和西瓜”，不用以及。 | Tell mom what fruit you bought: apples, bananas and watermelon. Use 以及. | 不变
+5-15 | 可以说“路远又下雨，我们迟到了”，不用加上。 | Explain why you were late: long road, plus rain. | 不变
+5-16 | 可以说“即使很累，我也要完成”，不用再…也。 | Boss says you look exhausted. Say no matter how tired, you’ll finish. | 不变
+5-17 | 可以说“即使很远，我们也要去”，不用再…也。 | Restaurant is very far. Say no matter how far, you’ll go. | 不变
+5-18 | 可以说“即使再忙，我也要给妈妈打电话”，不用再…也。 | No matter how busy you are, you call your mom. | 不变
+5-19 | 可以说“朋友很重要，没有朋友会不快乐”，不用没有…就没有。 | Share a belief: without friends there is no happiness. | 不变
+5-20 | 可以说“健康最重要”，不用没有…就没有。 | Grandfather says: without health you have nothing. | 不变
+5-21 | 可以说“不运动就不健康”，不用没有…就没有。 | Tell your friend: no exercise, no health. | 不变
+5-22 | 可以说“他学汉语是为了去中国工作”，不用为的是。 | Classmate studies Chinese so that he can work in China. Use 为的是. | 不变
+5-23 | 可以说“请给我你的号码，我好给你打电话”，不用以便。 | Ask for a number so you can call them. Use 以便. | 不变
+5-24 | 可以说“请早点来，这样我们就能按时开始”，不用以便。 | Ask people to come early so you can start on time. | 不变
+5-25 | 可以说“我们把学校当成中心”，不用以…为。 | You’re drawing a map taking the school as the centre. | 不变
+5-26 | 可以说“他的目标是考上大学”，不用以…为。 | Cousin talks about plans. Say getting into university is his goal. | 不变
+5-27 | 可以说“她的目标是当老师”，不用以…为。 | Sister’s ambition: becoming a teacher is her goal. | 不变
+5-28 | 可以说“我帮了他，他却生气了”，不用反而。 | You helped your friend but he got angry instead. | 不变
+5-29 | 可以说“雨没停，更大了”，不用反而。 | Rain didn’t stop, it got heavier. | 不变
+5-30 | 可以说“我睡了很多，却更累了”，不用反而。 | You slept twelve hours but feel more tired. | 不变
+5-31 | 可以说“快一点，否则我们会迟到”，不用不然/要不。 | Telling friend to hurry or you’ll be late. Use 不然. | 快一点，不然我们会迟到。
+5-32 | 可以说“早点睡，否则明天你会很累”，不用不然/要不。 | Son is up late. Tell him to sleep or he’ll be tired. | 不变
+5-33 | 可以说“今天我们吃面条吧”，不用要不。 | Can’t decide what to eat. Make a suggestion using 要不. | 不变
+5-34 | 可以说“他还只是个孩子”，不用毕竟。 | Remind angry friend that he’s only a child, after all. | 不变
+5-35 | 可以说“她是你的朋友啊”，不用毕竟。 | Remind him: she is his friend, after all. | 不变
+5-36 | 可以说“他还年轻，别生气”，不用毕竟。 | Colleague annoyed at young new employee. Say he’s young, after all. | 不变
+5-37 | 可以说“我说会下雨，真的下雨了”，不用果然。 | You predicted rain and now it rains. | 不变
+5-38 | 可以说“我想他会迟到，他真的迟到了”，不用果然。 | You expected your friend to be late, and he was. | 不变
+5-39 | 可以说“这里的菜确实很好吃”，不用果然。 | Everyone said the restaurant was great, and it really is. | 不变
+5-40 | 可以说“他竟然忘了自己的生日”，用竟然，非居然。 | Express surprise: your friend forgot his own birthday. Use 居然. | 不变
+5-41 | 同上，竟然非居然。 | Friend promised to come but didn’t. Express surprise. | 不变
+5-42 | 同上。 | Colleague still doesn’t know your name after a year. | 不变
+5-43 | 可以说“他好像很累”，不用似乎/仿佛。 | Friend keeps yawning. Say he seems tired. | 不变
+5-44 | 可以说“天好像要下雨了”，不用仿佛。 | Dark sky and wind. Say it looks as if it’s going to rain. | 不变
+5-45 | 可以说“他好像不喜欢这个电影”，不用似乎。 | Friend checks phone during film. Say he doesn’t seem to like it. | 不变
+5-46 | 可以说“看天气，明天会下雨”，不用从…来看。 | Predict rain judging from the weather. | 不变
+5-47 | 可以说“他成绩很好，学得很好”，不用从…来看。 | Classmate tops exams. Judging from his results, say he studies well. | 不变
+5-48 | 可以说“照片上她很年轻”，不用从…来看。 | Show photo of her mother. Judging from the photo, she looks young. | 不变
+5-49 | 可以说“我喜欢运动”，不用拿…来说。 | Someone says young people don’t exercise. Use yourself as an example. | 不变
+5-50 | 可以说“上海很大”，不用拿…来说。 | Talking about Chinese cities, take Shanghai as an example: it’s big. | 不变
+5-51 | 可以说“我哥哥每天都踢足球”，不用拿…来说。 | Someone says boys don’t play sport. Use your brother as an example. | 不变
+5-52 | 可以说“我觉得这个计划很好”，不用在…看来。 | Manager asks your view on the plan. Use 在我看来. | 不变
+5-53 | 可以说“老师认为他是对的”，不用在…看来。 | In the teacher’s view, one classmate is right. | 不变
+5-54 | 可以说“我觉得这个电影没意思”，不用在…看来。 | Give your view on a film your friend loved. | 不变
+5-55 | 可以说“所以我们要努力”，不用总之。 | End a meeting by summing up: you must all work hard. | 不变
+5-56 | 可以说“所以这个计划很好”，不用总之。 | Summarise: the plan is good. | 不变
+5-57 | 可以说“可见他是个好人”，省掉由此。 | Draw a conclusion from neighbour’s daily help: he must be good. | 他每天帮助别人，由此可知，他是个好人。
+5-58 | 可以说“目前我学了五十个词”，省掉到…为止。 | Tell teacher up to now you’ve learned 50 words. | 不变
+5-59 | 可以说“到现在我读了三本书”，省掉为止。 | Up to today you’ve read 3 books. | 不变
+5-60 | 可以说“会议五点结束”，不用到…为止。 | Colleague asks how long the meeting lasts. Say it runs until five. | 不变
+5-61 | 可以说“他靠自己的努力考上了大学”，用靠，而非凭。 | Friend’s son got into uni through his own effort. Use 凭. | 不变
+5-62 | 可以说“你为什么这样说”，不用凭。 | Someone criticises you without facts. Demand on what grounds. | 不变
+5-63 | 可以说“你为什么生我的气”，不用凭。 | Friend is angry for no reason. Ask on what grounds she’s angry. | 不变
+5-64 | 可以说“按规定，你要早来”，不用依据。 | New student is late. Tell him according to rules he must come early. | 不变
+5-65 | 可以说“按规定，学生不能在这里吃东西”，不用依据。 | Student is eating in library. Tell him the rule says no eating here. | 不变
+5-66 | 可以说“按新规定，不能带手机”，不用依据。 | Tell students about the new rule: no phones. | 不变
+5-67 | 可以说“他以卖水果为生”，不用靠。 | The man at the market earns a living by selling fruit. Use 靠. | 不变
+5-68 | 可以说“我们要自己努力”，不用靠。 | Tell team you must rely on yourselves. | 不变
+5-69 | 可以说“在朋友的帮助下，他完成了工作”，不用依靠。 | Brother finished big job by relying on friends. | 不变
+5-70 | 可以说“请把书放在桌子上”，用把，不用将。 | In a formal office, ask a colleague to put the book on the table using 将. | 不变
+5-71 | 可以说“他把这件事告诉了大家”，用把，不用将。 | Your colleague told everyone the news. | 不变
+5-72 | 可以说“请把窗户关上”，用把，不用将。 | At a formal event, ask someone to close the window. | 不变
+5-73 | 可以说“我来做这件事”，不用由。 | Volunteer to handle a task: let it be done by me. | 不变
+5-74 | 可以说“你决定吧”，不用由。 | Tell friend it’s up to her. | 不变
+5-75 | 可以说“老师会决定”，不用由。 | The teacher will make the decision. | 不变
+5-76 | 可以说“我就知道这些”，不用所…的。 | After a talk, say that’s everything you know. | 不变
+5-77 | 可以说“他说的话都是真的”，不用所…的。 | Everything your colleague said is true. | 不变
+5-78 | 可以说“你说的是对的”，不用所…的。 | What your friend said is right. | 不变
+5-79 | 组内用“让”也自然，不易绕开；但可写“大家听到消息很高兴”。 | The good news made everyone very happy. Use 令/使/让. | 不变
+5-80 | 同上。 | Friend’s speech moved you deeply. | 不变
+5-81 | 同上。 | News of storm heading for parents makes you very worried. | 不变
+5-82 | 可以说“我们互相了解”，不用彼此。 | You and best friend understand each other. | 不变
+5-83 | 可以说“同学们互相帮助”，不用彼此。 | Classmates help each other. | 不变
+5-84 | 可以说“邻居们互相帮助”，不用彼此。 | Neighbours help one another. | 不变
+5-85 | 可以说“他这么努力”，不用如此。 | Say how hard he works. | 不变
+5-86 | 可以说“事情就是这样”，不用如此。 | Complain life is unfair. Reply that’s just how things are. | 不变
+5-87 | 可以说“他这么努力，所以大家都喜欢他”，不用如此。 | Explain why colleague is popular: he works so hard. | 不变
+5-88 | 可以说“这个问题太简单了”，不用过于。 | Student finished too quickly. Say it was too simple. | 不变
+5-89 | 可以说“不要太担心”，不用过于。 | Before a big test, tell friend not to worry too much. | 不变
+5-90 | 可以说“这个计划太简单了”，不用过于。 | Boss’s plan is too simple. | 不变
+5-91 | 可以说“请等一下”，不用稍。 | Politely ask someone on the phone to wait a moment. | 不变
+5-92 | 可以说“这个大了一点”，不用稍。 | Shoes are a little big. | 不变
+5-93 | 可以说“今天有点冷”，不用稍。 | Step outside without jacket, say it’s a little cold. | 不变
+5-94 | 可以说“今天很冷”，不用够…的。 | Friend asks about the weather. Say it’s quite cold. | 不变
+5-95 | 可以说“他很忙”，不用够…的。 | Brother is quite busy tonight. | 不变
+5-96 | 可以说“这个汤很热”，不用够…的。 | Sip soup

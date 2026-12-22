@@ -1,0 +1,52 @@
+2-124 | 不用“都”也可以说“你二十岁了！” | Your cousin, who you remember as a baby, tells you she's twenty. Express your shock that she's already so grown up. | 不变
+2-125 | 不用“都”也可以说“很晚了，我们回家吧。” | It's already very late and the party is still going. Surprised at how late it is, tell your friend it's so late and suggest going home. | 不变
+2-126 | 可以用“让”代替“叫”，说“妈妈让我去买水果。” | Your mom firmly told you to buy fruit and you can't say no. A friend asks why you're going to the market. Say mom told you to. | 不变
+2-128 | 可以用“邀请”代替“请”，说“朋友邀请我去他家。” | A friend asked you over to his place. You're telling your mom where you're going tonight. Say it was the friend who invited you. | 不变
+2-129 | 可以说“爸爸给我一个手机”，不用“送给” | A friend notices your new phone. Say Dad gave it to you as a gift. | 爸爸送给我一个手机。（不变）
+2-130 | 可以说“这是给你的”，不用“送给” | You hand a small present to your friend. Say this is something you're giving to them. | 这是我送给你的。（不变）
+2-131 | 可以说“给我吧”，不用“拿给” | Your friend is holding your bag and you need it. Ask them to hand it to you. | 拿给我吧。（不变）
+2-135 | 可以说“你能帮我吗？”，不用“帮忙”拆开 | You're struggling with a heavy box. Ask your neighbour to do you a favour. | 你能帮我一个忙吗？（不变）
+2-136 | 可以说“我昨天睡得很好”，不用拆“睡觉” | Your colleague says you look fresh today. Say you had a really good sleep last night. | 我昨天睡了一个好觉。（不变）
+2-138 | 可以说“孩子们高兴地回家了”，不用叠词 | A parent asks how the school trip ended. Say the children went home very happily. | 孩子们高高兴兴地回家了。（不变）
+2-139 | 可以说“我很早就起床了”，不用“早早地” | Your friend is surprised you're already at the station. Say you got up very early. | 我早早地起床了。（不变）
+2-140 | 可以说“这里真漂亮！”，不用“多…啊” | You've just reached the top of a mountain. Look at the view and say how beautiful it is. | 这里多漂亮啊！（不变）
+2-141 | 可以说“今天好冷啊！”，不用“多…啊” | You come inside shivering. Say how cold it is today. | 今天多冷啊！（不变）
+2-142 | 可以说“这个菜真好吃！”，不用“多…啊” | You try your friend's cooking and love it. Say how delicious this dish is. | 这个菜多好吃啊！（不变）
+2-143 | 可以说“你和他一样高吗？”，不用“有” | Your friend's little brother is standing next to his dad. Ask the brother if he's as tall as his dad yet. | 你有他高吗？（不变）
+2-144 | 可以说“弟弟和我一样高了”，不用“有” | Your grandma asks how big your little brother is now. Say he's as tall as you. | 弟弟有我高了。（不变）
+2-145 | 可以说“你家和他家一样远吗？”，不用“有” | Two classmates are talking about their long trips to school. Ask one if their home is as far as the other's. | 你家有他家远吗？（不变）
+2-146 | 可以说“她说得更好”，不出现“比” | Someone praises your Chinese. Say your classmate speaks better than you. | 她说得比我好。（不变）
+2-147 | 可以说“他跑得更快”，不出现“比” | A friend asks why you lost the race. Say he runs faster than you. | 他跑得比我快。（不变）
+2-148 | 可以说“他来得更早”，不出现“比” | Your boss asks who opened the office this morning. Say your colleague came earlier than you. | 他来得比我早。（不变）
+2-149 | 可以说“她很高”，不用topic first | Your friend is looking for your sister in a crowd. Tell them she is very tall. | 她个子很高。（不变）
+2-151 | 可以说“他很健康”，不用topic first | Someone asks how your grandpa is. Say he's very healthy. | 他身体很好。（不变）
+2-152 | 可以说“唱歌、跳舞等”，不用“什么的” | A new friend asks about your hobbies. Say you like singing, dancing and so on. | 我喜欢唱歌、跳舞什么的。（不变）
+2-153 | 可以说“面包、牛奶等”，不用“什么的” | Your roommate asks what you got at the supermarket. Say bread, milk and things like that. | 我买了面包、牛奶什么的。（不变）
+2-154 | 可以说“饺子、包子等”，不用“什么的” | Your friend asks what you ate at the restaurant. Say dumplings, buns and so on. | 我们吃了饺子、包子什么的。（不变）
+3-1 | 可以说“书放在桌子上吧”，不用“把” | Your friend is holding your book and looking for a place. Ask them to put it on the table. | 请把书放在桌子上。（不变）
+3-2 | 可以说“我关上门了”，不用“把” | Your mom asks if you closed the door when you left. Say you closed it. | 我把门关上了。（不变）
+3-3 | 可以说“请开门”，不用“把” | Your hands are full of bags. Ask your roommate to open the door. | 请把门打开。（不变）
+3-4 | 可以说“我洗干净衣服了”，不用“把” | Your mom asks if you've done your laundry. Say you washed the clothes clean. | 我把衣服洗干净了。（不变）
+3-5 | 可以说“哥哥把我的手机拿走了”，不用“被” | Your friend asks why you didn't reply. Explain your older brother took your phone away. | 我的手机被哥哥拿走了。（不变）
+3-6 | 可以说“孩子把杯子打坏了”，不用“被” | Your mom asks what happened to her cup. Say the child broke it. | 杯子被孩子打坏了。（不变）
+3-7 | 可以说“哥哥把我的蛋糕吃了”，不用“被” | You come back to the fridge and your cake is gone. Tell Mom your brother ate it. | 我的蛋糕被哥哥吃了。（不变）
+3-8 | 可以说“明天下雨我就不去”，不用“如果” | A friend invites you to a picnic tomorrow. Say you won't go if it rains. | 如果明天下雨，我就不去。（不变）
+3-9 | 可以说“累了就休息”，不用“的话” | Your friend has been working for hours. Tell them to rest if they're tired. | 你累的话，就休息吧。（不变）
+3-10 | 可以说“有时间就给我打电话”，不用“如果” | You're saying goodbye to a friend. Tell them to call you if they have time. | 如果你有时间，就给我打电话。（不变）
+3-11 | 可以说“又便宜又好吃”，不用“不但…而且” | A friend asks why you always order the same dish. Say it's both cheap and tasty. | 这个菜不但便宜，而且好吃。（不变）
+3-12 | 可以说“既会唱歌又会跳舞”，不用“不但…而且” | You're telling a friend about a talented classmate. Say she can both sing and dance. | 她不但会唱歌，而且会跳舞。（不变）
+3-13 | 可以说“又便宜又好用”，不用“不但…而且” | A friend asks whether to buy the phone you have. Say it's both cheap and good. | 这个手机不但便宜，而且很好用。（不变）
+3-14 | 可以说“想去，但是没有时间”，用“但是”不用“可是” | A friend invites you on a trip this weekend. Say you'd like to go but have no time. | 我想去，可是没有时间。（不变）
+3-15 | 可以说“先吃饭，再看电影”，用“再”不用“然后” | You and a friend are planning the evening. Suggest eating first and then watching a film. | 先吃饭，然后看电影。（不变）
+3-16 | 可以说“喜欢，但太贵了”，用“但”不用“可是” | A shop assistant asks if you like the jacket. Say you like it, but it's too expensive. | 我喜欢，可是太贵了。（不变）
+3-17 | 可以说“努力就能学好”，不用“只要” | Your younger sister says maths is too hard. Tell her that if she works hard she can learn it well. | 只要你努力，就能学好。（不变）
+3-18 | 可以说“天气好就去”，不用“只要” | Your kids ask if the beach trip is still on. Say you'll go as long as the weather is good. | 只要天气好，我们就去。（不变）
+3-19 | 可以说“你在就不怕”，不用“只要” | Your friend is going with you to the dentist. Say you're not afraid as long as they're there. | 只要你在，我就不怕。（不变）
+3-20 | 可以说“多练习才能说好”，不用“只有” | A classmate asks how to get better at speaking. Say only if they practise more can they speak well. | 只有你多练习，才能说好。（不变）
+3-21 | 可以说“你来我才去”，不用“只有” | Your friend wants you to go to a party where you know nobody. Say you'll go only if they come. | 只有你来，我才去。（不变）
+3-22 | 可以说“每天学习才能学好”，不用“只有” | Your mom asks why you study every single day. Say only by studying every day can you learn it. | 只有每天学习，我才能学好。（不变）
+3-23 | 可以说“就他没来，大家都来了”，不用“除了” | The teacher asks if the whole class is here. Say everyone came except him. | 除了他，大家都来了。（不变）
+3-24 | 可以说“米饭以外，还要鱼”，不用“除了” | You've ordered rice and the waiter asks if there's anything else. Say besides rice you want fish too. | 除了米饭，我还要鱼。（不变）
+3-25 | 可以说“只喝茶，别的不喝”，不用“除了” | Your host offers juice, coffee and beer. Say you drink nothing except tea. | 除了茶，我什么都不喝。（不变）
+3-26 | 可以说“他去中国学汉语”，不用“为了” | A friend asks why your cousin is going to China. Say it's to learn Chinese. | 为了学汉语，他去中国。（不变）
+3-27 | 可以说“不想迟到，所以起得早”，不用“为了” | Your roommate is surprised you got up at five.
