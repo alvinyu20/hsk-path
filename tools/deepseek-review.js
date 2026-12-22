@@ -15,11 +15,19 @@ const KEY = process.env.DASHSCOPE_API_KEY;
 if (!packs.length) { console.log('no packs to send'); process.exit(0); }
 if (!KEY && !DRY) { console.log('DASHSCOPE_API_KEY is not set'); process.exit(1); }
 
+// the reply limit counts DeepSeek's thinking too: at 16,000 tokens a 38 KB pack's thinking used it all up (22 Dec), so ask for the most the
+// model allows and step down if the API refuses the number
+const LIMITS = [65536, 32768, 16384];
+let limitAt = 0;
 async function ask(text) {
-  const body = { model: MODEL, stream: true, enable_thinking: THINK, max_tokens: 16000, messages: [{ role: 'user', content: text }] };
+  const body = { model: MODEL, stream: true, enable_thinking: THINK, max_tokens: LIMITS[limitAt], messages: [{ role: 'user', content: text }] };
   const r = await fetch('https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions', {
     method: 'POST', headers: { Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(25 * 60000) });
-  if (!r.ok) throw new Error(r.status + ' ' + (await r.text()).slice(0, 300));
+  if (!r.ok) {
+    const t = await r.text();
+    if (r.status === 400 && /max_tokens|max_completion|range|exceed/i.test(t) && limitAt < LIMITS.length - 1) { limitAt++; console.log('max_tokens ' + LIMITS[limitAt - 1] + ' refused; trying ' + LIMITS[limitAt]); return ask(text); }
+    throw new Error(r.status + ' ' + t.slice(0, 300));
+  }
   const dec = new TextDecoder(); let buf = '', out = '', think = 0, finish = '';
   for await (const chunk of r.body) {
     buf += dec.decode(chunk, { stream: true });
@@ -50,8 +58,10 @@ async function one(p) {
       const r = await ask(text);
       const outdir = path.join(path.dirname(file), 'replies'); fs.mkdirSync(outdir, { recursive: true });
       fs.writeFileSync(path.join(outdir, name + '.txt'), r.out.trim() + '\n');
-      console.log('reply: ' + name + ' (' + Math.round((Date.now() - t0) / 1000) + ' s, ' + r.out.trim().split('\n').length + ' lines' + (r.finish === 'length' ? ', CUT OFF at the length limit' : '') + ')');
-      return r.finish !== 'length';
+      console.log('reply: ' + name + ' (' + Math.round((Date.now() - t0) / 1000) + ' s, ' + r.out.trim().split('\n').length + ' lines, thinking ' + r.think + ' chars' + (r.finish === 'length' ? ', CUT OFF at the length limit' : '') + ')');
+      if (r.finish !== 'length') return true;
+      if (limitAt < LIMITS.length - 1 && LIMITS[limitAt] < 65536) continue;   // (cut off below the top limit: try again)
+      return false;
     } catch (e) { console.log('try ' + tryN + ' failed for ' + name + ': ' + e.message); }
   }
   return false;
