@@ -32,6 +32,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.evaluate(() => { window.shanlu.setState({ xp: 999999 }); window.shanlu.go('journey'); }); await page.waitForTimeout(300);
     for (let i = 0; i < 4; i++) { await page.evaluate(() => { const a = window.shanlu; a.jyTravel(); a.jyTripClose(); }); await page.waitForTimeout(80); }
     await page.evaluate(() => { window.shanlu.setState({ jyRv: null, jyOpen: null, jyTrip: '', jyPlay: '', jyDone: null, jyTab: 'map' }); }); await page.waitForTimeout(500);
+    // the more-to-the-right hint comes after layout settles; a slow WebKit run on CI could look before it (22 Dec), so wait for it
+    await page.waitForFunction(() => { const w = document.querySelector('.hs-wrap'); return w && w.classList.contains('has-r'); }, null, { timeout: 4000 }).catch(() => {});
     const fb = await page.evaluate(() => { const w = document.querySelector('.hs-wrap'); if (!w) return null; const t = w.firstElementChild; return { h: Math.round(w.getBoundingClientRect().height), b: Math.round(t.querySelector('button').getBoundingClientRect().height), more: w.classList.contains('has-r'), over: t.scrollWidth > t.clientWidth, doc: document.documentElement.scrollWidth <= innerWidth }; });
     check(fb && fb.h === 40 && fb.b === 32 && fb.more && fb.over && fb.doc, W + 'px: the map filters are a 40px scrolling pill with a more-to-the-right hint (' + JSON.stringify(fb) + ')');
     await page.evaluate(() => document.querySelector('.hs-wrap').scrollIntoView({ block: 'center' })); await page.waitForTimeout(200);
