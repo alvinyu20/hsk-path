@@ -5,8 +5,11 @@ Writes review/chinese-ai-new-items/gwrite-sit-HSKN.md, one file per level with p
 model answers were reviewed before (gwrite.tsv), so the reviewer is asked whether each answer fits its situation.
 After the review: apply the fixes to the situations (keep the model answers unless a reply shows they are wrong), delete the "# pending" line,
 and rebuild the grammar (LEVEL=N python3 -W ignore tools/build-grammar.py).
+With --audit (21 Dec): every situation of every level, asking one thing: does the situation call for the grammar point, or can a natural
+answer skip it (火车到了 for "到 + place" when the situation never asks for the place)? Writes gwrite-audit-N-of-M.md; items are numbered
+by level (2-17 = HSK 2, its 17th situation in file order).
 """
-import os
+import os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'review', 'chinese-ai-new-items')
@@ -78,5 +81,50 @@ def main():
         print('no pending situations')
 
 
+AUDIT_HEAD = ('你好！我在做一个 HSK 学习网站。练习“Write it”：学习者看到一个英文情景，要用正在练习的语法点写一句中文（汉字或拼音），'
+        '然后由 AI 判断对不对。AI 的规则是：句子要自然、要符合情景、**而且要用到这个语法点**。\n'
+        '问题是：有些情景并不需要这个语法点。例如语法点是“到 + 地方”，情景是“火车进站了，告诉奶奶火车到了”，学习者写“火车到了”，'
+        '很自然也完全正确，但没有地方，所以被判错。这对学习者不公平。\n'
+        '请你作为汉语老师检查下面每一个情景：**一个学习者能不能写出一句自然、正确、符合情景的话，但是不用这个语法点（或者省掉语法点里必需的部分，比如地方、宾语、数量、补语）？**\n'
+        '另外，如果参考答案本身不自然（例如“火车到火车站了”重复，一般说“火车到站了”），也请指出。\n'
+        '**只报告有问题的条目**，没问题的不要写。每个问题一行，格式：\n'
+        '`编号 | 问题（简单中文） | 新的英文情景（要让这个语法点变成自然的说法，最好在情景里说出需要的部分，比如地方或时间） | 新参考答案（只在原答案不自然或要跟着新情景改时才写，否则写“不变”）`\n'
+        '新的情景不要变成逐字翻译，要像真实生活里会说的话。参考答案只用简单的词（和原句同一个水平）。\n\n'
+        'Hello! Exercise "Write it": the learner sees a situation in English and writes one Chinese sentence using the grammar point being practised; an AI '
+        'then marks it, and it requires the grammar point. Some situations do not call for the point: for "到 + place", the situation "the train pulls in, '
+        'tell grandma it has arrived" gets the natural, correct answer 火车到了, which has no place, so it is marked wrong. That is unfair.\n'
+        'For each situation below: **could a learner write a natural, correct sentence that fits the situation but does not use the grammar point (or leaves out '
+        'a part the point needs, such as the place, the object, the amount or the complement)?** Also flag a model answer that is itself unnatural.\n'
+        '**Report only the items with a problem**, one per line: `number | problem (simple Chinese) | a new English situation that makes the point the natural '
+        'thing to say (ideally naming the needed part) | a new model answer (only if the old one is unnatural or must change with the new situation; otherwise 不变)`. '
+        'Keep situations like real life, not a word-for-word translation, and keep the Chinese at the same simple level.\n\n---\n')
+
+
+def audit():
+    items = []
+    for n in range(1, 6):
+        p = os.path.join(ROOT, 'content', 'gwrite-sit.tsv' if n == 1 else 'l%d/gwrite-sit.tsv' % n)
+        tt = titles(n); k = 0
+        for line in open(p, encoding='utf-8'):
+            if not line.strip() or line.startswith('#'):
+                continue
+            pid, zh, sit = line.rstrip('\n').split('\t')
+            k += 1
+            items.append('%d-%d. [%s] %s\n   答: %s\n' % (n, k, tt.get(pid, pid), sit, zh))
+    parts, cur = [], []
+    for it in items:
+        if cur and len((AUDIT_HEAD + ''.join(cur) + it).encode('utf-8')) > 38000:
+            parts.append(cur); cur = []
+        cur.append(it)
+    parts.append(cur)
+    for f0 in os.listdir(OUT):
+        if f0.startswith('gwrite-audit-') and f0.endswith('.md'):
+            os.remove(os.path.join(OUT, f0))
+    for i, part in enumerate(parts, 1):
+        name = 'gwrite-audit-%d-of-%d.md' % (i, len(parts))
+        open(os.path.join(OUT, name), 'w', encoding='utf-8').write(AUDIT_HEAD + '\n' + '\n'.join(part))
+        print('wrote %s (%d situations, %s to %s)' % (name, len(part), part[0].split('.')[0], part[-1].split('.')[0]))
+
+
 if __name__ == '__main__':
-    main()
+    audit() if '--audit' in sys.argv[1:] else main()
