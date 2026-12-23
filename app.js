@@ -2277,6 +2277,23 @@
   };
   // iPhone's audio session: "playback" lets Web Audio sound with the silent switch on; "auto" again before the microphone is used
   const audioSess = (t) => { try { if (navigator.audioSession && navigator.audioSession.type !== t) navigator.audioSession.type = t; } catch (e) {} };
+  // The microphone after a trip to another app (22 Dec): on the iPhone Home Screen app the mic could stay dead until Shanlu was closed and
+  // reopened. micAway (the page went to the background) makes the next opening re-set the audio session, and getMic asks once more when iOS
+  // hands back a track that is already ended or muted. A recording that gives only digital zeros says so (DEAD_MIC) instead of listening forever.
+  let micAway = false;
+  const DEAD_MIC = 'No sound is coming from the microphone. If you just came back from another app, close Shanlu completely and open it again.';
+  const getMic = async (audio) => {
+    const md = navigator.mediaDevices;
+    if (micAway) { micAway = false; try { if (navigator.audioSession) { navigator.audioSession.type = 'play-and-record'; navigator.audioSession.type = 'auto'; } } catch (e) {} }
+    for (let i = 0; i < 2; i++) {
+      const st = await md.getUserMedia({ audio });
+      const t = st.getAudioTracks()[0];
+      if (t && t.readyState === 'live' && !t.muted) return st;
+      try { st.getTracks().forEach(x => x.stop()); } catch (e) {}
+      await new Promise(r => setTimeout(r, 400));
+    }
+    return md.getUserMedia({ audio });   // a third try is used whatever it looks like
+  };
   // a base64 chunk of 16-bit little-endian PCM → samples
   const pcm16 = (b64) => { const bin = atob(b64), n = bin.length >> 1, out = new Float32Array(n); for (let i = 0; i < n; i++) { let v = bin.charCodeAt(2 * i) | (bin.charCodeAt(2 * i + 1) << 8); if (v >= 32768) v -= 65536; out[i] = v / 32768; } return out; };
   // Speed change that keeps the pitch (WSOLA), fed as the chunks arrive: push(samples) returns the output made so far, end() the rest.
@@ -3530,7 +3547,21 @@
         return !(c && c.exp >= Date.now());   // a line already made plays from its link
       } catch (e) { return false; }
     };
-    micPrep = () => { this.ttsLiveStop(); audioSess('auto'); };   // before any microphone opens: stop a streamed line, give the iPhone back its usual audio session
+    micPrep = () => { this.ttsLiveStop(); audioSess('auto'); };
+    // the page went to the background (22 Dec): iOS cuts the microphone and interrupts audio, so a recording in progress is dropped (not sent,
+    // not judged) and the long-lived audio players are closed, to be made fresh on the next use; the next mic opening re-sets the audio session
+    micBackground = () => {
+      micAway = true;
+      const S = this.state;
+      try { if (this.recStop) this.recStop('drop'); } catch (e) {}
+      try { if (this.recogDrop && S.aiListen) { this.recogDrop(); this.recogDrop = null; this.setState({ aiListen:false }); } } catch (e) {}
+      try { if (this.wrDrop && S.wrListen) { const f = this.wrDrop; this.wrDrop = null; f(); } } catch (e) {}
+      try { if (this.spkStopRec) this.spkStopRec('drop'); } catch (e) {}
+      try { if (S.say && S.say.rec === 'rec') { this.sayReset(); this.sayPatch({ rec:'idle' }); } } catch (e) {}
+      try { if (S.shrec === 'rec') { this.shReset(); this.setState({ shrec:'idle' }); } } catch (e) {}
+      try { if (this.audioCtx) { this.audioCtx.close(); this.audioCtx = null; } } catch (e) { this.audioCtx = null; }
+      try { if (this.shCtx) { this.shCtx.close(); this.shCtx = null; } } catch (e) { this.shCtx = null; }
+    };   // before any microphone opens: stop a streamed line, give the iPhone back its usual audio session
     ttsLiveStop = () => { const lv = this.ttsLive; if (lv && !lv.dead) lv.stop(); };
     ttsLiveStart = (text, rate) => {
       if (window.SHANLU_TTS_STREAM_OFF) return null;
@@ -3883,7 +3914,7 @@
     askMember = () => !!(FR && FR.enabled() && FR.identity());
     // "I think mine's right" (22 Dec): send a typed answer that was marked wrong to the review queue (Worker /api/ai/report, why "right"). The Monday
     // "AI reports" workflow puts it in a pack, DeepSeek judges it, and a yes becomes an also-right pair or a fixed card. State dsp = the answer sent.
-    dspKey = () => { const S = this.state; const q0 = this.quizQs[S.qi] || {}; return [S.screen, S.qi, q0.type === 'ssay' ? (S.spk && S.spk.heard) || '' : String(S.qtyped || '').trim(), q0.prompt || '', q0.big || ''].join('|'); };
+    dspKey = () => { const S = this.state; const q0 = this.quizQs[S.qi] || {}; return [S.screen, S.qi, String(this.quizYours(q0, ' ') || '').trim(), q0.prompt || '', q0.big || ''].join('|'); };
     dispute = async () => {
       const c = this.askMistakeCtx(); const k = this.dspKey();
       if (!c || !this.askMember() || this.state.dsp === k) return;
@@ -4640,7 +4671,7 @@
       if (this.state[LK]) { if (this.recStop) this.recStop(true); return; }
       if (this.state.asrBusy || this.state.aiBusy) return;
       let stream;
-      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
+      try { this.micPrep(); stream = await getMic(true); }
       catch (e) { this.setState({ [EK]:'The microphone is blocked. Allow microphone access for this site in the browser, or type instead.' }); return; }
       let actx = null, node = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
@@ -4657,7 +4688,7 @@
         node.onaudioprocess = (e) => { const d = e.inputBuffer.getChannelData(0); parts.push(new Float32Array(d)); total += d.length; };
         const mute = actx.createGain(); mute.gain.value = 0;   // keeps the processor running without playing the microphone back
         srcNode.connect(node); node.connect(mute); mute.connect(actx.destination);
-        let heard = false, manual = false, stopped = false, lastVoice = Date.now(); const t0 = Date.now();
+        let heard = false, manual = false, stopped = false, live = false, lastVoice = Date.now(); const t0 = Date.now();
         const finish = async () => {
           const pcm = new Float32Array(total); let o = 0; parts.forEach(p => { pcm.set(p, o); o += p.length; });
           release(); this.recStop = null;
@@ -4682,6 +4713,7 @@
           an.getFloatTimeDomainData(buf); let sum = 0; for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
           const now = Date.now();
           if (Math.sqrt(sum / buf.length) > 0.02) { heard = true; lastVoice = now; }
+          if (sum > 0) live = true; else if (!live && now - t0 > 1500) { stop('drop'); this.setState({ [EK]:DEAD_MIC }); return; }   // only digital zeros: a dead microphone
           const pm = micPause();
           if ((pm && heard && now - lastVoice > pm) || now - t0 > 30000 || (!heard && now - t0 > (auto ? 12000 : 8000) && pm)) stop(false);
         }, 100);
@@ -6416,7 +6448,7 @@
     // a recording for Qwen's recogniser (the shared AI, or your own Alibaba key): stops by itself after a pause once you have spoken, or on a tap
     spkRecord = async (ctx) => {
       let stream;
-      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
+      try { this.micPrep(); stream = await getMic(true); }
       catch (e) { this.spkPut(ctx, { st:'idle', err:'The microphone is blocked. Allow microphone access for this site in the browser.' }); return; }
       let actx = null, node = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
@@ -6432,7 +6464,7 @@
         node.onaudioprocess = (e) => { const d = e.inputBuffer.getChannelData(0); parts.push(new Float32Array(d)); total += d.length; };
         const mute = actx.createGain(); mute.gain.value = 0;
         srcNode.connect(node); node.connect(mute); mute.connect(actx.destination);
-        let heard = false, stopped = false, lastVoice = Date.now(); const t0 = Date.now();
+        let heard = false, stopped = false, live = false, lastVoice = Date.now(); const t0 = Date.now();
         const finish = async (byHand) => {
           const pcm = new Float32Array(total); let o = 0; parts.forEach(p => { pcm.set(p, o); o += p.length; });
           release(); this.spkStopRec = null;
@@ -6455,6 +6487,7 @@
           an.getFloatTimeDomainData(buf); let sum = 0; for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
           const now = Date.now();
           if (Math.sqrt(sum / buf.length) > 0.02) { heard = true; lastVoice = now; }
+          if (sum > 0) live = true; else if (!live && now - t0 > 1500) { stop('drop'); this.spkPut(ctx, { st:'idle', err:DEAD_MIC }); return; }   // only digital zeros: a dead microphone
           const pm = micPause();
           if ((pm && heard && now - lastVoice > pm) || now - t0 > 30000 || (!heard && now - t0 > 10000 && pm)) stop(false);
         }, 100);
@@ -6512,7 +6545,7 @@
         spkSayText:sp.st === 'rec' ? 'Listening… tap when done' : sp.st === 'busy' ? 'Checking…' : done ? 'Try again' : sp.tries ? 'Say it again' : 'Say it',
         spkSayCls:(sp.st === 'rec' ? 'rec ' : '') + (done ? '' : 'pri'), spkCanSay:!nomic,
         spkHasHint:!done && !nomic && sp.hint < 2, spkShowSkip:!done && !nomic && sp.st !== 'rec' && sp.st !== 'busy', spkCanNext:done || nomic, spkHintText:sp.hint === 0 ? 'Show pinyin' : 'Show the line',
-        spkErr:sp.err, spkHasErr:!!sp.err, spkSay:this.spkSay, spkRec:sp.st === 'rec', spkRedo:this.spkRedo, spkHint:this.spkHint, spkHear:this.spkHear, spkNext:() => this.spkNext(false), spkSkip:this.spkSkip,
+        spkErr:sp.err, spkHasErr:!!sp.err, spkSay:this.spkSay, spkRedo:this.spkRedo, spkHint:this.spkHint, spkHear:this.spkHear, spkNext:() => this.spkNext(false), spkSkip:this.spkSkip,
         spkNextCls:done && right ? 'pri' : '', spkNoMicText:'This browser cannot listen. Say the line out loud, compare it with the line above, then go on.'
       };
     };
@@ -6551,7 +6584,7 @@
     };
     sprRecord = async (secs) => {
       let stream;
-      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:true }); }
+      try { this.micPrep(); stream = await getMic(true); }
       catch (e) { this.sprPut({ err:'The microphone is blocked. Allow microphone access for this site in the browser.' }); return; }
       let actx = null, node = null, done = false;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (actx) actx.close(); } catch (e) {} };
@@ -7810,7 +7843,7 @@
     shRecord = async (clip) => {
       let stream;
       // (the browser tests use a fake microphone that plays a steady tone, which noise suppression would remove: SHANLU_SH_RAW turns it off)
-      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:window.SHANLU_SH_RAW ? { echoCancellation:false, noiseSuppression:false, autoGainControl:false } : { echoCancellation:true, noiseSuppression:true } }); }
+      try { this.micPrep(); stream = await getMic(window.SHANLU_SH_RAW ? { echoCancellation:false, noiseSuppression:false, autoGainControl:false } : { echoCancellation:true, noiseSuppression:true }); }
       catch (e) { this.setState({ shrec:'idle', shnote:'The microphone is blocked, so nothing was recorded. Allow microphone access for this site in the browser to hear yourself back, or just say it and tap I said it.' }); return; }
       const actx = this.shCtx; let node = null, src = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (src) src.disconnect(); } catch (e) {} };
@@ -8029,7 +8062,7 @@
       try { const AC = window.AudioContext || window.webkitAudioContext; if (!this.sayCtx || this.sayCtx.state === 'closed') this.sayCtx = new AC(); if (this.sayCtx.resume) this.sayCtx.resume().catch(() => {}); } catch (e) {}
       if (window.SHANLU_SAY_PCM) { const f = window.SHANLU_SAY_PCM; this.sayJudge(f.pcm, f.rate); return; }   // tests: a made-up voice instead of the microphone
       let stream;
-      try { this.micPrep(); stream = await navigator.mediaDevices.getUserMedia({ audio:{ echoCancellation:true, noiseSuppression:true, autoGainControl:true } }); }
+      try { this.micPrep(); stream = await getMic({ echoCancellation:true, noiseSuppression:true, autoGainControl:true }); }
       catch (e) { this.sayPatch({ rec:'idle', note:'The microphone is blocked. Allow microphone access for this site in the browser, then try again.' }); return; }
       const actx = this.sayCtx; let node = null, src = null;
       const release = () => { try { stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { if (node) node.disconnect(); } catch (e) {} try { if (src) src.disconnect(); } catch (e) {} };
@@ -8906,8 +8939,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
           : report((isG(S.qmode) ? 'Grammar practice' : 'Test') + ' question ' + (S.qi + 1), q0.prompt + ' / ' + q0.reveal)
       };
       // "I think mine's right" (22 Dec): a typed answer marked wrong goes to the review queue with one tap (needs the friends board)
-      // (also Say the sentence, 22 Dec: what was heard is the answer; a different good sentence is marked wrong the same way)
-      if (S.qchecked && !S.qcorrect && this.askMember() && ((isTyped && String(S.qtyped || '').trim()) || (q0.type === 'ssay' && S.spk && S.spk.heard))) {
+      // (every kind with an answer of the learner's own, 22 Dec: typed, Say the sentence = what was heard, a choice, tiles in order, a tapped part)
+      if (S.qchecked && !S.qcorrect && this.askMember() && String(this.quizYours(q0, ' ') || '').trim()) {
         const dk = this.dspKey();
         q.canDispute = S.dsp !== dk; q.dspDone = S.dsp === dk || S.dsp === dk + '!'; q.dspText = S.dsp === dk || S.dsp === dk + '!' ? S.dspMsg || '' : ''; q.dispute = this.dispute;
       }
@@ -9614,6 +9647,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         wrSelfNote:q0.type === 'write' && !S.qchecked && !S.qself && !aiReadyNow(), wrSelfOffer:q0.type === 'write' && !!S.qerr && !S.qchecked && !S.qself && aiReadyNow() && !!String(S.qtyped || '').trim(), wrSelfGo:this.writeSelfStart,
         qself:!!S.qself && q0.type === 'write', wrModel:q0.model || '', wrModelPy:q0.model ? aiPinyin(segHsk(q0.model)) : '', wrModelEn:q0.en || '', wrMine:String(S.qtyped || '').trim(), wrHasMine:!!String(S.qtyped || '').trim(),
         wrHear:() => this.sayAi(q0.model || '', 'wself'), wrHearCls:pc('wself'), wrYes:() => this.writeSelf(true), wrNo:() => this.writeSelf(false), wrNeed:q0.need ? 'It should use ' + q0.need.split('|').map(alt => alt.split('+').join(' and ')).join(' or ') + '.' : '', hasQerr:!!S.qerr, qerr:S.qerr || '', checkCls:(canCheck && !S.qbusy) ? '' : 'dis', checkAria:canCheck ? 'false' : 'true', check:this.check,
+        rvSayRec:q0.type === 'ssay' && !S.qchecked && !!S.spk && S.spk.st === 'rec',   // Say the sentence in Review is recording: Start over beside the Check button (22 Dec)
         qchecked:S.qchecked, qcorrect:S.qcorrect, qwrong:!S.qcorrect, fbCls:q0.type === 'ssay' && S.spk && S.spk.st === 'done' ? (S.spk.v === 'right' ? 'good' : 'bad') : S.qcorrect ? 'good' : 'bad', checkMicCls:q0.type === 'ssay' ? 'spk-mic' + ((S.spk || {}).st === 'rec' ? ' rec' : '') : '',
         ancNo:() => this.ancSelf(false), goLabel:q0.type === 'gsay' && S.qchecked ? 'Got it' : 'Continue',
         fbTitle:q0.type === 'ssay' ? ((S.spk || {}).v === 'right' ? (S.spk.ai && S.spk.ai.v === 'pass' ? 'Right, said a different way' : 'Right!') : (S.spk || {}).v === 'close' ? 'Close' : 'Not quite') : q0.type === 'gsay' ? 'Did you say it like this?' : S.qcorrect ? (S.qcombo >= 3 ? S.qcombo + ' in a row!' : ['Correct', 'Nice', 'Right on', 'Spot on', 'Exactly', 'Yes'][(S.qi + S.rstep) % 6]) : (S.qfeed && /Right sounds|real word|check the tone|is a word too|only part of the word/.test(S.qfeed) ? 'So close' : 'Not quite'),
@@ -9787,7 +9821,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
   // the day's due list is fixed at midnight: when the page is open across it, or comes back to the front the next morning, start the new day
   { const midnight = () => { const n = new Date(); setTimeout(() => { try { app.setState({ day:app.state.day }); } catch (e) {} midnight(); }, new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1).getTime() - n.getTime() + 1500); }; midnight(); }
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { try { if (app.state.day !== ymd(new Date())) app.setState({ day:app.state.day }); } catch (e) {} } });
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { app.persistNow(); app.friendsPush({ minGap:2 * 60 * 1000, keepalive:true }); } else { app._schedule(); if (SYNCCFG.token) app.syncNow(false); } });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { try { app.micBackground(); } catch (e) {} app.persistNow(); app.friendsPush({ minGap:2 * 60 * 1000, keepalive:true }); } else { app._schedule(); if (SYNCCFG.token) app.syncNow(false); } });
   const fileInput = document.getElementById('import-file');
   if (fileInput) {
     fileInput.addEventListener('change', () => {

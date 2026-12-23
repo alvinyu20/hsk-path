@@ -30,7 +30,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.waitForTimeout(500);
     await page.evaluate(() => { const o = document.querySelector('.opt'); if (o) o.click(); }); await page.waitForTimeout(300);
     const w = await wide(); check(!w.doc && w.off.length === 0, W + 'px: a Review card with a 14-in-a-row pill fits the width (' + w.off.join(',') + ')');
-    const onTop = await page.evaluate(() => { const c = document.querySelector('.rev > .btn.pri.big'); if (!c) return false; const b = c.getBoundingClientRect(); const t = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return t === c || c.contains(t); });
+    const onTop = await page.evaluate(() => { const c = document.querySelector('.rev > .rev-acts > .btn.pri.big'); if (!c) return false; const b = c.getBoundingClientRect(); const t = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return t === c || c.contains(t); });
     check(onTop, W + 'px: the Check button is not covered by the card');
     await ctx.close();
   }

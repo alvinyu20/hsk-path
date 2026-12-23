@@ -75,6 +75,45 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   await page.click('.spk-mic'); await page.waitForFunction(() => window.shanlu.state.spk.st !== 'rec' && window.shanlu.state.spk.st !== 'busy', null, { timeout:5000 });
   check(asr === 1, 'speaking: the new take is the one checked');
 
+  // 3b. Say the sentence in Review (22 Dec): Start over beside the Check button while it records, on screen at 390x763
+  asr = 0;
+  await page.evaluate(() => { const a = window.shanlu; const ws = JSON.parse(JSON.stringify(a.state.ws)); const now = Date.now();
+    Object.keys(ws).slice(0, 8).forEach(zh => { ['see', 'hear', 'prod'].forEach(k => { ws[zh][k] = { s: 60, t: now - 864e5, d: 5 }; }); });
+    a.testApi.prefSet('ssay', {}); a.setState({ ws, rq: [], spk: null }); a.go('review'); a.reviewMore(); });
+  await page.waitForTimeout(150);
+  for (let i = 0; i < 40 && (await S()).rq.length && (await S()).rq[0][0] !== '%'; i++) await page.evaluate(() => window.shanlu.rAdvance());
+  check((await S()).rq[0] && (await S()).rq[0][0] === '%', 'a Say the sentence card is up in Review');
+  check(!(await page.$('.rev-acts .mic-redo')), 'Review: no Start over before recording');
+  await page.click('.rev-go'); await page.waitForFunction(() => window.shanlu.state.spk && window.shanlu.state.spk.st === 'rec', null, { timeout:5000 });
+  await page.waitForSelector('.rev-acts .mic-redo', { timeout:3000 });
+  const both = await page.evaluate(() => { const ok = (el) => { const r = el.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }; return ok(document.querySelector('.rev-acts .mic-redo')) && ok(document.querySelector('.rev-go')) && document.scrollingElement.scrollHeight <= innerHeight + 1; });
+  check(both, 'Review: Start over and the Check button are both on screen, no page scrolling');
+  await page.click('.rev-acts .mic-redo'); await page.waitForTimeout(600);
+  st = await S();
+  check(st.spk.st === 'rec' && asr === 0 && !st.qchecked, 'Review: Start over grades nothing and records again (' + st.spk.st + ', checked ' + st.qchecked + ')');
+  await page.click('.rev-go'); await page.waitForFunction(() => window.shanlu.state.qchecked, null, { timeout:5000 });
+  check(asr === 1, 'Review: the new take is the one graded');
+
+  // 3c. going to another app (22 Dec): a recording in progress is dropped, nothing is sent, and the long-lived audio player is closed
+  asr = 0;
+  await page.evaluate(() => { const a = window.shanlu; a.setState({ screen:'speak', aiMode:true, aiInput:'', aiListen:false, asrBusy:false }); a.audioCtx = new AudioContext(); });
+  await page.evaluate(() => window.shanlu.aiMic()); await page.waitForFunction(() => window.shanlu.state.aiListen, null, { timeout:5000 });
+  await page.evaluate(() => { Object.defineProperty(document, 'visibilityState', { value:'hidden', configurable:true }); document.dispatchEvent(new Event('visibilitychange')); });
+  await page.waitForTimeout(500);
+  const bg = await page.evaluate(() => ({ listen:window.shanlu.state.aiListen, ctx:window.shanlu.audioCtx, rec:!!window.shanlu.recStop }));
+  check(!bg.listen && !bg.rec && asr === 0 && bg.ctx === null, 'background: the recording is dropped (nothing sent) and the audio player closed ' + JSON.stringify(bg));
+  await page.evaluate(() => { Object.defineProperty(document, 'visibilityState', { value:'visible', configurable:true }); document.dispatchEvent(new Event('visibilitychange')); window.shanlu.setState({ aiMode:false }); });
+  // a microphone that gives only digital zeros (what a dead iPhone mic looks like) says so instead of listening on
+  const dead = await page.evaluate(async () => {
+    const a = window.shanlu; const md = navigator.mediaDevices; const real = md.getUserMedia.bind(md);
+    md.getUserMedia = async () => { const c = new AudioContext(); return c.createMediaStreamDestination().stream; };   // a live track of pure silence
+    a.go('speak'); a.pickScenario(window.HSK1_SPEAK.scenarios.findIndex(x => x.id === 'cafe')); await new Promise(r => setTimeout(r, 200));
+    const b = document.querySelector('.sp-rates .btn.pri'); if (b) { b.click(); await new Promise(r => setTimeout(r, 150)); }
+    a.spkSay(); await new Promise(r => setTimeout(r, 2600));
+    md.getUserMedia = real; return { st:a.state.spk.st, err:a.state.spk.err };
+  });
+  check(dead.st === 'idle' && /No sound is coming from the microphone/.test(dead.err), 'a silent (dead) microphone stops and says so ' + JSON.stringify(dead));
+
   // 4. shadowing and 5. the tone practice: a new recorder replaces the dropped one, and nothing comes of the old take
   const sh = await page.evaluate(async () => {
     const a = window.shanlu; a.shCtx = new (window.AudioContext || window.webkitAudioContext)(); a.setState({ shrec:'rec', shurl:'', dclip:a.state.dclip || 0 });   // (the Shadow tap opens the audio context first)

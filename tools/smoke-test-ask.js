@@ -169,6 +169,17 @@ const fakeAi = () => {
       check(/^Sent/.test(await P.locator('.dsp-s').textContent()) && await P.locator('.dsp-btn').count() === 0, '...the button becomes "Sent", once');
       await P.evaluate(() => window.shanlu.setState({ qcorrect:true })); await P.waitForTimeout(80);
       check(await P.locator('.dsp-btn').count() === 0 && await P.locator('.dsp-s').count() === 0, 'nothing of it on an answer marked right');
+      // grammar practice (22 Dec): a choice or tiles in order marked wrong get the button too
+      await P.evaluate(() => {
+        const a = window.shanlu; const q = { type:'mc', kicker:'Grammar', prompt:'Pick the right word', big:'我___去过北京。', options:[{ id:'a', label:'没' }, { id:'b', label:'不' }], correct:'a', reveal:'没', explain:'' };
+        a.quizQs = [q]; a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:true, qcorrect:false, qchoice:'b', qtyped:'', qfeed:'', dsp:'', dspMsg:'' });
+      });
+      await P.waitForTimeout(150);
+      check(await P.locator('.dsp-btn').count() === 1, '"I think mine\'s right" shows on a grammar choice marked wrong');
+      await P.evaluate(() => { const a = window.shanlu; a.quizQs = [{ type:'order', kicker:'Grammar', prompt:'Put in order', tiles:['我', '昨天', '去了', '北京'], correct:[0, 1, 2, 3], reveal:'我昨天去了北京', explain:'' }];
+        a.setState({ qchoice:null, qpicked:[1, 0, 2, 3], dsp:'' }); });
+      await P.waitForTimeout(150);
+      check(await P.locator('.dsp-btn').count() === 1, '...and on tiles in order marked wrong');
       // Say the sentence (22 Dec): what the recogniser heard is the answer sent
       await P.evaluate(() => {
         const a = window.shanlu; const q = { type:'ssay', kicker:'Say the sentence', prompt:'Say this in Chinese', big:'I want to go home.', ssay:'我想回家。', reveal:'我想回家。', py:'wǒ xiǎng huí jiā.', explain:'' };
