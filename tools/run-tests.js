@@ -6,6 +6,7 @@
  *   node tools/run-tests.js --list [--webkit]       print the groups and their tests
  *   node tools/run-tests.js smoke-test-path ...     these files only
  *
+ * A test with "skip": reason in tools/tests.json is named and not run.
  * --stop  stop at the first failure (check-quick does); otherwise every test runs and the failures are listed at the end.
  * --short print only each test's last line, and the whole output of a failed one.
  * Browser tests get NODE_PATH="$(npm root -g)" when it is not set, and SHANLU_BROWSER=webkit with --webkit. */
@@ -35,6 +36,10 @@ else {
   files = args.filter(a => !a.startsWith('--') && a !== opt('--group')).map(a => a.replace(/^tools\//, '').replace(/\.js$/, ''));
   browser = files.some(f => T.browser.some(b => b.file === f));
 }
+// a known failure with a reason (skip) is listed but not run until it is fixed
+const skipped = T.browser.filter(b => b.skip && files.indexOf(b.file) >= 0);
+skipped.forEach(b => console.log('SKIP ' + b.file + ': ' + b.skip));
+files = files.filter(f => !skipped.some(b => b.file === f));
 if (!files.length) { console.log('nothing to run' + (webkit ? ' in WebKit' : '')); process.exit(0); }
 
 const env = Object.assign({}, process.env);

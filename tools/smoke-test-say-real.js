@@ -113,7 +113,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   await page.locator('.lpsg-row', { hasText: 'A family photo' }).click(); await page.waitForTimeout(60);
   const P = await page.evaluate(() => window.SHANLU_PASSAGES[1].find(p => p.id === 'p1-family').lines);
   const man = P.filter(l => l.s === '男').length;
-  check(await page.locator('.role-who').count() === 2 && /Be the man/.test(await page.locator('.role-pick').innerText()) && await page.evaluate(() => getComputedStyle(document.querySelector('.labtiles')).display === 'none'), 'opening one asks who you are; the lab tiles step aside on a phone');
+  check(await page.locator('.role-who').count() === 2 && /Be the man/.test(await page.locator('.role-pick').innerText()) && await page.evaluate(() => getComputedStyle(document.querySelector('.lab-sw')).display === 'none'), 'opening one asks who you are; the mode switch steps aside on a phone');
   await page.locator('.role-who', { hasText: 'Be the man' }).click(); await page.waitForTimeout(60);
   check(JSON.stringify(await page.evaluate(() => window.__lines[0])) === JSON.stringify([P[0].zh]) && /Who are you|say this in Chinese/i.test(await box()) && (await box()).includes(P[1].en) && !(await box()).includes(P[1].zh), 'as the man: her first line plays, then your line shows as English');
   check(await inView('.spk-mic'), 'Say it fits on the phone screen in Take a role');

@@ -1,3 +1,4 @@
+const { labPick } = require('./test-nav');
 /* Listening lab, Meaning: hear a clip, type what it means in English, the AI checks it (against a fake Anthropic API).
  * With no key you rate your own answer. Now and then a Dictation clip turns into a Meaning clip.   node tools/smoke-test-meaning.js */
 const path = require('path');
@@ -26,8 +27,10 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   await page.goto(url); await page.waitForSelector('.app');
   await page.evaluate(() => { window.SHANLU_MEAN_MIX = 0; window.shanlu.go('listen'); });
   await page.waitForTimeout(200);
-  check((await page.locator('.seg2 button', { hasText: 'Meaning' }).count()) === 1, 'the Listening lab has a Meaning tab');
-  await page.locator('.seg2 button', { hasText: 'Meaning' }).click();
+  await page.locator('.lab-sw-btn').click(); await page.waitForTimeout(60);
+  check((await page.locator('.lab-menu button', { hasText: 'Meaning' }).count()) === 1, 'the Listening modes menu has Meaning');
+  await page.locator('.lab-sw-btn').click(); await page.waitForTimeout(60);
+  await labPick(page, 'Meaning');
   const clip = await page.evaluate(() => { const L = window.HSK1_LISTEN.clips[window.shanlu.state.dclip]; return { zh: L.zh, en: L.en, py: L.py }; });
   check((await page.locator('main').innerText()).includes('What does it mean?') && (await page.locator('main').innerText()).includes('No AI key is saved'), 'Meaning asks what the clip means, and says what happens with no AI key');
   // no key: an exact answer is right with no AI, anything else is rated by you
@@ -44,7 +47,7 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   await page.evaluate(() => { localStorage.setItem('shanlu-ai', JSON.stringify({ key: 'sk-ant-test' })); });
   await page.reload(); await page.waitForSelector('.app');
   await page.evaluate(() => { window.SHANLU_MEAN_MIX = 0; window.shanlu.go('listen'); });
-  await page.locator('.seg2 button', { hasText: 'Meaning' }).click();
+  await labPick(page, 'Meaning');
   const c2 = await page.evaluate(() => { const L = window.HSK1_LISTEN.clips[window.shanlu.state.dclip]; return { zh: L.zh, en: L.en }; });
   const xp0 = await page.evaluate(() => window.shanlu.state.xp);
   await page.fill('#mean-input', 'Chinese 你好');
@@ -71,17 +74,17 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   // a Dictation clip turns into a Meaning clip now and then
   await page.evaluate(() => { window.SHANLU_MEAN_MIX = 1; window.shanlu.setState({ lmode: 'dict' }); });
   await page.locator('button', { hasText: 'Another clip' }).click(); await page.waitForTimeout(200);
-  check((await page.locator('main').innerText()).includes('Mixed in: say what this one means') && (await page.locator('.lab-main .seg2 button.on b').innerText()) === 'Meaning', 'with a key, Dictation sometimes turns a clip into a Meaning clip');
+  check((await page.locator('main').innerText()).includes('Mixed in: say what this one means') && (await page.locator('.lab-sw-btn b').innerText()) === 'Meaning', 'with a key, Dictation sometimes turns a clip into a Meaning clip');
   await page.evaluate(() => { window.SHANLU_MEAN_MIX = 0; });
   verdicts = ['pass']; await page.fill('#mean-input', 'anything'); await page.locator('button', { hasText: 'Check my answer' }).click(); await page.waitForSelector('.lfb');
   await page.locator('button', { hasText: 'Back to Dictation' }).click(); await page.waitForTimeout(200);
-  check((await page.locator('.lab-main .seg2 button.on b').innerText()) === 'Dictation' && (await page.locator('main').innerText()).includes('What do you hear?'), '"Back to Dictation" returns to the usual mode');
+  check((await page.locator('.lab-sw-btn b').innerText()) === 'Dictation' && (await page.locator('main').innerText()).includes('What do you hear?'), '"Back to Dictation" returns to the usual mode');
   // the mix never happens with no key
   await page.evaluate(() => { localStorage.removeItem('shanlu-ai'); });
   await page.reload(); await page.waitForSelector('.app');
   await page.evaluate(() => { window.SHANLU_MEAN_MIX = 1; window.shanlu.go('listen'); });
   await page.locator('button', { hasText: 'Another clip' }).click(); await page.waitForTimeout(200);
-  check((await page.locator('.lab-main .seg2 button.on b').innerText()) === 'Dictation', 'with no key Dictation stays Dictation');
+  check((await page.locator('.lab-sw-btn b').innerText()) === 'Dictation', 'with no key Dictation stays Dictation');
   check(errs.length === 0, 'no page errors: ' + errs.join(' | '));
   await browser.close(); server.close();
   if (failures) { console.log(failures + ' check(s) failed'); process.exit(1); }

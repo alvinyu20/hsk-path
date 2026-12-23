@@ -1,3 +1,4 @@
+const { labPick } = require('./test-nav');
 /* Browser test (D2): Listening lab > Tone trainer > Say it. Made-up voices stand in for the microphone (window.SHANLU_SAY_PCM): a right tone
  * is marked right, a level voice where a 4th tone is wanted is marked with what it did and a tip, the curve is drawn, words are judged per syllable.
  *   NODE_PATH=$(npm root -g) node tools/smoke-test-say-tones.js */
@@ -17,7 +18,7 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   await page.goto('http://127.0.0.1:' + server.address().port + '/'); await page.waitForSelector('.app');
   const nav = require('./test-nav').makeNav(page);
   await nav('Listening lab');
-  await page.locator('button', { hasText: 'Tone trainer' }).click();
+  await labPick(page, 'Tone trainer');
   await page.locator('[aria-label="Tone trainer type"] button', { hasText: 'Say it' }).click(); await page.waitForTimeout(100);
   const text = () => page.locator('main').innerText();
   check(/Say it: your tones on a curve/.test(await text()) && await page.locator('.say-word .zh').count() === 1, 'Say it shows a word to say, with its pinyin and tones');
@@ -61,7 +62,7 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   const err2 = []; p2.on('pageerror', e => err2.push(e.message));
   await p2.goto('http://127.0.0.1:' + real.address().port + '/'); await p2.waitForSelector('.app');
   const nav2 = require('./test-nav').makeNav(p2);
-  await nav2('Listening lab'); await p2.locator('button', { hasText: 'Tone trainer' }).click();
+  await nav2('Listening lab'); await labPick(p2, 'Tone trainer');
   await p2.locator('[aria-label="Tone trainer type"] button', { hasText: 'Say it' }).click(); await p2.waitForTimeout(100);
   await p2.evaluate(([pcm]) => { window.SHANLU_SAY_PCM = { pcm:new Float32Array(pcm), rate:16000 }; window.shanlu.setState({ say:{ kind:'two', it:{ zh:'老师', py:'lǎoshī', t:[3, 1] }, rec:'idle', res:null, note:'' } }); },
     [Array.from(synth([[160, 144], [250, 250]], 16000))]);

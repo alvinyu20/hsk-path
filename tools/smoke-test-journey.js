@@ -85,7 +85,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.locator('.coin-help .obm-bar .linkbtn').click();
     check(await page.locator('.coin-help').count() === 0, 'the coin guide closes');
     // stops list and passport
-    await page.locator('.jy-tabs button', { hasText: 'Postcards' }).click();
+    await page.locator('.jy-tabs button', { hasText: 'Cards' }).click();
     check(/Chengdu Tianfu International Airport/.test(await main(page)) && await page.locator('.pstc').count() >= 1, 'the Postcards tab has the airport as a postcard');
     { const front = await page.locator('.pcard-f').first().innerText();
       const cardEn = await page.locator('.pstc').first().locator('.pcard-en').innerText();
@@ -100,7 +100,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await page.locator('.jy-now').count() === 0, 'the road card shows only on the Explore tab');
     await page.locator('.jy-tabs button', { hasText: 'Explore' }).click();
     check(await page.locator('.jy-now .jy-road svg').count() === 1 && /A flight|A new city|A sight|A dish|A cultural stop/.test(await page.locator('.jy-now .jy-road').innerHTML().then(h => h.replace(/<[^>]+>/g, ' '))), 'with no card open, the main card shows the road ahead over a scene of the province, and the next stop names only its kind');
-    await page.locator('.jy-tabs button', { hasText: 'Passport' }).click();
+    await page.locator('.jy-tabs button', { hasText: 'Pass' }).click();
     t = await main(page); check(/Regions\s*0 \/ 31/.test(t) && !/regions stamped/.test(t), 'the passport cover counts 31 regions and no words sit above the book: ' + t.match(/Regions\s*\d+ \/ \d+/));
     check(await page.locator('.jy-slot.here').count() === 1, 'the region you are in shows as in progress in the passport');
     // a stop gets paid for: the pill and the bar glow, and a small note says so
@@ -200,7 +200,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await page.locator('.jy-arc').count() === 1, 'the flight is drawn on the map of the whole country');
     check(sawDone === 1, 'finishing a region opens the celebration pop-up once (saw ' + sawDone + ')');
     await page.locator('.jy-acts .btn.pri').click();
-    await page.locator('.jy-tabs button', { hasText: 'Passport' }).click();
+    await page.locator('.jy-tabs button', { hasText: 'Pass' }).click();
     const t = await main(page);
     check(/Regions\s*1 \/ 31/.test(t) && /Cities\s*3 \/ \d+/.test(t) && /Must-sees\s*4 \/ \d+/.test(t), 'the passport cover counts regions, city stamps and must-sees: ' + (t.match(/Regions[\s\S]*Must-sees\s*\d+ \/ \d+/) || [''])[0].replace(/\s+/g, ' '));
     check(await page.locator('.pp-mark').count() === 3, 'the passport has a bookmark on the side for regions, cities and must-sees');
@@ -251,7 +251,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await page.locator('.fz-pop').count() === 0 && await page.locator('.fz-ov').count() === 1, 'the dish popup closes and leaves the table open');
     await page.locator('.fz-x').click(); await page.waitForTimeout(80);
     check(await page.locator('.fz-ov').count() === 0, 'the full-screen table closes');
-    await page.locator('.jy-tabs button', { hasText: 'Postcards' }).click();
+    await page.locator('.jy-tabs button', { hasText: 'Cards' }).click();
     check(await page.locator('.jy-chip', { hasText: 'Dishes' }).count() === 0, 'the postcard wall has no Dishes filter');
     check(errors.length === 0, 'no errors on the long trip: ' + errors.join(' | '));
     await ctx.close();
@@ -273,7 +273,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.locator('.pill.xpp').click();
     await page.locator('.jy-go').click(); await closeTrip(page); await page.waitForTimeout(100);
     { const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth); check(over <= 1, 'the card with its boarding pass fits a phone width (overflow ' + over + 'px)'); }
-    for (const tab of ['Map', 'Postcards', 'Food', 'Passport']) {
+    for (const tab of ['Map', 'Cards', 'Food', 'Pass']) {
       await page.locator('.jy-tabs button', { hasText: tab }).click();
       const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       check(over <= 1, tab + ' tab fits a phone width (overflow ' + over + 'px)');

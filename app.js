@@ -974,7 +974,7 @@
       sturn:0, salt:{}, szh:true, spy:true, sen:true, shint:true, sdone:false, srate:{}, sline:{}, spk:null, sq:null, role:null, lrole:false, aiMis:null, aiTime:null, aiSugBusy:false, micPauseK:null, finEnd:false, finWon:null, cdLv:null, cdSel:null, aiMisOpen:null, spr:null,
       woff:0, wsort:'weak', wfilter:'all', wdelta:{}, wrated:{}, gfq:0, gfpick:null, shround:0, shbusy:false, shrec:'idle', shurl:'', shnote:'', shcurve:null,
       wmode:'topic', wmist:false, wtmenu:false, wgopen:null, wtq:'', whub:0, wtopic:0, wcover:'all', wpeek:{}, jyPlay:'', jyPlayStamp:false, wopptab:'all', wlearned:{}, wreveal:{}, wex:{}, wexn:{}, exams:[], exm:null, aiDays:{}, syncKeys:prefGet('syncKeys', false) === true, aiVoiceOnly:AICFG.voiceOnly !== false, handsFree:AICFG.handsFree === true, lsnLvl:lsnLvl(), lsnAuto:lsnAuto(), lsnNote:'', memOn:memOn(), memFacts:memFacts().slice(), aiTyping:false, ttsMode:ttsModeNow(), ttsVoice:ttsVoiceNow(), ttsNote:'', ttsBusy:false, aiOn:aiReadyNow(), aiProvider:aiProviderNow(), aiModel:AICFG.model || 'claude-haiku-5-5', aiTab:aiProviderNow(), aliOn:!!aliCfg().key, aliKeyInput:'', aliWsInput:aliCfg().ws || '', aliModelInput:aliCfg().model || 'qwen-flash', aliNote:'', aliTesting:false, aiTesting:false, syncTesting:false, frTesting:false, asrMode:asrModeNow(), asrBusy:false, aiKeyInput:'', aiNote:'', aiMode:!HAS_SCRIPTS, aim:[], aiBusy:false, aiErr:'', aiInput:'', aiListen:false, aiAlts:[], aiScn:-1, syncOn:!!SYNCCFG.token, syncAt:SYNCCFG.at || 0, syncInput:'', syncBusy:false, syncMsg:'', syncBad:false,
-      lmode:'dict', dclip:0, drecent:[], dplays:0, drate:1, dmin:0, drung:null, gm:{ view:'hub' }, dtyped:'', dchecked:false, dmarks:[], dreveal:0, mtyped:'', mchecked:false, mbusy:false, mres:null, merr:'', mpeek:0, mmix:false, mbest:{},
+      lmode:LAB_MODES[prefGet('lmode', 'dict')] ? prefGet('lmode', 'dict') : 'dict', lmenu:false, srch:false, srq:'', dclip:0, drecent:[], dplays:0, drate:1, dmin:0, drung:null, gm:{ view:'hub' }, dtyped:'', dchecked:false, dmarks:[], dreveal:0, mtyped:'', mchecked:false, mbusy:false, mres:null, merr:'', mpeek:0, mmix:false, mbest:{},
       tidx:null, tpick:null, tright:0, ttotal:0, tmode:'one', say:null, sayRight:0, sayTotal:0, t2idx:null, t2a:null, t2b:null, t2right:0, t2total:0,
       playing:null, noVoice:false
     };
@@ -2276,6 +2276,18 @@
     return out;
   };
   // iPhone's audio session: "playback" lets Web Audio sound with the silent switch on; "auto" again before the microphone is used
+  const NAV_SKIP = { quiz:1, plesson:1 };   // screens the history never returns to (afterRender / navPop)
+  // Journey tab icons (22 Dec), 24-unit line drawings like the rest of the app's icons
+  const JY_TAB_IC = (() => { const w = (d) => '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + d + '</svg>'; return {
+    explore:w('<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>'),
+    map:w('<path d="M3.5 6.5l5.5-2 6 2 5.5-2v13l-5.5 2-6-2-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/>'),
+    pass:w('<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10.5" r="3"/><path d="M9 16.5h6"/>'),
+    shelf:w('<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zM12 9c1.5-3 5-4 5-1.5S14 9 12 9z"/>'),
+    stops:w('<rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="M14.5 8.5h3v3.5h-3zM6.5 10h5M6.5 13h5M6.5 16h8"/>'),
+    food:w('<path d="M4 12.5h16a8 8 0 0 1-16 0z"/><path d="M9 9c0-1.5 1-1.5 1-3M13 9c0-1.5 1-1.5 1-3"/>') }; })();
+  // the Listening modes (22 Dec: one switch button with a menu, opening on the one used last; pref lmode)
+  const LAB_MODES = { dict:['写', 'Dictation', 'Hear it, type what you heard.'], mean:['意', 'Meaning', 'Hear it, then say what it means.'], shadow:['跟', 'Shadowing', 'Say it along with the voice.'],
+    tone:['调', 'Tone trainer', 'Which tone did you hear?'], psg:['话', 'Dialogues', 'Replay the conversations from your Path.'] };
   const audioSess = (t) => { try { if (navigator.audioSession && navigator.audioSession.type !== t) navigator.audioSession.type = t; } catch (e) {} };
   // The microphone after a trip to another app (22 Dec): on the iPhone Home Screen app the mic could stay dead until Shanlu was closed and
   // reopened. micAway (the page went to the background) makes the next opening re-set the audio session, and getMic asks once more when iOS
@@ -3365,6 +3377,82 @@
     goGroup = (id) => {   // a phone tab: back to the screen last used in that section
       const first = { home:'home', learn:PATH_LVLS.length ? 'path' : 'library', review:'review', talk:'listen', journey:'journey' }[id];
       this.go(this.lastSub[id] || first);
+    };
+    // Search (22 Dec): a search button in the header on every screen finds places in the app (Shadowing, Food, Settings...), words of every
+    // level, grammar lessons, speaking scenes and dialogues; a result goes there. The panel stays in the page (class srch-on) so the tap that
+    // opens it can also focus the box, which an iPhone needs for the keyboard to come up.
+    srchOpen = () => {
+      try { const w = document.querySelector('.srch'); if (w) { w.classList.add('srch-on'); const i = w.querySelector('.srch-in'); if (i) { i.value = ''; i.focus(); } } } catch (e) {}
+      this.setState({ srch:true, srq:'' });
+    };
+    srchClose = () => { try { const i = document.querySelector('.srch-in'); if (i) i.blur(); } catch (e) {} this.setState({ srch:false, srq:'' }); };
+    srchGo = (fn) => () => { this.srchClose(); fn(); try { window.scrollTo(0, 0); } catch (e) {} };
+    srchVals = () => {
+      const S = this.state; const raw = String(S.srq || '').trim(); const q = raw.toLowerCase(), plain = toneless(q);
+      if (!S.srch) return { srchOn:false, srHas:false, srEmpty:false, srHint:true, srGroups:[] };
+      const hit = (...xs) => xs.some(x => { const t = String(x || '').toLowerCase(); return t && (t.indexOf(q) >= 0 || (plain.length > 1 && toneless(t).indexOf(plain) >= 0)); });
+      const groups = [];
+      if (q) {
+        const go = this.srchGo;
+        const P = [['Today', 'home today plan', () => this.go('home')], ['Path', 'path lessons next stop', () => this.go('path')], ['Library', 'library look up', () => this.go('library')],
+          ['Games', 'games', () => this.go('games')], ['Can do', 'can do book stamps role-play', () => this.go('cando')], ['My words', 'my words list memory', () => this.go('words')],
+          ['Grammar lessons', 'grammar lessons', () => this.go('grammar')], ['Grammar points', 'grammar points track', () => this.go('gtrack')], ['Pinyin and tones', 'pinyin tones sounds', () => this.go('pinyin')],
+          ['Level exam', 'exam test level mock', () => this.go('exam')], ['Review words', 'review words cards due', () => this.go('review')], ['Grammar review', 'grammar review', () => this.go('greview')],
+          ['Test', 'test quiz', () => this.go('testlobby')], ['Mistakes', 'mistakes wrong notebook', () => this.go('mistakes')],
+          ['Listening · Dictation', 'listening dictation type hear', () => { this.go('listen'); this.setState({ lmode:'dict', mmix:false }); }],
+          ['Listening · Meaning', 'listening meaning', () => { this.go('listen'); this.setMean(); }], ['Listening · Shadowing', 'listening shadowing shadow repeat', () => { this.go('listen'); this.setState({ lmode:'shadow' }); }],
+          ['Listening · Tone trainer', 'listening tone trainer tones', () => { this.go('listen'); this.setState({ lmode:'tone' }); }], ['Listening · Dialogues', 'listening dialogues conversations passages', () => { this.go('listen'); this.setState({ lmode:'psg', role:null, spk:null }); }],
+          ['Speaking', 'speaking scenes say out loud', () => { this.go('speak'); this.setAiMode(false); }], ['Talk with AI', 'talk with ai chat mingming conversation', () => { this.go('speak'); this.setAiMode(true); }],
+          ['Sprint', 'sprint fluency', () => this.go('sprint')], ['Journey', 'journey travel coins trip', () => this.go('journey')],
+          ['Journey · Map', 'map journey', () => { this.go('journey'); this.jyTabSet('map'); }], ['Journey · Food', 'food dishes feast journey', () => { this.go('journey'); this.jyTabSet('food'); }],
+          ['Journey · Passport', 'passport stamps journey', () => { this.go('journey'); this.jyTabSet('pass'); }], ['Journey · Souvenirs', 'souvenirs gifts journey', () => { this.go('journey'); this.jyTabSet('shelf'); }],
+          ['Journey · Postcards', 'postcards cards photos journey', () => { this.go('journey'); this.jyTabSet('stops'); }],
+          ['Settings', 'settings sync backup voice microphone reminders theme', () => this.go('voice')], ['Account', 'account name picture numbers goals', () => this.go('acct')],
+          ['Friends', 'friends board group', () => this.go('friends')], ['Achievements', 'achievements badges', () => this.go('ach')], ['How Shanlu works', 'help guide how', () => this.go('guide')]]
+          .filter(x => (x[0] !== 'Friends' || !!(FR && FR.enabled())) && (x[0] + ' ' + x[1]).toLowerCase().split(/[\s·]+/).some(w => w.indexOf(q) === 0))
+          .slice(0, 5).map(x => ({ t:x[0], d:'', zh:'', go:go(x[2]) }));
+        if (P.length) groups.push({ h:'Places', items:P });
+        const W = [];
+        for (let n = 1; n <= (LVL.MAX_LEVEL || 5) && W.length < 40; n++) levelInfo(n).words.forEach(w => { if (W.length < 40 && (w.zh.indexOf(raw) >= 0 || hit(w.en) || (plain.length > 0 && toneless(String(w.py || '').toLowerCase()).replace(/\s+/g, '').indexOf(plain.replace(/\s+/g, '')) === 0))) W.push(Object.assign({ n }, w)); });
+        // the word itself, its whole pinyin or its first English sense first; then pinyin or an English word that starts so; then the rest
+        const pyOf = (w) => toneless(String(w.py || '').toLowerCase()).replace(/\s+/g, ''), qp = plain.replace(/\s+/g, '');
+        const rank = (w) => (w.zh === raw || (qp && pyOf(w) === qp) || String(w.en || '').toLowerCase().split(/[,;(]\s*/)[0].trim().replace(/^to /, '') === q.replace(/^to /, '') ? 0
+          : (qp && pyOf(w).indexOf(qp) === 0) || String(w.en || '').toLowerCase().split(/[^a-z']+/).indexOf(q) >= 0 ? 1 : 2);
+        const words = W.sort((a, b) => rank(a) - rank(b) || a.n - b.n).slice(0, 6).map(w => {
+          const here = !!BANK[w.zh];
+          return { t:w.zh, py:w.py || '', d:w.en || '', lv:'HSK ' + w.n, zh:'zh', go:here ? go(() => { this.go('words'); this.setState({ wq:w.zh, wshow:wPage() }); }) : null, here }; });
+        if (words.length) groups.push({ h:'Words', items:words });
+        const G = LESSONS.map((l, i) => ({ l, i })).filter(o => hit(o.l.title, o.l.formula, o.l.covers)).slice(0, 4).map(o => ({ t:o.l.title, d:o.l.formula ? String(o.l.formula).replace(/<[^>]+>/g, '') : '', zh:'', go:go(() => { this.go('grammar'); this.setState({ glesson:o.i }); }) }));
+        if (G.length) groups.push({ h:'Grammar', items:G });
+        if (HAS_SCRIPTS) { const SC = SCEN_LIST.filter(o => hit(o.x.title, o.x.sub)).slice(0, 4).map(o => ({ t:o.x.title, d:o.x.sub || '', zh:'', go:go(() => { this.go('speak'); this.setAiMode(false); this.pickScenario(o.i); }) })); if (SC.length) groups.push({ h:'Speaking scenes', items:SC }); }
+        const D = Object.keys(PSG_BY).map(k => PSG_BY[k]).filter(p => (ALL || (p.lv || 1) <= LV) && hit(p.title)).slice(0, 4).map(p => ({ t:p.title, d:'HSK ' + (p.lv || 1) + ' dialogue', zh:'', go:go(() => this.psgOpen(p.id, 'listen')) }));
+        if (D.length) groups.push({ h:'Dialogues', items:D });
+      }
+      groups.forEach(g => g.items.forEach(it => { it.btn = !!it.go; it.row = !it.go; it.hasPy = !!it.py; it.hasD = !!it.d; it.hasLv = !!it.lv; it.zhCls = it.zh ? 'zh' : ''; }));
+      return { srchOn:true, srHas:groups.length > 0, srEmpty:!!q && !groups.length, srHint:!q, srGroups:groups };
+    };
+    // Screen history (22 Dec): every new screen is an entry in the browser's history, so the iPhone's edge swipe in the Home Screen app (and
+    // Android's Back) returns to the previous screen, through go() like a tab tap. Sub-tabs are not entries. A session screen (a quiz, a Path
+    // lesson) cannot be reopened half-way, so going back or forward skips it. runtime.js calls afterRender after each update.
+    navAt = 0; navN = 0; navScreen = ''; navFromPop = '';
+    labSaved = '';
+    afterRender = () => {
+      { const lm = this.state.lmode;   // a Listening mode was picked: close the switch menu, and remember it for next time
+        if (lm !== this.labSaved) { const first = !this.labSaved; this.labSaved = lm; if (!first) { if (prefGet('lmode', 'dict') !== lm) prefSet('lmode', lm); if (this.state.lmenu) this.setState({ lmenu:false }); } } }
+      const sc = this.state.screen; if (!sc || sc === this.navScreen) return;
+      const first = !this.navScreen; this.navScreen = sc;
+      if (this.navFromPop === sc) { this.navFromPop = ''; return; }   // the screen came from the history: no new entry
+      try {
+        if (first) { history.replaceState({ shanlu:1, n:0, sc }, ''); return; }
+        this.navAt = ++this.navN; history.pushState({ shanlu:1, n:this.navAt, sc }, '');
+      } catch (e) {}
+    };
+    navPop = (e) => {
+      const st = e && e.state; if (!st || !st.shanlu) return;
+      const dir = st.n < this.navAt ? -1 : 1; this.navAt = st.n;
+      if (NAV_SKIP[st.sc]) { try { history.go(dir); } catch (e2) {} return; }
+      if (st.sc === this.state.screen) return;
+      this.navFromPop = st.sc; this.go(st.sc);
     };
     go = (screen) => {
       { const grp = { mistakes:'review', path:'learn', library:'learn', games:'learn', cando:'learn', grammar:'learn', gtrack:'learn', pinyin:'learn', web:'learn', words:'learn', exam:'learn', review:'review', greview:'review', testlobby:'review', listen:'talk', speak:'talk', sprint:'talk', journey:'journey' }[screen]; if (grp) this.lastSub[grp] = ({ words:'library', grammar:'library', gtrack:'library', web:'library', pinyin:'library', exam:'path' })[screen] || screen; }
@@ -5820,7 +5908,9 @@
          // a grid, not a scrolling strip: 3 across on a phone (two rows), all in one row on wide screens
       const jn = fm ? null : jyNewRead();
       out.jyTabs = tabList.map(t => { const dot = !!jn && !S.jyTrip && !S.jyPlay && tabNow !== t[0] && !!jn[t[0]] && jn[t[0]].length > 0;
-        return { key:t[0], label:t[1], dot, aria:t[1] + (dot ? ', something new' : ''), cls:(tabNow === t[0] ? 'on' : '') + (dot ? ' has-new' : ''), sel:tabNow === t[0] ? 'true' : 'false', fn:() => this.jyTabSet(t[0]) }; });
+        // (22 Dec) icon + short label, all six in one row on a phone; the full name stays in the button's label for screen readers
+        const sh = { pass:'Pass', shelf:'Gifts', stops:'Cards' }[t[0]] || t[1];
+        return { key:t[0], label:sh, ic:JY_TAB_IC[t[0]] || '', dot, aria:t[1] + (dot ? ', something new' : ''), cls:(tabNow === t[0] ? 'on' : '') + (dot ? ' has-new' : ''), sel:tabNow === t[0] ? 'true' : 'false', fn:() => this.jyTabSet(t[0]) }; });
       // looking at a tab uses up its "new" list: the ribbons stay on screen while you are here (jyNewSeen), the saved list empties
       if (jn && JY_NEW_TABS.indexOf(tabNow) >= 0 && jn[tabNow].length && S.screen === 'journey' && this.jyNewMv !== tabNow + jn[tabNow].join()) {
         const keys = jn[tabNow].slice(); this.jyNewMv = tabNow + keys.join();
@@ -8704,11 +8794,11 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         mistakes:['Your mistakes', 'Wrong answers from Review, the Path and tests land here. Practise them, ask the AI about them, and put away the ones you have got.'],
         testlobby:[LVN + ' test', 'Mixed questions from the words you have started, so you are recalling words, not just recognizing them.'],
         grammar:['Grammar', ALL ? LESSONS.length + ' lessons from every unlocked level, one at a time.' : LV === 1 ? LESSONS.length + ' lessons that cover the HSK 1 grammar outline, one at a time.' : LESSONS.length + ' lessons on the grammar of the ' + LVN + ' words, one at a time.'],
-        cando:['Can-do book', 'Each Path unit ends with a short role-play. Pass it and the unit\'s can-do goes in your book as a stamp.'],
-        sprint:['Fluency sprint', 'One topic, three times: 90, 60, then 45 seconds. Saying the same things again in less time is how known words become fast words.'],
-        speak:['Speaking practice', HAS_SCRIPTS ? 'Say a short conversation out loud.' : 'Talk with Mingming, the AI conversation partner.'],
+        cando:['Can do', 'Each Path unit ends with a short role-play. Pass it and the unit\'s can-do goes in your book as a stamp.'],
+        sprint:['Sprint', 'One topic, three times: 90, 60, then 45 seconds. Saying the same things again in less time is how known words become fast words.'],
+        speak:[S.aiMode || !HAS_SCRIPTS ? 'Talk with AI' : 'Speaking', HAS_SCRIPTS ? 'Say a short conversation out loud.' : 'Talk with Mingming, the AI conversation partner.'],
         exam:[ALL ? 'Level exams' : LVN + ' level exam', ALL ? 'Each exam belongs to one level.' : EXAMBANK ? (LV < LVL.MAX_LEVEL ? 'Pass every section to climb to HSK ' + (LV + 1) + '.' : 'Pass every section to earn the ' + LVN + ' seal.') : 'Not built yet for ' + LVN + '.'],
-        path:['Your path', 'Words and grammar in order, from the basics up. The next stop is always one tap away.'],
+        path:['Path', 'Words and grammar in order, from the basics up. The next stop is always one tap away.'],
         plesson:[S.pl && STOP_BY[S.pl.id] ? stopTitle(STOP_BY[S.pl.id].st) : 'Lesson', 'Meet the words, try them, then check them.'],
         passage:['Listening', 'Hear a conversation, then answer questions about it in Chinese.'],
         games:['Games', 'Quick rounds for the things that are easy to mix up. Each game opens bit by bit as you pass lessons and start words.'],
@@ -8720,7 +8810,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         guide:['How Shanlu works', 'The daily loop, what each part is for, and where your progress lives.'],
         journey:['Journey', 'Spend the coins you earn on trips through the Chinese-speaking world.'],
         friends:['Friends', FR && FR.identity() && FR.identity().group ? FR.identity().group + '. Only your study totals are shared.' : 'Study together. Only your study totals are shared.'],
-        listen:['Listening lab', HAS_LISTEN ? 'Train your ear for how people really talk, not just how lessons sound.' : 'Not built yet for ' + LVN + '.'],
+        listen:['Listening', HAS_LISTEN ? 'Train your ear for how people really talk, not just how lessons sound.' : 'Not built yet for ' + LVN + '.'],
         voice:['Settings', 'How you study, how Chinese sounds, and where your progress is kept. Tap a row to change it.'],
         quiz:S.qmode === 'greview' ? ['Grammar review', 'Points you are weakest on come first. Write your own sentence when it asks: that is how a point becomes mastered.'] : S.qmode === 'grammar' ? ['Grammar practice', LESSONS[S.glesson].title] : [LVN + ' test', 'Take your time. Wrong answers show you why.']
       };
@@ -9319,6 +9409,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
             { key:'pinyin', glyph:'音', title:'Pinyin and tones', sub:'Sounds, tones and spelling rules', fn:() => this.go('pinyin') }
           ];
         })(),
+        ...this.srchVals(), srchCls:S.srch ? 'srch srch-on' : 'srch', srchRole:S.srch ? 'dialog' : 'none', srchModal:S.srch ? 'true' : 'false', srchHid:S.srch ? 'false' : 'true', srchOpen:this.srchOpen, srchClose:this.srchClose, srq:S.srq || '', onSrq:(e) => this.setState({ srq:e.target.value }),
+        srchKey:(e) => { if (e.key === 'Escape') this.srchClose(); else if (e.key === 'Enter') { const b = document.querySelector('.srch-res button.srch-it'); if (b) b.click(); } },
         lq:S.lq || '', onLq:(e) => this.setState({ lq:e.target.value }), lqHas:libMatches.length > 0, lqNone:!!libQ && libMatches.length === 0, lqRows:libMatches,
         libBannerShow:(prefGet('sv', {}).library || 0) < 4,
         themeCls:dark ? 't-dark' : 't-light', themeLabel:dark ? 'Switch to light' : 'Switch to dark', toggleTheme:this.toggleTheme,
@@ -9328,7 +9420,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
           let swOn = false; try { swOn = !!(navigator.serviceWorker && navigator.serviceWorker.controller); } catch (e) {}
           const meta = document.querySelector('meta[name="shanlu-version"]');
           return { saveFail:S.saveFail, saveInfo:S.saveInfo || '', swReady:S.swReady, updateNow:this.updateNow,
-            tipShow:!!tp, tipIsInstall:!!tp && tp.id === 'install', tipIsBackup:!!tp && tp.id === 'backup', tipCanPrompt:!!installEvt, tipIosHow:isIos() && !installEvt, tipDismiss:this.tipDismiss, tipInstall:this.tipInstall,
+            tipShow:!!tp, tipIsInstall:!!tp && tp.id === 'install', tipIsBackup:!!tp && tp.id === 'backup', tipCls:!!tp && tp.id === 'backup' ? 'bk-strip' : '', /* (22 Dec: the backup reminder is one line) */ tipCanPrompt:!!installEvt, tipIosHow:isIos() && !installEvt, tipDismiss:this.tipDismiss, tipInstall:this.tipInstall,
             storageText:S.storagePersisted === true ? 'Protected: the browser has agreed to keep this site\'s saved data.' : S.storagePersisted === false ? 'Not protected: the browser may clear this site\'s saved data when space is short or after a long time unused. A backup or sync keeps your progress safe.' : 'Not known on this browser.',
             installedText:isStandalone() ? 'Opened as an installed app.' : 'Opened in the browser. Installing it (Share, then Add to Home Screen on iPhone) gives a full-screen app and protects the saved data.',
             versionText:(meta && meta.content ? 'Version ' + meta.content : 'Version unknown') + (swOn ? ', works offline.' : ', offline copy not active.') };
@@ -9406,6 +9498,14 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         lDictCls:S.lmode === 'dict' ? 'on' : '', lToneCls:S.lmode === 'tone' ? 'on' : '', lPsgCls:S.lmode === 'psg' ? 'on' : '', isLPsg:S.lmode === 'psg' && !(S.role && PSG_BY[S.role.id]), isRole:S.lmode === 'psg' && !!(S.role && PSG_BY[S.role.id]), labRoleCls:S.lmode === 'psg' && S.role ? 'role-on' : '', setLPsg:() => { this.stopNative(); this.setState({ lmode:'psg', role:null, spk:null }); },
         ...(S.screen === 'listen' && S.lmode === 'psg' ? this.lpsgVals() : { lpsgGroups:[], lpsgNone:false, lpsgSome:false, lpsgHasLeft:false, lpsgQCls:'', lpsgRoleCls:'' }),
         setDict:() => this.setState({ lmode:'dict', mmix:false }), setTone:() => this.setState({ lmode:'tone' }),
+        labNowG:(LAB_MODES[S.lmode] || LAB_MODES.dict)[0], labNowName:(LAB_MODES[S.lmode] || LAB_MODES.dict)[1], labNowD:(LAB_MODES[S.lmode] || LAB_MODES.dict)[2],
+        labMenu:!!S.lmenu, labMenuX:S.lmenu ? 'true' : 'false', labMenuToggle:() => this.setState({ lmenu:!this.state.lmenu }), labMenuClose:() => this.setState({ lmenu:false }),
+        // the menu's items: close the menu, then switch (picking the mode already on just closes it)
+        lpDict:() => { this.setState({ lmenu:false }); if (this.state.lmode !== 'dict') this.setState({ lmode:'dict', mmix:false }); },
+        lpMean:() => { this.setState({ lmenu:false }); if (this.state.lmode !== 'mean') this.setMean(); },
+        lpShadow:() => { this.setState({ lmenu:false }); if (this.state.lmode !== 'shadow') this.setState({ lmode:'shadow' }); },
+        lpTone:() => { this.setState({ lmenu:false }); if (this.state.lmode !== 'tone') this.setState({ lmode:'tone' }); },
+        lpPsg:() => { this.setState({ lmenu:false }); if (this.state.lmode !== 'psg') { this.stopNative(); this.setState({ lmode:'psg', role:null, spk:null }); } },
         // Meaning: say what the clip means
         isMean:S.lmode === 'mean', lMeanCls:S.lmode === 'mean' ? 'on' : '', setMean:this.setMean,
         mStep:S.mchecked ? 'Now read it, then listen again' : (S.dplays === 0 ? 'Listen without help' : 'Say what it means'),
@@ -9821,6 +9921,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
   // the day's due list is fixed at midnight: when the page is open across it, or comes back to the front the next morning, start the new day
   { const midnight = () => { const n = new Date(); setTimeout(() => { try { app.setState({ day:app.state.day }); } catch (e) {} midnight(); }, new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1).getTime() - n.getTime() + 1500); }; midnight(); }
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { try { if (app.state.day !== ymd(new Date())) app.setState({ day:app.state.day }); } catch (e) {} } });
+  window.addEventListener('popstate', (e) => { try { app.navPop(e); } catch (err) {} });   // the iPhone edge swipe / Back: the previous screen (22 Dec)
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { try { app.micBackground(); } catch (e) {} app.persistNow(); app.friendsPush({ minGap:2 * 60 * 1000, keepalive:true }); } else { app._schedule(); if (SYNCCFG.token) app.syncNow(false); } });
   const fileInput = document.getElementById('import-file');
   if (fileInput) {

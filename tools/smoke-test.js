@@ -1,3 +1,4 @@
+const { labPick } = require('./test-nav');
 /* Smoke test: loads the site in headless Chromium, clicks through every screen and flow,
  * and fails on any console error. Usage: node tools/smoke-test.js [screenshot-dir]
  * Needs Playwright (npm i playwright) and a Chromium build.
@@ -498,7 +499,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   await page.evaluate(() => { const app = window.shanlu; const ws = JSON.parse(JSON.stringify(app.state.ws)); Object.keys(ws).forEach(zh => { if (ws[zh].see.s === 1 && ws[zh].see.l === 5) ws[zh].see = { s:30, l:0 }; }); app.setState({ ws, rq:[], rcomplete:false }); });
 
   // the tabs run learn -> practice -> check -> your words, and the logo goes Home
-  check(JSON.stringify(await page.locator('.navg .nav').allInnerTexts().then(a => a.map(t => t.replace(/\s+/g, ' ').replace(/\d+( ready)?$/, '').trim()))) === JSON.stringify(['Today', 'Learn', 'Review', 'Talk', 'Journey']), 'the five tabs are in learning order on a wide window too');
+  check(JSON.stringify(await page.locator('.navg .nav').allInnerTexts().then(a => a.map(t => t.replace(/\s+/g, ' ').replace(/\d+( ready)?$/, '').trim()))) === JSON.stringify(['Today', 'Learn', 'Review', 'Practice', 'Journey']), 'the five tabs are in learning order on a wide window too');
   await nav('Review words');
   check(JSON.stringify(await page.locator('.navsub .subl').allInnerTexts().then(a => a.map(t => t.replace(/\s+/g, ' ').replace(/\d+$/, '').trim()))) === JSON.stringify(['Words', 'Grammar', 'Test', 'Mistakes']), 'the open tab lists its pages under itself in the sidebar: Words, Grammar, Test, Mistakes');
   await nav('Grammar');
@@ -521,10 +522,10 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   await page.waitForTimeout(150);
   check(/(\d+) of \1 words caught/.test(await text()), 'dictation scores a correct answer');
   await shot('07-listening');
-  await page.locator('button', { hasText: 'Shadowing' }).click();
+  await labPick(page, 'Shadowing');
   for (let i = 0; i < 3; i++) await page.locator('button', { hasText: 'I said it' }).click();
   check((await text()).includes('Next clip'), 'shadowing completes after three rounds');
-  await page.locator('button', { hasText: 'Tone trainer' }).click();
+  await labPick(page, 'Tone trainer');
   await page.locator('button.listen').click();
   await page.locator('.tonebtn').first().click();
 
@@ -1409,7 +1410,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   await nav('Home');
   const bar = await page.evaluate(() => { const b = document.querySelector('.navg'); const r = b.getBoundingClientRect(); return { n: b.querySelectorAll('button').length, fits: b.scrollWidth <= b.clientWidth + 1, visible: r.height > 40 && r.bottom <= window.innerHeight + 1, sub: getComputedStyle(document.querySelector('.navsub') || document.body).display }; });
   check(bar.n === 5 && bar.fits && bar.visible, 'on a phone the bottom bar has five tabs that all fit, with no sideways scroll ' + JSON.stringify(bar));
-  check((await page.locator('.navg button.nav').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').replace(/\d+$/, '').trim()).join('|') === 'Today|Learn|Review|Talk|Journey', 'the tabs are Today, Learn, Review, Talk, Journey');
+  check((await page.locator('.navg button.nav').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').replace(/\d+$/, '').trim()).join('|') === 'Today|Learn|Review|Practice|Journey', 'the tabs are Today, Learn, Review, Practice, Journey');
   const homeTop = await page.evaluate(() => { const g = document.querySelector('.today-go').getBoundingClientRect(); return { y: g.bottom, h: window.innerHeight }; });
   check(homeTop.y < homeTop.h - 60, 'on a phone the main Today button is on the first screen, above the bottom bar (bottom edge at ' + Math.round(homeTop.y) + ' of ' + homeTop.h + ')');
   await page.locator('.navg button.nav', { hasText: 'Learn' }).click();

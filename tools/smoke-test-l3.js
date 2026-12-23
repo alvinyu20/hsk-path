@@ -1,3 +1,4 @@
+const { labPick } = require('./test-nav');
 /* Smoke test for HSK 3: loads the site at level 3 in headless Chromium and checks the parts that exist at this level
  * (words, word webs, every grammar lesson, tests, listening lab, practice scripts, AI conversation, level switch, separate progress,
  * All levels with three levels, the mock exam including the writing practice).
@@ -175,12 +176,12 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
 
   // ---- listening lab and practice scripts
   await nav('Listening lab');
-  check((await text()).includes('Dictation') && (await text()).includes('Shadowing') && (await text()).includes('Tone trainer'), 'the HSK 3 listening lab has dictation, shadowing and the tone trainer');
+  await page.locator('.lab-sw-btn').click(); { const m = await page.locator('.lab-menu').innerText(); check(m.includes('Dictation') && m.includes('Shadowing') && m.includes('Tone trainer'), 'the HSK 3 listening lab has dictation, shadowing and the tone trainer'); } await page.locator('.lab-sw-btn').click();
   check(await page.evaluate(() => window.HSK3_LISTEN.clips.length === 60 && window.HSK3_LISTEN.clips.every(c => c.words.length >= 4 && c.notes.length >= 2)), 'there are 60 HSK 3 clips, each with words to dictate and two notes');
   await page.locator('button[aria-label="Play the clip"]').first().click();
   await page.waitForTimeout(400);
   check(await page.evaluate(() => window.__spoken.length > 0 && window.HSK3_LISTEN.clips.some(c => window.__spoken.some(x => x.text === c.zh))), 'a dictation clip is read aloud');
-  await page.locator('button', { hasText: 'Tone trainer' }).click();
+  await labPick(page, 'Tone trainer');
   await page.locator('button', { hasText: 'Two syllables' }).click();
   await page.locator('button[aria-label="Play a two-syllable word"]').click();
   await page.waitForTimeout(300);

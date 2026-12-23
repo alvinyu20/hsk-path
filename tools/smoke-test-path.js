@@ -59,7 +59,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await page.goto(url); await page.waitForSelector('.app'); await page.waitForTimeout(200);
 
     const sideLabels = (await page.locator('.side .navg .nav').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').replace(/\d+( ready)?$/, '').trim());
-    check(sideLabels.join('|') === 'Today|Learn|Review|Talk|Journey', 'the sidebar has five tabs: ' + sideLabels.join(', '));
+    check(sideLabels.join('|') === 'Today|Learn|Review|Practice|Journey', 'the sidebar has five tabs: ' + sideLabels.join(', '));
     const nav = require('./test-nav').makeNav(page);
     await nav('Path');
     check((await page.locator('.navsub .subl').allInnerTexts()).join('|') === 'Path|Library|Games|Can do', 'the Learn tab lists Path, Library and Games under itself');
@@ -259,7 +259,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     const ctx = await mkCtx({ width: 390, height: 844 }, true);
     const page = await ctx.newPage(); watch(page);
     await page.goto(url); await page.waitForSelector('.app'); await page.waitForTimeout(200);
-    check((await page.locator('.navg button.nav').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').replace(/\d+$/, '').trim()).join('|') === 'Today|Learn|Review|Talk|Journey', 'the five tabs on a phone: Today, Learn, Review, Talk, Journey');
+    check((await page.locator('.navg button.nav').allInnerTexts()).map(t => t.replace(/\s+/g, ' ').replace(/\d+$/, '').trim()).join('|') === 'Today|Learn|Review|Practice|Journey', 'the five tabs on a phone: Today, Learn, Review, Practice, Journey');
     await page.locator('.navg button.nav', { hasText: 'Learn' }).click(); await page.waitForTimeout(150);
     check((await page.locator('.subnav button').allInnerTexts()).join('|') === 'Path|Library|Games|Can do', 'Learn holds Path, Library and Games');
     check((await st(page)).screen === 'path', 'Learn opens on the Path');

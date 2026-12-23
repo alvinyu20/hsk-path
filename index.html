@@ -7,7 +7,7 @@
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="shanlu-data" content="data/hsk1-words.js?v=e052f26bf7 data/hsk1-grammar.js?v=13132a7cdf data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=a077018053 data/hsk2-grammar.js?v=f8d75d6c73 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=0ffdcb0047 data/hsk3-words.js?v=255fb1e5bb data/hsk3-grammar.js?v=d8fd2864a0 data/hsk3-webs.js?v=6aec53b0fa data/hsk3-speak.js?v=8f7a6a62c0 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=4cac3e835a data/hsk4-words.js?v=7238b92cd6 data/hsk4-grammar.js?v=3de55398fa data/hsk4-webs.js?v=8bb2ca73cb data/hsk4-speak.js?v=059587e3c0 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=dbbedc1097 data/hsk5-words.js?v=6d0b8d5f95 data/hsk5-grammar.js?v=a9a1dc144a data/hsk5-webs.js?v=b46499cf49 data/hsk5-speak.js?v=9602d3e725 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=fc51f959de data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=be18aef774">
-<meta name="shanlu-version" content="6a79601f2f">
+<meta name="shanlu-version" content="a1a9016c10">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20512'%3E%3Crect%20width='512'%20height='512'%20rx='96'%20fill='%23C2362B'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='38.0'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M150.0%20206.0%20V350.0%20H362.0%20V206.0'/%3E%3Cpath%20d='M256.0%20128.0%20V350.0'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=b98b3d8b88">
+<link rel="stylesheet" href="styles.css?v=31766631f3">
 </head>
 <body>
 <div id="app"></div>
@@ -64,7 +64,7 @@
     <sc-if value="{{gReviewOpen}}" hint-placeholder-val="{{ false }}"><div class="navsub" role="group" aria-label="In this section"><sc-for list="{{subnav}}" as="o" hint-placeholder-count="3"><button class="subl {{o.cls}}" data-on-click="{{o.fn}}">{{o.label}}<sc-if value="{{o.hasN}}" hint-placeholder-val="{{ false }}"><span class="n">{{o.n}}</span></sc-if></button></sc-for></div></sc-if>
     <button class="{{gTalkCls}}" data-on-click="{{gTalk}}">
       <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>
-      Talk
+      Practice
     </button>
     <sc-if value="{{gTalkOpen}}" hint-placeholder-val="{{ false }}"><div class="navsub" role="group" aria-label="In this section"><sc-for list="{{subnav}}" as="o" hint-placeholder-count="3"><button class="subl {{o.cls}}" data-on-click="{{o.fn}}">{{o.label}}<sc-if value="{{o.hasN}}" hint-placeholder-val="{{ false }}"><span class="n">{{o.n}}</span></sc-if></button></sc-for></div></sc-if>
     <button class="{{gJourneyCls}}" data-on-click="{{gJourney}}">
@@ -96,6 +96,7 @@
     <div class="me-t"><b>{{acctName}}</b><div class="bsub">{{lvName}} · {{overall}}% of the way</div><span class="sr-only">: open your account</span></div>
   </button>
   <button class="linkbtn" data-on-click="{{toggleTheme}}">{{themeLabel}}</button>
+  <button type="button" class="srch-btn" data-on-click="{{srchOpen}}" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span class="srch-bl">Search</span></button>
   <button lang="zh-Hans" type="button" class="acct-mini zh {{acctMiniCls}}" data-on-click="{{goAcct}}" aria-label="Open your account"><sc-if value="{{hasAv}}" hint-placeholder-val="{{ false }}"><img src="{{avUrl}}" alt=""></sc-if><sc-if value="{{noAv}}" hint-placeholder-val="{{ true }}">{{acctInitial}}</sc-if></button>
 </aside>
 
@@ -126,15 +127,14 @@
   </div></sc-if>
   <sc-if value="{{saveFail}}" hint-placeholder-val="{{ false }}"><div class="banner bad" role="alert">This device could not save your progress. Its storage may be full or blocked (a private tab does this). What you do now can be lost when you close the page, so download a backup.<div style="margin-top:10px"><button class="btn pri" data-on-click="{{exportData}}">Download a backup</button></div><div class="muted" style="margin-top:8px;font-size:13px">{{saveInfo}}</div></div></sc-if>
   <sc-if value="{{swReady}}" hint-placeholder-val="{{ false }}"><div class="banner" role="status">A new version of Shanlu is ready.<div style="margin-top:10px"><button class="btn pri" data-on-click="{{updateNow}}">Reload now</button></div></div></sc-if>
-  <sc-if value="{{tipShow}}" hint-placeholder-val="{{ false }}"><div class="banner" role="status">
+  <sc-if value="{{tipShow}}" hint-placeholder-val="{{ false }}"><div class="banner {{tipCls}}" role="status">
     <sc-if value="{{tipIsInstall}}" hint-placeholder-val="{{ true }}">
       <b>Put Shanlu on your home screen.</b> It opens full screen, works without a connection, and keeps your saved progress safe: a browser may clear a website's saved data after a long time unused, an installed app is not treated that way.
       <sc-if value="{{tipIosHow}}" hint-placeholder-val="{{ true }}"> On iPhone: tap the Share button, then Add to Home Screen.</sc-if>
       <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:10px"><sc-if value="{{tipCanPrompt}}" hint-placeholder-val="{{ false }}"><button class="btn pri" data-on-click="{{tipInstall}}">Install</button></sc-if><button class="btn" data-on-click="{{tipDismiss}}">Not now</button></div>
     </sc-if>
     <sc-if value="{{tipIsBackup}}" hint-placeholder-val="{{ false }}">
-      <b>Your progress lives only in this browser.</b> Download a backup file now and then, or connect sync in Settings so it follows you to your other devices.
-      <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:10px"><button class="btn pri" data-on-click="{{exportData}}">Download a backup</button><button class="btn" data-on-click="{{tipDismiss}}">Not now</button></div>
+      <span class="bk-t">Saved only in this browser.</span><span class="bk-acts"><button type="button" class="linkbtn bk-go" data-on-click="{{exportData}}" aria-label="Back up: download a file of your progress (your progress is saved only in this browser)">Back up</button><button type="button" class="bk-no" data-on-click="{{tipDismiss}}" aria-label="Not now"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span>
     </sc-if>
   </div></sc-if>
   <sc-if value="{{noVoice}}" hint-placeholder-val="{{ false }}"><div class="banner">This browser does not report a Chinese voice, so audio may be silent or sound wrong. Try Chrome or Safari, or check your device's text-to-speech language settings. <button class="linkbtn" data-on-click="{{goSetVoice}}">Open voice settings</button></div></sc-if>
@@ -995,7 +995,7 @@
     </div>
     </sc-if>
 
-    <div class="jy-tabw"><div class="seg2 jy-tabs" role="group" aria-label="Journey views"><sc-for list="{{jyTabs}}" as="t" hint-placeholder-count="6"><button type="button" aria-pressed="{{t.sel}}" aria-label="{{t.aria}}" class="{{t.cls}}" data-tab="{{t.key}}" data-on-click="{{t.fn}}">{{t.label}}<sc-if value="{{t.dot}}" hint-placeholder-val="{{ false }}"><i class="jy-tdot" aria-hidden="true"></i></sc-if></button></sc-for></div>
+    <div class="jy-tabw"><div class="seg2 jy-tabs" role="group" aria-label="Journey views"><sc-for list="{{jyTabs}}" as="t" hint-placeholder-count="6"><button type="button" aria-pressed="{{t.sel}}" aria-label="{{t.aria}}" class="{{t.cls}}" data-tab="{{t.key}}" data-on-click="{{t.fn}}"><sc-html value="{{t.ic}}"></sc-html><span class="jy-tl">{{t.label}}</span><sc-if value="{{t.dot}}" hint-placeholder-val="{{ false }}"><i class="jy-tdot" aria-hidden="true"></i></sc-if></button></sc-for></div>
       <button type="button" class="jy-tabarr l" tabindex="-1" aria-hidden="true" data-jy-scroll="-1"><svg class="ic" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
       <button type="button" class="jy-tabarr r" tabindex="-1" aria-hidden="true" data-jy-scroll="1"><svg class="ic" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
 
@@ -3075,12 +3075,18 @@
   <sc-if value="{{isListen}}" hint-placeholder-val="{{ false }}">
   <div class="lab {{labRoleCls}}">
     <div class="lab-main">
-      <div class="seg2 labtiles" role="group" aria-label="Lab mode">
-        <button class="{{lDictCls}}" data-on-click="{{setDict}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">写</i><b>Dictation</b><span class="lt-d">Hear it, type what you heard.</span></button>
-        <button class="{{lMeanCls}}" data-on-click="{{setMean}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">意</i><b>Meaning</b><span class="lt-d">Hear it, then say what it means.</span></button>
-        <button class="{{lShadowCls}}" data-on-click="{{setShadow}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">跟</i><b>Shadowing</b><span class="lt-d">Say it along with the voice.</span></button>
-        <button class="{{lToneCls}}" data-on-click="{{setTone}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">调</i><b>Tone trainer</b><span class="lt-d">Which tone did you hear?</span></button>
-        <button class="{{lPsgCls}}" data-on-click="{{setLPsg}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">话</i><b>Dialogues</b><span class="lt-d">Replay the conversations from your Path.</span></button>
+      <div class="lab-sw">
+        <button type="button" class="lab-sw-btn" data-on-click="{{labMenuToggle}}" aria-expanded="{{labMenuX}}" aria-haspopup="menu"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">{{labNowG}}</i><span class="lab-sw-t"><b>{{labNowName}}</b><span class="lt-d">{{labNowD}}</span></span><span class="lab-sw-ch" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span><span class="sr">Change</span></button>
+      <sc-if value="{{labMenu}}" hint-placeholder-val="{{ false }}">
+      <div class="lab-menu-bg" data-on-click="{{labMenuClose}}"></div>
+      <div class="lab-menu" role="menu" aria-label="Listening modes">
+        <button role="menuitem" class="{{lDictCls}}" data-on-click="{{lpDict}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">写</i><b>Dictation</b><span class="lt-d">Hear it, type what you heard.</span></button>
+        <button role="menuitem" class="{{lMeanCls}}" data-on-click="{{lpMean}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">意</i><b>Meaning</b><span class="lt-d">Hear it, then say what it means.</span></button>
+        <button role="menuitem" class="{{lShadowCls}}" data-on-click="{{lpShadow}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">跟</i><b>Shadowing</b><span class="lt-d">Say it along with the voice.</span></button>
+        <button role="menuitem" class="{{lToneCls}}" data-on-click="{{lpTone}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">调</i><b>Tone trainer</b><span class="lt-d">Which tone did you hear?</span></button>
+        <button role="menuitem" class="{{lPsgCls}}" data-on-click="{{lpPsg}}"><i lang="zh-Hans" class="lt-g zh" aria-hidden="true">话</i><b>Dialogues</b><span class="lt-d">Replay the conversations from your Path.</span></button>
+      </div>
+      </sc-if>
       </div>
 
       <sc-if value="{{isDict}}" hint-placeholder-val="{{ true }}">
@@ -3866,6 +3872,18 @@
       <a class="linkbtn" href="{{repoUrl}}" target="_blank" rel="noopener">Source on GitHub</a>
     </div>
   </footer></sc-if>
+  <div class="{{srchCls}}" role="{{srchRole}}" aria-modal="{{srchModal}}" aria-hidden="{{srchHid}}" aria-label="Search Shanlu">
+    <div class="srch-bar"><svg class="ic srch-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input class="srch-in" type="search" value="{{srq}}" placeholder="Search words, grammar, places…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Search: Chinese, pinyin or English" data-on-input="{{onSrq}}" data-on-keydown="{{srchKey}}"><button type="button" class="btn sm srch-x" data-on-click="{{srchClose}}">Cancel</button></div>
+    <sc-if value="{{srchOn}}" hint-placeholder-val="{{ false }}"><div class="srch-res">
+      <sc-if value="{{srHint}}" hint-placeholder-val="{{ true }}"><p class="muted srch-hint">Type in Chinese, pinyin or English. Finds places in Shanlu (like Shadowing or Food), words from every level, grammar lessons, speaking scenes and dialogues.</p></sc-if>
+      <sc-if value="{{srEmpty}}" hint-placeholder-val="{{ false }}"><p class="muted srch-hint">Nothing found.</p></sc-if>
+      <sc-for list="{{srGroups}}" as="g" hint-placeholder-count="2"><section class="srch-g"><h3 class="srch-h">{{g.h}}</h3>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="3">
+          <sc-if value="{{it.btn}}" hint-placeholder-val="{{ true }}"><button type="button" class="srch-it" data-on-click="{{it.go}}"><span class="srch-t {{it.zhCls}}">{{it.t}}</span><sc-if value="{{it.hasPy}}" hint-placeholder-val="{{ false }}"><span class="srch-py">{{it.py}}</span></sc-if><sc-if value="{{it.hasD}}" hint-placeholder-val="{{ false }}"><span class="srch-d">{{it.d}}</span></sc-if><sc-if value="{{it.hasLv}}" hint-placeholder-val="{{ false }}"><span class="srch-lv">{{it.lv}}</span></sc-if><svg class="ic srch-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></sc-if>
+          <sc-if value="{{it.row}}" hint-placeholder-val="{{ false }}"><div class="srch-it srch-row"><span class="srch-t {{it.zhCls}}">{{it.t}}</span><sc-if value="{{it.hasPy}}" hint-placeholder-val="{{ false }}"><span class="srch-py">{{it.py}}</span></sc-if><sc-if value="{{it.hasD}}" hint-placeholder-val="{{ false }}"><span class="srch-d">{{it.d}}</span></sc-if><sc-if value="{{it.hasLv}}" hint-placeholder-val="{{ false }}"><span class="srch-lv">{{it.lv}}</span></sc-if></div></sc-if>
+        </sc-for></section></sc-for>
+    </div></sc-if>
+  </div>
   <sc-if value="{{gsShOn}}" hint-placeholder-val="{{ false }}">
   <div class="ask-wrap gsh-wrap"><button type="button" class="ask-back" aria-label="Close" data-on-click="{{gsClose}}"></button>
   <section class="ask gsh" role="dialog" aria-modal="true" aria-labelledby="gsh-h">
@@ -4119,7 +4137,7 @@
 </template>
 <script defer src="boot-check.js?v=49c6ac1223"></script>
 <script defer src="vendor/morphdom-umd.min.js?v=d5851599ae"></script>
-<script defer src="runtime.js?v=52cd2dad05"></script>
+<script defer src="runtime.js?v=15180ee247"></script>
 <script defer src="config.js?v=9dd5bf4caf"></script>
 <script defer src="friends.js?v=c260dc3574"></script>
 <script defer src="level.js?v=eb30c776ab"></script>
@@ -4164,6 +4182,6 @@
 <script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="fwmark.js?v=73fc51fa6f"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=075f5244de"></script>
+<script defer src="app.js?v=1d24b15326"></script>
 </body>
 </html>

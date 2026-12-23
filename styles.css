@@ -4567,7 +4567,7 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .role-who span{font-size:14px;color:var(--muted);font-weight:500}
 .role-sumt{margin:4px 0 0}
 .role-sum .spk-btns{margin-top:8px}
-.app.am .lab.role-on .labtiles{display:none}
+.app.am .lab.role-on .labtiles,.app.am .lab.role-on .lab-sw{display:none}   /* (22 Dec: the mode switch steps aside too) */
 .app.am .lab.role-on .lab-main{overflow:hidden}
 .app.am .lab.role-on .role-chat{flex:1 1 auto;min-height:0}
 .spk-cue.off{display:none}
@@ -4919,3 +4919,70 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .dsp-s{display:block;font-size:14.5px;color:var(--muted);margin:2px 0 4px}
 .rev-acts{align-self:flex-end;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;flex:0 0 auto}
 .rev-acts .btn.mic-redo{min-height:44px}
+
+/* Listening (22 Dec): one switch button for the mode, with a menu, in place of the row of five tiles */
+.lab-sw{position:relative;align-self:stretch}
+.lab-sw-btn{position:relative;z-index:41;display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 12px;border-radius:18px;border:2px solid var(--line);border-bottom-width:4px;background:var(--panel);color:var(--ink);cursor:pointer;font:inherit}
+.lab-sw-btn:hover{border-color:var(--ink)}
+.lab-sw-btn .lt-g,.lab-menu .lt-g{display:grid;place-items:center;width:36px;height:36px;flex:0 0 auto;border-radius:11px;background:var(--jade-soft);font-style:normal;font-size:19px;font-weight:700}
+.lab-sw-t{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
+.lab-sw-t b,.lab-menu b{font:700 16.5px/1.2 'Bricolage Grotesque',sans-serif}
+.lab-sw-t .lt-d,.lab-menu .lt-d{font-size:13.5px;color:var(--muted);font-weight:500;line-height:1.3}
+.lab-sw-ch{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--bg);flex:0 0 auto}
+.lab-sw-ch .ic{width:18px;height:18px}
+.lab-sw-btn[aria-expanded="true"] .lab-sw-ch{transform:rotate(180deg)}
+.lab-sw .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lab-menu-bg{position:fixed;inset:0;z-index:39;background:transparent}
+.lab-menu{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:40;display:flex;flex-direction:column;gap:4px;padding:6px;border-radius:18px;background:var(--panel);border:1.5px solid var(--line);box-shadow:0 14px 34px rgba(20,30,40,.18)}
+.lab-menu button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:8px 10px;border-radius:13px;border:0;background:transparent;color:var(--ink);cursor:pointer;font:inherit}
+.lab-menu button > b{flex:0 0 auto;min-width:108px}
+.lab-menu button:hover{background:var(--bg)}
+.lab-menu button.on{background:var(--jade-soft)}
+.lab-menu button.on .lt-g{background:var(--panel)}
+@media (max-width:420px){.lab-menu button{flex-wrap:wrap;row-gap:0}.lab-menu button > b{min-width:0}.lab-menu .lt-d{flex-basis:calc(100% - 48px);margin-left:48px;margin-top:-6px}}
+
+/* Journey tabs (22 Dec): an icon over a short label, all six in one row on a phone (Food no longer falls off the edge) */
+.jy-tabs.seg2.jy-tabs{overflow:visible;gap:2px;padding:4px}
+.jy-tabs.seg2 button,.jy-tabs.seg2 button:not(#x){flex:1 1 0;min-width:0;min-height:52px;padding:5px 2px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:16px;font-size:12.5px;line-height:1.1;white-space:nowrap;position:relative}
+.jy-tabs.seg2 button .ic{width:21px;height:21px;flex:0 0 auto}
+.jy-tabs .jy-tl{font-weight:600;letter-spacing:.01em}
+.jy-tabw .jy-tabarr{display:none !important}
+.jy-tabw.has-l::before,.jy-tabw.has-r::after{display:none}
+.jy-tabw{border-radius:20px}
+@media (min-width:700px){.jy-tabs.seg2 button,.jy-tabs.seg2 button:not(#x){flex-direction:row;gap:7px;min-height:42px;font-size:14.5px}}
+
+/* Search (22 Dec): a button in the header, a full-screen panel of results grouped by kind */
+.srch-btn{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font:600 15px/1.2 inherit;cursor:pointer}
+.srch-btn .ic{width:19px;height:19px}
+@media (max-width:900px){.srch-btn{flex:none;width:36px;height:36px;padding:0;border-radius:50%;justify-content:center}.srch-bl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+.srch{display:none;position:fixed;inset:0;z-index:85;background:var(--bg);flex-direction:column;padding:env(safe-area-inset-top) 0 0}
+.srch.srch-on{display:flex}
+.srch-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--panel)}
+.srch-bar .srch-ic{width:20px;height:20px;flex:none;color:var(--muted)}
+.srch-in{flex:1;min-width:0;font-size:17px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.srch-x{flex:none}
+.srch-res{flex:1;overflow-y:auto;padding:8px 14px 28px;-webkit-overflow-scrolling:touch;max-width:720px;width:100%;margin:0 auto;box-sizing:border-box}
+.srch-hint{margin:14px 4px;font-size:15.5px;line-height:1.45}
+.srch-g{margin-top:10px}
+.srch-h{margin:8px 4px 4px;font:700 12.5px/1.2 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.srch-it{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;width:100%;text-align:left;padding:11px 12px;margin:0;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer;position:relative;padding-right:34px;box-sizing:border-box}
+.srch-it:hover{background:var(--panel)}
+.srch-row{cursor:default}.srch-row:hover{background:transparent}
+.srch-t{font-weight:700;font-size:16.5px}
+.srch-t.zh{font-size:20px}
+.srch-py{color:var(--muted);font-size:15px}
+.srch-d{color:var(--muted);font-size:14.5px;flex-basis:100%}
+.srch-lv{position:absolute;right:34px;top:12px;font-size:12px;font-weight:700;color:var(--muted)}
+.srch-row .srch-lv{right:12px}
+.srch-go{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+@media (min-width:901px){.side > .brand{order:-2}.side > .srch-btn{order:-1;margin-top:-12px;align-self:stretch;color:var(--muted);font-weight:600}.side > .srch-btn:hover{color:var(--ink)}}
+
+/* the backup reminder (22 Dec): one line, so Today's plan keeps the top of the page */
+.banner.bk-strip{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:9px 14px;font-size:14.5px;line-height:1.3}
+.bk-strip .bk-t{flex:1 1 auto;min-width:0;font-weight:600}
+.bk-strip .bk-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-strip{flex-wrap:nowrap}
+.bk-strip .bk-acts{display:flex;align-items:center;gap:10px;flex:none}
+.bk-strip .linkbtn{font-size:14.5px;font-weight:700;padding:4px 0}
+.bk-strip .bk-no{display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer}
+.bk-strip .bk-no .ic{width:17px;height:17px}

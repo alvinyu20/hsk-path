@@ -100,8 +100,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   // ---- Listening lab fits and keeps its padding ----
   await page.evaluate(() => window.shanlu.go('listen')); await page.waitForTimeout(300);
-  const tile = await page.evaluate(() => { const b = document.querySelector('.labtiles button'); const s = getComputedStyle(b); const h = b.querySelector('b').getBoundingClientRect(), r = b.getBoundingClientRect(); return { pad: parseFloat(s.paddingTop), gap: r.bottom - h.bottom, h: r.height }; });
-  check(tile.pad >= 5 && tile.gap >= 4 && tile.h <= 80, 'the Listening mode cards keep their padding on a phone (top ' + tile.pad + ', below the text ' + tile.gap.toFixed(1) + ')');
+  const tile = await page.evaluate(() => { const b = document.querySelector('.lab-sw-btn'); const s = getComputedStyle(b); const r = b.getBoundingClientRect(); return { pad: parseFloat(s.paddingTop), h: r.height, fits: r.right <= innerWidth && r.left >= 0 }; });
+  check(tile.pad >= 5 && tile.h <= 80 && tile.fits, 'the Listening mode switch keeps its padding and fits a phone (top ' + tile.pad + ', height ' + Math.round(tile.h) + ')');
 
   check(errors.length === 0, 'no page errors: ' + errors.join(' | '));
   await browser.close(); server.close();

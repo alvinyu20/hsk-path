@@ -1,3 +1,4 @@
+const { labPick } = require('./test-nav');
 /* Smoke test for HSK 2: loads the site at level 2 in headless Chromium and checks the parts that exist at this level
  * (words, word webs, every grammar lesson, tests, AI conversation, level switch, separate progress), and that the parts
  * that do not exist yet (listening lab, practice scripts, mock exam) say so instead of breaking.
@@ -184,12 +185,12 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
 
   // ---- listening lab, practice scripts, mock exam (all exist at HSK 2 now)
   await nav('Listening lab');
-  check((await text()).includes('Dictation') && (await text()).includes('Shadowing') && (await text()).includes('Tone trainer'), 'the HSK 2 listening lab has dictation, shadowing and the tone trainer');
+  await page.locator('.lab-sw-btn').click(); { const m = await page.locator('.lab-menu').innerText(); check(m.includes('Dictation') && m.includes('Shadowing') && m.includes('Tone trainer'), 'the HSK 2 listening lab has dictation, shadowing and the tone trainer'); } await page.locator('.lab-sw-btn').click();
   check(await page.evaluate(() => window.HSK2_LISTEN.clips.length === 54 && window.HSK2_LISTEN.clips.every(c => c.words.length >= 3 && c.notes.length >= 1)), 'there are 54 HSK 2 clips, each with words to dictate and notes');
   await page.locator('button[aria-label="Play the clip"]').first().click();
   await page.waitForTimeout(400);
   check(await page.evaluate(() => window.__spoken.length > 0 && window.HSK2_LISTEN.clips.some(c => window.__spoken.some(x => x.text === c.zh))), 'a dictation clip is read aloud');
-  await page.locator('button', { hasText: 'Tone trainer' }).click();
+  await labPick(page, 'Tone trainer');
   await page.locator('button', { hasText: 'Two syllables' }).click();
   await page.locator('button[aria-label="Play a two-syllable word"]').click();
   await page.waitForTimeout(300);
@@ -312,7 +313,7 @@ const openLv = async (p) => { if (!(await p.locator('.lvpanel').count())) await 
   const l1Words = erhuaMode ? 300 : 297; // three HSK 1 words fold into another form in plain style
   check((await text()).includes(l1Words + ' words to go'), 'switching to HSK 1 shows the HSK 1 trail');
   check(await page.evaluate((n) => Object.keys(window.shanlu.state.ws).length === n && !window.shanlu.state.ws['机场'] && Object.keys(window.shanlu.state.wlearned).length === 0, l1Words), 'HSK 1 progress is separate: none of the HSK 2 words started there');
-  check((await page.locator('.navg button.nav', { hasText: 'Talk' }).count()) === 1 && (await page.locator('.task-t', { hasText: /^(Speak: |Speaking: done)/ }).count()) === 1, 'HSK 1 still offers its listening lab and practice scripts (the Speak row in the plan)');
+  check((await page.locator('.navg button.nav', { hasText: 'Practice' }).count()) === 1 && (await page.locator('.task-t', { hasText: /^(Speak: |Speaking: done)/ }).count()) === 1, 'HSK 1 still offers its listening lab and practice scripts (the Speak row in the plan)');
   await openLv(page); await page.locator('.lvpanel .lvitem:has(.lvn:text-is("HSK 2"))').click();
   await page.waitForFunction(() => window.SHANLU_LEVEL === 2);
   await page.waitForSelector('.app');

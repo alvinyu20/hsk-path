@@ -28,10 +28,13 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check(/2 missed/.test(L.rows[0]) && /Best 1 of 3/.test(L.rows[0]) && /All right/.test(L.rows[1]) && /heard 2 times/.test(L.rows[1]) && /1\.25× rung/.test(L.rows[1]), 'one with a missed question comes first; each shows its best, tries and rung (' + L.rows.slice(0, 2).join(' | ') + ')');
   check(/more are waiting on your HSK 1 Path/.test(L.left), 'it says how many are still waiting on the Path (' + L.left.trim() + ')');
 
-  // the five tiles fit side by side on a phone, labels inside their tiles
+  // the mode switch (22 Dec: one button and a menu in place of five tiles) fits a phone, and its menu lists all five, labels inside
   await page.evaluate(() => document.fonts.ready);
-  const fit = await page.evaluate(() => [...document.querySelectorAll('.labtiles button')].map(b => { const r = b.getBoundingClientRect(), t = b.querySelector('b').getBoundingClientRect(); return { top: Math.round(r.top), ok: t.left >= r.left - 1 && t.right <= r.right + 1 && r.right <= innerWidth }; }));
-  check(fit.length === 5 && fit.every(f => f.ok && f.top === fit[0].top), 'the five lab tiles sit in one row on a phone, labels inside');
+  await page.locator('.lab-sw-btn').click(); await page.waitForTimeout(80);
+  const fit = await page.evaluate(() => [...document.querySelectorAll('.lab-menu button')].map(b => { const r = b.getBoundingClientRect(), t = b.querySelector('b').getBoundingClientRect(); return { ok: t.left >= r.left - 1 && t.right <= r.right + 1 && r.right <= innerWidth && r.bottom <= innerHeight }; }));
+  check(fit.length === 5 && fit.every(f => f.ok), 'the Listening modes menu lists all five on a phone screen, labels inside');
+  await page.locator('.lab-menu button', { hasText: 'Dialogues' }).click(); await page.waitForTimeout(80);
+  check(!(await page.locator('.lab-menu').count()) && /Dialogues/.test(await page.locator('.lab-sw-btn').innerText()), 'picking one closes the menu and the switch shows it');
 
   // open one, come back to the list
   await page.locator('.lpsg-row').first().click();

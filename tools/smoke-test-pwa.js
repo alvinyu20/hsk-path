@@ -200,12 +200,13 @@ function copySite() {
   const desk = await browser.newContext({ viewport: { width: 1100, height: 900 }, acceptDownloads: true });
   await desk.addInitScript((st) => { if (!localStorage.getItem('shanlu-progress-v1')) localStorage.setItem('shanlu-progress-v1', JSON.stringify(st)); }, started(22));
   const dp = await desk.newPage(); await dp.goto(site); await dp.waitForSelector('.app');
-  await dp.waitForSelector('text=Your progress lives only in this browser');
+  await dp.waitForSelector('text=Saved only in this browser');
   check(await dp.locator('text=Put Shanlu on your home screen').count() === 0, 'with nothing syncing, a learner with real progress is reminded to back up');
   const dl2 = dp.waitForEvent('download');
-  await dp.locator('.banner button', { hasText: 'Download a backup' }).click(); await dl2;
+  check(await dp.locator('.banner.bk-strip').count() === 1 && Math.round((await dp.locator('.banner.bk-strip').boundingBox()).height) <= 48, 'the backup reminder is one short line (22 Dec)');
+  await dp.locator('.banner button', { hasText: 'Back up' }).click(); await dl2;
   await dp.waitForTimeout(300);
-  check(await dp.locator('text=Your progress lives only in this browser').count() === 0 && await dp.evaluate(() => !!JSON.parse(localStorage.getItem('shanlu-tips')).lastBackup), 'making a backup removes the reminder');
+  check(await dp.locator('text=Saved only in this browser').count() === 0 && await dp.evaluate(() => !!JSON.parse(localStorage.getItem('shanlu-tips')).lastBackup), 'making a backup removes the reminder');
   await desk.close();
 
   // ---------- "Test connection" for the Claude key, the GitHub token and the friends server ----------

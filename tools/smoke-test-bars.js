@@ -19,7 +19,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     for (const sc of ['path', 'library', 'review', 'greview', 'testlobby', 'listen', 'speak', 'journey']) {
       await page.evaluate((s) => window.shanlu.go(s), sc); await page.waitForTimeout(250);
       const bars = await page.evaluate(() => [...document.querySelectorAll('.subnav, .jy-tabw')].filter(e => e.offsetParent).map(e => [Math.round(e.getBoundingClientRect().height), Math.round(e.querySelector('button').getBoundingClientRect().height)]));
-      check(bars.length >= 1 && bars.every(b => b[0] === 40 && b[1] === 32), W + 'px ' + sc + ': pill bar is 40px with 32px buttons (' + JSON.stringify(bars) + ')');
+      // (22 Dec) Journey's views bar has an icon over each label, so it is taller (60px, 52px buttons); every other pill bar stays 40 / 32
+      const want = sc === 'journey' ? [60, 52] : [40, 32];
+      check(bars.length >= 1 && bars.every(b => b[0] === want[0] && b[1] === want[1]), W + 'px ' + sc + ': pill bar is ' + want[0] + 'px with ' + want[1] + 'px buttons (' + JSON.stringify(bars) + ')');
     }
     await page.evaluate(() => window.shanlu.go('library')); await page.waitForTimeout(250);
     const sb = await page.evaluate(() => Math.round(document.querySelector('.lib-search').getBoundingClientRect().height));

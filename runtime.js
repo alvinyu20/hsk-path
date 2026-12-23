@@ -137,6 +137,7 @@
           onBeforeElUpdated: (from, to) => !from.isEqualNode(to)
         });
       }
+      if (typeof this.afterRender === 'function') { try { this.afterRender(); } catch (e) {} }   // (22 Dec: the app keeps its screen history here)
     }
   }
 

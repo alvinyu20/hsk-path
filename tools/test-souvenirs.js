@@ -51,14 +51,13 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   });
   await page.reload(); await page.waitForSelector('.app');
   await page.locator('.pill.xpp').click(); await page.waitForTimeout(300);
-  const tabs = await page.locator('.jy-tabs button').allInnerTexts();
-  check(tabs.indexOf('Souvenirs') >= 0, 'Journey has a Souvenirs tab (' + tabs.join(', ') + ')');
-  const tabBox = await page.evaluate(() => { const w = document.querySelector('.jy-tabw'), t = document.querySelector('.jy-tabs'); return { h: Math.round(w.getBoundingClientRect().height), cw: t.clientWidth, sw: t.scrollWidth, doc: document.documentElement.scrollWidth, vw: innerWidth, hint: w.classList.contains('has-r'), arrow: getComputedStyle(document.querySelector('.jy-tabarr.r')).display }; });
-  check(tabBox.h === 40 && tabBox.doc <= tabBox.vw, 'the views bar is as tall as the other bars (' + tabBox.h + 'px) and the page does not scroll sideways');
-  check(tabBox.sw > tabBox.cw && tabBox.hint && tabBox.arrow !== 'none', 'six views do not fit a phone, so the bar scrolls and shows a fade and an arrow for more (' + tabBox.sw + ' in ' + tabBox.cw + ')');
-  await page.locator('.jy-tabarr.r').click(); await page.waitForTimeout(600);
-  check(await page.evaluate(() => document.querySelector('.jy-tabs').scrollLeft > 50 && document.querySelector('.jy-tabw').classList.contains('has-l')), 'the arrow scrolls the bar along and a left arrow appears');
-  await page.locator('.jy-tabs button', { hasText: 'Souvenirs' }).click(); await page.waitForTimeout(300);
+  const tabs = (await page.locator('.jy-tabs button').allInnerTexts()).map(t => t.trim());
+  check(tabs.indexOf('Gifts') >= 0 && (await page.locator('.jy-tabs button[aria-label^="Souvenirs"]').count()) === 1, 'Journey has a souvenirs tab, "Gifts", named Souvenirs for screen readers (' + tabs.join(', ') + ')');
+  // (22 Dec) icons and short labels: all six views fit a phone in one row, Food included, with no arrow or sideways scrolling
+  const tabBox = await page.evaluate(() => { const t = document.querySelector('.jy-tabs'); const bs = [...t.querySelectorAll('button')].map(b => { const r = b.getBoundingClientRect(), l = b.querySelector('.jy-tl').getBoundingClientRect(); return r.right <= innerWidth + 0.5 && r.left >= -0.5 && l.left >= r.left - 0.5 && l.right <= r.right + 0.5; });
+    return { n: bs.length, fit: bs.every(Boolean), sw: t.scrollWidth, cw: t.clientWidth, doc: document.documentElement.scrollWidth, vw: innerWidth, icons: t.querySelectorAll('button .ic').length }; });
+  check(tabBox.n === 6 && tabBox.fit && tabBox.sw <= tabBox.cw + 1 && tabBox.doc <= tabBox.vw && tabBox.icons === 6, 'all six Journey views fit a phone in one row, each with an icon and its label inside (' + JSON.stringify(tabBox) + ')');
+  await page.locator('.jy-tabs button', { hasText: 'Gifts' }).click(); await page.waitForTimeout(300);
   check((await page.locator('.sv-cell').count()) === exp.total, 'the shelf shows every souvenir (' + exp.total + ')');
   check((await page.locator('.sv-cell.got').count()) === exp.got && exp.got >= 2, 'found souvenirs are shown in colour (' + exp.got + ')');
   check((await page.locator('.sv-cell.hid').count()) === exp.total - exp.got, 'the rest stay hidden');

@@ -1,3 +1,4 @@
+const { labPick } = require('./test-nav');
 /* Browser test for the pinyin course (Learn > Pinyin), the sound chart and the typing tutorial on typed Review cards.
  * Usage: NODE_PATH=$(npm root -g) node tools/smoke-test-pinyin.js */
 const path = require('path');
@@ -139,7 +140,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     check(await page.locator('button', { hasText: 'Open the pinyin course' }).count() === 1, 'the guide has a button to the pinyin course');
     await page.locator('button', { hasText: 'Open the pinyin course' }).click();
     check(await page.evaluate(() => window.shanlu.state.screen) === 'pinyin', 'the guide button opens the course');
-    await page.evaluate(() => window.shanlu.go('listen')); await page.locator('button', { hasText: 'Tone trainer' }).first().click();
+    await page.evaluate(() => window.shanlu.go('listen')); await labPick(page, 'Tone trainer');
     check(await page.locator('button', { hasText: 'Open the pinyin and tones course' }).count() === 1, 'the tone trainer links to the course');
     await page.locator('button', { hasText: 'Open the pinyin and tones course' }).click();
     check(await page.evaluate(() => window.shanlu.state.screen) === 'pinyin', 'the tone trainer link opens the course');

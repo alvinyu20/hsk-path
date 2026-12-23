@@ -9,7 +9,7 @@ const listed = [...T.unit, ...Object.keys(T.helpers), ...T.browser.map(b => b.fi
 const seen = new Set();
 listed.forEach(f => { check(!seen.has(f), f + ' is listed twice in tools/tests.json'); seen.add(f); check(fs.existsSync(path.join(__dirname, f + '.js')), 'tools/tests.json lists ' + f + '.js, which does not exist'); });
 fs.readdirSync(__dirname).filter(f => /^(test-|smoke-test).*\.js$/.test(f)).forEach(f => check(seen.has(f.slice(0, -3)), 'tools/' + f + ' is in no list in tools/tests.json, so it runs nowhere: add it under unit or browser (with a group)'));
-T.browser.forEach(b => { check(!!b.group, b.file + ' has no group'); if (b.webkit === false) check(!!b.why, b.file + ' is left out of WebKit without a reason ("why")'); });
+T.browser.forEach(b => { check(!!b.group, b.file + ' has no group'); if (b.webkit === false) check(!!b.why, b.file + ' is left out of WebKit without a reason ("why")'); if ('skip' in b) check(typeof b.skip === 'string' && b.skip.length > 10, b.file + ' is skipped without a reason'); });
 T.unit.forEach(f => { const src = fs.readFileSync(path.join(__dirname, f + '.js'), 'utf8'); check(!/require\(['"]\.\/pw['"]\)|require\(['"]playwright/.test(src), f + ' needs a browser: list it under browser, not unit'); });
 const groupsIn = (wf) => { const s = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', wf), 'utf8'); return new Set([...s.matchAll(/^\s+group:\s*([\w-]+)\s*$/gm)].map(m => m[1])); };
 const ci = groupsIn('ci.yml'), sf = groupsIn('safari.yml');
