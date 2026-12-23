@@ -169,6 +169,17 @@ const fakeAi = () => {
       check(/^Sent/.test(await P.locator('.dsp-s').textContent()) && await P.locator('.dsp-btn').count() === 0, '...the button becomes "Sent", once');
       await P.evaluate(() => window.shanlu.setState({ qcorrect:true })); await P.waitForTimeout(80);
       check(await P.locator('.dsp-btn').count() === 0 && await P.locator('.dsp-s').count() === 0, 'nothing of it on an answer marked right');
+      // Say the sentence (22 Dec): what the recogniser heard is the answer sent
+      await P.evaluate(() => {
+        const a = window.shanlu; const q = { type:'ssay', kicker:'Say the sentence', prompt:'Say this in Chinese', big:'I want to go home.', ssay:'我想回家。', reveal:'我想回家。', py:'wǒ xiǎng huí jiā.', explain:'' };
+        a.quizQs = [q]; a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:true, qcorrect:false, qtyped:'', qfeed:'', dsp:'', dspMsg:'', spk:{ k:'x', st:'done', heard:'我要回家', v:'wrong', segs:[], i:0, hint:0, tries:1, err:'' } });
+      });
+      await P.waitForTimeout(150);
+      check(await P.locator('.dsp-btn').count() === 1, '"I think mine\'s right" shows on Say the sentence marked wrong');
+      await P.locator('.dsp-btn').click();
+      await P.waitForFunction(() => /^(Sent|Could not)/.test((document.querySelector('.dsp-s') || {}).textContent || ''));
+      const said = (await admin('/api/admin/reports')).reports.filter(r => r.why === 'right' && /said/.test(r.q || ''));
+      check(said.length === 1 && said[0].q === 'said: 我要回家' && /我想回家/.test(said[0].a), '...and sends what was heard and the sentence asked for (' + JSON.stringify(said[0] || {}).slice(0, 140) + ')');
     }
     check(B1.errors.length === 0 && B2.errors.length === 0, 'no page errors with the friends board: ' + B1.errors.concat(B2.errors).join(' | '));
     await mf.dispose();

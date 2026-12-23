@@ -3883,13 +3883,13 @@
     askMember = () => !!(FR && FR.enabled() && FR.identity());
     // "I think mine's right" (22 Dec): send a typed answer that was marked wrong to the review queue (Worker /api/ai/report, why "right"). The Monday
     // "AI reports" workflow puts it in a pack, DeepSeek judges it, and a yes becomes an also-right pair or a fixed card. State dsp = the answer sent.
-    dspKey = () => { const S = this.state; return [S.screen, S.qi, String(S.qtyped || '').trim(), (this.quizQs[S.qi] || {}).prompt || ''].join('|'); };
+    dspKey = () => { const S = this.state; const q0 = this.quizQs[S.qi] || {}; return [S.screen, S.qi, q0.type === 'ssay' ? (S.spk && S.spk.heard) || '' : String(S.qtyped || '').trim(), q0.prompt || '', q0.big || ''].join('|'); };
     dispute = async () => {
       const c = this.askMistakeCtx(); const k = this.dspKey();
       if (!c || !this.askMember() || this.state.dsp === k) return;
       this.setState({ dsp:k, dspMsg:'Sending…' });
       try {
-        await FR.report({ why:'right', k:'', kind:c.kind, title:c.title, ctx:c.text, q:String(c.yours || '').slice(0, 300), a:String(c.right || '').slice(0, 600), note:'The learner thinks their answer should count as right.' });
+        await FR.report({ why:'right', k:'', kind:c.kind, title:c.title, ctx:c.text, q:String(c.yours || '').replace(/^said \(as the recogniser heard it\): /, 'said: ').slice(0, 300), a:String(c.right || '').slice(0, 600), note:'The learner thinks their answer should count as right.' });
         if (this.state.dsp === k) this.setState({ dspMsg:'Sent. It gets checked, and if your answer is right, it will count from then on.' });
       } catch (e) {
         if (this.state.dsp === k) this.setState({ dsp:k + '!', dspMsg:'Could not send it (' + (e && e.message ? e.message : 'no connection') + '). Try again in a moment.' });
@@ -4028,6 +4028,7 @@
       if (q0.type === 'mc' || q0.type === 'listen') return lab(S.qchoice);
       if (q0.type === 'order') return (S.qpicked || []).map(i => q0.tiles[i]).join(sep);
       if (q0.type === 'spot') return q0.tokens && q0.tokens[S.qchoice] != null ? 'tapped “' + q0.tokens[S.qchoice] + '”' : '';
+      if (q0.type === 'ssay') { const sp = S.spk; return sp && sp.heard ? 'said (as the recogniser heard it): ' + sp.heard : ''; }   // Say the sentence: what was heard
       return S.qtyped || '';
     };
     askMistakeCtx = () => {
@@ -8905,7 +8906,8 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
           : report((isG(S.qmode) ? 'Grammar practice' : 'Test') + ' question ' + (S.qi + 1), q0.prompt + ' / ' + q0.reveal)
       };
       // "I think mine's right" (22 Dec): a typed answer marked wrong goes to the review queue with one tap (needs the friends board)
-      if (isTyped && S.qchecked && !S.qcorrect && String(S.qtyped || '').trim() && this.askMember()) {
+      // (also Say the sentence, 22 Dec: what was heard is the answer; a different good sentence is marked wrong the same way)
+      if (S.qchecked && !S.qcorrect && this.askMember() && ((isTyped && String(S.qtyped || '').trim()) || (q0.type === 'ssay' && S.spk && S.spk.heard))) {
         const dk = this.dspKey();
         q.canDispute = S.dsp !== dk; q.dspDone = S.dsp === dk || S.dsp === dk + '!'; q.dspText = S.dsp === dk || S.dsp === dk + '!' ? S.dspMsg || '' : ''; q.dispute = this.dispute;
       }
