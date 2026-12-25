@@ -3140,10 +3140,14 @@
       if (!FR || !FR.enabled() || !FR.identity() || this.revlogBusy || !FR.revlogPut) return;
       const me = FR.identity().id, key = 'shanlu-revlog-up';
       let up = null; try { up = JSON.parse(localStorage.getItem(key)); } catch (e) {}
-      const from = up && up.id === me ? (Number(up.at) || 0) - 864e5 : 0;
+      // 25 Dec: a Worker from before then drops the new kinds (d, l, w) and the p and s of each answer. 'shanlu-revlog-held' keeps the first answer
+      // sent to such a Worker; once a Worker answers v2, everything from there is sent again (it fills in what it lacks, never stores an answer twice).
+      let held = 0; try { held = Number(localStorage.getItem('shanlu-revlog-held')) || 0; } catch (e) {}
+      let from = up && up.id === me ? (Number(up.at) || 0) - 864e5 : 0;
+      if (held && this.revlogV2) from = Math.min(from, held - 1);
       const all = [];
       Object.keys(LVL.PROGRESS_KEYS || {}).map(Number).forEach(n => {
-        const st = readStore(n); (st && Array.isArray(st.rlog) ? st.rlog : []).forEach(e => { if (Array.isArray(e) && e[0] > from) all.push([e[0], n, e[1], e[2], e[3], e[4] || '']); });
+        const st = readStore(n); (st && Array.isArray(st.rlog) ? st.rlog : []).forEach(e => { if (Array.isArray(e) && e[0] > from) all.push([e[0], n, e[1], e[2], e[3], e[4] || '', e[5] == null ? null : e[5], e[6] == null ? null : e[6]]); });
       });
       if (!all.length) return;
       all.sort((a, b) => a[0] - b[0]);
@@ -3155,6 +3159,13 @@
           lsSet(key, JSON.stringify({ id:me, at:Math.max(up && up.id === me ? Number(up.at) || 0 : 0, part[part.length - 1][0]) }));
           up = JSON.parse(localStorage.getItem(key));
           if (r && typeof r.total === 'number') this.setState({ revlogN:r.total, revlogOld:false });
+          if (r && r.v2) this.revlogV2 = true;
+          else if (!held || part[0][0] < held) { held = part[0][0]; lsSet('shanlu-revlog-held', String(held)); }
+        }
+        if (this.revlogV2 && held) {
+          // this run went back to the held answer (or was the catch-up run itself, if that answer has left this device): done; else one catch-up run
+          if (all[0][0] <= held || this.revlogCatch) { held = 0; this.revlogCatch = false; try { localStorage.removeItem('shanlu-revlog-held'); } catch (e) {} }
+          else { this.revlogCatch = true; setTimeout(() => this.revlogUpload(), 0); }
         }
       } catch (e) { if (e && e.status === 404) this.setState({ revlogOld:true }); }   // a Worker from before B5: nothing is lost, the answers go once it is updated (while still within the newest 800)
       finally { this.revlogBusy = false; }
@@ -4924,7 +4935,16 @@
     flip = () => { this.setState({ rflip:!this.state.rflip }); };
     toggleRpy = () => { this.setState({ rpy:!this.state.rpy }); };   // a peek at this card only: it is switched off again for the next card
     // every answer is logged: [time, word, skill (s/p/h), grade (a/h/g/e), kind (f flip, c choice, t typed, a audio)]; the newest 800 are kept
-    logAnswer = (zh, dim, r, kind) => { const e = [Date.now(), zh, dim === 'prod' ? 'p' : dim === 'hear' ? 'h' : 's', { again:'a', hard:'h', good:'g', easy:'e' }[r], kind]; return (this.state.rlog || []).concat([e]).slice(-800); };
+    // An answer in the log: [time, word, side, grade, kind, p, s]. p and s (25 Dec) are the side's recall chance and stability just BEFORE the answer
+    // (null when the side was not started yet), so a calibration check can compare what the model expected with what happened (tools/calibration.py).
+    // Kinds: f flip card (self-rated), c multiple choice, t typed or said, a listening choice, and since 25 Dec d dictation (per word), l a listening
+    // clip understood (every word of it), w a Word web game. d0: the side's state before the answer (default: the word in this.state.ws);
+    // base: the log to add to (default this.state.rlog), for several answers in one go.
+    logAnswer = (zh, dim, r, kind, d0, base) => {
+      const d = d0 !== undefined ? d0 : (this.state.ws[zh] || {})[dim]; const on = !!(d && d.s > 0);
+      const e = [Date.now(), zh, dim === 'prod' ? 'p' : dim === 'hear' ? 'h' : 's', { again:'a', hard:'h', good:'g', easy:'e' }[r], kind, on ? Math.round(retr(d) * 1000) / 1000 : null, on ? Math.round(d.s * 1000) / 1000 : null];
+      return (base || this.state.rlog || []).concat([e]).slice(-800);
+    };
     recapClose = () => { const wr = weekRecap(); prefSet('recapSeen', wr.mon); this.setState({ recapOpen:false }); };
     recapToggle = () => { const wr = weekRecap(); if (!wr.has) return; const shown = this.state.recapOpen || prefGet('recapSeen', '') !== wr.mon; if (shown) this.recapClose(); else this.setState({ recapOpen:true }); };
     lapsed = {}; glapsed = {}; rvKey = null;   // glapsed: grammar points missed this page load (each counted once in pref glapse)
@@ -6748,6 +6768,38 @@
       try { localStorage.setItem('shanlu-open', 'fin:' + uid); } catch (e) {}
       this.switchLevel(lv);
     };
+    // Spoken coverage (25 Dec): of the words people say in film and TV (SUBTLEX-CH, data/coverage.js, loaded when the book opens), the share you would
+    // likely get right today, by ear (hear side) and by reading (see side). Each card counts as often as it is heard, times its recall chance on that
+    // side (retr); a common word made of cards (一个) counts as the product of its parts. A side never started counts 0, so a word not yet checked
+    // by ear adds nothing by ear. Worked out at most once an hour for the same words (covRes).
+    covCalc = (S) => {
+      const C = window.SHANLU_COVERAGE; if (!C || !C.w) return null;
+      const hr = Math.floor(Date.now() / 36e5);
+      if (this.covRes && this.covWs === S.ws && this.covHr === hr) return this.covRes;
+      let ws = S.ws; try { ws = Object.assign({}, readSplit().ws, S.ws); } catch (e) {}
+      const memo = {};
+      const pr = (z, k) => { const c = z + '\u0001' + k; if (memo[c] === undefined) { const d = ws[z] && ws[z][k]; memo[c] = d && d.s > 0 ? retr(d) : 0; } return memo[c]; };
+      let ear = 0, read = 0; const gaps = [];
+      Object.keys(C.w).forEach(z => {
+        const n = C.w[z]; ear += n * pr(z, 'hear'); read += n * pr(z, 'see');
+        if (gaps.length < 8 && pr(z, 'see') > 0 && !(ws[z].hear && ws[z].hear.s > 0)) gaps.push(z);   // C.w runs from the most heard down
+      });
+      (C.c || []).forEach(r => { let e = r[0], g = r[0]; for (let i = 1; i < r.length; i++) { e *= pr(r[i], 'hear'); g *= pr(r[i], 'see'); } ear += e; read += g; });
+      this.covWs = S.ws; this.covHr = hr;
+      this.covRes = { ear:ear / C.total, read:read / C.total, ceil:(C.ceil || {})['5'] || 0, gaps };
+      return this.covRes;
+    };
+    covVals = (S) => {
+      if (!window.SHANLU_COVERAGE && !this.covLoading && !(Date.now() - (this.covFail || 0) < 6e4) && window.ShanluData && window.ShanluData.load) {   // a failed load waits a minute
+        this.covLoading = true;
+        setTimeout(() => window.ShanluData.load(['data/coverage.js'], (ok) => { this.covLoading = false; if (!ok) this.covFail = Date.now(); this.setState({ vtick:(this.state.vtick || 0) + 1 }); }), 0);
+      }
+      const r = this.covCalc(S); const pc = (x) => Math.round(100 * x) + '%';
+      if (!r) return { covOn:false, covGaps:[], covGapsOn:false };
+      return { covOn:true, covEar:pc(r.ear), covRead:pc(r.read), covCeil:pc(r.ceil), covEarW:'width:' + (100 * r.ear).toFixed(1) + '%', covReadW:'width:' + (100 * r.read).toFixed(1) + '%',
+        covCeilL:'left:' + (100 * r.ceil).toFixed(1) + '%', covGaps:r.gaps.map(z => ({ zh:z })), covGapsOn:r.gaps.length > 0,
+        covAria:'Everyday spoken Chinese: ' + pc(r.ear) + ' by ear, ' + pc(r.read) + ' by reading. Every HSK 1 to 5 word known would be about ' + pc(r.ceil) + '.' };
+    };
     cdVals = (S) => {
       if (S.screen !== 'cando') return { isCando:false, cdTabs:[], cdCells:[], cdUnlocked:[] };
       const F = finAll(); const got = candoGet(); const open = (LVL.unlockedLevels ? LVL.unlockedLevels() : [1]);
@@ -6764,6 +6816,7 @@
       const sel = S.cdSel && F[S.cdSel] && finLv(S.cdSel) === lv ? S.cdSel : null; const sf = sel ? F[sel] : null, sg = sel ? got[sel] : null, sh = sel ? finUnitOf(sel) : null;
       const lvHave = ids(lv).filter(id => got[id]).length, lvAll = ids(lv).length;
       return {
+        ...this.covVals(S),
         isCando:true, cdLvCls:'cd-l' + lv, cdHave:String(have), cdTotal:String(total), cdLine:have === 0 ? 'Finish a Path unit, then play its finale to earn the first stamp.' : have === total ? 'Every can-do in the course. 了不起!' : have + ' of ' + total + ' can-dos stamped across the course',
         cdBar:'width:' + (total ? Math.round(have / total * 100) : 0) + '%',
         cdTabs:lvs.map(n => { const h = ids(n).filter(id => got[id]).length; return { label:'HSK ' + n, n:h + '/' + ids(n).length, cls:(n === lv ? 'on' : '') + ' cd-l' + n + (open.indexOf(n) < 0 ? ' locked' : ''), on:n === lv ? 'true' : 'false', fn:() => this.setState({ cdLv:n, cdSel:null }) }; }),
@@ -7807,10 +7860,11 @@
     applyRating = (zh, r, dims) => {
       const cur = this.state.ws[zh];
       const next = { see:cur.see, hear:cur.hear, prod:cur.prod };
-      dims.forEach(k => { next[k] = bump(cur[k], r); });
+      let rlog = this.state.rlog || [];
+      dims.forEach(k => { next[k] = bump(cur[k], r); rlog = this.logAnswer(zh, k, r, 'w', cur[k], rlog); });
       const ws = Object.assign({}, this.state.ws);
       ws[zh] = next;
-      return { ws, from:wMastery(cur), to:wMastery(next) };
+      return { ws, rlog, from:wMastery(cur), to:wMastery(next) };
     };
     // Adding a word does not mean learning it. It enters a short learning phase in Review: meet it, recall it a few cards later, recall it again
     // (typed) before the session ends. Only then does it get a real interval and count in "words in memory". Adding earns no streak or minutes.
@@ -7848,7 +7902,7 @@
       }
       const res = this.applyRating(zh, ok ? 'good' : 'again', ['see']);
       const wd = Object.assign({}, S.wdelta); wd[zh] = { from:res.from, to:res.to };
-      this.setState({ ws:res.ws, wrated:wr, wdelta:wd, xp:S.xp + (ok ? 3 : 1), dayXp:S.dayXp + (ok ? 3 : 1) });
+      this.setState({ ws:res.ws, rlog:res.rlog, wrated:wr, wdelta:wd, xp:S.xp + (ok ? 3 : 1), dayXp:S.dayXp + (ok ? 3 : 1) });
     };
     setLimit = (n) => { this.setState({ nlimit:n }); };
     // Adds every still-new word in a list (a shared-character group or a topic) to the learning phase, as many as there is room for.
@@ -7889,7 +7943,7 @@
         this.setState(this.webCredit(patch)); return;
       }
       const res = this.applyRating(g.ans, ok ? 'good' : 'again', ['see']);
-      this.setState({ gfpick:zh, ws:res.ws, xp:S.xp + (ok ? 2 : 0) });
+      this.setState({ gfpick:zh, ws:res.ws, rlog:res.rlog, xp:S.xp + (ok ? 2 : 0) });
     };
     gapNext = () => { const S = this.state; this.setState({ gfq:(S.gfq + 1) % HUBS[S.whub].gaps.length, gfpick:null }); };
 
@@ -8034,11 +8088,11 @@
       let pos = 0;
       const marks = clip.words.map(w => { const i = typed.indexOf(w.key, pos); if (i >= 0) { pos = i + w.key.length; return true; } return false; });
       const patch = { dchecked:true, dmarks:marks, dreveal:2 };
-      let wsNext = S.ws;
+      let wsNext = S.ws, rl = S.rlog || [];
       clip.words.forEach((w, i) => {
-        if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, marks[i] ? 'good' : 'again'), prod:cur.prod }; }
+        if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, marks[i] ? 'good' : 'again'), prod:cur.prod }; rl = this.logAnswer(w.zh, 'hear', marks[i] ? 'good' : 'again', 'd', cur.hear, rl); }
       });
-      patch.ws = wsNext;
+      patch.ws = wsNext; patch.rlog = rl;
       const hits = marks.filter(m => m).length;
       const cb = S.clipBest.slice(); cb[S.dclip] = Math.max(cb[S.dclip] || 0, hits / clip.words.length);
       patch.clipBest = cb;
@@ -8073,9 +8127,9 @@
       const patch = { mchecked:true, mbusy:false, merr:'', mres:{ verdict, reason:reason || '', by:by || '', peeked } };
       const gain = peeked ? 0 : verdict === 'pass' ? n : verdict === 'close' ? Math.ceil(n / 2) : 0;
       if (!peeked && verdict === 'pass') {   // understanding the whole clip counts for the hearing skill of its words
-        let wsNext = S.ws;
-        clip.words.forEach(w => { if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, 'good'), prod:cur.prod }; } });
-        patch.ws = wsNext;
+        let wsNext = S.ws, rl = S.rlog || [];
+        clip.words.forEach(w => { if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, 'good'), prod:cur.prod }; rl = this.logAnswer(w.zh, 'hear', 'good', 'l', cur.hear, rl); } });
+        patch.ws = wsNext; patch.rlog = rl;
       }
       const score = verdict === 'pass' ? 2 : verdict === 'close' ? 1 : 0;
       if (score) { const mb = Object.assign({}, S.mbest); mb[clip.zh] = Math.max(mb[clip.zh] || 0, peeked ? 1 : score); patch.mbest = mb; }

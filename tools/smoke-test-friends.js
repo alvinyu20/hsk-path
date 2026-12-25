@@ -278,6 +278,18 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   check((await text(A2.page)).includes('coins earned in total') && (await text(A2.page)).includes('Progress last synced'), 'Sync now reports the result and the page shows when progress last synced');
   await A2.page.waitForSelector('.fr-hist');
   check((await A2.page.locator('.fr-hist').innerText()).includes('Every answer you have given is kept on the server: ' + h1.total), 'the Friends page says how many answers the server keeps');
+  // 25 Dec: p, s and the new kinds reach the server. An old Worker (its reply has no v2) makes the app hold the first answer it sent; once a
+  // Worker says v2, everything from there goes again and the hold is cleared
+  const RL = '**/api/me/revlog';
+  await A.page.route(RL, r => r.request().method() === 'PUT' ? r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ ok: true, total: 3 }) }) : r.continue());
+  await A.page.evaluate(() => { window.shanlu.revlogV2 = false; const t = Date.now() - 1800e3; window.shanlu.setState({ rlog: (window.shanlu.state.rlog || []).concat([[t, '朋友', 'h', 'g', 'd', 0.876, 9.5]]) }); });
+  await A.page.evaluate(() => window.shanlu.friendsProgressSync()); await A.page.waitForFunction(() => !window.shanlu.revlogBusy); await A.page.evaluate(() => window.shanlu.revlogUpload()); await A.page.waitForFunction(() => !window.shanlu.revlogBusy);   // a sync starts an upload of its own: let it finish first
+  check(!!(await A.page.evaluate(() => localStorage.getItem('shanlu-revlog-held'))), 'an old Worker (no v2): the app keeps the first answer it sent');
+  await A.page.unroute(RL);
+  await A.page.evaluate(() => window.shanlu.revlogUpload()); await A.page.waitForTimeout(400); await A.page.waitForFunction(() => !window.shanlu.revlogBusy);
+  const h3 = await hist(A.page);
+  check(h3.e.some(e => e[2] === '朋友' && e[5] === 'd' && e[6] === 0.876 && e[7] === 9.5), 'the answer with its kind d, p and s reaches the server once a v2 Worker is there');
+  check(await A.page.evaluate(() => !localStorage.getItem('shanlu-revlog-held')), 'and the hold is cleared');
   await A2.page.evaluate(() => window.shanlu.setState({ mins: 10 })); await A2.page.evaluate(() => window.shanlu.friendsProgressSync());
   await A.page.evaluate(() => window.shanlu.friendsProgressSync());
   check(await A.page.evaluate(() => window.shanlu.state.mins === 10), 'and a later change on the second device comes back');

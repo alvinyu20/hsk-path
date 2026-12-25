@@ -8,7 +8,7 @@
   "unit": [
     "test-sync", "test-secrets", "test-template", "test-ascent", "test-topics", "test-path", "test-friends", "test-journey", "test-stampart", "test-feast",
     "test-jyscene", "test-journey-media", "test-char-glosses", "test-readings", "test-audio", "test-placement", "test-journey-media-wikis", "test-exam-media",
-    "test-pinyin", "test-numbers", "test-pitch", "test-speakcheck", "test-fwmark", "test-grammar-spots-js", "test-tests-list"
+    "test-pinyin", "test-numbers", "test-pitch", "test-speakcheck", "test-fwmark", "test-grammar-spots-js", "test-tests-list", "test-calibration"
   ],
   "helpers": { "test-static": "the little web server the browser tests use", "test-nav": "click-through navigation the browser tests share" },
   "browser": [
@@ -47,6 +47,8 @@
     { "file": "smoke-test-say-more", "group": "listening-speaking" },
     { "file": "smoke-test-path-say", "group": "listening-speaking" },
     { "file": "smoke-test-finale", "group": "listening-speaking" },
+    { "file": "smoke-test-coverage", "group": "path-games-journey" },
+    { "file": "smoke-test-answer-log", "group": "review-grammar-exam" },
     { "file": "smoke-test-ai-pace", "group": "listening-speaking" },
     { "file": "smoke-test-ai-stream", "group": "listening-speaking", "webkit": false, "why": "the streamed voice works on Alvin's iPhone (7 Dec) but not in the test's WebKit" },
     { "file": "smoke-test-mic-redo", "group": "listening-speaking", "webkit": false, "why": "needs Chromium's fake microphone" },

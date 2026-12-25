@@ -45,6 +45,8 @@ jobs:
         run: python3 tools/build-confusers.py --check
       - name: The chapter finales are current (content/finales.tsv)
         run: python3 tools/build-finales.py --check
+      - name: The spoken-Chinese coverage data is current (SUBTLEX-CH, word cards)
+        run: python3 tools/build-coverage.py --check
       - name: Unit tests
         run: npm run test:unit
       - name: Worker tests (friends server, in a local Cloudflare simulator)
@@ -64,6 +66,7 @@ jobs:
           python-version: '3.13'
       # the same versions the data files were built with: another jieba or pypinyin can cut or read a sentence differently
       - run: pip install --quiet pypinyin==0.55.0 jieba==0.42.1
+      - run: npm ci   # tools/build-coverage.py reads SUBTLEX-CH from the npm package hanzi
       - name: Fetch the HSK dataset
         run: |
           git clone --quiet https://github.com/drkameleon/complete-hsk-vocabulary ../hsk-dataset

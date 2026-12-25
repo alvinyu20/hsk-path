@@ -24,6 +24,7 @@ case "$MODE" in
     last python3 -W ignore tools/build-games.py --check
     last python3 tools/build-confusers.py --check
     last python3 tools/build-finales.py --check
+    last python3 tools/build-coverage.py --check
     python3 tools/check-pinyin-course.py | tail -n 1
     (cd worker && [ -d node_modules ] && node test.mjs | tail -1) || true
     # every unit test, then the quick browser tests, from tools/tests.json (the one list of tests)

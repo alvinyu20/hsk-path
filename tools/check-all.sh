@@ -113,6 +113,7 @@ last env LEVEL=5 python3 -W ignore tools/check-grammar-vocab.py
 last env LEVEL=5 python3 -W ignore tools/build-webs.py
 last env LEVEL=5 python3 -W ignore tools/build-speech.py
 last env LEVEL=5 python3 -W ignore tools/build-exam.py
+last python3 tools/build-coverage.py   # needs every level's words; SUBTLEX-CH comes from npm (hanzi)
 echo "   exam style (with 儿 endings)"
 node tools/dump-sentences.js 5 > /tmp/shanlu-sentences-l5.json
 python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l5.json --level 5 --dataset "$DATASET"

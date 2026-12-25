@@ -109,10 +109,30 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   check((await call('PUT', '/api/me/revlog', { token: A, body: { x: 1 } })).status === 400 && (await call('PUT', '/api/me/revlog', { body: { e: [] } })).status === 401, 'the upload needs the right shape and a key');
   const page1 = await call('GET', '/api/me/revlog?n=600', { token: A });
   check(page1.status === 200 && page1.json.e.length === 600 && page1.json.more === true && page1.json.total === 1001 && page1.json.first === T0, 'the history reads back oldest first, a page at a time');
-  check(JSON.stringify(page1.json.e[0]) === JSON.stringify(ans[0]), 'an answer comes back exactly as sent');
+  check(JSON.stringify(page1.json.e[0].slice(0, 6)) === JSON.stringify(ans[0]) && page1.json.e[0][6] === null && page1.json.e[0][7] === null, 'an answer comes back exactly as sent (no p and s: an older app)');
   const page2 = await call('GET', '/api/me/revlog?after=' + page1.json.e[599][0], { token: A });
   check(page2.json.e.length === 401 && page2.json.more === false && page2.json.e[400][2] === '你好', 'the next page starts after the last one and ends the history');
   check((await call('GET', '/api/me/revlog', { token: B })).json.total === 0 && (await call('GET', '/api/me/revlog?after=abc', { token: A })).status === 400, 'another person gets their own (empty) history; a bad query is refused');
+  // 25 Dec: the model's recall chance and stability before each answer (p, s), the kinds d, l, w; an answer stored without p and s gets them when sent again
+  const TP = T0 + 2e6;
+  const rl3 = await call('PUT', '/api/me/revlog', { token: A, body: { e: [[TP, 1, '听', 'h', 'g', 'd', 0.873, 12.5], [TP + 1, 1, '听', 'h', 'g', 'l', null, null], [TP + 2, 1, '看', 's', 'a', 'w', 0.4, 2], [TP + 3, 1, '看', 's', 'g', 'x', 0.9, 3], [TP + 4, 1, '看', 'p', 'g', 't', 7, -1], [ans[5][0], ans[5][1], ans[5][2], ans[5][3], ans[5][4], ans[5][5], 0.812, 30.25]] } });
+  check(rl3.status === 200 && rl3.json.v2 === true && rl3.json.added === 4 && rl3.json.skipped === 1, 'the Worker says v2, stores the new kinds and skips an unknown one (' + JSON.stringify(rl3.json) + ')');
+  const rlBack = (await call('GET', '/api/me/revlog?after=' + (TP - 1), { token: A })).json.e;
+  check(rlBack.length === 4 && rlBack[0][6] === 0.873 && rlBack[0][7] === 12.5 && rlBack[1][6] === null && rlBack[2][5] === 'w', 'p and s come back with the answer (null when not sent)');
+  check(rlBack[3][6] === null && rlBack[3][7] === null, 'an out-of-range p or s is stored as null, the answer itself is kept');
+  const again = (await call('GET', '/api/me/revlog?n=6', { token: A })).json.e[5];
+  check(again[6] === 0.812 && again[7] === 30.25 && rl3.json.total === 1005, 'an answer stored before without p and s gets them when it is sent again, and is not counted twice');
+  { // a database made before 25 Dec has the answer table without p and s: the Worker adds the two columns and keeps the old answers
+    const ow = await makeWorker(); const odb = await ow.getD1Database('DB'); const ocall = api(ow);
+    await odb.prepare('CREATE TABLE revlog (member_id TEXT NOT NULL, at INTEGER NOT NULL, w TEXT NOT NULL, sk TEXT NOT NULL, lv INTEGER NOT NULL, g TEXT NOT NULL, k TEXT NOT NULL, PRIMARY KEY (member_id, at, w, sk)) WITHOUT ROWID').run();
+    await odb.prepare("INSERT INTO revlog VALUES ('old', 1790000000000, '好', 's', 1, 'g', 'f')").run();
+    const oj = await ocall('POST', '/api/join', { body: { name: 'Old' } }); const OK = oj.json.id + '.' + oj.json.key;
+    const op = await ocall('PUT', '/api/me/revlog', { token: OK, body: { e: [[Date.now() - 1000, 1, '好', 's', 'g', 'f', 0.9, 4]] } });
+    const cols = (await odb.prepare('PRAGMA table_info(revlog)').all()).results.map((c) => c.name);
+    const kept = await odb.prepare("SELECT COUNT(*) AS n FROM revlog WHERE member_id = 'old'").first();
+    check(op.status === 200 && op.json.added === 1 && cols.indexOf('p') >= 0 && cols.indexOf('s') >= 0 && kept.n === 1, 'an answer table from before 25 Dec gets the p and s columns and keeps its answers');
+    await ow.dispose();
+  }
 
   // admin
   check((await call('GET', '/api/admin/members')).status === 401 && (await call('GET', '/api/admin/members', { headers: { 'X-Admin-Key': 'nope' } })).status === 401, 'the admin list needs the admin key');

@@ -12,6 +12,7 @@
     "test": "npm run check:stamp && npm run test:unit && npm run test:worker && npm run test:browser"
   },
   "devDependencies": {
+    "hanzi": "4.1.2",
     "playwright": "^1.50.0"
   }
 }

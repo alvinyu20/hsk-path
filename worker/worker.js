@@ -87,7 +87,12 @@ function ensureSchema(env) {
       // The key is the same as the app's own (time, word, skill), so sending an answer twice stores it once. Read back with GET /api/me/revlog (for a fitted review schedule, D6).
       env.DB.prepare('CREATE TABLE IF NOT EXISTS revlog (member_id TEXT NOT NULL, at INTEGER NOT NULL, w TEXT NOT NULL, sk TEXT NOT NULL, lv INTEGER NOT NULL, g TEXT NOT NULL, k TEXT NOT NULL, PRIMARY KEY (member_id, at, w, sk)) WITHOUT ROWID'),
       env.DB.prepare('CREATE TABLE IF NOT EXISTS revlog_n (member_id TEXT PRIMARY KEY, n INTEGER NOT NULL)'),   // how many answers each person has here (counting the rows every time would read them all)
-    ]).catch((e) => { schemaReady = null; throw e; });
+    ]).then(async () => {
+      // 25 Dec: each answer can carry the model's recall chance (p) and stability (s) just before it, for the calibration check (tools/calibration.py)
+      const cols = ((await env.DB.prepare('PRAGMA table_info(revlog)').all()).results || []).map((c) => c.name);
+      if (cols.indexOf('p') < 0) await env.DB.prepare('ALTER TABLE revlog ADD COLUMN p REAL').run();
+      if (cols.indexOf('s') < 0) await env.DB.prepare('ALTER TABLE revlog ADD COLUMN s REAL').run();
+    }).catch((e) => { schemaReady = null; throw e; });
   }
   return schemaReady;
 }
@@ -566,36 +571,48 @@ async function handle(req, env) {
     for (const x of list) {
       if (!Array.isArray(x) || x.length < 5) continue;
       const at = x[0], lv = x[1], w = x[2], sk = x[3], g = x[4], k = x.length > 5 ? x[5] : '';
+      const num = (v, hi) => (typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= hi ? v : null);
+      const p = num(x[6], 1), st = num(x[7], 36500);   // recall chance 0..1, stability in days (null: the side was not started, or an older app)
       if (!Number.isInteger(at) || at < 1.5e12 || at > now + DAY_MS) continue;   // 1.5e12 is mid-2017: older times are not real answers
       if (!Number.isInteger(lv) || lv < 1 || lv > 9) continue;
       if (typeof w !== 'string' || !w || w.length > 16 || /[\u0000-\u001f]/.test(w)) continue;
-      if (['s', 'p', 'h'].indexOf(sk) < 0 || ['a', 'h', 'g', 'e'].indexOf(g) < 0 || ['f', 'c', 't', 'a', ''].indexOf(k) < 0) continue;
-      rows.push([at, w, sk, lv, g, k]);
+      if (['s', 'p', 'h'].indexOf(sk) < 0 || ['a', 'h', 'g', 'e'].indexOf(g) < 0 || ['f', 'c', 't', 'a', 'd', 'l', 'w', ''].indexOf(k) < 0) continue;   // d dictation, l clip understood, w Word web game (25 Dec)
+      rows.push([at, w, sk, lv, g, k, p, st]);
     }
     const kept = (await env.DB.prepare('SELECT n FROM revlog_n WHERE member_id = ?').bind(me.id).first()) || { n: 0 };
     if (kept.n + rows.length > REVLOG_MAX) return fail(req, env, 413, 'history_full');
-    // D1 allows 100 values per statement: 14 answers of 7 values each
+    // D1 allows 100 values per statement: 11 answers of 9 values each
     const stmts = [];
-    for (let i = 0; i < rows.length; i += 14) {
-      const part = rows.slice(i, i + 14);
-      stmts.push(env.DB.prepare('INSERT OR IGNORE INTO revlog (member_id, at, w, sk, lv, g, k) VALUES ' + part.map(() => '(?, ?, ?, ?, ?, ?, ?)').join(', '))
+    for (let i = 0; i < rows.length; i += 11) {
+      const part = rows.slice(i, i + 11);
+      stmts.push(env.DB.prepare('INSERT OR IGNORE INTO revlog (member_id, at, w, sk, lv, g, k, p, s) VALUES ' + part.map(() => '(?, ?, ?, ?, ?, ?, ?, ?, ?)').join(', '))
         .bind(...[].concat(...part.map((r) => [me.id].concat(r)))));
     }
     let added = 0;
     if (stmts.length) for (const r of await env.DB.batch(stmts)) added += (r.meta && r.meta.changes) || 0;
+    // an answer stored earlier without p and s (sent before 25 Dec, or by an older app) gets them when it comes again: 19 answers of 5 values a statement
+    const fill = rows.filter((r) => r[6] !== null);
+    const ups = [];
+    for (let i = 0; i < fill.length; i += 19) {
+      const part = fill.slice(i, i + 19);
+      ups.push(env.DB.prepare('UPDATE revlog SET p = v.column4, s = v.column5 FROM (VALUES ' + part.map(() => '(?, ?, ?, ?, ?)').join(', ') + ') AS v '
+        + 'WHERE revlog.member_id = ? AND revlog.at = v.column1 AND revlog.w = v.column2 AND revlog.sk = v.column3 AND revlog.p IS NULL')
+        .bind(...[].concat(...part.map((r) => [r[0], r[1], r[2], r[6], r[7]])), me.id));
+    }
+    if (ups.length) await env.DB.batch(ups);
     if (added) await env.DB.prepare('INSERT INTO revlog_n (member_id, n) VALUES (?, ?) ON CONFLICT(member_id) DO UPDATE SET n = n + excluded.n').bind(me.id, added).run();
-    return reply(req, env, { ok: true, got: rows.length, added, total: kept.n + added, skipped: list.length - rows.length });
+    return reply(req, env, { ok: true, v2: true, got: rows.length, added, total: kept.n + added, skipped: list.length - rows.length });   // v2: stores p, s and the kinds d, l, w
   }
 
   if (path === '/api/me/revlog' && req.method === 'GET') {
     const after = url.searchParams.get('after') || '0', nq = url.searchParams.get('n');
     if (!/^\d{1,15}$/.test(after) || (nq !== null && !/^\d{1,5}$/.test(nq))) return fail(req, env, 400, 'bad_query');
     const n = Math.max(1, Math.min(REVLOG_PER_GET, nq === null ? REVLOG_PER_GET : Number(nq)));
-    const rows = (await env.DB.prepare('SELECT at, lv, w, sk, g, k FROM revlog WHERE member_id = ? AND at > ? ORDER BY at, w, sk LIMIT ?').bind(me.id, Number(after), n + 1).all()).results;
+    const rows = (await env.DB.prepare('SELECT at, lv, w, sk, g, k, p, s FROM revlog WHERE member_id = ? AND at > ? ORDER BY at, w, sk LIMIT ?').bind(me.id, Number(after), n + 1).all()).results;
     const more = rows.length > n;
     const kept = await env.DB.prepare('SELECT n FROM revlog_n WHERE member_id = ?').bind(me.id).first();
     const first = after === '0' ? (rows[0] ? rows[0].at : 0) : ((await env.DB.prepare('SELECT at FROM revlog WHERE member_id = ? ORDER BY at LIMIT 1').bind(me.id).first()) || { at: 0 }).at;
-    return reply(req, env, { e: rows.slice(0, n).map((r) => [r.at, r.lv, r.w, r.sk, r.g, r.k]), more, total: kept ? kept.n : 0, first });
+    return reply(req, env, { e: rows.slice(0, n).map((r) => [r.at, r.lv, r.w, r.sk, r.g, r.k, r.p, r.s]), more, total: kept ? kept.n : 0, first });
   }
 
   if (path === '/api/cheer' && req.method === 'POST') {

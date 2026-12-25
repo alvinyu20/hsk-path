@@ -4986,3 +4986,25 @@ button.gs:hover{background:rgba(192,57,43,.08)}
 .bk-strip .linkbtn{font-size:14.5px;font-weight:700;padding:4px 0}
 .bk-strip .bk-no{display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer}
 .bk-strip .bk-no .ic{width:17px;height:17px}
+
+/* Spoken coverage in the can-do book (25 Dec): by ear and by reading, against the HSK 1-5 ceiling (covVals in app.js) */
+.cov{padding:16px 18px;border-radius:20px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.cov-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cov-zh{font-size:15px;color:var(--muted);letter-spacing:2px}
+.cov-nums{display:flex;gap:28px}
+.cov-n{display:flex;align-items:baseline;gap:8px}
+.cov-n b{font-size:30px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
+.cov-n span{color:var(--muted);font-weight:600}
+.cov-n.ear b{color:var(--jade)}
+.cov-bars{position:relative;display:flex;flex-direction:column;gap:4px}
+.cov-bar{height:8px;border-radius:5px;background:var(--panel2);overflow:hidden}
+.cov-bar i{display:block;height:100%;border-radius:5px}
+.cov-bar.ear i{background:var(--jade)}
+.cov-bar.read i{background:var(--muted);opacity:.55}
+.cov-ceil{position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:var(--ink);border-radius:1px;opacity:.6}
+.cov-p{margin:0;font-size:14px}
+.cov-gaps{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.cov-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cov-chip{padding:3px 10px;border-radius:999px;background:var(--jade-soft);color:var(--jade);font-size:17px;font-weight:600}
+.app.t-dark .cov-chip{background:var(--panel2);color:var(--ink)}
+.cov-src{margin:0;font-size:12px;color:var(--muted);opacity:.85}
