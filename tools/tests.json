@@ -49,6 +49,7 @@
     { "file": "smoke-test-finale", "group": "listening-speaking" },
     { "file": "smoke-test-coverage", "group": "path-games-journey" },
     { "file": "smoke-test-answer-log", "group": "review-grammar-exam" },
+    { "file": "smoke-test-first-hear", "group": "review-grammar-exam" },
     { "file": "smoke-test-ai-pace", "group": "listening-speaking" },
     { "file": "smoke-test-ai-stream", "group": "listening-speaking", "webkit": false, "why": "the streamed voice works on Alvin's iPhone (7 Dec) but not in the test's WebKit" },
     { "file": "smoke-test-mic-redo", "group": "listening-speaking", "webkit": false, "why": "needs Chromium's fake microphone" },

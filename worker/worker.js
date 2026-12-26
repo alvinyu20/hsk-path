@@ -576,7 +576,7 @@ async function handle(req, env) {
       if (!Number.isInteger(at) || at < 1.5e12 || at > now + DAY_MS) continue;   // 1.5e12 is mid-2017: older times are not real answers
       if (!Number.isInteger(lv) || lv < 1 || lv > 9) continue;
       if (typeof w !== 'string' || !w || w.length > 16 || /[\u0000-\u001f]/.test(w)) continue;
-      if (['s', 'p', 'h'].indexOf(sk) < 0 || ['a', 'h', 'g', 'e'].indexOf(g) < 0 || ['f', 'c', 't', 'a', 'd', 'l', 'w', ''].indexOf(k) < 0) continue;   // d dictation, l clip understood, w Word web game (25 Dec)
+      if (['s', 'p', 'h'].indexOf(sk) < 0 || ['a', 'h', 'g', 'e'].indexOf(g) < 0 || ['f', 'c', 't', 'a', 'v', 'd', 'l', 'w', ''].indexOf(k) < 0) continue;   // v said aloud in Review (dropped before 25 Dec), d dictation, l clip understood, w Word web game (25 Dec)
       rows.push([at, w, sk, lv, g, k, p, st]);
     }
     const kept = (await env.DB.prepare('SELECT n FROM revlog_n WHERE member_id = ?').bind(me.id).first()) || { n: 0 };

@@ -314,6 +314,12 @@
   // One answer changes a skill's stability (s) and its difficulty (d, 1 to 10, starts at 5). The growth factors and the lapse rule are hand-set, not fitted.
   // o.relearn: the card is being answered again in the same session after a lapse. That is relearning, so the stability does not grow
   // (before this, a word forgotten at 90 days came back at 31 days and then jumped to 50 days after one Good).
+  // o.side (25 Dec, from the first calibration check, tools/calibration.py): each side is tested by its own cards, and with the same growth for
+  // all three the model expected 85% everywhere while Alvin got 69% right on typed or said recall and 96-98% on reading and listening cards
+  // (flip, choice, listening choice). So a right answer now grows a typed/said stability less and a reading/listening one more (SIDE_GAIN, on
+  // the gain of that answer). It goes only part of the way (the fit wanted about 0.34 and 5-10): one learner, six weeks, rebuilt data.
+  // Re-run the check on the exact log (p, s logged since 25 Dec) before moving these, or replace them with a fitted model (D6).
+  const SIDE_GAIN = { see:1.5, hear:1.5, prod:0.6 };
   const bump = (d, r, o) => {
     const R = retr(d);
     const dif = d.d || 5;
@@ -325,6 +331,8 @@
     else if (r === 'hard') { s = s > 0 ? Math.max(0.8, s * grow(1.25)) : 1; nd = Math.min(10, dif + 0.3); }
     else if (r === 'good') { s = s > 0 ? s * grow(2.2 + 1.4 * (1 - R)) : 1.5; nd = dif + (5 - dif) * 0.05; }   // on time (recall 90%) a Good makes the interval about 2.3 times longer (it was 1.7: three timers per word brought words back too often)
     else { s = s > 0 ? s * grow(3.2 + 1.8 * (1 - R)) : 3; nd = Math.max(1, dif - 0.5); }
+    const gain = (o && o.side && SIDE_GAIN[o.side]) || 1;
+    if (gain !== 1 && d.s > 0 && r !== 'again' && !(o && o.relearn)) s = d.s + (s - d.s) * gain;
     if (confirm) s = Math.max(s, r === 'easy' ? 45 : 20);
     return { s, t:Date.now(), d:Math.round(nd * 100) / 100 };
   };
@@ -672,6 +680,24 @@
   const lrnReady = (ws, lrn) => lrnLive(ws, lrn).filter(z => !lrnWaits(lrn[z]));   // in Review today (lrnLive also counts the ones waiting for tomorrow, for the LRN_MAX room)
   const waitNew = (z, lrn) => { const m = itemOf(z); return m.t === 'l' && lrnWaits((lrn || {})[m.zh]); };
   const lrnPrune = (ws, lrn) => { const o = {}; Object.keys(lrn || {}).forEach(z => { if (!(ws && ws[z] && ws[z].see && ws[z].see.s > 0)) o[z] = lrn[z]; }); return o; };
+  // First by-ear checks (25 Dec): a word's hear side was only started by some Path steps, and Review reviews started sides only, so hundreds of
+  // known words (说, 就, 人 …) were never checked by ear (Alvin: 43% of spoken Chinese by ear against 62% by reading). Each day up to HEAR_NEW
+  // of them per level (recognised at least twice, hear side never started, not in their learning phase), the most heard in everyday speech
+  // first (data/coverage.js once loaded, else list order; not a word met or reviewed by reading today), ride along in the day's Review (rollDay) and in Practice anyway as listening cards;
+  // not in "Review N more" (reviewMore), whose button names how many are due. They do not count as due.
+  // Today's are counted in the log: a hear answer with no recall chance (p null) is a first check by ear.
+  const HEAR_NEW = 8;
+  const hearFirsts = (ws, lrn, rlog) => {
+    const d0 = dayStartMs();
+    const room = HEAR_NEW - (rlog || []).filter(e => Array.isArray(e) && e[0] >= d0 && e[2] === 'h' && e.length > 5 && e[5] === null).length;
+    if (room <= 0) return [];
+    const C = window.SHANLU_COVERAGE && window.SHANLU_COVERAGE.w;
+    const pick = BANK_KEYS.filter(zh => ws[zh] && ws[zh].see && ws[zh].see.s >= 2 && !ws[zh].see.pk && !((ws[zh].see.t || 0) >= d0) && !(ws[zh].hear && ws[zh].hear.s > 0) && !(lrn && lrn[zh]));   // pk: only "probably known" (level check), not confirmed by reading yet; read today: by ear from tomorrow
+    if (C) pick.sort((a, b) => (C[b] || 0) - (C[a] || 0));
+    return pick.slice(0, room).map(zh => zh + '#h');
+  };
+  const withFirstHear = (q, fh) => { const out = q.slice(); fh.forEach((it, i) => out.splice(Math.min(out.length, 2 + i * 3), 0, it)); return out; };   // after the 2nd card, then every 3rd
+  const loadCoverage = () => { if (!window.SHANLU_COVERAGE && window.ShanluData && window.ShanluData.load) window.ShanluData.load(['data/coverage.js'], () => {}); };   // for the order next time
   const buildQueue = (ws, anyway, lrn) => {
     const fresh = Object.keys(lrn || {}).filter(zh => BANK[zh] && ws[zh] && !(ws[zh].see && ws[zh].see.s > 0) && !lrnWaits(lrn[zh])).map(zh => zh + '#l');
     const see = [], prod = [], hear = [];
@@ -983,7 +1009,7 @@
   function rollDay(s) {
     const t = ymd(new Date());
     if (s.day === t) return s.mem0 == null || s.pbase == null || s.dcN == null ? Object.assign({}, s, { mem0:s.mem0 == null ? memOf(s.ws).words : s.mem0, pbase:s.pbase == null ? pathDoneCount(s) : s.pbase, dcN:s.dcN == null ? dueCountsNow(s).n : s.dcN, dcPaid:!!s.dcPaid, dcAmt:s.dcAmt || 0 }) : s;
-    const rq = withAnc(buildQueue(s.ws, false), ancQueue(s.gres || {}).concat(ssayQueue(s.ws)));
+    const rq = withFirstHear(withAnc(buildQueue(s.ws, false), ancQueue(s.gres || {}).concat(ssayQueue(s.ws))), hearFirsts(s.ws, s.lrn, s.rlog));
     return Object.assign({}, s, {
       mem0:memOf(s.ws).words, pbase:pathDoneCount(s), day:t, dayXp:0, dayMin:0, wlearned:{}, wrated:{}, wdelta:{}, wreveal:{}, webCredited:false,
       rcomplete:false, rdone:0, rxp:0, rq, rtotal:rq.length, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], rflip:false,
@@ -4937,7 +4963,7 @@
     // every answer is logged: [time, word, skill (s/p/h), grade (a/h/g/e), kind (f flip, c choice, t typed, a audio)]; the newest 800 are kept
     // An answer in the log: [time, word, side, grade, kind, p, s]. p and s (25 Dec) are the side's recall chance and stability just BEFORE the answer
     // (null when the side was not started yet), so a calibration check can compare what the model expected with what happened (tools/calibration.py).
-    // Kinds: f flip card (self-rated), c multiple choice, t typed or said, a listening choice, and since 25 Dec d dictation (per word), l a listening
+    // Kinds: f flip card (self-rated), c multiple choice, t typed, v said aloud, a listening choice, and since 25 Dec d dictation (per word), l a listening
     // clip understood (every word of it), w a Word web game. d0: the side's state before the answer (default: the word in this.state.ws);
     // base: the log to add to (default this.state.rlog), for several answers in one go.
     logAnswer = (zh, dim, r, kind, d0, base) => {
@@ -5036,7 +5062,7 @@
         const dim = m.t === 'p' ? 'prod' : m.t === 'h' ? 'hear' : 'see';
         const key = zh + '#' + dim;
         const cur = S.ws[zh]; const next = { see:cur.see, hear:cur.hear, prod:cur.prod };
-        next[dim] = bump(cur[dim], r, { relearn:!!this.lapsed[key] && r !== 'again' });
+        next[dim] = bump(cur[dim], r, { relearn:!!this.lapsed[key] && r !== 'again', side:dim });
         if (r === 'again' && !this.lapsed[zh + '#any']) {   // D7: a lapse of a word already in memory, counted once per session per word
           this.lapsed[zh + '#any'] = true;
           const lp = Object.assign({}, prefGet('lapse', {}) || {}); lp[zh] = (+lp[zh] || 0) + 1; prefSet('lapse', lp);
@@ -5106,7 +5132,7 @@
       if (onbRead().s === 'go') this.onbSet({ s:'done', d:ymd(new Date()) });
     };
     practiceAnyway = () => {
-      const q = buildQueue(this.state.ws, true, this.state.lrn);
+      const q = withFirstHear(buildQueue(this.state.ws, true, this.state.lrn), hearFirsts(this.state.ws, this.state.lrn, this.state.rlog));
       this.lapsed = {}; this.rvKey = null;
       this.setState({ rq:q, rtotal:q.length, qpicked:[], rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
     };
@@ -5162,7 +5188,7 @@
         const cur = S.ws[q.word];
         const ws = Object.assign({}, S.ws);
         ws[q.word] = { see:cur.see, hear:cur.hear, prod:cur.prod };
-        ws[q.word][q.dim] = bump(cur[q.dim], ok ? 'good' : (grade === 'hard' ? 'hard' : 'again'));
+        ws[q.word][q.dim] = bump(cur[q.dim], ok ? 'good' : (grade === 'hard' ? 'hard' : 'again'), { side:q.dim });
         patch.ws = ws;
         patch.rlog = this.logAnswer(q.word, q.dim, ok ? 'good' : (grade === 'hard' ? 'hard' : 'again'), q.type === 'listen' ? 'a' : q.type === 'mc' ? 'c' : 't');
       }
@@ -7861,7 +7887,7 @@
       const cur = this.state.ws[zh];
       const next = { see:cur.see, hear:cur.hear, prod:cur.prod };
       let rlog = this.state.rlog || [];
-      dims.forEach(k => { next[k] = bump(cur[k], r); rlog = this.logAnswer(zh, k, r, 'w', cur[k], rlog); });
+      dims.forEach(k => { next[k] = bump(cur[k], r, { side:k }); rlog = this.logAnswer(zh, k, r, 'w', cur[k], rlog); });
       const ws = Object.assign({}, this.state.ws);
       ws[zh] = next;
       return { ws, rlog, from:wMastery(cur), to:wMastery(next) };
@@ -7924,7 +7950,8 @@
     reviewMore = () => {
       const clean = lrnPrune(this.state.ws, this.state.lrn);
       if (Object.keys(clean).length !== Object.keys(this.state.lrn || {}).length) this.setState({ lrn:clean });   // drop "learning" entries of words that are already learned
-      const q = withAnc(buildQueue(this.state.ws, false, clean), ancQueue(this.state.gres || {}).concat(ssayQueue(this.state.ws)));
+      const q = withAnc(buildQueue(this.state.ws, false, clean), ancQueue(this.state.gres || {}).concat(ssayQueue(this.state.ws)));   // no first by-ear checks: the button names how many words are due
+      loadCoverage();
       if (!q.length) return;
       this.lapsed = {}; this.rvKey = null;
       this.setState({ rq:q, rtotal:q.length, qpicked:[], rdone:0, rxp:0, rcomplete:false, rflip:false, rpy:false, rcounts:{ again:0, hard:0, good:0, easy:0 }, rlast:null, rrun:0, rmiss:[], qchecked:false, qchoice:null, qtyped:'', qfeed:'' });
@@ -8090,7 +8117,7 @@
       const patch = { dchecked:true, dmarks:marks, dreveal:2 };
       let wsNext = S.ws, rl = S.rlog || [];
       clip.words.forEach((w, i) => {
-        if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, marks[i] ? 'good' : 'again'), prod:cur.prod }; rl = this.logAnswer(w.zh, 'hear', marks[i] ? 'good' : 'again', 'd', cur.hear, rl); }
+        if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, marks[i] ? 'good' : 'again', { side:'hear' }), prod:cur.prod }; rl = this.logAnswer(w.zh, 'hear', marks[i] ? 'good' : 'again', 'd', cur.hear, rl); }
       });
       patch.ws = wsNext; patch.rlog = rl;
       const hits = marks.filter(m => m).length;
@@ -8128,7 +8155,7 @@
       const gain = peeked ? 0 : verdict === 'pass' ? n : verdict === 'close' ? Math.ceil(n / 2) : 0;
       if (!peeked && verdict === 'pass') {   // understanding the whole clip counts for the hearing skill of its words
         let wsNext = S.ws, rl = S.rlog || [];
-        clip.words.forEach(w => { if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, 'good'), prod:cur.prod }; rl = this.logAnswer(w.zh, 'hear', 'good', 'l', cur.hear, rl); } });
+        clip.words.forEach(w => { if (wsNext[w.zh]) { const cur = wsNext[w.zh]; wsNext = Object.assign({}, wsNext); wsNext[w.zh] = { see:cur.see, hear:bump(cur.hear, 'good', { side:'hear' }), prod:cur.prod }; rl = this.logAnswer(w.zh, 'hear', 'good', 'l', cur.hear, rl); } });
         patch.ws = wsNext; patch.rlog = rl;
       }
       const score = verdict === 'pass' ? 2 : verdict === 'close' ? 1 : 0;
@@ -9057,7 +9084,7 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         { key:'hard', label:'Hard', cls:'' },
         { key:'good', label:'Good', cls:'' },
         { key:'easy', label:'Easy', cls:'easy' }
-      ].map(r => Object.assign({}, r, { hint:r.key === 'again' ? 'Later today' : fmtInterval(bump(S.ws[rzh].see, r.key, { relearn:!!this.lapsed[rzh + '#see'] }).s), fn:() => this.rate(r.key) }));
+      ].map(r => Object.assign({}, r, { hint:r.key === 'again' ? 'Later today' : fmtInterval(bump(S.ws[rzh].see, r.key, { side:'see', relearn:!!this.lapsed[rzh + '#see'] }).s), fn:() => this.rate(r.key) }));
       let nextDueText = lrnTmr && !startedCount ? lrnTmr + ' new word' + (lrnTmr === 1 ? '' : 's') + ' from the Path come back tomorrow.' : '';
       if (startedCount > 0) {
         const soon = infos.filter(i => i.started).sort((a, b) => a.dueN - b.dueN)[0];

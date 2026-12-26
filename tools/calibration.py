@@ -12,19 +12,19 @@ PROGRESS.json (optional): the same person's synced progress (SELECT updated_at, 
 
 Where an answer carries p (the app logs it since 25 Dec) that is the prediction, exactly. Older answers have none: with --progress, each word's
 history is run BACKWARDS from its synced state through the model's update rule (bump in app.js), which gives the stability before each answer and
-so the prediction. That needs the synced state to be the one left by the word's last logged answer, and it stops at the first answer of a word's
+so the prediction (only for word-sides with no answer logged since 25 Dec, when the rule became per side). That needs the synced state to be the one left by the word's last logged answer, and it stops at the first answer of a word's
 log (the time before it is unknown) or where the rule cannot be run backwards (a lapse of a strong word, whose drop is capped). Relearning is walked through. So it is an estimate,
 and the rebuilt rows under-count lapses of strong words (the line "stopped at a capped lapse" says how many); exact rows win.
 
-Counted as remembered: Good and Easy, and Hard on a self-rated flip card (f), where Hard means "remembered, with effort". On a typed or spoken
-card (t) Hard means "so close" (a near miss) and counts as not remembered. Answers within 8 hours of the previous one on the same side are left out
+Counted as remembered: Good and Easy, and Hard on a self-rated flip card (f), where Hard means "remembered, with effort". On a typed card (t)
+or one said aloud (v) Hard means "so close" (a near miss) and counts as not remembered. Answers within 8 hours of the previous one on the same side are left out
 (relearning in the same session, where the model's chance is near 1 by design).
 
 The table: by predicted chance, by card kind and by side. A kind whose "right" sits far from "predicted" is mis-scored by the model; the 95% range
 says how sure the "right" figure is with that many answers."""
 import base64, collections, datetime, gzip, json, math, sys, zlib
 
-KIND = {'f': 'flip (self-rated)', 'c': 'multiple choice', 't': 'typed / said', 'a': 'listening choice', 'd': 'dictation', 'l': 'clip understood', 'w': 'word web game', '': '(no kind)'}
+KIND = {'f': 'flip (self-rated)', 'c': 'multiple choice', 't': 'typed / said', 'a': 'listening choice', 'v': 'said aloud', 'd': 'dictation', 'l': 'clip understood', 'w': 'word web game', '': '(no kind)'}
 SIDE = {'s': 'see (reading)', 'h': 'hear (by ear)', 'p': 'produce (say / type)'}
 DIM = {'s': 'see', 'h': 'hear', 'p': 'prod'}
 GRADE = {'a': 'again', 'h': 'hard', 'g': 'good', 'e': 'easy'}
@@ -165,6 +165,10 @@ def main():
             by[(r['w'], r['sk'])].append(r)
         have = {(r['at'], r['w'], r['sk']) for r in exact}
         for (w, sk), es in by.items():
+            # a word-side with any answer logged since 25 Dec is left out: from then on the update rule differs by side (SIDE_GAIN in app.js),
+            # so the old rule cannot be run backwards through those answers (they are counted exactly anyway)
+            if any(e['p'] is not None for e in es):
+                continue
             rows += [x for x in backwards(es, (ws.get(w) or {}).get(DIM[sk])) if (x['at'], x['w'], x['sk']) not in have]
     rows = [r for r in rows if r['at'] >= since and r['el'] >= 1 / 3 and r['p'] > 0]
     if not rows:
