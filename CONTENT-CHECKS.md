@@ -570,3 +570,10 @@ Pack `gwrite-audit-*-of-5.md`, replies in `replies/`. Nearly every line says the
 - **Needed words (`need`) that turned down right answers (17):** 很 cards also take 太 / 真; 在 cards also 呢; 哪儿 also 哪里; 快要 / 就要 cards also 要…了 and 快…了; 是…的 without 是; 小时候. A 儿 no longer matters. Passing `need` is only the first filter: the AI still judges the sentence.
 - **Not applied:** new situations with Chinese in them that gives the answer away (去买水果, 你姐姐个子高吗), 都半夜了 (above HSK 2), "already in university" for 你都二十岁了, and wrong claims: 妹妹高兴笑了 / 孩子们高兴玩 (ungrammatical without 地), 他比我跑得快 "has no 得" (it has), 明天我们一起去看电影吧 "lacks 一起" (it has it).
 - **Same day, from Alvin's "I think mine's right" reports:** 呢's meaning is now "ending that asks 'and what about …?'" (the old one, "and you?", is 你呢); a listening card never sets a light syllable against the same syllable with a full tone (吧 / 八; `lightTwin` in app.js). Kept: 层 (楼 is another word) and 差不多 (不 is bú only before a 4th tone).
+
+## 27 Dec: DeepSeek Write it audit, HSK 3 (203 of 919 lines read, applied); HSK 4 and 5 (580 lines) still to read
+Again nearly every line says "a natural answer can skip the pattern" (its new situations are mostly the old ones word for word), which the "Use: <point title>" question already answers. The 24 situations it had no comment on, and the prompts without a situation, were read against the same rules.
+- **Needed words loosened (41 prompts):** where the point's own title names another form, or an equal form was turned down: 如果 / 的话, 先…再 / 先…然后, 总 / 老, 挺 / 比较, 极了 / 特别, 难 / 容易, 不用 / 不需要, 好像 / 看来 / 看起来, 也 / 都 (一个人都没有), 一个一个 / 一个个, 在…上 / 在…中, 以前 / 前, 晚来 / 晚到, any 球 in 打…球打了.
+- **Situations changed (3):** 他为我们做了饭 and 他为我开了门 (the prompt said "Dad" and "the guard", the model answer only 他); 今天比昨天还冷 ("than yesterday" added, DeepSeek's).
+- **App:** "new meanings of words you know" (g3-52, g4-58, g5-78) doesn't say which word, so the question names it ("Use: 得").
+- **Not applied:** 这两个词不同 → 这个词跟那个词不同 (the title covers 不同, and "word A and word B" is no real situation); 在学习上 / 在工作上 with "In what aspect …?" (stiff English); Chinese inside the situation ("using 跟").

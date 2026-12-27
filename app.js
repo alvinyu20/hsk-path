@@ -1541,8 +1541,9 @@
       if (wantWrite) {
         const w = wr[(e.wn || 0) % wr.length];
         // GR3: a situation ("Your friend asks why you're late. Tell them ...") when the prompt has one, so you say it from the meaning rather than translate word by word
-        // 26 Dec: the pattern to use is part of the question (the DeepSeek audit: most situations have a second natural answer without it, which was then marked wrong)
-        return { type:'write', kicker:'Write it', prompt:(w.sit ? 'What would you say? Use: ' : 'Write this in Chinese. Use: ') + pt.title, big:w.sit || w.en, sit:w.sit || '', en:w.en, bigCls:'en', placeholder:'Characters or pinyin', pt:id, gdim:'w', gtitle:pt.title, model:w.zh, need:w.need || '', reveal:w.zh, explain:'' };
+        // 26 Dec: the pattern to use is part of the question (the DeepSeek audit: most situations have a second natural answer without it, which was then marked wrong).
+        // "new meanings of words you know" doesn't say which word, so there the word itself is named (得, 长 …)
+        return { type:'write', kicker:'Write it', prompt:(w.sit ? 'What would you say? Use: ' : 'Write this in Chinese. Use: ') + (/words you know/i.test(pt.title) ? w.need : pt.title), big:w.sit || w.en, sit:w.sit || '', en:w.en, bigCls:'en', placeholder:'Characters or pinyin', pt:id, gdim:'w', gtitle:pt.title, model:w.zh, need:w.need || '', reveal:w.zh, explain:'' };
       }
       // every exercise of a point comes up once per round (e.sc: the ones shown in this round) before any comes again, and not one shown lately (e.sn: the last few it used); a new round starts when all have had a turn
       const np = pt.pool.length; const lastSeen = Array.isArray(e.sn) ? e.sn : []; const inRound = Array.isArray(e.sc) ? e.sc : [];

@@ -7,10 +7,10 @@ g3-2	My phone was taken away by my brother.	我的手机被哥哥拿走了。	�
 g3-2	The cup was broken by the child.	杯子被孩子打坏了。	被
 g3-2	The book was taken away by the teacher.	书被老师拿走了。	被
 g3-2	My cake was eaten by my brother.	我的蛋糕被哥哥吃了。	被
-g3-3	If it rains tomorrow, I will not go.	如果明天下雨，我就不去。	如果+就
-g3-3	If you are tired, then rest.	你累的话，就休息吧。	的话
-g3-3	If you have time, call me.	如果你有时间，就给我打电话。	如果+就
-g3-3	If it is hot, I will drink cold water.	如果很热，我就喝冷水。	如果+就
+g3-3	If it rains tomorrow, I will not go.	如果明天下雨，我就不去。	如果|的话
+g3-3	If you are tired, then rest.	你累的话，就休息吧。	如果|的话
+g3-3	If you have time, call me.	如果你有时间，就给我打电话。	如果|的话
+g3-3	If it is hot, I will drink cold water.	如果很热，我就喝冷水。	如果|的话
 g3-4	This dish is not only cheap but also tasty.	这个菜不但便宜，而且好吃。	不但+而且
 g3-4	She can not only sing but also dance.	她不但会唱歌，而且会跳舞。	不但+而且
 g3-4	This phone is not only cheap but also good to use.	这个手机不但便宜，而且很好用。	不但+而且
@@ -51,10 +51,10 @@ g3-13	I want tea or coffee.	我想喝茶或者咖啡。	或者
 g3-13	Do you want to go by train or by plane?	你想坐火车还是坐飞机？	还是
 g3-13	I will go on Monday or Tuesday.	我星期一或者星期二去。	或者
 g3-13	Is this tea or coffee?	这是茶还是咖啡？	还是
-g3-14	Wash your hands first, then eat.	先洗手，再吃饭。	先+再
-g3-14	I shower first, then sleep.	我先洗澡，再睡觉。	先+再
-g3-14	Think first, then speak.	先想一想，再说。	先+再
-g3-14	I will wash the clothes first, then clean the room.	我先洗衣服，再打扫房间。	先+再
+g3-14	Wash your hands first, then eat.	先洗手，再吃饭。	先+再|先+然后
+g3-14	I shower first, then sleep.	我先洗澡，再睡觉。	先+再|先+然后
+g3-14	Think first, then speak.	先想一想，再说。	先+再|先+然后
+g3-14	I will wash the clothes first, then clean the room.	我先洗衣服，再打扫房间。	先+再|先+然后
 g3-15	He eats while watching TV.	他一边吃饭一边看电视。	一边
 g3-15	She sings while walking.	她一边走路一边唱歌。	一边
 g3-15	I listen to music while doing homework.	我一边做作业，一边听音乐。	一边
@@ -95,18 +95,18 @@ g3-24	I have been waiting for you here all along.	我一直在这里等你。	�
 g3-24	Please keep going straight ahead.	请一直往前走。	一直
 g3-24	He has always been late.	他一直迟到。	一直
 g3-24	She has been studying Chinese all along.	她一直在学汉语。	一直
-g3-25	He is always busy.	他总是很忙。	总
-g3-25	She is always late.	她总是迟到。	总
-g3-25	He is always at the library.	他总是在图书馆。	总
-g3-25	My brother always plays games.	我弟弟总是玩游戏。	总
+g3-25	He is always busy.	他总是很忙。	总|老
+g3-25	She is always late.	她总是迟到。	总|老
+g3-25	He is always at the library.	他总是在图书馆。	总|老
+g3-25	My brother always plays games.	我弟弟总是玩游戏。	总|老
 g3-26	We often eat together.	我们常常一起吃饭。	常
 g3-26	I usually get up at seven.	我平时七点起床。	平时|一般
 g3-26	I often go swimming.	我常常去游泳。	常
 g3-26	He usually goes to bed at ten.	他一般十点睡觉。	平时|一般
-g3-27	His Chinese is quite good.	他的汉语挺好的。	挺
-g3-27	I am extremely tired.	我累极了。	极了
-g3-27	I am extremely hungry.	我饿极了。	极了
-g3-27	He is quite tall.	他挺高的。	挺
+g3-27	His Chinese is quite good.	他的汉语挺好的。	挺|比较
+g3-27	I am extremely tired.	我累极了。	极了|特别
+g3-27	I am extremely hungry.	我饿极了。	极了|特别
+g3-27	He is quite tall.	他挺高的。	挺|比较
 g3-28	He is as tall as me.	他跟我一样高。	一样
 g3-28	These two words are not the same.	这两个字不一样。	一样|不同
 g3-28	My bag is the same as yours.	我的包跟你的一样。	一样
@@ -115,10 +115,10 @@ g3-29	He is much taller than me.	他比我高多了。	比+多了
 g3-29	Today is even colder than yesterday.	今天比昨天还冷。	比+还|比+更
 g3-29	My phone is cheaper than yours.	我的手机比你的便宜。	比
 g3-29	He runs much faster than me.	他跑得比我快多了。	比+多了
-g3-30	Chinese is not hard to learn.	汉语不难学。	难
-g3-30	It is easy to catch a cold in winter.	冬天容易感冒。	容易
-g3-30	This book is easy to understand.	这本书很容易看懂。	容易
-g3-30	This question is hard to understand.	这个问题很难懂。	难
+g3-30	Chinese is not hard to learn.	汉语不难学。	难|容易
+g3-30	It is easy to catch a cold in winter.	冬天容易感冒。	容易|难
+g3-30	This book is easy to understand.	这本书很容易看懂。	容易|难
+g3-30	This question is hard to understand.	这个问题很难懂。	难|容易
 g3-31	I cannot understand.	我听不懂。	不
 g3-31	Can you see clearly?	你看得清楚吗？	得
 g3-31	I cannot see clearly.	我看不清楚。	不
@@ -139,9 +139,9 @@ g3-35	We have not seen each other for three years.	我们三年没见面了。	�
 g3-35	I have not eaten for a whole day.	我一天没吃饭了。	没
 g3-35	I have not slept for 2 days.	我两天没睡觉了。	没
 g3-35	He has not called me for a month.	他一个月没给我打电话了。	没
-g3-36	I must arrive before eight.	八点以前我必须到。	以前
+g3-36	I must arrive before eight.	八点以前我必须到。	以前|前
 g3-36	After eating, we will go for a walk.	吃饭以后，我们去走走。	以后
-g3-36	Before eating, wash your hands.	吃饭以前，先洗手。	以前
+g3-36	Before eating, wash your hands.	吃饭以前，先洗手。	以前|前
 g3-36	After I go home, I will call you.	我回家以后，给你打电话。	以后
 g3-37	He did not drink coffee before; later he did.	他以前不喝咖啡，后来喝了。	后来
 g3-37	In the end we got home.	最后我们到家了。	最后
@@ -156,9 +156,9 @@ g3-39	I should go now.	我该走了。	该|应该
 g3-39	You should call your mother.	你应该给妈妈打电话。	应该|该
 g3-39	I should go to bed.	我该睡觉了。	应该|该
 g3-40	You must come at eight.	你必须八点来。	必须
-g3-40	You do not need to hurry.	你不用急。	不用
+g3-40	You do not need to hurry.	你不用急。	不用|不需要
 g3-40	He must finish it today.	他今天必须做完。	必须
-g3-40	You do not need to come tomorrow.	你明天不用来。	不用
+g3-40	You do not need to come tomorrow.	你明天不用来。	不用|不需要
 g3-41	You had better wear a bit more.	你最好多穿一点儿。	最好
 g3-41	We had better go now.	我们最好现在就走。	最好
 g3-41	You had better take the medicine.	你最好吃药。	最好
@@ -167,10 +167,10 @@ g3-42	I only drink water.	我只喝水。	只
 g3-42	We can only walk.	我们只能走路。	只
 g3-42	I only have 10 yuan.	我只有十块钱。	只
 g3-42	We can only wait here.	我们只能在这里等。	只
-g3-43	He seems not to be at home.	他好像不在家。	好像
-g3-43	This dish looks delicious.	这个菜看起来很好吃。	看起来|好像
-g3-43	It looks like it is going to rain.	看起来要下雨了。	看起来|看来
-g3-43	He seems to know.	他好像知道。	好像
+g3-43	He seems not to be at home.	他好像不在家。	好像|看来|看起来
+g3-43	This dish looks delicious.	这个菜看起来很好吃。	看起来|看来|好像
+g3-43	It looks like it is going to rain.	看起来要下雨了。	看起来|看来|好像
+g3-43	He seems to know.	他好像知道。	好像|看来|看起来
 g3-44	It is probably nine o'clock now.	现在大概九点了。	大概
 g3-44	Actually I am not a teacher.	其实我不是老师。	其实|当然
 g3-44	It is probably 3 o'clock now.	现在大概三点。	大概
@@ -184,15 +184,15 @@ g3-46	I will be there right away.	我马上就到。	马上
 g3-46	It suddenly rained.	突然下雨了。	突然
 g3-46	I will definitely go.	我一定去。	一定
 g3-47	Everyone knows.	谁都知道。	都
-g3-47	I do not want to go anywhere.	我哪儿都不想去。	都
+g3-47	I do not want to go anywhere.	我哪儿都不想去。	都|也
 g3-47	Anyone can come.	谁都可以来。	都
-g3-47	I did not buy anything.	我什么都没买。	都
+g3-47	I did not buy anything.	我什么都没买。	都|也
 g3-48	Eat whatever you want.	你想吃什么就吃什么。	什么+就
 g3-48	Go wherever you want to go.	你想去哪儿就去哪儿。	哪儿+就
 g3-48	Eat as much as you want.	你想吃多少就吃多少。	多少+就
 g3-48	Choose whichever you like.	你喜欢哪个就买哪个。	哪+就
-g3-49	There is not a single person here.	这里一个人也没有。	也
-g3-49	I have not eaten a single bite.	我一口也没吃。	也
+g3-49	There is not a single person here.	这里一个人也没有。	也|都
+g3-49	I have not eaten a single bite.	我一口也没吃。	也|都
 g3-49	I do not have a single yuan.	我一块钱也没有。	也|都
 g3-49	She did not eat a single bite.	她一口饭也没吃。	也|都
 g3-50	I waited an hour and a half.	我等了一个半小时。	半
@@ -207,14 +207,14 @@ g3-52	I have to go.	我得走了。	得
 g3-52	The child has grown up.	孩子长大了。	长
 g3-52	I have to study this evening.	我今天晚上得学习。	得
 g3-52	The flowers grow very fast.	花长得很快。	长
-g3-53	We played basketball all afternoon.	我们打篮球打了一个下午。	打篮球打
+g3-53	We played basketball all afternoon.	我们打篮球打了一个下午。	球打
 g3-53	He read for two hours.	他看书看了两个小时。	看书看|看了两个小时
 g3-53	I waited for you for a long time.	我等你等了很久。	等你等|等了你很久
 g3-53	She spent an hour cooking.	她做饭做了一个小时。	做饭做|做了一个小时
 g3-54	It has been two weeks since school started.	开学已经两个星期了。	开学
 g3-54	They have been married for ten years.	他们结婚十年了。	结婚
 g3-54	We have known each other for five years.	我们认识五年了。	认识
-g3-54	He has been in China for a year.	他来中国一年了。	来中国
+g3-54	He has been in China for a year.	他来中国一年了。	中国
 g3-55	He keeps coming in and going out.	他一会儿进来，一会儿出去。	一会儿
 g3-55	The weather is cold one moment and hot the next.	天气一会儿冷，一会儿热。	一会儿
 g3-55	The child laughs one moment and cries the next.	孩子一会儿笑，一会儿哭。	一会儿
@@ -225,7 +225,7 @@ g3-56	This bag is no more expensive than that one.	这个包不比那个贵。	�
 g3-56	The food here is no worse than a restaurant's.	这里的菜不比饭店的差。	不比
 g3-57	I arrived ten minutes earlier than him.	我比他早到十分钟。	早
 g3-57	He ate one more bowl of rice than me.	他比我多吃了一碗饭。	多吃
-g3-57	He came half an hour later than me.	他比我晚来了半个小时。	晚来
+g3-57	He came half an hour later than me.	他比我晚来了半个小时。	晚
 g3-57	She slept an hour less than me.	她比我少睡了一个小时。	少睡
 g3-58	I think I have seen her somewhere.	我好像在哪儿见过她。	哪儿
 g3-58	Would you like something to eat?	你想吃一点儿什么吗？	什么+吗
@@ -251,10 +251,10 @@ g3-63	Every one of these apples is big.	这些苹果个个都很大。	个个
 g3-63	Every one of his photos is good-looking.	他的照片张张都很好看。	张张
 g3-63	Every one of these children is clever.	这些孩子个个都很聪明。	个个
 g3-63	Every one of the students came.	学生们个个都来了。	个个
-g3-64	Please come in one at a time.	请一个一个地进来。	一个一个
-g3-64	My Chinese is getting better day by day.	我的汉语一天一天地好起来了。	一天一天
-g3-64	Let's do it little by little.	我们一点一点地做吧。	一点一点
-g3-64	Please speak one at a time.	请一个一个地说。	一个一个
+g3-64	Please come in one at a time.	请一个一个地进来。	一个一个|一个个
+g3-64	My Chinese is getting better day by day.	我的汉语一天一天地好起来了。	一天一天|一天天
+g3-64	Let's do it little by little.	我们一点一点地做吧。	一点一点|一点点
+g3-64	Please speak one at a time.	请一个一个地说。	一个一个|一个个
 g3-65	This top is neither too big nor too small.	这件衣服不大不小。	不大不小
 g3-65	Today is neither cold nor hot.	今天不冷不热。	不冷不热
 g3-65	Just the right number of people came.	来的人不多不少。	不多不少
@@ -279,8 +279,8 @@ g3-70	From tomorrow on, I will run every morning.	从明天起，我每天早上
 g3-70	From that day on, we became good friends.	从那天起，我们就变成了好朋友。	从+起
 g3-70	From today on, I am not drinking any more.	从今天起，我不喝酒了。	从+起
 g3-70	From now on, I will study hard.	从现在起，我要努力学习。	从+起
-g3-71	With my studies, my teacher gave me a lot of help.	在学习上，老师给了我很多帮助。	在+上
-g3-71	When it comes to work, he is very serious.	在工作上，他很认真。	在+上
+g3-71	With my studies, my teacher gave me a lot of help.	在学习上，老师给了我很多帮助。	在+上|在+中
+g3-71	When it comes to work, he is very serious.	在工作上，他很认真。	在+上|在+中
 g3-71	In life, we will meet many problems.	在生活中，我们会遇到很多问题。	在+中
 g3-71	On this matter, I agree with you.	在这件事情上，我同意你。	在+上
 g3-72	For me, this chance is very important.	对我来说，这个机会非常重要。	对+来说

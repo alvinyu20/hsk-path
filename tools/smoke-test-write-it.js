@@ -93,6 +93,14 @@ const startState = () => {
   await page.waitForFunction(() => window.shanlu.state.qtyped === '我把门关上了' && !window.shanlu.state.wrListen);
   check(await page.inputValue('#answer-input') === '我把门关上了', 'Say it fills the box with what it heard');
 
+  // 27 Dec: "new meanings of words you know" doesn't say which word, so the question names it
+  const named = await page.evaluate(() => {
+    const a = window.shanlu, G = window.HSK3_GRAMMAR, p = G.points.find((x) => x.id === 'g3-52'), done = {}; done[p.lesson] = 100; a.setState({ gres: done });
+    G.points.filter((x) => x.lesson === p.lesson).forEach((x) => { for (let i = 0; i < 4; i++) a.gptRecord(x.id, 'r', true, 'easy'); });
+    for (let i = 0; i < 400; i++) { a.startGrammarReview(true); const q = (a.quizQs || []).find((x) => x.type === 'write' && x.pt === 'g3-52'); if (q) return [q.prompt, q.need]; }
+    return null;
+  });
+  check(!!named && named[0].endsWith('Use: ' + named[1]), 'a "words you know" question names the word: ' + JSON.stringify(named));
   check(errors.length === 0, 'no page errors' + (errors.length ? ': ' + errors.join(' / ') : ''));
   await browser.close(); server.close();
   if (failures) { console.log(failures + ' failed'); process.exit(1); }
