@@ -42,7 +42,7 @@ g5-10	He did not say thank you; instead he got angry.	他没有说谢谢，反�
 g5-11	Hurry up, otherwise we will be late.	快一点，不然我们会迟到。	不然|要不
 g5-11	Go to bed early, otherwise you will be tired tomorrow.	早点睡，不然明天你会很累。	不然|要不
 g5-11	Study hard, otherwise you will not pass the exam.	好好学习，不然你不会通过考试。	不然|要不
-g5-11	How about we eat noodles today?	要不今天我们吃面条吧？	要不
+g5-11	How about we eat noodles today?	要不今天我们吃面条吧？	不然|要不
 g5-12	He is only a child after all.	他毕竟还是个孩子。	毕竟
 g5-12	After all, she is your friend.	毕竟她是你的朋友。	毕竟
 g5-12	After all, it is only a game.	毕竟只是一个游戏。	毕竟
@@ -143,18 +143,18 @@ g5-36	Please come at once.	请立刻来。	立刻|立即
 g5-36	He ran over at once.	他立即跑了过去。	立刻|立即
 g5-36	She called him at once.	她立刻给他打了电话。	立刻|立即
 g5-36	Please answer at once.	请立即回答。	立刻|立即
-g5-37	It is getting dark.	天渐渐黑了。	渐渐|逐渐
-g5-37	His Chinese is gradually getting better.	他的汉语渐渐好起来了。	渐渐|逐渐
-g5-37	He is gradually getting used to life here.	他渐渐习惯了这里的生活。	渐渐|逐渐
-g5-37	The city has gradually grown bigger.	这个城市逐渐变大了。	渐渐|逐渐
+g5-37	It is getting dark.	天渐渐黑了。	渐渐|逐渐|逐步
+g5-37	His Chinese is gradually getting better.	他的汉语渐渐好起来了。	渐渐|逐渐|逐步
+g5-37	He is gradually getting used to life here.	他渐渐习惯了这里的生活。	渐渐|逐渐|逐步
+g5-37	The city has gradually grown bigger.	这个城市逐渐变大了。	渐渐|逐渐|逐步
 g5-38	He has never told me.	他始终没有告诉我。	始终
 g5-38	She has always believed in herself.	她始终相信自己。	始终
 g5-38	She has never changed her mind.	她始终没有改变主意。	始终
 g5-38	He always believes that he can win.	他始终相信自己能赢。	始终
-g5-39	It rained for three days in a row.	连续下了三天雨。	连续
-g5-39	The rain went on for a week.	雨持续下了一个星期。	持续
-g5-39	He was ill for three days in a row.	他连续病了三天。	连续
-g5-39	The snow went on for two days.	雪持续下了两天。	持续
+g5-39	It rained for three days in a row.	连续下了三天雨。	连续|持续
+g5-39	The rain went on for a week.	雨持续下了一个星期。	连续|持续
+g5-39	He was ill for three days in a row.	他连续病了三天。	连续|持续
+g5-39	The snow went on for two days.	雪持续下了两天。	连续|持续
 g5-40	I saw him again.	我再次见到了他。	再次
 g5-40	Please check again.	请再次检查。	再次
 g5-40	He came to our home again.	他再次来到了我们家。	再次
@@ -183,10 +183,10 @@ g5-46	This problem is hard to solve.	这个问题难以解决。	难以
 g5-46	His words are hard to believe.	他的话让人难以相信。	难以
 g5-46	This situation is hard to understand.	这种情况难以理解。	难以
 g5-46	His idea is hard to accept.	他的想法难以接受。	难以
-g5-47	Please come as early as possible.	请尽量早点来。	尽量
-g5-47	I will do my best to help you.	我会尽力帮你。	尽力
-g5-47	I will walk as much as possible.	我会尽量多走路。	尽量
-g5-47	We will do our best to finish it.	我们会尽力完成。	尽力
+g5-47	Please come as early as possible.	请尽量早点来。	尽量|尽力
+g5-47	I will do my best to help you.	我会尽力帮你。	尽量|尽力
+g5-47	I will walk as much as possible.	我会尽量多走路。	尽量|尽力
+g5-47	We will do our best to finish it.	我们会尽力完成。	尽量|尽力
 g5-48	In case it rains, we will stay at home.	万一下雨，我们就在家。	万一
 g5-48	In case you do not manage to find me, call me.	万一你没找到我，就给我打电话。	万一
 g5-48	In case I am late, please wait for me.	万一我迟到，请你等我。	万一
@@ -266,7 +266,7 @@ g5-66	I treat you as my best friend.	我把你当成最好的朋友。	当成|�
 g5-67	The meal has been cooked.	饭做好了。	好了
 g5-67	The problem has been solved.	问题解决了。	解决
 g5-67	The door has been closed.	门关好了。	好了
-g5-67	The work has been done.	工作做完了。	做完
+g5-67	The work has been done.	工作做完了。	完
 g5-68	A new classmate has joined our class.	我们班来了一位新同学。	来了
 g5-68	I have lost a book.	我丢了一本书。	丢了
 g5-68	I lost my keys.	我丢了钥匙。	丢了
@@ -284,8 +284,8 @@ g5-71	Compared with him, my Chinese is a little worse.	跟他相比，我的汉�
 g5-71	Compared with last month, the price is lower.	跟上个月相比，价格低了。	相比
 g5-71	Compared with him, I am taller.	跟他相比，我更高。	相比
 g5-72	He is three years older than me.	他比我大三岁。	比+岁
-g5-72	This book is a bit more expensive than that one.	这本书比那本贵一点。	比+一点
-g5-72	This bag is much more expensive than that one.	这个包比那个贵很多。	比+很多
+g5-72	This book is a bit more expensive than that one.	这本书比那本贵一点。	比+一点|比+一些
+g5-72	This bag is much more expensive than that one.	这个包比那个贵很多。	比+多
 g5-72	My sister is two years older than me.	姐姐比我大两岁。	比+岁
 g5-73	There is a flower on the table.	桌子上有一朵花。	朵
 g5-73	A painting hangs on the wall.	墙上挂着一幅画。	幅

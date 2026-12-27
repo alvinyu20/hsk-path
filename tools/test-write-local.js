@@ -52,7 +52,7 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   });
   needs.forEach(([t, r], i) => check(r === (i < 3 ? 'goes on' : 'turned down'), t + ': ' + r));
   // 27 Dec, the same for HSK 3: another form that the point's own title names
-  await ctx.addInitScript(() => { try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1:1, 2:1, 3:1 })); } catch (e) {} });
+  await ctx.addInitScript(() => { try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1:1, 2:1, 3:1, 4:1 })); } catch (e) {} });
   await page.goto(url + '?level=3'); await page.waitForSelector('.app'); await page.waitForTimeout(800);
   const needs3 = await page.evaluate(async () => {
     const a = window.shanlu, plain = (z) => z.replace(/儿/g, ''); const out = [];
@@ -68,6 +68,24 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
     return out;
   });
   needs3.forEach(([t, r, want]) => check(r === want, t + ': ' + r));
+  // ... and for HSK 4 and 5
+  for (const [lv, list] of [[4, [
+      ['g4-19', '我太累了，不得不休息。', '我太累了，只好休息', 'goes on'], ['g4-70', '没有人不喜欢放假。', '没人不喜欢放假', 'goes on'], ['g4-3', '尽管很晚，他还是在工作。', '尽管很晚，他还在工作', 'goes on'],
+      ['g4-67', '别把垃圾往地上扔。', '别把垃圾扔在地上', 'goes on'], ['g4-97', '这次我说什么也得去。', '这次我说什么也要去', 'goes on'], ['g4-24', '她竟然忘了带手机。', '她忘了带手机', 'turned down']]],
+    [5, [['g5-39', '雨持续下了一个星期。', '连续下了一个星期雨', 'goes on'], ['g5-47', '我会尽力帮你。', '我会尽量帮你', 'goes on'], ['g5-72', '这个包比那个贵很多。', '这个包比那个贵多了', 'goes on'], ['g5-44', '这绝对不是真的。', '这不是真的', 'turned down']]]]) {
+    await page.goto(url + '?level=' + lv); await page.waitForSelector('.app'); await page.waitForTimeout(800);
+    const res = await page.evaluate(async ([lv, list]) => {
+      const a = window.shanlu, out = [];
+      for (const [pid, model, typed, want] of list) {
+        const p = window['HSK' + lv + '_GRAMMAR'].points.find((x) => x.id === pid), w = p.write.find((x) => x.zh === model); if (!w) { out.push([typed, 'no such prompt', want]); continue; }
+        a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:false, qbusy:false, qerr:'', qtyped:typed, qcorrect:false, qself:false });
+        await a.checkWrite({ type:'write', big:'x', gtitle:'t', model:w.zh, need:w.need, pt:pid, gdim:'w' });
+        out.push([typed, a.state.qchecked && !a.state.qcorrect ? 'turned down' : 'goes on', want]);
+      }
+      return out;
+    }, [lv, list]);
+    res.forEach(([t, r, want]) => check(r === want, t + ': ' + r));
+  }
   // a run-on, toneless pinyin answer reaches the AI split into syllables, with the model answer's pinyin beside it (Qwen could not read babarangwomaiyao as one run)
   const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
   await ctx2.addInitScript(() => { window.SHANLU_AUTO_SHARE = 0; localStorage.setItem('shanlu-ai', JSON.stringify({ provider:'alibaba', ali:{ key:'test-key' } })); });

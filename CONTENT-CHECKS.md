@@ -577,3 +577,10 @@ Again nearly every line says "a natural answer can skip the pattern" (its new si
 - **Situations changed (3):** 他为我们做了饭 and 他为我开了门 (the prompt said "Dad" and "the guard", the model answer only 他); 今天比昨天还冷 ("than yesterday" added, DeepSeek's).
 - **App:** "new meanings of words you know" (g3-52, g4-58, g5-78) doesn't say which word, so the question names it ("Use: 得").
 - **Not applied:** 这两个词不同 → 这个词跟那个词不同 (the title covers 不同, and "word A and word B" is no real situation); 在学习上 / 在工作上 with "In what aspect …?" (stiff English); Chinese inside the situation ("using 跟").
+
+## 27 Dec: DeepSeek Write it audit, HSK 4 and 5 (580 lines read, applied). The whole audit (919 lines) is done
+Nearly all lines again say "a natural answer can skip the pattern", answered by the "Use: <point title>" question; prompts without a situation were read too.
+- **Model answers replaced (3, all HSK 4, with sentences already on the site):** 首先要洗手，其次要吃饭 → 首先要多听，其次要多说 (DeepSeek: unnatural; 首先…其次 ranks points, it does not order steps); 首先要想好，其次再开始 → 首先要认真听，其次要多练习 (same fault, found here); 这个办法很便宜，同时也很好 → 这个办法很好，同时也很简单 (DeepSeek: a 办法 is not 便宜).
+- **Needed words loosened (47 prompts: 31 HSK 4, 16 HSK 5):** 不得不 / 只好, 本来 / 原来, 实在 / 确实, 估计 / 恐怕 / 也许, 死了 / 厉害, 没人 as well as 没有人, 不能不 / 不得不, 说什么也要, 把 without 往, 尽管 with 还 or 可是, 一切 / 所有, 整 / 全部, 连续 / 持续, 尽量 / 尽力, 渐渐 / 逐步, 不然 / 要不, 一点 / 一些, 贵多了.
+- **Situations changed (13):** the two new models, and prompts that never said what to say ("Describe the view", "Tell someone about him", "make a promise about alcohol").
+- **Not applied:** new situations written in Chinese or holding the pattern (HSK 4 lines 197 to 297 and most of HSK 5: they give the answer away); 她为了学汉语而来到中国 "unnatural" (it is ordinary); 打坏 → 打碎 for a cup (both are said); naming the measure word for 朵 / 幅 (the measure word is what is being tested); 来了 / 丢了 "can be reordered" (the title asks for that order).
