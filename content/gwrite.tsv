@@ -11,10 +11,10 @@ g1-shi	She is my classmate.	她是我的同学。	是
 g1-shi	I am not a teacher.	我不是老师。	是
 g1-shi	My dad is a doctor.	我爸爸是医生。	是
 g1-shi	This is not my cup.	这不是我的杯子。	是
-g1-hen	I am very busy today.	我今天很忙。	很
+g1-hen	I am very busy today.	我今天很忙。	很|太|真
 g1-hen	This apple is really tasty!	这个苹果真好吃！	真|很|太
-g1-hen	This dish is very tasty.	这个菜很好吃。	很
-g1-hen	This phone is too expensive.	这个手机太贵了。	太
+g1-hen	This dish is very tasty.	这个菜很好吃。	很|太|真
+g1-hen	This phone is too expensive.	这个手机太贵了。	太|很|真
 g1-youdianr	His home is a bit small.	他家有点儿小。	有点儿
 g1-youdianr	I am a bit cold.	我有点儿冷。	有点儿
 g1-youdianr	This apple is a bit expensive.	这个苹果有点儿贵。	有点儿
@@ -27,7 +27,7 @@ g1-qword	What is your name?	你叫什么名字？	什么
 g1-qword	Who is your teacher?	你们的老师是谁？	谁
 g1-qword	How much is this cup?	这个杯子多少钱？	多少
 g1-qword	What do you want to buy?	你想买什么？	什么
-g1-qword	Where is your older brother?	你哥哥在哪儿？	哪儿
+g1-qword	Where is your older brother?	你哥哥在哪儿？	哪儿|哪里
 g1-qword	Who is that person?	那个人是谁？	谁
 g1-neg	I do not drink tea.	我不喝茶。	不
 g1-neg	He did not come today.	他今天没来。	没
@@ -129,10 +129,10 @@ g1-ne	I am very busy. And you?	我很忙，你呢？	呢
 g1-ne	Where is my book?	我的书呢？	呢
 g1-ne	I am a student; and you?	我是学生，你呢？	呢
 g1-ne	Where is my older brother?	我哥哥呢？	呢
-g1-prog	My older sister is reading.	姐姐在看书。	在|正在
-g1-prog	Mom is cooking.	妈妈在做饭呢。	在|正在
-g1-prog	My dad is working.	爸爸在工作。	在
-g1-prog	We are having class right now.	我们正在上课。	正在
+g1-prog	My older sister is reading.	姐姐在看书。	在|呢
+g1-prog	Mom is cooking.	妈妈在做饭呢。	在|呢
+g1-prog	My dad is working.	爸爸在工作。	在|呢
+g1-prog	We are having class right now.	我们正在上课。	在|呢
 g1-le1	I ate two buns.	我吃了两个包子。	了
 g1-le1	He bought a phone.	他买了一个手机。	了
 g1-le1	I bought two books.	我买了两本书。	了

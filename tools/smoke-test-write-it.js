@@ -44,6 +44,7 @@ const startState = () => {
   });
   check(await openWrite(), 'Write it comes up with no AI set up');
   await page.waitForSelector('.q-card');
+  check(await page.evaluate(() => { const q = window.shanlu.quizQs[window.shanlu.state.qi]; return document.querySelector('.q-prompt').textContent.indexOf('Use: ' + q.gtitle) > 0; }), 'the question says which pattern to use');
   check(/Show the answer/.test(await page.textContent('.scr-quiz .btn.pri.big')), 'an empty box offers "Show the answer"');
   check(await page.isVisible('.wr-note'), 'it says you check it yourself');
 

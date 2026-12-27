@@ -37,6 +37,20 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
     if (ok) check(r.checked && r.correct, 'right without the AI: ' + t + ' for ' + m);
     else check(!r.checked && r.self && !r.err, 'not the model answer, and no AI set up: check it yourself: ' + t + ' for ' + m);
   }
+  // 26 Dec: the needed words no longer turn down right answers (each is only a first filter: what passes it goes on to the AI, or to Check it yourself)
+  const needs = await page.evaluate(async () => {
+    const a = window.shanlu, all = [].concat(window.HSK1_GRAMMAR.points, (window.HSK2_GRAMMAR || { points:[] }).points); const out = [];
+    const run = async (pid, model, typed) => {
+      const p = all.find((x) => x.id === pid), plain = (z) => z.replace(/儿/g, ''), w = p && p.write.find((x) => plain(x.zh) === plain(model)); if (!w) { out.push([typed, 'no such prompt']); return; }
+      a.setState({ screen:'quiz', qmode:'greview', qi:0, qres:[], qchecked:false, qbusy:false, qerr:'', qtyped:typed, qcorrect:false, qself:false });
+      await a.checkWrite({ type:'write', big:'x', gtitle:'t', model:w.zh, need:w.need, pt:pid, gdim:'w' });
+      out.push([typed, a.state.qchecked && !a.state.qcorrect ? 'turned down' : 'goes on']);
+    };
+    await run('g1-hen', '我今天很忙。', '我今天太忙了'); await run('g1-youdianr', '我有点儿冷。', '我今天有点冷'); await run('g1-prog', '爸爸在工作。', '爸爸工作呢');
+    await run('g1-hen', '我今天很忙。', '我今天忙');
+    return out;
+  });
+  needs.forEach(([t, r], i) => check(r === (i < 3 ? 'goes on' : 'turned down'), t + ': ' + r));
   // a run-on, toneless pinyin answer reaches the AI split into syllables, with the model answer's pinyin beside it (Qwen could not read babarangwomaiyao as one run)
   const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
   await ctx2.addInitScript(() => { window.SHANLU_AUTO_SHARE = 0; localStorage.setItem('shanlu-ai', JSON.stringify({ provider:'alibaba', ali:{ key:'test-key' } })); });

@@ -1344,6 +1344,12 @@
   // so a wrong answer must never sound like the right one. A word with several readings ("zhī / zhǐ") clashes if any of them match.
   const soundKeys = (py) => String(py || '').toLowerCase().split(/[\/,;]/).map(r => r.replace(/[\s'’·\-]/g, '')).filter(Boolean);
   const soundsAlike = (a, b) => { const x = soundKeys(BANK[a] && BANK[a].py); return soundKeys(BANK[b] && BANK[b].py).some(r => x.indexOf(r) >= 0); };
+  // The same syllables where one word has a light (toneless) syllable and the other a full tone (吧 ba / 八 bā, 26 Dec): said on their own they are
+  // too close to tell apart fairly, so they are never offered against each other by ear. Two full tones (买 mǎi / 卖 mài) still are.
+  const lightTwin = (a, b) => {
+    const forms = (z) => soundKeys(BANK[z] && BANK[z].py), marks = (r) => (r.normalize('NFD').match(/[\u0300\u0301\u0304\u030c]/g) || []).length;
+    return forms(a).some(x => forms(b).some(y => toneless(x) === toneless(y) && marks(x) !== marks(y)));
+  };
   // ---------- smarter wrong answers (D4) ----------
   // Besides random words of the same kind, a card can offer the words a learner really mixes up with this one:
   //   look:   same length, differing only in look-alike characters (买 / 卖, 他 / 她, 午 / 牛; data/confusers.js from content/look-alikes.tsv)
@@ -1386,7 +1392,7 @@
   const SMART_MAX = 2;   // a Review card keeps at least one ordinary wrong answer
   const others = (zh, k, byMeaning, byEar) => {
     const w = BANK[zh];
-    const fair = (z) => z !== zh && !(byEar && soundsAlike(z, zh)) && !sameMeaning(zh, z);
+    const fair = (z) => z !== zh && !(byEar && (soundsAlike(z, zh) || lightTwin(z, zh))) && !sameMeaning(zh, z);
     // reading a word: look-alikes, its opposite, its word family, its topic; hearing a word: other tones, then its family; hearing its meaning: other tones, opposite, topic
     const tiers = byEar ? (byMeaning ? ['tone', 'opp', 'topic'] : ['tone', 'family']) : ['look', 'opp', 'family', 'topic'];
     const smart = smartPicks(zh, tiers, Math.min(SMART_MAX, k), (z, got) => fair(z) && BANK[z].en !== w.en && (!byMeaning || (!glossClash(BANK[z].en, w.en) && !got.some(p => glossClash(BANK[p].en, BANK[z].en)))));
@@ -1535,7 +1541,8 @@
       if (wantWrite) {
         const w = wr[(e.wn || 0) % wr.length];
         // GR3: a situation ("Your friend asks why you're late. Tell them ...") when the prompt has one, so you say it from the meaning rather than translate word by word
-        return { type:'write', kicker:'Write it · ' + pt.title, prompt:w.sit ? 'What would you say? Write it in Chinese (characters or pinyin)' : 'Write this in Chinese (characters or pinyin)', big:w.sit || w.en, sit:w.sit || '', en:w.en, bigCls:'en', placeholder:'Your own sentence', pt:id, gdim:'w', gtitle:pt.title, model:w.zh, need:w.need || '', reveal:w.zh, explain:'' };
+        // 26 Dec: the pattern to use is part of the question (the DeepSeek audit: most situations have a second natural answer without it, which was then marked wrong)
+        return { type:'write', kicker:'Write it', prompt:(w.sit ? 'What would you say? Use: ' : 'Write this in Chinese. Use: ') + pt.title, big:w.sit || w.en, sit:w.sit || '', en:w.en, bigCls:'en', placeholder:'Characters or pinyin', pt:id, gdim:'w', gtitle:pt.title, model:w.zh, need:w.need || '', reveal:w.zh, explain:'' };
       }
       // every exercise of a point comes up once per round (e.sc: the ones shown in this round) before any comes again, and not one shown lately (e.sn: the last few it used); a new round starts when all have had a turn
       const np = pt.pool.length; const lastSeen = Array.isArray(e.sn) ? e.sn : []; const inRound = Array.isArray(e.sc) ? e.sc : [];
@@ -1549,7 +1556,8 @@
   // quick checks before asking the AI: the pattern the prompt is about must be in a sentence written in characters
   const writeLocal = (q, text) => {
     if (!/[一-鿿]/.test(text) || !q.need) return null;
-    const ok = q.need.split('|').some(alt => alt.split('+').every(x => text.indexOf(x) >= 0));
+    const flat = (x) => x.replace(/儿/g, '');   // 有点 is as good as 有点儿, whichever style is on
+    const ok = q.need.split('|').some(alt => alt.split('+').every(x => flat(text).indexOf(flat(x)) >= 0));
     return ok ? null : 'This point needs ' + q.need.split('|').map(alt => alt.split('+').join(' and ')).join(' or ') + ' in the sentence.';
   };
   // the learner wrote the model answer (in characters, or in pinyin with or without tones, spaces, capitals, punctuation): right, no AI needed

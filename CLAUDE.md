@@ -63,7 +63,8 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - Newest (2026-12-07 to 12-10): HSK 4–5 free writing marked by DeepSeek, weekly recap, Say the new word, Speak row, second readings, Safari CI. Full list: top of HANDOFF.md.
 
 ## Known issues
-- Free-writing marks need the Worker of 2026-12-10 (feature `grade`); an older Worker falls back to qwen-plus. Checked 22 Dec: the live Worker was last changed 7 Dec, so it was never pasted; the first GitHub deploy (once the Cloudflare secrets are in) puts it live.
+- Live Worker (checked 26 Dec): commit f50cf5c, deployed by GitHub on 22 Dec, so free-writing marks (`grade`) work. The 25 Dec Worker (answer log v2) is not live: Alvin pastes it while Actions is off. To check: the D1 table `revlog` has columns `p` and `s` (`/api/health` `v` may keep showing f50cf5c after a paste).
+- DeepSeek Write it audit: HSK 1 and 2 done (26 Dec, CONTENT-CHECKS.md); HSK 3 to 5 (783 lines) still to read, mainly for wrong model answers and too-strict `need` words.
 - One small HSK 3 Play a Part question (`newterm` Q2, 她问的是谁？) has had no DeepSeek review; it is in no pack yet.
 - Reminders: VAPID keys and cron on the Worker unconfirmed (HANDOFF.md section 3).
 - Tests left out of WebKit, each with its reason: `node tools/run-tests.js --list --webkit` (the HSK 1 to 5 passes, fake-microphone tests, pwa, remind, friends, ai-stream, today-plan).

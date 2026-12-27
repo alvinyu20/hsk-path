@@ -34,7 +34,7 @@ g2-8	Go straight ahead, then go right.	往前走，再往右走。	往
 g2-9	Mom got home at six.	妈妈六点到家了。	到
 g2-9	He has arrived at school.	他到学校了。	到
 g2-9	We arrive at the shop at ten.	我们十点到商店。	到
-g2-9	The train has arrived at the station.	火车到火车站了。	到
+g2-9	The train has arrived at the station.	火车到站了。	到
 g2-10	I live next to the hospital.	我住在医院旁边。	在
 g2-10	They sit in the classroom.	她们坐在教室里。	在
 g2-10	I live at school.	我住在学校。	在
@@ -47,10 +47,10 @@ g2-12	A boy is standing at the door.	门口站着一个男孩儿。	着
 g2-12	The phone is on.	手机开着。	着
 g2-12	She sits and watches TV.	她坐着看电视。	着
 g2-12	The TV is on.	电视开着。	着
-g2-13	The bus is about to come.	车快要来了。	快要|就要
-g2-13	The teacher is about to come in.	老师就要进来了。	就要|快要
-g2-13	It is about to rain.	快要下雨了。	快要|就要
-g2-13	We are about to eat.	我们就要吃饭了。	就要|快要
+g2-13	The bus is about to come.	车快要来了。	要+了|快+了
+g2-13	The teacher is about to come in.	老师就要进来了。	要+了|快+了
+g2-13	It is about to rain.	快要下雨了。	要+了|快+了
+g2-13	We are about to eat.	我们就要吃饭了。	要+了|快+了
 g2-14	She has already gone home.	她已经回家了。	已经
 g2-14	My younger brother has already eaten.	弟弟已经吃饭了。	已经
 g2-14	The film has already started.	电影已经开始了。	已经
@@ -111,10 +111,10 @@ g2-28	I play football with my older brother.	我跟哥哥一起踢足球。	跟|
 g2-28	Let us go to the cinema together tomorrow.	明天我们一起去看电影吧。	一起
 g2-28	I go to school with my younger sister.	我跟妹妹一起去学校。	跟|一起
 g2-28	Do you want to watch TV with me?	你想跟我一起看电视吗？	跟|一起
-g2-29	I came by taxi.	我是打车来的。	是+的
-g2-29	When did you arrive?	你是什么时候到的？	是+的
-g2-29	I came here yesterday.	我是昨天到这儿的。	是+的
-g2-29	Who did you come with?	你是跟谁一起来的？	是+的
+g2-29	I came by taxi.	我是打车来的。	的
+g2-29	When did you arrive?	你是什么时候到的？	的
+g2-29	I came here yesterday.	我是昨天到这儿的。	的
+g2-29	Who did you come with?	你是跟谁一起来的？	的
 g2-30	I do not want to eat anything.	我什么都不想吃。	都
 g2-30	I do not want to go anywhere.	我哪儿都不想去。	都
 g2-30	There is nothing in the room.	房间里什么都没有。	都
@@ -144,7 +144,7 @@ g2-34	How tall is he?	他有多高？	多
 g2-34	How old is your younger sister now?	你妹妹多大了？	多
 g2-34	How far is the airport from here?	机场离这儿有多远？	多
 g2-35	When you eat, do not look at your phone.	吃饭的时候，别看手机。	的时候
-g2-35	When I was small, I liked drinking milk.	我小的时候，喜欢喝牛奶。	的时候
+g2-35	When I was small, I liked drinking milk.	我小的时候，喜欢喝牛奶。	时候
 g2-35	When I was at school, I liked sports.	我在学校的时候，喜欢运动。	的时候
 g2-35	When it is hot, I drink water.	热的时候，我喝水。	的时候
 g2-36	Think about it again.	再想想吧。	想想

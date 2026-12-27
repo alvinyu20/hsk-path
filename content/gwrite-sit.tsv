@@ -34,14 +34,14 @@ g1-buyao	不要给我打电话。	You will be in class all afternoon. Tell your 
 g1-you	你有手机吗？	You want a new friend's number. First ask if they have a phone.
 g1-you	我有两个姐姐。	A new friend asks about your family. Tell them you have two older sisters.
 g1-you	你有没有猫？	You love cats. Ask your new neighbour if they have one.
-g1-pron	她是我妹妹。	Your teacher sees you with a younger girl. Tell her she is your younger sister.
+g1-pron	她是我妹妹。	Your friend has just met a girl at your party and asks how you know her. Tell your friend she is your younger sister.
 g1-pron	我们是同学。	Someone asks how you and your friend know each other. Say you are classmates.
 g1-pron	他们是我的朋友。	Your mom asks who the people at the door are. Tell her they are your friends.
 g1-de	这是爸爸的车。	A friend admires the car you are standing next to. Tell them it is Dad's car.
 g1-de	那是我朋友的手机。	Someone picks up a phone and asks if it's yours. Tell them it is your friend's phone.
 g1-de	这不是我的。	A waiter brings you a bag left on a chair. Tell him it isn't yours.
-g1-measure	我想买一本书。	At a bookshop, the assistant asks what you want. Say you want to buy a book.
-g1-measure	我有一只猫。	A friend asks if you have pets. Tell them you have a cat.
+g1-measure	我想买一本书。	At a bookshop, the assistant asks what you want. Say you want to buy one book.
+g1-measure	我有一只猫。	A friend asks how many pets you have. Tell them you have one cat.
 g1-measure	你有几只猫？	A friend says she has cats. Ask how many she has.
 g1-liang	我有两个哥哥。	A new classmate asks if you have brothers. Tell them you have two older brothers.
 g1-liang	我想买两个苹果。	At the fruit stall, tell the seller you want two apples.
@@ -119,9 +119,9 @@ g1-give	我问老师一个问题。	A classmate asks why you are going to the te
 g1-give	爸爸给我钱。	A friend asks how you pay for lunch. Say Dad gives you money.
 g1-qing	请坐。	A visitor walks into your office. Ask them to sit down politely.
 g1-qing	请问，你叫什么名字？	You want to know a stranger's name. Ask them politely.
-g1-qing	喂，你妈妈在家吗？	You phone your friend's home. Answer the call properly and ask if their mom is home.
+g1-qing	喂，你妈妈在家吗？	You phone your friend's home and your friend picks up. Say hello the way people do on the phone, and ask if their mom is home.
 g1-yixia	我想看一下。	In a shop you'd like to look at a phone for a moment. Tell the assistant.
-g1-yixia	我问一下妈妈。	A friend invites you to stay over. Say you'll quickly ask Mom.
+g1-yixia	我问一下妈妈。	A friend invites you to stay over. Say you just need to ask Mom.
 g1-yixia	请你听一下。	You want your friend to listen to a new song for a moment. Ask them.
 g1-yixie	桌子上有一些书。	Your roommate asks what's on the table. Say there are some books.
 g1-yixie	我想喝一点儿水。	After a long walk, tell your host you'd like to drink a little water.

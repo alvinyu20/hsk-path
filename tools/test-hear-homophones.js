@@ -34,6 +34,15 @@ const check = (c, m) => { if (!c) { failures++; console.log('FAIL', m); } else c
   check(res.n > 1500, 'checked many listening cards (' + res.n + ')');
   check(res.homoWords > 20, 'the word bank really has same-sounding words (' + res.homoWords + ' words), so this test means something');
   check(res.nbad === 0, 'no answer sounds the same as the right one' + (res.nbad ? ': ' + res.bad.join(' | ') : ''));
+  // 26 Dec: a light syllable against the same syllable with a full tone (吧 ba / 八 bā) is not a fair pair by ear; two full tones (十 shí / 是 shì) are
+  await page.goto(url + '?level=1'); await page.waitForSelector('.app'); await page.waitForTimeout(400);
+  const light = await page.evaluate(() => {
+    const a = window.shanlu; const en = {}; window.HSK1_WORDS.forEach((w) => { en[w.zh] = w.en; });
+    const met = (zh, other) => { let n = 0; for (let r = 0; r < 400; r++) if (a.rQuestion(zh, 'audio').options.some((o) => o.label === en[other] || o.label === other)) n++; return n; };
+    return { ba:[met('八', '吧'), met('吧', '八')], shi:met('十', '是') };
+  });
+  check(light.ba[0] === 0 && light.ba[1] === 0, '八 and 吧 are never offered against each other by ear ' + JSON.stringify(light));
+  check(light.shi > 0, '... while two full tones (十 / 是) still are');
   check(errs.length === 0, 'no script errors');
   await browser.close(); server.close();
   console.log(failures ? failures + ' FAILED' : 'all passed'); process.exit(failures ? 1 : 0);
