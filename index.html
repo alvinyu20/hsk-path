@@ -6,8 +6,8 @@
 <title>Shanlu · HSK study path</title>
 <meta name="description" content="A personal HSK study site: word webs, flashcards, listening practice and grammar.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://api.openverse.org; font-src 'self'; media-src 'self' blob: data: https://*.aliyuncs.com https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev; connect-src 'self' https://pub-94d17f311ee24aec8cec9af141853fa7.r2.dev https://api.anthropic.com https://dashscope-intl.aliyuncs.com https://*.ap-southeast-1.maas.aliyuncs.com https://api.github.com https://shanlu-friends.alvinyu20.workers.dev; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
-<meta name="shanlu-data" content="data/hsk1-words.js?v=1d134f830a data/hsk1-grammar.js?v=17e0cb7959 data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=a077018053 data/hsk2-grammar.js?v=0e829fea23 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=0ffdcb0047 data/hsk3-words.js?v=255fb1e5bb data/hsk3-grammar.js?v=d81e827e32 data/hsk3-webs.js?v=6aec53b0fa data/hsk3-speak.js?v=8f7a6a62c0 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=4cac3e835a data/hsk4-words.js?v=7238b92cd6 data/hsk4-grammar.js?v=2eb6b0b2cb data/hsk4-webs.js?v=8bb2ca73cb data/hsk4-speak.js?v=059587e3c0 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=dbbedc1097 data/hsk5-words.js?v=6d0b8d5f95 data/hsk5-grammar.js?v=e707336af6 data/hsk5-webs.js?v=b46499cf49 data/hsk5-speak.js?v=9602d3e725 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=fc51f959de data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=de53596394 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=be18aef774 data/coverage.js?v=e39263d3fc">
-<meta name="shanlu-version" content="d729fedc44">
+<meta name="shanlu-data" content="data/hsk1-words.js?v=1d134f830a data/hsk1-grammar.js?v=17e0cb7959 data/hsk1-webs.js?v=42cedb4560 data/hsk1-speak.js?v=05be984d84 data/hsk1-listen.js?v=250a298e10 data/hsk1-exam.js?v=6259b2a138 data/hsk2-words.js?v=a077018053 data/hsk2-grammar.js?v=0e829fea23 data/hsk2-webs.js?v=23d3cb03c3 data/hsk2-speak.js?v=3c0ad22be9 data/hsk2-listen.js?v=7241ccf736 data/hsk2-exam.js?v=0ffdcb0047 data/hsk3-words.js?v=255fb1e5bb data/hsk3-grammar.js?v=d81e827e32 data/hsk3-webs.js?v=6aec53b0fa data/hsk3-speak.js?v=8f7a6a62c0 data/hsk3-listen.js?v=b8f6db6bd2 data/hsk3-exam.js?v=4cac3e835a data/hsk4-words.js?v=7238b92cd6 data/hsk4-grammar.js?v=2eb6b0b2cb data/hsk4-webs.js?v=8bb2ca73cb data/hsk4-speak.js?v=059587e3c0 data/hsk4-listen.js?v=7f9b4c3392 data/hsk4-exam.js?v=dbbedc1097 data/hsk5-words.js?v=6d0b8d5f95 data/hsk5-grammar.js?v=e707336af6 data/hsk5-webs.js?v=b46499cf49 data/hsk5-speak.js?v=9602d3e725 data/hsk5-listen.js?v=27fe3f38e5 data/hsk5-exam.js?v=fc51f959de data/path-scenes.js?v=cabc535d43 data/speak-scenes.js?v=8fc79e5d01 data/exam-art.js?v=fe9c38d6ea data/journey-media.js?v=ccc21c90e7 vendor/qrcode-generator.js?v=4c79be1679 data/grammar-spots.js?v=be18aef774 data/coverage.js?v=e39263d3fc">
+<meta name="shanlu-version" content="da39a97335">
 <meta name="theme-color" content="#EDF0EC">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1003,7 +1003,7 @@
     <sc-if value="{{jyNowShow}}" hint-placeholder-val="{{ true }}">
     <div class="jy-now">
       <sc-if value="{{jyRoadShow}}" hint-placeholder-val="{{ false }}"><div class="jy-road"><sc-html value="{{jyRoadSvg}}"></sc-html></div></sc-if>
-      <sc-if value="{{jyHeroShow}}" hint-placeholder-val="{{ false }}"><div class="jy-hero"><img src="{{jyHeroUrl}}" alt="{{jyHeroAlt}}" referrerpolicy="no-referrer"><details class="jy-credit"><summary aria-label="Photo credit">©</summary><span>{{jyHeroCredit}}</span></details></div></sc-if>
+      <sc-if value="{{jyHeroShow}}" hint-placeholder-val="{{ false }}"><div class="jy-hero"><img src="{{jyHeroUrl}}" data-jyu="{{jyHeroSmall}}" alt="{{jyHeroAlt}}" referrerpolicy="no-referrer"><details class="jy-credit"><summary aria-label="Photo credit">©</summary><span>{{jyHeroCredit}}</span></details></div></sc-if>
       <div class="jy-now-t">
         <span class="jy-lab">{{jyNowLabel}}</span>
         <b class="jy-where"><span lang="zh-Hans" class="zh">{{jyNowZh}}</span> {{jyNowEn}}</b>
@@ -1083,7 +1083,7 @@
         <div class="jy-stampbox"><div class="jy-cstamp big {{jyCityStampCls}}" style="--sh:{{jyCityStampHue}}"><img class="st-art" src="{{jyCityStampArt}}" alt=""><span lang="zh-Hans" class="zh">{{jyCityStampZh}}</span><small>{{jyCityStampEn}}</small></div></div>
       </sc-if>
       <div class="jy-photo">
-        <sc-if value="{{jyHasPhoto}}" hint-placeholder-val="{{ false }}"><img src="{{jyPhotoUrl}}" alt="{{jyPhotoAlt}}" loading="lazy" referrerpolicy="no-referrer"><details class="jy-credit"><summary aria-label="Photo credit">©</summary><span>{{jyPhotoCredit}}</span></details></sc-if>
+        <sc-if value="{{jyHasPhoto}}" hint-placeholder-val="{{ false }}"><img src="{{jyPhotoUrl}}" data-jyu="{{jyPhotoSmall}}" alt="{{jyPhotoAlt}}" loading="lazy" referrerpolicy="no-referrer"><details class="jy-credit"><summary aria-label="Photo credit">©</summary><span>{{jyPhotoCredit}}</span></details></sc-if>
         <sc-if value="{{jyNoPhoto}}" hint-placeholder-val="{{ true }}"><div class="jy-tile" aria-hidden="true"><svg viewBox="-10 -10 20 20"><sc-if value="{{jyIsT}}" hint-placeholder-val="{{ false }}"><rect x="-6" y="-6" width="12" height="12" rx="1.5"/></sc-if><sc-if value="{{jyIsA}}" hint-placeholder-val="{{ false }}"><path d="M0 -7.5 L7 5 L-7 5 Z"/></sc-if><sc-if value="{{jyIsD}}" hint-placeholder-val="{{ false }}"><circle r="6.2"/></sc-if><sc-if value="{{jyIsC}}" hint-placeholder-val="{{ false }}"><path d="M0 -7.5 L7.5 0 L0 7.5 L-7.5 0 Z"/></sc-if><sc-if value="{{jyIsP}}" hint-placeholder-val="{{ false }}"><path d="M0 -8 L1.8 -2.3 L8 1.2 L8 3 L1.8 1.4 L1.4 5.7 L3.4 7 L3.4 8.2 L0 7.3 L-3.4 8.2 L-3.4 7 L-1.4 5.7 L-1.8 1.4 L-8 3 L-8 1.2 L-1.8 -2.3 Z"/></sc-if></svg></div></sc-if>
       </div>
       <div class="jy-ct"><span class="jy-kind">{{jyKindLabel}}</span><span class="jy-place">{{jyPlace}}</span></div>
@@ -4195,6 +4195,6 @@
 <script defer src="speakcheck.js?v=d34182f9d8"></script>
 <script defer src="fwmark.js?v=73fc51fa6f"></script>
 <script defer src="pitch.js?v=16ceaf9821"></script>
-<script defer src="app.js?v=ad6a26a2b3"></script>
+<script defer src="app.js?v=1bd794e26d"></script>
 </body>
 </html>

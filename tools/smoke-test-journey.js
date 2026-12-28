@@ -411,6 +411,23 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     await ctx.close();
   }
 
+  // ---- 28 Dec: a stop's photo asks for the sharp 960 px copy, and goes back to the 500 px one when there is none that large ----
+  {
+    const { ctx, page, errors } = await open({ xp:0, first:'sichuan' });
+    const asked = [];
+    await ctx.route(/wikimedia\.org.*Gone_photo/, (r) => { const big = /960px-/.test(r.request().url()); asked.push(big ? 960 : 500); return big ? r.fulfill({ status: 404, body: '' }) : r.fallback(); });
+    await page.waitForFunction(() => window.JOURNEY_MEDIA);
+    const ids = await page.evaluate(() => { const M = window.JOURNEY_MEDIA; const l = Object.keys(M).filter((k) => /^sichuan\.a-/.test(k) && /\/500px-/.test(M[k].u)).slice(0, 2); M[l[1]].u = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gone_photo.jpg/500px-Gone_photo.jpg'; window.shanlu.go('journey'); window.shanlu.jyOpenStop(l[0]); return l; });
+    await page.waitForSelector('.jy-photo img[data-jyu]');
+    check(/\/960px-/.test(await page.locator('.jy-photo img[data-jyu]').getAttribute('src')), 'a stop shows the 960 px copy of its photo');
+    await page.evaluate((id) => window.shanlu.jyOpenStop(id), ids[1]);
+    await page.waitForFunction(() => /\/500px-Gone_photo/.test((document.querySelector('.jy-photo img[data-jyu]') || { src:'' }).src), null, { timeout: 5000 }).catch(() => {});
+    check(/\/500px-Gone_photo/.test(await page.locator('.jy-photo img[data-jyu]').getAttribute('src')), 'with no copy that large, the 500 px one is back');
+    check(asked.filter((x) => x === 960).length === 1, 'the missing copy is asked for once: ' + asked.join(', '));
+    check(errors.filter((e) => !/404/.test(e)).length === 0, 'no errors: ' + errors.join(' | '));
+    await ctx.close();
+  }
+
   await browser.close(); server.close();
   if (failures) { console.log(failures + ' failed'); process.exit(1); }
   console.log('journey browser tests passed');

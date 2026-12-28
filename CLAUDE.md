@@ -65,6 +65,7 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 ## Known issues
 - Live Worker (checked 27 Dec): the 25 Dec Worker, pasted by Alvin on 26 Dec (`revlog` has `p` and `s`, and exact answers arrive from 26 Dec 10:14 on). `/api/health` `v` may still show f50cf5c after a hand paste.
 - DeepSeek Write it audit: all 919 lines done (27 Dec, CONTENT-CHECKS.md). The looser `need` rules have not been tried with the real AI marker; watch the "I think mine's right" reports.
+- Journey photos: waiting for Alvin's `journey-photos.zip` from the temporary page `photo-finder/` (28 Dec; AGENT-REFERENCE "Journey photos"). Pick replacements from it by eye, then delete the folder.
 - One small HSK 3 Play a Part question (`newterm` Q2, 她问的是谁？) has had no DeepSeek review; it is in no pack yet.
 - Reminders: VAPID keys and cron on the Worker unconfirmed (HANDOFF.md section 3).
 - Tests left out of WebKit, each with its reason: `node tools/run-tests.js --list --webkit` (the HSK 1 to 5 passes, fake-microphone tests, pwa, remind, friends, ai-stream, today-plan).

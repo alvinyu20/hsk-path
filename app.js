@@ -861,6 +861,10 @@
   const JWORLD = JY && window.JOURNEY ? JY.build(window.JOURNEY) : null;
   if (JWORLD && window.SHANLU_JY_FIRST) JWORLD.prefer = window.SHANLU_JY_FIRST;   // set by tests so the first region is known
   const JMAP = window.JOURNEY_MAP || null;
+  // Journey photos are stored as 500 px copies, which look soft on a phone: big pictures ask for Wikimedia's next standard size, 960 px (28 Dec).
+  // A file with no copy that large answers with an error; the listener near the end of this file then puts the 500 px one back.
+  const jyBad = {};
+  const jyBig = (u) => u && !jyBad[u] ? u.replace('/500px-', '/960px-') : u || '';
   let JMEDIA = window.JOURNEY_MEDIA || {};   // the photo of each stop (data/journey-media.js, loaded after the first draw)
   const JART = window.JYART || null;
   // an ink drawing for a stop, a city or a must-see, drawn in the region's colour (lighter ink in the dark theme)
@@ -5832,7 +5836,7 @@
         Object.assign(out, { jyLastShow:!!LS && !done, jyLastZh:LS ? LS.zh : '', jyLastEn:LS ? LS.en : '', jyLastKind:LS ? LS.kind + (LC ? ' · ' + LC.en : '') : '', jyLastOpen:() => { if (lastId) this.jyOpenStop(lastId); } }); }
       // a picture of the region you are in (or about to fly to) on top of the card: the same province photo its airport stop shows
       { const a0 = VR ? (VR.cities[0].air || VR.cities[0].first) : null; const hero = a0 && JMEDIA[a0.id] && JMEDIA[a0.id].u ? JMEDIA[a0.id] : null;
-        Object.assign(out, { jyHeroShow:!!hero, jyHeroUrl:hero ? hero.u : '', jyHeroAlt:hero ? (hero.a || R.en) : '', jyHeroCredit:hero ? hero.c : '' }); }
+        Object.assign(out, { jyHeroShow:!!hero, jyHeroUrl:hero ? jyBig(hero.u) : '', jyHeroSmall:hero ? hero.u : '', jyHeroAlt:hero ? (hero.a || R.en) : '', jyHeroCredit:hero ? hero.c : '' }); }
       // the road ahead: a landscape of the region you are in (or about to fly to) with your next stop on it. The next stop shows its category only, never which stop it is.
       { const JS = window.JYSCENE; const NK = { P:'A flight', T:'A new city', A:'A sight', D:'A dish', C:'A cultural stop' };
         let road = ''; this.jyRoadM0 = null;
@@ -5949,7 +5953,7 @@
         const pics = stamped ? CR.stops.filter(x => x.k !== 'P' && JMEDIA[x.id] && JMEDIA[x.id].u).sort((a, b) => (b.sp ? 1 : 0) - (a.sp ? 1 : 0)).slice(0, 6) : [];
         Object.assign(out, { jyAlbumShow:pics.length >= 3, jyAlbum:pics.map(x => ({ url:JMEDIA[x.id].u, alt:x.en })), jyAlbumTitle:'Your ' + CR.en + ' album' });
         const ph = JMEDIA[stop.id];
-        out.jyHasPhoto = !!(ph && ph.u); out.jyNoPhoto = !out.jyHasPhoto; out.jyPhotoUrl = ph ? ph.u : ''; out.jyPhotoAlt = ph && ph.a ? ph.a : stop.en; out.jyPhotoCredit = ph ? ph.c : '';
+        out.jyHasPhoto = !!(ph && ph.u); out.jyNoPhoto = !out.jyHasPhoto; out.jyPhotoUrl = ph ? jyBig(ph.u) : ''; out.jyPhotoSmall = ph ? ph.u : ''; out.jyPhotoAlt = ph && ph.a ? ph.a : stop.en; out.jyPhotoCredit = ph ? ph.c : '';
         // the airport card already shows the province picture: don't show the same one twice
         if (out.jyHeroShow && out.jyPhotoUrl === out.jyHeroUrl) out.jyHeroShow = false;
         if (rv && rv.ev.indexOf('stamp') >= 0) {
@@ -9891,6 +9895,9 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
     const t = ev.target;
     const u = t && t.tagName === 'IMG' && t.getAttribute && t.getAttribute('data-exu');
     if (u && !exBad[u]) { exBad[u] = 1; app.setState({ exBadN:Object.keys(exBad).length }); }
+    // a large Journey photo that does not load: show the smaller copy instead
+    const jy = t && t.tagName === 'IMG' && t.getAttribute && t.getAttribute('data-jyu');
+    if (jy && !jyBad[jy] && t.getAttribute('src') !== jy) { jyBad[jy] = 1; app.setState({ jyBadN:Object.keys(jyBad).length }); }
   }, true);
   try { if (app.jyEnsure()) app.setState({ jyTick:1 }); } catch (e) {}   // the Journey points at a first region from the first visit, so the free first flight is waiting
   window.addEventListener('error', (ev) => { if (ev && ev.error) showErr(ev.error, 'run'); });
