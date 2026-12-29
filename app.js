@@ -1664,6 +1664,7 @@
   const FIN_WARM_SECS = 60;
   const sprMax = (p) => p && p.fin ? 1 : 3;
   const sprSecs = (p, r) => p && p.fin ? FIN_WARM_SECS : SPRINT_SECS[Math.min(r, 2)];
+  const SPEAK_TURN = 1;   // shifts which kind of speaking a day gets (speakPick); with 1, 29 Dec 2026 is a role-play
   const SPRINT_TOPICS = [
     { id:'weekend', lv:1, en:'Your weekend', ideas:['Where did you go?', 'Who were you with?', 'What did you eat?'] },
     { id:'family', lv:1, en:'Your family', ideas:['Who is in your family?', 'What do they do?', 'Where do they live?'] },
@@ -4442,7 +4443,7 @@
     finWin = (uid, mis) => {
       const S = this.state; const all = candoGet(); const had = all[uid]; const now = Date.now(); const pay = had ? FIN_AGAIN : FIN_COINS;
       prefSet('cando', Object.assign({}, all, { [uid]:{ t:had ? had.t : now, d:had ? had.d : ymd(new Date()), n:(had ? had.n || 1 : 0) + 1, l:now } }));
-      return { aiMis:Object.assign({}, mis, { paid:true }), finWon:{ uid, first:!had, coins:pay }, finEnd:false, xp:S.xp + pay, dayXp:S.dayXp + pay };
+      return { aiMis:Object.assign({}, mis, { paid:true }), finWon:{ uid, first:!had, coins:pay }, finEnd:false, xp:S.xp + pay, dayXp:S.dayXp + pay, spokeToday:true, dayMin:S.dayMin + (S.spokeToday ? 0 : 6) };   // three goals can take fewer than the chat's 4 lines
     };
     // the separate goal check (finJudgeAI) over the chat so far; it runs beside each finale reply and once more on Finish
     finJudge = async (msgs) => {
@@ -6703,11 +6704,35 @@
     sprFresh = (keepTopic, avoid) => {
       const runs = ((prefGet('sprint', {}) || {}).runs) || [];
       const recent = runs.slice(-5).map(r => r.t);
-      const fit = SPRINT_TOPICS.filter(t => t.lv <= TOPL);
+      const fit = SPRINT_TOPICS.filter(t => t.lv <= TOPL && t.lv >= TOPL - 1);   // this level and the one below (28 Dec: "Your family" at HSK 3 was too basic)
       const pool = fit.filter(t => recent.indexOf(t.id) < 0 && t.id !== avoid);
       const L = pool.length ? pool : fit.filter(t => t.id !== avoid);
       const t = keepTopic || (L[Math.floor(Math.random() * L.length)] || SPRINT_TOPICS[0]).id;
       return { t, r:0, st:'idle', rounds:[], err:'', note:'', noteSt:'', left:SPRINT_SECS[0], gain:0, best:false };
+    };
+    // ----- the Speak row on Today (28 Dec) -----
+    // What to say today, all in the learner's own words: a chapter role-play with goals, a timed talk, a chat with Mingming in a scene, one kind a day in turn.
+    // Only this level and the one below. None of them is a Path stop. The day decides the kind, so it is the same on every device; plus = days ahead.
+    // Without an AI there is only the timed talk and a scene done before (this level and the one below first).
+    speakPick = (S, plus) => {
+      const day = Math.floor(Date.parse(ymd(new Date()) + 'T12:00:00Z') / 86400000) + (plus || 0); const low = Math.max(1, TOPL - 1);
+      const F = finAll(), cando = candoGet(); const units = [];
+      for (let lv = TOPL; lv >= low; lv--) (lv < TOPL ? (PATH[lv] || {}).units || [] : PATH_U[lv] || []).slice().reverse().forEach(u => { if (F[u.id] && (lv < TOPL || (u.stops.length && u.stops.filter(st => stopState(S, st) === 'done').length * 2 >= u.stops.length))) units.push(u.id); });   // the newest first: units at least half walked, and every unit of the level below (it had to be passed)
+      const u = units.find(id => !cando[id]) || units.slice().sort((a, b) => (cando[a].l || 0) - (cando[b].l || 0))[0];
+      const kinds = [];
+      if (S.aiOn && u) { const c = F[u].can.replace(/^I can /, '');
+        kinds.push({ kind:'role', id:u, title:c.charAt(0).toUpperCase() + c.slice(1), meta:'Role-play in your own words, three goals · HSK ' + finLv(u) + ' · about 5 min', run:() => this.finOpen(u) }); }
+      { const runs = ((prefGet('sprint', {}) || {}).runs) || []; const last = (id) => { for (let i = runs.length - 1; i >= 0; i--) if (runs[i].t === id) return i; return -1; };
+        const t = SPRINT_TOPICS.filter(x => x.lv <= TOPL && x.lv >= low).sort((a, b) => last(a.id) - last(b.id) || b.lv - a.lv)[0] || SPRINT_TOPICS[0];
+        kinds.push({ kind:'talk', id:t.id, title:t.en, meta:'Keep talking for 90, 60, then 45 seconds · about 5 min', run:() => { this.setState({ spr:this.sprFresh(t.id) }); this.go('sprint'); } }); }
+      if (S.aiOn && u) { const lvOf = {}; Object.keys(STOP_BY).forEach(k => { const x = STOP_BY[k]; if (x.st.k === 's') lvOf[x.st.s] = x.lv; });
+        const at = (lv) => SCEN.map((x, i) => ({ x, i })).filter(o => (lvOf[o.x.bad || o.x.id] || 0) === lv);
+        const L = at(TOPL).length ? at(TOPL) : SCEN.map((x, i) => ({ x, i })); const o = L[Math.floor(day / 3) % L.length];   // the bad-day versions are settings too
+        kinds.push({ kind:'chat', id:o.x.id, title:o.x.title, meta:'Chat with Mingming in your own words, 4 lines or more · about 5 min', run:() => { this.setState({ aiMode:true, aiPick:false, pstop:null, finEnd:false, finWon:null }); this.go('speak'); this.aiStart(o.i); } }); }
+      if (!S.aiOn) { const done = SCEN_LIST.filter(o => sDone(S.sres, o.x.id)); const lvOf = (id) => { const k = Object.keys(STOP_BY).find(q => STOP_BY[q].st.k === 's' && STOP_BY[q].st.s === id); return k ? STOP_BY[k].lv : 0; };
+        const near = done.filter(o => lvOf(o.x.id) >= low); const o = (near.length ? near : done).sort((a, b) => (Number(S.sres[a.x.id]) || 0) - (Number(S.sres[b.x.id]) || 0))[0];
+        if (o) kinds.push({ kind:'scene', id:o.x.id, title:o.x.title, meta:'Play a Part again, say your lines out loud · about 5 min', run:() => { this.setState({ sidx:o.i, sturn:0, sdone:false, srate:{}, sline:{}, spk:null, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(o.i); } }); }
+      return kinds[(day + SPEAK_TURN) % kinds.length];
     };
     sprNow = () => this.state.spr || this.sprFresh();
     sprPut = (patch) => this.setState({ spr:Object.assign({}, this.sprNow(), patch) });
@@ -8968,14 +8993,12 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         run:() => { if (!S.rq.length && toReviewN > 0) this.reviewMore(); this.go('review'); } });
       // H3 (7 Dec, Alvin: "so I get speaking every day"): a speaking row every day, ticked by anything spoken out loud today (Play a Part, Take a
       // role, a chat of 4+ lines or a finale, a sprint round). It opens the next Play a Part scene (your lines said and checked).
-      // 8 Dec (Alvin: "I did the speaking and reviews, not the path, but still got the chest"): the row used to open the next scene not yet done,
-      // and scenes are Path stops too, so speaking also finished a Path step (out of order). Now it replays the scene done longest ago (Say it
-      // for real on lines you know), and with none done yet it opens a fluency sprint: never a Path stop.
+      // 8 Dec (Alvin: "I did the speaking and reviews, not the path, but still got the chest"): it never opens a scene not yet done, because scenes
+      // are Path stops too. 28 Dec (Alvin: "the same stuff over and over and very basic"): it replayed the scene done longest ago, a loop of HSK 1-2
+      // scripts; now it takes turns between a role-play with goals, a timed talk and a chat in a scene, at the person's level (speakPick).
       const speakRow = HAS_SCRIPTS && SCEN_LIST.length > 0;
-      const spAgain = SCEN_LIST.filter(o => sDone(S.sres, o.x.id)).sort((a, b) => (Number(S.sres[a.x.id]) || 0) - (Number(S.sres[b.x.id]) || 0))[0] || null;
-      const spTitle = spAgain ? (SCEN[spAgain.i] || NO_SC).title : 'a fluency sprint';
-      if (speakRow) planRows.push({ glyph:'说', title:S.spokeToday ? 'Speaking: done' : 'Speak: ' + spTitle, meta:S.spokeToday ? 'Next time: ' + spTitle : spAgain ? 'Play a Part again, say your lines out loud · about 5 min' : 'Talk as much as you can in three short rounds · about 5 min',
-        done:!!S.spokeToday, act:'speak', run:spAgain ? () => { this.setState({ sidx:spAgain.i, sturn:0, sdone:false, srate:{}, sline:{}, spk:null, sq:null, sview:'chat' }); this.go('speak'); this.sayOpen(spAgain.i); } : () => this.go('sprint') });
+      if (speakRow) { const sp = this.speakPick(S, 0); const nx = S.spokeToday ? this.speakPick(S, 1) : null;
+        planRows.push({ glyph:'说', title:S.spokeToday ? 'Speaking: done' : 'Speak: ' + sp.title, meta:nx ? 'Next time: ' + nx.title : sp.meta, done:!!S.spokeToday, act:'speak', run:sp.run }); }
       if (grvOpenToday > 0) planRows.push({ glyph:'复', title:'Grammar review', meta:grvDueToday > 0 ? grvDueToday + (S.grdone ? ' still due' : ' due') : 'Nothing due, short practice', done:!!S.grdone && grvDueToday === 0, act:'grv', run:() => this.startGrammarReview(true) });
       // a done row shows a tick and the minutes it took today (minutes are counted per row from the first day this was added; before that it says Done)
       const actMin = (a) => (a && S.dayAct && S.dayAct.d === today ? S.dayAct[a] || 0 : 0);

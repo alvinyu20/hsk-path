@@ -58,7 +58,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
 
   // H3 (7 Dec): a speaking row every day, ticked by anything spoken today
   { const t0 = await page.locator('.tasks2').innerText();
-    check(/Speak: /.test(t0) && /(Play a Part again, say your lines out loud|three short rounds)/.test(t0), 'Today\'s plan has a Speak row (a scene done before, or a sprint)');
+    check(/Speak: /.test(t0) && /Keep talking for 90, 60, then 45 seconds/.test(t0), 'Today\'s plan has a Speak row (without an AI and with no scene done: a timed talk)');
     // 8 Dec: the Speak row must never walk a Path stop (a scene not done yet), or speaking also ticks the Path row and the day clears without the Path
     { await page.locator('.task2', { hasText: /Speak: / }).first().click(); await page.waitForTimeout(300);
       const sc = await page.evaluate(() => window.shanlu.state.screen);

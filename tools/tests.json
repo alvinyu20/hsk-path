@@ -47,6 +47,7 @@
     { "file": "smoke-test-say-more", "group": "listening-speaking" },
     { "file": "smoke-test-path-say", "group": "listening-speaking" },
     { "file": "smoke-test-finale", "group": "listening-speaking" },
+    { "file": "smoke-test-speak-row", "group": "listening-speaking" },
     { "file": "smoke-test-coverage", "group": "path-games-journey" },
     { "file": "smoke-test-answer-log", "group": "review-grammar-exam" },
     { "file": "smoke-test-first-hear", "group": "review-grammar-exam" },
