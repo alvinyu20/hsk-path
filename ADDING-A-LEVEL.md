@@ -7,10 +7,11 @@ Throughout, **N** is the new level (6) and **P** the one before it (5). `content
 ---
 
 ## Before starting: what to settle with Alvin
-1. **Word list.** The site follows the November 2025 exam syllabus (CLEC). HSK 5 was band 5 = 1,600 entries (numbered 2001–3600), 1,579 distinct spellings. Band 6 should be entries 3601–5400 (the trail art already labels HSK 6 "5,400" words in total), but **check this against a real copy of the syllabus**. For HSK 5 the list came from the studycli.org full table, cross-checked with PyPI `hsk30` (machine-extracted from the official PDF) and the open dataset tag `newest-5`. The dataset tags 1,684 words as `newest-6`; for HSK 5 it missed 32 newer words, so don't use it alone.
-2. **Exam layout.** For HSK 5 the 2025 exam layout was not found, so the mock exam layout is our own (listening 45, reading 45, writing practice 15). The real HSK 6 has long reading and a summary-writing task; decide what the mock exam covers (handwritten essays can't be graded without the AI).
+0. **GitHub Actions must run** (checked 28 Dec: no job since 22 Dec, 16 pushes ignored). The DeepSeek reviews, the audio, the Safari tests and the CI all run there, and the sandbox can't reach DashScope. The site itself still publishes without it. Settle this first.
+1. **Word list (settled, 28 Dec).** PyPI `hsk30` 0.3.0 (`hsk30/data/hsk2025_words.tsv`, machine-read from the official PDF) matches our HSK 1-5 lists exactly (300 / 197 / 491 / 990 / 1,579). Its level 6 has **1,777 distinct words**, none of them on a lower list, and 413 new characters. The syllabus counts 1,800 entries (3601-5400), so 23 entries are repeats: find them in the numbered table (no new card; see step 1). The dataset tag `newest-6` has 1,684: the missing 93 are all on the official list. Number, pinyin and part of speech come from the official PDF (syllabus of Nov 2025, in force July 2026): https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf (word list from p. 76, level 6 from p. 167). WebFetch reads it in parts with `offset`; the sandbox shell can't.
+2. **Exam layout (found, 28 Dec).** Official structure with sample questions (汉考国际, Dec 2025): https://indopanda.co.id/wp-content/uploads/2026/01/HSK-3.0-HSK-6-Model-Test.pdf . HSK 6 = 82 questions, about 125 minutes. Listening 40 (about 30 min): 8 short passages, pick the statement that matches; 20 on longer passages; 12 on interviews. Reading 40 (40 min): 10 word cloze; 10 sentences back into a passage (six options, one left over); 20 comprehension. Writing 2 (45 min): a practical text of 150+ characters and an essay of 300+. The old 101-question exam with the summary task is gone. HSK 5's official layout (35 / 35 / 2) also differs from our own 45 / 45 / 15.
 3. **Path theme.** Each level has its own look: HSK 5 climbs the 五岳 (Five Great Mountains, theme kind `peaks`). Ask Alvin for HSK 6's idea, or offer two or three.
-4. **Grammar outline.** The HSK 2–5 outlines are our own (built from the level's words, the Chinese Grammar Wiki and mandarintemple), cross-checked where possible, not the official numbered list. The 20 Nov comparison (`claude/grammar-coverage-check-2026-11-20.md` in the Project) then filled the gaps against the official list. Do the same: outline first, then compare with the official list.
+4. **Grammar outline.** The official level 6 list is readable (same PDF, printed p. 398; WebFetch `offset` 290000): about 80 named items (超/多/反/无/亚/准 and 化/式/型/性; 人家; 未必, 恰好, 倒是, 干脆, 明明 …; 于, 至于, 因, 除; 不料; 所; 左A右B; about 13 fixed patterns; 透了; 把 4; 一时…一时, 要么…要么, 虽…但, 凡是…都, 除非…才, 就算…也, 以便 …). Build the outline **from this list** and read it point by point from the PDF; HSK 2-5 were built from our own outline and had to be filled in afterwards.
 5. **Audio budget.** HSK 5 added roughly 6,000 recordings. Recording runs on Alvin's DashScope (Qwen) key, one level at a time.
 
 ---
@@ -80,6 +81,7 @@ Search for `[1, 2, 3, 4, 5]`, `range(1, 6)`, `<= 5` and `l5` before opening the 
 - `tools/audio-texts.js` (two loops), `tools/make-review-unseen.py`, `tools/build-path.py` (two loops), `tools/build-games.py`, `tools/build-finales.py`, `tools/make-grammar-anchors.py`, `tools/report-grammar-coverage.py`, `tools/test-exam-art.js`, `tools/test-topics.js`, `tools/test-char-glosses.js`, `tools/test-grammar-spots-js.js`.
 - Review pack makers: `make-review-listen-more.py`, `make-review-new-passages.py`, `make-review-gwrite-sit.py`, `make-review-tellapart.py`, `make-meaning-pairs-review.py`.
 - Tests: `smoke-test-exam-fresh.js`, `smoke-test-exam-mix.js`, `smoke-test-grv-variety.js`, `smoke-test-grammar-wild.js`.
+- Added since (found 28 Dec): `tools/build-coverage.py` (two loops, `ceilings['5']`) with `app.js` `covRes` (`C.ceil['5']`) and `smoke-test-coverage.js`; `LEVEL = '5'` in `tools/build-lexicon.py`, `tools/build-games.py` and `tools/grammar_spots.py`; `tools/dump-sentences.js` (`level === '5'`, free writing); `tools/check-spot-alternatives.py`; `tools/make-review-parts.py`; `tools/smoke-test-passages.js`; `app.js` exam strings that say `LV === 4`; free writing at HSK 4-5 (`level.js` `WRITE_FROM`, the marker's prompt and lengths). New tests go in `tools/tests.json`, not in `ci.yml` by hand.
 - `sync.js` loops `page <= 5` when reading the gist's progress files; check it picks up `shanlu-progress-hskN.json`.
 - `tools/build-site.js` already looks for levels up to 9.
 - `tools/check-all.sh`: copy the "3e. HSK 5" block as "HSK N" (it needs bash). `tools/check-quick.sh`: copy the `l5)` case as `lN)` and add the new browser test to `ui`.
@@ -90,8 +92,15 @@ Search for `[1, 2, 3, 4, 5]`, `range(1, 6)`, `<= 5` and `l5` before opening the 
 - `tools/smoke-test-lN.js`, copied from `smoke-test-l5.js` (about 480 lines) and adjusted: word counts, Path stops, exam layout, theme. Add it to `check-quick.sh` and the CI matrix.
 
 ### 12. Review by DeepSeek / Qwen
-- A pack generator like `tools/make-ai-review-pack-l5.py` (HSK 5's pack was 23 files in `review/chinese-ai-hsk5/`: word list, grammar explanations, sentences in batches, webs, exam, scripts and clips, character meanings, the Path). Alvin pastes them on his phone through `review/pack.html?f=...` (that page reads `review/chinese-ai-new-items/`; extend it if the pack lives elsewhere).
+- A pack generator like `tools/make-ai-review-pack-l5.py` (HSK 5's pack was 23 files in `review/chinese-ai-hsk5/`: word list, grammar explanations, sentences in batches, webs, exam, scripts and clips, character meanings, the Path). Since 22 Dec packs pushed to `review/chinese-ai-new-items/` go to DeepSeek by themselves (needs Actions): put the level's packs there, in small ones (a 38 KB pack once used up the reply limit).
 - Apply only what checks out (CLAUDE.md, "DeepSeek review workflow"); DeepSeek's level claims follow HSK 2.0 and are usually wrong. Log in `CONTENT-CHECKS.md` and a short Project note.
+
+### 12b. Accuracy gates (Alvin's top priority; HSK 5 opened before its review was applied, don't repeat that)
+- **Pilot first:** take one chunk of about 75 words and two grammar lessons through everything (build, checks, DeepSeek, fixes) before writing the rest. Count the mistakes by kind and put the lessons into the writing rules.
+- **Per chunk:** level check, pinyin check, both 儿 styles, then a blind back-translation (translate the Chinese without seeing the English, compare). Review packs go out as chunks finish, not at the end.
+- **By hand:** every polyphone, every near-synonym pair, every exam item answered blind (exactly one right answer).
+- **Whole site:** dump HSK 1-5 sentences before and after the new words, read every pinyin or word-cut change.
+- **Don't open** (step 13) until every pack has a reply, each claim is decided, and nothing is `pending`.
 
 ### 13. Open the level
 - Run `bash tools/check-all.sh ../hsk-dataset/complete.json` (the full run, browser tests included) and the CI content job.
