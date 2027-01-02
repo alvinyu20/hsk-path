@@ -241,3 +241,4 @@ passage:p5-rentrise:line1	meaning	五百？ alone is "500?"; the checker joins i
 passage:p5-hospitalqueue:line4	meaning	去不了 is a "cannot" complement (verb + 不了), so "not able to" is right without 能
 passage:p5-hospitalqueue:q2	meaning	去不了 is a "cannot" complement (verb + 不了), so "not able to" is right without 能
 exam:R3:8:passage	level	余 is only named as the second character of 剩余 (a HSK 6 word), to explain why people eat fish at New Year	“剩余”的“余”
+word-extra:场馆:2	meaning	"None of the venues are open" is the negative; the checker looks for not / no	所有场馆

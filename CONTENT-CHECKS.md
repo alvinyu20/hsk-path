@@ -611,3 +611,8 @@ Nearly all lines again say "a natural answer can skip the pattern", answered by 
 - 82 cards flagged, each read with all its sentences. **Changed, 75.** Many suggestions dropped the word the card teaches (刺 → 蜇, 妙 → 巧, 款, 立, 片刻, 灾) or used words above HSK 6 (稀薄, 轮胎, 瓶, 蜇, 吐痰, 副作用, 倒影), so most cards got a new sentence that keeps the word: 刺人 → 蜜蜂一般不会主动攻击人; 月球上没有水 → 没有空气 (a wrong fact); 阵雨 had a stray "take care today" in the English; 恐惧 is now n; adj.
 - **Rejected, 7:** 中过彩票 (everyday Chinese); 拆除旧机器 (拆除 is used for equipment too); 大都 dàdū (the HSK list; the card now mentions the Taiwan reading); 好不开心 (the card teaches exactly this meaning, "very"); 给新岛命名 (normal use); 书面 (DeepSeek missed the word in the sentence); 水里有月亮的影子 (影子 covers reflections, 倒影 is above level).
 - The reworded sentences of all three rounds are in one small pack, `review/chinese-ai-new-items/2027-01-02-hsk6-rewordings.md`, not read by DeepSeek yet.
+
+## 2 Jan 2027: the last two HSK 6 packs (47 the rewordings, 48 the "also right" pairs)
+- 8 claims, **7 applied**: three stiff English lines (场馆, 历年, 妙); the 还 card no longer takes 归还 (the list goes by the character, so the 还 hái "also, still" card took it too), 看 no longer takes 瞧 ("to read" and the 看 kān card), 原来 no longer takes 原先 ("so it was"), 恰恰 no longer takes 恰好 ("often the opposite"). The other direction stays for 瞧 → 看 and 原先 → 原来. 归还 / 还 are in same-meaning-groups.tsv, so they never stand side by side as wrong answers.
+- **Rejected, 1** (second time): "the 12th need not be a Saturday" in the W3-5 model answer.
+- The HSK 3 question `newterm` Q2 was in pack 48 and nothing was reported: approved. With this, everything in HSK 6 has been read by DeepSeek except the three English lines above.

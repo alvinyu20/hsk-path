@@ -66,7 +66,6 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - Live Worker (checked 27 Dec): the 25 Dec Worker, pasted by Alvin on 26 Dec (`revlog` has `p` and `s`, and exact answers arrive from 26 Dec 10:14 on). `/api/health` `v` may still show f50cf5c after a hand paste.
 - DeepSeek Write it audit: all 919 lines done (27 Dec, CONTENT-CHECKS.md). The looser `need` rules have not been tried with the real AI marker; watch the "I think mine's right" reports.
 - Journey photos (28 Dec): 1,595 of 2,000 stops have one; the rest show the tile. Every photo was looked at once. Same-name places are the trap (虹桥 was Tokyo's, 金沙滩 Bulgaria's): check the file name AND the picture before adding one.
-- One small HSK 3 Play a Part question (`newterm` Q2, 她问的是谁？) has had no DeepSeek review; it is in `2027-01-02-hsk6-also-right.md` (sent 2 Jan).
 - Reminders: VAPID keys and cron on the Worker unconfirmed (HANDOFF.md section 3).
 - Tests left out of WebKit, each with its reason: `node tools/run-tests.js --list --webkit` (the HSK 1 to 6 passes, fake-microphone tests, pwa, remind, friends, ai-stream, today-plan).
 - `smoke-test-weekly-recap.js` fails now and then on the second "Got it" / "Last week" click (seen 1 Jan, also on the code before HSK 6): the Today card with that button is not always there. Not looked into.
@@ -74,11 +73,10 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - The speaking checks (Say it for real, Take a role, Say the sentence), the sprint and free-writing marking have had little real-phone use; ask Alvin how they feel before building on them.
 
 ## Next steps (prioritized)
-0. HSK 6: all 46 DeepSeek packs reviewed and applied on 2 Jan; two small packs are left, both with Alvin (`2027-01-02-hsk6-rewordings.md`, and `2027-01-02-hsk6-also-right.md` with the 32 "also right" pairs and `newterm` Q2); then record the audio (dry run: 8,372 files, about 72,000 characters); try the writing marker on the real AI (`tools/grade-check.js` has HSK 6 cases).
+0. HSK 6: every DeepSeek pack is reviewed and applied (2 Jan). Left: record the audio once GitHub Actions is back (dry run: 8,372 files, about 72,000 characters; Alvin has said yes to paying, tell him the count first); try the writing marker on the real AI (`tools/grade-check.js` has HSK 6 cases).
 1. Ask Alvin whether the 2026-12-10 Worker is pasted and reminders are set up (suggested).
-2. Put `newterm` Q2 into the next DeepSeek pack (from HANDOFF.md).
-3. Real-iPhone checks of the 12-07 to 12-10 features (HANDOFF.md section 7 plus the new ones) (suggested).
-4. Backlog, Alvin picks (HANDOFF.md section 4; H3, H4, H6, C2, B6, E5, C7 there are now built): D5 fading pinyin, D6 FSRS (needs weeks of answer log), P3 word puzzle, P4 friends round 2, N7/N10/N13, B7 split `app.js`.
+2. Real-iPhone checks of the 12-07 to 12-10 features (HANDOFF.md section 7 plus the new ones) (suggested).
+3. Backlog, Alvin picks (HANDOFF.md section 4; H3, H4, H6, C2, B6, E5, C7 there are now built): D5 fading pinyin, D6 FSRS (needs weeks of answer log), P3 word puzzle, P4 friends round 2, N7/N10/N13, B7 split `app.js`.
 
 ## Read only when needed
 | File | For |
