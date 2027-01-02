@@ -9,7 +9,7 @@
 
 ## What it is
 - Shanlu (山路) is a free HSK 1–6 study site (HSK 3.0, 2025 lists): Path, spaced Review, grammar, listening, speaking, AI chat, mock exams, and a Journey side game paid with coins. For Alvin and a few friends, mostly on an iPhone Home Screen app.
-- HSK 6 went in on 1 Jan 2027, live before its DeepSeek review (Alvin's choice); the 46 packs are `review/chinese-ai-new-items/hsk6-*.md` (`tools/make-review-l6.py`). Never suggest stroke order, radicals, Word of the day or a Home redesign (full list: HANDOFF.md section 6). No teacher has read the content: it is AI-written, checked by tools and DeepSeek.
+- HSK 6 went in on 1 Jan 2027, its DeepSeek review was applied on 2 Jan; the 46 packs are `review/chinese-ai-new-items/hsk6-*.md` (`tools/make-review-l6.py`). Never suggest stroke order, radicals, Word of the day or a Home redesign (full list: HANDOFF.md section 6). No teacher has read the content: it is AI-written, checked by tools and DeepSeek.
 
 ## Stack and key files
 - No framework. `index.html` = one template with every screen; `runtime.js` renders it (morphdom); `app.js` (~0.9 MB: grep it, never read it whole) holds state `S`, handlers and `renderVals()`. Also `level.js` (`MAX_LEVEL` 6, `PASS_PCT` 80), `sync.js` (pref merging), `friends.js` (Worker client).
@@ -59,7 +59,7 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - Update HANDOFF.md only when he asks.
 
 ## Status on 2026-12-15
-- Live: HSK 1–6 (word cards 300 / 197 / 496 / 993 / 1,587 / 1,789), 151 finales, mock exams for every level. HSK 6 (1 Jan 2027): no DeepSeek review and no recordings yet (the device voice reads it); progress in the Project note `claude/hsk6-progress.md`. Nothing marked pending.
+- Live: HSK 1–6 (word cards 300 / 197 / 496 / 993 / 1,587 / 1,789), 151 finales, mock exams for every level. HSK 6 (1 Jan 2027): DeepSeek review applied 2 Jan, no recordings yet (the device voice reads it); progress in the Project note `claude/hsk6-progress.md`. Nothing marked pending.
 - Newest (2026-12-07 to 12-10): HSK 4–5 free writing marked by DeepSeek, weekly recap, Say the new word, Speak row, second readings, Safari CI. Full list: top of HANDOFF.md.
 
 ## Known issues
@@ -74,7 +74,7 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - The speaking checks (Say it for real, Take a role, Say the sentence), the sprint and free-writing marking have had little real-phone use; ask Alvin how they feel before building on them.
 
 ## Next steps (prioritized)
-0. HSK 6: packs 01 to 24 (everything but the word cards) reviewed and applied on 2 Jan; run the last 22 DeepSeek packs (word cards, 25 to 46), check claim by claim, apply; then record the audio (dry run: 8,372 files, about 72,000 characters); try the writing marker on the real AI (`tools/grade-check.js` has HSK 6 cases).
+0. HSK 6: all 46 DeepSeek packs reviewed and applied on 2 Jan; one small pack of the reworded sentences is left (`2027-01-02-hsk6-rewordings.md`); then record the audio (dry run: 8,372 files, about 72,000 characters); try the writing marker on the real AI (`tools/grade-check.js` has HSK 6 cases).
 1. Ask Alvin whether the 2026-12-10 Worker is pasted and reminders are set up (suggested).
 2. Put `newterm` Q2 into the next DeepSeek pack (from HANDOFF.md).
 3. Real-iPhone checks of the 12-07 to 12-10 features (HANDOFF.md section 7 plus the new ones) (suggested).

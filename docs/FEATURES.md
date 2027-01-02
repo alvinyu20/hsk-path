@@ -19,7 +19,7 @@ Live site (once GitHub Pages is switched on): https://alvinyu20.github.io/hsk-pa
 
 ## What is in it
 
-**HSK 1 to HSK 6 are in.** Each level goes live only after it passes the checks in [CONTENT-CHECKS.md](CONTENT-CHECKS.md). HSK 6 (1 Jan 2027) passed the automatic checks and a hand read of its exam and polyphones, but its DeepSeek review comes after it went live: 1,789 word cards, 32 grammar lessons (80 points), 129 topics, 36 opposite pairs, 35 listening dialogues, 72 dictation clips, 20 role-plays, a mock exam from a bank of 231 questions with two AI-marked writing tasks, and a Path along the Silk Road (48 units). The table below covers HSK 1 to 5.
+**HSK 1 to HSK 6 are in.** Each level goes live only after it passes the checks in [CONTENT-CHECKS.md](CONTENT-CHECKS.md). HSK 6 (1 Jan 2027) passed the automatic checks and a hand read of its exam and polyphones, and its DeepSeek review was applied on 2 Jan: 1,789 word cards, 32 grammar lessons (80 points), 129 topics, 36 opposite pairs, 35 listening dialogues, 72 dictation clips, 20 role-plays, a mock exam from a bank of 231 questions with two AI-marked writing tasks, and a Path along the Silk Road (48 units). The table below covers HSK 1 to 5.
 
 | | HSK 1 | HSK 2 | HSK 3 | HSK 4 | HSK 5 |
 |---|---|---|---|---|---|

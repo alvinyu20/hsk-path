@@ -606,3 +606,8 @@ Nearly all lines again say "a natural answer can skip the pattern", answered by 
 - 11 claims, **all acted on**: 我会尽最大的努力 (会 was missing); 鱼会把它当成食物; 本来很顺利，不料我朋友摔了一下 (不料 opens the clause); 挂在客厅里，每天都能看到 (显眼 is above level); 她因病辞职了; 大家你一句我一句地说着 and 他们俩你一杯我一杯地喝; the gloss of 骤 (步 is the "step" in 步骤).
 - 拆除 / 重建, 攻击 / 抵抗 and 赞同 / 质疑 are related words, not opposites. The word DeepSeek wants (建造, 防守, 反对) is not an HSK 6 card, and both words of a pair must be, so they moved to the **Partners** tab (`"pair": true`) with the true opposite named in the note where it is in level.
 - Nothing was reported for the "which one" games, measure words, clips and the Silk Road places, which counts as approved; the place facts were also checked on the web in part (1 Jan).
+
+## 2 Jan 2027: DeepSeek review of the HSK 6 word cards (packs 25 to 46, the last ones)
+- 82 cards flagged, each read with all its sentences. **Changed, 75.** Many suggestions dropped the word the card teaches (刺 → 蜇, 妙 → 巧, 款, 立, 片刻, 灾) or used words above HSK 6 (稀薄, 轮胎, 瓶, 蜇, 吐痰, 副作用, 倒影), so most cards got a new sentence that keeps the word: 刺人 → 蜜蜂一般不会主动攻击人; 月球上没有水 → 没有空气 (a wrong fact); 阵雨 had a stray "take care today" in the English; 恐惧 is now n; adj.
+- **Rejected, 7:** 中过彩票 (everyday Chinese); 拆除旧机器 (拆除 is used for equipment too); 大都 dàdū (the HSK list; the card now mentions the Taiwan reading); 好不开心 (the card teaches exactly this meaning, "very"); 给新岛命名 (normal use); 书面 (DeepSeek missed the word in the sentence); 水里有月亮的影子 (影子 covers reflections, 倒影 is above level).
+- The reworded sentences of all three rounds are in one small pack, `review/chinese-ai-new-items/2027-01-02-hsk6-rewordings.md`, not read by DeepSeek yet.
