@@ -1,6 +1,6 @@
 # Typed answers that count as right for another word's card (since 17 Dec), because the two are used the same way at this level.
 # Columns: word, other word, note (plain English, shown after "Also right: other (pinyin)."). Each line works both ways, unless a 4th column says "one way" (then only the first word's card takes the second: its sentences don't all fit the other way) or "meaning cards" (only the first word's card, and only on cards that show just the English; Fill it gaps stay strict).
-# Checked by tools/build-confusers.py (both words must be on the HSK 1-5 lists); the pair also never shows up as wrong answers for each other.
+# Checked by tools/build-confusers.py (both words must be on the HSK 1-6 lists); the pair also never shows up as wrong answers for each other.
 怎样	怎么样	They mean the same. 怎样 is a little more formal; 怎么样 is the everyday one (and only 不怎么样 means "not great").
 # DeepSeek round of 17 Dec (review/chinese-ai-new-items/also-right-1-of-1.md, reply in also-right-reply.txt), each checked against every example sentence on both cards
 常	时常	They mean the same. 时常 is a little more formal and written.
@@ -144,3 +144,62 @@
 大约	左右	左右 goes after the number (十点左右); 大约 goes before it (大约十点).	meaning cards
 一定	肯定	肯定 is "certainly, sure"; 一定 also means "must".	meaning cards
 肯定	一定	一定 is "certainly" and also "must"; 肯定 is "sure, definitely".	meaning cards
+# HSK 6 (1 Jan 2027, by hand; no DeepSeek review yet): only on cards that show just the English
+仍旧	依旧	Both mean "still, as before"; 依旧 is a little more written.	meaning cards
+依旧	仍旧	Both mean "still, as before"; 依旧 is a little more written.	meaning cards
+特地	特意	Both mean "specially"; 特意 can also mean "on purpose".	meaning cards
+特意	特地	Both mean "specially"; 特意 can also mean "on purpose".	meaning cards
+即便	即使	They mean the same. 即便 is a little more formal.	meaning cards
+即使	即便	They mean the same. 即便 is a little more formal.	meaning cards
+就算	即使	They mean the same. 就算 is the spoken one.	meaning cards
+即使	就算	They mean the same. 就算 is the spoken one.	meaning cards
+薪水	工资	They mean the same. 工资 is the everyday word.	meaning cards
+工资	薪水	They mean the same. 工资 is the everyday word.	meaning cards
+近来	最近	Both mean "lately"; 最近 is the everyday word, and it can also be about the near future.	meaning cards
+最近	近来	Both mean "lately"; 最近 is the everyday word, and it can also be about the near future.	meaning cards
+赶忙	连忙	They mean the same: at once, in a hurry.	meaning cards
+连忙	赶忙	They mean the same: at once, in a hurry.	meaning cards
+赶忙	急忙	Both mean "in a hurry"; 急忙 shows more hurry.	meaning cards
+急忙	赶忙	Both mean "in a hurry"; 急忙 shows more hurry.	meaning cards
+起初	最初	Both mean "at first"; 最初 can also stand before a noun (最初的计划).	meaning cards
+最初	起初	Both mean "at first"; 最初 can also stand before a noun (最初的计划).	meaning cards
+极为	极其	They mean the same. Both are formal.	meaning cards
+极其	极为	They mean the same. Both are formal.	meaning cards
+大都	大多	They mean the same: mostly.	meaning cards
+大多	大都	They mean the same: mostly.	meaning cards
+夸	夸奖	夸 is the short, spoken word; 夸奖 can also be a noun.	meaning cards
+夸奖	夸	夸 is the short, spoken word; 夸奖 can also be a noun.	meaning cards
+归还	还	归还 is the formal word; 还 is the everyday one.	meaning cards
+还	归还	归还 is the formal word; 还 is the everyday one.	meaning cards
+钟头	小时	They mean the same. 钟头 is spoken.	meaning cards
+小时	钟头	They mean the same. 钟头 is spoken.	meaning cards
+瞧	看	瞧 is the spoken word, used more in the north.	meaning cards
+看	瞧	瞧 is the spoken word, used more in the north.	meaning cards
+忽略	忽视	Both mean "to overlook"; 忽视 is often on purpose.	meaning cards
+摆放	摆	摆 is the short word; 摆放 is a little more formal.	meaning cards
+摆	摆放	摆 is the short word; 摆放 is a little more formal.	meaning cards
+添	加	添 is a little more spoken, and is used with clothes, food and people.	meaning cards
+加	添	添 is a little more spoken, and is used with clothes, food and people.	meaning cards
+惩罚	处罚	Both mean "to punish"; 处罚 is by a rule or the law.	meaning cards
+处罚	惩罚	Both mean "to punish"; 处罚 is by a rule or the law.	meaning cards
+播	播放	播 is the short word for 播放.	meaning cards
+播放	播	播 is the short word for 播放.	meaning cards
+岁数	年龄	岁数 is spoken, often about older people; 年龄 is neutral.	meaning cards
+年龄	岁数	岁数 is spoken, often about older people; 年龄 is neutral.	meaning cards
+脑袋	头	脑袋 is the spoken word for 头.	meaning cards
+头	脑袋	脑袋 is the spoken word for 头.	meaning cards
+望	看	望 is to look into the distance.	meaning cards
+逃跑	逃	逃 is the short word; 逃跑 stresses running away.	meaning cards
+逃	逃跑	逃 is the short word; 逃跑 stresses running away.	meaning cards
+争吵	吵架	Both mean "to quarrel"; 争吵 is a little more formal.	meaning cards
+吵架	争吵	Both mean "to quarrel"; 争吵 is a little more formal.	meaning cards
+一向	一直	一向 is for habits and steady traits up to now; 一直 is for any unbroken stretch of time.	meaning cards
+手臂	胳膊	They mean the same. 胳膊 is the spoken word.	meaning cards
+胳膊	手臂	They mean the same. 胳膊 is the spoken word.	meaning cards
+缺陷	缺点	缺陷 is a flaw in how something is made; 缺点 is a weak point of a person or thing.	meaning cards
+原先	原来	Both mean "originally"; 原来 can also mean "so it turns out".	meaning cards
+原来	原先	Both mean "originally"; 原来 can also mean "so it turns out".	meaning cards
+忍受	忍	忍 is the short word.	meaning cards
+忍	忍受	忍 is the short word.	meaning cards
+逼	强迫	Both mean "to force"; 强迫 is more formal.	meaning cards
+恰恰	恰好	恰恰 stresses "exactly, just the opposite"; 恰好 is "as luck would have it".	meaning cards

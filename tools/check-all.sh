@@ -32,6 +32,7 @@ last python3 -W ignore tools/build-preview.py "$DATASET"
 last python3 -W ignore tools/build-preview.py "$DATASET" 3
 last python3 -W ignore tools/build-preview.py "$DATASET" 4
 last python3 -W ignore tools/build-preview.py "$DATASET" 5
+last python3 -W ignore tools/build-preview.py "$DATASET" 6
 
 echo "== 1b. sync merge and gist round-trip"
 last node tools/test-sync.js
@@ -113,7 +114,6 @@ last env LEVEL=5 python3 -W ignore tools/check-grammar-vocab.py
 last env LEVEL=5 python3 -W ignore tools/build-webs.py
 last env LEVEL=5 python3 -W ignore tools/build-speech.py
 last env LEVEL=5 python3 -W ignore tools/build-exam.py
-last python3 tools/build-coverage.py   # needs every level's words; SUBTLEX-CH comes from npm (hanzi)
 echo "   exam style (with 儿 endings)"
 node tools/dump-sentences.js 5 > /tmp/shanlu-sentences-l5.json
 python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l5.json --level 5 --dataset "$DATASET"
@@ -122,6 +122,23 @@ LEVEL=5 python3 -W ignore tools/check-ties.py /tmp/shanlu-sentences-l5.json
 echo "   plain style (no 儿 endings, the default)"
 node tools/dump-sentences.js 5 --plain > /tmp/shanlu-sentences-l5-plain.json
 python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l5-plain.json --level 5 --dataset "$DATASET" --plain
+
+echo "== 3e2. HSK 6: build the data files and check every sentence at level 6, in both styles (the review exercises are checked too)"
+last env LEVEL=6 python3 -W ignore tools/build-words.py
+last env LEVEL=6 python3 -W ignore tools/build-grammar.py
+last env LEVEL=6 python3 -W ignore tools/check-grammar-vocab.py
+last env LEVEL=6 python3 -W ignore tools/build-webs.py
+last env LEVEL=6 python3 -W ignore tools/build-speech.py
+last env LEVEL=6 python3 -W ignore tools/build-exam.py
+last python3 tools/build-coverage.py   # needs every level's words; SUBTLEX-CH comes from npm (hanzi)
+echo "   exam style (with 儿 endings)"
+node tools/dump-sentences.js 6 > /tmp/shanlu-sentences-l6.json
+python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l6.json --level 6 --dataset "$DATASET"
+LEVEL=6 python3 -W ignore tools/check-lexicon.py "$DATASET" /tmp/shanlu-sentences-l6.json
+LEVEL=6 python3 -W ignore tools/check-ties.py /tmp/shanlu-sentences-l6.json
+echo "   plain style (no 儿 endings, the default)"
+node tools/dump-sentences.js 6 --plain > /tmp/shanlu-sentences-l6-plain.json
+python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l6-plain.json --level 6 --dataset "$DATASET" --plain
 
 echo "== 3f. spot the extra word: no question may have a second right answer that is not listed (also)"
 python3 -W ignore tools/check-spot-alternatives.py | grep -v "^Building\|^Dumping\|^Loading\|^Prefix"

@@ -1,19 +1,19 @@
 # CLAUDE.md: Shanlu (hsk-path)
 
 **Start here**
-1. Shanlu is a static HSK 1–5 study site; **a push to `main` deploys** it (GitHub Pages). Live: https://alvinyu20.github.io/hsk-path/
+1. Shanlu is a static HSK 1–6 study site; **a push to `main` deploys** it (GitHub Pages). Live: https://alvinyu20.github.io/hsk-path/
 2. After any site change run `node tools/build-site.js`, then the smallest check (`sh tools/check-quick.sh ui|content|lN`). CI fails if the stamp step was skipped.
 3. Never hand-edit `data/` (generated) or `sw.js` (written by `build-site.js`); edit `content/` or `tools/sw-template.js`, then rebuild.
 4. New Chinese content stays `pending` until Alvin's DeepSeek review is applied ("DeepSeek review workflow" below).
 5. Details by feature: `docs/AGENT-REFERENCE.md` (big; grep it). Open items and decisions: `HANDOFF.md`. Read nothing else by default.
 
 ## What it is
-- Shanlu (山路) is a free HSK 1–5 study site (HSK 3.0, 2025 lists): Path, spaced Review, grammar, listening, speaking, AI chat, mock exams, and a Journey side game paid with coins. For Alvin and a few friends, mostly on an iPhone Home Screen app.
-- HSK 6 is not started (backlog C7). Never suggest stroke order, radicals, Word of the day or a Home redesign (full list: HANDOFF.md section 6). No teacher has read the content: it is AI-written, checked by tools and DeepSeek.
+- Shanlu (山路) is a free HSK 1–6 study site (HSK 3.0, 2025 lists): Path, spaced Review, grammar, listening, speaking, AI chat, mock exams, and a Journey side game paid with coins. For Alvin and a few friends, mostly on an iPhone Home Screen app.
+- HSK 6 went in on 1 Jan 2027, live before its DeepSeek review (Alvin's choice); the 46 packs are `review/chinese-ai-new-items/hsk6-*.md` (`tools/make-review-l6.py`). Never suggest stroke order, radicals, Word of the day or a Home redesign (full list: HANDOFF.md section 6). No teacher has read the content: it is AI-written, checked by tools and DeepSeek.
 
 ## Stack and key files
-- No framework. `index.html` = one template with every screen; `runtime.js` renders it (morphdom); `app.js` (~0.9 MB: grep it, never read it whole) holds state `S`, handlers and `renderVals()`. Also `level.js` (`MAX_LEVEL` 5, `PASS_PCT` 80), `sync.js` (pref merging), `friends.js` (Worker client).
-- `content/` (hand-edited, Chinese + English, **never pinyin**; HSK 1 at top level, `content/l2`…`l5`) → Python builders `tools/build-*.py` (pinyin via `tools/pinyin_engine.py`) → `data/*.js`.
+- No framework. `index.html` = one template with every screen; `runtime.js` renders it (morphdom); `app.js` (~0.9 MB: grep it, never read it whole) holds state `S`, handlers and `renderVals()`. Also `level.js` (`MAX_LEVEL` 6, `PASS_PCT` 80), `sync.js` (pref merging), `friends.js` (Worker client).
+- `content/` (hand-edited, Chinese + English, **never pinyin**; HSK 1 at top level, `content/l2`…`l6`) → Python builders `tools/build-*.py` (pinyin via `tools/pinyin_engine.py`) → `data/*.js`.
 - `worker/worker.js`: Cloudflare Worker + D1 (friends, sync, AI relay, reminders, answer log). **Deployed by GitHub** (`worker-deploy.yml`, since 22 Dec): a push to `worker/` runs its tests and puts it live (`worker/wrangler.toml` keeps the live setup); `/api/health` answers `v` = the live commit. Needs the secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID; until Alvin adds them the job warns and Alvin pastes it by hand. After a change: `cd worker && node test.mjs`, update `worker/README.md`.
 - Audio: over 25,000 Qwen recordings in a Cloudflare R2 bucket (`audio/r2.json` has `only: true`); `audio/index.json` is the record.
 - `review/`: review packs and replies. `tools/`: builders, checks, `test-*.js` (unit), `smoke-test-*.js` (browser, Playwright via `tools/pw.js`).
@@ -23,7 +23,7 @@
 - Fresh sandbox: `pip install --break-system-packages pypinyin jieba` (CI pins 0.55.0 / 0.42.1); `git clone https://github.com/drkameleon/complete-hsk-vocabulary ../hsk-dataset`, check out `HSK_DATASET_REF` from `ci.yml`; `npm ci`; `cd worker && npm install` (else `smoke-test-friends.js` says "skipped" and exits 0).
 - Which check:
   - `sh tools/check-quick.sh ui` for app.js / index.html / styles.css (long; stops at the first failure).
-  - `sh tools/check-quick.sh l2|l3|l4|l5 ../hsk-dataset/complete.json` for one level's content; `content` for several levels; `full` before a big release.
+  - `sh tools/check-quick.sh l2|l3|l4|l5|l6 ../hsk-dataset/complete.json` for one level's content; `content` for several levels; `full` before a big release.
   - **Every test is in `tools/tests.json`** (the one list, 22 Dec): CI, Safari, `npm run test:unit` and check-quick all run from it via `tools/run-tests.js` (`--unit`, `--group <g>`, `--quick`, `--list [--webkit]`, or file names). A new test file must go on it (`test-tests-list.js` fails otherwise), with a group, and `webkit: false` + `why` if Safari can't run it. One test: `node tools/run-tests.js smoke-test-<name>`. `ui` runs only tests marked `quick`: run the feature's own test too.
   - Full content run: `bash tools/check-all.sh ../hsk-dataset/complete.json --no-browser` (dataset path first). ~10 min; commit everything it rebuilds or CI's content job fails ("a fresh build changed committed files").
 - CI (`ci.yml` "checks": stamp, unit, Worker, content rebuild, every browser test by group in Chromium; `safari.yml`: the same groups in WebKit) runs on every push and daily. From the sandbox use `gh api` (REST); `gh workflow run` fails. Deploy = push to `main`; no staging.
@@ -38,7 +38,7 @@
 - **CSP** is written by `tools/build-site.js` (edit its `csp` list, never the tag in `index.html`). Browser tests strip it, so they won't catch policy mistakes.
 - **Saved data shapes**: Journey only via `jySave()`/`jyRead()` (packed); coins `xp` are lifetime, never spent; reset a grammar lesson's scores only by a new id (see reference); never reorder `content/readings.tsv`; a Journey stop changing kind is written `C(D) | …`; `PREF_MERGE` prefs (sync.js) merge per entry.
 - **Word cards feed `data/coverage.js`** (spoken coverage in the Can-do book, 25 Dec): after adding, removing or renaming a card run `python3 tools/build-coverage.py` (needs `npm ci`: SUBTLEX-CH comes from the npm package `hanzi`).
-- **Content links**: every grammar example needs a line in `content/example-parts.tsv` that joins back into it (`build-grammar.py` dies otherwise); every Path unit needs a line in `content/finales.tsv`; Path rebuild order is `build-webs.py` then `build-path.py`; adding or splitting topics changes the stop counts in `smoke-test-path.js`/`smoke-test-l5.js`.
+- **Content links**: every grammar example needs a line in `content/example-parts.tsv` that joins back into it (`build-grammar.py` dies otherwise); every Path unit needs a line in `content/finales.tsv`; Path rebuild order is `build-webs.py` then `build-path.py`; adding or splitting topics changes the stop counts in `smoke-test-path.js`/`smoke-test-l5.js`/`smoke-test-l6.js`.
 - **Exams**: draw with `pickF`/`pickTFF`, never `shuffle` a bank; keep each part's bank ≥ 2× one sitting.
 - **Late data** (`data/path-scenes.js`, `speak-scenes.js`, `exam-art.js`, `journey-media.js`) loads after the first draw: nothing at start-up may depend on them.
 - **Markup**: no template tags inside `<select>` (Safari drops them; `test-template.js` catches it); selects use 16px text. Tests find elements by class: grep `tools/smoke-test-*.js` before renaming a class.
@@ -59,7 +59,7 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - Update HANDOFF.md only when he asks.
 
 ## Status on 2026-12-15
-- Live: HSK 1–5 complete (word cards 300 / 197 / 496 / 993 / 1,587), 103 finales, mock exams for every level. Last commit 7467344 (2026-12-10). Nothing marked pending (checked 2026-12-15).
+- Live: HSK 1–6 (word cards 300 / 197 / 496 / 993 / 1,587 / 1,789), 151 finales, mock exams for every level. HSK 6 (1 Jan 2027): no DeepSeek review and no recordings yet (the device voice reads it); progress in the Project note `claude/hsk6-progress.md`. Nothing marked pending.
 - Newest (2026-12-07 to 12-10): HSK 4–5 free writing marked by DeepSeek, weekly recap, Say the new word, Speak row, second readings, Safari CI. Full list: top of HANDOFF.md.
 
 ## Known issues
@@ -68,22 +68,24 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - Journey photos (28 Dec): 1,595 of 2,000 stops have one; the rest show the tile. Every photo was looked at once. Same-name places are the trap (虹桥 was Tokyo's, 金沙滩 Bulgaria's): check the file name AND the picture before adding one.
 - One small HSK 3 Play a Part question (`newterm` Q2, 她问的是谁？) has had no DeepSeek review; it is in no pack yet.
 - Reminders: VAPID keys and cron on the Worker unconfirmed (HANDOFF.md section 3).
-- Tests left out of WebKit, each with its reason: `node tools/run-tests.js --list --webkit` (the HSK 1 to 5 passes, fake-microphone tests, pwa, remind, friends, ai-stream, today-plan).
+- Tests left out of WebKit, each with its reason: `node tools/run-tests.js --list --webkit` (the HSK 1 to 6 passes, fake-microphone tests, pwa, remind, friends, ai-stream, today-plan).
+- `smoke-test-weekly-recap.js` fails now and then on the second "Got it" / "Last week" click (seen 1 Jan, also on the code before HSK 6): the Today card with that button is not always there. Not looked into.
 - Locally `smoke-test-say-tones.js` fails "pitch curve dashed" (sandbox can't reach the bucket); CI passes it.
 - The speaking checks (Say it for real, Take a role, Say the sentence), the sprint and free-writing marking have had little real-phone use; ask Alvin how they feel before building on them.
 
 ## Next steps (prioritized)
+0. HSK 6: run the DeepSeek packs, check claim by claim, apply; then record the audio (dry run: 8,372 files, about 72,000 characters); try the writing marker on the real AI (`tools/grade-check.js` has HSK 6 cases).
 1. Ask Alvin whether the 2026-12-10 Worker is pasted and reminders are set up (suggested).
 2. Put `newterm` Q2 into the next DeepSeek pack (from HANDOFF.md).
 3. Real-iPhone checks of the 12-07 to 12-10 features (HANDOFF.md section 7 plus the new ones) (suggested).
-4. Backlog, Alvin picks (HANDOFF.md section 4; H3, H4, H6, C2, B6, E5 there are now built): D5 fading pinyin, D6 FSRS (needs weeks of answer log), P3 word puzzle, P4 friends round 2, C7 HSK 6, N7/N10/N13, B7 split `app.js`.
+4. Backlog, Alvin picks (HANDOFF.md section 4; H3, H4, H6, C2, B6, E5, C7 there are now built): D5 fading pinyin, D6 FSRS (needs weeks of answer log), P3 word puzzle, P4 friends round 2, N7/N10/N13, B7 split `app.js`.
 
 ## Read only when needed
 | File | For |
 |---|---|
 | `docs/AGENT-REFERENCE.md` (61 KB) | Per-feature state, prefs, tests, traps; all commands |
 | `HANDOFF.md` (30 KB) | Since 2026-12-07, open items, decisions, coins, phone checks |
-| `ADDING-A-LEVEL.md` | Adding HSK 6 |
+| `ADDING-A-LEVEL.md` | How HSK 6 was added (and a next level) |
 | `CONTENT-CHECKS.md` (125 KB) | Every content check and review round; grep it |
 | `worker/README.md` | Worker setup, secrets, endpoints |
 | `docs/FEATURES.md` (40 KB) | Old user-facing feature log |

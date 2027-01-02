@@ -1,0 +1,90 @@
+# Play a Part, HSK 6: questions at the end about what the other person said (tools/listen_more.py says the format).
+
+== podcast
+Q 1 | 主持人问你什么？ = What does the host ask you? | 为什么学中文 | 去过哪些国家 | 做什么工作 | 住在哪里
+Q 2,3 | 主持人对你的什么感兴趣？ = What about you is the host interested in? | 怎么坚持学习 | 怎么买票 | 怎么做节目 | 怎么找工作
+
+== salary
+Q 2 | 经理为什么说涨两成有点儿难？ = Why does the manager say twenty per cent is hard? | 公司今年情况不太好 | 你来得太晚 | 你的成绩不好 | 你要离开公司
+Q 3 | 经理什么时候答复你？ = When will the manager answer you? | 下周 | 明天 | 下个月 | 明年
+
+== horse
+Q 1 | 网上写的是哪一年的价格？ = Which year is the price online from? | 去年 | 今年 | 前年 | 明年
+Q 3 | 他让你们用手做什么？ = What does he tell you to do with your hands? | 抓住前面 | 拿手机拍照 | 打开水 | 向他招手
+Q 4 | 他要带你们去哪里？ = Where will he take you? | 草原最高的地方 | 一家饭馆 | 一个商店 | 火车站
+
+== horse-bad
+Q 0 | 今天为什么不能骑马？ = Why can't you ride today? | 风太大 | 下雨 | 马病了 | 天太黑
+Q 2 | 明天什么时候还有位置？ = When are there still places tomorrow? | 下午四点 | 早上 | 中午 | 晚上
+Q 3 | 今天博物馆怎么样？ = What about the museum today? | 不用买票 | 不开门 | 人很多 | 正在装修
+
+== report6
+Q 3 | 警察要做什么？ = What will the police do? | 查车站的录像 | 去你家 | 给你买票 | 开车送你
+Q 4 | 警察让你写什么？ = What does the officer ask you to write? | 电话号码 | 你的名字 | 家里的地址 | 一份报告
+
+== lawyer
+Q 2 | 律师问你还有没有什么？ = What does the lawyer ask if you have? | 别的证据 | 身份证 | 现金 | 新工作
+Q 3 | 律师建议先做什么？ = What does the lawyer suggest first? | 跟公司谈 | 去法院 | 换工作 | 找警察
+Q 4 | 谈的时候要做什么？ = What should you do when you talk? | 把内容写下来 | 大声说话 | 带上家人 | 先签名
+
+== startup6
+Q 0 | 他有多长时间？ = How much time does he have? | 十分钟 | 半个小时 | 一个小时 | 一天
+Q 4 | 他让你发什么？ = What does he ask you to send? | 详细的计划 | 用户的名字 | 你的照片 | 一份合同
+
+== parents6
+Q 1 | 老师说孩子有什么问题？ = What problem does the teacher mention? | 上课注意力不集中 | 不写作业 | 经常迟到 | 和同学吵架
+Q 3 | 老师说孩子什么做得很好？ = What does the teacher say he does well? | 画画 | 数学 | 唱歌 | 跑步
+Q 3 | 老师建议你怎么做？ = What does the teacher suggest you do? | 多表扬他 | 多批评他 | 给他换学校 | 不让他画画
+
+== rescue
+Q 2 | 她让你发什么？ = What does she ask you to send? | 你们的位置 | 你们的照片 | 你的名字 | 朋友的电话
+Q 3 | 救援队多长时间能到？ = How long will the rescue team take? | 一个小时以内 | 十分钟 | 明天早上 | 三个小时
+Q 3 | 她让你们别做什么？ = What does she tell you not to do? | 乱走 | 打电话 | 喝水 | 说话
+
+== farmstay
+Q 1 | 晚饭的菜是哪里来的？ = Where do the vegetables for dinner come from? | 自己种的 | 超市买的 | 邻居送的 | 网上买的
+Q 3 | 昨天天气怎么样？ = What was the weather like yesterday? | 下雨了 | 很热 | 下雪了 | 刮大风
+
+== sorry6
+Q 1 | 你以前答应过她什么？ = What did you promise her before? | 不告诉别人 | 请她吃饭 | 帮她工作 | 给她打电话
+Q 4 | 她最后怎么样？ = What does she do in the end? | 原谅了你 | 更生气了 | 走了 | 不说话了
+
+== aidebate
+Q 1 | 她担心什么？ = What is she worried about? | 学生不会自己思考 | 学生没有电脑 | 老师会失业 | 作业太多
+Q 4 | 她最后打算怎么做？ = What does she plan to do in the end? | 试试你的办法 | 再也不用 | 去问老师 | 换一个工具
+
+== musclehurt
+Q 2 | 医生说你的肌肉怎么样？ = What does the doctor say about your muscles? | 太紧张 | 很强 | 受伤了 | 没有问题
+Q 3 | 医生让你多久站起来一次？ = How often should you stand up? | 每一个小时 | 每十分钟 | 每半天 | 每天一次
+
+== antique
+Q 2 | 老板说他在这里干了多久？ = How long does the seller say he has worked here? | 二十年 | 两年 | 三十年 | 十二年
+Q 4 | 最后多少钱卖给你？ = How much does he sell it to you for in the end? | 八十块 | 三百块 | 三千块 | 一百块
+
+== choir
+Q 1 | 红色的脸代表什么？ = What does a red face stand for? | 勇敢 | 聪明 | 坏人 | 难过
+Q 3 | 下半场有什么？ = What is in the second half? | 打的场面 | 跳舞 | 讲笑话 | 休息
+
+== trainwest
+Q 0 | 他在哪里下车？ = Where is he getting off? | 终点站 | 下一站 | 草原 | 沙漠
+Q 2 | 他小时候风一吹会怎么样？ = What happened when the wind blew in his childhood? | 嘴里都是沙子 | 帽子没了 | 房子坏了 | 下雨
+Q 3 | 他推荐了什么？ = What does he recommend? | 羊肉串和葡萄 | 鱼和米饭 | 面包和牛奶 | 火锅
+
+== charity
+Q 2 | 这些衣服会送到哪里？ = Where will the clothes go? | 山区的学校 | 医院 | 商店 | 城里的学校
+Q 3 | 孩子们最需要什么？ = What do the children need most? | 书 | 钱 | 玩具 | 电脑
+Q 4 | 周末几点见面？ = What time do you meet at the weekend? | 上午九点 | 下午九点 | 上午八点 | 中午
+
+== rooftop
+Q 0 | 他正在做什么？ = What is he doing? | 看球 | 做饭 | 睡觉 | 充电
+Q 2 | 他在楼道里停车多久了？ = How long has he parked there? | 一年 | 一个月 | 十年 | 一天
+Q 4 | 他最后怎么样？ = What does he do in the end? | 马上去看 | 生气了 | 不相信 | 继续看球
+
+== farewell6
+Q 2 | 她送给你什么？ = What does she give you? | 她亲手写的字 | 一本小说 | 一张照片 | 一件衣服
+Q 3 | 她希望你以后怎么样？ = What does she hope you will do? | 回来看看 | 给她写信 | 多赚钱 | 学做饭
+
+== trainwest-bad
+Q 0 | 火车为什么停下来？ = Why does the train stop? | 前面风太大 | 车坏了 | 到站了 | 前面有洪水
+Q 2 | 来不及换车怎么办？ = What if you miss the other train? | 免费换票 | 再买一张票 | 坐飞机 | 回家
+Q 3 | 热面条在几号车？ = Which carriage has hot noodles? | 八号车 | 二号车 | 十号车 | 五号车

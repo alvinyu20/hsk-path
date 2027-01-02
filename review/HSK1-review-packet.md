@@ -1245,7 +1245,7 @@ Examples:
 | 的 | de | 's, of; joins a describing word to a noun | 这是我妈妈的手机。 | Zhè shì wǒ māma de shǒujī. | This is my mother's phone. |
 | 了 | le | marks a finished action or a change | 我买了一本书。 | Wǒ mǎi le yì běn shū. | I bought a book. |
 | 吗 | ma | turns a statement into a yes/no question | 你是学生吗？ | Nǐ shì xuésheng ma? | Are you a student? |
-| 呢 | ne | "and you?" and similar follow-up questions | 我很好，你呢？ | Wǒ hěn hǎo, nǐ ne? | I am fine, and you? |
+| 呢 | ne | ending that asks "and what about …?" | 我很好，你呢？ | Wǒ hěn hǎo, nǐ ne? | I am fine, and you? |
 | 吧 | ba | softens a suggestion or request | 我们去吃饭吧。 | Wǒmen qù chī fàn ba. | Let's go and eat. |
 | 和 | hé | and, with | 我和他是同学。 | Wǒ hé tā shì tóngxué. | He and I are classmates. |
 | 在 | zài | at, in, on; to be located | 我在家。 | Wǒ zài jiā. | I am at home. |

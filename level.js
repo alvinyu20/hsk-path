@@ -8,8 +8,8 @@
 (function () {
   var LEVEL_KEY = 'shanlu-level';
   var PASSED_KEY = 'shanlu-passed';              // { "1": time } remembered even if that level's progress is later reset
-  var PROGRESS_KEYS = { 1: 'shanlu-progress-v1', 2: 'shanlu-progress-v1-l2', 3: 'shanlu-progress-v1-l3', 4: 'shanlu-progress-v1-l4', 5: 'shanlu-progress-v1-l5' };
-  var MAX_LEVEL = 5;                            // the highest level that is open to learners (a level is added here only after it has passed every check)
+  var PROGRESS_KEYS = { 1: 'shanlu-progress-v1', 2: 'shanlu-progress-v1-l2', 3: 'shanlu-progress-v1-l3', 4: 'shanlu-progress-v1-l4', 5: 'shanlu-progress-v1-l5', 6: 'shanlu-progress-v1-l6' };
+  var MAX_LEVEL = 6;                            // the highest level that is open to learners (a level is added here only after it has passed every check)
   var PASS_PCT = 80;
   var PASS_COINS = 5000;                        // coins for passing a level exam, paid once per level (app.js remembers it in the person pref 'lvlpass.N')
   var DEFAULT_SIZE = { l: 20, r: 20 };          // exam entries saved before the totals were recorded were HSK 1: 20 + 20 questions

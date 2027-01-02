@@ -12,7 +12,7 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const url = 'http://127.0.0.1:' + server.address().port + '/';
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
-  await ctx.addInitScript(() => { try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1: 1, 2: 1, 3: 1, 4: 1 })); } catch (e) {} });
+  await ctx.addInitScript(() => { try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 })); } catch (e) {} });
   const page = await ctx.newPage();
   const errors = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto(url); await page.waitForSelector('.app');

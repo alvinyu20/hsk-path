@@ -22,7 +22,7 @@ SURNAMES = set('张马高周王李刘陈林黄吴赵孙杨')   # the names the c
 TITLES = {'先生', '老师', '女士', '经理', '医生', '阿姨', '师傅', '大夫', '同学', '教授', '叔叔', '小姐', '主任', '大爷', '奶奶', '爷爷', '大妈', '校长', '律师', '记者', '老板', '总', '姐', '哥'}
 GAN_DEGREE = {'很', '太', '比较', '非常', '特别', '有点儿', '有点', '又', '更', '最', '真', '挺', '不太'}   # not 这么 / 那么: 别那么干 is "don't do it like that"
 GAN_THINGS = {'衣服', '皮肤', '空气', '天气', '眼睛', '嘴', '嘴唇', '头发', '毛巾', '鞋', '袜子'}
-PROPER = {'中国', '中国人', '汉语', '中文', '小明', '美国', '日本', '西藏'}
+PROPER = {'中国', '中国人', '汉语', '中文', '英语', '英文', '北京', '西安', '兰州', '敦煌', '新疆', '唐朝', '小明', '美国', '日本', '西藏'}
 DEI_PREV = {'我', '你', '他', '她', '它', '我们', '你们', '他们', '她们', '大家', '也', '还', '都', '就', '先', '再', '今天', '明天', '现在', '晚上', '早上', '下午', '中午', '以后'}   # before 得 these make it děi
 ZHI_ONLY_NEXT = '是有能会想要好在可需用知爱喜吃去来看说做' + ''     # after 这/那 these start a verb, so 只 means "only"
 ATTACH = {'们'}
@@ -193,6 +193,13 @@ class Engine:
         for t in toks:
             if t == '之一' and out and out[-1].endswith('分'):
                 out += ['之', '一']
+            elif t == '什么' and out and out[-1] == '人为':      # 人为 (man-made) is an HSK 6 word: 年轻人为什么 … is 年轻人 | 为什么 (1 Jan 2027)
+                out.pop()
+                if out and out[-1] in ('年轻', '老', '男', '女', '别', '工', '客', '大', '病', '商', '主'):
+                    out[-1] += '人'
+                else:
+                    out.append('人')
+                out.append('为什么')
             else:
                 out.append(t)
         return out
@@ -297,6 +304,8 @@ class Engine:
                 # after a modal or a time word it is the verb too (只能过一天是一天, 每天过一天是一天): the particle never follows these
                 prev = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
                 verb_ctx = prev in ('能', '只能', '可以', '会', '要', '想', '每天', '才')
+                # 怎么过中秋节, 又过上了 …, 过着平凡的生活, 过不去: the verb; 度过, 渡过, 侧过身, 扭过头, 拐过, 流过: the direction "across, past, round" (HSK 6 read, 1 Jan 2027)
+                verb_ctx = verb_ctx or prev in ('怎么', '怎样', '又', '度', '渡', '侧', '扭', '拐', '流') or nxt in ('着', '上', '不去', '不来')
                 parts[i] = ('w', '过', 'guò' if first or verb_ctx or nxt in ('得', '马路', '生日', '日子') else 'guo')
         # 调: diào (to transfer, the HSK 5 card); tiáo (to adjust) right before a size or level word: 调小 调大 调高 调低 调好
         for i, p in enumerate(parts):
@@ -319,6 +328,53 @@ class Engine:
                     parts[i] = ('w', '得', 'dé')      # 得出了一个结论 "reached a conclusion": dé, not děi
                 elif nw and nw != '了' and (prev is None or prev[0] == 'p' or pw in DEI_PREV):
                     parts[i] = ('w', '得', 'děi')
+        # 量 after 的 is the noun "amount" (适合自己的量): liàng. 吐 tù "to vomit" after 想 / 恶心. 卷 juàn: a test paper (交卷) or a volume (第一卷, 一共三卷 ending a clause);
+        # juǎn otherwise (一卷胶带, 卷起来). 干 gān after 变 / 晒 / 擦 / 吹 / 晾 (水泥变干以后). All from the hand read of the HSK 6 polyphones, 1 Jan 2027.
+        for i, p in enumerate(parts):
+            if p[0] != 'w' or p[1] not in ('量', '吐', '卷', '干'):
+                continue
+            pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
+            p2 = parts[i - 2][1] if i > 1 and parts[i - 2][0] == 'w' else ''
+            end = i + 1 >= len(parts) or parts[i + 1][0] != 'w'
+            if p[1] == '量' and pw == '的':
+                parts[i] = ('w', '量', 'liàng')
+            elif p[1] == '吐' and (pw in ('想', '恶心') or (pw == '想' and p2 == '恶心')):
+                parts[i] = ('w', '吐', 'tù')
+            elif p[1] == '卷' and (pw in ('交', '答', '第') or (p2 == '第' and end) or (pw and pw[-1] in NUM_CHARS and end)):
+                parts[i] = ('w', '卷', 'juàn')
+            elif p[1] == '干' and pw in ('变', '晒', '擦', '吹', '晾'):
+                parts[i] = ('w', '干', 'gān')
+        # More from that read: 中 zhòng "to win, to hit" before 了 / 过 / 奖 (中了大奖, 没中过彩票); 为 wéi in the passive 为 … 所 (为大家所接受); 还 huán after 分期 or before a number after 要
+        # (贷款要还二十年); 数 shǔ in 数不过来 / 数不清; 调 tiáo before 声音 / 音量 / 温度 / 时间; 当 dàng in 把 … 当 … (把我当朋友看); 空 kòng before 地 (空地上)
+        for i, p in enumerate(parts):
+            if p[0] != 'w' or p[1] not in ('中', '为', '还', '数', '调', '当', '空'):
+                continue
+            left = []
+            j = i - 1
+            while j >= 0 and parts[j][0] == 'w':
+                left.insert(0, parts[j][1]); j -= 1
+            right = []
+            j = i + 1
+            while j < len(parts) and parts[j][0] == 'w':
+                right.append(parts[j][1]); j += 1
+            pw, nw, rest = left[-1] if left else '', right[0] if right else '', ''.join(right)
+            r = None
+            if p[1] == '中' and nw in ('了', '过', '奖', '大奖'):
+                r = 'zhòng'
+            elif p[1] == '为' and '所' in right[1:6]:
+                r = 'wéi'
+            elif p[1] == '还' and (pw == '分期' or (pw == '要' and nw[:1] in NUM_CHARS)):
+                r = 'huán'
+            elif p[1] == '数' and rest.startswith(('不过来', '不清')):
+                r = 'shǔ'
+            elif p[1] == '调' and nw in ('声音', '音量', '温度', '时间'):
+                r = 'tiáo'
+            elif p[1] == '当' and '把' in left and nw and nw not in ('了', '成', '作', '着'):
+                r = 'dàng'
+            elif p[1] == '空' and nw[:1] == '地':
+                r = 'kòng'
+            if r:
+                parts[i] = ('w', p[1], r)
         # 种: zhǒng ("kind") after 这 那 哪 各 每 某 多 or a number (这种花, 三种茶); zhòng ("to plant") before a plant word or a verb ending
         # (喜欢种花, 她种的花, 种子种在地里). Anything else keeps the word list's zhǒng.
         for i, p in enumerate(parts):
@@ -327,8 +383,15 @@ class Engine:
                 nw = parts[i + 1][1] if i + 1 < len(parts) and parts[i + 1][0] == 'w' else ''
                 if pw and (pw[-1] in NUM_CHARS + '这那哪各每某多几' or pw == '什么'):
                     continue
-                if nw[:1] in PLANT_FIRST or nw[:1] in NUM_CHARS or nw in ('了', '过', '着', '的', '在', '出', '下', '满', '好'):
+                if nw[:1] in PLANT_FIRST or nw[:1] in NUM_CHARS or nw in ('了', '过', '着', '的', '在', '出', '下', '满', '好', '起', '以前', '以后', '水稻', '水果', '小麦'):
                     parts[i] = ('w', '种', 'zhòng')
+        # 为 wéi after a verb of choosing, dividing or naming (HSK 6, 1 Jan 2027): 当选为, 评选他为, 划分为, 划为, 称为, 视为, 定为: "as, into", not "for"
+        WEI_V = {'当选', '评选', '选', '划分', '划', '分', '称', '视', '定', '改', '命名', '转换', '变', '译', '设', '列', '评', '看作', '改编', '融化', '合并', '转化'}
+        for i, p in enumerate(parts):
+            if p[0] == 'w' and p[1] == '为' and i > 0:
+                prev = [q[1] for q in parts[max(0, i - 2):i] if q[0] == 'w']
+                if prev and (prev[-1] in WEI_V or (len(prev) == 2 and prev[0] in ('评选', '选') and prev[1] in ('他', '她', '我', '你', '他们', '我们'))):
+                    parts[i] = ('w', '为', 'wéi')
         # 为止 (到今年为止 "up to"): 为 is wéi; the cut keeps 为 and 止 apart (止 is an HSK 5 word the grammar lessons blank on its own)
         for i, p in enumerate(parts):
             if p[0] == 'w' and p[1] == '为' and i + 1 < len(parts) and parts[i + 1][0] == 'w' and parts[i + 1][1] == '止':
@@ -406,7 +469,8 @@ class Engine:
                 parts[i] = ('w', '长', 'zhǎng')
         # 地 before 里 is the ground, a field (在地里干活儿): dì, not the particle de
         for i, p in enumerate(parts):
-            if p[0] == 'w' and p[1] == '地' and i + 1 < len(parts) and parts[i + 1][0] == 'w' and parts[i + 1][1] == '里':
+            if p[0] == 'w' and p[1] == '地' and ((i + 1 < len(parts) and parts[i + 1][0] == 'w' and parts[i + 1][1] == '里')
+                                                 or (i > 0 and parts[i - 1][0] == 'w' and parts[i - 1][1] == '心')):   # 心地善良: a noun; 小心地 and 热心地 are cut 小心 | 地
                 parts[i] = ('w', '地', 'dì')
         if force:   # a second-reading card's own examples: the card's reading for the character standing alone
             for i, p in enumerate(parts):

@@ -1,4 +1,4 @@
-/* Real-AI check of the free-writing marks (HSK 4 and HSK 5 mock exams, 10 Dec). Started by hand (workflow "Writing marks check"); it calls
+/* Real-AI check of the free-writing marks (HSK 4, 5 and 6 mock exams, 10 Dec; HSK 6 added 1 Jan). Started by hand (workflow "Writing marks check"); it calls
  * DeepSeek V4 Pro (thinking on) with the DashScope key, a few cents a run. It marks answers whose quality is known: the model answers (should
  * score 80% or more), the same with mistakes put in (the mistakes should be found and the mark should drop), sentences without the word or
  * with a doubled 了, and a correct but plain essay. Prompts and points come from fwmark.js, exactly as in the app.
@@ -14,6 +14,7 @@ if (!KEY) { console.log('DASHSCOPE_API_KEY is not set'); process.exit(1); }
 const C = path.join(__dirname, '..', 'content');
 const W4 = JSON.parse(fs.readFileSync(path.join(C, 'l4', 'exam-4-writing.json'), 'utf8'));
 const W5 = JSON.parse(fs.readFileSync(path.join(C, 'l5', 'exam-5-writing.json'), 'utf8'));
+const W6 = JSON.parse(fs.readFileSync(path.join(C, 'l6', 'exam-6-writing.json'), 'utf8'));
 const lines = [];
 const say = (s) => { console.log(s); lines.push(s); };
 let bad = 0;
@@ -82,6 +83,23 @@ const errs = (list) => (list || []).map(e => (e.major ? 'BIG ' : 'small ') + e.q
   expect(r5[0].pts >= 32, 'the model story scores 80% or more');
   expect(r5[1].errs.length >= 1 && r5[1].pts < r5[0].pts, 'mistakes put in the story are found');
   expect(r5[2].pts >= 48, 'the model essay scores 80% or more');
+  // ---- HSK 6 practical text and essay (1 Jan 2027) ----
+  const a6 = W6.W3[0], b6 = W6.W4[0];
+  const q7 = { kind: 'wessay', prac: true, zh: a6.zh, en: a6.en, task: a6.task, task_en: a6.task_en }, q8 = { kind: 'wessay', zh: b6.zh, en: b6.en, task: b6.task, task_en: b6.task_en };
+  const broken6 = b6.model.replace('发展得非常快', '发展了非常快').replace('不能取代老师', '不能被取代老师').replace('一个孩子考试失败了', '一个孩子失败考试了');
+  const off6 = W6.W3[1].model;      // a library notice handed in as the letter to a neighbour: good Chinese, wrong task
+  say('\n## HSK 6 practical text and essay');
+  const r6 = [];
+  for (const [name, q, t, P, min] of [['practical: model', q7, a6.model, 40, 150], ['practical: another task\'s text', q7, off6, 40, 150], ['essay: model', q8, b6.model, 60, 300], ['essay: mistakes put in', q8, broken6, 60, 300]]) {
+    const a = await ask(F.longPrompt(q, t, 6).system, t);
+    const k = F.scoreLong(P, min, t, a.j);
+    say('- ' + name + ' (' + a.s + ' s): **' + k.pts + '/' + P + '** · content ' + k.content + ' language ' + k.lang + ' range ' + k.range + ' · ' + errs(k.errs));
+    r6.push(k);
+  }
+  expect(r6[0].pts >= 32, 'the model practical text scores 80% or more');
+  expect(r6[1].content <= 3, 'a good text for another task gets little for content');
+  expect(r6[2].pts >= 48, 'the model essay scores 80% or more');
+  expect(r6[3].errs.length >= 2 && r6[3].pts < r6[2].pts, 'two or more of the three mistakes put in the essay are found');
   say('\n' + (bad ? '**' + bad + ' expectation(s) missed.**' : 'All expectations met.'));
   if (OUT) fs.writeFileSync(OUT, lines.join('\n') + '\n');
 })().catch(e => { console.log('crashed', e); process.exit(1); });

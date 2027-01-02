@@ -11,8 +11,8 @@ LIMIT = 38000
 JS = r"""
 global.window = {};
 require('./data/passages.js');
-for (const n of [1, 2, 3, 4, 5]) { try { require('./data/hsk' + n + '-speak.js'); } catch (e) {} }
-const sp = {}; for (const n of [1, 2, 3, 4, 5]) { const d = window['HSK' + n + '_SPEAK']; if (d) sp[n] = d.scenarios; }
+for (const n of [1, 2, 3, 4, 5, 6]) { try { require('./data/hsk' + n + '-speak.js'); } catch (e) {} }
+const sp = {}; for (const n of [1, 2, 3, 4, 5, 6]) { const d = window['HSK' + n + '_SPEAK']; if (d) sp[n] = d.scenarios; }
 process.stdout.write(JSON.stringify({ p: window.SHANLU_PASSAGES, s: sp }));
 """
 
@@ -35,7 +35,7 @@ def head(n):
 
 def main():
     d = json.loads(subprocess.run(['node', '-e', JS], cwd=ROOT, capture_output=True, text=True, check=True).stdout)
-    levels = [int(a) for a in sys.argv[1:]] or [1, 2, 3, 4, 5]
+    levels = [int(a) for a in sys.argv[1:]] or [1, 2, 3, 4, 5, 6]
     for n in levels:
         blocks = []
         for i, p in enumerate(d['p'].get(str(n), []), 1):

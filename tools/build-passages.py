@@ -6,7 +6,7 @@
 
 Pinyin is generated (tools/pinyin_engine.py), never typed. Rules checked here (the level, meaning and pinyin checks of every line and question
 run in tools/check-content.py through tools/dump-sentences.js):
-  - every passage has an id, a level (1 to 5), a title, a scene, 3 to 10 lines spoken by 女 or 男, and 3 to 5 questions
+  - every passage has an id, a level (1 to 6), a title, a scene, 3 to 10 lines spoken by 女 or 男, and 3 to 5 questions
   - every question has 4 different options (the first one in the file is the right one) and a `line` that exists
   - "pending": true (E4) marks a new passage that waits for its review by a Chinese AI (DeepSeek or Qwen, CLAUDE.md "DeepSeek review workflow").
     It is checked like the others but left out of data/passages.js, so the site never shows it. SHANLU_PENDING=1 puts it in, for the sentence checks
@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 SRC = os.path.join(ROOT, 'content', 'listening-passages.json')
 OUT = os.path.join(ROOT, 'data', 'passages.js')
-FILES = {1: 'hsk1-official-300.txt', 2: 'hsk2-official-197.txt', 3: 'hsk3-official-491.txt', 4: 'hsk4-official-990.txt', 5: 'hsk5-official-1579.txt'}
+FILES = {1: 'hsk1-official-300.txt', 2: 'hsk2-official-197.txt', 3: 'hsk3-official-491.txt', 4: 'hsk4-official-990.txt', 5: 'hsk5-official-1579.txt', 6: 'hsk6-official-1777.txt'}
 
 
 def words_of(n):
@@ -286,7 +286,7 @@ def main():
         where = 'passage %s' % pid
         if not pid or pid in seen: problems.append(where + ': missing or repeated id'); continue
         seen.add(pid)
-        if lv not in FILES: problems.append(where + ': level must be 1 to 5'); continue
+        if lv not in FILES: problems.append(where + ': level must be 1 to 6'); continue
         for k in ('title', 'scene'):
             if not p.get(k): problems.append(where + ': needs a ' + k)
         if lv not in engines:

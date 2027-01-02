@@ -105,6 +105,27 @@ window.HSK1_ERHUA = {
    "officialPy": "méifǎr",
    "plainPy": "méifǎ",
    "twin": false
+  },
+  {
+   "official": "大伙儿",
+   "plain": "大伙",
+   "officialPy": "dàhuǒr",
+   "plainPy": "dàhuǒ",
+   "twin": false
+  },
+  {
+   "official": "小偷儿",
+   "plain": "小偷",
+   "officialPy": "xiǎotōur",
+   "plainPy": "xiǎotōu",
+   "twin": false
+  },
+  {
+   "official": "模特儿",
+   "plain": "模特",
+   "officialPy": "mótèr",
+   "plainPy": "mótè",
+   "twin": false
   }
  ],
  "overrides": [

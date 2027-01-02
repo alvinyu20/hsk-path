@@ -1,4 +1,4 @@
-/* Browser test for free writing in the HSK 4 and HSK 5 mock exams (10 Dec): with an AI the writing section is a picture sentence (HSK 4) or a
+/* Browser test for free writing in the HSK 4, 5 and 6 mock exams (10 Dec): with an AI the writing section is a picture sentence (HSK 4) or a
  * four-picture story (HSK 5) and an essay, typed, then marked; the app turns the AI's evidence into points (quotes not in the text are dropped,
  * a sentence without the given word gets 0, a short essay is scaled down), shows each correction and a model answer, and the marked writing
  * counts toward the pass. The full exam runs listening, reading, then writing, out of 300. Without an AI it stays the old practice.
@@ -38,7 +38,7 @@ const FAKE = () => {
 const ESSAY = '我的周末一般过得很轻松。星期六早上，我常常去公园跑步，然后和朋友一起吃午饭。下午我会在家里看书或者看电影。星期天我打扫房间，还给父母打电话。我觉得周末最好不要安排太多事情，应该好好休息。';
 const STORY = '小明的闹钟坏了，早上没有响。他醒来的时候，已经八点多了。他急忙穿好衣服，连早饭也没吃，就打了一辆出租车去学校。可是路上堵车，到学校的时候第一节课已经开始了。从那以后，他每天晚上都检查闹钟。';
 (async () => {
-  const banks = { 4: bank(4), 5: bank(5) };
+  const banks = { 4: bank(4), 5: bank(5), 6: bank(6) };
   const E4 = JSON.parse(banks[4].slice(banks[4].indexOf('{'), banks[4].lastIndexOf('}') + 1));
   check(E4.W3.length >= 10 && E4.W4.length >= 6 && E4.meta.free && E4.W3.every(e => e.model.includes(e.word) && e.py && e.wpy), 'the HSK 4 bank has picture sentences with the word in the model answer, and essays (' + E4.W3.length + ' + ' + E4.W4.length + ')');
   await new Promise(r => server.listen(0, r));
@@ -46,7 +46,7 @@ const STORY = '小明的闹钟坏了，早上没有响。他醒来的时候，�
   const browser = await chromium.launch();
   const open = async (lv, vp, withAi) => {
     const ctx = await browser.newContext({ viewport: vp || { width: 1200, height: 900 } });
-    await ctx.addInitScript(() => { window.SHANLU_MUTE_SFX = true; try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1: 1, 2: 1, 3: 1, 4: 1 })); } catch (e) {} });
+    await ctx.addInitScript(() => { window.SHANLU_MUTE_SFX = true; try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 })); } catch (e) {} });
     if (withAi !== false) await ctx.addInitScript(FAKE);
     const page = await ctx.newPage(); const errors = [];
     page.on('pageerror', e => errors.push(String(e)));
@@ -145,6 +145,27 @@ const STORY = '小明的闹钟坏了，早上没有响。他醒来的时候，�
     check(r.pts[0] === 33 && r.pts[1] === ess, 'the story scores 33 of 40 and the short essay is scaled down to ' + ess + ' of 60 (' + r.pts.join(', ') + ')');
     check(r.last.mode === 'full' && r.last.wm === 1 && r.last.w === 33 + ess && r.last.l != null && r.last.r != null && / \/ 300$/.test(r.total), 'the full exam is saved with all three sections, out of 300 (' + r.total + ')');
     check(errors.length === 0, 'no page errors (HSK 5 full exam)' + (errors.length ? ': ' + errors.join(' / ') : ''));
+    await ctx.close();
+  }
+
+  // ---- HSK 6 (1 Jan 2027): a practical text and an essay of at least 300 characters, on a phone ----
+  {
+    const { ctx, page, errors } = await open(6, { width: 390, height: 763 });
+    await tap(page.locator('button', { hasText: 'Writing only' }));
+    await page.waitForSelector('#ex-write');
+    const qs = await page.evaluate(() => window.shanlu.state.exm.qs.map(q => ({ kind: q.kind, prac: !!q.prac, min: q.min, pts: q.pts, model: q.model })));
+    check(qs.length === 2 && qs.every(q => q.kind === 'wessay') && qs[0].prac && !qs[1].prac && qs[0].min === 150 && qs[1].min === 300 && qs[0].pts === 40 && qs[1].pts === 60, 'HSK 6 writing is a practical text (150 characters, 40 points) and an essay (300, 60 points)');
+    await write(page, qs[0].model);
+    await page.evaluate(() => window.shanlu.exGo(1)); await page.waitForTimeout(50);
+    await write(page, qs[1].model);
+    check(await page.locator('.fw-count.ok').count() === 1 && !(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)), 'a model essay is long enough, and nothing sticks out on a phone');
+    await tap(page.locator('.exrun button', { hasText: 'Submit writing' }));
+    await page.waitForSelector('.fw-res', { timeout: 10000 });
+    const r = await page.evaluate(() => ({ calls: window.SHANLU_GRADE_CALLS.map(c => c.system), pts: Object.values(window.shanlu.state.exm.marks).map(k => k.pts) }));
+    check(r.calls.length === 2 && r.calls.every(c => /HSK 6/.test(c)) && r.calls.filter(c => /a practical text/.test(c)).length === 1, 'both texts go to the marker as HSK 6, one of them as a practical text');
+    check(r.pts[0] === 33 && r.pts[1] === 50, 'the points come out of 40 and 60 (' + r.pts.join(', ') + ')');
+    await page.screenshot({ path: path.join(os.tmpdir(), 'exam-writing-hsk6.png'), fullPage: true });
+    check(errors.length === 0, 'no page errors (HSK 6 writing)' + (errors.length ? ': ' + errors.join(' / ') : ''));
     await ctx.close();
   }
 

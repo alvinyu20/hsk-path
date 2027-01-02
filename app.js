@@ -387,7 +387,7 @@
   const PATH_LVLS = LVLS.filter(n => PATH[n] && (PATH[n].units || []).length);
   const LESSON_AT = {};
   LESSONS.forEach((L, i) => { LESSON_AT[L.id] = i; });
-  const lessonById = (id) => { if (LESSON_AT[id] !== undefined) return LESSONS[LESSON_AT[id]]; for (let n = 1; n <= 5; n++) { const G = window['HSK' + n + '_GRAMMAR']; const L = G && (G.lessons || []).find(x => x.id === id); if (L) return L; } return null; };
+  const lessonById = (id) => { if (LESSON_AT[id] !== undefined) return LESSONS[LESSON_AT[id]]; for (let n = 1; n <= 6; n++) { const G = window['HSK' + n + '_GRAMMAR']; const L = G && (G.lessons || []).find(x => x.id === id); if (L) return L; } return null; };
   const POS_NAME = { n:'noun', v:'verb', adj:'adjective', adv:'adverb', pron:'pronoun', num:'number', m:'measure word', qw:'question word', phr:'phrase', time:'time word', conj:'conjunction', prep:'preposition', part:'particle', loc:'place word', suf:'suffix' };
   const STOP_COINS = 10;     // coins for finishing a word stop the first time
   const TEST_COIN = 3;       // Review > Test: each right answer (+1 from the third in a row)
@@ -1495,7 +1495,7 @@
     return { rm, wm, mastered, started, state, due, rDue, wDue, label:{ mastered:'Mastered', strong:'Strong', familiar:'Familiar', learning:'Learning', new:'New' }[state] };
   };
   const G_SYSTEM = [
-    'You check one sentence written by a learner of Chinese (HSK 1 to 5). Reply with JSON only.',
+    'You check one sentence written by a learner of Chinese (HSK 1 to 6). Reply with JSON only.',
     'You are given the English prompt, the grammar point being practised, and the learner\'s answer.',
     'The answer may be in Chinese characters or in pinyin. Pinyin is allowed to have no tones, no tone marks, no punctuation, no capital letters, and no spaces between syllables (niyoumeiyoushouji means ni you mei you shou ji). Work out the sentence the learner meant, and judge that sentence. Never fail an answer, and never mention tones, spacing, capitals or punctuation in the reason, because of how the pinyin is written. Without tones one run of pinyin can be read several ways: choose the reading that makes a natural sentence matching the English prompt (for example ba ba is 爸爸, rang is 让, he is 和, you duo yuan after a place is 有多远), and judge that. If it can be read as a correct sentence, it is correct.',
     'Sometimes you get a situation instead of an English sentence. Then the answer only has to be a natural thing to say in that situation that carries its main point; it does not have to match the model answer word for word.',
@@ -1617,7 +1617,7 @@
   // and an AI is set up (own key or the shared AI), the AI judges what was heard: pass upgrades it to Right ("said a different way"), close can
   // upgrade a Not quite, fix keeps the plain result but says why. It never makes a result worse.
   const SAY_SYSTEM = [
-    'A learner of Mandarin (HSK 1 to 5) was asked to say a line out loud in Chinese. Reply with JSON only.',
+    'A learner of Mandarin (HSK 1 to 6) was asked to say a line out loud in Chinese. Reply with JSON only.',
     'You get the English meaning of the line (one or two lines when the learner could choose), the model Chinese for each, sometimes what the other person had just said, and what a speech recogniser wrote down for what the learner said.',
     'The recogniser may slip: characters that sound the same (他/她, 的/得, 在/再), missing or wrong punctuation, digits for numbers. Never count those against the learner.',
     'Judge whether what the learner said is correct, natural Mandarin that says what the English says (and fits what the other person said, if given). It does NOT have to match the model: other wording, a synonym, a different but correct word order, adding or leaving out a polite word (请, 一下, 吧) or a subject that Chinese can drop are all fine.',
@@ -1689,10 +1689,15 @@
     { id:'tech', lv:4, en:'Technology in daily life', ideas:['What do you use every day?', 'Good sides?', 'Bad sides?'] },
     { id:'memory', lv:4, en:'A day you will never forget', ideas:['When was it?', 'What happened?', 'How did you feel?'] },
     { id:'country', lv:5, en:'City or countryside?', ideas:['Where would you rather live?', 'Why?', 'What would you miss?'] },
-    { id:'advice', lv:5, en:'Advice for a new learner of Chinese', ideas:['What should they do first?', 'What should they avoid?', 'How much time a day?'] }
+    { id:'advice', lv:5, en:'Advice for a new learner of Chinese', ideas:['What should they do first?', 'What should they avoid?', 'How much time a day?'] },
+    { id:'aiwork', lv:6, en:'AI and your work', ideas:['What could it do for you?', 'What can\'t it do?', 'Are you worried?'] },
+    { id:'success', lv:6, en:'What success means to you', ideas:['Whom do you admire?', 'Is money part of it?', 'Has your view changed?'] },
+    { id:'tradition', lv:6, en:'A tradition worth keeping', ideas:['What is it?', 'Where does it come from?', 'How can it stay alive?'] },
+    { id:'news', lv:6, en:'Something in the news', ideas:['What happened?', 'Why does it matter?', 'What do you think will happen next?'] },
+    { id:'decision', lv:6, en:'A hard decision', ideas:['What were your choices?', 'What made you decide?', 'Would you do it again?'] }
   ];
   const SPRINT_SYSTEM = [
-    'A learner of Mandarin (HSK 1 to 5) did a fluency exercise: they talked about one topic three times, for 90, 60 and 45 seconds. You get the topic and what a speech recogniser wrote down for each round.',
+    'A learner of Mandarin (HSK 1 to 6) did a fluency exercise: they talked about one topic three times, for 90, 60 and 45 seconds. You get the topic and what a speech recogniser wrote down for each round.',
     'The recogniser may slip (characters that sound the same, missing punctuation): never count those against the learner.',
     'Give ONE short note that would help most next time: a mistake they repeated, a more natural way to say something they said, or a word or pattern that would let them say more. Include one short Chinese example with pinyin. Be honest and specific; no general praise.',
     'Reply with JSON only: {"note":"one or two sentences in plain English, with the Chinese example"}'
@@ -1862,7 +1867,7 @@
 
   // ---------- Listening lab, Meaning: hear a clip, say what it means in English, the AI checks it ----------
   const M_SYSTEM = [
-    'A learner of Mandarin (HSK 1 to 5) heard a short Chinese sentence and typed what they think it means in English. Reply with JSON only.',
+    'A learner of Mandarin (HSK 1 to 6) heard a short Chinese sentence and typed what they think it means in English. Reply with JSON only.',
     'You are given the Chinese, its pinyin, one model English translation, and the learner\'s answer.',
     'Judge only whether the learner\'s English carries the meaning of the Chinese. The wording does not have to match the model: synonyms, contractions, missing articles, spelling slips and other natural phrasings are fine, and so is a different tense where the Chinese does not show tense.',
     '"pass": the meaning is right, even if worded differently. "close": the main idea is right but one part is missing or slightly off (for example a detail such as the time, the number, who does it, or a small word like 吗 that makes it a question). "fix": the meaning is wrong, or most of it is missing.',
@@ -2245,7 +2250,7 @@
   // ---------- "Ask about this": questions about what is on the screen (a wrong answer, a card, any page) ----------
   // Claude Sonnet with an Anthropic key, otherwise Qwen Plus (own Alibaba key or the group's shared AI, counted as "ask").
   const ASK_SYSTEM = (lv) => [
-    'You are a warm, careful Chinese teacher inside Shanlu, a site where an adult learns Mandarin for HSK 1 to 5 (the HSK 3.0 syllabus, simplified characters). ' + (lv ? 'The learner is studying HSK ' + lv + '.' : 'The learner may be at any level from HSK 1 to 5.'),
+    'You are a warm, careful Chinese teacher inside Shanlu, a site where an adult learns Mandarin for HSK 1 to 6 (the HSK 3.0 syllabus, simplified characters). ' + (lv ? 'The learner is studying HSK ' + lv + '.' : 'The learner may be at any level from HSK 1 to 5.'),
     'You are told what is on the learner\'s screen (a card, a question and their answer, or the text of a page) and their question. Answer that question about that screen.',
     'Reply with JSON only, in this format: {"answer":"...","examples":[{"zh":"...","en":"..."}],"card_wrong":false,"card_note":""}',
     'answer: plain, friendly English, at most 120 words. Get to the point. For a wrong answer, say what the learner\'s choice actually means or why it does not fit, and what makes the right answer right. When you mention a Chinese word, write the characters with the pinyin in brackets, for example 别 (bié). No markdown and no headings.',
@@ -2481,7 +2486,7 @@
   const wMarkable = () => !!FREE && canMark();
   const wmarkFlag = () => { const v = canMark() ? '1' : '0'; try { if (localStorage.getItem('shanlu-wmark') !== v) lsSet('shanlu-wmark', v); } catch (e) {} };
   const passSecs = (n) => (LVL.needW && LVL.needW(n) ? 'listening, reading and writing' : 'listening and reading');
-  const FW_N = LV === 4 ? 6 : 2;   // free-writing tasks per sitting (HSK 4: 5 sentences + an essay; HSK 5: a story + an essay)
+  const FW_N = LV === 4 ? 6 : 2;   // free-writing tasks per sitting (HSK 4: 5 sentences + an essay; HSK 5: a story + an essay; HSK 6: a practical text + an essay)
   // each section is worth 100 points, shared evenly by its questions (5 each at HSK 1; 100/35 and 4 each at HSK 2)
   const secPts = (correct, total) => Math.round(100 * correct / total);
   const PART_1 = {
@@ -2538,7 +2543,19 @@
     W3:{ sec:'writing', n:1, inst:'Look at the four pictures. Write a short story that follows them: about 100 characters (80 at least).' },
     W4:{ sec:'writing', n:2, inst:'Write an essay on the topic: at least 150 characters.' }
   };
-  const PART = LV === 1 ? PART_1 : LV === 2 ? PART_2 : LV === 3 ? PART_3 : LV === 4 ? PART_4 : PART_5;
+  const PART_6 = {
+    L1:{ sec:'listening', n:1, inst:'Listen to the passage. Choose the sentence that matches it.' },
+    L2:{ sec:'listening', n:2, inst:'Listen to the longer passage and the question. Choose the answer.' },
+    L3:{ sec:'listening', n:3, inst:'Listen to the interview and the question. Choose the answer.' },
+    R1:{ sec:'reading', n:1, inst:'Read the passage. Choose the word that fills each numbered blank.' },
+    R2:{ sec:'reading', n:2, inst:'Five sentences were taken out of the passage. Choose the one that goes back in each gap. One sentence is left over.' },
+    R3:{ sec:'reading', n:3, inst:'Read the passage. Choose the answer to the question.' },
+    W1:{ sec:'writing', n:1, inst:'Tap the words in the right order to make a sentence. Tap a word again to take it back.' },
+    W2:{ sec:'writing', n:2, inst:'Type the missing character. The pinyin under the sentence tells you how it sounds.' },
+    W3:{ sec:'writing', n:1, inst:'Write the letter, email or notice the task asks for: at least 150 characters.' },
+    W4:{ sec:'writing', n:2, inst:'Write an essay on the topic: at least 300 characters.' }
+  };
+  const PART = LV === 1 ? PART_1 : LV === 2 ? PART_2 : LV === 3 ? PART_3 : LV === 4 ? PART_4 : LV === 6 ? PART_6 : PART_5;
   const LETTERS = 'ABCDEF';
   function shuffleArr(arr) { const x = arr.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = x[i]; x[i] = x[j]; x[j] = t; } return x; }
   // E1: on a retake, questions you have not had yet come first, then the ones you had longest ago. The person pref 'exseen' keeps, per level and
@@ -2687,11 +2704,40 @@
     }
     return out;
   };
+  // HSK 6: listening 8 + 20 + 12, reading 10 + 10 + 20 (the layout of the HSK 3.0 level 6 test, 2026); typed practice 10 + 5 without an AI
+  // L2, L3 and R3 are sets: one passage with four questions, asked one after the other. An interview or a passage counts as one item for "fresh first".
+  const examQsL6 = (sec) => {
+    const out = [];
+    const add = (part, q) => { out.push(Object.assign({ part, id:part + '-' + out.length, sec:PART[part].sec }, q)); };
+    const E = EXAMBANK;
+    const sayRev = (lines, q) => ({ zh:lines.map(l => l.zh).join(' ') + (q ? ' ' + q.zh : ''), py:lines.map(l => l.py).join(' ') + (q ? ' ' + q.py : ''), en:lines.map(l => l.en).join(' ') + (q ? ' ' + q.en : '') });
+    const mix = (opts) => { const order = shuffleArr(opts.map((o, k) => k)); return { opts:order.map((k, j) => ({ v:j, label:opts[k].zh })), ans:order.indexOf(0), right:opts[0].zh }; };
+    if (sec === 'listening') {
+      pickF('L1', E.L1, 8).forEach(e => add('L1', Object.assign({ kind:'text', audio:audioOf(e.say), rev:{ zh:sayRev(e.say).zh + ' → ' + e.opts[0].zh, py:sayRev(e.say).py + ' → ' + e.opts[0].py, en:sayRev(e.say).en } }, mix(e.opts))));
+      [['L2', 5], ['L3', 3]].forEach(([part, n]) => pickF(part, E[part], n).forEach(e => e.qs.forEach(x => add(part, Object.assign({ kind:'text', ez:!!x.ez, audio:audioOf(e.say).concat([{ text:x.q.zh, pitch:1 }]), rev:sayRev(e.say, x.q) }, mix(x.opts))))));
+    } else if (sec === 'reading') {
+      pickF('R1', E.R1, 2).forEach(p => {
+        const parts = p.zh.split('___');
+        p.blanks.forEach((bl, k) => {
+          const text = parts.map((seg, i) => seg + (i < parts.length - 1 ? (i === k ? '【' + (i + 1) + '】' : '（' + (i + 1) + '）') : '')).join('');
+          add('R1', Object.assign({ kind:'text', text:text + '\n\nChoose the word for blank 【' + (k + 1) + '】.', rev:{ zh:'(' + (k + 1) + ') ' + bl[0].zh + ' · ' + p.full, py:'(' + (k + 1) + ') ' + bl[0].py + ' · ' + p.py, en:'(' + (k + 1) + ') ' + p.en } }, mix(bl)));
+        });
+      });
+      // the six sentences keep one order for the whole passage (as on paper); the gap asked about is marked 【 】
+      pickF('R2', E.R2, 2).forEach(p => {
+        const order = shuffleArr([0, 1, 2, 3, 4, 5]), opts = order.map((k, j) => ({ v:j, label:p.sents[k].zh }));
+        [0, 1, 2, 3, 4].forEach(k => add('R2', { kind:'text', text:p.zh.replace('（' + (k + 1) + '）', '【' + (k + 1) + '】') + '\n\nChoose the sentence for gap 【' + (k + 1) + '】.', opts, ans:order.indexOf(k), rev:{ zh:'(' + (k + 1) + ') ' + p.sents[k].zh + ' · ' + p.full, py:'(' + (k + 1) + ') ' + p.sents[k].py + ' · ' + p.py, en:'(' + (k + 1) + ') ' + p.en }, right:p.sents[k].zh }));
+      });
+      pickF('R3', E.R3, 5).forEach(e => e.qs.forEach(x => add('R3', Object.assign({ kind:'text', text:e.zh + '\n\n' + x.q.zh, rev:{ zh:e.zh + ' ' + x.q.zh, py:e.py + ' ' + x.q.py, en:e.en + ' ' + x.q.en } }, mix(x.opts)))));
+    } else return examQsL5(sec);   // the same typed practice as HSK 5 (10 to order, 5 characters)
+    return out;
+  };
   // free writing (W3/W4): marked by the AI after the section (exMark)
   const examQsFree = () => {
     const out = [], E = EXAMBANK;
     const add = (part, q) => { out.push(Object.assign({ part, id:part + '-' + out.length, sec:'writing', opts:[] }, q)); };
     if (LV === 4) pickF('W3', E.W3, 5).forEach(e => add('W3', { kind:'wsent', pic:e.pic, cap:e.cap, word:e.word, wpy:e.wpy, model:e.model, mpy:e.py, men:e.en, pts:10 }));
+    else if (LV === 6) pickF('W3', E.W3, 1).forEach(e => add('W3', { kind:'wessay', prac:true, zh:e.zh, py:e.py, en:e.en, task:e.task, tpy:e.tpy, task_en:e.task_en, model:e.model, mpy:e.mpy, men:e.model_en, pts:40, min:FREE.prac || 150 }));
     else pickF('W3', E.W3, 1).forEach(e => add('W3', { kind:'wstory', pics:e.pics, model:e.model, mpy:e.py, men:e.en, pts:40, min:FREE.story || 80 }));
     pickF('W4', E.W4, 1).forEach(e => add('W4', { kind:'wessay', zh:e.zh, py:e.py, en:e.en, task:e.task, tpy:e.tpy, task_en:e.task_en, model:e.model, mpy:e.mpy, men:e.model_en, pts:LV === 4 ? 50 : 60, min:FREE.min }));
     return out;
@@ -2700,6 +2746,7 @@
     EX_DRAWN = [];   // what this draw takes (see freshOrder)
     if (free && sec === 'writing' && FREE) return examQsFree();
     if (LV === 5) return examQsL5(sec);
+    if (LV === 6) return examQsL6(sec);
     if (LV === 2) return examQsL2(sec);
     if (LV === 3) return examQsL3(sec);
     if (LV === 4) return examQsL4(sec);
@@ -6850,7 +6897,7 @@
       });
       (C.c || []).forEach(r => { let e = r[0], g = r[0]; for (let i = 1; i < r.length; i++) { e *= pr(r[i], 'hear'); g *= pr(r[i], 'see'); } ear += e; read += g; });
       this.covWs = S.ws; this.covHr = hr;
-      this.covRes = { ear:ear / C.total, read:read / C.total, ceil:(C.ceil || {})['5'] || 0, gaps };
+      this.covRes = { ear:ear / C.total, read:read / C.total, ceil:(C.ceil || {})['6'] || 0, gaps };
       return this.covRes;
     };
     covVals = (S) => {
@@ -6862,12 +6909,12 @@
       if (!r) return { covOn:false, covGaps:[], covGapsOn:false };
       return { covOn:true, covEar:pc(r.ear), covRead:pc(r.read), covCeil:pc(r.ceil), covEarW:'width:' + (100 * r.ear).toFixed(1) + '%', covReadW:'width:' + (100 * r.read).toFixed(1) + '%',
         covCeilL:'left:' + (100 * r.ceil).toFixed(1) + '%', covGaps:r.gaps.map(z => ({ zh:z })), covGapsOn:r.gaps.length > 0,
-        covAria:'Everyday spoken Chinese: ' + pc(r.ear) + ' by ear, ' + pc(r.read) + ' by reading. Every HSK 1 to 5 word known would be about ' + pc(r.ceil) + '.' };
+        covAria:'Everyday spoken Chinese: ' + pc(r.ear) + ' by ear, ' + pc(r.read) + ' by reading. Every HSK 1 to 6 word known would be about ' + pc(r.ceil) + '.' };
     };
     cdVals = (S) => {
       if (S.screen !== 'cando') return { isCando:false, cdTabs:[], cdCells:[], cdUnlocked:[] };
       const F = finAll(); const got = candoGet(); const open = (LVL.unlockedLevels ? LVL.unlockedLevels() : [1]);
-      const lvs = [1, 2, 3, 4, 5].filter(n => (PATH[n] || {}).units);
+      const lvs = [1, 2, 3, 4, 5, 6].filter(n => (PATH[n] || {}).units);
       const lv = lvs.indexOf(S.cdLv) >= 0 ? S.cdLv : (lvs.indexOf(TOPL) >= 0 ? TOPL : lvs[0] || 1);
       const ids = (n) => ((PATH[n] || {}).units || []).map(u => u.id).filter(id => F[id]);
       const total = lvs.reduce((a, n) => a + ids(n).length, 0), have = lvs.reduce((a, n) => a + ids(n).filter(id => got[id]).length, 0);
@@ -7132,7 +7179,7 @@
         acctEditing:!!S.acctEdit, acctNameIn:String(S.acctNameIn || ''), onAcctName:(e) => this.setState({ acctNameIn:e.target.value }),
         acctEditOpen:this.acctEditOpen, acctCancel:this.acctCancel, acctSave:this.acctSave,
         devOpen:!!S.devOpen, devExpanded:S.devOpen ? 'true' : 'false', devToggleText:S.devOpen ? 'Hide' : 'Show', toggleDev:() => this.setState({ devOpen:!this.state.devOpen }),
-        acctStamps:[1, 2, 3, 4, 5].filter(n => n <= (LVL.MAX_LEVEL || 5)).map(n => { const done = !!LVL.levelPassed(n); const cur = !done && n === LV; return { zh:'一二三四五六'.charAt(n - 1), cls:done ? 'got' : (cur ? 'cur' : 'no'), label:done ? 'HSK ' + n + ' passed' : (cur ? 'In progress' : 'Ahead') }; }),
+        acctStamps:[1, 2, 3, 4, 5, 6].filter(n => n <= (LVL.MAX_LEVEL || 6)).map(n => { const done = !!LVL.levelPassed(n); const cur = !done && n === LV; return { zh:'一二三四五六'.charAt(n - 1), cls:done ? 'got' : (cur ? 'cur' : 'no'), label:done ? 'HSK ' + n + ' passed' : (cur ? 'In progress' : 'Ahead') }; }),
         acctStats:[
           stat('Day streak', String(c.streak)), stat('Coins', c.coins), stat('Words in memory', String(c.mem)), stat('Words started', String(c.started)),
           stat('Path stops', PATH_LVLS.length ? String(stopsDone) : '0'), stat('Grammar lessons', String(gPassed))
@@ -7728,7 +7775,7 @@
         let nTotal = 0, nDone = 0, wTotal = 0, wStart = 0;
         us.forEach(u => u.stops.forEach(st => { nTotal++; if (stopState(S, st) === 'done') nDone++; stopWords(st).forEach(z => { wTotal++; if (wStarted(S, z)) wStart++; }); }));
         out.pthName = 'HSK ' + lv + ' path'; out.pthBlurb = (PATH[lv] || {}).blurb || '';
-        const th = (PATH[lv] || {}).theme || null;     // the look of this level: a day in a city (HSK 1), a rail line (HSK 2), a semester of chapters (HSK 3), a year of 24 solar terms (HSK 4), a climb up the five great mountains (HSK 5)
+        const th = (PATH[lv] || {}).theme || null;     // the look of this level: a day in a city (HSK 1), a rail line (HSK 2), a semester of chapters (HSK 3), a year of 24 solar terms (HSK 4), a climb up the five great mountains (HSK 5), the Silk Road (HSK 6)
         if (th) {
           out.pthKCls = 'k-' + th.kind; out.pthName = th.name; out.pthBlurb = th.blurb; out.pthHasTag = true; out.pthTag = 'HSK ' + lv + ' · ' + th.tag;
           out.pthHeroImg = PSCENE[th.hero] || ''; out.pthHasHero = !!out.pthHeroImg;
@@ -7760,7 +7807,7 @@
           out.pthNextGo = () => this.pathStart(nxt.st.id);
         }
         const unitDone = us.map(u => u.stops.every(st => stopState(S, st) === 'done'));
-        if (th && (th.kind === 'rail' || th.kind === 'terms' || th.kind === 'peaks')) out.pthRailPct = (us.length > 1 ? Math.round(Math.min(unitDone.filter(Boolean).length, us.length - 1) / (us.length - 1) * 100) : 0) + '%';
+        if (th && (th.kind === 'rail' || th.kind === 'terms' || th.kind === 'peaks' || th.kind === 'road')) out.pthRailPct = (us.length > 1 ? Math.round(Math.min(unitDone.filter(Boolean).length, us.length - 1) / (us.length - 1) * 100) : 0) + '%';
         // finished units before the one you are on fold into one line ("✓ 8 units done"), until asked to show them
         const foldN = nxt ? unitDone.slice(0, nxt.ui).reduce((a, d, i) => (a === i && d ? i + 1 : a), 0) : 0;
         const showDone = !!S.pthShowDone;
@@ -7784,10 +7831,10 @@
           const nd = states.filter(x => x === 'done').length;
           const open = S.pu[u.id] !== undefined ? S.pu[u.id] : (!!nxt && (ui === nxt.ui || ui === nxt.ui + 1));
           return {
-            id:u.id, num:th0 === 'rail' && tu ? tu.ch : th0 === 'terms' && tu ? tu.zh : ui + 1, numCls:th0 === 'rail' ? 'zh big' : th0 === 'terms' ? 'zh term' : th0 === 'peaks' ? 'pk' : '', title:u.title, blurb:u.blurb, prog:nd + ' of ' + u.stops.length, open, cls:(nd === u.stops.length ? 'done' : nxt && ui === nxt.ui ? 'cur' : ''),
+            id:u.id, num:th0 === 'rail' && tu ? tu.ch : th0 === 'terms' && tu ? tu.zh : ui + 1, numCls:th0 === 'rail' ? 'zh big' : th0 === 'terms' ? 'zh term' : th0 === 'peaks' ? 'pk' : th0 === 'road' ? 'rd' : '', title:u.title, blurb:u.blurb, prog:nd + ' of ' + u.stops.length, open, cls:(nd === u.stops.length ? 'done' : nxt && ui === nxt.ui ? 'cur' : ''),
             trailStyle:tu && PTILE[tu.tile] ? 'background-image:url("' + PTILE[tu.tile] + '"),linear-gradient(180deg,' + ((tu.bg || (grp && grp.bg) || ['#EDF0EC', '#EDF0EC'])[0]) + ',' + ((tu.bg || (grp && grp.bg) || ['#EDF0EC', '#EDF0EC'])[1]) + ')' : '',
-            hasKick:!!tu && th0 !== '' && th0 !== 'day', kick:!tu ? '' : th0 === 'day' ? '' : th0 === 'rail' ? 'Station ' + (ui + 1) + ' · ' + tu.py : th0 === 'terms' ? tu.py + ' · ' + tu.en + ' · c. ' + tu.date : th0 === 'peaks' ? tu.stage + ' · ' + tu.zh + ' · ' + tu.py + ' · ' + tu.en : 'Chapter ' + (ui + 1) + ' · ' + (tu.place || ''),
-            hasScene:(th0 === 'day' || th0 === 'terms' || th0 === 'peaks') && !!tu && !!tu.scene, scene:tu && tu.scene || '',
+            hasKick:!!tu && th0 !== '' && th0 !== 'day', kick:!tu ? '' : th0 === 'day' ? '' : th0 === 'rail' ? 'Station ' + (ui + 1) + ' · ' + tu.py : th0 === 'terms' ? tu.py + ' · ' + tu.en + ' · c. ' + tu.date : th0 === 'peaks' || th0 === 'road' ? tu.stage + ' · ' + tu.zh + ' · ' + tu.py + ' · ' + tu.en : 'Chapter ' + (ui + 1) + ' · ' + (tu.place || ''),
+            hasScene:(th0 === 'day' || th0 === 'terms' || th0 === 'peaks' || th0 === 'road') && !!tu && !!tu.scene, scene:tu && tu.scene || '',
             hasBand:first, bandImg:grp && PSCENE[grp.scene] || '', bandZh:grp && grp.zh || '', bandTitle:grp ? (grp.sub ? grp.title + ' · ' + grp.sub : grp.title) : '', bandSub:'', bandN:gN + (gN === 1 ? ' unit' : ' units') + (gF ? ' · ' + gF + ' done' : ''), hasBandLine:!!grp && !!grp.line, bandLine:grp && grp.line || '',
             hasDlg:open && lines.length > 0, dlg:lines.map((l, li) => ({ who:l.who, zh:l.zh, py:l.py, en:l.en, cls:l.who === '你' ? 'me' : '', playCls:S.playing === 'pd:' + u.id + li ? 'on' : '', say:() => this.say(l.zh, 'pd:' + u.id + li) })),
             isDone:nd === u.stops.length, toggleText:open ? 'Hide' : 'Show', toggle:() => this.pathUnitToggle(u.id, !open),
@@ -8663,10 +8710,10 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
           exSection:secName(m.sec) + ' · Part ' + PART[q.part].n, exInst:PART[q.part].inst, exN:m.i + 1, exTotal:m.qs.length,
           exTimer:Math.floor(left / 60000) + ':' + pad(Math.floor(left / 1000) % 60), exTimerCls:left < 60000 ? 'warn' : '',
           exListen:!!q.audio, exPlaysLeft:2 - used, exCanPlay:used < 2, exPlayDis:used < 2 ? 'false' : 'true', exPlayCls:S.playing === 'exq' ? 'on' : '', exPlay:this.exPlay,
-          exHasPic:!!q.pic && !exPhoto(q.pic), exPic:q.pic || '', exHasPhoto:!!exPhoto(q.pic), exPhoto:exPhoto(q.pic) ? exPhoto(q.pic).u : '', exPhotoAlt:exPhoto(q.pic) ? exPhoto(q.pic).a : '', exHasText:!!q.text, exText:q.text || '',
+          exHasPic:!!q.pic && !exPhoto(q.pic), exPic:q.pic || '', exHasPhoto:!!exPhoto(q.pic), exPhoto:exPhoto(q.pic) ? exPhoto(q.pic).u : '', exPhotoAlt:exPhoto(q.pic) ? exPhoto(q.pic).a : '', exHasText:!!q.text, exText:q.text || '', exTextCls:'zh ex-text' + ((q.text || '').length >= 90 ? ' passage' : ''),
           exHasHint:!!q.hint, exHint:q.hint ? 'Pinyin: ' + q.hint : '', exIsType:q.kind === 'type', exTypedVal:(m.typed && m.typed[q.id]) || '', exType:this.exType,
           exIsFree:/^w(sent|story|essay)$/.test(q.kind), exWriteVal:(m.typed && m.typed[q.id]) || '', exWrite:this.exWrite,
-          exWPh:q.kind === 'wsent' ? 'Write one sentence with ' + q.word : q.kind === 'wstory' ? 'Write your story here' : 'Write your essay here',
+          exWPh:q.kind === 'wsent' ? 'Write one sentence with ' + q.word : q.kind === 'wstory' ? 'Write your story here' : q.prac ? 'Write your text here' : 'Write your essay here',
           exWRows:q.kind === 'wsent' ? 3 : 9, exHasWord:q.kind === 'wsent', exWord:q.word || '', exWordPy:q.wpy || '', exCap:q.cap || '', exHasCap:!!q.cap,
           exHasPics:q.kind === 'wstory', exPics:(q.pics || []).map((p, k) => ({ n:k + 1, img:exPhoto(p[0]) ? exPhoto(p[0]).u : '', has:!!exPhoto(p[0]), emo:p[0], cap:p[1] })),
           exHasTopic:q.kind === 'wessay', exTopic:q.zh || '', exTopicPy:q.py || '', exTopicEn:q.en || '', exTask:q.task || '', exTaskEn:q.task_en || '',
@@ -9707,16 +9754,16 @@ const chartAll = (S.exams || []).filter(h => h.mode === 'full').slice(-6).map(h 
         goHome:() => this.go('home'), goReview:() => this.go('review'), goTest:() => this.go('testlobby'), goGrv:() => this.go('greview'), goGrammar:() => this.go('grammar'), goSpeak:() => this.go('speak'),
         hasDue:revBadgeN > 0, dueCount:revBadgeN,
         exTitle:LVN + ' mock exam',
-        exIntro:LV === 5 ? 'Built like the HSK 5 sample papers of the 2012 test: 45 listening questions in two parts and 45 reading questions in three parts, about 80 minutes. Every question has four choices. No hints and no pinyin while you answer. Writing is separate practice. Each exam is drawn from a bank of 190+ questions, so it is different every time.' : LV === 1 ? 'Built like the official HSK 1 sample papers: 20 listening and 20 reading questions in four parts each, about 35 minutes. No hints and no pinyin while you answer. Each exam is drawn from a bank of 120+ questions, so it is different every time.' : LV === 4 ? 'Built like the HSK 4 sample papers of the 2012 test: 45 listening questions in three parts and 40 reading questions in three parts, about 75 minutes. Every question has four choices. No hints and no pinyin while you answer (the real paper has pinyin). Writing is separate practice. Each exam is drawn from a bank of 150+ questions, so it is different every time.' : LV === 3 ? 'Built like the HSK 3 sample papers of the 2012 test: 40 listening questions in four parts and 30 reading questions in three parts, about 65 minutes. No hints and no pinyin while you answer (the real paper has pinyin). Writing is separate practice. Each exam is drawn from a bank of 130+ questions, so it is different every time.' : 'Built like the HSK 2 sample papers of the 2012 test: 35 listening and 25 reading questions in four parts each, about 47 minutes. No hints and no pinyin while you answer (the real paper has pinyin). Each exam is drawn from a bank of 140+ questions, so it is different every time.',
+        exIntro:LV === 6 ? 'Laid out like the HSK 3.0 level 6 test: 40 listening and 40 reading questions in three parts each, and two writing tasks. Listening and reading take about 85 minutes. No hints and no pinyin while you answer. Each exam is drawn from a bank of 210+ questions; passages come back before questions do, with the ones you have not had first.' : LV === 5 ? 'Built like the HSK 5 sample papers of the 2012 test: 45 listening questions in two parts and 45 reading questions in three parts, about 80 minutes. Every question has four choices. No hints and no pinyin while you answer. Writing is separate practice. Each exam is drawn from a bank of 190+ questions, so it is different every time.' : LV === 1 ? 'Built like the official HSK 1 sample papers: 20 listening and 20 reading questions in four parts each, about 35 minutes. No hints and no pinyin while you answer. Each exam is drawn from a bank of 120+ questions, so it is different every time.' : LV === 4 ? 'Built like the HSK 4 sample papers of the 2012 test: 45 listening questions in three parts and 40 reading questions in three parts, about 75 minutes. Every question has four choices. No hints and no pinyin while you answer (the real paper has pinyin). Writing is separate practice. Each exam is drawn from a bank of 150+ questions, so it is different every time.' : LV === 3 ? 'Built like the HSK 3 sample papers of the 2012 test: 40 listening questions in four parts and 30 reading questions in three parts, about 65 minutes. No hints and no pinyin while you answer (the real paper has pinyin). Writing is separate practice. Each exam is drawn from a bank of 130+ questions, so it is different every time.' : 'Built like the HSK 2 sample papers of the 2012 test: 35 listening and 25 reading questions in four parts each, about 47 minutes. No hints and no pinyin while you answer (the real paper has pinyin). Each exam is drawn from a bank of 140+ questions, so it is different every time.',
         exListenT:'Listening · ' + EXAM_N.listening + ' questions · ' + EXAM_MIN.listening + ' min',
-        exListenD:LV === 5 ? 'Part 1 (20): a short conversation, a question, four answers. Part 2 (25): a longer conversation, a question, four answers. Each clip can be played twice.' : LV === 1 ? 'Part 1: does the picture match? Part 2: pick the picture for a sentence. Part 3: match five conversations to pictures. Part 4: a conversation, a question, three answers. Each clip can be played twice.' : LV === 4 ? 'Part 1 (10): does the sentence match the passage? Part 2 (15): a short conversation, a question, four answers. Part 3 (20): a longer conversation, a question, four answers. Each clip can be played twice.' : LV === 3 ? 'Part 1 (10): match conversations to pictures. Part 2 (10): does the sentence match the passage? Part 3 (10): a short conversation, a question, three answers. Part 4 (10): a longer conversation, a question, three answers. Each clip can be played twice.' : 'Part 1 (10): does the picture match the sentence? Part 2 (10): match conversations to pictures. Part 3 (10): a short conversation, a question, three answers. Part 4 (5): a longer conversation, a question, three answers. Each clip can be played twice.',
+        exListenD:LV === 6 ? 'Part 1 (8): a short passage; choose the sentence that matches it. Part 2 (20): five longer passages, four questions each. Part 3 (12): three interviews, four questions each. Each clip can be played twice for every question.' : LV === 5 ? 'Part 1 (20): a short conversation, a question, four answers. Part 2 (25): a longer conversation, a question, four answers. Each clip can be played twice.' : LV === 1 ? 'Part 1: does the picture match? Part 2: pick the picture for a sentence. Part 3: match five conversations to pictures. Part 4: a conversation, a question, three answers. Each clip can be played twice.' : LV === 4 ? 'Part 1 (10): does the sentence match the passage? Part 2 (15): a short conversation, a question, four answers. Part 3 (20): a longer conversation, a question, four answers. Each clip can be played twice.' : LV === 3 ? 'Part 1 (10): match conversations to pictures. Part 2 (10): does the sentence match the passage? Part 3 (10): a short conversation, a question, three answers. Part 4 (10): a longer conversation, a question, three answers. Each clip can be played twice.' : 'Part 1 (10): does the picture match the sentence? Part 2 (10): match conversations to pictures. Part 3 (10): a short conversation, a question, three answers. Part 4 (5): a longer conversation, a question, three answers. Each clip can be played twice.',
         exWriteT:wMarkable() ? 'Writing · ' + FW_N + ' tasks · ' + FREE.minutes + ' min · marked by the AI' : HAS_WRITING ? 'Writing · ' + EXAM_N.writing + ' questions · ' + EXAM_MIN.writing + ' min · practice' : '',
-        exWriteD:wMarkable() ? (LV === 4 ? 'Part 1 (5): a picture and a word; write one sentence with the word. Part 2 (1): an essay on a topic, at least 80 characters. ' : 'Part 1: write a short story about four pictures, about 100 characters. Part 2: an essay on a topic, at least 150 characters. ') + 'You type your answers; the AI marks them and shows each correction. It counts toward the seal: ' + LVL.PASS_PCT + '% like the other sections.' : (LV >= 4 ? 'Part 1 (10): tap the words in the right order. Part 2 (5): type the missing character.' : 'Part 1 (5): tap the words in the right order. Part 2 (5): type the missing character.') + ' Practice only: it does not count toward the 200 points or the seal.',
+        exWriteD:wMarkable() ? (LV === 4 ? 'Part 1 (5): a picture and a word; write one sentence with the word. Part 2 (1): an essay on a topic, at least 80 characters. ' : LV === 6 ? 'Part 1: a letter, an email or a notice, at least 150 characters. Part 2: an essay on a topic, at least 300 characters. ' : 'Part 1: write a short story about four pictures, about 100 characters. Part 2: an essay on a topic, at least 150 characters. ') + 'You type your answers; the AI marks them and shows each correction. It counts toward the seal: ' + LVL.PASS_PCT + '% like the other sections.' : (LV >= 4 ? 'Part 1 (10): tap the words in the right order. Part 2 (5): type the missing character.' : 'Part 1 (5): tap the words in the right order. Part 2 (5): type the missing character.') + ' Practice only: it does not count toward the 200 points or the seal.',
         exReadT:'Reading · ' + EXAM_N.reading + ' questions · ' + EXAM_MIN.reading + ' min',
-        exReadD:LV === 5 ? 'Part 1 (15): read three passages and fill five numbered blanks in each. Part 2 (10): read a short passage and choose the sentence that matches it. Part 3 (20): read a passage and answer a question with four choices.' : LV === 1 ? 'Part 1: does the picture match the words? Part 2: match five sentences to pictures. Part 3: match five questions to answers. Part 4: fill five blanks from a word list.' : LV === 4 ? 'Part 1 (10): fill blanks from word lists. Part 2 (10): put three pieces in the right order to make a sentence. Part 3 (20): read a passage and answer a question with four choices.' : LV === 3 ? 'Part 1 (10): choose the reply that fits each sentence. Part 2 (10): fill blanks from a word list. Part 3 (10): read a passage and answer a question.' : 'Part 1 (5): match sentences to pictures. Part 2 (5): fill blanks from a word list. Part 3 (5): do two sentences mean the same? Part 4 (10): match questions to answers.',
+        exReadD:LV === 6 ? 'Part 1 (10): fill five blanks in each of two passages. Part 2 (10): put five sentences back into each of two passages (one of the six is left over). Part 3 (20): five long passages, four questions each.' : LV === 5 ? 'Part 1 (15): read three passages and fill five numbered blanks in each. Part 2 (10): read a short passage and choose the sentence that matches it. Part 3 (20): read a passage and answer a question with four choices.' : LV === 1 ? 'Part 1: does the picture match the words? Part 2: match five sentences to pictures. Part 3: match five questions to answers. Part 4: fill five blanks from a word list.' : LV === 4 ? 'Part 1 (10): fill blanks from word lists. Part 2 (10): put three pieces in the right order to make a sentence. Part 3 (20): read a passage and answer a question with four choices.' : LV === 3 ? 'Part 1 (10): choose the reply that fits each sentence. Part 2 (10): fill blanks from a word list. Part 3 (10): read a passage and answer a question.' : 'Part 1 (5): match sentences to pictures. Part 2 (5): fill blanks from a word list. Part 3 (5): do two sentences mean the same? Part 4 (10): match questions to answers.',
         exCreditsOn:Object.keys(EXAM_MEDIA).length > 0, exCredits:Object.keys(EXAM_MEDIA).map(k => ({ a:EXAM_MEDIA[k].a, c:EXAM_MEDIA[k].c })),
-        exNote:LV === 5 ? 'There are no pictures in this exam. This layout follows the 2012 (HSK 2.0) HSK 5 sample papers (45 listening, 45 reading, 10 writing questions). The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand and includes writing a short passage; here you tap and type 15 practice questions, and the site cannot judge a hand-written character or a free text.' : LV === 4 ? 'The real test has no pictures in its sample papers, and none here. This layout follows the 2012 (HSK 2.0) HSK 4 sample papers (45 listening, 40 reading, 15 writing questions). The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand; here you tap and type, and the site cannot judge a hand-written character or a free sentence.' : LV === 1 ? 'The real test has pictures; here ' + exPicNote() + '. The official 2025 test is said to have 20 listening questions (about 12 minutes of audio) and 20 reading questions (20 minutes); the part-by-part layout above is from the official sample papers, and the 2025 version may differ in the details. Listening gets 15 minutes here because you press play yourself.' : LV === 3 ? 'The real test has pictures; here ' + exPicNote() + '. This layout follows the 2012 (HSK 2.0) sample papers. The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand; here you tap and type, and the site cannot judge a hand-written character.' : 'The real test has pictures; here ' + exPicNote() + '. This layout follows the 2012 (HSK 2.0) sample papers. The new 2025 exam may be laid out differently. Listening gets 25 minutes because you press play yourself.',
-        exScore:wMarkable() ? 'Listening and reading are each worth 100 points, shared evenly by their questions. Writing is worth 100 too: ' + (LV === 4 ? 'five sentences of 10 points each and an essay of 50' : 'a story of 40 points and an essay of 60') + '. The AI finds the mistakes and judges content and range; the site turns that into points the same way every time (a big mistake costs more than a small one, and a text shorter than asked is scaled down). A full exam is out of 300. The official ' + LVN + ' pass mark is 180 of 300 (the 2025 version may have changed it). This site\'s seal is stricter: ' + LVL.PASS_PCT + '% in listening, reading and writing (your best result in each section counts), and it opens ' + (LV < LVL.MAX_LEVEL ? 'HSK ' + (LV + 1) : 'the next level') + '.' : (LV === 5 ? 'Each section is worth 100 points, shared evenly by its questions (about 2.2 points a question in listening and in reading), so the total is out of 200. Writing practice is not scored in points.' : LV === 1 ? 'Each question is worth 5 points, so each section is out of 100 and the total out of 200.' : LV === 4 ? 'Each section is worth 100 points, shared evenly by its questions (listening about 2.2 points a question, reading 2.5), so the total is out of 200. Writing practice is not scored in points.' : LV === 3 ? 'Each section is worth 100 points, shared evenly by its questions (listening 2.5 points a question, reading about 3.3), so the total is out of 200. Writing practice is not scored in points.' : 'Each section is worth 100 points, shared evenly by its questions (listening about 2.9 points a question, reading 4), so the total is out of 200.') + ' The official ' + LVN + ' pass mark is ' + (LV >= 3 ? '180 of 300, which is 60% and so 120 of the 200 here' : '120 of 200') + ' (the 2025 version may have changed it). This site\'s ' + LVN + ' seal is stricter: ' + LVL.PASS_PCT + '% in ' + passSecs(LV) + ' (your best result in each section counts), and it opens ' + (LV < LVL.MAX_LEVEL ? 'HSK ' + (LV + 1) : 'the next level') + '.',
+        exNote:LV === 6 ? 'This layout follows the description of the new level 6 test (82 questions, about 125 minutes), which was new in 2026; the real paper may differ in the details. All the questions here are new, written for this site and not taken from a real exam. Listening gets 35 minutes because you press play yourself. Without an AI set up, the writing section is 15 tap-and-type practice questions instead.' : LV === 5 ? 'There are no pictures in this exam. This layout follows the 2012 (HSK 2.0) HSK 5 sample papers (45 listening, 45 reading, 10 writing questions). The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand and includes writing a short passage; here you tap and type 15 practice questions, and the site cannot judge a hand-written character or a free text.' : LV === 4 ? 'The real test has no pictures in its sample papers, and none here. This layout follows the 2012 (HSK 2.0) HSK 4 sample papers (45 listening, 40 reading, 15 writing questions). The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand; here you tap and type, and the site cannot judge a hand-written character or a free sentence.' : LV === 1 ? 'The real test has pictures; here ' + exPicNote() + '. The official 2025 test is said to have 20 listening questions (about 12 minutes of audio) and 20 reading questions (20 minutes); the part-by-part layout above is from the official sample papers, and the 2025 version may differ in the details. Listening gets 15 minutes here because you press play yourself.' : LV === 3 ? 'The real test has pictures; here ' + exPicNote() + '. This layout follows the 2012 (HSK 2.0) sample papers. The new 2025 exam may be laid out differently. Listening gets 35 minutes because you press play yourself. The real writing section is written by hand; here you tap and type, and the site cannot judge a hand-written character.' : 'The real test has pictures; here ' + exPicNote() + '. This layout follows the 2012 (HSK 2.0) sample papers. The new 2025 exam may be laid out differently. Listening gets 25 minutes because you press play yourself.',
+        exScore:wMarkable() ? 'Listening and reading are each worth 100 points, shared evenly by their questions. Writing is worth 100 too: ' + (LV === 4 ? 'five sentences of 10 points each and an essay of 50' : LV === 6 ? 'a practical text of 40 points and an essay of 60' : 'a story of 40 points and an essay of 60') + '. The AI finds the mistakes and judges content and range; the site turns that into points the same way every time (a big mistake costs more than a small one, and a text shorter than asked is scaled down). A full exam is out of 300. The official ' + LVN + ' pass mark is 180 of 300 (the 2025 version may have changed it). This site\'s seal is stricter: ' + LVL.PASS_PCT + '% in listening, reading and writing (your best result in each section counts), and it opens ' + (LV < LVL.MAX_LEVEL ? 'HSK ' + (LV + 1) : 'the next level') + '.' : (LV === 6 ? 'Each section is worth 100 points, shared evenly by its questions (2.5 points a question), so the total is out of 200. Writing practice is not scored in points.' : LV === 5 ? 'Each section is worth 100 points, shared evenly by its questions (about 2.2 points a question in listening and in reading), so the total is out of 200. Writing practice is not scored in points.' : LV === 1 ? 'Each question is worth 5 points, so each section is out of 100 and the total out of 200.' : LV === 4 ? 'Each section is worth 100 points, shared evenly by its questions (listening about 2.2 points a question, reading 2.5), so the total is out of 200. Writing practice is not scored in points.' : LV === 3 ? 'Each section is worth 100 points, shared evenly by its questions (listening 2.5 points a question, reading about 3.3), so the total is out of 200. Writing practice is not scored in points.' : 'Each section is worth 100 points, shared evenly by its questions (listening about 2.9 points a question, reading 4), so the total is out of 200.') + ' The official ' + LVN + ' pass mark is ' + (LV >= 3 ? '180 of 300, which is 60% and so 120 of the 200 here' : '120 of 200') + ' (the 2025 version may have changed it). This site\'s ' + LVN + ' seal is stricter: ' + LVL.PASS_PCT + '% in ' + passSecs(LV) + ' (your best result in each section counts), and it opens ' + (LV < LVL.MAX_LEVEL ? 'HSK ' + (LV + 1) : 'the next level') + '.',
         chatVocab:KNOWN_LISTS + ' vocabulary only', lvName:LVN, nextLvName:'HSK ' + (TOPL + 1), lvIs1:TOPL === 1, lvIs2:TOPL !== 1, hasExamCard:!!EXAMBANK, noExamCard:!EXAMBANK,
         examCardTitle:ALL ? 'Level exams' : EXAMBANK ? LVN + ' level exam' : LVN + ' progress', examCardNote:ALL ? 'Each level has its own exam. Switch to that level in the header to take it; passing it opens the next level. The rings show your progress across all the levels shown here.' : EXAMBANK ? (LVL.levelPassed(LV) ? LVN + ' exam passed.' + (LV < LVL.MAX_LEVEL ? ' HSK ' + (LV + 1) + ' is open.' : '') : (LV < LVL.MAX_LEVEL ? 'Pass the full exam (' + LVL.PASS_PCT + '% in ' + passSecs(LV) + ') to open HSK ' + (LV + 1) + '. The rings show how ready you are.' : 'Reach ' + LVL.PASS_PCT + '% in ' + passSecs(LV) + ' to pass.')) : 'The ' + LVN + ' level exam, listening lab and practice scripts are not built yet. These rings show the parts that are.',
         examBtnText:'See the ' + LVN + ' level exam',

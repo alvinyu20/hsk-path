@@ -41,13 +41,13 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
     let ear = 0, read = 0;
     for (const z in C.w) { ear += C.w[z] * p(z, 'hear'); read += C.w[z] * p(z, 'see'); }
     C.c.forEach(r => { let e = r[0], g = r[0]; r.slice(1).forEach(z => { e *= p(z, 'hear'); g *= p(z, 'see'); }); ear += e; read += g; });
-    return { ear: Math.round(100 * ear / C.total) + '%', read: Math.round(100 * read / C.total) + '%', ceil: Math.round(100 * C.ceil['5']) + '%', shide: C.c.some(r => r.length === 3 && r[1] === '是' && r[2] === '的') };
+    return { ear: Math.round(100 * ear / C.total) + '%', read: Math.round(100 * read / C.total) + '%', ceil: Math.round(100 * C.ceil['6']) + '%', shide: C.c.some(r => r.length === 3 && r[1] === '是' && r[2] === '的') };
   }, seed);
   const shown = { ear: (await page.locator('.cov-n.ear b').innerText()).trim(), read: (await page.locator('.cov-n.read b').innerText()).trim() };
   check(shown.ear === exp.ear && shown.read === exp.read, 'by ear ' + shown.ear + ' and by reading ' + shown.read + ' match the rule (' + exp.ear + ', ' + exp.read + ')');
   check(exp.shide, 'a common word made of cards (是的 = 是 + 的) is in the data as a compound');
   check(parseInt(shown.read) > parseInt(shown.ear), 'reading counts 我 and 是, which were never checked by ear');
-  check((await page.locator('.cov-p').innerText()).includes(exp.ceil), 'the HSK 1-5 ceiling is named: ' + exp.ceil);
+  check((await page.locator('.cov-p').innerText()).includes(exp.ceil), 'the HSK 1-6 ceiling is named: ' + exp.ceil);
   const chips = await page.locator('.cov-chip').allInnerTexts();
   check(chips.length <= 8 && chips.indexOf('我') >= 0 && chips.indexOf('是') >= 0 && chips.indexOf('的') < 0 && chips.indexOf('你') < 0, 'not checked by ear yet: 我 and 是, not 的 or 你 (' + chips.join(' ') + ')');
   check(chips.indexOf('我') < chips.indexOf('是'), 'the most heard word comes first');

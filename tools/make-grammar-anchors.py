@@ -19,7 +19,7 @@ if os.path.exists(OUT):
             have[f[0]] = f
 sp = Spotter()
 data = {}
-for lv in range(1, 6):
+for lv in range(1, 7):
     src = open(os.path.join(ROOT, 'data', 'hsk%d-grammar.js' % lv), encoding='utf-8').read()
     lessons = json.loads('[' + src[src.index('lessons: [') + 10:src.index('\n],\npoints:')] + ']')
     pts = json.loads(src[src.index('\npoints: ') + 9:src.rindex(' };')])

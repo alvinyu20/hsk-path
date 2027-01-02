@@ -1185,6 +1185,471 @@
           "tile": "song"
         }
       }
+    },
+    "6": {
+      "kind": "road",
+      "name": "The Silk Road",
+      "tag": "丝绸之路 sīchóu zhī lù",
+      "blurb": "For well over a thousand years, silk went west and jade, horses and ideas came back along this road. You walk it from the West Market in Xi'an to the old city of Kashgar. Each unit is one stop, and the level exam is the gate at the end.",
+      "hero": "road-hero",
+      "seasons": [
+        {
+          "id": "xian",
+          "zh": "西安",
+          "title": "Xi'an",
+          "sub": "The plain of Guanzhong · people and home",
+          "from": "h6u1",
+          "to": "h6u8",
+          "scene": "road-xian",
+          "line": "The road begins at the West Market of old Chang'an, today's Xi'an. Everyday words come first: people, numbers, time, food and home.",
+          "bg": [
+            "#FBE9CF",
+            "#FFF7E8"
+          ]
+        },
+        {
+          "id": "long",
+          "zh": "陇右",
+          "title": "Longyou",
+          "sub": "Over the mountains to the Yellow River · travel and work",
+          "from": "h6u9",
+          "to": "h6u17",
+          "scene": "road-long",
+          "line": "Green hills, cave temples and a great river. Words for getting around, going online and earning a living.",
+          "bg": [
+            "#DFEBDD",
+            "#F3F8EE"
+          ]
+        },
+        {
+          "id": "hexi",
+          "zh": "河西",
+          "title": "Hexi Corridor",
+          "sub": "Between snow and sand · society, body and land",
+          "from": "h6u18",
+          "to": "h6u30",
+          "scene": "road-hexi",
+          "line": "A thousand kilometres of oasis towns between the Qilian Mountains and the desert, all the way to Dunhuang.",
+          "bg": [
+            "#F6E4C6",
+            "#FCF3E0"
+          ]
+        },
+        {
+          "id": "oasis",
+          "zh": "绿洲",
+          "title": "The oases",
+          "sub": "From well to well · heart and mind",
+          "from": "h6u31",
+          "to": "h6u38",
+          "scene": "road-oasis",
+          "line": "Past the gate the towns are islands in the sand. Words for what you feel, what you think and how you say it.",
+          "bg": [
+            "#FBE0CC",
+            "#FEF2E8"
+          ]
+        },
+        {
+          "id": "kashgar",
+          "zh": "喀什",
+          "title": "Kashgar",
+          "sub": "Along the desert edge · precise words, and how to join them",
+          "from": "h6u39",
+          "to": "h6u48",
+          "scene": "road-kashgar",
+          "line": "The last leg follows the north edge of the Taklamakan. The words get finer, and the sentences longer. Kashgar is at the end of the road.",
+          "bg": [
+            "#E3E6F0",
+            "#F4F4F9"
+          ]
+        }
+      ],
+      "units": {
+        "h6u1": {
+          "zh": "西市",
+          "py": "Xī Shì",
+          "en": "West Market",
+          "stage": "Start",
+          "scene": "The market of Tang Chang'an where caravans unloaded. Everyone here is meeting someone new.",
+          "tile": "xian"
+        },
+        "h6u2": {
+          "zh": "大雁塔",
+          "py": "Dàyàn Tǎ",
+          "en": "Big Wild Goose Pagoda",
+          "stage": "Pagoda",
+          "scene": "The pagoda built for the books the monk Xuanzang carried back from India. Long journeys start with a goodbye to the family.",
+          "tile": "xian2"
+        },
+        "h6u3": {
+          "zh": "开远门",
+          "py": "Kāiyuǎn Mén",
+          "en": "Kaiyuan Gate",
+          "stage": "City gate",
+          "scene": "The west gate of Tang Chang'an. Every bag and bale is counted here before the road.",
+          "tile": "xian"
+        },
+        "h6u4": {
+          "zh": "渭河",
+          "py": "Wèi Hé",
+          "en": "Wei River",
+          "stage": "River",
+          "scene": "The road follows the Wei River west. The days start to look alike, so you keep count.",
+          "tile": "xian2"
+        },
+        "h6u5": {
+          "zh": "茂陵",
+          "py": "Màolíng",
+          "en": "Maoling",
+          "stage": "Tomb",
+          "scene": "The tomb of Emperor Wu of Han, who sent Zhang Qian west more than two thousand years ago.",
+          "tile": "xian"
+        },
+        "h6u6": {
+          "zh": "乾陵",
+          "py": "Qiánlíng",
+          "en": "Qianling",
+          "stage": "Tomb",
+          "scene": "Sixty-one stone guests from foreign lands stand in rows by this Tang tomb, as if waiting for dinner.",
+          "tile": "xian2"
+        },
+        "h6u7": {
+          "zh": "法门寺",
+          "py": "Fǎmén Sì",
+          "en": "Famen Temple",
+          "stage": "Temple",
+          "scene": "A temple that kept its treasures shut underground for over a thousand years. Look after what you own.",
+          "tile": "xian"
+        },
+        "h6u8": {
+          "zh": "关山",
+          "py": "Guān Shān",
+          "en": "Guanshan Pass",
+          "stage": "Mountain pass",
+          "scene": "The old road climbs over Mount Long here. Buy what you need: the next market is days away.",
+          "tile": "xian2"
+        },
+        "h6u9": {
+          "zh": "麦积山",
+          "py": "Màijī Shān",
+          "en": "Maijishan",
+          "stage": "Cave temple",
+          "scene": "A hill shaped like a haystack, with cave temples and stairs all over its face.",
+          "tile": "long"
+        },
+        "h6u10": {
+          "zh": "伏羲庙",
+          "py": "Fúxī Miào",
+          "en": "Fuxi Temple",
+          "stage": "Temple",
+          "scene": "An old temple under cypress trees in Tianshui, for Fuxi of the oldest legends.",
+          "tile": "long2"
+        },
+        "h6u11": {
+          "zh": "大像山",
+          "py": "Dàxiàng Shān",
+          "en": "Daxiangshan",
+          "stage": "Cave temple",
+          "scene": "A Buddha over twenty metres tall looks down from the cliff at Gangu.",
+          "tile": "long"
+        },
+        "h6u12": {
+          "zh": "水帘洞",
+          "py": "Shuǐlián Dòng",
+          "en": "Water Curtain Cave",
+          "stage": "Cave temple",
+          "scene": "In a gorge near Wushan: a cave behind falling water, and a great Buddha carved on the cliff nearby.",
+          "tile": "long2"
+        },
+        "h6u13": {
+          "zh": "渭河源",
+          "py": "Wèihé Yuán",
+          "en": "Source of the Wei",
+          "stage": "Spring",
+          "scene": "The Wei River starts here as a small spring. Big things have small beginnings.",
+          "tile": "long"
+        },
+        "h6u14": {
+          "zh": "临洮",
+          "py": "Líntáo",
+          "en": "Lintao",
+          "stage": "Old town",
+          "scene": "The First Emperor's Long Wall is said to have begun near here. Someone had to build it.",
+          "tile": "long2"
+        },
+        "h6u15": {
+          "zh": "炳灵寺",
+          "py": "Bǐnglíng Sì",
+          "en": "Bingling Temple",
+          "stage": "Cave temple",
+          "scene": "Cave temples above the Yellow River that you can reach by boat.",
+          "tile": "long"
+        },
+        "h6u16": {
+          "zh": "中山桥",
+          "py": "Zhōngshān Qiáo",
+          "en": "Zhongshan Bridge",
+          "stage": "Bridge",
+          "scene": "The old iron bridge over the Yellow River at Lanzhou, open since 1909.",
+          "tile": "long2"
+        },
+        "h6u17": {
+          "zh": "白塔山",
+          "py": "Báitǎ Shān",
+          "en": "White Pagoda Hill",
+          "stage": "Hill",
+          "scene": "From the hill you can see the whole of Lanzhou and the river. A good place to think about the future.",
+          "tile": "long"
+        },
+        "h6u18": {
+          "zh": "乌鞘岭",
+          "py": "Wūshāo Lǐng",
+          "en": "Wushaoling",
+          "stage": "Mountain pass",
+          "scene": "The cold pass at the east end of the Hexi Corridor. There can be snow here even in summer.",
+          "tile": "hexi"
+        },
+        "h6u19": {
+          "zh": "雷台",
+          "py": "Léitái",
+          "en": "Leitai",
+          "stage": "Tomb",
+          "scene": "The bronze horse that seems to fly was found in this tomb in Wuwei.",
+          "tile": "hexi2"
+        },
+        "h6u20": {
+          "zh": "武威文庙",
+          "py": "Wǔwēi Wénmiào",
+          "en": "Wuwei Confucian Temple",
+          "stage": "Temple",
+          "scene": "A big temple of Confucius far out in the west, where students still come before exams.",
+          "tile": "hexi"
+        },
+        "h6u21": {
+          "zh": "焉支山",
+          "py": "Yānzhī Shān",
+          "en": "Yanzhi Mountain",
+          "stage": "Mountain",
+          "scene": "Forest and flowers in the middle of dry land. The weather changes its mind every hour.",
+          "tile": "hexi2"
+        },
+        "h6u22": {
+          "zh": "山丹军马场",
+          "py": "Shāndān Jūnmǎchǎng",
+          "en": "Shandan Horse Ranch",
+          "stage": "Grassland",
+          "scene": "Horses have been raised on this grassland since the Han dynasty.",
+          "tile": "hexi"
+        },
+        "h6u23": {
+          "zh": "张掖大佛寺",
+          "py": "Zhāngyè Dàfó Sì",
+          "en": "Giant Buddha Temple",
+          "stage": "Temple",
+          "scene": "A Buddha lies on his side here, thirty-five metres from head to foot.",
+          "tile": "hexi2"
+        },
+        "h6u24": {
+          "zh": "张掖丹霞",
+          "py": "Zhāngyè Dānxiá",
+          "en": "Rainbow Hills",
+          "stage": "Hills",
+          "scene": "Hills striped red, yellow and grey, brightest just after rain.",
+          "tile": "hexi"
+        },
+        "h6u25": {
+          "zh": "酒泉",
+          "py": "Jiǔquán",
+          "en": "Jiuquan",
+          "stage": "Spring",
+          "scene": "The name means \"wine spring\". A general is said to have poured his wine into it so that all his soldiers could drink.",
+          "tile": "hexi2"
+        },
+        "h6u26": {
+          "zh": "嘉峪关",
+          "py": "Jiāyù Guān",
+          "en": "Jiayu Pass",
+          "stage": "Fortress",
+          "scene": "The west end of the Ming Great Wall: a fortress between the mountains and the desert.",
+          "tile": "hexi"
+        },
+        "h6u27": {
+          "zh": "锁阳城",
+          "py": "Suǒyáng Chéng",
+          "en": "Suoyang City",
+          "stage": "Ruined city",
+          "scene": "The earth walls of an old city. People left when the water no longer came.",
+          "tile": "hexi2"
+        },
+        "h6u28": {
+          "zh": "莫高窟",
+          "py": "Mògāo Kū",
+          "en": "Mogao Caves",
+          "stage": "Cave temple",
+          "scene": "Almost five hundred painted caves near Dunhuang. Musicians and dancers fly across the walls.",
+          "tile": "hexi"
+        },
+        "h6u29": {
+          "zh": "月牙泉",
+          "py": "Yuèyá Quán",
+          "en": "Crescent Lake",
+          "stage": "Oasis",
+          "scene": "A small lake shaped like a new moon, with singing sand all around it.",
+          "tile": "hexi2"
+        },
+        "h6u30": {
+          "zh": "玉门关",
+          "py": "Yùmén Guān",
+          "en": "Jade Gate Pass",
+          "stage": "Gate",
+          "scene": "A lonely square of earth in the desert. Jade came in through here, and silk went out.",
+          "tile": "hexi"
+        },
+        "h6u31": {
+          "zh": "星星峡",
+          "py": "Xīngxīng Xiá",
+          "en": "Xingxing Gorge",
+          "stage": "Gorge",
+          "scene": "The gap in the hills where Gansu ends and Xinjiang begins. The name means \"star gorge\".",
+          "tile": "oasis"
+        },
+        "h6u32": {
+          "zh": "哈密",
+          "py": "Hāmì",
+          "en": "Hami",
+          "stage": "Oasis",
+          "scene": "The first big oasis in the east of Xinjiang, famous for its sweet melons.",
+          "tile": "oasis2"
+        },
+        "h6u33": {
+          "zh": "库木塔格沙漠",
+          "py": "Kùmùtǎgé Shāmò",
+          "en": "Kumtag Desert",
+          "stage": "Desert",
+          "scene": "At Shanshan the dunes come right up to the edge of the town.",
+          "tile": "oasis"
+        },
+        "h6u34": {
+          "zh": "火焰山",
+          "py": "Huǒyàn Shān",
+          "en": "Flaming Mountains",
+          "stage": "Mountain",
+          "scene": "Red cliffs that look like fire in the summer heat. The Monkey King had trouble here in the novel.",
+          "tile": "oasis2"
+        },
+        "h6u35": {
+          "zh": "高昌故城",
+          "py": "Gāochāng Gùchéng",
+          "en": "Gaochang Ruins",
+          "stage": "Ruined city",
+          "scene": "Papers in many languages were found in and around this old city near Turpan.",
+          "tile": "oasis"
+        },
+        "h6u36": {
+          "zh": "交河故城",
+          "py": "Jiāohé Gùchéng",
+          "en": "Jiaohe Ruins",
+          "stage": "Ruined city",
+          "scene": "A city cut out of the earth on an island between two streams.",
+          "tile": "oasis2"
+        },
+        "h6u37": {
+          "zh": "坎儿井",
+          "py": "Kǎn'érjǐng",
+          "en": "Karez wells",
+          "stage": "Water",
+          "scene": "Underground channels that bring melted snow to Turpan, dug by hand.",
+          "tile": "oasis"
+        },
+        "h6u38": {
+          "zh": "铁门关",
+          "py": "Tiěmén Guān",
+          "en": "Iron Gate Pass",
+          "stage": "Gate",
+          "scene": "A narrow gorge by the Peacock River, just north of Korla.",
+          "tile": "oasis2"
+        },
+        "h6u39": {
+          "zh": "苏巴什佛寺",
+          "py": "Sūbāshí Fósì",
+          "en": "Subashi Temple",
+          "stage": "Ruined temple",
+          "scene": "Temple ruins on both banks of a river near Kuqa.",
+          "tile": "kash"
+        },
+        "h6u40": {
+          "zh": "克孜尔尕哈烽燧",
+          "py": "Kèzī'ěrgǎhā Fēngsuì",
+          "en": "Kizilgaha Beacon Tower",
+          "stage": "Tower",
+          "scene": "A Han dynasty beacon tower, still standing. One fire here could warn the next tower.",
+          "tile": "kash2"
+        },
+        "h6u41": {
+          "zh": "克孜尔石窟",
+          "py": "Kèzī'ěr Shíkū",
+          "en": "Kizil Caves",
+          "stage": "Cave temple",
+          "scene": "Some of the oldest painted caves in China, with a blue that came from far away.",
+          "tile": "kash"
+        },
+        "h6u42": {
+          "zh": "温宿大峡谷",
+          "py": "Wēnsù Dàxiágǔ",
+          "en": "Wensu Grand Canyon",
+          "stage": "Canyon",
+          "scene": "Red rock in strange shapes, at the foot of the Tianshan Mountains.",
+          "tile": "kash2"
+        },
+        "h6u43": {
+          "zh": "阿克苏",
+          "py": "Ākèsū",
+          "en": "Aksu",
+          "stage": "Oasis",
+          "scene": "Apple trees in long rows, watered by snow from the mountains.",
+          "tile": "kash"
+        },
+        "h6u44": {
+          "zh": "胡杨林",
+          "py": "Húyáng Lín",
+          "en": "Poplar forest",
+          "stage": "Forest",
+          "scene": "Desert poplars near Bachu. In autumn the whole forest turns gold.",
+          "tile": "kash2"
+        },
+        "h6u45": {
+          "zh": "塔克拉玛干沙漠",
+          "py": "Tǎkèlāmǎgān Shāmò",
+          "en": "Taklamakan Desert",
+          "stage": "Desert",
+          "scene": "China's largest desert. Caravans kept to its edge, from one oasis to the next.",
+          "tile": "kash"
+        },
+        "h6u46": {
+          "zh": "莫尔寺",
+          "py": "Mò'ěr Sì",
+          "en": "Mor Temple",
+          "stage": "Ruined temple",
+          "scene": "Two old Buddhist towers, one round and one square, about thirty kilometres from Kashgar.",
+          "tile": "kash2"
+        },
+        "h6u47": {
+          "zh": "喀什大巴扎",
+          "py": "Kāshí Dàbāzhā",
+          "en": "Kashgar Grand Bazaar",
+          "stage": "Market",
+          "scene": "Traders have met in Kashgar for two thousand years, because the roads from north and south join here.",
+          "tile": "kash"
+        },
+        "h6u48": {
+          "zh": "喀什古城",
+          "py": "Kāshí Gǔchéng",
+          "en": "Kashgar Old City",
+          "stage": "Arrival",
+          "scene": "Earth-coloured lanes, tea on the balcony, and behind you the whole road from Xi'an. The exam is the gate.",
+          "tile": "kash2"
+        }
+      }
     }
   }
 }

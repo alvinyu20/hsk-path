@@ -1,0 +1,1615 @@
+{
+ "L1": [
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "很多人认为喝热水对身体好，其实水的温度并不是最重要的。医生说，水太烫会伤害嘴巴和胃，不冷不热的水最合适。",
+     "en": "Many people think drinking hot water is good for the body, but in fact the temperature is not the most important thing. Doctors say that water that is too hot harms the mouth and stomach, and water that is neither cold nor hot is best."
+    }
+   ],
+   "opts": [
+    "不冷不热的水最合适",
+    "水越烫越好",
+    "喝水没有好处",
+    "水的温度最重要"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "小高第一天上班就迟到了。经理没有批评他，只是把自己的闹钟送给了他。从那以后，小高再也没有迟到过。",
+     "en": "Xiao Gao was late on his first day at work. The manager did not criticise him, but simply gave him his own alarm clock. Since then Xiao Gao has never been late again."
+    }
+   ],
+   "opts": [
+    "经理送给小高一个闹钟",
+    "经理狠狠批评了小高",
+    "小高每天都迟到",
+    "小高第一天没去上班"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "这座桥建于清代，全部用石头建成，没有用别的材料。两百多年来，它经历了许多次洪水，依旧十分结实。",
+     "en": "This bridge was built in the Qing dynasty, entirely of stone, with no other material. Over more than two hundred years it has been through many floods, and it is still very solid."
+    }
+   ],
+   "opts": [
+    "这座桥现在仍然很结实",
+    "这座桥是用木头建的",
+    "这座桥被洪水冲走了",
+    "这座桥是最近建的"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "研究发现，人在安静的地方学习，不一定效率最高。有一点轻轻的声音，比如咖啡店里的说话声，反而能帮助一些人集中注意力。",
+     "en": "Research has found that people do not necessarily study most efficiently in a quiet place. A little soft sound, such as voices in a café, can actually help some people concentrate."
+    }
+   ],
+   "opts": [
+    "轻轻的声音对有些人有帮助",
+    "学习时必须非常安静",
+    "咖啡店里不能学习",
+    "声音越大效率越高"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "为了保护古城的环境，从下个月起，私人汽车不能进入城内。游客可以坐免费的电动车，也可以步行参观。",
+     "en": "To protect the environment of the old town, from next month private cars may not enter. Visitors can take free electric buses or walk round."
+    }
+   ],
+   "opts": [
+    "游客可以免费坐电动车",
+    "古城下个月不开放",
+    "私人汽车可以进城",
+    "参观古城必须买车票"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "一位老人在公园里种了一棵小树。有人问他：“您看不到它长大的那天，为什么还要种？”老人说：“我小时候，也坐在别人种的树下。”",
+     "en": "An old man planted a small tree in the park. Someone asked him, \"You won't see the day it grows up, so why plant it?\" The old man said, \"When I was little, I also sat under trees that others had planted.\""
+    }
+   ],
+   "opts": [
+    "老人种树是为了后来的人",
+    "老人想看到树长大",
+    "老人不喜欢公园",
+    "树是别人让他种的"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "我的奶奶不会用手机付钱，但是她记得住每个邻居的生日。每到那一天，她就做一碗面条送过去。",
+     "en": "My grandma can't pay by phone, but she remembers every neighbour's birthday. Whenever that day comes, she makes a bowl of noodles and takes it over."
+    }
+   ],
+   "opts": [
+    "奶奶记得邻居们的生日",
+    "奶奶每天给邻居做饭",
+    "奶奶忘了自己的生日",
+    "奶奶喜欢用手机付钱"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "这种植物生长在干旱的沙漠里，它的根能伸到地下十几米的地方寻找水分，所以几个月不下雨也不会死。",
+     "en": "This plant grows in the dry desert. Its roots can reach more than ten metres underground to look for water, so it will not die even if there is no rain for several months."
+    }
+   ],
+   "opts": [
+    "这种植物的根很长",
+    "这种植物需要很多雨水",
+    "这种植物生长在海边",
+    "这种植物只能活几个月"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "有些父母怕孩子吃苦，什么事都替孩子做。结果孩子长大以后，遇到一点困难就不知道怎么办。",
+     "en": "Some parents are afraid their children will have a hard time, and do everything for them. As a result, when the children grow up, they do not know what to do as soon as they meet a little difficulty."
+    }
+   ],
+   "opts": [
+    "父母不应该什么都替孩子做",
+    "孩子应该多吃苦的东西",
+    "父母应该帮孩子解决一切",
+    "孩子长大后都很能干"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "本次列车因大风晚点四十分钟。请需要换车的乘客到八号车厢，工作人员会帮助您免费改签车票。",
+     "en": "This train is forty minutes late because of strong wind. Passengers who need to change trains, please go to carriage eight, where the staff will help you change your ticket for free."
+    }
+   ],
+   "opts": [
+    "火车因为大风晚点了",
+    "火车今天不开了",
+    "改车票要多付钱",
+    "所有乘客都要去八号车厢"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "他写小说写了十年，被拒绝了三十多次。有朋友劝他放弃，他却说：“每一次拒绝，都让我离成功更近一步。”",
+     "en": "He wrote novels for ten years and was turned down more than thirty times. A friend advised him to give up, but he said, \"Every refusal brings me one step closer to success.\""
+    }
+   ],
+   "opts": [
+    "他没有因为失败而放弃",
+    "他的第一本小说就成功了",
+    "朋友鼓励他继续写",
+    "他决定换一个职业"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "在中国古代，粮食曾经像钱一样使用。人们可以用它换东西，政府也常常用它给官员发工资。",
+     "en": "In ancient China, grain was once used like money. People could exchange it for things, and the government often paid its officials with it."
+    }
+   ],
+   "opts": [
+    "古代官员的工资有时是粮食",
+    "古代的人不种粮食",
+    "粮食在古代非常便宜",
+    "古代只有官员能买粮食"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "睡前看手机会让大脑保持兴奋，不容易睡着。专家建议，睡觉前一个小时关掉手机，可以听听音乐或者看看书。",
+     "en": "Looking at your phone before bed keeps the brain excited and it is not easy to fall asleep. Experts suggest turning off the phone an hour before bed; you can listen to music or read."
+    }
+   ],
+   "opts": [
+    "睡前最好不要看手机",
+    "睡前看书会睡不着",
+    "听音乐让大脑更兴奋",
+    "睡前看手机能帮助睡眠"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "这家超市把快要过期的食品放在门口，价格只有原来的三成。这样既减少了浪费，又吸引了很多顾客。",
+     "en": "This supermarket puts food that is about to expire by the door, at only thirty per cent of the original price. This both reduces waste and attracts many customers."
+    }
+   ],
+   "opts": [
+    "快过期的食品卖得很便宜",
+    "这家超市卖过期的食品",
+    "这家超市的顾客越来越少",
+    "所有食品都是三成的价格"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "小张和妻子约定，每个星期天晚上全家人都不看电视、不用手机，只聊天。坚持了一年，一家人的关系更亲密了。",
+     "en": "Xiao Zhang and his wife agreed that every Sunday evening the whole family would not watch TV or use phones, but only chat. After a year of this, the family has become closer."
+    }
+   ],
+   "opts": [
+    "星期天晚上全家人一起聊天",
+    "小张每天晚上都不看电视",
+    "小张家没有电视",
+    "小张和妻子经常吵架"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "熊猫的名字里虽然有“猫”字，却跟猫没有关系，它是一种熊。它走路比较慢，不过爬树的本领很高，遇到危险时常常躲到树上。",
+     "en": "Although the panda's Chinese name has the word \"cat\" in it, it has nothing to do with cats; it is a kind of bear. It walks rather slowly, but it is very good at climbing trees, and often hides in a tree when it meets danger."
+    }
+   ],
+   "opts": [
+    "熊猫遇到危险会爬到树上",
+    "熊猫是一种大猫",
+    "熊猫跑得非常快",
+    "熊猫不会爬树"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "以前，这个村子的年轻人都去城里打工，只剩下老人和孩子。自从开发了旅游，不少年轻人又回来开起了民宿。",
+     "en": "In the past, the young people of this village all went to work in the city, leaving only old people and children. Since tourism was developed, many young people have come back and opened guesthouses."
+    }
+   ],
+   "opts": [
+    "有些年轻人回到了村里",
+    "村里的老人都去了城里",
+    "这个村子没有游客",
+    "年轻人都不愿意回来"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "你送礼物给中国人时，他们常常不会马上打开。这不是不喜欢，而是觉得当面打开不太礼貌。",
+     "en": "When you give someone a present, in China they often do not open it right away. This is not because they don't like it, but because they feel it is not very polite to open it in front of the giver."
+    }
+   ],
+   "opts": [
+    "当面打开礼物可能不太礼貌",
+    "不打开礼物表示不喜欢",
+    "收到礼物应该马上打开",
+    "中国人不喜欢收礼物"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "这部电影花了五年才拍完，主要演员全部不是专业的，而是当地的普通农民。没想到，它得了好几个国际大奖。",
+     "en": "This film took five years to shoot. None of the main actors were professionals; they were ordinary local farmers. No one expected it, but it won several big international prizes."
+    }
+   ],
+   "opts": [
+    "电影里的演员是普通农民",
+    "这部电影拍了五个月",
+    "这部电影没有人喜欢",
+    "演员都是有名的明星"
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "很多人以为运动越多越好。其实，运动过度会损伤肌肉和骨头，适合自己的量才是最好的。",
+     "en": "Many people think the more exercise the better. In fact, too much exercise damages the muscles and bones; the amount that suits you is best."
+    }
+   ],
+   "opts": [
+    "运动要适合自己",
+    "运动越多越健康",
+    "运动对身体没有好处",
+    "受伤以后要多运动"
+   ]
+  }
+ ],
+ "L2": [
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "很久以前，有两座大山挡在一位老人的家门前，出门很不方便。老人决定把山搬走。邻居笑他：“你都快九十岁了，连山上的一棵树都搬不动，怎么搬得动两座大山？”老人回答：“我死了，还有儿子；儿子死了，还有孙子。山不会再变高，为什么搬不走呢？”从此，他每天带着儿子和孙子挖山。后来，天上的神被他感动，把两座山背走了。这个故事告诉我们：只要坚持，再大的困难也能克服。",
+     "en": "Long ago, two big mountains stood in front of an old man's home, which made it hard to go out. The old man decided to move the mountains away. A neighbour laughed at him: \"You are nearly ninety and can't even move one tree on the mountain. How could you move two big mountains?\" The old man answered, \"When I die, there is my son; when my son dies, there are my grandsons. The mountains won't grow any higher, so why can't they be moved?\" From then on he dug at the mountains every day with his sons and grandsons. Later the gods were moved by him and carried the two mountains away. This story tells us: as long as you keep at it, even the greatest difficulty can be overcome."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "老人为什么要搬山？",
+      "en": "Why did the old man want to move the mountains?"
+     },
+     "opts": [
+      "山挡住了路",
+      "山上没有草",
+      "邻居让他搬",
+      "他想住在山上"
+     ]
+    },
+    {
+     "q": {
+      "zh": "邻居是什么态度？",
+      "en": "What was the neighbour's attitude?"
+     },
+     "opts": [
+      "觉得老人做不到",
+      "愿意帮助老人",
+      "非常佩服老人",
+      "非常生气"
+     ]
+    },
+    {
+     "q": {
+      "zh": "老人认为山为什么搬得走？",
+      "en": "Why did the old man think the mountains could be moved?"
+     },
+     "opts": [
+      "儿子和孙子可以继续挖",
+      "山会越来越小",
+      "邻居会来帮忙",
+      "山并不高"
+     ]
+    },
+    {
+     "q": {
+      "zh": "这个故事想告诉我们什么？",
+      "en": "What does the story want to tell us?"
+     },
+     "opts": [
+      "坚持就能成功",
+      "要听邻居的话",
+      "老人应该休息",
+      "不要住在山边"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "人为什么会忘记刚刚想做的事？科学家做过一个有趣的实验：让一些人从一个房间走到另一个房间去拿东西，结果很多人一进门就忘了要拿什么。如果在同一个房间里走同样远的路，忘记的人就少得多。科学家解释说，穿过一扇门的时候，大脑会认为旧的任务已经结束，准备开始新的任务，于是把刚才的信息放到一边。所以，下次你站在厨房里想不起来要做什么，别担心，这不是因为你老了，走回原来的房间，往往就能想起来。",
+     "en": "Why do people forget what they were just about to do? Scientists did an interesting experiment: they had some people walk from one room to another to fetch something, and many of them forgot what to fetch as soon as they went through the door. When they walked just as far inside the same room, far fewer forgot. The scientists explained that when we go through a door, the brain thinks the old task has ended and gets ready to start a new one, so it puts the information aside. So next time you stand in the kitchen and can't think what you came for, don't worry. It isn't because you are old. Go back to the first room, and you will often remember."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "实验中的人要做什么？",
+      "en": "What did the people in the experiment have to do?"
+     },
+     "opts": [
+      "去另一个房间拿东西",
+      "打扫房间",
+      "记住很多数字",
+      "关上所有的门"
+     ]
+    },
+    {
+     "q": {
+      "zh": "什么时候人容易忘事？",
+      "en": "When do people easily forget?"
+     },
+     "opts": [
+      "穿过一扇门以后",
+      "走了很远以后",
+      "在同一个房间里",
+      "回到原来的房间"
+     ]
+    },
+    {
+     "q": {
+      "zh": "大脑为什么把信息放到一边？",
+      "en": "Why does the brain put the information aside?"
+     },
+     "opts": [
+      "以为旧任务结束了",
+      "觉得太累了",
+      "信息太多了",
+      "声音太吵了"
+     ]
+    },
+    {
+     "q": {
+      "zh": "忘了要做什么时，应该怎么办？",
+      "en": "What should you do when you forget?"
+     },
+     "opts": [
+      "走回原来的房间",
+      "马上睡觉",
+      "去看医生",
+      "继续往前走"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "茶叶是什么时候变成饮料的？最早，人们把茶当成药。后来，人们把茶叶和米、盐一起煮，像喝汤一样喝。到了唐朝，一位作家写了一本关于茶的书，介绍了种茶、做茶和喝茶的方法。从那以后，喝茶慢慢变成了一种艺术。今天我们用开水泡茶叶的方法，其实是六百多年前才流行起来的。这种方法简单方便，还能保留茶叶本来的味道，所以一直用到现在。",
+     "en": "When did tea become a drink? At first, people used tea as medicine. Later they boiled tea leaves with rice and salt and drank it like soup. In the Tang dynasty, a writer wrote a book about tea, explaining how to grow, make and drink it. After that, drinking tea slowly became an art. The way we pour boiling water on tea leaves today in fact only became popular a little over six hundred years ago. This way is simple and convenient and keeps the natural taste of the tea, so it has been used ever since."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "最早人们把茶当成什么？",
+      "en": "What did people first use tea as?"
+     },
+     "opts": [
+      "药",
+      "汤",
+      "酒",
+      "钱"
+     ]
+    },
+    {
+     "q": {
+      "zh": "那位作家做了什么？",
+      "en": "What did the writer do?"
+     },
+     "opts": [
+      "写了一本关于茶的书",
+      "发明了茶杯",
+      "开了一家茶店",
+      "种了很多大米"
+     ]
+    },
+    {
+     "q": {
+      "zh": "用开水泡茶是什么时候流行起来的？",
+      "en": "When did pouring boiling water on tea become popular?"
+     },
+     "opts": [
+      "六百多年前",
+      "唐朝",
+      "最近一百年",
+      "两千年以前"
+     ]
+    },
+    {
+     "q": {
+      "zh": "现在的泡茶方法有什么好处？",
+      "en": "What is good about today's way of making tea?"
+     },
+     "opts": [
+      "能保留茶的味道",
+      "可以加盐",
+      "能治很多病",
+      "非常便宜"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "去年冬天，我在高铁上遇到一件事。一位年轻妈妈抱着孩子上车，孩子不停地哭。妈妈很不好意思，给周围的人发了小袋子，里面有几块糖和一副耳机，还有一张卡片，上面写着：“你好，我四个月大，今天第一次坐火车。如果我哭了，请原谅我。”看到卡片，大家都笑了。坐在旁边的老奶奶主动帮她抱孩子，对面的小伙子唱起了歌。不久以后，孩子就睡着了。有时候，一点小小的关心，就能换来很多温暖。",
+     "en": "In the winter of last year something happened to me on a high-speed train. A young mother got on with a baby in her arms, and the baby would not stop crying. The mother was embarrassed and gave the people around her little bags with a few sweets, a pair of earphones and a card that said, \"Hello, I am four months old, and today is my first time on a train. If I cry, please forgive me.\" Everyone smiled when they saw the card. The old lady beside her offered to hold the baby, and the young man opposite began to sing. Before long the baby fell asleep. Sometimes a little care brings back a lot of warmth."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "年轻妈妈为什么不好意思？",
+      "en": "Why was the young mother embarrassed?"
+     },
+     "opts": [
+      "孩子一直哭",
+      "她没有买票",
+      "她坐错了座位",
+      "她吃了别人的糖"
+     ]
+    },
+    {
+     "q": {
+      "zh": "小袋子里有什么？",
+      "en": "What was in the little bag?"
+     },
+     "opts": [
+      "糖、耳机和卡片",
+      "牛奶和面包",
+      "车票和地图",
+      "玩具和衣服"
+     ]
+    },
+    {
+     "q": {
+      "zh": "孩子多大了？",
+      "en": "How old was the baby?"
+     },
+     "opts": [
+      "四个月",
+      "四岁",
+      "一个月",
+      "十四个月"
+     ]
+    },
+    {
+     "q": {
+      "zh": "看到卡片后，大家怎么样？",
+      "en": "How did people react to the card?"
+     },
+     "opts": [
+      "很愿意帮忙",
+      "更加生气",
+      "换了座位",
+      "没有人说话"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "很多公司开始试着让员工每周只工作四天。支持的人认为，多休息一天，员工更有精神，生病的人也少了，工作效率反而提高了。一家软件公司的数据显示，实行四天工作制以后，收入比去年同一时期增长了一成。不过，也有人担心，这种办法未必适合所有行业。比如医院和饭店，客人每天都来，少上一天班就得多招人，成本会增加。专家建议，公司应该根据自己的情况，先在一个部门试一试，再做决定。",
+     "en": "Many companies have begun to try having their staff work only four days a week. Supporters think that with one more day of rest, staff have more energy, fewer fall ill, and efficiency actually goes up. One software company's data show that since the four-day week began, its income has grown by ten per cent on the same period last year. However, some people worry that this may not suit every industry. In hospitals and restaurants, for example, people come every day, so one day less work means hiring more staff, and costs go up. Experts suggest that a company should look at its own situation, try it in one department first, and then decide."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "支持的人认为四天工作制有什么好处？",
+      "en": "What do supporters see as the benefit of a four-day week?"
+     },
+     "opts": [
+      "员工更有精神",
+      "工资更低",
+      "公司更大",
+      "客人更多"
+     ]
+    },
+    {
+     "q": {
+      "zh": "那家软件公司的收入有什么变化？",
+      "en": "How did the software company's income change?"
+     },
+     "opts": [
+      "增长了一成",
+      "减少了一成",
+      "没有变化",
+      "翻了一番"
+     ]
+    },
+    {
+     "q": {
+      "zh": "为什么医院不一定适合？",
+      "en": "Why might it not suit hospitals?"
+     },
+     "opts": [
+      "每天都有病人来",
+      "医生不喜欢休息",
+      "医院的收入太低",
+      "医院的人太多"
+     ]
+    },
+    {
+     "q": {
+      "zh": "专家有什么建议？",
+      "en": "What do experts suggest?"
+     },
+     "opts": [
+      "先在一个部门试试",
+      "马上全部实行",
+      "完全不要实行",
+      "让员工自己决定"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "有些鸟每年要飞几千公里，它们是怎么找到路的？科学家发现，它们的办法不止一种。白天，它们看太阳的位置；晚上，它们看星星。如果天气不好，它们还能感觉到地球的南北，就像身体里有一张地图。年轻的鸟第一次出发时，往往跟着有经验的老鸟。可是近年来，城市的灯光越来越亮，影响了鸟看星星，不少鸟因此迷路，甚至撞到高楼上。现在，有些城市在鸟经过的季节，会在夜里关掉高楼的灯。",
+     "en": "Some birds fly thousands of kilometres every year. How do they find their way? Scientists have found that they have more than one method. By day they look at the position of the sun; at night they look at the stars. If the weather is not good, they can also sense the earth's north and south, as if they had a map in their bodies. When young birds set out for the first time, they usually follow experienced older birds. But in recent years city lights have become brighter and brighter, which makes it harder for birds to see the stars. Many birds lose their way because of this, or even fly into tall buildings. Now some cities turn off the lights of tall buildings at night in the season when the birds pass through."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "晚上鸟靠什么找路？",
+      "en": "What do the birds use to find their way at night?"
+     },
+     "opts": [
+      "星星",
+      "太阳",
+      "灯光",
+      "声音"
+     ]
+    },
+    {
+     "q": {
+      "zh": "年轻的鸟第一次怎么飞？",
+      "en": "How do young birds fly the first time?"
+     },
+     "opts": [
+      "跟着老鸟",
+      "自己飞",
+      "只在白天飞",
+      "跟着飞机"
+     ]
+    },
+    {
+     "q": {
+      "zh": "城市灯光对鸟有什么影响？",
+      "en": "How do city lights affect birds?"
+     },
+     "opts": [
+      "让鸟迷路",
+      "帮助鸟看路",
+      "让鸟睡不着",
+      "没有影响"
+     ]
+    },
+    {
+     "q": {
+      "zh": "有些城市采取了什么办法？",
+      "en": "What have some cities done?"
+     },
+     "opts": [
+      "夜里关掉高楼的灯",
+      "不再建高楼",
+      "给鸟准备食物",
+      "把鸟关起来"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "我的父亲是一位修表师傅。他的店只有几平方米，墙上挂满了各种各样的表。小时候，我觉得这个工作很无聊，一坐就是一天。有一次，一位老人拿来一块旧手表，说是去世的妻子留给他的，跑了很多家店都说修不好。父亲花了整整三天，自己动手做了一个小零件，终于让手表重新走了起来。老人把手表放在耳朵旁边，听着听着就流下了眼泪。那天我才明白，父亲修的不只是时间，还有人们的回忆。",
+     "en": "My father is a watch repairer. His shop is only a few square metres, and its walls are covered with all kinds of watches and clocks. When I was little I thought his job was boring: once he sat down, he sat all day. Once an old man brought in an old watch. He said his late wife had left it to him, and that many shops had told him it couldn't be repaired. My father spent three whole days making a small part by hand, and at last the watch ran again. The old man held it to his ear, and as he listened his tears ran down. Only that day did I understand that my father repairs not only time but also people's memories."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "说话人小时候怎么看父亲的工作？",
+      "en": "What did the speaker think of the father's job as a child?"
+     },
+     "opts": [
+      "很无聊",
+      "很有意思",
+      "很赚钱",
+      "很危险"
+     ]
+    },
+    {
+     "q": {
+      "zh": "那块旧手表是谁留下的？",
+      "en": "Who left the old watch?"
+     },
+     "opts": [
+      "老人的妻子",
+      "老人的父亲",
+      "说话人的妈妈",
+      "一位客人"
+     ]
+    },
+    {
+     "q": {
+      "zh": "父亲是怎么修好手表的？",
+      "en": "How did the father repair the watch?"
+     },
+     "opts": [
+      "自己做了一个零件",
+      "买了新的手表",
+      "请别的师傅帮忙",
+      "换了一块电池"
+     ]
+    },
+    {
+     "q": {
+      "zh": "说话人后来明白了什么？",
+      "en": "What did the speaker come to understand?"
+     },
+     "opts": [
+      "父亲的工作很有意义",
+      "修表很容易",
+      "应该买新手表",
+      "父亲想换工作"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "垃圾分类实行了几年，效果怎么样？记者在一个小区做了调查。刚开始，很多居民嫌麻烦，把所有的垃圾都放在一个袋子里扔掉。后来，小区想了一个办法：凡是分类做得好的家庭，都可以得到一张卡片，用卡片能换鸡蛋和牙膏。不到半年，参加的家庭就从三成上升到了九成。现在，即使没有卡片，大家也已经养成了习惯。一位大爷说：“一开始是为了鸡蛋，现在看到没分类的垃圾，心里就不舒服。”",
+     "en": "Rubbish sorting has been in place for several years. How well is it working? A reporter did a survey in one estate. At first many residents found it a nuisance and threw all their rubbish away in one bag. Later the estate thought of a way: every family that sorted well could get a card, and the cards could be exchanged for eggs and toothpaste. In less than half a year, the share of families taking part rose from thirty per cent to ninety. Now, even without the cards, everyone has formed the habit. One old man said, \"At first it was for the eggs. Now when I see rubbish that isn't sorted, I feel uncomfortable.\""
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "刚开始居民为什么不分类？",
+      "en": "Why didn't residents sort at first?"
+     },
+     "opts": [
+      "觉得太麻烦",
+      "没有垃圾袋",
+      "不知道时间",
+      "没有鸡蛋"
+     ]
+    },
+    {
+     "q": {
+      "zh": "卡片可以用来做什么？",
+      "en": "What can the cards be used for?"
+     },
+     "opts": [
+      "换鸡蛋",
+      "交房租",
+      "坐地铁",
+      "买电影票"
+     ]
+    },
+    {
+     "q": {
+      "zh": "现在有多少家庭参加？",
+      "en": "How many families take part now?"
+     },
+     "opts": [
+      "九成",
+      "三成",
+      "一半",
+      "全部"
+     ]
+    },
+    {
+     "q": {
+      "zh": "那位大爷的话是什么意思？",
+      "en": "What does the old man mean?"
+     },
+     "opts": [
+      "他已经养成了习惯",
+      "他不喜欢吃鸡蛋",
+      "他想搬家",
+      "他觉得分类没用"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "很多人旅行时喜欢把时间排得满满的，一天要看五六个地方，结果回来以后比上班还累。最近，“慢旅行”越来越受欢迎。慢旅行的人不赶时间，往往在一个小城住上一两个星期，早上去市场买菜，下午在河边喝茶，跟当地人聊天。他们拍的照片也许不多，记住的却是一个地方真正的生活。当然，慢旅行需要比较长的假期，对上班的人来说不太容易。不过，就算只有两天，少去几个地方，多停留一会儿，也会有不一样的感受。",
+     "en": "When travelling, many people like to fill up their time and see five or six places a day, and they come back more tired than after work. Recently \"slow travel\" has become more and more popular. Slow travellers do not rush. They often stay in one small town for a week or two, buy food at the market in the morning, drink tea by the river in the afternoon and chat with local people. They may not take many photos, but what they remember is the real life of a place. Of course, slow travel needs a longer holiday, which is not easy for people with jobs. But even if you have only two days, going to fewer places and staying a little longer will give you a different feeling."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "为什么有的人旅行回来很累？",
+      "en": "Why do some people come back tired from travelling?"
+     },
+     "opts": [
+      "一天去很多地方",
+      "住得不舒服",
+      "跟当地人聊天",
+      "拍了太多照片"
+     ]
+    },
+    {
+     "q": {
+      "zh": "慢旅行的人喜欢做什么？",
+      "en": "What do slow travellers like to do?"
+     },
+     "opts": [
+      "在一个地方住很久",
+      "每天换一个城市",
+      "只参观博物馆",
+      "早上坐飞机"
+     ]
+    },
+    {
+     "q": {
+      "zh": "对上班的人来说，慢旅行有什么问题？",
+      "en": "What is the problem of slow travel for people with jobs?"
+     },
+     "opts": [
+      "假期不够长",
+      "价格太贵",
+      "没有人陪",
+      "不会说当地话"
+     ]
+    },
+    {
+     "q": {
+      "zh": "说话人认为只有两天的时候应该怎么做？",
+      "en": "What does the speaker think you should do with only two days?"
+     },
+     "opts": [
+      "少去几个地方",
+      "多去几个地方",
+      "不要出门",
+      "多拍照片"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "机器人走进养老院，老人们能接受吗？一家养老院去年买了十台机器人。它们会提醒老人吃药，陪老人下象棋，还能讲笑话。有些老人一开始不愿意跟机器说话，觉得奇怪，慢慢地却离不开它们了。院长说，机器人确实减轻了工作人员的负担，可是它不能代替家人的关心。有一位老奶奶每天都问机器人同一个问题：“我女儿什么时候来？”机器人总是耐心地回答，可是老奶奶真正想听到的，是女儿的声音。",
+     "en": "Robots are entering old people's homes. Can the old people accept them? One home bought ten robots last year. They remind the old people to take their medicine, play Chinese chess with them and can even tell jokes. Some of the old people were unwilling to talk to machines at first and found it strange, but slowly they could not do without them. The director says the robots have indeed lightened the staff's load, but they cannot replace the care of family. One old lady asks the robot the same question every day: \"When is my daughter coming?\" The robot always answers patiently, but what the old lady really wants to hear is her daughter's voice."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "机器人不会做什么？",
+      "en": "What can't the robots do?"
+     },
+     "opts": [
+      "代替家人的关心",
+      "提醒吃药",
+      "下象棋",
+      "讲笑话"
+     ]
+    },
+    {
+     "q": {
+      "zh": "有些老人一开始怎么样？",
+      "en": "How were some of the old people at first?"
+     },
+     "opts": [
+      "不想跟机器说话",
+      "非常喜欢机器人",
+      "害怕得生病了",
+      "想把机器人带回家"
+     ]
+    },
+    {
+     "q": {
+      "zh": "院长认为机器人有什么作用？",
+      "en": "What use does the director think the robots have?"
+     },
+     "opts": [
+      "减轻工作人员的负担",
+      "让老人更健康",
+      "帮养老院赚钱",
+      "打扫房间"
+     ]
+    },
+    {
+     "q": {
+      "zh": "老奶奶最想要什么？",
+      "en": "What does the old lady want most?"
+     },
+     "opts": [
+      "女儿来看她",
+      "新的机器人",
+      "吃药",
+      "回答问题"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "你有没有发现，商店里的价格常常是九块九，而不是十块？虽然只差一毛钱，可是在很多顾客的心里，九块九属于“几块钱”，十块却属于“十块以上”，感觉便宜了不少。研究还发现，吃饭的时候，如果菜单上不写“元”字，客人往往会点更贵的菜，因为看到“元”就会想到花钱。了解了这些办法，下次买东西之前，最好先问问自己：我是真的需要它，还是只是觉得它便宜？",
+     "en": "Have you noticed that prices in shops are often 9.9 yuan rather than ten? Although the difference is only ten cents, in many customers' minds 9.9 belongs to \"a few yuan\", while ten belongs to \"ten or more\", so it feels a good deal cheaper. Research has also found that in restaurants, if the menu does not show the word \"yuan\", guests often order dearer dishes, because seeing \"yuan\" makes them think of spending money. Now that you know these methods, before you buy something next time you had better ask yourself: do I really need it, or do I just feel it is cheap?"
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "价格写九块九是为了什么？",
+      "en": "Why is a price written as 9.9?"
+     },
+     "opts": [
+      "让顾客觉得便宜",
+      "方便找钱",
+      "为了少交税",
+      "因为质量不好"
+     ]
+    },
+    {
+     "q": {
+      "zh": "菜单上不写“元”，客人会怎么样？",
+      "en": "What do guests do if the menu doesn't show \"yuan\"?"
+     },
+     "opts": [
+      "点更贵的菜",
+      "马上离开",
+      "不点菜",
+      "要求打折"
+     ]
+    },
+    {
+     "q": {
+      "zh": "为什么会这样？",
+      "en": "Why does this happen?"
+     },
+     "opts": [
+      "不容易想到花钱",
+      "看不懂菜单",
+      "觉得很奇怪",
+      "以为是免费的"
+     ]
+    },
+    {
+     "q": {
+      "zh": "说话人建议买东西以前做什么？",
+      "en": "What does the speaker suggest doing before buying?"
+     },
+     "opts": [
+      "想想是不是真的需要",
+      "去别的商店看看",
+      "问问朋友",
+      "等到打折"
+     ]
+    }
+   ]
+  }
+ ],
+ "L3": [
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "高先生，您是怎么开始保护沙漠的？",
+     "en": "Mr Gao, how did you start protecting the desert?"
+    },
+    {
+     "s": "男",
+     "zh": "三十年前，我的家乡沙子特别多，大风刮一个晚上，沙子就能把门堵住。很多人都搬走了。我不想走，就开始种树。",
+     "en": "Thirty years ago there was a great deal of sand in my hometown. After one night of strong wind, the sand could block the door. Many people moved away. I didn't want to leave, so I began to plant trees."
+    },
+    {
+     "s": "女",
+     "zh": "听说第一年种的树几乎都死了？",
+     "en": "I hear almost all the trees you planted in the first year died?"
+    },
+    {
+     "s": "男",
+     "zh": "对，一千棵只活了十几棵。我差点儿放弃。后来请教了专家，才知道要先用干草固定沙子，再种树。",
+     "en": "Yes, of a thousand only ten or so survived. I almost gave up. Later I asked the experts, and only then did I learn that you first have to hold the sand in place with dry grass and then plant the trees."
+    },
+    {
+     "s": "女",
+     "zh": "现在情况怎么样？",
+     "en": "How are things now?"
+    },
+    {
+     "s": "男",
+     "zh": "现在已经种了两万多棵，不但沙子少了，连鸟也飞回来了。村里还种起了苹果，收入也提高了。",
+     "en": "Now we have planted more than twenty thousand. Not only is there less sand, even the birds have flown back. The village has also begun growing apples, and incomes have risen."
+    },
+    {
+     "s": "女",
+     "zh": "您最想对年轻人说什么？",
+     "en": "What would you most like to say to young people?"
+    },
+    {
+     "s": "男",
+     "zh": "别急着看结果。种树和做人一样，都需要时间。",
+     "en": "Don't be in a hurry to see results. Planting trees is like living your life: both need time."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "男的为什么开始种树？",
+      "en": "Why did the man start planting trees?"
+     },
+     "opts": [
+      "家乡的沙子太多",
+      "他想卖苹果",
+      "专家请他去",
+      "他喜欢鸟"
+     ]
+    },
+    {
+     "q": {
+      "zh": "第一年种的树怎么样？",
+      "en": "What happened to the first year's trees?"
+     },
+     "opts": [
+      "大部分死了",
+      "全部活了",
+      "被人砍了",
+      "卖掉了"
+     ]
+    },
+    {
+     "q": {
+      "zh": "专家告诉他什么？",
+      "en": "What did the experts tell him?"
+     },
+     "opts": [
+      "先固定沙子再种树",
+      "不要在沙漠种树",
+      "多浇水",
+      "换一个地方"
+     ]
+    },
+    {
+     "q": {
+      "zh": "男的认为种树需要什么？",
+      "en": "What does the man think planting trees needs?"
+     },
+     "opts": [
+      "时间",
+      "运气",
+      "机器",
+      "很多钱"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "欢迎您！您是怎么想到开一家深夜食堂的？",
+     "en": "Welcome! What made you think of opening a late-night canteen?"
+    },
+    {
+     "s": "女",
+     "zh": "我以前在医院当护士，经常半夜下班，街上什么吃的都没有，饿着肚子回家。我就想，如果有一家店等着晚下班的人，该多好。",
+     "en": "I used to be a nurse in a hospital and often finished work in the middle of the night. There was nothing to eat on the streets, and I went home hungry. I thought how nice it would be if there were a place waiting for people who finish late."
+    },
+    {
+     "s": "男",
+     "zh": "店里的客人主要是什么人？",
+     "en": "Who are your main customers?"
+    },
+    {
+     "s": "女",
+     "zh": "出租车司机、医生、写程序的，还有刚下班的工人。大家原来不认识，坐在一起吃着吃着就成了朋友。",
+     "en": "Taxi drivers, doctors, programmers, and workers just off work. They didn't know each other before, but eating together they became friends."
+    },
+    {
+     "s": "男",
+     "zh": "听说您的菜单很特别？",
+     "en": "I hear your menu is rather special?"
+    },
+    {
+     "s": "女",
+     "zh": "其实没有菜单。冰箱里有什么，就做什么。客人也可以带自己家乡的菜来，我照着做。",
+     "en": "Actually there is no menu. I cook whatever is in the fridge. Customers can also bring dishes from their hometowns, and I copy them."
+    },
+    {
+     "s": "男",
+     "zh": "这样能赚到钱吗？",
+     "en": "Can you make money like this?"
+    },
+    {
+     "s": "女",
+     "zh": "赚的钱不多，够生活就行。有位司机说，这里的灯一亮，他就觉得这座城市在等他回家。听到这句话，我觉得什么都值得了。",
+     "en": "I don't make much, but enough to live on. One driver said that when the light here comes on, he feels this city is waiting for him to come home. When I heard that, I felt it was all worth it."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "女的以前做什么工作？",
+      "en": "What was the woman's job before?"
+     },
+     "opts": [
+      "护士",
+      "司机",
+      "厨师",
+      "工人"
+     ]
+    },
+    {
+     "q": {
+      "zh": "女的为什么开这家店？",
+      "en": "Why did she open the shop?"
+     },
+     "opts": [
+      "想让晚下班的人有东西吃",
+      "想赚很多钱",
+      "不喜欢当护士",
+      "朋友请她开"
+     ]
+    },
+    {
+     "q": {
+      "zh": "店里的菜单有什么特别？",
+      "en": "What is special about the menu?"
+     },
+     "opts": [
+      "没有菜单",
+      "价格很贵",
+      "每天都一样",
+      "只有三个菜"
+     ]
+    },
+    {
+     "q": {
+      "zh": "女的对现在的生活感觉怎么样？",
+      "en": "How does the woman feel about her life now?"
+     },
+     "opts": [
+      "很满足",
+      "很后悔",
+      "太累了",
+      "很孤独"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "您的公司用旧衣服做新东西，能介绍一下吗？",
+     "en": "Your company makes new things from old clothes. Can you tell us about it?"
+    },
+    {
+     "s": "男",
+     "zh": "每年有很多衣服只穿过几次就被扔掉了，非常浪费。我们把旧衣服收回来，洗干净，做成书包、帽子和玩具。",
+     "en": "Every year many clothes are thrown away after being worn only a few times, which is a great waste. We collect old clothes, wash them, and make them into schoolbags, hats and toys."
+    },
+    {
+     "s": "女",
+     "zh": "顾客不会觉得旧衣服不干净吗？",
+     "en": "Don't customers feel that old clothes are not clean?"
+    },
+    {
+     "s": "男",
+     "zh": "开始的时候会。所以我们把整个生产过程拍成视频，放到网上，让大家看到每一步。信任就是这样慢慢建立起来的。",
+     "en": "At first they did. So we filmed the whole production process and put it online so that everyone could see each step. That is how trust is slowly built."
+    },
+    {
+     "s": "女",
+     "zh": "最受欢迎的是哪一种产品？",
+     "en": "Which product is the most popular?"
+    },
+    {
+     "s": "男",
+     "zh": "是“回忆小熊”。有人把孩子小时候的衣服寄来，我们做成小熊再寄回去。",
+     "en": "It's the \"memory bear\". People send us the clothes their children wore when they were little, and we make them into a bear and send it back."
+    },
+    {
+     "s": "女",
+     "zh": "这个想法是怎么来的？",
+     "en": "Where did the idea come from?"
+    },
+    {
+     "s": "男",
+     "zh": "是一位妈妈提出来的。她舍不得扔掉女儿的衣服，又没有地方放。",
+     "en": "It came from a mother. She couldn't bear to throw away her daughter's clothes, but she had no place to keep them."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "男的的公司用什么做产品？",
+      "en": "What does the man's company make its products from?"
+     },
+     "opts": [
+      "旧衣服",
+      "塑料",
+      "旧家具",
+      "纸"
+     ]
+    },
+    {
+     "q": {
+      "zh": "公司怎么让顾客放心？",
+      "en": "How does the company reassure customers?"
+     },
+     "opts": [
+      "把生产过程放到网上",
+      "降低价格",
+      "送小礼物",
+      "请明星做广告"
+     ]
+    },
+    {
+     "q": {
+      "zh": "最受欢迎的产品是什么？",
+      "en": "What is the most popular product?"
+     },
+     "opts": [
+      "小熊",
+      "书包",
+      "帽子",
+      "衣服"
+     ]
+    },
+    {
+     "q": {
+      "zh": "“回忆小熊”是谁提出来的？",
+      "en": "Who came up with the memory bear?"
+     },
+     "opts": [
+      "一位妈妈",
+      "一位工人",
+      "男的自己",
+      "一个孩子"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "您研究睡眠二十多年了，现在的年轻人睡得怎么样？",
+     "en": "You have studied sleep for more than twenty years. How well do young people sleep now?"
+    },
+    {
+     "s": "女",
+     "zh": "不太好。我们的调查显示，有四成的年轻人晚上十二点以后才睡，平均睡眠时间不到七个小时。",
+     "en": "Not very well. Our survey shows that forty per cent of young people go to bed after midnight, and the average sleep is less than seven hours."
+    },
+    {
+     "s": "男",
+     "zh": "周末多睡一会儿，能补回来吗？",
+     "en": "Can they make up for it by sleeping more at the weekend?"
+    },
+    {
+     "s": "女",
+     "zh": "很多人都这样想，可是效果有限。周末睡到中午，晚上就更睡不着，星期一反而更累。规律才是最重要的。",
+     "en": "Many people think so, but it only helps a little. If you sleep until noon at the weekend, you find it even harder to sleep at night, and you are actually more tired on Monday. Regularity is what matters most."
+    },
+    {
+     "s": "男",
+     "zh": "有什么简单的办法吗？",
+     "en": "Is there any simple method?"
+    },
+    {
+     "s": "女",
+     "zh": "每天早上同一个时间起床，起床后马上打开窗户，让阳光照进来。另外，下午三点以后最好不要喝咖啡。",
+     "en": "Get up at the same time every morning, and open the window at once to let the sunlight in. Also, it is best not to drink coffee after three in the afternoon."
+    },
+    {
+     "s": "男",
+     "zh": "睡不着的时候该怎么办？",
+     "en": "What should you do when you can't sleep?"
+    },
+    {
+     "s": "女",
+     "zh": "别在床上躺着着急。起来看一会儿书，困了再回去睡。",
+     "en": "Don't lie in bed worrying. Get up and read for a while, and go back to bed when you are sleepy."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "调查显示了什么？",
+      "en": "What does the survey show?"
+     },
+     "opts": [
+      "很多年轻人睡得太晚",
+      "年轻人睡得很多",
+      "年轻人不喝咖啡",
+      "老人睡得更少"
+     ]
+    },
+    {
+     "q": {
+      "zh": "周末睡到中午会怎么样？",
+      "en": "What happens if you sleep until noon at the weekend?"
+     },
+     "opts": [
+      "星期一更累",
+      "身体更好",
+      "晚上睡得更香",
+      "能补回所有的睡眠"
+     ]
+    },
+    {
+     "q": {
+      "zh": "女的建议早上做什么？",
+      "en": "What does the woman suggest doing in the morning?"
+     },
+     "opts": [
+      "让阳光照进来",
+      "喝一杯咖啡",
+      "马上运动",
+      "看一会儿书"
+     ]
+    },
+    {
+     "q": {
+      "zh": "睡不着的时候应该做什么？",
+      "en": "What should you do when you can't sleep?"
+     },
+     "opts": [
+      "起来看书",
+      "一直躺着",
+      "看手机",
+      "喝咖啡"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "您的女儿一个人骑车走完了丝绸之路。当时您同意她去吗？",
+     "en": "Your daughter cycled the whole Silk Road alone. Did you agree to let her go?"
+    },
+    {
+     "s": "男",
+     "zh": "说实话，一开始我坚决反对，太危险了。她说：“爸爸，您年轻的时候不是也想去吗？”我就说不出话来了。",
+     "en": "To tell the truth, at first I was firmly against it. It was too dangerous. She said, \"Dad, didn't you want to go too when you were young?\" And I had nothing to say."
+    },
+    {
+     "s": "女",
+     "zh": "路上您最担心什么？",
+     "en": "What worried you most while she was on the road?"
+    },
+    {
+     "s": "男",
+     "zh": "有一段沙漠没有手机信号，整整两天没有她的消息，我一夜没睡。后来才知道，是当地人给了她水和住的地方。",
+     "en": "In one stretch of desert there was no phone signal, and for two whole days there was no news of her. I didn't sleep all night. Only later did I learn that local people had given her water and a place to stay."
+    },
+    {
+     "s": "女",
+     "zh": "回来以后，她有什么变化？",
+     "en": "Did she change after she came back?"
+    },
+    {
+     "s": "男",
+     "zh": "以前她遇到事就着急，现在冷静多了。她把路上的经历写成了一本书，卖书的钱全部捐给了那个村子的学校。",
+     "en": "She used to get worked up whenever something happened. Now she is much calmer. She wrote a book about her experiences on the road and gave all the money from it to the school in that village."
+    },
+    {
+     "s": "女",
+     "zh": "下次您会跟她一起去吗？",
+     "en": "Will you go with her next time?"
+    },
+    {
+     "s": "男",
+     "zh": "会！我已经买好自行车了。",
+     "en": "I will! I have already bought a bicycle."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "父亲开始是什么态度？",
+      "en": "What was the father's attitude at first?"
+     },
+     "opts": [
+      "反对女儿去",
+      "支持女儿去",
+      "想跟女儿一起去",
+      "不关心"
+     ]
+    },
+    {
+     "q": {
+      "zh": "为什么两天没有女儿的消息？",
+      "en": "Why was there no news of the daughter for two days?"
+     },
+     "opts": [
+      "没有手机信号",
+      "手机丢了",
+      "她生病了",
+      "她跟父亲生气了"
+     ]
+    },
+    {
+     "q": {
+      "zh": "女儿把卖书的钱给了谁？",
+      "en": "Who did the daughter give the book money to?"
+     },
+     "opts": [
+      "村子里的学校",
+      "她的父亲",
+      "一家医院",
+      "她的朋友"
+     ]
+    },
+    {
+     "q": {
+      "zh": "父亲以后有什么打算？",
+      "en": "What does the father plan to do?"
+     },
+     "opts": [
+      "跟女儿一起骑车去",
+      "不让女儿再去",
+      "写一本书",
+      "卖自行车"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "男",
+     "zh": "您放弃了大公司的职位去做家具，后悔过吗？",
+     "en": "You gave up a position in a big company to make furniture. Have you ever regretted it?"
+    },
+    {
+     "s": "女",
+     "zh": "头一年后悔过。收入少了一大半，手上全是伤口，妈妈见了就流眼泪。",
+     "en": "In the first year I did. My income fell by more than half, my hands were covered in cuts, and my mum cried whenever she saw them."
+    },
+    {
+     "s": "男",
+     "zh": "那是什么让您坚持下来的？",
+     "en": "Then what kept you going?"
+    },
+    {
+     "s": "女",
+     "zh": "是一把椅子。我给外公做了一把椅子，他坐上去，半天没说话，最后说：“比我的老骨头还结实。”我从来没有因为写报告得到过这样的快乐。",
+     "en": "It was a chair. I made a chair for my grandpa. He sat down and said nothing for a long time, and finally he said, \"It's more solid than my old bones.\" I never got that kind of joy from writing reports."
+    },
+    {
+     "s": "男",
+     "zh": "现在很多人买便宜的家具，用两年就换。您怎么看？",
+     "en": "Many people now buy cheap furniture and change it after two years. What do you think?"
+    },
+    {
+     "s": "女",
+     "zh": "每个人的选择不同。我做得慢，一个月只能做三四件，可是我希望它们能用一百年。",
+     "en": "Everyone's choice is different. I work slowly and can only make three or four pieces a month, but I hope they can be used for a hundred years."
+    },
+    {
+     "s": "男",
+     "zh": "有人来跟您学习吗？",
+     "en": "Does anyone come to learn from you?"
+    },
+    {
+     "s": "女",
+     "zh": "有，周末有家具课，来的大都是上班的人。他们说，动手的时候，脑子才真正休息。",
+     "en": "Yes, there is a furniture class at weekends. Most of those who come are people with office jobs. They say that only when they work with their hands does their mind really rest."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "女的现在做什么工作？",
+      "en": "What is the woman's job now?"
+     },
+     "opts": [
+      "做家具",
+      "管理公司",
+      "给人看病",
+      "写新闻"
+     ]
+    },
+    {
+     "q": {
+      "zh": "是什么让女的坚持下来的？",
+      "en": "What kept the woman going?"
+     },
+     "opts": [
+      "给外公做的椅子",
+      "妈妈的支持",
+      "更高的收入",
+      "大公司的邀请"
+     ]
+    },
+    {
+     "q": {
+      "zh": "女的希望她做的家具怎么样？",
+      "en": "What does she hope for her furniture?"
+     },
+     "opts": [
+      "能用很长时间",
+      "卖得很便宜",
+      "两年换一次",
+      "一个月做很多"
+     ]
+    },
+    {
+     "q": {
+      "zh": "谁来上家具课？",
+      "en": "Who comes to the furniture class?"
+     },
+     "opts": [
+      "大都是上班的人",
+      "大都是孩子",
+      "她的同事",
+      "专业的师傅"
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "s": "女",
+     "zh": "高教练，您的学生都是六十岁以上的人，教他们游泳难吗？",
+     "en": "Coach Gao, your students are all over sixty. Is it hard to teach them to swim?"
+    },
+    {
+     "s": "男",
+     "zh": "最难的不是动作，而是害怕。很多老人小时候没有机会学，看到水就紧张。",
+     "en": "The hardest thing is not the movements but the fear. Many old people had no chance to learn when they were little, and they get nervous when they see the water."
+    },
+    {
+     "s": "女",
+     "zh": "那您怎么帮助他们？",
+     "en": "So how do you help them?"
+    },
+    {
+     "s": "男",
+     "zh": "第一节课根本不下水，大家坐在水边聊天，把脚放进水里。第二节课才慢慢走进去。不能急。",
+     "en": "In the first lesson we don't go into the water at all. Everyone sits by the pool and chats with their feet in the water. Only in the second lesson do we walk in slowly. You can't rush."
+    },
+    {
+     "s": "女",
+     "zh": "年龄最大的学生多大了？",
+     "en": "How old is your oldest student?"
+    },
+    {
+     "s": "男",
+     "zh": "八十一岁。她学了三个月，现在能游两百米。她说年轻的时候没做过的事，现在要一件一件地补上。",
+     "en": "Eighty-one. She learned for three months, and now she can swim two hundred metres. She says she will now do, one by one, all the things she never did when she was young."
+    },
+    {
+     "s": "女",
+     "zh": "您从他们身上学到了什么？",
+     "en": "What have you learned from them?"
+    },
+    {
+     "s": "男",
+     "zh": "学到了什么时候开始都不晚。",
+     "en": "I've learned that it's never too late to start."
+    }
+   ],
+   "qs": [
+    {
+     "q": {
+      "zh": "老人学游泳最难的是什么？",
+      "en": "What is hardest for old people learning to swim?"
+     },
+     "opts": [
+      "心里害怕",
+      "动作太多",
+      "水太冷",
+      "时间太短"
+     ]
+    },
+    {
+     "q": {
+      "zh": "第一节课做什么？",
+      "en": "What happens in the first lesson?"
+     },
+     "opts": [
+      "坐在水边聊天",
+      "游两百米",
+      "看比赛",
+      "走进水里"
+     ]
+    },
+    {
+     "q": {
+      "zh": "年龄最大的学生现在怎么样？",
+      "en": "How is the oldest student doing now?"
+     },
+     "opts": [
+      "能游两百米",
+      "还不敢下水",
+      "当了教练",
+      "学了三年"
+     ]
+    },
+    {
+     "q": {
+      "zh": "教练从学生身上学到了什么？",
+      "en": "What has the coach learned from his students?"
+     },
+     "opts": [
+      "什么时候开始都不晚",
+      "游泳很容易",
+      "老人应该休息",
+      "年轻人更努力"
+     ]
+    }
+   ]
+  }
+ ]
+}

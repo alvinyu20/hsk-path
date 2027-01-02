@@ -1,0 +1,2966 @@
+[
+ {
+  "id": "prefix6",
+  "title": "超, 多, 反, 无, 亚 and 准: small parts that go in front",
+  "covers": [
+   1,
+   2
+  ],
+  "formula": [
+   "*Prefix",
+   "Noun / adjective"
+  ],
+  "explain": [
+   "Some small parts go in front of a word and change it. 超 means \"super, beyond\": 超大 (extra large), 超现实 (surreal). 多 means \"multi-\": 多功能 (multi-purpose), 多方面 (in many ways).",
+   "反 means \"anti-, against\": 反科学 (anti-scientific), 反作用 (a reaction in the opposite direction). 无 means \"without, -less\": 无条件 (unconditional), 无声 (silent).",
+   "亚 means \"sub-, second\": 亚健康 is the state between healthy and ill. 准 means \"about to be, nearly\": 准妈妈 (a mother-to-be), 准大学生 (someone who is about to start university).",
+   "These words are usually followed by 的 when they describe a noun: 无条件的爱 (unconditional love)."
+  ],
+  "examples": [
+   {
+    "zh": "这是一个超大的蛋糕。",
+    "en": "This is an extra large cake."
+   },
+   {
+    "zh": "我买了一张多功能的桌子。",
+    "en": "I bought a multi-purpose table."
+   },
+   {
+    "zh": "父母的爱是无条件的。",
+    "en": "Parents' love is unconditional."
+   },
+   {
+    "zh": "他是一名准大学生。",
+    "en": "He is about to become a university student."
+   }
+  ],
+  "mistakes": [
+   "Don't add 很 in front: 很超大 is wrong. The prefix already sets the degree or the kind.",
+   "无 is written. In speech, say 没有: 没有条件 means \"to have no conditions\", while 无条件 describes something given freely."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: This is a multi-purpose machine?",
+    "options": [
+     "这是一台多功能的机器。",
+     "这是一台功能多的多机器。"
+    ],
+    "correct": 0,
+    "zh": "这是一台多功能的机器。",
+    "en": "This is a multi-purpose machine.",
+    "explain": "多 goes straight in front of 功能."
+   },
+   {
+    "t": "spot",
+    "zh": "他买了一辆超大的车。",
+    "en": "He bought an extra large car.",
+    "wrong": "他买了一辆很超大的车。",
+    "remove": "很",
+    "explain": "超大 already means \"extra large\"; no 很."
+   },
+   {
+    "t": "cloze",
+    "zh": "她是一位准妈妈，下个月生孩子。",
+    "en": "She is a mother-to-be; the baby is due next month.",
+    "blank": "准妈妈",
+    "explain": "准妈妈 = about to become a mother."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Many office workers are in a state between healthy and ill?",
+    "options": [
+     "很多白领处在亚健康状态。",
+     "很多白领处在健康亚状态。"
+    ],
+    "correct": 0,
+    "zh": "很多白领处在亚健康状态。",
+    "en": "Many office workers are in a state between healthy and ill.",
+    "explain": "亚 goes in front of 健康."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: This claim is anti-scientific?",
+    "options": [
+     "这种说法是反科学的。",
+     "这种说法是科学反的。"
+    ],
+    "correct": 0,
+    "zh": "这种说法是反科学的。",
+    "en": "This claim is anti-scientific.",
+    "explain": "反 goes in front of the noun."
+   }
+  ]
+ },
+ {
+  "id": "suffix6",
+  "title": "化, 式, 型 and 性: small parts that go at the end",
+  "covers": [
+   3,
+   4,
+   5
+  ],
+  "formula": [
+   "Noun / adjective",
+   "*化 / 式 / 型 / 性"
+  ],
+  "explain": [
+   "化 at the end means \"-ise, to become\": 现代化 (to modernise), 年轻化 (to get younger), 简化 (to simplify). The result can be a verb or a noun.",
+   "式 means \"-style\": 中式 (Chinese-style), 西式 (Western-style), 家庭式 (home-style). 型 means \"type\": 小型 (small-scale), 大型 (large-scale), 新型 (new-type).",
+   "性 makes an abstract noun, like \"-ness\" or \"-ity\": 可能性 (possibility), 重要性 (importance), 安全性 (safety), 代表性 (being typical).",
+   "Words with 式 and 型 usually stand straight in front of a noun, without 的: 中式早饭, 大型活动."
+  ],
+  "examples": [
+   {
+    "zh": "他们想把农业现代化。",
+    "en": "They want to modernise farming."
+   },
+   {
+    "zh": "我喜欢吃中式早饭。",
+    "en": "I like to eat Chinese-style breakfast."
+   },
+   {
+    "zh": "这是一次大型活动。",
+    "en": "This is a large-scale event."
+   },
+   {
+    "zh": "大家都明白安全的重要性。",
+    "en": "Everyone understands the importance of safety."
+   }
+  ],
+  "mistakes": [
+   "中式 describes the noun by itself. Don't put 很 in front of it: 很中式的早饭 is not standard.",
+   "可能性 is a noun and 可能 is \"may\". Say 可能性很大 (the possibility is great), not 可能很大 when you mean \"possibility\"."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The company's staff are getting younger and younger?",
+    "options": [
+     "公司的员工越来越年轻化。",
+     "公司的员工越来越化年轻。"
+    ],
+    "correct": 0,
+    "zh": "公司的员工越来越年轻化。",
+    "en": "The company's staff are getting younger and younger.",
+    "explain": "化 goes at the end."
+   },
+   {
+    "t": "cloze",
+    "zh": "附近有一家小型超市。",
+    "en": "There is a small-scale supermarket nearby.",
+    "blank": "小型",
+    "explain": "小型 = small type."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: They held a Western-style wedding?",
+    "options": [
+     "他们举行了西式婚礼。",
+     "他们举行了婚礼西式。"
+    ],
+    "correct": 0,
+    "zh": "他们举行了西式婚礼。",
+    "en": "They held a Western-style wedding.",
+    "explain": "西式 goes before the noun."
+   },
+   {
+    "t": "cloze",
+    "zh": "下雨的可能性很大。",
+    "en": "The possibility of rain is high.",
+    "blank": "可能性",
+    "explain": "可能性 is the noun \"possibility\"."
+   },
+   {
+    "t": "order",
+    "zh": "这座城市正在现代化。",
+    "en": "This city is modernising.",
+    "explain": "现代化 = to modernise."
+   }
+  ]
+ },
+ {
+  "id": "renjia6",
+  "title": "人家 and 所: other people, and the formal passive",
+  "covers": [
+   6,
+   7
+  ],
+  "formula": [
+   "为 / 被",
+   "Doer",
+   "*所",
+   "Verb"
+  ],
+  "explain": [
+   "人家 (rénjia) means \"other people\": 别动人家的东西 \"Don't touch other people's things\". It can also point to one person who was just mentioned: 人家不想去 \"he (or she) doesn't want to go\".",
+   "A speaker can also use 人家 for herself, when she wants sympathy or is pretending to complain: 人家等了你一个小时！ \"I waited an hour for you!\" It sounds playful; don't use it in formal speech.",
+   "所 goes before a verb in the written pattern 为 / 被 + doer + 所 + verb: 他的话为大家所接受 \"What he said was accepted by everyone\". The verb usually has two characters and takes nothing after it.",
+   "所 + verb also makes a noun: 所见 (what one sees), 我所知道的 (what I know). At HSK 5 you met 所 … 的."
+  ],
+  "examples": [
+   {
+    "zh": "别动人家的东西。",
+    "en": "Don't touch other people's things."
+   },
+   {
+    "zh": "人家都做完了，你怎么还没开始？",
+    "en": "Everyone else has finished; why haven't you started yet?"
+   },
+   {
+    "zh": "他的意见为大家所接受。",
+    "en": "His opinion was accepted by everyone."
+   },
+   {
+    "zh": "我被这个故事所感动。",
+    "en": "I was moved by this story."
+   }
+  ],
+  "mistakes": [
+   "人家 is not \"a family\" here. In 三十户人家 it does mean households, and it is read rénjiā.",
+   "After 所, the verb stands alone: 为大家所接受了 is wrong. Leave out 了 and results."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "人家不同意，我们也没办法。",
+    "en": "They don't agree, so there is nothing we can do.",
+    "blank": "人家",
+    "explain": "人家 points to the other person."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Look how hard other people work?",
+    "options": [
+     "你看人家多努力啊！",
+     "你看多努力人家啊！"
+    ],
+    "correct": 0,
+    "zh": "你看人家多努力啊！",
+    "en": "Look how hard other people work!",
+    "explain": "人家 is the subject of 多努力."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: This method is accepted by most people?",
+    "options": [
+     "这个办法为大多数人所接受。",
+     "这个办法所为大多数人接受。"
+    ],
+    "correct": 0,
+    "zh": "这个办法为大多数人所接受。",
+    "en": "This method is accepted by most people.",
+    "explain": "为 + doer + 所 + verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "她被音乐所吸引。",
+    "en": "She was attracted by the music.",
+    "blank": "所",
+    "explain": "被 + doer + 所 + verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "别总是跟人家比。",
+    "en": "Don't always compare yourself with other people.",
+    "blank": "人家",
+    "explain": "人家 = other people."
+   }
+  ]
+ },
+ {
+  "id": "mw6a",
+  "title": "串, 滴, 枝, 扇, 卷 and 番: new measure words",
+  "covers": [
+   8,
+   9,
+   10
+  ],
+  "formula": [
+   "Number",
+   "*Measure word",
+   "Noun"
+  ],
+  "explain": [
+   "串 is for things joined in a row: 一串葡萄 (a bunch of grapes), 一串钥匙 (a bunch of keys). 滴 is a drop of liquid: 一滴水. 枝 is for a flower with its stem: 一枝花.",
+   "扇 (shàn) counts doors and windows: 一扇门, 两扇窗户.",
+   "卷 has two readings. Juǎn is a roll: 一卷胶带 (a roll of tape). Juàn is a volume of a book: 第二卷 (volume two).",
+   "番 goes with things that take effort: 一番努力 (a round of effort), 一番话 (what someone said at length). The number is nearly always 一. In 翻一番 it means \"to double\"."
+  ],
+  "examples": [
+   {
+    "zh": "桌子上有一串葡萄。",
+    "en": "There is a bunch of grapes on the table."
+   },
+   {
+    "zh": "他送给她一枝花。",
+    "en": "He gave her a flower."
+   },
+   {
+    "zh": "请把这扇窗户关上。",
+    "en": "Please close this window."
+   },
+   {
+    "zh": "这部小说一共有三卷。",
+    "en": "This novel has three volumes in all."
+   },
+   {
+    "zh": "经过一番努力，他成功了。",
+    "en": "After a round of effort, he succeeded."
+   }
+  ],
+  "mistakes": [
+   "番 is not for things you can hold. Say 一本书, not 一番书.",
+   "Use 滴 for a drop and 杯 for a cup: 一滴水 is almost nothing."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "他忘了带那串钥匙。",
+    "en": "He forgot to bring that bunch of keys.",
+    "blank": "串",
+    "explain": "串 is for things joined together."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: There is a drop of sweat on her face?",
+    "options": [
+     "她的脸上有一滴汗水。",
+     "她的脸上有一枝汗水。"
+    ],
+    "correct": 0,
+    "zh": "她的脸上有一滴汗水。",
+    "en": "There is a drop of sweat on her face.",
+    "explain": "滴 is for liquids."
+   },
+   {
+    "t": "cloze",
+    "zh": "这个房间只有一扇窗户。",
+    "en": "This room has only one window.",
+    "blank": "扇",
+    "explain": "扇 counts doors and windows."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: I need a roll of tape?",
+    "options": [
+     "我需要一卷胶带。",
+     "我需要一扇胶带。"
+    ],
+    "correct": 0,
+    "zh": "我需要一卷胶带。",
+    "en": "I need a roll of tape.",
+    "explain": "卷 is for a roll."
+   },
+   {
+    "t": "cloze",
+    "zh": "听了他的一番介绍，我很感兴趣。",
+    "en": "After listening to his introduction, I was very interested.",
+    "blank": "番",
+    "explain": "一番 + something that takes effort."
+   }
+  ]
+ },
+ {
+  "id": "te6",
+  "title": "特, 异常 and 较为: very, unusually, relatively",
+  "covers": [
+   11,
+   12
+  ],
+  "formula": [
+   "Subject",
+   "*特 / 异常 / 较为",
+   "Adjective"
+  ],
+  "explain": [
+   "特 is the spoken \"very, really\": 今天特冷 \"It's really cold today\". It is stronger and more casual than 很.",
+   "异常 means \"unusually, extremely\" and is written. It goes before a two-character word: 异常安静 \"unusually quiet\".",
+   "较为 is the written form of 比较: 较为简单 \"relatively simple\". It also goes before a two-character word.",
+   "Choose by style: 特贵 in speech, 异常昂贵 in writing."
+  ],
+  "examples": [
+   {
+    "zh": "这家店的面特好吃。",
+    "en": "The noodles in this shop are really good."
+   },
+   {
+    "zh": "考场里异常安静。",
+    "en": "It is unusually quiet in the exam room."
+   },
+   {
+    "zh": "这道题较为简单。",
+    "en": "This question is relatively simple."
+   }
+  ],
+  "mistakes": [
+   "较为 and 异常 need a two-character word after them: 较为贵 is wrong; say 比较贵.",
+   "Don't use two degree words together: 特很冷 is wrong."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "今天街上特热闹。",
+    "en": "The streets are really lively today.",
+    "blank": "特",
+    "explain": "特 = really, in speech."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: His job is extremely hard?",
+    "options": [
+     "他的工作异常辛苦。",
+     "他的工作辛苦异常很。"
+    ],
+    "correct": 0,
+    "zh": "他的工作异常辛苦。",
+    "en": "His job is extremely hard.",
+    "explain": "异常 + two-character adjective."
+   },
+   {
+    "t": "cloze",
+    "zh": "这里的交通较为方便。",
+    "en": "The transport here is relatively convenient.",
+    "blank": "较为",
+    "explain": "较为 = 比较, written."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: This year's situation is relatively special?",
+    "options": [
+     "今年的情况较为特殊。",
+     "今年的情况特殊较为。"
+    ],
+    "correct": 0,
+    "zh": "今年的情况较为特殊。",
+    "en": "This year's situation is relatively special.",
+    "explain": "较为 + adjective."
+   },
+   {
+    "t": "spot",
+    "zh": "我弟弟跑得特快。",
+    "en": "My younger brother runs really fast.",
+    "wrong": "我弟弟跑得特很快。",
+    "remove": "很",
+    "explain": "Use only one degree word."
+   }
+  ]
+ },
+ {
+  "id": "jing6",
+  "title": "净, 一同 and 大都: nothing but, together, mostly",
+  "covers": [
+   13,
+   14,
+   15
+  ],
+  "formula": [
+   "Subject",
+   "*净 / 一同 / 大都",
+   "Verb"
+  ],
+  "explain": [
+   "净 + verb means \"only, nothing but\", often with a complaint: 别净玩手机 \"Don't do nothing but play with your phone\".",
+   "一同 is the written \"together\": 我们一同出发 \"We set off together\". It often follows 和 or 跟 + person.",
+   "大都 (dàdū) means \"mostly, for the most part\": 他们大都是学生 \"They are mostly students\". The noun comes before it and must be plural in meaning."
+  ],
+  "examples": [
+   {
+    "zh": "你怎么净说没用的？",
+    "en": "Why do you say nothing but useless things?"
+   },
+   {
+    "zh": "我和父母一同去了北京。",
+    "en": "I went to Beijing together with my parents."
+   },
+   {
+    "zh": "来这里的人大都是游客。",
+    "en": "The people who come here are mostly tourists."
+   }
+  ],
+  "mistakes": [
+   "大都 needs more than one: 他大都是学生 is wrong, because he is only one person.",
+   "净 goes before the verb, not before the noun: 净买衣服, not 买净衣服."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "他放假在家净睡觉。",
+    "en": "He did nothing but sleep at home during the holiday.",
+    "blank": "净",
+    "explain": "净 + verb = do nothing but."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Don't do nothing but look at your phone; read some books too?",
+    "options": [
+     "别净看手机，也看看书。",
+     "别看净手机，也看看书。"
+    ],
+    "correct": 0,
+    "zh": "别净看手机，也看看书。",
+    "en": "Don't do nothing but look at your phone; read some books too.",
+    "explain": "净 goes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "他们一同参加了比赛。",
+    "en": "They took part in the competition together.",
+    "blank": "一同",
+    "explain": "一同 + verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "这些菜大都不辣。",
+    "en": "These dishes are mostly not spicy.",
+    "blank": "大都",
+    "explain": "大都 = for the most part."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: I am willing to work hard together with you?",
+    "options": [
+     "我愿意和你一同努力。",
+     "我愿意一同和你努力。"
+    ],
+    "correct": 0,
+    "zh": "我愿意和你一同努力。",
+    "en": "I am willing to work hard together with you.",
+    "explain": "和 + person + 一同 + verb."
+   }
+  ]
+ },
+ {
+  "id": "yishi6",
+  "title": "一时 and 不时: for the moment, from time to time",
+  "covers": [
+   16,
+   17
+  ],
+  "formula": [
+   "Subject",
+   "*一时 / 不时",
+   "Verb"
+  ],
+  "explain": [
+   "一时 means \"for the moment, just then\". It often goes with a negative or with something done without thinking: 一时想不起来 \"can't remember for the moment\"; 一时生气 \"angry for a moment\".",
+   "不时 means \"from time to time, now and then\": 他不时看看手表 \"He looks at his watch from time to time\". It often takes 地.",
+   "Don't mix them up: 一时 is one short moment; 不时 is many times with gaps in between."
+  ],
+  "examples": [
+   {
+    "zh": "我一时想不起他的名字。",
+    "en": "I can't think of his name for the moment."
+   },
+   {
+    "zh": "他一时冲动，买了很多东西。",
+    "en": "On a moment's impulse, he bought a lot of things."
+   },
+   {
+    "zh": "她不时地看看窗外。",
+    "en": "She looks out of the window from time to time."
+   }
+  ],
+  "mistakes": [
+   "一时 is not \"one o'clock\" and not \"once\". For \"once\" say 一次 or 有一次.",
+   "不时 has no negative meaning. 不时下雨 means \"it rains now and then\", not \"it doesn't rain\"."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "这个问题我一时回答不了。",
+    "en": "I can't answer this question for the moment.",
+    "blank": "一时",
+    "explain": "一时 + can't."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: In a moment of happiness, he treated everyone to a meal?",
+    "options": [
+     "他一时高兴，请大家吃饭。",
+     "他高兴一时，请大家吃饭。"
+    ],
+    "correct": 0,
+    "zh": "他一时高兴，请大家吃饭。",
+    "en": "In a moment of happiness, he treated everyone to a meal.",
+    "explain": "一时 goes before the adjective."
+   },
+   {
+    "t": "cloze",
+    "zh": "街上不时传来音乐声。",
+    "en": "From time to time, the sound of music comes from the street.",
+    "blank": "不时",
+    "explain": "不时 = now and then."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: He calls his parents from time to time?",
+    "options": [
+     "他不时给父母打电话。",
+     "他给父母打电话不时。"
+    ],
+    "correct": 0,
+    "zh": "他不时给父母打电话。",
+    "en": "He calls his parents from time to time.",
+    "explain": "不时 goes before the verb phrase."
+   },
+   {
+    "t": "cloze",
+    "zh": "我一时没听懂他的意思。",
+    "en": "I did not understand his meaning just then.",
+    "blank": "一时",
+    "explain": "一时 + 没 + verb."
+   }
+  ]
+ },
+ {
+  "id": "rengjiu6",
+  "title": "仍旧, 依旧 and 一向: still, and always up to now",
+  "covers": [
+   18,
+   19
+  ],
+  "formula": [
+   "Subject",
+   "*仍旧 / 依旧 / 一向",
+   "Verb / adjective"
+  ],
+  "explain": [
+   "仍旧 and 依旧 both mean \"still, as before\". They are more written than 还 or 仍然: 他仍旧住在那里 \"He still lives there\".",
+   "依旧 can also end a sentence: 风景依旧 \"the scenery is as it was\". 仍旧 can't.",
+   "一向 means \"always, all along\". It describes a habit or a nature from the past up to now: 他一向很准时 \"He has always been punctual\".",
+   "一向 can't be used for the future: for \"will always\" say 会一直 or 永远."
+  ],
+  "examples": [
+   {
+    "zh": "十年过去了，他仍旧很年轻。",
+    "en": "Ten years have passed, and he is still young."
+   },
+   {
+    "zh": "雨停了，天气依旧很冷。",
+    "en": "The rain has stopped, but the weather is still cold."
+   },
+   {
+    "zh": "她一向不喜欢迟到。",
+    "en": "She has always disliked being late."
+   }
+  ],
+  "mistakes": [
+   "Don't use 一向 for one event: 他一向来了 is wrong. Use it for habits and character.",
+   "一向 is not for the future: 我会一向爱你 is wrong; say 我会一直爱你."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "虽然很累，他仍旧坚持锻炼。",
+    "en": "Although he is tired, he still keeps exercising.",
+    "blank": "仍旧",
+    "explain": "仍旧 = still."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Many years later, it is still very quiet here?",
+    "options": [
+     "很多年以后，这里依旧很安静。",
+     "很多年以后，依旧这里很安静。"
+    ],
+    "correct": 0,
+    "zh": "很多年以后，这里依旧很安静。",
+    "en": "Many years later, it is still very quiet here.",
+    "explain": "依旧 comes after the subject or place."
+   },
+   {
+    "t": "cloze",
+    "zh": "爸爸一向早睡早起。",
+    "en": "Dad has always gone to bed early and got up early.",
+    "blank": "一向",
+    "explain": "一向 = always up to now."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: He has always been serious in his work?",
+    "options": [
+     "他做事一向很认真。",
+     "他一向做事了很认真。"
+    ],
+    "correct": 0,
+    "zh": "他做事一向很认真。",
+    "en": "He has always been serious in his work.",
+    "explain": "一向 + description; no 了."
+   },
+   {
+    "t": "cloze",
+    "zh": "我说了三次，他依旧不听。",
+    "en": "I said it three times, but he still won't listen.",
+    "blank": "依旧",
+    "explain": "依旧 = still, as before."
+   }
+  ]
+ },
+ {
+  "id": "yizai6",
+  "title": "一再 and 再三: again and again",
+  "covers": [
+   20,
+   21
+  ],
+  "formula": [
+   "Subject",
+   "*一再 / 再三",
+   "Verb"
+  ],
+  "explain": [
+   "一再 means \"again and again\". It is for things that already happened, often a warning, a promise or a mistake: 医生一再提醒他 \"The doctor reminded him again and again\".",
+   "再三 means \"over and over again\" and sounds careful or polite: 再三感谢 \"to thank over and over\". It goes with verbs of saying and thinking: 考虑, 提醒, 感谢, 说明.",
+   "再三 can come after the verb: 考虑再三 \"after thinking it over and over\". 一再 can't."
+  ],
+  "examples": [
+   {
+    "zh": "妈妈一再提醒我带伞。",
+    "en": "Mum reminded me again and again to take an umbrella."
+   },
+   {
+    "zh": "他一再犯同样的错误。",
+    "en": "He makes the same mistake again and again."
+   },
+   {
+    "zh": "她再三向我们表示感谢。",
+    "en": "She thanked us over and over again."
+   },
+   {
+    "zh": "他考虑再三，决定换工作。",
+    "en": "After thinking it over and over, he decided to change jobs."
+   }
+  ],
+  "mistakes": [
+   "一再 is not for the future. For \"say it again\", use 再: 请再说一次, not 请一再说.",
+   "再三 doesn't mean \"three times\". It means many times."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "飞机的起飞时间一再改变。",
+    "en": "The departure time of the plane changed again and again.",
+    "blank": "一再",
+    "explain": "一再 + verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The teacher explained the importance of the exam again and again?",
+    "options": [
+     "老师一再说明考试的重要性。",
+     "老师说明一再考试的重要性。"
+    ],
+    "correct": 0,
+    "zh": "老师一再说明考试的重要性。",
+    "en": "The teacher explained the importance of the exam again and again.",
+    "explain": "一再 goes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "服务员再三向客人道歉。",
+    "en": "The waiter apologised to the guests over and over.",
+    "blank": "再三",
+    "explain": "再三 + verb of saying."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: I thought it over and over and still did not buy it?",
+    "options": [
+     "我考虑再三，还是没买。",
+     "我再三了考虑，还是没买。"
+    ],
+    "correct": 0,
+    "zh": "我考虑再三，还是没买。",
+    "en": "I thought it over and over and still did not buy it.",
+    "explain": "verb + 再三."
+   },
+   {
+    "t": "cloze",
+    "zh": "他一再保证不会迟到。",
+    "en": "He promised again and again that he would not be late.",
+    "blank": "一再",
+    "explain": "一再 + verb of saying."
+   }
+  ]
+ },
+ {
+  "id": "bujin6",
+  "title": "不禁 and 赶忙: can't help, hurriedly",
+  "covers": [
+   22,
+   23
+  ],
+  "formula": [
+   "Subject",
+   "*不禁 / 赶忙",
+   "Verb"
+  ],
+  "explain": [
+   "不禁 means \"can't help (doing)\". Something makes you do it before you think: 他不禁笑了 \"He couldn't help laughing\". The verb is usually a feeling or a sound: 笑, 哭, 想起, 感到.",
+   "不禁 already has the negative in it, so don't add 不能: 不能不禁 is wrong.",
+   "赶忙 means \"hurriedly, at once\". It is for things that have already happened: 他赶忙站起来 \"He stood up at once\".",
+   "For an order or advice, use 赶快 or 赶紧, not 赶忙: 赶快走！ \"Go quickly!\""
+  ],
+  "examples": [
+   {
+    "zh": "听了他的话，大家不禁笑了起来。",
+    "en": "Hearing what he said, everyone couldn't help laughing."
+   },
+   {
+    "zh": "看到这张照片，我不禁想起了爷爷。",
+    "en": "Seeing this photo, I couldn't help thinking of Grandpa."
+   },
+   {
+    "zh": "看见老师来了，他赶忙收起手机。",
+    "en": "Seeing the teacher come, he hurriedly put his phone away."
+   }
+  ],
+  "mistakes": [
+   "不禁 comes after the person, not before: 大家不禁笑了, not 不禁大家笑了.",
+   "Don't use 赶忙 for the future or for an order. Say 我们赶快走吧, not 我们赶忙走吧."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "读到这里，她不禁哭了。",
+    "en": "Reading this far, she couldn't help crying.",
+    "blank": "不禁",
+    "explain": "不禁 + verb of feeling."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: I couldn't help starting to worry about him?",
+    "options": [
+     "我不禁为他担心起来。",
+     "不禁我为他担心起来。"
+    ],
+    "correct": 0,
+    "zh": "我不禁为他担心起来。",
+    "en": "I couldn't help starting to worry about him.",
+    "explain": "不禁 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "电话响了，她赶忙去接。",
+    "en": "The phone rang, and she hurriedly went to answer it.",
+    "blank": "赶忙",
+    "explain": "赶忙 is for something that happened."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: I found the mistake and corrected it at once?",
+    "options": [
+     "我发现错了，赶忙改正。",
+     "我发现错了，改正赶忙。"
+    ],
+    "correct": 0,
+    "zh": "我发现错了，赶忙改正。",
+    "en": "I found the mistake and corrected it at once.",
+    "explain": "赶忙 goes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "看到美丽的雪山，他不禁叫了起来。",
+    "en": "Seeing the beautiful snowy mountain, he couldn't help shouting.",
+    "blank": "不禁",
+    "explain": "不禁 + verb + 起来."
+   }
+  ]
+ },
+ {
+  "id": "tedi6",
+  "title": "特地, 特意 and 偷偷: specially, secretly",
+  "covers": [
+   24,
+   25
+  ],
+  "formula": [
+   "Subject",
+   "*特地 / 特意 / 偷偷",
+   "Verb"
+  ],
+  "explain": [
+   "特地 and 特意 both mean \"specially, on purpose, going to some trouble\". They are usually for a kind act: 他特地来看我 \"He came specially to see me\".",
+   "特意 is more about the intention: 她特意穿了一条红裙子 \"She wore a red skirt on purpose\". In most sentences you can use either.",
+   "偷偷 means \"secretly, without others noticing\": 他偷偷告诉我 \"He told me secretly\". It often takes 地: 偷偷地哭.",
+   "All three go before the verb, or before 来, 去, 给, 为."
+  ],
+  "examples": [
+   {
+    "zh": "他特地从北京来看我。",
+    "en": "He came specially from Beijing to see me."
+   },
+   {
+    "zh": "这是我特意为你做的菜。",
+    "en": "This is a dish I made specially for you."
+   },
+   {
+    "zh": "弟弟偷偷吃了我的蛋糕。",
+    "en": "My younger brother secretly ate my cake."
+   }
+  ],
+  "mistakes": [
+   "特地 is not \"especially\" before an adjective. For \"especially good\" say 特别好, not 特地好.",
+   "特地 is a choice you make. Don't use it for accidents: 我特地忘了 is wrong."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "她特地早起给我们做早饭。",
+    "en": "She got up early specially to make breakfast for us.",
+    "blank": "特地",
+    "explain": "特地 + the special effort."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: To meet you, I specially took time off?",
+    "options": [
+     "为了见你，我特意请了假。",
+     "为了见你，特意我请了假。"
+    ],
+    "correct": 0,
+    "zh": "为了见你，我特意请了假。",
+    "en": "To meet you, I specially took time off.",
+    "explain": "特意 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "她偷偷地看了看那封信。",
+    "en": "She secretly looked at that letter.",
+    "blank": "偷偷",
+    "explain": "偷偷 (地) + verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: They secretly got married?",
+    "options": [
+     "他们偷偷结婚了。",
+     "他们结婚偷偷了。"
+    ],
+    "correct": 0,
+    "zh": "他们偷偷结婚了。",
+    "en": "They secretly got married.",
+    "explain": "偷偷 goes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "他特意给你留了一个座位。",
+    "en": "He specially kept a seat for you.",
+    "blank": "特意",
+    "explain": "特意 = on purpose, for you."
+   }
+  ]
+ },
+ {
+  "id": "weibi6",
+  "title": "未必 and 恰好: not necessarily, as it happens",
+  "covers": [
+   26,
+   27
+  ],
+  "formula": [
+   "Subject",
+   "*未必 / 恰好",
+   "Verb / adjective"
+  ],
+  "explain": [
+   "未必 means \"not necessarily\", the same as 不一定. It politely disagrees: 贵的未必好 \"Expensive things are not necessarily good\".",
+   "未必 already has the negative: 未必不…… means \"may well\": 这未必不是好事 \"this may well be a good thing\".",
+   "恰好 means \"just at the right time, just the right amount, as it happens\": 我去的时候，他恰好在家 \"When I went, he happened to be at home\".",
+   "恰好 can also follow the subject with a number: 恰好一百块 \"exactly a hundred yuan\"."
+  ],
+  "examples": [
+   {
+    "zh": "贵的东西未必好。",
+    "en": "Expensive things are not necessarily good."
+   },
+   {
+    "zh": "他说的未必是真的。",
+    "en": "What he says is not necessarily true."
+   },
+   {
+    "zh": "我到的时候，他恰好要出门。",
+    "en": "When I arrived, he was just about to go out."
+   },
+   {
+    "zh": "这些钱恰好够买一张票。",
+    "en": "This money is exactly enough to buy a ticket."
+   }
+  ],
+  "mistakes": [
+   "未必 can't answer a question alone in careful writing; in speech 未必吧 or 那可未必 is fine.",
+   "恰好 is for a lucky match. It is not for bad luck."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "年纪大的人未必更聪明。",
+    "en": "Older people are not necessarily cleverer.",
+    "blank": "未必",
+    "explain": "未必 = 不一定."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: If you go now, he is not necessarily at home?",
+    "options": [
+     "你现在去，他未必在家。",
+     "你现在去，未必他在家。"
+    ],
+    "correct": 0,
+    "zh": "你现在去，他未必在家。",
+    "en": "If you go now, he is not necessarily at home.",
+    "explain": "未必 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "我们恰好坐同一趟火车。",
+    "en": "As it happens, we are on the same train.",
+    "blank": "恰好",
+    "explain": "恰好 = a lucky match."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: It is exactly one hundred yuan in all?",
+    "options": [
+     "一共恰好一百元。",
+     "恰好一共百元一。"
+    ],
+    "correct": 0,
+    "zh": "一共恰好一百元。",
+    "en": "It is exactly one hundred yuan in all.",
+    "explain": "恰好 + number."
+   },
+   {
+    "t": "cloze",
+    "zh": "努力了未必会成功，但不努力一定不会成功。",
+    "en": "If you try hard you won't necessarily succeed, but if you don't try you certainly won't.",
+    "blank": "未必",
+    "explain": "未必 = not necessarily."
+   }
+  ]
+ },
+ {
+  "id": "daoshi6",
+  "title": "倒是 and 干脆: a contrast, and the simple way out",
+  "covers": [
+   28,
+   29
+  ],
+  "formula": [
+   "Subject",
+   "*倒是 / 干脆",
+   "Verb / adjective"
+  ],
+  "explain": [
+   "倒是 admits one good point before the \"but\": 这件衣服倒是好看，就是太贵 \"These clothes do look good, they're just too expensive\".",
+   "倒是 also marks something against expectation: 他没生气，我倒是有点儿不高兴 \"He wasn't angry; I was, a little\".",
+   "你倒是……呀！ hurries someone: 你倒是说呀！ \"Well, say something!\" It is impatient, so use it only with people you know well.",
+   "干脆 picks the simplest way out of a difficult situation: 太晚了，我们干脆别去了 \"It's too late; let's simply not go\". As an adjective it means \"straightforward\": 他回答得很干脆."
+  ],
+  "examples": [
+   {
+    "zh": "这家饭馆倒是便宜，就是太远了。",
+    "en": "This restaurant is cheap, I admit; it is just too far away."
+   },
+   {
+    "zh": "你倒是快一点儿呀！",
+    "en": "Do hurry up, will you!"
+   },
+   {
+    "zh": "雨这么大，我们干脆别去了。",
+    "en": "It's raining so hard, let's simply not go."
+   },
+   {
+    "zh": "他干脆把手机关了。",
+    "en": "He simply switched his phone off."
+   }
+  ],
+  "mistakes": [
+   "倒是 (dàoshì) has the fourth tone here. 倒 dǎo is \"to fall\" or \"to change (buses)\".",
+   "干脆 needs a reason: say what is difficult first, then 干脆 + the simple choice."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "房子倒是很大，就是离公司太远。",
+    "en": "The flat is big, I admit; it is just too far from the office.",
+    "blank": "倒是",
+    "explain": "倒是 admits a good point before \"but\"."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Will you say something?",
+    "options": [
+     "你倒是说话呀！",
+     "你说话倒是呀！"
+    ],
+    "correct": 0,
+    "zh": "你倒是说话呀！",
+    "en": "Will you say something!",
+    "explain": "你 + 倒是 + verb + 呀."
+   },
+   {
+    "t": "cloze",
+    "zh": "太累了，干脆休息一天吧。",
+    "en": "We are too tired; let's simply rest for a day.",
+    "blank": "干脆",
+    "explain": "干脆 + the simplest choice."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: It can't be repaired; let's just buy a new one?",
+    "options": [
+     "修不好，干脆买新的吧。",
+     "修不好，买新的干脆吧。"
+    ],
+    "correct": 0,
+    "zh": "修不好，干脆买新的吧。",
+    "en": "It can't be repaired; let's just buy a new one.",
+    "explain": "干脆 goes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "东西倒是不贵，可是质量不好。",
+    "en": "The things are not expensive, I admit, but the quality is not good.",
+    "blank": "倒是",
+    "explain": "倒是……可是……."
+   }
+  ]
+ },
+ {
+  "id": "mingming6",
+  "title": "明明 and 总算: clearly, at long last",
+  "covers": [
+   30,
+   31
+  ],
+  "formula": [
+   "Subject",
+   "*明明 / 总算",
+   "Verb / adjective"
+  ],
+  "explain": [
+   "明明 says that something is clearly true, and that what someone says or does goes against it: 你明明知道，为什么不说？ \"You clearly know; why don't you say so?\"",
+   "The other half of the sentence shows the contradiction, often with 却, 可是, 还 or a question: 他明明很累，却说不累.",
+   "总算 means \"at long last, finally\". It is relief after waiting, trying or worrying: 雨总算停了 \"The rain has finally stopped\".",
+   "总算 is only for results you wanted. For a bad result use 终于 or 还是."
+  ],
+  "examples": [
+   {
+    "zh": "你明明知道，为什么不告诉我？",
+    "en": "You clearly know; why don't you tell me?"
+   },
+   {
+    "zh": "他明明很累，却说不累。",
+    "en": "He is clearly tired, but he says he is not."
+   },
+   {
+    "zh": "雨总算停了。",
+    "en": "The rain has finally stopped."
+   },
+   {
+    "zh": "忙了一年，我总算可以休息了。",
+    "en": "After a busy year, I can rest at last."
+   }
+  ],
+  "mistakes": [
+   "A sentence with 明明 needs the other half. 他明明很高。 alone sounds unfinished.",
+   "总算 usually comes with 了, because something has just been reached."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "我明明把钥匙放在这儿了，怎么不见了？",
+    "en": "I clearly put the keys here; how can they be gone?",
+    "blank": "明明",
+    "explain": "明明 + fact, then the surprise."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: She is clearly unhappy, but she says with a smile that it's nothing?",
+    "options": [
+     "她明明不高兴，却笑着说没事。",
+     "明明她不高兴，却说没事笑着。"
+    ],
+    "correct": 0,
+    "zh": "她明明不高兴，却笑着说没事。",
+    "en": "She is clearly unhappy, but she says with a smile that it's nothing.",
+    "explain": "明明 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "找了一个小时，总算找到了。",
+    "en": "After looking for an hour, I found it at last.",
+    "blank": "总算",
+    "explain": "总算 = relief after effort."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The exams are over at last?",
+    "options": [
+     "考试总算结束了。",
+     "考试结束总算了。"
+    ],
+    "correct": 0,
+    "zh": "考试总算结束了。",
+    "en": "The exams are over at last.",
+    "explain": "总算 goes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "明明是你的错，为什么怪我？",
+    "en": "It is clearly your fault; why blame me?",
+    "blank": "明明",
+    "explain": "明明 + 是."
+   }
+  ]
+ },
+ {
+  "id": "yu6",
+  "title": "于: in, at, from and than in written Chinese",
+  "covers": [
+   32,
+   33
+  ],
+  "formula": [
+   "Verb / adjective",
+   "*于",
+   "Place / time / number"
+  ],
+  "explain": [
+   "于 is written. After a verb it means \"in, at, on\" or \"from\": 他生于北京 \"He was born in Beijing\"; 茶产于南方 \"Tea is produced in the south\"; 来自于生活 \"comes from life\".",
+   "It comes after the verb, where speech puts 在 or 从 before the verb: 他生于一九九一年 = 他是一九九一年出生的.",
+   "After an adjective 于 means \"than\": 大于 (greater than), 小于 (less than), 高于 (higher than), 低于 (lower than). 等于 is \"equals\".",
+   "Many words have it built in: 位于 (to be located in), 由于, 属于, 关于, 对于, 有利于 (to be good for)."
+  ],
+  "examples": [
+   {
+    "zh": "这家公司成立于一九九八年。",
+    "en": "This company was founded in 1998."
+   },
+   {
+    "zh": "学校位于市中心。",
+    "en": "The school is located in the city centre."
+   },
+   {
+    "zh": "今年的收入高于去年。",
+    "en": "This year's income is higher than last year's."
+   },
+   {
+    "zh": "运动有利于健康。",
+    "en": "Exercise is good for your health."
+   }
+  ],
+  "mistakes": [
+   "Don't use 于 in everyday talk: for \"I live in Beijing\", say 我住在北京.",
+   "高于 already means \"higher than\", so don't add 比: 比去年高于 is wrong."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "他出生于一个小城市。",
+    "en": "He was born in a small city.",
+    "blank": "于",
+    "explain": "出生于 + place."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: This story took place in ancient times?",
+    "options": [
+     "这个故事发生于古代。",
+     "这个故事于发生古代。"
+    ],
+    "correct": 0,
+    "zh": "这个故事发生于古代。",
+    "en": "This story took place in ancient times.",
+    "explain": "于 comes after the verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Eight is greater than five?",
+    "options": [
+     "八大于五。",
+     "八于大五。"
+    ],
+    "correct": 0,
+    "zh": "八大于五。",
+    "en": "Eight is greater than five.",
+    "explain": "大于 = greater than."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: His results are higher than mine?",
+    "options": [
+     "他的成绩高于我。",
+     "他的成绩比我高于。"
+    ],
+    "correct": 0,
+    "zh": "他的成绩高于我。",
+    "en": "His results are higher than mine.",
+    "explain": "高于 + what you compare with."
+   },
+   {
+    "t": "cloze",
+    "zh": "这座桥建于一九五六年。",
+    "en": "This bridge was built in 1956.",
+    "blank": "于",
+    "explain": "建于 + year."
+   }
+  ]
+ },
+ {
+  "id": "zhiyu6",
+  "title": "至于, 因 and 除…外: as for, because of, except",
+  "covers": [
+   34,
+   35,
+   36
+  ],
+  "formula": [
+   "*至于 / 因 / 除",
+   "Topic / reason / exception"
+  ],
+  "explain": [
+   "至于 brings in a new topic after the first one is settled: 我同意，至于他，我不知道 \"I agree; as for him, I don't know\". It starts the second part of the sentence.",
+   "因 is the short, written 因为. It usually takes a noun and no comma: 比赛因大雨取消了 \"The match was cancelled because of heavy rain\".",
+   "除 is the short, written 除了. It often goes with 外: 除周一外，每天开放 \"Open every day except Monday\".",
+   "In speech use 因为 and 除了. The short forms belong in notices, news and reports."
+  ],
+  "examples": [
+   {
+    "zh": "我肯定去，至于他，我就不知道了。",
+    "en": "I will certainly go; as for him, I don't know."
+   },
+   {
+    "zh": "他因病请了三天假。",
+    "en": "He took three days off because of illness."
+   },
+   {
+    "zh": "除周一外，博物馆每天开放。",
+    "en": "The museum is open every day except Monday."
+   }
+  ],
+  "mistakes": [
+   "至于 can't open a conversation. First talk about one thing, then change to another with 至于.",
+   "不至于 is different: \"not go so far as to\": 不至于生气吧？"
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "我只知道地点，至于时间，我忘了。",
+    "en": "I only know the place; as for the time, I have forgotten.",
+    "blank": "至于",
+    "explain": "至于 + the new topic."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The quality is very good; as for the price, we can discuss it?",
+    "options": [
+     "质量很好，至于价格，可以再谈。",
+     "至于质量很好，价格，可以再谈。"
+    ],
+    "correct": 0,
+    "zh": "质量很好，至于价格，可以再谈。",
+    "en": "The quality is very good; as for the price, we can discuss it.",
+    "explain": "至于 brings in the second topic."
+   },
+   {
+    "t": "cloze",
+    "zh": "航班因大雪取消了。",
+    "en": "The flight was cancelled because of heavy snow.",
+    "blank": "因",
+    "explain": "因 + noun + result."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Classes are stopped because of the typhoon?",
+    "options": [
+     "学校因台风停课。",
+     "学校停课因台风。"
+    ],
+    "correct": 0,
+    "zh": "学校因台风停课。",
+    "en": "Classes are stopped because of the typhoon.",
+    "explain": "因 + reason comes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "除他外，大家都同意。",
+    "en": "Everyone agrees except him.",
+    "blank": "除",
+    "explain": "除 + exception + 外."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The shop is open every day except Sunday?",
+    "options": [
+     "除星期天外，商店每天营业。",
+     "除外星期天，商店每天营业。"
+    ],
+    "correct": 0,
+    "zh": "除星期天外，商店每天营业。",
+    "en": "The shop is open every day except Sunday.",
+    "explain": "除 … 外 goes round the exception."
+   }
+  ]
+ },
+ {
+  "id": "buliao6",
+  "title": "不料, 以便 and 以免: unexpectedly, so that, so as not to",
+  "covers": [
+   37,
+   38,
+   39
+  ],
+  "formula": [
+   "First part",
+   "*不料 / 以便 / 以免",
+   "Second part"
+  ],
+  "explain": [
+   "不料 means \"but unexpectedly\". It starts the second half, and what follows is not what you planned: 我去找他，不料他已经走了 \"I went to look for him, but he had already left\".",
+   "以便 means \"so that it is easy to\". It starts the second half and gives the aim: 请留下电话，以便联系 \"Please leave your number so that we can contact you\".",
+   "以免 means \"so as not to, in case\". It starts the second half and gives what you want to avoid: 早一点儿出门，以免迟到 \"Leave early so as not to be late\".",
+   "All three are more written than speech. In speech use 没想到, 好 and 免得."
+  ],
+  "examples": [
+   {
+    "zh": "我去找他，不料他已经走了。",
+    "en": "I went to look for him, but unexpectedly he had already left."
+   },
+   {
+    "zh": "请写下您的电话，以便我们联系。",
+    "en": "Please write down your phone number so that we can contact you."
+   },
+   {
+    "zh": "你早一点儿出门，以免迟到。",
+    "en": "You should leave a little early so as not to be late."
+   }
+  ],
+  "mistakes": [
+   "以便 and 以免 never start the whole sentence. The action comes first, then the aim.",
+   "After 以免, say the bad thing itself, without 不: 以免迟到, not 以免不迟到."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "他以为很容易，不料失败了。",
+    "en": "He thought it was easy, but unexpectedly he failed.",
+    "blank": "不料",
+    "explain": "不料 + the surprise."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The weather was fine in the morning, but unexpectedly it started raining at noon?",
+    "options": [
+     "早上天气很好，不料中午下起雨来。",
+     "不料早上天气很好，中午下起雨来。"
+    ],
+    "correct": 0,
+    "zh": "早上天气很好，不料中午下起雨来。",
+    "en": "The weather was fine in the morning, but unexpectedly it started raining at noon.",
+    "explain": "不料 starts the surprising half."
+   },
+   {
+    "t": "cloze",
+    "zh": "把重点画出来，以便复习。",
+    "en": "Mark the key points so that you can review.",
+    "blank": "以便",
+    "explain": "以便 + the aim."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Please tell me early so that I can prepare?",
+    "options": [
+     "请早一点儿通知我，以便我准备。",
+     "以便我准备，请早一点儿通知我。"
+    ],
+    "correct": 0,
+    "zh": "请早一点儿通知我，以便我准备。",
+    "en": "Please tell me early so that I can prepare.",
+    "explain": "以便 starts the second half."
+   },
+   {
+    "t": "cloze",
+    "zh": "多穿点衣服，以免感冒。",
+    "en": "Put on more clothes so as not to catch a cold.",
+    "blank": "以免",
+    "explain": "以免 + the bad thing."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Please be quiet so as not to wake the child?",
+    "options": [
+     "请小声一点，以免吵醒孩子。",
+     "请小声一点，以免不吵醒孩子。"
+    ],
+    "correct": 0,
+    "zh": "请小声一点，以免吵醒孩子。",
+    "en": "Please be quiet so as not to wake the child.",
+    "explain": "No 不 after 以免."
+   }
+  ]
+ },
+ {
+  "id": "la6",
+  "title": "啦, 嘛 and 也好: lively, obvious, fine either way",
+  "covers": [
+   40,
+   41,
+   42
+  ],
+  "formula": [
+   "Sentence",
+   "*啦 / 嘛 / 也好"
+  ],
+  "explain": [
+   "啦 is 了 + 啊 said together. It gives the news or the change with more life: 下雪啦！ \"It's snowing!\"",
+   "嘛 says \"as anyone can see\" or \"you should know\": 他还是个孩子嘛 \"He's only a child, after all\". After a request it softens and presses a little: 别生气嘛.",
+   "A single 也好 at the end means \"that's fine too, it's just as well\": 不去也好，在家休息 \"It's just as well not to go; rest at home\".",
+   "也好 with two halves (……也好，……也好) means \"whether … or …\" (HSK 5)."
+  ],
+  "examples": [
+   {
+    "zh": "下雪啦，快来看！",
+    "en": "It's snowing! Come and look!"
+   },
+   {
+    "zh": "他还是个孩子嘛，别怪他。",
+    "en": "He is only a child, after all; don't blame him."
+   },
+   {
+    "zh": "你不去也好，在家休息吧。",
+    "en": "It's just as well that you are not going; rest at home."
+   }
+  ],
+  "mistakes": [
+   "嘛 is not a question. 吗 asks; 嘛 explains: 你是学生嘛 means \"you are a student, after all\".",
+   "Don't use 啦 and 嘛 in formal writing."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "我们赢啦！",
+    "en": "We have won!",
+    "blank": "啦",
+    "explain": "啦 = 了 + 啊."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Don't worry, it's all right now?",
+    "options": [
+     "别担心，没事啦。",
+     "别担心，啦没事。"
+    ],
+    "correct": 0,
+    "zh": "别担心，没事啦。",
+    "en": "Don't worry, it's all right now.",
+    "explain": "啦 comes at the end."
+   },
+   {
+    "t": "cloze",
+    "zh": "朋友之间应该互相帮助嘛。",
+    "en": "Friends should help each other, after all.",
+    "blank": "嘛",
+    "explain": "嘛 = it is obvious."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: If you have an opinion, just say it?",
+    "options": [
+     "有意见就说嘛。",
+     "有意见嘛就说吗。"
+    ],
+    "correct": 0,
+    "zh": "有意见就说嘛。",
+    "en": "If you have an opinion, just say it.",
+    "explain": "嘛 at the end softens the request."
+   },
+   {
+    "t": "cloze",
+    "zh": "下雨也好，天气会凉快一些。",
+    "en": "It's just as well that it's raining; it will be a bit cooler.",
+    "blank": "也好",
+    "explain": "也好 = that's fine too."
+   }
+  ]
+ },
+ {
+  "id": "sizi6",
+  "title": "A这A那, 左A右B, 东一A西一A and A一…B一…: here and there",
+  "covers": [
+   43,
+   44,
+   45,
+   46
+  ],
+  "formula": [
+   "Verb / number",
+   "*Frame",
+   "Object"
+  ],
+  "explain": [
+   "A这A那 repeats a one-character verb: 买这买那 \"to buy this and that\", 问这问那 \"to ask about this and that\". It often sounds like too much of something.",
+   "左A右B repeats an action on all sides: 左看右看 \"to look again and again\", 左一个右一个 \"one after another\". The verb is usually the same in both places.",
+   "东一A西一A means \"one here, one there, in no order\": 东一件西一件 (clothes all over the place), 东一句西一句 (talking about anything that comes to mind).",
+   "A一 + measure word, B一 + measure word shows people or things taking turns or mixed together: 你一句，我一句 \"everyone had something to say\"."
+  ],
+  "examples": [
+   {
+    "zh": "孩子在商店里买这买那。",
+    "en": "The child bought this and that in the shop."
+   },
+   {
+    "zh": "她左看右看，还是不满意。",
+    "en": "She looked at it again and again and was still not satisfied."
+   },
+   {
+    "zh": "他的衣服东一件西一件。",
+    "en": "His clothes are all over the place."
+   },
+   {
+    "zh": "大家你一句我一句，聊得很开心。",
+    "en": "Everyone had something to say, and they had a happy chat."
+   }
+  ],
+  "mistakes": [
+   "The measure word must fit the thing: 东一本西一本 for books, 东一件西一件 for clothes.",
+   "These frames are spoken. Keep them out of formal reports."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Mum always worries about this and that?",
+    "options": [
+     "妈妈总是担心这担心那。",
+     "妈妈总是担心这那担心。"
+    ],
+    "correct": 0,
+    "zh": "妈妈总是担心这担心那。",
+    "en": "Mum always worries about this and that.",
+    "explain": "Repeat the verb: 担心这担心那."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: As soon as he gets home, he asks about this and that?",
+    "options": [
+     "他一到家就问这问那。",
+     "他一到家就问这那问。"
+    ],
+    "correct": 0,
+    "zh": "他一到家就问这问那。",
+    "en": "As soon as he gets home, he asks about this and that.",
+    "explain": "A这A那 repeats the verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: I waited and waited, but he still did not come?",
+    "options": [
+     "我左等右等，他还是没来。",
+     "我左右等等，他还是没来。"
+    ],
+    "correct": 0,
+    "zh": "我左等右等，他还是没来。",
+    "en": "I waited and waited, but he still did not come.",
+    "explain": "左等右等."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The books on the table are all over the place?",
+    "options": [
+     "桌子上的书东一本西一本。",
+     "桌子上的书一本东一本西。"
+    ],
+    "correct": 0,
+    "zh": "桌子上的书东一本西一本。",
+    "en": "The books on the table are all over the place.",
+    "explain": "东一本西一本."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Everyone was talking, one after another?",
+    "options": [
+     "大家你一句我一句地说着。",
+     "大家你一句地我一句说着。"
+    ],
+    "correct": 0,
+    "zh": "大家你一句我一句地说着。",
+    "en": "Everyone was talking, one after another.",
+    "explain": "你一句我一句."
+   }
+  ]
+ },
+ {
+  "id": "haorongyi6",
+  "title": "好(不)容易 and 那倒(也)是: with great difficulty, and fair enough",
+  "covers": [
+   47,
+   48
+  ],
+  "formula": [
+   "*好(不)容易",
+   "才 / 总算",
+   "Result"
+  ],
+  "explain": [
+   "好容易 and 好不容易 mean the same: \"only with great difficulty\". The result has been reached, but it was hard.",
+   "才, 总算 or 终于 usually follows: 我好不容易才买到票 \"I finally managed to get a ticket\".",
+   "那倒是 or 那倒也是 accepts a point the other person has just made: \"That's true, fair enough\". You had not thought of it, or you half disagree.",
+   "After 那倒是 you can go on with 不过 or 可是 to add your own point."
+  ],
+  "examples": [
+   {
+    "zh": "我好不容易才找到这家店。",
+    "en": "I found this shop only with great difficulty."
+   },
+   {
+    "zh": "他好容易睡着了，别叫他。",
+    "en": "He has finally fallen asleep, with great difficulty; don't wake him."
+   },
+   {
+    "zh": "那倒是，我怎么没想到呢？",
+    "en": "That's true; why didn't I think of it?"
+   },
+   {
+    "zh": "那倒也是，不过太贵了。",
+    "en": "Fair enough, but it's too expensive."
+   }
+  ],
+  "mistakes": [
+   "好容易 does not mean \"very easy\". For that, say 很容易.",
+   "好不容易 is for something already done. For the future, say 很难 or 不容易."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "我好不容易才说服他。",
+    "en": "I persuaded him only with great difficulty.",
+    "blank": "好不容易",
+    "explain": "好不容易 + 才."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: She got into university only with great difficulty?",
+    "options": [
+     "她好容易才考上大学。",
+     "她才好容易考上大学。"
+    ],
+    "correct": 0,
+    "zh": "她好容易才考上大学。",
+    "en": "She got into university only with great difficulty.",
+    "explain": "好容易 comes before 才."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: That's true; the subway is faster after all?",
+    "options": [
+     "那倒是，还是坐地铁快。",
+     "倒那是，还是坐地铁快。"
+    ],
+    "correct": 0,
+    "zh": "那倒是，还是坐地铁快。",
+    "en": "That's true; the subway is faster after all.",
+    "explain": "那倒是 is a fixed phrase."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Fair enough; let's think again?",
+    "options": [
+     "那倒也是，我们再想想吧。",
+     "那也倒是，我们再想想吧。"
+    ],
+    "correct": 0,
+    "zh": "那倒也是，我们再想想吧。",
+    "en": "Fair enough; let's think again.",
+    "explain": "那倒也是."
+   },
+   {
+    "t": "cloze",
+    "zh": "好不容易放假了，出去走走吧。",
+    "en": "It's finally the holidays; let's go out.",
+    "blank": "好不容易",
+    "explain": "好不容易 = after so long."
+   }
+  ]
+ },
+ {
+  "id": "suanle6",
+  "title": "算了 and 得了: forget it, that's enough",
+  "covers": [
+   49,
+   50
+  ],
+  "formula": [
+   "*算了 / 得了",
+   "，",
+   "Sentence"
+  ],
+  "explain": [
+   "算了 drops a plan, an argument or a complaint: 算了，别说了 \"Forget it, say no more\". It can stand alone.",
+   "At the end of a sentence 算了 means \"might as well\": 太晚了，明天再去算了 \"It's too late; might as well go tomorrow\".",
+   "得了 (déle) at the start means \"that's enough, stop it\": 得了，别开玩笑了 \"That's enough, stop joking\". It can sound impatient.",
+   "At the end of a sentence 得了 means \"just do that and it's settled\": 你告诉他一声得了 \"Just let him know, that's all\"."
+  ],
+  "examples": [
+   {
+    "zh": "算了，别跟他生气了。",
+    "en": "Forget it, don't be angry with him."
+   },
+   {
+    "zh": "太晚了，明天再去算了。",
+    "en": "It's too late; might as well go tomorrow."
+   },
+   {
+    "zh": "得了，别再开玩笑了。",
+    "en": "That's enough, stop joking."
+   },
+   {
+    "zh": "你给他打个电话得了。",
+    "en": "You just give him a call, that's all."
+   }
+  ],
+  "mistakes": [
+   "算了 can be 就算了 after a condition: 你不想去就算了 \"If you don't want to go, never mind\".",
+   "得了 to a teacher or a boss is rude. Use 好了 or 算了 with them."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "你不想说就算了。",
+    "en": "If you don't want to say, never mind.",
+    "blank": "算了",
+    "explain": "就算了 = never mind."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Forget it, I'll do it myself?",
+    "options": [
+     "算了，我自己做吧。",
+     "我自己算了，做吧。"
+    ],
+    "correct": 0,
+    "zh": "算了，我自己做吧。",
+    "en": "Forget it, I'll do it myself.",
+    "explain": "算了 stands at the start."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Come off it, I don't believe it?",
+    "options": [
+     "得了吧，我才不信呢。",
+     "吧得了，我才不信呢。"
+    ],
+    "correct": 0,
+    "zh": "得了吧，我才不信呢。",
+    "en": "Come off it, I don't believe it.",
+    "explain": "得了吧 at the start."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: That's enough, say no more?",
+    "options": [
+     "得了，别再说了。",
+     "别再说了得，了。"
+    ],
+    "correct": 0,
+    "zh": "得了，别再说了。",
+    "en": "That's enough, say no more.",
+    "explain": "得了 at the start."
+   },
+   {
+    "t": "cloze",
+    "zh": "这么贵，不买算了。",
+    "en": "It's so expensive; might as well not buy it.",
+    "blank": "算了",
+    "explain": "At the end: might as well."
+   }
+  ]
+ },
+ {
+  "id": "dao6",
+  "title": "到…为止 and X到Y头上来了: up to a point, and too far",
+  "covers": [
+   51,
+   52
+  ],
+  "formula": [
+   "*到",
+   "Point in time / place",
+   "*为止"
+  ],
+  "explain": [
+   "到 … 为止 means \"up to, until\" and marks the end: 到现在为止 \"up to now\". The middle is a time or a place in a text.",
+   "到目前为止 and 到今天为止 go at the front. 今天就到这里为止 closes a lesson or a meeting.",
+   "X到Y头上来了 complains that someone dares to do X to a person you don't do that to: 你骗到我头上来了 \"You dare to cheat me, of all people!\"",
+   "The verb X is usually a bad one: 骗, 偷, 闹, 管. The tone is angry, so use it with care."
+  ],
+  "examples": [
+   {
+    "zh": "到现在为止，一切都很顺利。",
+    "en": "Up to now, everything has gone smoothly."
+   },
+   {
+    "zh": "今天的课就到这里为止。",
+    "en": "That is all for today's lesson."
+   },
+   {
+    "zh": "你怎么骗到我头上来了？",
+    "en": "How dare you cheat me, of all people?"
+   }
+  ],
+  "mistakes": [
+   "到 … 为止 looks back from an end point. For \"until tomorrow\" in the future, 到明天 alone is often enough.",
+   "Don't leave out 来了 in X到Y头上来了. It carries the \"how dare you\" feeling."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "到目前为止，我们还没有收到答复。",
+    "en": "Up to now, we have not received a reply.",
+    "blank": "为止",
+    "explain": "到 … 为止."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Up to yesterday, one hundred people had signed up?",
+    "options": [
+     "到昨天为止，已经有一百人报名。",
+     "到为止昨天，已经有一百人报名。"
+    ],
+    "correct": 0,
+    "zh": "到昨天为止，已经有一百人报名。",
+    "en": "Up to yesterday, one hundred people had signed up.",
+    "explain": "The time goes between 到 and 为止."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: He even dared to cheat my younger sister?",
+    "options": [
+     "他竟然骗到我妹妹头上来了。",
+     "他竟然骗我妹妹到头上来了。"
+    ],
+    "correct": 0,
+    "zh": "他竟然骗到我妹妹头上来了。",
+    "en": "He even dared to cheat my younger sister!",
+    "explain": "verb + 到 + person + 头上来了."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Who are you to boss me around?",
+    "options": [
+     "你怎么管到我头上来了？",
+     "你怎么管我到头上来了？"
+    ],
+    "correct": 0,
+    "zh": "你怎么管到我头上来了？",
+    "en": "Who are you to boss me around?",
+    "explain": "管到我头上来了."
+   },
+   {
+    "t": "cloze",
+    "zh": "会议就开到这里为止。",
+    "en": "The meeting ends here.",
+    "blank": "为止",
+    "explain": "到这里为止."
+   }
+  ]
+ },
+ {
+  "id": "haoni6",
+  "title": "好你个X, 看把…X得 and 看你X的: teasing and scolding",
+  "covers": [
+   53,
+   54,
+   55
+  ],
+  "formula": [
+   "*好你个 / 看把 / 看你",
+   "Person / word",
+   "*得 / 的"
+  ],
+  "explain": [
+   "好你个X is \"You, you X!\" It pretends to be angry, or really is: 好你个小李，又骗我！ X is a name or a word for the person.",
+   "看把 + person + X得 or 瞧把 + person + X得 says \"just look how X it makes someone\": 看把他高兴得 \"Just look how happy he is!\" The sentence stops at 得.",
+   "看你X的 or 瞧他X的 is \"just look at you, so X\": 看你急的 \"Look at you, in such a hurry\". It scolds gently.",
+   "All three are spoken and only for family, friends and children."
+  ],
+  "examples": [
+   {
+    "zh": "好你个小明，又骗我！",
+    "en": "You, Xiaoming! You've fooled me again!"
+   },
+   {
+    "zh": "看把孩子高兴得！",
+    "en": "Just look how happy the child is!"
+   },
+   {
+    "zh": "看你急的，还早呢。",
+    "en": "Look at you, in such a hurry; it's still early."
+   },
+   {
+    "zh": "瞧他得意的！",
+    "en": "Just look at him, so pleased with himself!"
+   }
+  ],
+  "mistakes": [
+   "Write 得 after 看把…, and 的 after 看你…: 看把他急得, 看你急的.",
+   "好你个 is not praise. 好 here is a sign of anger or teasing."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: You thief, you still want to run?",
+    "options": [
+     "好你个小偷，还想跑！",
+     "好个你小偷，还想跑！"
+    ],
+    "correct": 0,
+    "zh": "好你个小偷，还想跑！",
+    "en": "You thief, you still want to run!",
+    "explain": "好你个 + word."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Just look how tired she is?",
+    "options": [
+     "瞧把她累得！",
+     "瞧累把她得！"
+    ],
+    "correct": 0,
+    "zh": "瞧把她累得！",
+    "en": "Just look how tired she is!",
+    "explain": "瞧把 + person + adjective + 得."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Look at you, so thin; eat a bit more?",
+    "options": [
+     "瞧你瘦的，多吃一点儿。",
+     "你瞧瘦的，多吃一点儿。"
+    ],
+    "correct": 0,
+    "zh": "瞧你瘦的，多吃一点儿。",
+    "en": "Look at you, so thin; eat a bit more.",
+    "explain": "瞧你 + adjective + 的."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: You cheat, give me my money back?",
+    "options": [
+     "好你个骗子，把钱还给我！",
+     "你好个骗子，把钱还给我！"
+    ],
+    "correct": 0,
+    "zh": "好你个骗子，把钱还给我！",
+    "en": "You cheat, give me my money back!",
+    "explain": "好你个 + word."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Look how frightened you are; it's all right now?",
+    "options": [
+     "看把你吓得，没事了。",
+     "看你把吓得，没事了。"
+    ],
+    "correct": 0,
+    "zh": "看把你吓得，没事了。",
+    "en": "Look how frightened you are; it's all right now.",
+    "explain": "看把 + person."
+   }
+  ]
+ },
+ {
+  "id": "buyi6",
+  "title": "不X不…一X…, 早不X晚不Y and 这也不X那也不Y: contrast and complaint",
+  "covers": [
+   56,
+   57,
+   58
+  ],
+  "formula": [
+   "*不X不 / 早不X / 这也不X",
+   "*一X / 晚不X / 那也不Y"
+  ],
+  "explain": [
+   "不X不知道，一X吓一跳 says you find out something surprising only when you do X: 不看不知道，一看吓一跳 \"You don't know until you look, and then you get a shock\".",
+   "早不X，晚不X complains about bad timing: 你早不来，晚不来，我要走了你才来 \"Of all the times to come, you come just when I am leaving\".",
+   "这也不X，那也不Y complains that nothing is good enough: 这也不吃，那也不吃 \"won't eat this and won't eat that\".",
+   "In the last two frames the two verbs are usually the same."
+  ],
+  "examples": [
+   {
+    "zh": "不看不知道，一看吓一跳。",
+    "en": "You don't know until you look, and then you get a shock."
+   },
+   {
+    "zh": "你早不说，晚不说，现在才说！",
+    "en": "Of all the times to say it, you only say it now!"
+   },
+   {
+    "zh": "他这也不吃，那也不吃。",
+    "en": "He won't eat this and won't eat that."
+   }
+  ],
+  "mistakes": [
+   "早不X，晚不X needs a second part that gives the bad moment, often with 才.",
+   "这也不X那也不Y is a complaint about a person, not a list. To list what you don't eat, say 我不吃鱼，也不吃肉."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: You don't know until you ask; only then do you understand?",
+    "options": [
+     "不问不知道，一问才明白。",
+     "不知道不问，一问才明白。"
+    ],
+    "correct": 0,
+    "zh": "不问不知道，一问才明白。",
+    "en": "You don't know until you ask; only then do you understand.",
+    "explain": "不X不…，一X…."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Of all the times for the phone to break, it broke today?",
+    "options": [
+     "手机早不坏，晚不坏，今天坏了。",
+     "手机不早坏，不晚坏，今天坏了。"
+    ],
+    "correct": 0,
+    "zh": "手机早不坏，晚不坏，今天坏了。",
+    "en": "Of all the times for the phone to break, it broke today.",
+    "explain": "早不X，晚不X."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: You won't buy this and you won't buy that; what did you come for?",
+    "options": [
+     "你这也不买，那也不买，来干什么？",
+     "你也这不买，也那不买，来干什么？"
+    ],
+    "correct": 0,
+    "zh": "你这也不买，那也不买，来干什么？",
+    "en": "You won't buy this and you won't buy that; what did you come for?",
+    "explain": "这也不X，那也不X."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: You don't know until you try it, and it's really delicious?",
+    "options": [
+     "不试不知道，一试真好吃。",
+     "不试不知道，试一真好吃。"
+    ],
+    "correct": 0,
+    "zh": "不试不知道，一试真好吃。",
+    "en": "You don't know until you try it, and it's really delicious.",
+    "explain": "一 + the same verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Of all the times to rain, it rains just when I go out?",
+    "options": [
+     "雨早不下，晚不下，我一出门就下。",
+     "雨早下不，晚下不，我一出门就下。"
+    ],
+    "correct": 0,
+    "zh": "雨早不下，晚不下，我一出门就下。",
+    "en": "Of all the times to rain, it rains just when I go out.",
+    "explain": "早不下，晚不下."
+   }
+  ]
+ },
+ {
+  "id": "fangzhe6",
+  "title": "放着X不Y, X了就X了 and X归X，Y归Y: choices and limits",
+  "covers": [
+   59,
+   60,
+   61
+  ],
+  "formula": [
+   "*放着 / X了就X了 / X归X",
+   "Thing",
+   "*不 / ，"
+  ],
+  "explain": [
+   "放着 X 不 Y says someone leaves a good thing unused: 放着好工作不做 \"to have a good job and not do it\". It usually criticises.",
+   "X了就X了 accepts what has happened: 丢了就丢了，别难过 \"It's lost, so it's lost; don't be sad\". You can add 没什么 or 有什么关系.",
+   "X归X，Y归Y keeps two things apart: 朋友归朋友，生意归生意 \"Friendship is friendship and business is business\".",
+   "归 here means \"belong to its own side\". X and Y can be nouns or verbs: 说归说，做归做 \"Saying is one thing, doing is another\"."
+  ],
+  "examples": [
+   {
+    "zh": "他放着好日子不过，去山里住。",
+    "en": "He had a good life but left it to live in the mountains."
+   },
+   {
+    "zh": "丢了就丢了，别难过。",
+    "en": "It's lost, so it's lost; don't be sad."
+   },
+   {
+    "zh": "朋友归朋友，生意归生意。",
+    "en": "Friendship is friendship, and business is business."
+   }
+  ],
+  "mistakes": [
+   "In X了就X了 the verb must be the same both times: 买了就买了.",
+   "X归X，Y归Y always has both halves, or the second half says 可是…: 吵归吵，感情还是很好."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: You have a car; why did you walk here instead of taking it?",
+    "options": [
+     "你怎么放着车不坐，走路来？",
+     "你怎么放着不坐车，走路来？"
+    ],
+    "correct": 0,
+    "zh": "你怎么放着车不坐，走路来？",
+    "en": "You have a car; why did you walk here instead of taking it?",
+    "explain": "放着 + thing + 不 + verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: You have bought it, so that's that; don't regret it?",
+    "options": [
+     "买了就买了，别后悔。",
+     "买就买了了，别后悔。"
+    ],
+    "correct": 0,
+    "zh": "买了就买了，别后悔。",
+    "en": "You have bought it, so that's that; don't regret it.",
+    "explain": "X了就X了."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Work is work, and life is life?",
+    "options": [
+     "工作归工作，生活归生活。",
+     "归工作工作，归生活生活。"
+    ],
+    "correct": 0,
+    "zh": "工作归工作，生活归生活。",
+    "en": "Work is work, and life is life.",
+    "explain": "X归X，Y归Y."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: He could go to university, but he did not; he opened a restaurant?",
+    "options": [
+     "他放着大学不上，去开饭馆。",
+     "他放着不上大学，去开饭馆。"
+    ],
+    "correct": 0,
+    "zh": "他放着大学不上，去开饭馆。",
+    "en": "He could go to university, but he did not; he opened a restaurant.",
+    "explain": "放着 + thing + 不 + verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: We lost, so we lost; let's try again next time?",
+    "options": [
+     "输了就输了，下次再来。",
+     "输了就下次，输了再来。"
+    ],
+    "correct": 0,
+    "zh": "输了就输了，下次再来。",
+    "en": "We lost, so we lost; let's try again next time.",
+    "explain": "X了就X了."
+   }
+  ]
+ },
+ {
+  "id": "toule6",
+  "title": "透了 and more 把: completely, and things that do it to you",
+  "covers": [
+   62,
+   63,
+   64
+  ],
+  "formula": [
+   "Subject",
+   "*把",
+   "Object",
+   "Verb / adjective + *透了"
+  ],
+  "explain": [
+   "透了 after an adjective or verb means \"completely, thoroughly\": 湿透了 \"soaked through\", 坏透了 \"rotten through and through\", 糟透了 \"awful\".",
+   "透了 usually goes with bad things, or with being wet, ripe or cooked. Don't use it for praise: 好透了 is rare.",
+   "In 把 sentences the subject can be a thing or an event that causes the change: 这件事把他急坏了 \"This made him terribly worried\"; 大雨把路淹了 \"The heavy rain flooded the road\".",
+   "The noun after 把 can also be the one that does the action, when something happens to them: 别把孩子冻着了 \"Don't let the child get cold\". It shows regret or care."
+  ],
+  "examples": [
+   {
+    "zh": "我的衣服都湿透了。",
+    "en": "My clothes are soaked through."
+   },
+   {
+    "zh": "这个苹果熟透了。",
+    "en": "This apple is completely ripe."
+   },
+   {
+    "zh": "这件事把他急坏了。",
+    "en": "This made him terribly worried."
+   },
+   {
+    "zh": "一场大雨把路淹了。",
+    "en": "A heavy rain flooded the road."
+   },
+   {
+    "zh": "多穿一点儿，别把孩子冻着了。",
+    "en": "Put more clothes on him; don't let the child get cold."
+   }
+  ],
+  "mistakes": [
+   "Don't add 很 or 非常: 非常湿透了 is wrong.",
+   "A 把 sentence still needs something after the verb: 这件事把他急 is not finished; say 急坏了 or 急哭了."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: What he said completely broke my heart?",
+    "options": [
+     "他的话伤透了我的心。",
+     "他的话透伤了我的心。"
+    ],
+    "correct": 0,
+    "zh": "他的话伤透了我的心。",
+    "en": "What he said completely broke my heart.",
+    "explain": "verb + 透了."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: It is completely dark already?",
+    "options": [
+     "天已经黑透了。",
+     "天已经透黑了。"
+    ],
+    "correct": 0,
+    "zh": "天已经黑透了。",
+    "en": "It is completely dark already.",
+    "explain": "adjective + 透了."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: This news made everyone terribly happy?",
+    "options": [
+     "这个消息把大家高兴坏了。",
+     "这个消息大家把高兴坏了。"
+    ],
+    "correct": 0,
+    "zh": "这个消息把大家高兴坏了。",
+    "en": "This news made everyone terribly happy.",
+    "explain": "thing + 把 + person + result."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Walking all day wore me out?",
+    "options": [
+     "走了一天，把我累坏了。",
+     "走了一天，把累坏了我。"
+    ],
+    "correct": 0,
+    "zh": "走了一天，把我累坏了。",
+    "en": "Walking all day wore me out.",
+    "explain": "把 + person + result."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: A strong wind blew the door open?",
+    "options": [
+     "一阵大风把门吹开了。",
+     "一阵大风门把吹开了。"
+    ],
+    "correct": 0,
+    "zh": "一阵大风把门吹开了。",
+    "en": "A strong wind blew the door open.",
+    "explain": "wind + 把 + door + result."
+   }
+  ]
+ },
+ {
+  "id": "yaome6",
+  "title": "一时…一时… and 要么…要么…: now this, now that; either or",
+  "covers": [
+   65,
+   66
+  ],
+  "formula": [
+   "*一时 / 要么",
+   "A",
+   "，*一时 / 要么",
+   "B"
+  ],
+  "explain": [
+   "一时 … 一时 … means \"now … now …\". A state keeps changing: 天气一时冷，一时热 \"The weather is cold one moment and hot the next\". In speech 一会儿…一会儿… is more common.",
+   "要么 … 要么 … gives two choices and nothing else: 要么你去，要么我去 \"Either you go or I go\".",
+   "要么 can also come once, with a suggestion: 要么我们明天去吧 \"Or let's go tomorrow\".",
+   "或者 … 或者 … lists what is possible; 要么 … 要么 … pushes for a choice."
+  ],
+  "examples": [
+   {
+    "zh": "他的心情一时好，一时坏。",
+    "en": "His mood is good one moment and bad the next."
+   },
+   {
+    "zh": "要么你去，要么我去。",
+    "en": "Either you go or I go."
+   },
+   {
+    "zh": "周末他要么看书，要么运动。",
+    "en": "At the weekend he either reads or exercises."
+   }
+  ],
+  "mistakes": [
+   "要么 is not for a question. To ask \"tea or coffee?\", use 还是.",
+   "Both halves need 一时. One 一时 alone means \"for the moment\"."
+  ],
+  "q": [
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The patient is awake one moment and asleep the next?",
+    "options": [
+     "病人一时清醒，一时睡着。",
+     "病人一时清醒，睡着一时。"
+    ],
+    "correct": 0,
+    "zh": "病人一时清醒，一时睡着。",
+    "en": "The patient is awake one moment and asleep the next.",
+    "explain": "一时 comes before each state."
+   },
+   {
+    "t": "order",
+    "zh": "要么坐火车，要么坐飞机。",
+    "en": "Either take the train or take the plane.",
+    "explain": "要么 begins each half."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Either do it now or don't do it at all?",
+    "options": [
+     "要么现在做，要么别做了。",
+     "现在要么做，别做了要么。"
+    ],
+    "correct": 0,
+    "zh": "要么现在做，要么别做了。",
+    "en": "Either do it now or don't do it at all.",
+    "explain": "要么 begins each half."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: He is warm one moment and cold the next?",
+    "options": [
+     "他的态度一时热情，一时冷淡。",
+     "他的态度热情一时，冷淡一时。"
+    ],
+    "correct": 0,
+    "zh": "他的态度一时热情，一时冷淡。",
+    "en": "He is warm one moment and cold the next.",
+    "explain": "一时 + state, twice."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The weather in the mountains is sunny one moment and rainy the next?",
+    "options": [
+     "山里的天气一时晴，一时雨。",
+     "山里的天气一时晴雨，一时。"
+    ],
+    "correct": 0,
+    "zh": "山里的天气一时晴，一时雨。",
+    "en": "The weather in the mountains is sunny one moment and rainy the next.",
+    "explain": "一时…，一时…."
+   }
+  ]
+ },
+ {
+  "id": "sui6",
+  "title": "虽…但… and 就算…也…: although, and even if",
+  "covers": [
+   67,
+   68
+  ],
+  "formula": [
+   "*虽 / 就算",
+   "A",
+   "*但 / 却 / 也",
+   "B"
+  ],
+  "explain": [
+   "虽 is the short, written 虽然. It comes after the subject, often before one short word: 他虽年轻，但很有经验 \"Although he is young, he has a lot of experience\".",
+   "The second half takes 但, 可, 却 or 也. 却 comes after its subject: 房间虽小，却很干净.",
+   "就算 … 也 … means \"even if\". It is spoken, the same as 即使 … 也 …: 就算下雨，我也去 \"Even if it rains, I'll go\".",
+   "The first half can be something unreal or something extreme; the second half does not change."
+  ],
+  "examples": [
+   {
+    "zh": "他虽年轻，但很有经验。",
+    "en": "Although he is young, he has a lot of experience."
+   },
+   {
+    "zh": "房间虽小，却很干净。",
+    "en": "Although the room is small, it is very clean."
+   },
+   {
+    "zh": "就算下雨，我也要去。",
+    "en": "Even if it rains, I will go."
+   },
+   {
+    "zh": "就算你不说，我也知道。",
+    "en": "Even if you don't say it, I know."
+   }
+  ],
+  "mistakes": [
+   "虽 can't stand before the subject: 虽他年轻 is wrong. 虽然他年轻 is fine.",
+   "就算 is \"even if\", not \"although\". For a fact, use 虽然."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "路虽远，但风景很美。",
+    "en": "Although the road is long, the scenery is beautiful.",
+    "blank": "虽",
+    "explain": "subject + 虽 + adjective."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Although this book is old, it is very useful?",
+    "options": [
+     "这本书虽旧，却很有用。",
+     "虽这本书旧，却很有用。"
+    ],
+    "correct": 0,
+    "zh": "这本书虽旧，却很有用。",
+    "en": "Although this book is old, it is very useful.",
+    "explain": "虽 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "就算再忙，也要按时吃饭。",
+    "en": "Even if you are very busy, you must eat on time.",
+    "blank": "就算",
+    "explain": "就算…，也…."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Even if I fail, I won't regret it?",
+    "options": [
+     "就算失败了，我也不后悔。",
+     "就算失败了，也我不后悔。"
+    ],
+    "correct": 0,
+    "zh": "就算失败了，我也不后悔。",
+    "en": "Even if I fail, I won't regret it.",
+    "explain": "也 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "他虽累，但很高兴。",
+    "en": "Although he is tired, he is happy.",
+    "blank": "虽",
+    "explain": "虽 + adjective."
+   }
+  ]
+ },
+ {
+  "id": "fanshi6",
+  "title": "凡是…都… and 除非: every, only if, unless",
+  "covers": [
+   69,
+   70,
+   71
+  ],
+  "formula": [
+   "*凡是 / 除非",
+   "A",
+   "，*都 / 才 / 否则",
+   "B"
+  ],
+  "explain": [
+   "凡是 … 都 … means \"every … without exception\": 凡是学生都可以参加 \"All students can take part\". What follows 凡是 is the group; 都 is needed.",
+   "除非 … 才 … means \"only if\": 除非你去，我才去 \"I'll go only if you go\". The condition is the only one that works.",
+   "除非 … 否则 / 不然 … means \"unless … otherwise …\": 除非你去，否则我不去 \"Unless you go, I won't go\". The two ways say the same thing from two sides.",
+   "除非 can also come second: 我不去，除非你去 \"I won't go unless you go\"."
+  ],
+  "examples": [
+   {
+    "zh": "凡是去过那里的人都说好。",
+    "en": "Everyone who has been there says it is good."
+   },
+   {
+    "zh": "除非你去，我才去。",
+    "en": "I will go only if you go."
+   },
+   {
+    "zh": "除非下大雨，否则比赛不会取消。",
+    "en": "Unless it rains heavily, the match won't be cancelled."
+   }
+  ],
+  "mistakes": [
+   "After 除非…才… comes what will happen; after 除非…否则… comes what will happen if the condition fails.",
+   "凡是 is for a whole group. For one person or one time, don't use it."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "凡是他写的书，我都读过。",
+    "en": "I have read every book he has written.",
+    "blank": "凡是",
+    "explain": "凡是…都…."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: All new students have to take the exam?",
+    "options": [
+     "凡是新学生都要参加考试。",
+     "都凡是新学生要参加考试。"
+    ],
+    "correct": 0,
+    "zh": "凡是新学生都要参加考试。",
+    "en": "All new students have to take the exam.",
+    "explain": "凡是 + group + 都."
+   },
+   {
+    "t": "cloze",
+    "zh": "除非你道歉，她才会原谅你。",
+    "en": "She will forgive you only if you apologise.",
+    "blank": "除非",
+    "explain": "除非…，才…."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: I go travelling only if I have time?",
+    "options": [
+     "除非有时间，我才去旅行。",
+     "才有时间，我除非去旅行。"
+    ],
+    "correct": 0,
+    "zh": "除非有时间，我才去旅行。",
+    "en": "I go travelling only if I have time.",
+    "explain": "除非 + condition."
+   },
+   {
+    "t": "cloze",
+    "zh": "除非有急事，否则别给他打电话。",
+    "en": "Unless it is urgent, don't call him.",
+    "blank": "否则",
+    "explain": "除非…，否则…."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Unless you work hard, you won't succeed?",
+    "options": [
+     "除非你努力，否则不会成功。",
+     "否则你努力，除非不会成功。"
+    ],
+    "correct": 0,
+    "zh": "除非你努力，否则不会成功。",
+    "en": "Unless you work hard, you won't succeed.",
+    "explain": "除非 + condition, 否则 + result."
+   }
+  ]
+ },
+ {
+  "id": "yuqi6",
+  "title": "与其…不如… and 之所以…是因为…: better to, and the reason why",
+  "covers": [
+   72,
+   73
+  ],
+  "formula": [
+   "*与其 / 之所以",
+   "A",
+   "，*不如 / 是因为",
+   "B"
+  ],
+  "explain": [
+   "与其 A，不如 B compares two choices and picks B: 与其等他，不如自己去 \"Rather than wait for him, better go yourself\".",
+   "A is the choice you turn down and B is the one you recommend, so the order matters. 还不如 and 倒不如 are stronger.",
+   "之所以 A，是因为 B gives the result first and then stresses the reason: 我之所以学汉语，是因为喜欢中国文化 \"The reason why I study Chinese is that I like Chinese culture\".",
+   "之所以 comes after the subject. The result is already known; the news is in 是因为."
+  ],
+  "examples": [
+   {
+    "zh": "与其等他，不如我们先走。",
+    "en": "Rather than wait for him, we had better leave first."
+   },
+   {
+    "zh": "与其后悔，不如现在开始努力。",
+    "en": "Rather than regret it, better start working hard now."
+   },
+   {
+    "zh": "他之所以成功，是因为很努力。",
+    "en": "The reason why he succeeded is that he works hard."
+   }
+  ],
+  "mistakes": [
+   "Don't swap the halves: 与其自己去，不如等他 recommends waiting.",
+   "之所以 needs 是因为 or 是为了 in the second half, not 所以."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "与其买便宜的，不如买质量好的。",
+    "en": "Rather than buy a cheap one, better buy a good quality one.",
+    "blank": "与其",
+    "explain": "与其 A，不如 B."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Rather than take a taxi, better take the subway?",
+    "options": [
+     "与其打车，不如坐地铁。",
+     "不如打车，与其坐地铁。"
+    ],
+    "correct": 0,
+    "zh": "与其打车，不如坐地铁。",
+    "en": "Rather than take a taxi, better take the subway.",
+    "explain": "B, the better one, comes after 不如."
+   },
+   {
+    "t": "cloze",
+    "zh": "我之所以来晚了，是因为路上堵车。",
+    "en": "The reason why I came late is that there was a traffic jam.",
+    "blank": "之所以",
+    "explain": "之所以…，是因为…."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The reason why she is angry is that you forgot her birthday?",
+    "options": [
+     "她之所以生气，是因为你忘了她的生日。",
+     "之所以她生气，是因为你忘了她的生日。"
+    ],
+    "correct": 0,
+    "zh": "她之所以生气，是因为你忘了她的生日。",
+    "en": "The reason why she is angry is that you forgot her birthday.",
+    "explain": "之所以 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "与其抱怨，不如想想办法。",
+    "en": "Rather than complain, better think of a way.",
+    "blank": "不如",
+    "explain": "与其 A，不如 B."
+   }
+  ]
+ },
+ {
+  "id": "newmean6",
+  "title": "Words you know, with a new meaning: 成, 则, 冲 and 尽",
+  "covers": [
+   74,
+   75,
+   76,
+   77
+  ],
+  "formula": [
+   "*成 / 则 / 冲 / 尽"
+  ],
+  "explain": [
+   "成 after a number means \"tenth\": 三成 is 30 per cent, 八成新 is \"eighty per cent new\".",
+   "则 is written and means \"then, whereas\". It comes after the second subject and shows a contrast: 南方多雨，北方则比较干 \"The south is rainy, whereas the north is rather dry\".",
+   "冲 (chòng) means \"facing, towards\": 他冲我笑 \"He smiled at me\". It is spoken; 向 and 对 are neutral.",
+   "尽 (jìn) is \"to use up, to do all you can\": 尽全力, 想尽办法."
+  ],
+  "examples": [
+   {
+    "zh": "这辆自行车有八成新。",
+    "en": "This bike is eighty per cent new."
+   },
+   {
+    "zh": "哥哥喜欢运动，弟弟则喜欢看书。",
+    "en": "The elder brother likes sports, whereas the younger brother likes reading."
+   },
+   {
+    "zh": "她冲我点了点头。",
+    "en": "She nodded at me."
+   },
+   {
+    "zh": "我们会尽全力帮助你。",
+    "en": "We will do everything we can to help you."
+   }
+  ],
+  "mistakes": [
+   "则 comes after the subject: 弟弟则喜欢, not 则弟弟喜欢.",
+   "尽量 and 尽快 are read jǐn, but 尽全力 and 尽力 are read jìn."
+  ],
+  "q": [
+   {
+    "t": "order",
+    "zh": "今年的价格低了两成。",
+    "en": "This year's price is two tenths lower.",
+    "explain": "verb + 了 + number + 成."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Of the people taking part, sixty per cent are girls?",
+    "options": [
+     "参加的人里，六成是女生。",
+     "参加的人里，成六是女生。"
+    ],
+    "correct": 0,
+    "zh": "参加的人里，六成是女生。",
+    "en": "Of the people taking part, sixty per cent are girls.",
+    "explain": "number + 成."
+   },
+   {
+    "t": "cloze",
+    "zh": "城里很热闹，这里则很安静。",
+    "en": "The city is lively, whereas it is very quiet here.",
+    "blank": "则",
+    "explain": "second subject + 则."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: Summer is rainy, whereas winter is very dry?",
+    "options": [
+     "夏天多雨，冬天则很干燥。",
+     "夏天多雨，则冬天很干燥。"
+    ],
+    "correct": 0,
+    "zh": "夏天多雨，冬天则很干燥。",
+    "en": "Summer is rainy, whereas winter is very dry.",
+    "explain": "则 comes after the subject."
+   },
+   {
+    "t": "cloze",
+    "zh": "有话好好说，别冲我喊。",
+    "en": "Say it nicely; don't shout at me.",
+    "blank": "冲",
+    "explain": "冲 + person + verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: The child came running towards his mother?",
+    "options": [
+     "孩子冲妈妈跑过来。",
+     "孩子跑过来冲妈妈。"
+    ],
+    "correct": 0,
+    "zh": "孩子冲妈妈跑过来。",
+    "en": "The child came running towards his mother.",
+    "explain": "冲 + person goes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "医生尽了最大的努力。",
+    "en": "The doctors made the greatest effort.",
+    "blank": "尽",
+    "explain": "尽 + 努力."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: He tried every way to solve the problem?",
+    "options": [
+     "他想尽办法解决问题。",
+     "他想办法尽解决问题。"
+    ],
+    "correct": 0,
+    "zh": "他想尽办法解决问题。",
+    "en": "He tried every way to solve the problem.",
+    "explain": "想尽 + 办法."
+   }
+  ]
+ },
+ {
+  "id": "xie6",
+  "title": "加以, 得以, 足以 and 未: verbs of written Chinese",
+  "covers": [
+   78,
+   79,
+   80
+  ],
+  "formula": [
+   "Subject",
+   "*加以 / 得以 / 足以 / 未",
+   "Verb"
+  ],
+  "explain": [
+   "加以 goes before a two-character verb and adds only a formal tone: 加以解决 = 解决. The object comes earlier, often with 对: 对问题加以分析.",
+   "得以 means \"was able to, thanks to\": 在大家的帮助下，工程得以完成 \"With everyone's help, the project could be finished\".",
+   "足以 means \"is enough to\": 这足以证明他是对的 \"This is enough to prove that he is right\". The negative is 不足以.",
+   "未 is the written 没 or 还没: 未完成 \"not finished\", 还未 \"not yet\"."
+  ],
+  "examples": [
+   {
+    "zh": "这个问题应该加以解决。",
+    "en": "This problem should be solved."
+   },
+   {
+    "zh": "在朋友的帮助下，计划得以实现。",
+    "en": "With his friends' help, the plan was able to be carried out."
+   },
+   {
+    "zh": "这些数据足以说明问题。",
+    "en": "These figures are enough to show the problem."
+   },
+   {
+    "zh": "这项工作还未完成。",
+    "en": "This work is not finished yet."
+   }
+  ],
+  "mistakes": [
+   "加以 can't take a one-character verb: 加以改 is wrong; say 加以改正.",
+   "These words belong in writing. In speech, 这个问题应该解决 and 还没完成 are natural."
+  ],
+  "q": [
+   {
+    "t": "cloze",
+    "zh": "错误应该及时加以改正。",
+    "en": "Mistakes should be corrected in time.",
+    "blank": "加以",
+    "explain": "加以 + two-character verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: We need to analyse these data?",
+    "options": [
+     "我们要对这些数据加以分析。",
+     "我们要加以对这些数据分析。"
+    ],
+    "correct": 0,
+    "zh": "我们要对这些数据加以分析。",
+    "en": "We need to analyse these data.",
+    "explain": "对 + thing + 加以 + verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "这一点足以证明他是对的。",
+    "en": "This point is enough to prove that he is right.",
+    "blank": "足以",
+    "explain": "足以 + verb."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: With the doctors' help, he was able to recover?",
+    "options": [
+     "在医生的帮助下，他得以恢复健康。",
+     "得以在医生的帮助下，他恢复健康。"
+    ],
+    "correct": 0,
+    "zh": "在医生的帮助下，他得以恢复健康。",
+    "en": "With the doctors' help, he was able to recover.",
+    "explain": "得以 comes before the verb."
+   },
+   {
+    "t": "cloze",
+    "zh": "会议时间未定。",
+    "en": "The time of the meeting is not decided.",
+    "blank": "未",
+    "explain": "未 = 没, written."
+   },
+   {
+    "t": "mc",
+    "prompt": "Which sentence says: He has not answered my question yet?",
+    "options": [
+     "他还未回答我的问题。",
+     "他未还回答我的问题。"
+    ],
+    "correct": 0,
+    "zh": "他还未回答我的问题。",
+    "en": "He has not answered my question yet.",
+    "explain": "还 + 未 + verb."
+   }
+  ]
+ }
+]

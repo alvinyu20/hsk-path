@@ -11,9 +11,9 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   const url = 'http://127.0.0.1:' + server.address().port + '/';
   const browser = await chromium.launch();
   const errors = [];
-  for (const lv of [1, 2, 3, 4, 5]) {
+  for (const lv of [1, 2, 3, 4, 5, 6]) {
     const ctx = await browser.newContext();
-    await ctx.addInitScript(() => { try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1: 1, 2: 1, 3: 1, 4: 1 })); } catch (e) {} });
+    await ctx.addInitScript(() => { try { localStorage.setItem('shanlu-passed', JSON.stringify({ 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 })); } catch (e) {} });
     const page = await ctx.newPage(); page.on('pageerror', e => errors.push('HSK ' + lv + ': ' + e.message));
     await page.goto(url + '?level=' + lv); await page.waitForSelector('.app');
     const res = await page.evaluate((lv) => {

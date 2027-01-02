@@ -373,6 +373,126 @@
     "根"
    ],
    "means": "束 is for a bunch of flowers: 一束花."
+  },
+  {
+   "zh": "串",
+   "lv": 6,
+   "near": [
+    "条",
+    "根",
+    "束"
+   ],
+   "means": "串 is for things on a string or a stick, or a bunch: 一串葡萄, 一串钥匙."
+  },
+  {
+   "zh": "滴",
+   "lv": 6,
+   "near": [
+    "颗",
+    "片",
+    "杯"
+   ],
+   "means": "滴 is a drop of something: 一滴水, 一滴眼泪."
+  },
+  {
+   "zh": "枝",
+   "lv": 6,
+   "near": [
+    "根",
+    "朵",
+    "棵"
+   ],
+   "means": "枝 is for a flower on its stem, and for pens: 一枝花, 一枝笔."
+  },
+  {
+   "zh": "卷",
+   "lv": 6,
+   "near": [
+    "张",
+    "本",
+    "片"
+   ],
+   "means": "卷 is a roll: 一卷纸."
+  },
+  {
+   "zh": "番",
+   "lv": 6,
+   "near": [
+    "场",
+    "篇",
+    "层"
+   ],
+   "means": "番 is for an effort, a talk or a time that is long or serious: 一番努力, 一番话."
+  },
+  {
+   "zh": "粒",
+   "lv": 6,
+   "near": [
+    "颗",
+    "块",
+    "片"
+   ],
+   "means": "粒 is for very small round things: 一粒米, 一粒沙子."
+  },
+  {
+   "zh": "株",
+   "lv": 6,
+   "near": [
+    "棵",
+    "朵",
+    "枝"
+   ],
+   "means": "株 is the written measure word for plants: 一株植物."
+  },
+  {
+   "zh": "栋",
+   "lv": 6,
+   "near": [
+    "座",
+    "间",
+    "层"
+   ],
+   "means": "栋 is for whole buildings: 一栋楼."
+  },
+  {
+   "zh": "艘",
+   "lv": 6,
+   "near": [
+    "辆",
+    "架",
+    "条"
+   ],
+   "means": "艘 is for ships: 一艘船."
+  },
+  {
+   "zh": "顶",
+   "lv": 6,
+   "near": [
+    "件",
+    "条",
+    "双"
+   ],
+   "means": "顶 is for hats: 一顶帽子."
+  },
+  {
+   "zh": "壶",
+   "lv": 6,
+   "near": [
+    "杯",
+    "碗",
+    "盘"
+   ],
+   "means": "壶 is a pot of something: 一壶茶."
+  },
+  {
+   "zh": "盘",
+   "lv": 6,
+   "near": [
+    "碗",
+    "杯",
+    "壶"
+   ],
+   "means": "盘 is a plate of something: 一盘菜."
   }
  ],
  "cards": [
@@ -780,6 +900,119 @@
    "lv": 5,
    "zh": "一[套]书",
    "en": "a set of books"
+  },
+  {
+   "lv": 6,
+   "zh": "一[串]葡萄",
+   "en": "a bunch of grapes"
+  },
+  {
+   "lv": 6,
+   "zh": "一[串]钥匙",
+   "en": "a bunch of keys",
+   "also": [
+    "把"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[滴]水",
+   "en": "a drop of water"
+  },
+  {
+   "lv": 6,
+   "zh": "一[滴]眼泪",
+   "en": "a tear"
+  },
+  {
+   "lv": 6,
+   "zh": "一[枝]花",
+   "en": "a flower on its stem",
+   "also": [
+    "朵",
+    "束"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[卷]纸",
+   "en": "a roll of paper",
+   "also": [
+    "张"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[番]努力",
+   "en": "a great effort"
+  },
+  {
+   "lv": 6,
+   "zh": "一[粒]米",
+   "en": "a grain of rice",
+   "also": [
+    "颗"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[粒]沙子",
+   "en": "a grain of sand",
+   "also": [
+    "颗"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[株]植物",
+   "en": "a plant",
+   "also": [
+    "棵"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[栋]楼",
+   "en": "a building",
+   "also": [
+    "座",
+    "层"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[艘]船",
+   "en": "a ship",
+   "also": [
+    "条"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[顶]帽子",
+   "en": "a hat"
+  },
+  {
+   "lv": 6,
+   "zh": "一[壶]茶",
+   "en": "a pot of tea",
+   "also": [
+    "杯"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[盘]菜",
+   "en": "a plate of food",
+   "also": [
+    "碗",
+    "道"
+   ]
+  },
+  {
+   "lv": 6,
+   "zh": "一[番]话",
+   "en": "a serious talk, some well-meant words"
   }
  ]
 }

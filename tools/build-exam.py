@@ -20,6 +20,13 @@ def mark_easy(out):
         if not part.startswith('L'):
             continue
         for e in items:
+            if isinstance(e, dict) and 'say' in e and 'qs' in e:      # HSK 6: one passage, several questions
+                text = ''.join(l['zh'] for l in e['say'])
+                for q in e['qs']:
+                    o = [x['zh'] for x in q['opts']]
+                    if o[0] in text and not any(x in text for x in o[1:]):
+                        q['ez'] = 1
+                continue
             if not (isinstance(e, dict) and 'say' in e and 'q' in e and isinstance(e.get('opts'), list)):
                 continue
             text = ''.join(l['zh'] for l in e['say'])
@@ -35,8 +42,8 @@ def die(m):
 
 LV = levelcfg.LEVEL
 eng = Engine(levelcfg.known())
-if LV in (3, 4, 5):
-    # the HSK 3, HSK 4 and HSK 5 banks are kept in three files (listening, reading, writing) so each stays readable
+if LV in (3, 4, 5, 6):
+    # the HSK 3 to HSK 6 banks are kept in three files (listening, reading, writing) so each stays readable
     src = {}
     for part in ('listening', 'reading', 'writing'):
         src.update(json.load(open(os.path.join(levelcfg.CONTENT, 'exam-%d-%s.json' % (LV, part)), encoding='utf-8')))
@@ -107,6 +114,19 @@ def free_writing(out, lv):
     if (out['W3'] or out['W4']) and (len(out['W3']) < (10 if lv == 4 else 6) or len(out['W4']) < 6):
         die('free writing needs at least %d W3 items and 6 W4 topics (or none of either)' % (10 if lv == 4 else 6))
     return dict(minutes=30 if lv == 4 else 40, min=least, story=80 if lv == 5 else 0) if out['W3'] else None
+
+
+def free_writing_l6(out):
+    """HSK 6: W3 a practical text (a letter, a notice; 150 characters or more), W4 an essay (300 or more)."""
+    for part, least in (('W3', 150), ('W4', 300)):
+        out[part] = []
+        for e in src.get(part, []):
+            if nhan(e['model']) < least:
+                die('%s model answer needs at least %d characters (%d): %s' % (part, least, nhan(e['model']), e['zh']))
+            out[part].append(dict(zh=e['zh'], py=py(e['zh']), en=e['en'], task=e['task'], tpy=py(e['task']), task_en=e['task_en'], model=e['model'], mpy=py(e['model']), model_en=e['model_en']))
+    if len(out['W3']) < 6 or len(out['W4']) < 6:
+        die('free writing needs at least 6 W3 tasks and 6 W4 topics')
+    return dict(minutes=55, min=300, prac=150)
 
 
 def build_l1():
@@ -478,6 +498,79 @@ def build_l5():
     print('wrote data/hsk5-exam.js: %d questions in the bank%s' % (n, (' (%d pending items %s)' % (N_PENDING, 'built in' if PENDING_IN else 'left out')) if N_PENDING else ''))
 
 
+def build_l6():
+    """HSK 6 (HSK 3.0, the level 6 test that starts in 2026): listening 8 + 20 + 12, reading 10 + 10 + 20, writing 2 (both marked by the AI).
+    L2, L3 and R3 are sets: one passage with four questions, all asked in the same sitting."""
+    out = {}
+    def opts4(o, w):
+        if len(o) != 4 or len(set(o)) != 4:
+            die('%s needs 4 different options: %s' % (w, o))
+        return [dict(zh=x, py=py(x)) for x in o]
+    def para_py(zh):
+        return ' '.join(py(x) for x in zh.split('\n'))
+    def qset(e, w):
+        if len(e['qs']) != 4:
+            die('%s needs 4 questions a set: %s' % (w, e['qs'][0]['q']['zh']))
+        return [dict(q=dict(zh=q['q']['zh'], py=py(q['q']['zh']), en=q['q']['en']), opts=opts4(q['opts'], w + ' ' + q['q']['zh'])) for q in e['qs']]
+    # L1: a short passage and four statements (the first is the one that agrees with it)
+    out['L1'] = [dict(say=say(e['say']), opts=opts4(e['opts'], 'L1')) for e in src['L1']]
+    # L2: a longer passage (one voice); L3: an interview (two voices)
+    for part, two in (('L2', False), ('L3', True)):
+        for e in src[part]:
+            if (len(e['say']) >= 6) != two:
+                die('%s: %s' % (part, 'an interview needs at least 6 lines' if two else 'a passage is one voice'))
+        out[part] = [dict(say=say(e['say']), qs=qset(e, part)) for e in src[part]]
+    # R1: a passage with five blanks, four words each (the first is right)
+    out['R1'] = []
+    for e in src['R1']:
+        if e['zh'].count('___') != 5 or len(e['blanks']) != 5:
+            die('R1 passage needs five blanks and five lists of words: ' + e['zh'][:20])
+        full = e['zh']
+        for b in e['blanks']:
+            if len(b) != 4 or len(set(b)) != 4:
+                die('R1 blank needs 4 different words: ' + str(b))
+            full = full.replace('___', b[0], 1)
+        out['R1'].append(dict(zh=e['zh'], full=full, py=py(full), en=e['en'], blanks=[[dict(zh=o, py=eng.word_py(o)) for o in b] for b in e['blanks']]))
+    # R2: a passage with five numbered gaps and six sentences: the first five fill the gaps in order, the sixth is left over
+    out['R2'] = []
+    for e in src['R2']:
+        if len(e['sents']) != 6 or len(set(e['sents'])) != 6 or any('（%d）___' % (k + 1) not in e['zh'] for k in range(5)):
+            die('R2 needs five numbered gaps （1）___ to （5）___ and six sentences: ' + e['zh'][:20])
+        full = e['zh']
+        for k in range(5):
+            full = full.replace('（%d）___' % (k + 1), e['sents'][k])
+        out['R2'].append(dict(zh=e['zh'].replace('___', ''), full=full, py=py(full), en=e['en'], sents=[dict(zh=x, py=py(x)) for x in e['sents']]))
+    # R3: a long passage and four questions
+    out['R3'] = [dict(zh=e['zh'], py=para_py(e['zh']), en=e['en'], qs=qset(e, 'R3')) for e in src['R3']]
+    for part, least in (('L1', 16), ('L2', 10), ('L3', 6), ('R1', 4), ('R2', 4), ('R3', 10)):
+        if len(out[part]) < least:
+            die('%s needs at least %d' % (part, least))
+    # W1, W2: typed practice for a learner without an AI (not part of the official test)
+    from pypinyin import lazy_pinyin, Style
+    out['W1'] = []
+    for e in src['W1']:
+        main = ''.join(e['words']); alts = [''.join(a) for a in e.get('alts', [])]
+        if any(sorted(a) != sorted(e['words']) for a in e.get('alts', [])) or len(e['words']) < 4 or main in alts:
+            die('W1: ' + main)
+        out['W1'].append(dict(words=e['words'], zh=main, alts=alts, py=py(main), en=e['en']))
+    out['W2'] = []
+    for e in src['W2']:
+        full = e['zh'].replace('___', e['ans']); sp = py(full)
+        hint = lazy_pinyin(e['ans'], style=Style.TONE, v_to_u=True)[0]; light = lazy_pinyin(e['ans'], style=Style.NORMAL, v_to_u=True)[0]
+        if hint.lower() not in sp.lower().replace(' ', '') and re.search(r'(?<![a-zü])' + light + r'(?![a-zü])', sp.lower()):
+            hint = light
+        if e['zh'].count('___') != 1 or len(e['ans']) != 1 or hint.lower() not in sp.lower().replace(' ', ''):
+            die('W2: %s (%s)' % (e['zh'], sp))
+        out['W2'].append(dict(zh=e['zh'], full=full, ans=e['ans'], hint=hint, py=sp, en=e['en']))
+    meta = dict(listening=dict(questions=40, minutes=35), reading=dict(questions=40, minutes=50), writing=dict(questions=15, minutes=30), free=free_writing_l6(out))
+    n = len(out['L1']) + 4 * (len(out['L2']) + len(out['L3']) + len(out['R3'])) + 5 * (len(out['R1']) + len(out['R2'])) + sum(len(out[k]) for k in ('W1', 'W2', 'W3', 'W4'))
+    with open(os.environ.get('EXAM_OUT') or levelcfg.data_path('exam'), 'w', encoding='utf-8') as f:
+        f.write('/* HSK 6 mock exam question bank for Shanlu. GENERATED by tools/build-exam.py from content/l6/exam-6-*.json. Do not edit by hand.\n')
+        f.write(' * Modelled on the layout of the HSK 3.0 level 6 test: listening 8 + 20 + 12, reading 10 + 10 + 20, writing 2. Every question is new. */\n')
+        f.write('window.HSK6_EXAM = ' + json.dumps(dict(meta=meta, **mark_easy(out)), ensure_ascii=False, indent=1) + ';\n')
+    print('wrote data/hsk6-exam.js: %d questions in the bank' % n)
+
+
 if LV == 1:
     build_l1()
 elif LV == 2:
@@ -486,5 +579,7 @@ elif LV == 4:
     build_l4()
 elif LV == 5:
     build_l5()
+elif LV == 6:
+    build_l6()
 else:
     build_l3()

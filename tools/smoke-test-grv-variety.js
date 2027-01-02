@@ -1,6 +1,6 @@
 /* Browser test: the grammar review does not show the same exercise of a point again and again.
  * One open point, one question per session: every exercise of the point comes up once in every round of that many questions, and none repeats within the lately shown ones.
- * Runs for HSK 1 to 5 (all levels are opened first).
+ * Runs for HSK 1 to 6 (all levels are opened first).
  * Usage: node tools/smoke-test-grv-variety.js   (needs Playwright) */
 const path = require('path');
 const { chromium } = require('./pw');
@@ -15,10 +15,10 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
   const url = 'http://127.0.0.1:' + server.address().port + '/';
   const browser = await chromium.launch();
   const errors = [];
-  for (const L of [1, 2, 3, 4, 5]) {
+  for (const L of [1, 2, 3, 4, 5, 6]) {
     const ctx = await browser.newContext({ viewport: { width: 1100, height: 900 } });
     await ctx.addInitScript(() => { window.SHANLU_MUTE_SFX = true; });
-    await ctx.addInitScript(startState, { passed: { 1: 1, 2: 1, 3: 1, 4: 1 } });   // every level open
+    await ctx.addInitScript(startState, { passed: { 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 } });   // every level open
     const page = await ctx.newPage();
     page.on('pageerror', e => errors.push('HSK ' + L + ': ' + String(e)));
     await page.goto(url + '?level=' + L); await page.waitForSelector('.app');

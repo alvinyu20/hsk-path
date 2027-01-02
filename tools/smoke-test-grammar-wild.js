@@ -57,8 +57,8 @@ const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg)
   // placement: from HSK 2 on, every scene and passage comes after the lessons of the grammar of its own level that it uses
   const bad = await page.evaluate(() => {
     const D = window.SHANLU_GSPOTS, P = window.SHANLU_PATH, out = [];
-    const lessonOf = {}; for (let n = 1; n <= 5; n++) ((window['HSK' + n + '_GRAMMAR'] || {}).points || []).forEach(p => { lessonOf[p.id] = p.lesson; });
-    ['2', '3', '4', '5'].forEach(L => {
+    const lessonOf = {}; for (let n = 1; n <= 6; n++) ((window['HSK' + n + '_GRAMMAR'] || {}).points || []).forEach(p => { lessonOf[p.id] = p.lesson; });
+    ['2', '3', '4', '5', '6'].forEach(L => {
       const flat = []; P[L].units.forEach(u => u.stops.forEach(s => flat.push(s)));
       flat.forEach((st, i) => {
         if (st.k !== 's' && st.k !== 'l') return;

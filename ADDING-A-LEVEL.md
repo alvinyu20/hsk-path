@@ -1,4 +1,4 @@
-# Adding an HSK level (HSK 6 next)
+# Adding an HSK level (HSK 6 was the last one, 1 Jan 2027)
 
 How HSK 2, 3, 4 and 5 were added, written down so HSK 6 can follow the same road. HSK 5 took about a day and a half of work (15–16 Nov 2026, about 45 commits); HSK 6 is bigger (about 1,800 word entries against 1,600). The level only opens to learners at the very end (step 13), so everything before that can be pushed to `main` safely.
 
@@ -99,7 +99,7 @@ Search for `[1, 2, 3, 4, 5]`, `range(1, 6)`, `<= 5` and `l5` before opening the 
 ### 12b. Accuracy gates (Alvin's top priority; HSK 5 opened before its review was applied, don't repeat that)
 - **Pilot first:** take one chunk of about 75 words and two grammar lessons through everything (build, checks, DeepSeek, fixes) before writing the rest. Count the mistakes by kind and put the lessons into the writing rules.
 - **Per chunk:** level check, pinyin check, both 儿 styles, then a blind back-translation (translate the Chinese without seeing the English, compare). Review packs go out as chunks finish, not at the end.
-- **By hand:** every polyphone, every near-synonym pair, every exam item answered blind (exactly one right answer).
+- **By hand:** every polyphone (print each reading with its context and read the lists: this found about 50 wrong readings at HSK 6 that the checker passed), every near-synonym pair, every exam item answered blind (exactly one right answer).
 - **Whole site:** dump HSK 1-5 sentences before and after the new words, read every pinyin or word-cut change.
 - **Don't open** (step 13) until every pack has a reply, each claim is decided, and nothing is `pending`.
 

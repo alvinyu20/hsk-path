@@ -1,0 +1,281 @@
+# More question types for the HSK 6 listening passages (tools/listen_more.py says the format).
+
+== p6-silkroad
+T 对 5 | 男的打算旅行二十天左右。 = The man plans to travel for about twenty days.
+T 错 3 | 他们先坐飞机到兰州。 = They will fly to Lanzhou first.
+T 没说 | 女的也去过西安。 = The woman has also been to Xi'an.
+O | 他们从西安出发。 = They set out from Xi'an. | 他们坐火车到兰州。 = They take the train to Lanzhou. | 他们继续往西走。 = They go on to the west.
+N 5 | 我不想去旅行了。 = I don't want to travel any more. | 西安的天气很好。 = The weather in Xi'an is very good. | 我的同学是老师。 = My classmate is a teacher.
+I 6 | 女的听了以后觉得怎么样？ = How does the woman feel after hearing this? | 很羡慕 | 很担心 | 很生气 | 没有兴趣
+
+== p6-aioffice
+T 对 1 | 女的担心工作被取代。 = The woman worries about her job being replaced.
+T 错 2 | 男的认为机器会代替所有人。 = The man thinks machines will replace everyone.
+T 没说 | 培训需要花很多钱。 = The training costs a lot of money.
+O | 女的说自己很担心。 = The woman says she is worried. | 男的说做决定的还是人。 = The man says people still make the decisions. | 男的建议一起报名。 = The man suggests signing up together.
+N 4 | 那我们去吃饭吧。 = Then let's go and eat. | 我也觉得机器没有用。 = I don't think machines are any use either. | 公司已经没有新软件了。 = The company has no new software any more.
+I 5 | 女的最后是什么态度？ = What is the woman's attitude in the end? | 同意去学习 | 更加担心 | 想离开公司 | 不相信男的
+
+== p6-noodle
+T 对 5 | 男的已经没有贷款了。 = The man no longer has a loan.
+T 错 1 | 这家店开了十五年。 = This shop has been open for fifteen years.
+T 没说 | 店里最贵的面是牛肉面。 = The dearest noodles in the shop are the beef noodles.
+O | 饭馆客人很少。 = The shop has few customers. | 男的找到一位老师父。 = The man finds an old master. | 男的还清了贷款。 = The man pays off the loan.
+N 5 | 我从来没有做过面。 = I have never made noodles. | 老师父不喜欢吃面。 = The old master doesn't like noodles. | 明天饭馆就要关门了。 = The shop is closing tomorrow.
+I 3,5 | 男的是一个什么样的人？ = What kind of person is the man? | 能坚持的人 | 怕困难的人 | 很小气的人 | 不爱学习的人
+
+== p6-flood
+T 对 1 | 雨是从半夜开始下的。 = The rain started at midnight.
+T 错 5 | 去村里的路现在还不通。 = The road to the village is still not open.
+T 没说 | 女的家里的房子坏了两间。 = Two rooms of the woman's family home were damaged.
+O | 半夜开始下大雨。 = Heavy rain starts at midnight. | 老人和孩子先离开。 = Old people and children leave first. | 道路重新通车。 = The road reopens.
+N 5 | 洪水明天才来。 = The flood will only come tomorrow. | 我不认识救援人员。 = I don't know the rescue team. | 我老家在海边。 = My hometown is by the sea.
+I 6 | 男的最后想说什么？ = What does the man want to say at the end? | 人比房子重要 | 房子太贵了 | 洪水还会再来 | 应该搬到城里
+
+== p6-oldphoto
+T 对 3 | 外婆以前晚上做衣服。 = Grandma used to make clothes in the evenings.
+T 错 5 | 房子周围没有变化。 = Nothing has changed around the house.
+T 没说 | 外婆今年九十岁。 = Grandma is ninety this year.
+O | 男的问照片里是谁。 = The man asks who is in the photo. | 妈妈想起了小时候。 = Mum thinks of her childhood. | 男的说想回去看看。 = The man says he wants to go back.
+N 5 | 我不记得这张照片了。 = I don't remember this photo. | 这件衣服是买的。 = These clothes were bought. | 外婆不喜欢照相。 = Grandma doesn't like having her photo taken.
+I 3 | 看照片的时候，妈妈的心情怎么样？ = How does Mum feel looking at the photo? | 怀念过去 | 很生气 | 很着急 | 觉得无聊
+
+== p6-sugar
+T 对 3 | 男的每天都喝甜的饮料。 = The man has sweet drinks every day.
+T 错 2 | 男的今天就要开始吃药。 = The man has to start medicine today.
+T 没说 | 男的爸爸也有高血压。 = The man's father also has high blood pressure.
+O | 医生说检查结果。 = The doctor gives the results. | 医生说不能再喝甜的饮料。 = The doctor says to stop sweet drinks. | 医生建议每天走路。 = The doctor suggests walking daily.
+N 6 | 你的身体非常好。 = You are in very good health. | 你可以多喝一点儿。 = You can drink a bit more. | 走路对身体没有好处。 = Walking does you no good.
+I 7 | 男的最后打算怎么做？ = What does the man plan to do in the end? | 听医生的话 | 换一个医生 | 只吃药不运动 | 继续喝饮料
+
+== p6-tidy
+T 对 2 | 男的衣服放得很乱。 = The man's clothes are in a mess.
+T 错 3 | 音乐会已经开始了。 = The concert has already started.
+T 没说 | 票是女的买的。 = The woman bought the tickets.
+O | 男的找不到袜子。 = The man can't find his socks. | 女的让他穿灰的。 = The woman tells him to wear the grey ones. | 女的问他拿票了没有。 = The woman asks whether or not he has his ticket.
+N 5 | 我觉得音乐会不好听。 = I don't think the concert is good. | 灰袜子也找不到了。 = I can't find the grey socks either. | 明天再去吧。 = Let's go tomorrow.
+I 2 | 女的说这句话是什么意思？ = What does the woman mean by this line? | 东西太乱，很难找 | 衣服太少 | 衣服很贵 | 她来帮他找
+
+== p6-picky
+T 对 6 | 女的以前用过这个办法。 = The woman has used this method before.
+T 错 1 | 孩子从来都不吃菜。 = The child has never eaten vegetables.
+T 没说 | 孩子今年五岁。 = The child is five this year.
+O | 女的发现孩子不吃菜。 = The woman notices the child eats no vegetables. | 男的说孩子什么都不想吃。 = The man says the child doesn't want to eat anything. | 女的说出自己的办法。 = The woman explains her method.
+N 4 | 那就别让他吃饭了。 = Then don't let him eat. | 米饭比菜更健康。 = Rice is healthier than vegetables. | 明天带他去医院检查。 = Take him to the hospital tomorrow.
+I 6 | 女的和男的是什么关系？ = How are the woman and the man related? | 母亲和儿子 | 夫妻 | 姐姐和弟弟 | 同事
+
+== p6-scamcall
+T 对 2 | 女的要男的交两千元。 = The woman wants him to pay two thousand yuan.
+T 错 1 | 男的昨天买了彩票。 = The man bought a lottery ticket yesterday.
+T 没说 | 女的骗过很多老人。 = The woman has cheated many old people.
+O | 女的说男的中奖了。 = The woman says he has won a prize. | 女的让男的交钱。 = The woman asks him to pay. | 男的说自己是警察。 = The man says he is a policeman.
+N 5 | 谢谢你，我马上交钱。 = Thank you, I'll pay at once. | 我还想要一张彩票。 = I'd like another lottery ticket. | 你们商场几点关门？ = What time does your mall close?
+I 0,2 | 女的最可能是什么人？ = Who is the woman most likely? | 骗子 | 商场经理 | 男的朋友 | 银行职员
+
+== p6-museum6
+T 对 2 | 这把剑有两千多年的历史。 = The sword is over two thousand years old.
+T 错 6 | 博物馆里不可以拍照。 = Photos are not allowed in the museum.
+T 没说 | 博物馆一共有五层。 = The museum has five floors.
+O | 女的介绍铜剑。 = The woman introduces the sword. | 女的说剑是怎么发现的。 = The woman says how it was found. | 男的问能不能拍照。 = The man asks about photos.
+N 4 | 这把剑是去年做的。 = This sword was made last year. | 门票是五十元。 = The ticket is fifty yuan. | 博物馆明天关门。 = The museum closes tomorrow.
+I 0,6 | 女的是做什么的？ = What does the woman do? | 讲解员 | 记者 | 售票员 | 农民
+
+== p6-report
+T 对 3 | 新数据昨天刚到。 = The new data arrived only yesterday.
+T 错 0 | 女的觉得报告写得很差。 = The woman thinks the report is very bad.
+T 没说 | 报告一共有三十页。 = The report has thirty pages.
+O | 女的说报告有几个问题。 = The woman says the report has a few problems. | 男的说今天换数据。 = The man says he'll change the data today. | 女的说什么时候要交。 = The woman says when it is due.
+N 4 | 报告不用改了。 = The report needs no changes. | 我从来不看图表。 = I never look at charts. | 你昨天为什么没上班？ = Why weren't you at work yesterday?
+I 0,6 | 女的最可能是谁？ = Who is the woman most likely? | 男的经理 | 男的学生 | 一位客户 | 一位医生
+
+== p6-blinddate
+T 对 3 | 男的不想让妈妈替他去。 = The man doesn't want his mother to go for him.
+T 错 5 | 男的说见面以后一定结婚。 = The man says he will surely marry after the meeting.
+T 没说 | 那个女孩儿是老师。 = The girl is a teacher.
+O | 妈妈说小张的孩子上学了。 = Mum says Xiao Zhang's child is at school. | 妈妈介绍一个女孩儿。 = Mum tells him about a girl. | 男的答应去见面。 = The man agrees to go.
+N 5 | 我周六要结婚了。 = I'm getting married on Saturday. | 我已经喝了两杯咖啡。 = I have already had two coffees. | 小张是我的同学。 = Xiao Zhang is my classmate.
+I 0 | 女的为什么说小张？ = Why does the woman mention Xiao Zhang? | 希望儿子早点结婚 | 想去看小张 | 小张是她的儿子 | 小张病了
+
+== p6-examroom
+T 对 2 | 考试时手机必须关机。 = Phones must be off during the exam.
+T 错 1 | 考试时可以查词典。 = Dictionaries can be used in the exam.
+T 没说 | 考试一共两个小时。 = The exam lasts two hours.
+O | 男的问能不能用词典。 = The man asks about dictionaries. | 男的问能不能提前离开。 = The man asks about leaving early. | 老师开始发卷子。 = The teacher starts handing out papers.
+N 4 | 你们可以一边听音乐一边写。 = You can listen to music while you write. | 考试昨天已经结束了。 = The exam ended yesterday. | 词典在我的包里。 = The dictionary is in my bag.
+I 0,2 | 这段对话发生在什么地方？ = Where does this take place? | 考场 | 图书馆 | 办公室 | 家里
+
+== p6-tired
+T 对 1 | 女的去过医院。 = The woman has been to the hospital.
+T 错 5 | 女的认为早睡不重要。 = The woman thinks going to bed early isn't important.
+T 没说 | 女的是一名护士。 = The woman is a nurse.
+O | 男的说女的脸色不好。 = The man says she doesn't look well. | 女的说自己睡得很晚。 = The woman says she goes to bed late. | 男的说自己的办法。 = The man shares his method.
+N 4 | 我也想每天工作到两点。 = I also want to work until two every day. | 医院的人太多了。 = There are too many people at the hospital. | 你的手机是什么牌子？ = What brand is your phone?
+I 3,5 | 女的为什么睡不好？ = Why can't the woman sleep well? | 工作压力大 | 邻居太吵 | 喝了咖啡 | 身体疼
+
+== p6-volunteer6
+T 对 5 | 男的教好几门课。 = The man teaches several subjects.
+T 错 1 | 家人一开始就支持他。 = His family supported him from the start.
+T 没说 | 男的已经结婚了。 = The man is married.
+O | 男的去山里教书。 = The man goes to teach in the mountains. | 家人看到孩子们的来信。 = The family reads the children's letters. | 家人理解了他。 = The family understands him.
+N 5 | 我不喜欢教书。 = I don't like teaching. | 学校已经关门了。 = The school has closed. | 我每天坐飞机上班。 = I fly to work every day.
+I 7 | 男的近几年会离开那里吗？ = Will the man leave there soon? | 没有新老师就不会 | 下个月就离开 | 已经离开了 | 家人让他马上回来
+
+== p6-nightmarket
+T 对 5 | 女的看了很久的灯笼。 = The woman has looked at the lantern for a long time.
+T 错 1 | 男的说先去买灯笼。 = The man says to buy a lantern first.
+T 没说 | 灯笼要三十块钱。 = The lantern costs thirty yuan.
+O | 男的说先吃东西。 = The man says to eat first. | 女的说只看不买。 = The woman says she'll only look and not buy. | 女的想买灯笼。 = The woman wants to buy a lantern.
+N 5 | 我不认识你。 = I don't know you. | 羊肉还没有做好。 = The lamb isn't ready. | 夜市白天才开门。 = The night market opens only by day.
+I 4,6 | 女的说话算数吗？ = Did the woman keep her word? | 不算，她还是想买 | 算，她什么都没买 | 算，她马上回家了 | 不知道
+
+== p6-mountainrain
+T 对 1 | 女的鞋湿了。 = The woman's shoes are wet.
+T 错 4 | 男的没有多带衣服。 = The man brought no extra clothes.
+T 没说 | 他们是早上八点出发的。 = They set out at eight in the morning.
+O | 大风吹走了帽子。 = The wind blows the hat away. | 男的给女的衣服。 = The man offers her some clothes. | 男的说雨不停就下山。 = The man says they'll go down if it keeps raining.
+N 4 | 你应该去买一张票。 = You should go and buy a ticket. | 我不喜欢你的帽子。 = I don't like your hat. | 山顶上有一家饭馆。 = There's a restaurant at the top.
+I 6 | 男的是一个什么样的人？ = What kind of person is the man? | 小心的人 | 喜欢冒险的人 | 小气的人 | 马虎的人
+
+== p6-offer
+T 对 3 | 女的觉得在小公司能学到更多。 = The woman thinks she can learn more at the small company.
+T 错 1 | 大公司从来不加班。 = The big company never has overtime.
+T 没说 | 小公司有五十个员工。 = The small company has fifty employees.
+O | 爸爸问为什么不去大公司。 = Dad asks why she isn't going to the big company. | 女的说明原因。 = The woman explains why. | 爸爸说支持她。 = Dad says he supports her.
+N 5 | 我还没有找到工作。 = I haven't found a job yet. | 大公司已经关门了。 = The big company has closed. | 我想跟您借钱。 = I want to borrow money from you.
+I 5,6 | 爸爸为什么改变了想法？ = Why does Dad change his mind? | 女儿已经想清楚了 | 小公司工资更高 | 女儿哭了 | 大公司不要她
+
+== p6-lostjob
+T 对 3 | 女的愿意借钱给男的。 = The woman is willing to lend him money.
+T 错 0 | 男的是自己离开公司的。 = The man left the company of his own accord.
+T 没说 | 男的想回老家。 = The man wants to go back to his hometown.
+O | 男的说自己没有工作了。 = The man says he has no job now. | 女的说可以借钱给他。 = The woman says she can lend him money. | 女的说哥哥的公司在招人。 = The woman says her brother's company is hiring.
+N 5 | 我昨天也找到了新工作。 = I found a new job yesterday too. | 你应该把房子卖掉。 = You should sell your house. | 八年太长了。 = Eight years is too long.
+I 5 | 女的说这句话是什么意思？ = What does the woman mean by this line? | 帮朋友是应该的 | 她觉得很麻烦 | 她不想帮忙 | 她很生气
+
+== p6-brokencar
+T 对 2 | 飞机十一点起飞。 = The plane takes off at eleven.
+T 错 4 | 女的想在这里等车修好。 = The woman wants to wait here until the car is fixed.
+T 没说 | 他们要去国外。 = They are going abroad.
+O | 车坏了。 = The car breaks down. | 男的说要打电话叫人来修。 = The man says he'll call a repairman. | 女的说先打车。 = The woman says to take a taxi.
+N 4 | 那我们回家睡觉吧。 = Then let's go home and sleep. | 我喜欢这辆车的颜色。 = I like the colour of this car. | 飞机比汽车便宜。 = Planes are cheaper than cars.
+I 1,2 | 他们现在的心情怎么样？ = How do they feel now? | 很着急 | 很高兴 | 很无聊 | 很轻松
+
+== p6-streaming
+T 对 1 | 一个晚上能卖很多橘子。 = They can sell a lot of oranges in one evening.
+T 错 5 | 橘子卖出去以前没有检查。 = The oranges aren't checked before they are sold.
+T 没说 | 老奶奶今年七十岁。 = The granny is seventy this year.
+O | 女的问橘子卖到哪里。 = The woman asks where the oranges sell. | 男的说主播是谁。 = The man says who the streamer is. | 女的说自己也要买。 = The woman says she'll buy some too.
+N 5 | 我们村没有橘子。 = Our village has no oranges. | 老奶奶不会说话。 = The granny can't speak. | 直播下个月才开始。 = The streaming only starts next month.
+I 6 | 女的觉得橘子怎么样？ = What does the woman think of the oranges? | 质量应该不错 | 太贵了 | 不新鲜 | 不想买
+
+== p6-hotelopen
+T 对 3 | 酒店的房间很安静。 = The hotel rooms are quiet.
+T 错 5 | 这家酒店比西式酒店贵。 = This hotel is dearer than the Western-style one.
+T 没说 | 酒店有两百个房间。 = The hotel has two hundred rooms.
+O | 女的介绍大厅。 = The woman describes the lobby. | 女的介绍房间。 = The woman describes the rooms. | 男的说想让父母去住。 = The man says he'd like his parents to stay there.
+N 5 | 我没有去过酒店。 = I have never been to a hotel. | 大厅里没有人。 = There is no one in the lobby. | 我父母不喜欢你。 = My parents don't like you.
+I 6 | 男的听了以后觉得这家酒店怎么样？ = What does the man think of the hotel after this? | 不错，值得住 | 太小，不想去 | 太吵 | 太远
+
+== p6-residents
+T 对 1 | 昨天的会没有结果。 = Yesterday's meeting had no result.
+T 错 4 | 女的不理解一楼的住户。 = The woman doesn't understand the ground-floor residents.
+T 没说 | 装电梯要花很多钱。 = The lift costs a lot of money.
+O | 男的说会议没有结果。 = The man says the meeting had no result. | 男的说谁反对。 = The man says who is against it. | 女的说下次也参加。 = The woman says she'll come next time.
+N 5 | 一楼没有人住。 = No one lives on the ground floor. | 我们的楼只有一层。 = Our building has only one floor. | 昨天没有开会。 = There was no meeting yesterday.
+I 4,6 | 女的对装电梯是什么态度？ = What is the woman's attitude? | 关心，想一起解决 | 坚决反对 | 一点儿也不关心 | 非常生气
+
+== p6-surprise
+T 对 2 | 小美和老同学很久没见面了。 = Xiaomei and her classmate haven't met for a long time.
+T 错 0 | 小美已经知道了这件事。 = Xiaomei already knows about it.
+T 没说 | 小美明天三十岁。 = Xiaomei will be thirty tomorrow.
+O | 女的订了蛋糕。 = The woman ordered a cake. | 女的把卡片藏起来。 = The woman hides the card. | 男的说大家假装不知道。 = The man says to pretend not to know.
+N 4 | 我们把蛋糕吃了吧。 = Let's eat the cake. | 小美昨天过生日。 = Xiaomei's birthday was yesterday. | 我不认识她的同学。 = I don't know her classmate.
+I 0,5 | 他们想给小美什么？ = What do they want to give Xiaomei? | 一个惊喜 | 一份工作 | 一次批评 | 一个假期
+
+== p6-newborn
+T 对 3 | 男的觉得孩子像妈妈。 = The man thinks the baby looks like her mother.
+T 错 6 | 名字已经决定了。 = The name has been decided.
+T 没说 | 这是他们的第二个孩子。 = This is their second child.
+O | 女的说孩子出生了。 = The woman says the baby is born. | 男的说孩子像妈妈。 = The man says the baby looks like her mother. | 女的说让爷爷取名字。 = The woman says to let Grandpa choose the name.
+N 5 | 我要去上班了。 = I'm going to work. | 孩子已经上学了。 = The child is already at school. | 爷爷不知道这件事。 = Grandpa doesn't know about it.
+I 1,3 | 男的最可能是谁？ = Who is the man most likely? | 孩子的爸爸 | 医生 | 孩子的爷爷 | 邻居
+
+== p6-scholar
+T 对 3 | 他这个习惯有三十年了。 = He has had this habit for thirty years.
+T 错 7 | 他建议年轻人早一点出名。 = He advises young people to become famous early.
+T 没说 | 他的书被改编成了电影。 = His books have been made into films.
+O | 男的说自己写了多少书。 = The man says how many books he has written. | 男的说每天怎么工作。 = The man says how he works each day. | 男的给年轻人建议。 = The man gives advice to young people.
+N 5 | 我从来不写作。 = I never write. | 图书馆今天不开门。 = The library isn't open today. | 我不喜欢走路。 = I don't like walking.
+I 3,7 | 男的认为写作最需要什么？ = What does the man think writing needs most? | 长期坚持 | 好运气 | 很多钱 | 年轻
+
+== p6-shoppingday
+T 对 3 | 两件大衣的颜色不同。 = The two coats are different colours.
+T 错 4 | 去年的洗衣机已经用坏了。 = Last year's washing machine is worn out.
+T 没说 | 她一共花了三千元。 = She spent three thousand yuan in all.
+O | 男的问为什么又买这么多。 = The man asks why she bought so much. | 男的问大衣的事。 = The man asks about the coat. | 女的想起家里已经有洗衣机。 = The woman remembers they already have a washing machine.
+N 4 | 我也想买一件大衣。 = I want to buy a coat too. | 商店已经关门了。 = The shop has closed. | 我妈妈住在上海。 = My mother lives in Shanghai.
+I 6 | 男的说最后一句话时是什么意思？ = What does the man mean by his last line? | 开玩笑地批评她 | 真心感谢她 | 想买更多东西 | 很难过
+
+== p6-driver
+T 对 5 | 男的没有要老太太的钱。 = The man took no money from the old lady.
+T 错 3 | 那天天气很好。 = The weather was good that day.
+T 没说 | 老太太的儿子是医生。 = The old lady's son is a doctor.
+O | 老太太向男的招手。 = The old lady waves at the man. | 男的送她去医院。 = The man takes her to hospital. | 老太太请男的吃饭。 = The old lady treats him to a meal.
+N 5 | 我不会开车。 = I can't drive. | 医院就在前面。 = The hospital is just ahead. | 那天我没有上班。 = I wasn't working that day.
+I 5 | 男的是一个什么样的人？ = What kind of person is the man? | 热心的人 | 小气的人 | 粗心的人 | 骄傲的人
+
+== p6-ev
+T 对 1 | 男的认为用电更便宜。 = The man thinks electricity is cheaper.
+T 错 5 | 冬天能跑得更远。 = It can go further in winter.
+T 没说 | 他们的旧车开了十年。 = Their old car is ten years old.
+O | 女的说要不要买新能源汽车。 = The woman suggests a new-energy car. | 男的介绍电池。 = The man talks about the battery. | 女的说周末去试试。 = The woman says to try one at the weekend.
+N 5 | 我不喜欢冬天。 = I don't like winter. | 我们没有车。 = We don't have a car. | 电池在冰箱里。 = The battery is in the fridge.
+I 6 | 女的最后对新能源汽车有兴趣吗？ = Is the woman interested in the end? | 有，想去试试 | 没有，还是买油车 | 没有，不买车了 | 不知道
+
+== p6-guesthouse
+T 对 5 | 女的喜欢现在的生活。 = The woman likes her present life.
+T 错 3 | 女的以前的工作很轻松。 = The woman's old job was relaxed.
+T 没说 | 民宿一共有六个房间。 = The guesthouse has six rooms.
+O | 女的在银行工作。 = The woman works in a bank. | 女的改造老房子。 = The woman remodels the old house. | 民宿开门。 = The guesthouse opens.
+N 5 | 我明天要回银行上班。 = I'm going back to the bank tomorrow. | 这里太吵了。 = It's too noisy here. | 我爷爷不喜欢山。 = My grandpa doesn't like mountains.
+I 5 | 对女的来说，什么最重要？ = What matters most to the woman? | 心里踏实 | 赚很多钱 | 住在城里 | 有名气
+
+== p6-translator
+T 对 3 | 男的觉得软件有用，但不够。 = The man finds software useful but not enough.
+T 错 5 | 男的从来没有翻译错过。 = The man has never translated anything wrongly.
+T 没说 | 男的翻译的是英语。 = The man translates English.
+O | 女的问翻译难不难。 = The woman asks if translating is hard. | 男的说软件的问题。 = The man says what is wrong with software. | 男的说自己翻译错的事。 = The man tells about his mistake.
+N 5 | 我不学翻译。 = I don't study translation. | 软件是我写的。 = I wrote the software. | 客户明天才来。 = The client only comes tomorrow.
+I 5,6 | 他们说最后这件事的时候，气氛怎么样？ = What is the mood when they talk about the last thing? | 很轻松 | 很紧张 | 很难过 | 很尴尬
+
+== p6-recycle
+T 对 2 | 鱼会吃掉海里的塑料。 = Fish eat the plastic in the sea.
+T 错 6 | 男的已经很会做饭了。 = The man can already cook well.
+T 没说 | 他们家离海很近。 = Their home is near the sea.
+O | 男的说别扔盒子。 = The son says not to throw the box away. | 妈妈说以后带袋子。 = Mum says she'll take a bag. | 男的说要学做饭。 = The son says he'll learn to cook.
+N 5 | 我不喜欢吃鱼。 = I don't like fish. | 塑料盒子在海里。 = The plastic box is in the sea. | 学校明天放假。 = School is off tomorrow.
+I 5,6 | 男的最后为什么说要学做饭？ = Why does he say he'll learn to cook? | 想少叫外卖 | 妈妈不会做饭 | 想开饭馆 | 外卖太贵
+
+== p6-grandpaphone
+T 对 4 | 爷爷没有点那个链接。 = Grandpa didn't tap the link.
+T 错 2 | 视频电话最后没有打通。 = The video call didn't work in the end.
+T 没说 | 手机是小美送给爷爷的。 = Xiaomei gave Grandpa the phone.
+O | 爷爷不会打视频电话。 = Grandpa can't make a video call. | 电话打通了。 = The call goes through. | 爷爷说昨天有人让他点链接。 = Grandpa says someone asked him to tap a link yesterday.
+N 5 | 那您快给他钱吧。 = Then you should give him the money quickly. | 我也没有手机。 = I don't have a phone either. | 奶奶是骗子。 = Grandma is a cheat.
+I 4,6 | 爷爷是一个什么样的人？ = What is Grandpa like? | 小心、不容易上当 | 很马虎 | 什么都相信 | 不爱学习
+
+== p6-teaceremony
+T 对 4 | 好茶可以泡好几次。 = Good tea can be used several times.
+T 错 2 | 泡绿茶的水越烫越好。 = The hotter the water for green tea, the better.
+T 没说 | 绿茶比红茶贵。 = Green tea is dearer than black tea.
+O | 女的问喝什么茶。 = The woman asks what tea he drinks. | 女的说水的温度。 = The woman explains the water temperature. | 男的买绿茶。 = The man buys green tea.
+N 4 | 我们店不卖茶。 = Our shop doesn't sell tea. | 茶壶已经坏了。 = The teapot is broken. | 八十块钱一杯。 = Eighty yuan a cup.
+I 1,3 | 男的对茶了解得多吗？ = Does the man know much about tea? | 不多 | 是专家 | 比女的多 | 从来不喝茶
+
+== p6-marathon
+T 对 0 | 这是女的第一次跑马拉松。 = This was the woman's first marathon.
+T 错 1 | 女的没有跑到终点。 = The woman didn't reach the finish.
+T 没说 | 女的跑了四个半小时。 = The woman took four and a half hours.
+O | 女的差点儿放弃。 = The woman almost gives up. | 女的看到一块牌子。 = The woman sees a sign. | 女的跑完全程。 = The woman finishes the race.
+N 5 | 我每天都坐电梯。 = I take the lift every day. | 牌子是我写的。 = I wrote the sign. | 我没有参加比赛。 = I didn't take part in the race.
+I 7 | 女的喜欢跑步吗？ = Does the woman like running? | 喜欢，明年还要跑 | 不喜欢，不想再跑 | 没有感觉 | 是被迫跑的

@@ -1,4 +1,4 @@
-/* Unit test for fwmark.js: how the AI's marking of free writing (HSK 4 and HSK 5 mock exams) becomes points.   node tools/test-fwmark.js */
+/* Unit test for fwmark.js: how the AI's marking of free writing (HSK 4, 5 and 6 mock exams) becomes points.   node tools/test-fwmark.js */
 const path = require('path');
 const F = require(path.join(__dirname, '..', 'fwmark.js'));
 let failures = 0;
@@ -23,5 +23,12 @@ check(/HSK 4/.test(p.system) && /Word: 坚持\. Sentence: 他坚持游泳。/.te
 check(F.sentItems({ items: [{ n: 2, fits: false }, { n: 1, fits: true }] }, [q, q])[0].fits === true, 'marks are matched to items by their number');
 const lp = F.longPrompt({ kind: 'wstory', pics: [['⏰', 'a clock'], ['🚕', 'a taxi'], ['🏫', 'a school'], ['😴', 'asleep']] }, '故事', 5);
 check(/HSK 5/.test(lp.system) && /1\) a clock, 2\) a taxi/.test(lp.system) && lp.user === '故事', 'the story prompt lists the four pictures in order');
+// HSK 6 (1 Jan 2027): the practical text has its own prompt, and a 300-character essay has room for more slips
+const pp = F.longPrompt({ kind: 'wessay', prac: true, zh: '图书馆的通知', en: 'A notice from the library', task: '写一个通知', task_en: 'Write a notice' }, '通知', 6);
+check(/HSK 6/.test(pp.system) && /a practical text \(图书馆的通知/.test(pp.system) && /right form and tone/.test(pp.system), 'the HSK 6 practical text is marked on its points, form and tone');
+check(!/practical text/.test(F.longPrompt({ kind: 'wessay', zh: '钱', en: 'money', task: 'a', task_en: 'b' }, '钱', 6).system), 'the HSK 6 essay is not marked as a practical text');
+const five = ten.slice(0, 5), e300 = '我'.repeat(300), e150 = '我'.repeat(150);
+check(F.scoreLong(60, 300, e300, { content: 10, range: 10, errors: five }).pts > F.scoreLong(60, 150, e150, { content: 10, range: 10, errors: five }).pts, 'five big mistakes cost less in 300 characters than in 150');
+check(F.scoreLong(40, 150, e150, { content: 10, range: 10, errors: [] }).pts === 40, 'a full practical text scores 40');
 if (failures) { console.log(failures + ' failed'); process.exit(1); }
 console.log('fwmark test passed');

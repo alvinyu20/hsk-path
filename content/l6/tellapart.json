@@ -1,0 +1,734 @@
+[
+ {
+  "id": "yibian-yimian",
+  "title": "以便 or 以免?",
+  "opts": [
+   "以便",
+   "以免"
+  ],
+  "needs": [
+   "buliao6"
+  ],
+  "means": {
+   "以便": "以便 is 'so that it is easy to': the second part is what you want to happen.",
+   "以免": "以免 is 'so as not to': the second part is what you want to avoid."
+  },
+  "items": [
+   {
+    "zh": "请写清楚电话，[以便]我们联系您。",
+    "en": "Please write your phone number clearly so that we can contact you.",
+    "why": "Contacting is wanted: 以便."
+   },
+   {
+    "zh": "出门带上伞，[以免]被雨淋湿。",
+    "en": "Take an umbrella when you go out so as not to get wet in the rain.",
+    "why": "Getting wet is not wanted: 以免."
+   },
+   {
+    "zh": "把声音关小一点，[以免]影响邻居。",
+    "en": "Turn the sound down a little so as not to disturb the neighbours.",
+    "why": "Disturbing them is not wanted: 以免."
+   },
+   {
+    "zh": "请提前把材料发给大家，[以便]大家讨论。",
+    "en": "Please send the material to everyone in advance so that everyone can discuss it.",
+    "why": "Discussing is the aim: 以便."
+   },
+   {
+    "zh": "开车要慢，[以免]发生危险。",
+    "en": "Drive slowly so as to avoid danger.",
+    "why": "Danger is what you avoid: 以免."
+   },
+   {
+    "zh": "他住在公司旁边，[以便]照顾生意。",
+    "en": "He lives next to the company so that he can look after the business.",
+    "why": "Looking after it is the aim: 以便."
+   },
+   {
+    "zh": "重要的事要记下来，[以免]忘记。",
+    "en": "Write down important things so as not to forget.",
+    "why": "Forgetting is not wanted: 以免."
+   },
+   {
+    "zh": "地图上用红色标出车站，[以便]游客查找。",
+    "en": "The stations are marked in red on the map so that visitors can find them.",
+    "why": "Finding them is the aim: 以便."
+   }
+  ]
+ },
+ {
+  "id": "zhiyu-guanyu",
+  "title": "至于 or 关于?",
+  "opts": [
+   "至于",
+   "关于"
+  ],
+  "needs": [
+   "zhiyu6"
+  ],
+  "means": {
+   "至于": "至于 is 'as for': you have talked about one thing and now turn to another.",
+   "关于": "关于 is 'about': it names the subject of a book, a talk, a question."
+  },
+  "items": [
+   {
+    "zh": "这是一本[关于]历史的书。",
+    "en": "This is a book about history.",
+    "why": "The subject of the book: 关于."
+   },
+   {
+    "zh": "我们明天出发，[至于]住哪里，到了再说。",
+    "en": "We set out tomorrow; as for where to stay, we'll see when we get there.",
+    "why": "Turning to a second matter: 至于."
+   },
+   {
+    "zh": "[关于]这个问题，大家有什么看法？",
+    "en": "What are your views on this question, everyone?",
+    "why": "It names the subject: 关于."
+   },
+   {
+    "zh": "他会来的，[至于]几点到，我不清楚。",
+    "en": "He will come; as for what time he arrives, I'm not sure.",
+    "why": "A new point after the first: 至于."
+   },
+   {
+    "zh": "昨天我看了一部[关于]战争的电影。",
+    "en": "Yesterday I watched a film about war.",
+    "why": "The subject of the film: 关于."
+   },
+   {
+    "zh": "价格没问题，[至于]质量，还要再检查。",
+    "en": "The price is fine; as for the quality, it still has to be checked.",
+    "why": "First the price, then the quality: 至于."
+   },
+   {
+    "zh": "老师给我们讲了很多[关于]月亮的故事。",
+    "en": "The teacher told us many stories about the moon.",
+    "why": "The subject of the stories: 关于."
+   },
+   {
+    "zh": "我只管做饭，[至于]洗碗，那是你的事。",
+    "en": "I only do the cooking; as for the washing-up, that's your business.",
+    "why": "Turning to the other job: 至于."
+   }
+  ]
+ },
+ {
+  "id": "jiusuan-jiran",
+  "title": "就算 or 既然?",
+  "opts": [
+   "就算",
+   "既然"
+  ],
+  "needs": [
+   "sui6"
+  ],
+  "means": {
+   "就算": "就算 is 'even if': the first part may not be true, and it changes nothing.",
+   "既然": "既然 is 'since': the first part is a fact, and the second follows from it."
+  },
+  "items": [
+   {
+    "zh": "[就算]你不同意，我也要去。",
+    "en": "Even if you don't agree, I will go.",
+    "why": "It changes nothing, with 也: 就算."
+   },
+   {
+    "zh": "[既然]你不舒服，就早点休息吧。",
+    "en": "Since you don't feel well, rest early.",
+    "why": "A fact, then advice with 就: 既然."
+   },
+   {
+    "zh": "[既然]大家都来了，我们就开始吧。",
+    "en": "Since everyone is here, let's begin.",
+    "why": "They are here, a fact: 既然."
+   },
+   {
+    "zh": "[就算]明天下雨，比赛也会进行。",
+    "en": "Even if it rains tomorrow, the match will go on.",
+    "why": "The rain changes nothing: 就算."
+   },
+   {
+    "zh": "[就算]再忙，也要给家里打个电话。",
+    "en": "However busy you are, you should still phone home.",
+    "why": "Being busy is no excuse: 就算…也."
+   },
+   {
+    "zh": "[既然]已经决定了，就别后悔。",
+    "en": "Since it has been decided, don't regret it.",
+    "why": "已经 shows it is a fact: 既然."
+   },
+   {
+    "zh": "[就算]他道歉，我也不会原谅他。",
+    "en": "Even if he apologises, I won't forgive him.",
+    "why": "The apology changes nothing: 就算."
+   },
+   {
+    "zh": "[既然]你喜欢，那就买吧。",
+    "en": "Since you like it, buy it then.",
+    "why": "A fact, then what follows: 既然."
+   }
+  ]
+ },
+ {
+  "id": "chufei-zhiyao",
+  "title": "除非 or 只要?",
+  "opts": [
+   "除非",
+   "只要"
+  ],
+  "needs": [
+   "fanshi6"
+  ],
+  "means": {
+   "除非": "除非 is 'only if, unless': this is the one condition, and it is a hard one.",
+   "只要": "只要 is 'as long as': this small condition is enough."
+  },
+  "items": [
+   {
+    "zh": "[只要]多练习，就会有进步。",
+    "en": "As long as you practise more, you will make progress.",
+    "why": "The condition is enough, with 就: 只要."
+   },
+   {
+    "zh": "[除非]你亲自去请，他才会来。",
+    "en": "He will come only if you go and invite him yourself.",
+    "why": "The one condition, with 才: 除非."
+   },
+   {
+    "zh": "[除非]下大雨，否则我们一定去。",
+    "en": "Unless it rains heavily, we will certainly go.",
+    "why": "With 否则, 'otherwise': 除非."
+   },
+   {
+    "zh": "[只要]你告诉我地址，我就能找到。",
+    "en": "As long as you tell me the address, I can find it.",
+    "why": "That is enough: 只要…就."
+   },
+   {
+    "zh": "[只要]身体健康，什么都不怕。",
+    "en": "As long as you are healthy, there is nothing to fear.",
+    "why": "That is enough: 只要."
+   },
+   {
+    "zh": "他从来不生气，[除非]有人骗他。",
+    "en": "He never gets angry, unless someone cheats him.",
+    "why": "The one exception: 除非."
+   },
+   {
+    "zh": "[除非]有特别的原因，否则不能请假。",
+    "en": "Unless there is a special reason, you can't ask for leave.",
+    "why": "With 否则: 除非."
+   },
+   {
+    "zh": "[只要]有网络，在哪里都可以工作。",
+    "en": "As long as there is the Internet, you can work anywhere.",
+    "why": "The Internet is enough: 只要."
+   }
+  ]
+ },
+ {
+  "id": "jiayi-deyi-zuyi",
+  "title": "加以, 得以 or 足以?",
+  "opts": [
+   "加以",
+   "得以",
+   "足以"
+  ],
+  "needs": [
+   "xie6"
+  ],
+  "means": {
+   "加以": "加以 is 'to give it some…': a two-syllable verb follows (加以分析, 加以改进).",
+   "得以": "得以 is 'was able to', because something made it possible.",
+   "足以": "足以 is 'enough to': the amount or the evidence is enough."
+  },
+  "items": [
+   {
+    "zh": "这个问题很重要，需要[加以]研究。",
+    "en": "This question is important and needs to be studied.",
+    "why": "需要加以 + verb: 加以."
+   },
+   {
+    "zh": "在大家的帮助下，工程[得以]完成。",
+    "en": "With everyone's help, the project was able to be finished.",
+    "why": "The help made it possible: 得以."
+   },
+   {
+    "zh": "这些证据[足以]证明他是对的。",
+    "en": "This evidence is enough to prove that he is right.",
+    "why": "Enough evidence: 足以."
+   },
+   {
+    "zh": "报告里的错误应该[加以]改正。",
+    "en": "The mistakes in the report should be corrected.",
+    "why": "应该加以 + verb: 加以."
+   },
+   {
+    "zh": "这笔钱[足以]买一套房子。",
+    "en": "This sum of money is enough to buy a flat.",
+    "why": "The money is enough: 足以."
+   },
+   {
+    "zh": "由于及时的治疗，他的生命[得以]延长。",
+    "en": "Thanks to timely treatment, his life could be prolonged.",
+    "why": "The treatment made it possible: 得以."
+   },
+   {
+    "zh": "我们要对文物[加以]保护。",
+    "en": "We must protect cultural relics.",
+    "why": "对…加以 + verb: 加以."
+   },
+   {
+    "zh": "一个笑话[足以]让他高兴一整天。",
+    "en": "One joke is enough to make him happy all day.",
+    "why": "One is enough: 足以."
+   },
+   {
+    "zh": "因为有了铁路，货物[得以]很快运到城里。",
+    "en": "Because there was a railway, goods could reach the city quickly.",
+    "why": "The railway made it possible: 得以."
+   }
+  ]
+ },
+ {
+  "id": "bujin-buliao-bushi",
+  "title": "不禁, 不料 or 不时?",
+  "opts": [
+   "不禁",
+   "不料",
+   "不时"
+  ],
+  "needs": [
+   "buliao6",
+   "bujin6",
+   "yishi6"
+  ],
+  "means": {
+   "不禁": "不禁 is 'can't help': a feeling or action comes by itself.",
+   "不料": "不料 is 'but unexpectedly': it starts the surprising part.",
+   "不时": "不时 is 'from time to time': the action happens again and again."
+  },
+  "items": [
+   {
+    "zh": "听到这首歌，她[不禁]哭了起来。",
+    "en": "Hearing this song, she couldn't help crying.",
+    "why": "The feeling takes over: 不禁."
+   },
+   {
+    "zh": "早上还是晴天，[不料]下午下起了大雪。",
+    "en": "It was sunny in the morning, but unexpectedly it snowed hard in the afternoon.",
+    "why": "A surprise in a new part: 不料."
+   },
+   {
+    "zh": "上课的时候，他[不时]看窗外。",
+    "en": "During class he looked out of the window from time to time.",
+    "why": "Again and again: 不时."
+   },
+   {
+    "zh": "他以为很容易，[不料]第一天就失败了。",
+    "en": "He thought it was easy, but to his surprise he failed on the first day.",
+    "why": "Against what he thought: 不料."
+   },
+   {
+    "zh": "看着孩子的笑脸，妈妈[不禁]也笑了。",
+    "en": "Looking at the child's smiling face, Mum couldn't help smiling too.",
+    "why": "The smile comes by itself: 不禁."
+   },
+   {
+    "zh": "开会时，他的手机[不时]响起来。",
+    "en": "During the meeting his phone rang from time to time.",
+    "why": "Again and again: 不时."
+   },
+   {
+    "zh": "我刚想出门，[不料]钥匙找不到了。",
+    "en": "I was about to go out when, unexpectedly, I couldn't find my key.",
+    "why": "A surprise: 不料."
+   },
+   {
+    "zh": "走到海边，我[不禁]大声喊了起来。",
+    "en": "When I got to the sea, I couldn't help shouting out loud.",
+    "why": "He could not hold it back: 不禁."
+   },
+   {
+    "zh": "医生[不时]过来看看病人的情况。",
+    "en": "The doctor comes over from time to time to see how the patient is.",
+    "why": "Again and again: 不时."
+   }
+  ]
+ },
+ {
+  "id": "zongsuan-yixiang-yijiu",
+  "title": "总算, 一向 or 依旧?",
+  "opts": [
+   "总算",
+   "一向",
+   "依旧"
+  ],
+  "needs": [
+   "mingming6",
+   "rengjiu6"
+  ],
+  "means": {
+   "总算": "总算 is 'at long last': it happened after a long wait or much trouble.",
+   "一向": "一向 is 'always up to now': a habit or a steady trait.",
+   "依旧": "依旧 is 'still, as before': something has not changed."
+  },
+  "items": [
+   {
+    "zh": "找了三天，[总算]找到了那把钥匙。",
+    "en": "After three days of looking, at long last I found that key.",
+    "why": "After much trouble: 总算."
+   },
+   {
+    "zh": "他[一向]很准时，从来不迟到。",
+    "en": "He has always been on time; he is never late.",
+    "why": "A steady habit: 一向."
+   },
+   {
+    "zh": "十年过去了，这条街[依旧]那么热闹。",
+    "en": "Ten years have passed, and this street is as lively as ever.",
+    "why": "Nothing changed after ten years: 依旧."
+   },
+   {
+    "zh": "下了一个星期的雨，今天[总算]停了。",
+    "en": "After a week of rain, today it has stopped at long last.",
+    "why": "After a long wait: 总算."
+   },
+   {
+    "zh": "她对客人[一向]很热情。",
+    "en": "She has always been warm to her guests.",
+    "why": "A steady trait: 一向."
+   },
+   {
+    "zh": "虽然失败了很多次，他[依旧]没有放弃。",
+    "en": "Although he failed many times, he still did not give up.",
+    "why": "He goes on as before: 依旧."
+   },
+   {
+    "zh": "写了一年，这本书[总算]写完了。",
+    "en": "After a year of writing, this book is finished at long last.",
+    "why": "After much work: 总算."
+   },
+   {
+    "zh": "爸爸[一向]不喜欢吃甜的东西。",
+    "en": "Dad has never liked sweet things.",
+    "why": "Always so, up to now: 一向."
+   },
+   {
+    "zh": "到了晚上十二点，办公室里的灯[依旧]亮着。",
+    "en": "At midnight the lights in the office were still on.",
+    "why": "No change: 依旧."
+   }
+  ]
+ },
+ {
+  "id": "mingming-qiahao",
+  "title": "明明 or 恰好?",
+  "opts": [
+   "明明",
+   "恰好"
+  ],
+  "needs": [
+   "mingming6",
+   "weibi6"
+  ],
+  "means": {
+   "明明": "明明 is 'clearly': the fact is plain, but someone acts as if it were not so.",
+   "恰好": "恰好 is 'just right, as it happens': the time, number or place fits by chance."
+  },
+  "items": [
+   {
+    "zh": "你[明明]知道，为什么不告诉我？",
+    "en": "You clearly knew. Why didn't you tell me?",
+    "why": "The fact is plain, yet…: 明明."
+   },
+   {
+    "zh": "我到车站的时候，车[恰好]来了。",
+    "en": "When I got to the station, the bus happened to come.",
+    "why": "Good timing: 恰好."
+   },
+   {
+    "zh": "我[明明]把钱包放在桌子上了，怎么不见了？",
+    "en": "I clearly put my wallet on the table. How can it be gone?",
+    "why": "He is sure of it: 明明."
+   },
+   {
+    "zh": "这双鞋[恰好]是我的号码。",
+    "en": "These shoes happen to be my size.",
+    "why": "They fit by chance: 恰好."
+   },
+   {
+    "zh": "他[明明]很累，却说不累。",
+    "en": "He is clearly tired, but he says he isn't.",
+    "why": "明明…却…: 明明."
+   },
+   {
+    "zh": "我有两张票，你[恰好]也想去，真巧！",
+    "en": "I have two tickets, and you happen to want to go too. What a coincidence!",
+    "why": "By chance: 恰好."
+   },
+   {
+    "zh": "天气预报[明明]说是晴天，现在却下雨了。",
+    "en": "The forecast clearly said sunny, but now it's raining.",
+    "why": "The fact against what happened: 明明."
+   },
+   {
+    "zh": "三加七[恰好]是十。",
+    "en": "Three plus seven is exactly ten.",
+    "why": "An exact fit: 恰好."
+   }
+  ]
+ },
+ {
+  "id": "tedi-toutou-ganmang",
+  "title": "特地, 偷偷 or 赶忙?",
+  "opts": [
+   "特地",
+   "偷偷",
+   "赶忙"
+  ],
+  "needs": [
+   "tedi6",
+   "bujin6"
+  ],
+  "means": {
+   "特地": "特地 is 'specially': you did it just for this purpose.",
+   "偷偷": "偷偷 is 'secretly': nobody is meant to see it.",
+   "赶忙": "赶忙 is 'hurriedly': you do it at once."
+  },
+  "items": [
+   {
+    "zh": "妈妈知道我要回来，[特地]做了我爱吃的菜。",
+    "en": "Knowing I was coming back, Mum specially cooked the dishes I love.",
+    "why": "Just for me: 特地."
+   },
+   {
+    "zh": "弟弟[偷偷]吃了冰箱里的蛋糕。",
+    "en": "My little brother secretly ate the cake in the fridge.",
+    "why": "He did not want to be seen: 偷偷."
+   },
+   {
+    "zh": "看见老人摔倒了，他[赶忙]过去帮忙。",
+    "en": "Seeing the old man fall, he hurried over to help.",
+    "why": "At once: 赶忙."
+   },
+   {
+    "zh": "听见有人敲门，我[赶忙]去开门。",
+    "en": "Hearing someone knock, I hurried to open the door.",
+    "why": "At once: 赶忙."
+   },
+   {
+    "zh": "为了看这场比赛，他[特地]从上海飞过来。",
+    "en": "He flew over from Shanghai specially to see this match.",
+    "why": "Just for the match: 特地."
+   },
+   {
+    "zh": "上课的时候，他[偷偷]看手机。",
+    "en": "During class he looked at his phone secretly.",
+    "why": "The teacher must not see: 偷偷."
+   },
+   {
+    "zh": "她发现自己说错了，[赶忙]道歉。",
+    "en": "She noticed she had said something wrong and quickly apologised.",
+    "why": "At once: 赶忙."
+   },
+   {
+    "zh": "谢谢你[特地]来机场接我。",
+    "en": "Thank you for coming to the airport specially to meet me.",
+    "why": "Just to meet me: 特地."
+   },
+   {
+    "zh": "他没说再见，就[偷偷]离开了。",
+    "en": "Without saying goodbye, he left secretly.",
+    "why": "Nobody saw him go: 偷偷."
+   }
+  ]
+ },
+ {
+  "id": "baochi-jianchi-weichi",
+  "title": "保持, 坚持 or 维持?",
+  "opts": [
+   "保持",
+   "坚持",
+   "维持"
+  ],
+  "needs": [],
+  "means": {
+   "保持": "保持 is 'to keep' a good state as it is: quiet, clean, in touch.",
+   "坚持": "坚持 is 'to keep at it': you do not give up, though it is hard.",
+   "维持": "维持 is 'to keep going, just enough': life, order, a balance that could fail."
+  },
+  "items": [
+   {
+    "zh": "请[保持]安静。",
+    "en": "Please keep quiet.",
+    "why": "A state to keep: 保持."
+   },
+   {
+    "zh": "他每天[坚持]跑步，下雨也不停。",
+    "en": "He keeps on running every day, even in the rain.",
+    "why": "He does not give up: 坚持."
+   },
+   {
+    "zh": "他的工资只能[维持]一家人的生活。",
+    "en": "His wages can only just keep the family going.",
+    "why": "Just enough: 维持."
+   },
+   {
+    "zh": "我们毕业以后一直[保持]联系。",
+    "en": "We have kept in touch since we graduated.",
+    "why": "保持联系: 保持."
+   },
+   {
+    "zh": "虽然大家都反对，他还是[坚持]自己的看法。",
+    "en": "Although everyone was against it, he still held to his own view.",
+    "why": "He does not give up his view: 坚持."
+   },
+   {
+    "zh": "警察在路口[维持]交通秩序。",
+    "en": "The police are keeping the traffic in order at the crossing.",
+    "why": "维持秩序: 维持."
+   },
+   {
+    "zh": "再[坚持]一下，马上就到山顶了！",
+    "en": "Hold on a little longer, we're nearly at the top!",
+    "why": "Do not give up: 坚持."
+   },
+   {
+    "zh": "为了[保持]健康，她很少吃甜的东西。",
+    "en": "To stay healthy, she seldom eats sweet things.",
+    "why": "A good state to keep: 保持."
+   },
+   {
+    "zh": "病人靠机器[维持]生命。",
+    "en": "The patient is kept alive by a machine.",
+    "why": "Life that could fail: 维持."
+   }
+  ]
+ },
+ {
+  "id": "chongfen-chongzu-chongman",
+  "title": "充分, 充足 or 充满?",
+  "opts": [
+   "充分",
+   "充足",
+   "充满"
+  ],
+  "needs": [],
+  "means": {
+   "充分": "充分 is 'full, thorough', for reasons, preparation and use.",
+   "充足": "充足 is 'plenty', for things you can measure: light, water, time, money.",
+   "充满": "充满 is a verb, 'to be full of': hope, sunlight, laughter."
+  },
+  "items": [
+   {
+    "zh": "考试以前，他做了[充分]的准备。",
+    "en": "Before the exam he prepared thoroughly.",
+    "why": "Preparation: 充分."
+   },
+   {
+    "zh": "这个房间阳光[充足]，很适合养花。",
+    "en": "This room has plenty of sunlight and is good for growing flowers.",
+    "why": "An amount of light: 充足."
+   },
+   {
+    "zh": "孩子们的脸上[充满]了笑容。",
+    "en": "The children's faces were full of smiles.",
+    "why": "A verb with an object: 充满."
+   },
+   {
+    "zh": "我们对未来[充满]信心。",
+    "en": "We are full of confidence in the future.",
+    "why": "对…充满信心: 充满."
+   },
+   {
+    "zh": "你的理由不够[充分]，我不能同意。",
+    "en": "Your reasons are not good enough, and I can't agree.",
+    "why": "Reasons: 充分."
+   },
+   {
+    "zh": "运动以后要有[充足]的睡眠。",
+    "en": "After exercise you need plenty of sleep.",
+    "why": "An amount of sleep: 充足."
+   },
+   {
+    "zh": "我们应该[充分]利用时间。",
+    "en": "We should make full use of our time.",
+    "why": "充分利用: 充分."
+   },
+   {
+    "zh": "今年雨水[充足]，水果特别甜。",
+    "en": "There has been plenty of rain this year, and the fruit is especially sweet.",
+    "why": "An amount of water: 充足."
+   },
+   {
+    "zh": "这座城市[充满]了活力。",
+    "en": "This city is full of life.",
+    "why": "A verb with an object: 充满."
+   }
+  ]
+ },
+ {
+  "id": "yange-yanli-yanzhong",
+  "title": "严格, 严厉 or 严重?",
+  "opts": [
+   "严格",
+   "严厉",
+   "严重"
+  ],
+  "needs": [],
+  "means": {
+   "严格": "严格 is 'strict': rules and standards are kept exactly.",
+   "严厉": "严厉 is 'stern, severe': a person's tone, look or punishment is hard.",
+   "严重": "严重 is 'serious': an illness, a problem or a mistake is bad."
+  },
+  "items": [
+   {
+    "zh": "学校对学生的要求很[严格]。",
+    "en": "The school has strict demands on its students.",
+    "why": "Demands: 严格."
+   },
+   {
+    "zh": "他的病很[严重]，需要马上住院。",
+    "en": "His illness is serious; he needs to go to hospital at once.",
+    "why": "An illness: 严重."
+   },
+   {
+    "zh": "爸爸用[严厉]的目光看着我，一句话也不说。",
+    "en": "Dad looked at me sternly and didn't say a word.",
+    "why": "A look: 严厉."
+   },
+   {
+    "zh": "这里的空气污染越来越[严重]。",
+    "en": "The air pollution here is getting more and more serious.",
+    "why": "A problem: 严重."
+   },
+   {
+    "zh": "食品必须经过[严格]的检查。",
+    "en": "Food must go through strict checks.",
+    "why": "Checks follow rules: 严格."
+   },
+   {
+    "zh": "经理[严厉]地批评了他。",
+    "en": "The manager criticised him severely.",
+    "why": "A hard tone: 严厉."
+   },
+   {
+    "zh": "这是一个[严重]的错误。",
+    "en": "This is a serious mistake.",
+    "why": "A mistake: 严重."
+   },
+   {
+    "zh": "运动员要[严格]控制饮食。",
+    "en": "Athletes must control their diet strictly.",
+    "why": "Keeping to a rule: 严格."
+   },
+   {
+    "zh": "老师的声音突然变得很[严厉]。",
+    "en": "The teacher's voice suddenly became stern.",
+    "why": "A tone of voice: 严厉."
+   }
+  ]
+ }
+]

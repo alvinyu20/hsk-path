@@ -1,0 +1,1254 @@
+{
+ "scenarios": [
+  {
+   "id": "podcast",
+   "glyph": "播",
+   "title": "On a podcast",
+   "sub": "Interviews, 5 turns",
+   "scene": "cheer",
+   "goals": [
+    "Say you have always loved travelling (一向)",
+    "Give the reason you learn Chinese (之所以…是因为…)",
+    "Say you almost gave up for a time (一时)",
+    "Say you have not missed a day up to now (到…为止)"
+   ],
+   "words": [
+    "节目",
+    "主播",
+    "经历",
+    "恰好",
+    "坚持",
+    "观众"
+   ],
+   "ai": [
+    {
+     "zh": "欢迎来到我们的节目！你可以先给观众介绍一下自己。",
+     "en": "Welcome to our show! You can begin by telling the audience a little about yourself."
+    },
+    {
+     "zh": "你为什么开始学中文呢？",
+     "en": "Why did you start learning Chinese?"
+    },
+    {
+     "zh": "学习中有没有想放弃的时候？",
+     "en": "Were there times in your studies when you wanted to give up?"
+    },
+    {
+     "zh": "那你是怎么坚持下来的？",
+     "en": "Then how did you keep going?"
+    },
+    {
+     "zh": "太了不起了！谢谢你今天来分享你的故事。",
+     "en": "That's amazing! Thank you for coming today to share your story."
+    }
+   ],
+   "you": [
+    {
+     "zh": "大家好，我一向喜欢旅行，已经去过三十多个国家了。",
+     "en": "Hello, everyone. I have always loved travelling, and I have already been to more than thirty countries."
+    },
+    {
+     "zh": "我之所以学中文，是因为想跟当地人聊天。",
+     "en": "The reason why I learn Chinese is that I want to chat with local people."
+    },
+    {
+     "zh": "有，一时记不住那么多字，差点儿放弃了。",
+     "en": "There were. For a time I couldn't remember so many characters, and I almost gave up."
+    },
+    {
+     "zh": "我每天学一点，到现在为止，一天也没停过。",
+     "en": "I study a little every day, and up to now I haven't stopped for a single day."
+    }
+   ]
+  },
+  {
+   "id": "salary",
+   "glyph": "薪",
+   "title": "Asking for a pay rise",
+   "sub": "Work, 5 turns",
+   "scene": "interview",
+   "goals": [
+    "Say your projects went well and you want to talk about pay",
+    "Ask for twenty per cent more (两成)",
+    "Accept ten per cent now and leave the rest (也好, 至于)",
+    "Thank him and say you will do your utmost (尽最大的努力)"
+   ],
+   "words": [
+    "薪水",
+    "业绩",
+    "项目",
+    "奖金",
+    "经理",
+    "收入"
+   ],
+   "ai": [
+    {
+     "zh": "你找我有什么事？坐下说吧。",
+     "en": "Why are you looking for me? Sit down and tell me."
+    },
+    {
+     "zh": "你的成绩我都看在眼里。你希望涨多少？",
+     "en": "I have seen all your results. How much of a rise do you hope for?"
+    },
+    {
+     "zh": "两成恐怕有点儿难，今年公司的情况你也知道。",
+     "en": "Twenty per cent is a bit hard, I'm afraid. You know the company's situation this year too."
+    },
+    {
+     "zh": "这个我可以考虑。我下周给你答复。",
+     "en": "That I can consider. I'll give you an answer next week."
+    },
+    {
+     "zh": "好，你先回去工作吧。",
+     "en": "Good. You go back to work for now."
+    }
+   ],
+   "you": [
+    {
+     "zh": "经理，今年我负责的项目都完成得不错，我想谈谈薪水。",
+     "en": "Manager, the projects I was in charge of this year all went well. I want to talk about my salary."
+    },
+    {
+     "zh": "我希望涨两成。我的工作量比去年多了不少。",
+     "en": "I hope for twenty per cent. I have a lot more work than last year."
+    },
+    {
+     "zh": "那先涨一成也好，至于剩下的，明年再谈。",
+     "en": "Then ten per cent first is fine too. As for the rest, let's talk about it next year."
+    },
+    {
+     "zh": "谢谢经理。不管结果怎么样，我都会尽最大的努力。",
+     "en": "Thank you, manager. Whatever the result, I will do my utmost."
+    }
+   ]
+  },
+  {
+   "id": "horse",
+   "glyph": "马",
+   "title": "A ride on the grassland",
+   "sub": "Travel, 5 turns",
+   "goals": [
+    "Say the web clearly says 150 (明明)",
+    "Offer a choice: 300 in all, or you walk (要么…要么…)",
+    "Say look how scared your friend is (看把…得)",
+    "Ask if you will be back before dark"
+   ],
+   "words": [
+    "草原",
+    "骑",
+    "天黑",
+    "明明",
+    "拍",
+    "抓住"
+   ],
+   "ai": [
+    {
+     "zh": "来骑马吧！一个人两百，走一个小时，可以看到最美的草原。",
+     "en": "Come and ride a horse! Two hundred a person for an hour, and you can see the most beautiful grassland."
+    },
+    {
+     "zh": "那是去年的价格。这样吧，你们两个人一共三百五十。",
+     "en": "That was last year's price. How about this: three hundred and fifty for the two of you."
+    },
+    {
+     "zh": "好吧好吧，三百就三百。你们以前骑过吗？",
+     "en": "All right, all right, three hundred it is. Have you ridden one before?"
+    },
+    {
+     "zh": "别怕，坐好了，用手抓住前面就行。",
+     "en": "Don't be afraid. Sit properly and just hold on to the front with your hands."
+    },
+    {
+     "zh": "放心，我带你们去最高的地方，那里拍日落最漂亮。",
+     "en": "Relax, I'll take you to the highest spot. It's the most beautiful place to photograph the sunset."
+    }
+   ],
+   "you": [
+    {
+     "zh": "两百？网上明明写着一百五十。",
+     "en": "Two hundred? Online it clearly says a hundred and fifty."
+    },
+    {
+     "zh": "要么一共三百，要么我们就自己走上去。",
+     "en": "Either three hundred in all, or we'll walk up by ourselves."
+    },
+    {
+     "zh": "没有。看把我朋友吓得，他不敢上去。",
+     "en": "No. Look how scared my friend is; he doesn't dare to get on."
+    },
+    {
+     "zh": "好。天黑以前能回来吗？我们想拍日落。",
+     "en": "Good. Can we be back before dark? We want to take photos of the sunset."
+    }
+   ]
+  },
+  {
+   "id": "report6",
+   "glyph": "警",
+   "title": "Your bag is gone",
+   "sub": "Help, 5 turns",
+   "scene": "visa",
+   "goals": [
+    "Say what was in the bag (除…外)",
+    "Say when and where, and that you looked away for a moment (一时)",
+    "Describe the man in the black hat (不时, 偷偷)",
+    "Ask them to contact you so you do not miss your train (以免)"
+   ],
+   "words": [
+    "警察",
+    "身份证",
+    "不时",
+    "偷偷",
+    "录像",
+    "联系"
+   ],
+   "ai": [
+    {
+     "zh": "你好，别着急，慢慢说，丢了什么？",
+     "en": "Hello, don't worry. Take your time. What did you lose?"
+    },
+    {
+     "zh": "是什么时候发现的？当时你在哪里？",
+     "en": "When did you notice? Where were you at the time?"
+    },
+    {
+     "zh": "旁边有没有什么奇怪的人？",
+     "en": "Was there anyone strange nearby?"
+    },
+    {
+     "zh": "这个情况很重要。我们马上查车站的录像。",
+     "en": "That's very important. We'll check the station's video at once."
+    },
+    {
+     "zh": "好的，请把你的电话号码写在这里。",
+     "en": "All right. Please write your phone number here."
+    }
+   ],
+   "you": [
+    {
+     "zh": "我的包不见了。里面除现金外，还有身份证和电脑。",
+     "en": "My bag is gone. Besides cash, my ID card and computer were in it."
+    },
+    {
+     "zh": "大概半个小时前。我在车站买水，一时没注意，包就没了。",
+     "en": "About half an hour ago. I was buying water at the station. For a moment I wasn't paying attention, and the bag was gone."
+    },
+    {
+     "zh": "有一个戴黑帽子的男人，不时看我，还偷偷跟着我。",
+     "en": "There was a man in a black hat. He looked at me from time to time and even followed me secretly."
+    },
+    {
+     "zh": "谢谢。一有消息，请马上跟我联系，以免我错过火车。",
+     "en": "Thank you. As soon as there is news, please contact me at once, so that I don't miss my train."
+    }
+   ]
+  },
+  {
+   "id": "lawyer",
+   "glyph": "律",
+   "title": "Advice from a lawyer",
+   "sub": "Law, 5 turns",
+   "scene": "contract",
+   "goals": [
+    "Say you have not been paid though you clearly have a contract (明明)",
+    "Say what the contract says and what the manager keeps saying (一再)",
+    "Say you kept the emails and ask if they are enough (足以)",
+    "Agree to talk first and see (再说)"
+   ],
+   "words": [
+    "律师",
+    "合同",
+    "法律",
+    "证据",
+    "赔偿",
+    "公司"
+   ],
+   "ai": [
+    {
+     "zh": "请坐。你遇到了什么问题？",
+     "en": "Please sit down. What problem have you run into?"
+    },
+    {
+     "zh": "合同带来了吗？上面是怎么写的？",
+     "en": "Did you bring the contract? What does it say?"
+    },
+    {
+     "zh": "你手里还有别的证据吗？比如短信或者邮件。",
+     "en": "Do you have any other evidence? Text messages or emails, for example."
+    },
+    {
+     "zh": "足够了。我建议先跟公司谈，除非谈不成，才去法院。",
+     "en": "That's enough. I suggest talking to the company first. Go to court only if the talks fail."
+    },
+    {
+     "zh": "对。谈的时候记得把内容写下来。",
+     "en": "Right. When you talk, remember to write down what is said."
+    }
+   ],
+   "you": [
+    {
+     "zh": "公司三个月没发工资了，我明明有合同。",
+     "en": "The company hasn't paid me for three months, and I clearly have a contract."
+    },
+    {
+     "zh": "带来了。上面写着每月五号发工资，可是经理一再说没有钱。",
+     "en": "I did. It says wages are paid on the fifth of every month, but the manager has said again and again that there is no money."
+    },
+    {
+     "zh": "有，所有的邮件我都保存了。这些足以证明吗？",
+     "en": "Yes, I have saved all the emails. Are these enough to prove it?"
+    },
+    {
+     "zh": "好，那我先跟他们谈。谈不成再说。",
+     "en": "All right, then I'll talk to them first. If that fails, we'll see."
+    }
+   ]
+  },
+  {
+   "id": "startup6",
+   "glyph": "投",
+   "title": "Pitch your idea",
+   "sub": "Business, 5 turns",
+   "scene": "meeting",
+   "goals": [
+    "Say what your company makes",
+    "Say others do a lot but old people cannot use them (虽…却…)",
+    "Say you have 50,000 users, double the number (翻了一番)",
+    "Explain the risk (除非…否则…)"
+   ],
+   "words": [
+    "投资",
+    "用户",
+    "市场",
+    "利润",
+    "软件",
+    "风险"
+   ],
+   "ai": [
+    {
+     "zh": "我只有十分钟。你的公司是做什么的？",
+     "en": "I only have ten minutes. What does your company do?"
+    },
+    {
+     "zh": "市场上已经有很多这样的软件了。",
+     "en": "There are already many apps like this on the market."
+    },
+    {
+     "zh": "听起来不错。现在有多少用户？",
+     "en": "That sounds good. How many users do you have now?"
+    },
+    {
+     "zh": "很有意思。你最担心的风险是什么？",
+     "en": "Very interesting. What risk worries you most?"
+    },
+    {
+     "zh": "好，把详细的计划发给我，以便我们下周讨论。",
+     "en": "Good. Send me the detailed plan so that we can discuss it next week."
+    }
+   ],
+   "you": [
+    {
+     "zh": "我们做一个软件，帮老人用手机看病、买菜。",
+     "en": "We make an app that helps old people see a doctor and buy groceries by phone."
+    },
+    {
+     "zh": "那些软件功能虽多，老人却不会用。我们的只有三个按键。",
+     "en": "Although those apps have many functions, old people can't use them. Ours has only three buttons."
+    },
+    {
+     "zh": "五万个。跟半年前相比，翻了一番。",
+     "en": "Fifty thousand. Compared with half a year ago, it has doubled."
+    },
+    {
+     "zh": "我们的资金最多能用一年，除非找到投资，否则很难发展。",
+     "en": "Our money can last a year at most. Unless we find investment, it will be hard to grow."
+    }
+   ]
+  },
+  {
+   "id": "parents6",
+   "glyph": "师",
+   "title": "Talking to the teacher",
+   "sub": "School, 5 turns",
+   "scene": "school",
+   "goals": [
+    "Say how tired the homework makes him (看把他…得)",
+    "Ask if he plays too many games",
+    "Admit you criticise him as soon as marks are bad",
+    "Promise to find time for him every evening"
+   ],
+   "words": [
+    "成绩",
+    "注意力",
+    "批评",
+    "游戏",
+    "表扬",
+    "作业"
+   ],
+   "ai": [
+    {
+     "zh": "您好，我想跟您谈谈孩子最近的情况。",
+     "en": "Hello. I want to talk with you about your child's recent situation."
+    },
+    {
+     "zh": "作业其实不多。他上课的时候注意力不太集中。",
+     "en": "There isn't really much homework. He doesn't concentrate very well in class."
+    },
+    {
+     "zh": "有可能。您在家对他怎么样？",
+     "en": "It's possible. How are you with him at home?"
+    },
+    {
+     "zh": "与其批评他，不如多表扬他。他画画就画得非常好。",
+     "en": "Rather than criticise him, better praise him more. He paints really well."
+    },
+    {
+     "zh": "太好了。孩子需要的就是您的陪伴。",
+     "en": "Wonderful. Your company is just what the child needs."
+    }
+   ],
+   "you": [
+    {
+     "zh": "老师好。他最近作业写到很晚，看把他累得。",
+     "en": "Hello. Recently he's been doing homework till very late. Look how tired it makes him."
+    },
+    {
+     "zh": "真的？我一问他，他就说没事。是不是玩游戏玩得太多了？",
+     "en": "Is that so? Whenever I ask him, he says everything is fine. Is he playing too many games?"
+    },
+    {
+     "zh": "我工作忙，一看到成绩不好就批评他。",
+     "en": "I'm busy with work, and as soon as I see that his marks are not good, I criticise him."
+    },
+    {
+     "zh": "您说得对。今后我每天晚上抽时间陪陪他。",
+     "en": "You're right. From now on I'll find time every evening to be with him."
+    }
+   ]
+  },
+  {
+   "id": "rescue",
+   "glyph": "救",
+   "title": "Lost on the mountain",
+   "sub": "Emergency, 5 turns",
+   "goals": [
+    "Say you are lost and it is getting dark",
+    "Say how many you are and that a friend fell (不料)",
+    "Say your battery is at ten per cent (一成)",
+    "Say where you will wait"
+   ],
+   "words": [
+    "救援",
+    "受伤",
+    "位置",
+    "迷路",
+    "不料",
+    "冷静"
+   ],
+   "ai": [
+    {
+     "zh": "您好，这里是救援中心。您在什么地方？",
+     "en": "Hello, this is the rescue centre. Where are you?"
+    },
+    {
+     "zh": "别害怕。你们有几个人？有没有人受伤？",
+     "en": "Don't be afraid. How many of you are there? Is anyone hurt?"
+    },
+    {
+     "zh": "手机还有多少电？能把位置发过来吗？",
+     "en": "How much power does the phone have? Can you send us your location?"
+    },
+    {
+     "zh": "收到了。我们一个小时以内到。多穿衣服，千万别乱走。",
+     "en": "Got it. We'll be there within an hour. Put on more clothes, and don't wander about."
+    },
+    {
+     "zh": "做得好。救援队已经出发了，保持冷静。",
+     "en": "Well done. The rescue team has already set out. Stay calm."
+    }
+   ],
+   "you": [
+    {
+     "zh": "我们在山上迷路了，周围都是树，天快黑了。",
+     "en": "We're lost on the mountain. There are trees all around, and it's getting dark."
+    },
+    {
+     "zh": "三个人。我朋友不料摔了一下，脚疼得走不了路。",
+     "en": "Three. My friend fell unexpectedly, and his foot hurts so much that he can't walk."
+    },
+    {
+     "zh": "只剩一成了。位置刚发过去，请快一点！",
+     "en": "Only ten per cent left. I've just sent the location. Please be quick!"
+    },
+    {
+     "zh": "好，我们就在大石头旁边等，手机的灯会一直开着。",
+     "en": "All right. We'll wait beside the big rock, and we will keep the phone light on."
+    }
+   ]
+  },
+  {
+   "id": "farmstay",
+   "glyph": "农",
+   "title": "A night at a farm",
+   "sub": "Travel, 5 turns",
+   "scene": "hotel",
+   "goals": [
+    "Say how quiet it is compared with the city",
+    "Say you want to try everything they grow (凡是…都…)",
+    "Say you have long wanted to try and ask what is in season",
+    "Say your shoes are soaked and never mind (透了, 算了)"
+   ],
+   "words": [
+    "村子",
+    "院子",
+    "摘",
+    "新鲜",
+    "热闹",
+    "老板"
+   ],
+   "ai": [
+    {
+     "zh": "欢迎欢迎！路上辛苦了。房间在二楼，能看到整个村子。",
+     "en": "Welcome, welcome! You must be tired from the trip. The room is on the second floor; you can see the whole village from it."
+    },
+    {
+     "zh": "是啊。晚饭想吃什么？菜都是自己种的。",
+     "en": "Yes. What would you like for dinner? We grow all the vegetables ourselves."
+    },
+    {
+     "zh": "哈哈，好！那你跟我一起去地里摘菜吧。",
+     "en": "Ha ha, good! Then you come with me to the field and pick the vegetables."
+    },
+    {
+     "zh": "有黄瓜、西红柿，还有玉米。小心脚下，昨天刚下过雨。",
+     "en": "There are cucumbers, tomatoes, and corn too. Mind your step; it rained just yesterday."
+    },
+    {
+     "zh": "哈哈，这才像村里人呢！",
+     "en": "Ha ha, now you look like a real villager!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "太美了！城里总是那么吵，这里可真安静。",
+     "en": "How beautiful! The city is always so noisy, and it's really quiet here."
+    },
+    {
+     "zh": "凡是您家种的，我都想尝一尝。",
+     "en": "I want to try everything that your family grows."
+    },
+    {
+     "zh": "我早就想试一试了。这个季节能摘到什么？",
+     "en": "I have long wanted to try. What can we pick in this season?"
+    },
+    {
+     "zh": "哎呀，鞋子湿透了！算了，不穿鞋了。",
+     "en": "Oh dear, my shoes are wet through! Never mind, I'll go without shoes."
+    }
+   ]
+  },
+  {
+   "id": "sorry6",
+   "glyph": "歉",
+   "title": "Saying sorry to a friend",
+   "sub": "Friends, 5 turns",
+   "scene": "exchange",
+   "goals": [
+    "Say sorry for telling the secret",
+    "Admit it slipped out in a happy moment (一时)",
+    "Say what is said is said, and you will explain (说了就说了)",
+    "Offer a meal and promise to say nothing"
+   ],
+   "words": [
+    "道歉",
+    "生气",
+    "原谅",
+    "误会",
+    "秘密",
+    "信任"
+   ],
+   "ai": [
+    {
+     "zh": "你找我干什么？我还在生气呢。",
+     "en": "Why are you looking for me? I'm still angry."
+    },
+    {
+     "zh": "你明明答应过我，谁都不说。",
+     "en": "You clearly promised me you wouldn't tell anyone."
+    },
+    {
+     "zh": "现在全公司都知道了，你让我怎么办？",
+     "en": "Now the whole company knows. What would you have me do?"
+    },
+    {
+     "zh": "算了，解释反而更奇怪。",
+     "en": "Forget it. Explaining would only make it stranger."
+    },
+    {
+     "zh": "好吧，这次就原谅你。不过，我要吃最贵的。",
+     "en": "All right, I forgive you this time. But I want to eat the most expensive thing."
+    }
+   ],
+   "you": [
+    {
+     "zh": "对不起，我不该把你的秘密告诉别人。",
+     "en": "I'm sorry. I shouldn't have told others your secret."
+    },
+    {
+     "zh": "是我不对。我一时高兴，就说出来了，后悔死了。",
+     "en": "It was my fault. I was happy for a moment and it slipped out. I regret it so much."
+    },
+    {
+     "zh": "说了就说了，可是我会一个一个地跟他们解释。",
+     "en": "What's said is said, but I will explain to them one by one."
+    },
+    {
+     "zh": "那我请你吃饭，以后你的事我一个字也不说，好吗？",
+     "en": "Then I'll treat you to a meal, and from now on I won't say one word about your business, all right?"
+    }
+   ]
+  },
+  {
+   "id": "aidebate",
+   "glyph": "智",
+   "title": "Is AI good for students?",
+   "sub": "Opinions, 5 turns",
+   "scene": "exchange",
+   "goals": [
+    "Disagree gently (未必)",
+    "Admit the point, then answer it (那倒是)",
+    "Say how you use it",
+    "Say even a teacher can be wrong (就算…也…)"
+   ],
+   "words": [
+    "人工智能",
+    "依赖",
+    "效率",
+    "思考",
+    "答案",
+    "工具"
+   ],
+   "ai": [
+    {
+     "zh": "我觉得学生不应该用人工智能写作业。你说呢？",
+     "en": "I think students shouldn't use AI to do their homework. What do you say?"
+    },
+    {
+     "zh": "可是大家都用它找答案，就不会自己思考了。",
+     "en": "But if everyone uses it to find answers, they won't be able to think for themselves."
+    },
+    {
+     "zh": "那你平时是怎么用的？",
+     "en": "Then how do you normally use it?"
+    },
+    {
+     "zh": "这个办法不错。可是万一它说错了呢？",
+     "en": "That's a good method. But what if it gets something wrong?"
+    },
+    {
+     "zh": "有道理，我也去试试你的办法。",
+     "en": "That makes sense. I'll go and try your method too."
+    }
+   ],
+   "you": [
+    {
+     "zh": "未必。用得好，它就像一位老师。",
+     "en": "Not necessarily. Used well, it is like a teacher."
+    },
+    {
+     "zh": "那倒是。不过问题在人，不在工具。",
+     "en": "That's true. But the problem is in people, not in the tool."
+    },
+    {
+     "zh": "我先自己写，再让它检查，从来不直接要答案。",
+     "en": "I write by myself first, then let it check. I never ask for the answer directly."
+    },
+    {
+     "zh": "所以要多查几个地方。就算是老师，也会有说错的时候。",
+     "en": "So you should check in several places. Even a teacher gets things wrong sometimes."
+    }
+   ]
+  },
+  {
+   "id": "musclehurt",
+   "glyph": "腰",
+   "title": "Too much sitting",
+   "sub": "Health, 5 turns",
+   "scene": "clinic",
+   "goals": [
+    "Say your back has hurt for over a month",
+    "Say how long you sit every day",
+    "Ask if you need an operation",
+    "Say you feel at ease at last (总算)"
+   ],
+   "words": [
+    "腰",
+    "姿势",
+    "按摩",
+    "肌肉",
+    "锻炼",
+    "疼"
+   ],
+   "ai": [
+    {
+     "zh": "你哪里疼？",
+     "en": "Where are you hurting?"
+    },
+    {
+     "zh": "你是做什么工作的？每天坐多长时间？",
+     "en": "What is your job? How long do you sit every day?"
+    },
+    {
+     "zh": "难怪。你的肌肉太紧张了，姿势也不对。",
+     "en": "No wonder. Your muscles are too tense, and your posture isn't right either."
+    },
+    {
+     "zh": "不用。每坐一个小时就站起来走走，再做一些适度的运动。",
+     "en": "No. For every hour you sit, get up and walk around, and do some moderate exercise."
+    },
+    {
+     "zh": "现在不严重，可是再这样坐下去，就难说了。",
+     "en": "It isn't serious now, but if you go on sitting like this, it's hard to say."
+    }
+   ],
+   "you": [
+    {
+     "zh": "我的腰疼了一个多月了，吃了药也没用。",
+     "en": "My lower back has hurt for more than a month. I took medicine, but it was no use."
+    },
+    {
+     "zh": "我写程序，一坐就是十个小时，有时连饭都忘了吃。",
+     "en": "I write programs. Once I sit down, it's ten hours, and sometimes I even forget to eat."
+    },
+    {
+     "zh": "要做手术吗？我有点儿害怕。",
+     "en": "Do I need an operation? I'm a bit scared."
+    },
+    {
+     "zh": "好。总算放心了，我还以为很严重呢。",
+     "en": "All right. At last I feel at ease. I thought it was serious."
+    }
+   ]
+  },
+  {
+   "id": "antique",
+   "glyph": "古",
+   "title": "At the antique stall",
+   "sub": "Shopping, 5 turns",
+   "goals": [
+    "Say come off it, last year's date is on it (得了吧)",
+    "Admit the colour is nice, but doubt it (倒是)",
+    "Say you like it anyway and offer 80",
+    "Say forget it and walk away (算了)"
+   ],
+   "words": [
+    "瓷器",
+    "清代",
+    "保证",
+    "假",
+    "开玩笑",
+    "算了"
+   ],
+   "ai": [
+    {
+     "zh": "您看这个瓷器，清代的，三千块，不贵！",
+     "en": "Look at this porcelain: Qing dynasty, three thousand, not expensive!"
+    },
+    {
+     "zh": "哎呀，那个是拿错了。您再看这个，肯定是真的。",
+     "en": "Oh dear, I picked up the wrong one. You look at this one; it's surely real."
+    },
+    {
+     "zh": "我在这里干了二十年，凡是我卖的，都能保证质量。",
+     "en": "I've worked here for twenty years. I can guarantee the quality of everything I sell."
+    },
+    {
+     "zh": "八十？您也太会开玩笑了！最少三百。",
+     "en": "Eighty? You must be joking! Three hundred at least."
+    },
+    {
+     "zh": "哎，别走别走！八十就八十，给您包起来。",
+     "en": "Hey, don't go! Eighty it is. I'll wrap it up for you."
+    }
+   ],
+   "you": [
+    {
+     "zh": "得了吧，底下还写着去年的日期呢。",
+     "en": "Come off it. There's last year's date on the bottom."
+    },
+    {
+     "zh": "这个颜色倒是很漂亮，就是不知道是真是假。",
+     "en": "The colour is nice, I admit, but I don't know if it's real or fake."
+    },
+    {
+     "zh": "不管是真是假，我喜欢就行。八十块，卖不卖？",
+     "en": "Real or fake, it's fine as long as I like it. Eighty, will you sell it?"
+    },
+    {
+     "zh": "算了，不买了，我再去别家看看。",
+     "en": "Forget it, I won't buy it. I'll go and look at other stalls."
+    }
+   ]
+  },
+  {
+   "id": "choir",
+   "glyph": "戏",
+   "title": "First night at the opera",
+   "sub": "Culture, 5 turns",
+   "goals": [
+    "Say it is your first time and praise the costumes",
+    "Say that explains the clapping (怪不得)",
+    "Say the subtitles help",
+    "Say you love it now that you have seen it (不看不知道，一看…)"
+   ],
+   "words": [
+    "演员",
+    "表演",
+    "服装",
+    "舞台",
+    "字幕",
+    "故事"
+   ],
+   "ai": [
+    {
+     "zh": "你以前看过中国传统戏剧吗？",
+     "en": "Have you ever seen traditional Chinese opera before?"
+    },
+    {
+     "zh": "是啊。不同颜色的脸代表不同的性格，红色代表勇敢。",
+     "en": "Yes. Different coloured faces stand for different characters. Red stands for bravery."
+    },
+    {
+     "zh": "你听得懂他们唱什么吗？",
+     "en": "Can you understand what they're singing?"
+    },
+    {
+     "zh": "下半场更精彩，要打起来了！",
+     "en": "The second half is even better. They're going to fight!"
+    },
+    {
+     "zh": "那下个月我们再来看别的戏吧。",
+     "en": "Then let's come again next month and see another one."
+    }
+   ],
+   "you": [
+    {
+     "zh": "没有，今天是第一次。演员的服装真漂亮！",
+     "en": "No, today is the first time. The actors' costumes are so beautiful!"
+    },
+    {
+     "zh": "怪不得红脸的那位一上台，大家都鼓掌。",
+     "en": "No wonder everyone clapped as soon as the one with the red face came on stage."
+    },
+    {
+     "zh": "听不懂，不过旁边有字幕，看着看着就明白了。",
+     "en": "I can't, but there are subtitles at the side. After watching for a while I understood."
+    },
+    {
+     "zh": "太好了！不看不知道，一看就喜欢上了。",
+     "en": "Great! I never knew until I watched it, and now I've fallen in love with it."
+    }
+   ]
+  },
+  {
+   "id": "trainwest",
+   "glyph": "车",
+   "title": "On the night train west",
+   "sub": "Travel, 5 turns",
+   "scene": "train",
+   "goals": [
+    "Say you are following the Silk Road (沿着)",
+    "Say the wind must be really strong (特大)",
+    "Ask for a food recommendation",
+    "Thank him: you would not have known"
+   ],
+   "words": [
+    "草原",
+    "沙漠",
+    "窗外",
+    "座位",
+    "聊天",
+    "终点"
+   ],
+   "ai": [
+    {
+     "zh": "你也去新疆吗？我在终点站下车。",
+     "en": "Are you going to Xinjiang too? I'm getting off at the last stop."
+    },
+    {
+     "zh": "真好。你快看窗外，那些风车多大啊！",
+     "en": "How nice. You must look out of the window, quick! Those windmills are so big!"
+    },
+    {
+     "zh": "可不是嘛！我小时候，风一吹，满嘴都是沙子。",
+     "en": "It sure is! When I was little, whenever the wind blew, our mouths were full of sand."
+    },
+    {
+     "zh": "当然是羊肉串！还有葡萄，新疆的葡萄特别甜。",
+     "en": "Lamb skewers, of course! And grapes: Xinjiang's grapes are really sweet."
+    },
+    {
+     "zh": "别客气，来，先尝尝我带的。",
+     "en": "Don't mention it. Here, try some of mine first."
+    }
+   ],
+   "you": [
+    {
+     "zh": "对，我沿着丝绸之路走，先去看沙漠，再去看草原。",
+     "en": "Yes, I'm going along the Silk Road: first the desert, then the grasslands."
+    },
+    {
+     "zh": "哇，多得数不过来！这里的风一定特大。",
+     "en": "Wow, there are more than I can count! The wind here must be really strong."
+    },
+    {
+     "zh": "您是这里人？那您推荐我吃什么？",
+     "en": "You're from here? Then what do you recommend I eat?"
+    },
+    {
+     "zh": "我记下来了。要不是遇到您，我都不知道吃什么好。",
+     "en": "I've written it down. If I hadn't met you, I wouldn't know what to eat."
+    }
+   ]
+  },
+  {
+   "id": "charity",
+   "glyph": "捐",
+   "title": "Giving things away",
+   "sub": "Community, 5 turns",
+   "scene": "volunteer",
+   "goals": [
+    "Say better give them to people who need them (不如)",
+    "Say you sorted them specially to help (特意, 以便)",
+    "Ask what else the children need",
+    "Offer to come and help at the weekend"
+   ],
+   "words": [
+    "捐",
+    "志愿者",
+    "整理",
+    "衣服",
+    "山区",
+    "分类"
+   ],
+   "ai": [
+    {
+     "zh": "您好！您是来捐东西的吗？",
+     "en": "Hello! Have you come to give things away?"
+    },
+    {
+     "zh": "太感谢了！衣服都洗干净了吗？",
+     "en": "Thank you so much! Are the clothes all washed?"
+    },
+    {
+     "zh": "您想得真周到。这些会送到山区的学校。",
+     "en": "How thoughtful of you. These will be sent to schools in the mountains."
+    },
+    {
+     "zh": "除衣服外，他们最需要的是书。",
+     "en": "Besides clothes, what they need most is books."
+    },
+    {
+     "zh": "当然行！周六上午九点，我们在这里等您。",
+     "en": "Of course! Saturday at nine in the morning, we'll be waiting for you here."
+    }
+   ],
+   "you": [
+    {
+     "zh": "对，这些衣服放在家里也是放着，不如给需要的人。",
+     "en": "Yes. These clothes just lie around at home. Better give them to people who need them."
+    },
+    {
+     "zh": "都洗过了，我还特意按大小分好了，以便你们整理。",
+     "en": "They're all washed. I also specially sorted them by size so that it's easy for you to organise them."
+    },
+    {
+     "zh": "那里的孩子还缺什么？我下次一起带来。",
+     "en": "What else do the children there need? I'll bring it along next time."
+    },
+    {
+     "zh": "书我家多的是。周末我也想来帮忙，行吗？",
+     "en": "I have plenty of books at home. I also want to come and help at the weekend. Is that all right?"
+    }
+   ]
+  },
+  {
+   "id": "rooftop",
+   "glyph": "邻",
+   "title": "Smoke on the stairs",
+   "sub": "Neighbours, 5 turns",
+   "scene": "repair",
+   "goals": [
+    "Say the bike charging in the stairwell is dangerous",
+    "Say never mind the others, a fire hurts all (别人归别人)",
+    "Say it was only luck so far",
+    "Offer to show him the new chargers"
+   ],
+   "words": [
+    "楼道",
+    "着火",
+    "危险",
+    "充电",
+    "邻居",
+    "安全"
+   ],
+   "ai": [
+    {
+     "zh": "有事吗？我正在看球呢。",
+     "en": "What is it? I'm watching the match."
+    },
+    {
+     "zh": "大家都这么停，为什么只说我？",
+     "en": "Everyone parks like this. Why only tell me?"
+    },
+    {
+     "zh": "我都停了一年了，也没出过事。",
+     "en": "I've parked there for a year, and nothing has happened."
+    },
+    {
+     "zh": "可是楼下没有地方充电啊。",
+     "en": "But there is no place to charge downstairs."
+    },
+    {
+     "zh": "是吗？我还真不知道。走，现在就去。",
+     "en": "Really? I honestly didn't know. Let's go right now."
+    }
+   ],
+   "you": [
+    {
+     "zh": "您的电动车停在楼道里，还在充电，这太危险了。",
+     "en": "Your electric bike is parked in the stairwell and it's charging. That's too dangerous."
+    },
+    {
+     "zh": "别人归别人，着了火，谁也跑不掉。",
+     "en": "Others are others. If a fire starts, no one can get away."
+    },
+    {
+     "zh": "没出事是运气好，等出了事就晚了。",
+     "en": "Nothing happening is good luck. Once something happens, it's too late."
+    },
+    {
+     "zh": "有，小区门口刚装了十个，我带您去看看。",
+     "en": "There is. Ten were just put in at the gate of the estate. I'll take you to have a look."
+    }
+   ]
+  },
+  {
+   "id": "farewell6",
+   "glyph": "别",
+   "title": "Goodbye and thank you",
+   "sub": "Farewells, 5 turns",
+   "scene": "airport",
+   "goals": [
+    "Say you owe her thanks for two years (多亏)",
+    "Say you want to translate Chinese novels",
+    "Say where you will hang her gift",
+    "Promise to call every year (就算…也…)"
+   ],
+   "words": [
+    "毕业",
+    "照顾",
+    "舍不得",
+    "纪念",
+    "联系",
+    "回国"
+   ],
+   "ai": [
+    {
+     "zh": "行李都准备好了？真舍不得你走。",
+     "en": "Is your luggage all ready? I really hate to see you go."
+    },
+    {
+     "zh": "别这么说，你也教了我很多。回国以后有什么打算？",
+     "en": "Don't say that. You taught me a lot too. What are your plans when you're back home?"
+    },
+    {
+     "zh": "好啊！这个送给你，是我亲手写的字，做个纪念吧。",
+     "en": "Great! This is for you. I wrote it by hand, as a keepsake."
+    },
+    {
+     "zh": "以后有空，一定要回来看看。",
+     "en": "When you have time in future, be sure to come back and visit."
+    },
+    {
+     "zh": "好，快进去吧，别误了飞机。一路平安！",
+     "en": "Good. Go in quickly and don't miss the plane. Have a safe journey!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "我也舍不得。这两年，多亏您照顾我。",
+     "en": "I hate to leave too. These two years, I owe so much to your care."
+    },
+    {
+     "zh": "我想当翻译，把中国的小说介绍给更多人。",
+     "en": "I want to be a translator and introduce Chinese novels to more people."
+    },
+    {
+     "zh": "太珍贵了！我会把它挂在家里最明显的地方。",
+     "en": "It's so precious! I'll hang it in the most visible place in my home."
+    },
+    {
+     "zh": "一定。就算再忙，我也会每年给您打电话。",
+     "en": "I will. Even if I'm very busy, I'll call you every year."
+    }
+   ]
+  },
+  {
+   "id": "horse-bad",
+   "glyph": "马",
+   "title": "A ride on the grassland: a bad day",
+   "sub": "Travel, 5 turns",
+   "bad": "horse",
+   "goals": [
+    "Say you paid and came early specially (特地)",
+    "Agree and ask to change to tomorrow (那倒也是)",
+    "Say forget it and ask for your money back (算了)",
+    "Say better visit than wait (与其…不如…)"
+   ],
+   "words": [
+    "草原",
+    "特地",
+    "退",
+    "安全",
+    "改",
+    "博物馆"
+   ],
+   "ai": [
+    {
+     "zh": "不好意思，今天风太大，马不能出去了。",
+     "en": "Sorry, the wind is too strong today. The horses can't go out."
+    },
+    {
+     "zh": "我明白。可是草原上刮大风很危险，安全第一。",
+     "en": "I understand. But strong wind on the grassland is very dangerous. Safety comes first."
+    },
+    {
+     "zh": "明天早上的已经满了，下午四点还有位置。",
+     "en": "Tomorrow morning is already full. There are still places at four in the afternoon."
+    },
+    {
+     "zh": "没问题，钱马上退给你们。要不要去看看旁边的博物馆？今天免费。",
+     "en": "No problem, I'll return the money right away. Do you want to see the museum next door? It's free today."
+    },
+    {
+     "zh": "慢走！祝你们旅行愉快！",
+     "en": "Take care! I wish you a pleasant trip!"
+    }
+   ],
+   "you": [
+    {
+     "zh": "可是我们已经付了钱，还特地早起赶过来。",
+     "en": "But we have already paid, and we got up early specially to come here."
+    },
+    {
+     "zh": "那倒也是。能改到明天早上吗？",
+     "en": "That's true. Can we change it to tomorrow morning?"
+    },
+    {
+     "zh": "我们明天中午就走了。算了，请把钱退给我们吧。",
+     "en": "We're leaving at noon tomorrow. Forget it; please give us our money back."
+    },
+    {
+     "zh": "与其在这里等，不如去看看。谢谢你！",
+     "en": "Rather than wait here, better go and have a look. Thank you!"
+    }
+   ]
+  },
+  {
+   "id": "trainwest-bad",
+   "glyph": "车",
+   "title": "On the night train west: a bad day",
+   "sub": "Travel, 5 turns",
+   "bad": "trainwest",
+   "goals": [
+    "Complain about the timing (早不…晚不…)",
+    "Ask what happens if you miss your connection",
+    "Accept and ask for food",
+    "Accept the wait (算了, 等就等吧)"
+   ],
+   "words": [
+    "晚点",
+    "耽误",
+    "补票",
+    "座位",
+    "大风",
+    "道路"
+   ],
+   "ai": [
+    {
+     "zh": "各位乘客，前面风太大，火车要停两个小时。",
+     "en": "Passengers, the wind ahead is too strong. The train will stop for two hours."
+    },
+    {
+     "zh": "我们也没办法，安全第一。",
+     "en": "There's nothing we can do either. Safety first."
+    },
+    {
+     "zh": "别担心，到站以后可以免费换下一趟车的票。",
+     "en": "Don't worry. When we get there you can change your ticket to the next train for free."
+    },
+    {
+     "zh": "有，八号车有热的面条。",
+     "en": "Yes, there are hot noodles in carriage eight."
+    },
+    {
+     "zh": "谢谢您的理解。一有消息，我们马上通知大家。",
+     "en": "Thank you for your understanding. As soon as there is news, we'll let everyone know."
+    }
+   ],
+   "you": [
+    {
+     "zh": "两个小时？早不刮，晚不刮，今天刮！",
+     "en": "Two hours? Of all the days to blow, it has to blow today!"
+    },
+    {
+     "zh": "我要在兰州换车，来不及了怎么办？",
+     "en": "I have to change trains at Lanzhou. What if I'm too late?"
+    },
+    {
+     "zh": "那倒也行。车上还有吃的吗？我饿死了。",
+     "en": "That's fine then. Is there any food left on the train? I'm starving."
+    },
+    {
+     "zh": "算了，等就等吧。正好吃点热的。",
+     "en": "Oh well, if we have to wait, we wait. It's a good time to eat something hot."
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "zh": "我同意你的看法，不过我想补充一点。",
+   "en": "I agree with your view, but I want to add one point."
+  },
+  {
+   "zh": "你能举个例子吗？我还不太明白。",
+   "en": "Can you give an example? I still don't quite understand."
+  },
+  {
+   "zh": "换句话说，我们还需要更多的时间。",
+   "en": "In other words, we still need more time."
+  },
+  {
+   "zh": "到目前为止，一切都很顺利。",
+   "en": "Up to now, everything has gone smoothly."
+  },
+  {
+   "zh": "至于价格，我们可以再商量。",
+   "en": "As for the price, we can talk it over again."
+  },
+  {
+   "zh": "与其抱怨，不如想想怎么解决。",
+   "en": "Rather than complain, better think about how to solve it."
+  },
+  {
+   "zh": "我一时想不起来，等一下告诉你。",
+   "en": "I can't think of it for the moment. I'll tell you later."
+  },
+  {
+   "zh": "请允许我代表全家向您表示感谢。",
+   "en": "Please allow me to thank you on behalf of my whole family."
+  }
+ ]
+}

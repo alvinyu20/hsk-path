@@ -37,7 +37,7 @@ def main():
     src = open(os.path.join(ROOT, 'data', 'passages.js'), encoding='utf-8').read()
     data = json.loads(src[re.search(r'window\.SHANLU_PASSAGES\s*=', src).end():].strip().rstrip(';'))
     pend = {p['id'] for p in json.load(open(os.path.join(ROOT, 'content', 'listening-passages.json'), encoding='utf-8'))['passages'] if p.get('pending')}
-    for n in [int(a) for a in sys.argv[1:]] or [1, 2, 3, 4, 5]:
+    for n in [int(a) for a in sys.argv[1:]] or [1, 2, 3, 4, 5, 6]:
         blocks, k = [], 0
         for p in data.get(str(n), []):
             if p['id'] not in pend: continue

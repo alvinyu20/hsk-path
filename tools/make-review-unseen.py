@@ -71,7 +71,7 @@ def main():
         if f.startswith(PREFIX):
             os.remove(os.path.join(OUT, f))
     total = 0
-    for lv in range(1, 6):
+    for lv in range(1, 7):
         items = json.loads(subprocess.check_output(['node', 'tools/dump-sentences.js', str(lv)], cwd=ROOT))
         plain = json.loads(subprocess.check_output(['node', 'tools/dump-sentences.js', str(lv), '--plain'], cwd=ROOT))   # packs may show either style
         alt = {it['zh']: plain[i]['zh'] for i, it in enumerate(items) if i < len(plain) and plain[i]['where'] == it['where']}

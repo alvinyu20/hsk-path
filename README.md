@@ -1,6 +1,6 @@
 # Shanlu · HSK study path
 
-Shanlu (山路, "mountain road") is a free, personal study site for Chinese HSK levels 1–5 on the new HSK 3.0 syllabus (the 2025 word lists). It has a daily Path of word stops, grammar lessons, dialogues and speaking scenes; spaced-repetition Review; listening and speaking practice with checks; AI conversation and help; mock exams for every level; and a Journey side game paid for with coins. HSK 6 is not started.
+Shanlu (山路, "mountain road") is a free, personal study site for Chinese HSK levels 1–6 on the new HSK 3.0 syllabus (the 2025 word lists). It has a daily Path of word stops, grammar lessons, dialogues and speaking scenes; spaced-repetition Review; listening and speaking practice with checks; AI conversation and help; mock exams for every level; and a Journey side game paid for with coins. HSK 6 is not started.
 
 **Live site:** https://alvinyu20.github.io/hsk-path/ (it can be installed on a phone's Home Screen and keeps an offline copy).
 
@@ -35,7 +35,7 @@ Then open http://localhost:8000. Progress is saved in the browser (localStorage)
 | [HANDOFF.md](HANDOFF.md) | Project handoff: what's built, open items, decisions (dated) |
 | [docs/AGENT-REFERENCE.md](docs/AGENT-REFERENCE.md) | Detailed per-feature notes for agents |
 | [docs/FEATURES.md](docs/FEATURES.md) | The full feature description (the former README) |
-| [ADDING-A-LEVEL.md](ADDING-A-LEVEL.md) | How to add an HSK level (HSK 6 next) |
+| [ADDING-A-LEVEL.md](ADDING-A-LEVEL.md) | How to add an HSK level |
 | [CONTENT-CHECKS.md](CONTENT-CHECKS.md) | Every content check and review round |
 | [worker/README.md](worker/README.md) | Setting up the Cloudflare Worker |
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Writes data/pinyin-chart.js: the sound chart of the pinyin course ("Pinyin" screen, Learn).
 
-For every syllable + tone that occurs in the HSK 1-5 word lists it picks ONE real character to say aloud, so the person can tap a syllable and hear it.
-The character must (a) be written in an HSK 1-5 word and (b) have exactly one reading in pypinyin's dictionary
+For every syllable + tone that occurs in the HSK 1-6 word lists it picks ONE real character to say aloud, so the person can tap a syllable and hear it.
+The character must (a) be written in an HSK 1-6 word and (b) have exactly one reading in pypinyin's dictionary
 (so the browser voice cannot choose a different reading). Single-character HSK words come first, then HSK 1 words, then HSK 2, then HSK 3, then HSK 4 (HSK 5 only when none of those has the syllable).
 Nothing here is typed by hand: syllables come from pypinyin, glosses from the word files.
 
@@ -37,7 +37,7 @@ def short_gloss(en):
 
 def main():
     cand = {}   # 'ba1' -> list of (rank, zh, word, gloss)
-    for lv in (1, 2, 3, 4, 5):
+    for lv in (1, 2, 3, 4, 5, 6):
         for w in words(lv):
             zh, en = w['zh'], short_gloss(w['en'])
             for ch in set(zh):
@@ -50,7 +50,7 @@ def main():
                 if not re.search(r'[1-4]$', syl):
                     continue   # no neutral-tone entries
                 solo = (zh == ch)
-                rank = (2 if lv > 4 else 1 if lv > 3 else 0, 0 if solo else 1, lv)   # HSK 4 only fills syllables that HSK 1-3 do not have, and HSK 5 only those that HSK 1-4 do not have, so earlier picks never change
+                rank = (3 if lv > 5 else 2 if lv > 4 else 1 if lv > 3 else 0, 0 if solo else 1, lv)   # HSK 4 only fills syllables that HSK 1-3 do not have, and HSK 5 only those that HSK 1-4 do not have (and so on for HSK 6), so earlier picks never change
                 cand.setdefault(syl, []).append((rank, ch, zh, en))
     chart = {}
     for syl, lst in cand.items():

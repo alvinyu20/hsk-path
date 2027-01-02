@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       level:
-        description: 'one level (1-5), or empty for all'
+        description: 'one level (1-6), or empty for all'
         required: false
         default: ''
 

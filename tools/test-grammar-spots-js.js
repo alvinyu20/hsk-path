@@ -3,7 +3,7 @@
 const path = require('path');
 global.window = {};
 require(path.join(__dirname, '..', 'data', 'grammar-spots.js'));
-for (let n = 1; n <= 5; n++) require(path.join(__dirname, '..', 'data', 'hsk' + n + '-grammar.js'));
+for (let n = 1; n <= 6; n++) require(path.join(__dirname, '..', 'data', 'hsk' + n + '-grammar.js'));
 const C = require(path.join(__dirname, '..', 'speakcheck.js'));
 let failures = 0;
 const check = (cond, msg) => { if (!cond) { failures++; console.log('FAIL', msg); } else console.log('ok  ', msg); };
@@ -12,7 +12,7 @@ const bad = [];
 Object.keys(P).forEach(pid => P[pid].forEach(pieces => pieces.forEach(src => { try { new RegExp(src); } catch (e) { bad.push(pid + ': ' + src); } })));
 check(Object.keys(P).length >= 360 && !bad.length, Object.keys(P).length + ' points have patterns, and every piece compiles in JavaScript' + (bad.length ? ': ' + bad.slice(0, 5).join(' | ') : ''));
 let n = 0, hit = 0; const miss = [];
-for (let lv = 1; lv <= 5; lv++) (window['HSK' + lv + '_GRAMMAR'].points || []).forEach(p => {
+for (let lv = 1; lv <= 6; lv++) (window['HSK' + lv + '_GRAMMAR'].points || []).forEach(p => {
   const ex = [p.anc && p.anc.zh].concat((p.write || []).map(w => w.zh)).filter(Boolean);
   if (!ex.length || !P[p.id]) return;
   ex.forEach(zh => { n++; if (C.gram(P[p.id], zh)) hit++; else miss.push(p.id + ' ' + zh); });

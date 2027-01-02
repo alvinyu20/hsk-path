@@ -108,13 +108,27 @@ if (EXAM && level === '5') {
   EXAM.W1.forEach((e, i) => add('exam:W1:' + i, e.zh, e.py, e.en, { fragment: true }));
   EXAM.W2.forEach((e, i) => add('exam:W2:' + i, e.full, e.py, e.en));
 }
-// free writing (W3/W4, HSK 4 and HSK 5): the model answers, the essay topics and tasks, cut into sentences (the English is for the whole text, so it is left off)
+if (EXAM && level === '6') {
+  // HSK 6 bank: passages with four statements or four questions each, cloze passages, sentences to put back, typed practice
+  const o4 = (w, opts) => opts.forEach((o, k) => add(w + ':option' + k, o.zh, o.py, '', { levelOnly: true }));
+  const q4 = (w, qs) => qs.forEach((q, j) => { add(w + ':question' + j, q.q.zh, q.q.py, q.q.en); o4(w + ':q' + j, q.opts); });
+  const sayL = (w, say) => say.forEach((l, k) => add(w + '.' + k, l.zh, l.py, l.en));
+  EXAM.L1.forEach((e, i) => { sayL('exam:L1:' + i, e.say); o4('exam:L1:' + i, e.opts); });
+  ['L2', 'L3'].forEach(p => EXAM[p].forEach((e, i) => { sayL('exam:' + p + ':' + i, e.say); q4('exam:' + p + ':' + i, e.qs); }));
+  EXAM.R1.forEach((e, i) => { add('exam:R1:' + i, e.full, e.py, e.en); e.blanks.forEach((b, j) => b.forEach((o, k) => add('exam:R1:' + i + ':blank' + j + 'option' + k, o.zh, '', '', { levelOnly: true }))); });
+  EXAM.R2.forEach((e, i) => { add('exam:R2:' + i, e.full, e.py, e.en); add('exam:R2:' + i + ':left over', e.sents[5].zh, e.sents[5].py, '', { levelOnly: true }); });
+  EXAM.R3.forEach((e, i) => { add('exam:R3:' + i + ':passage', e.zh.replace(/\n/g, ''), e.py, e.en); q4('exam:R3:' + i, e.qs); });
+  EXAM.W1.forEach((e, i) => add('exam:W1:' + i, e.zh, e.py, e.en, { fragment: true }));
+  EXAM.W2.forEach((e, i) => add('exam:W2:' + i, e.full, e.py, e.en));
+}
+// free writing (W3/W4, HSK 4 to HSK 6): the model answers, the essay topics and tasks, cut into sentences (the English is for the whole text, so it is left off)
 const freeW = (EX) => {
   const cut = (t) => (t.match(/[^。！？]+[。！？]?/g) || []).map(x => x.trim()).filter(Boolean);
+  (EX.W3 || []).forEach((e, i) => { if (!e.task) return; add('exam:W3:' + i + ':topic', e.zh, e.py, e.en, { fragment: true }); cut(e.task).forEach((z, k) => add('exam:W3:' + i + ':task' + k, z, '', '')); });   // HSK 6: a practical text
   (EX.W3 || []).forEach((e, i) => cut(e.model).forEach((z, k) => add('exam:W3:' + i + '.' + k, z, '', '')));
   (EX.W4 || []).forEach((e, i) => { add('exam:W4:' + i + ':topic', e.zh, e.py, e.en, { fragment: true }); cut(e.task).forEach((z, k) => add('exam:W4:' + i + ':task' + k, z, '', '')); cut(e.model).forEach((z, k) => add('exam:W4:' + i + '.' + k, z, '', '')); });
 };
-if (EXAM && (level === '4' || level === '5')) freeW(EXAM);
+if (EXAM && (level === '4' || level === '5' || level === '6')) freeW(EXAM);
 if (EXAM && level === '1') {
   ['L1', 'R1'].forEach(p => EXAM[p].forEach((e, i) => add('exam:' + p + ':' + i, e.zh, e.py, e.en, { fragment: true })));
   EXAM.L2.forEach((e, i) => add('exam:L2:' + i, e.zh, e.py, e.en));

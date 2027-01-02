@@ -1,6 +1,6 @@
 # A short meaning for a character that is not a word of its own (or not yet at this level), shown in "Built from" when you meet a word.
 # char<TAB>gloss. AI-written, not reviewed by a teacher. A character that is itself a word at the learner's level uses that word's meaning instead.
-# Checked by tools/test-char-glosses.js: every character in an HSK 1-5 word must have a meaning here or be a word at or before that level.
+# Checked by tools/test-char-glosses.js: every character in an HSK 1-6 word must have a meaning here or be a word at or before that level.
 儿	child; a spoken ending
 时	time
 钟	clock
@@ -911,3 +911,270 @@
 佳	good; fine
 敬	to respect
 遵	to follow; to obey
+摩	to rub
+昂	to raise; high
+拜	to bow; to pay respects
+榜	list of names posted up
+障	to block; barrier
+刊	to print; magazine
+悲	sad
+迫	to press; to force
+奔	to run fast
+捷	quick
+脖	neck
+偿	to repay
+骤	sudden; step (in 步骤)
+财	wealth
+虹	rainbow
+纳	to accept; to take in
+残	damaged; incomplete
+仓	storehouse
+策	plan
+略	plan; brief
+异	different
+寿	long life
+畅	smooth; free-flowing
+潮	tide; damp
+嘲	to mock
+股	share; thigh
+撤	to withdraw
+惩	to punish
+诺	promise
+呈	to show; to present
+击	to hit
+崇	high; to honour
+筹	to plan; to raise (money)
+储	to store up
+蓄	to save up
+垂	to hang down
+瓷	porcelain
+匆	hurried
+庄	village
+挫	to set back
+仗	battle
+臣	minister; official
+贷	to lend; to borrow
+耽	to delay
+忧	worry
+诞	birth
+德	virtue
+笼	cage; basket
+碳	carbon
+抵	to reach; to resist
+抗	to resist
+钓	to fish (with a hook)
+恶	bad; evil
+劣	bad; inferior
+氧	oxygen
+炎	burning hot; inflammation
+凡	ordinary; every
+殖	to breed
+馈	to send; to give (written)
+妨	to hinder
+碍	to get in the way
+沃	fertile
+氛	atmosphere
+愤	anger
+怒	anger; fury
+奉	to offer with respect
+辅	to assist
+覆	to cover
+赋	to give; to endow
+予	to give
+裕	plentiful
+尴	(only in 尴尬, awkward)
+尬	(only in 尴尬, awkward)
+旱	drought; dry
+燥	dry
+港	harbour
+岗	post; guard
+峰	peak
+尚	to value; still
+稿	draft
+壁	wall
+踪	trace; track
+攻	to attack
+巩	to make firm
+孤	alone
+骨	bone
+阔	wide
+矩	rule; carpenter's square
+轨	rail; track
+旗	flag
+王	king
+拔	to pull up; to choose
+罕	rare
+毫	fine hair; a tiny bit
+谐	in harmony; humorous
+核	core; nucleus; to check
+痕	mark; trace
+宏	grand
+洪	flood; vast
+筒	tube
+妆	make-up
+孕	pregnant
+幻	unreal; fantasy
+皇	emperor
+帝	emperor; god
+尘	dust
+绘	to draw; to paint
+姻	marriage
+跃	to jump
+柴	firewood
+饥	hungry
+械	tool; machine
+吉	lucky
+祥	good luck
+寂	silent; lonely
+寞	lonely
+肩	shoulder
+监	to watch over
+督	to supervise
+兼	to do two things at once
+鉴	to examine; mirror
+胶	glue; rubber
+焦	burnt; anxious
+杰	outstanding
+截	to cut off; to stop
+奏	to play (music)
+戒	to give up; to guard against
+额	amount; forehead
+融	to melt; to blend
+讶	surprised
+颈	neck
+椎	vertebra
+纠	to correct; to tangle
+舅	mother's brother
+援	to help
+菊	chrysanthemum
+俱	all; together
+匀	even
+启	to open; to start
+怜	to pity
+惧	to fear
+腔	cavity (in the body)
+枯	withered; dried up
+椒	pepper
+兰	orchid
+朗	bright; loud and clear
+链	chain
+坛	altar; platform
+履	to carry out; shoe
+蚂	(in 蚂蚁, ant)
+蚁	ant
+麦	wheat
+盲	blind
+贸	trade
+梅	plum
+眉	eyebrow
+弥	to fill; to make up
+蜜	honey
+蜂	bee
+勉	to try hard; to urge
+疫	epidemic
+拟	to imitate; to draft
+托	to hold up; to entrust
+涵	to contain
+盼	to hope for
+庞	huge
+佩	to wear; to admire
+疲	tired
+贫	poor
+朴	plain; simple
+欺	to cheat; to bully
+棋	chess
+恰	exactly; just right
+谦	modest
+潜	hidden; to dive
+壮	strong
+梁	beam (of a roof)
+洁	clean
+倾	to lean; to pour out
+晰	clear
+渠	channel; ditch
+陷	to sink; fault
+誉	fame; to praise
+柔	soft; gentle
+嗓	throat; voice
+丧	to lose
+刹	to brake
+鲨	shark
+筛	sieve; to sift
+亡	to die; to lose
+旬	ten days
+舌	tongue
+涉	to wade; to involve
+审	to examine; to judge
+狮	lion
+欲	desire
+劲	strength; energy
+臂	arm
+薯	potato; yam
+衰	to grow weak
+稻	rice plant
+瞬	blink; instant
+踏	to step on
+探	to explore; to visit
+淘	to wash out; naughty
+汰	to get rid of
+径	path
+讯	message; news
+徒	pupil; on foot
+壤	soil
+娃	baby; child
+甥	sister's child
+顽	stubborn
+委	to entrust; wronged
+屈	to bend; injustice
+乌	black; crow
+龟	turtle
+谓	to say; to call
+媳	daughter-in-law
+漱	to rinse the mouth
+胞	cell; born of same parents
+菌	germ; fungus
+艳	bright and colourful
+耗	to use up
+携	to carry; to take along
+薪	salary; firewood
+颖	clever; new
+袖	sleeve
+叙	to tell; to chat
+旋	to spin
+液	liquid
+循	to follow
+症	illness; symptom
+宴	feast
+遥	far
+辈	generation
+帆	sail
+贯	to pass through
+惑	puzzled
+仪	ceremony; instrument
+抑	to hold back
+隐	hidden
+婴	baby
+英	hero; outstanding
+雄	male; powerful
+涌	to gush
+绒	down; fine soft hair
+浴	bath
+宵	night
+遭	to meet with (bad things)
+噪	noise
+崭	very; brand (new)
+珠	pearl; bead
+枕	pillow
+脂	fat; grease
+肪	fat
+侄	brother's son
+秩	order
+央	centre
+诸	all; various
+宅	house; home
+稼	to sow grain; crops
+豪	bold; grand
+棕	palm tree; brown
+粽	sticky rice dumpling
+廊	corridor
+祖	ancestor

@@ -42,7 +42,7 @@ def build(pending):
 
 def main():
     pend = set()
-    for n in range(1, 6):
+    for n in range(1, 7):
         p = os.path.join(ROOT, 'content', 'tellapart.json' if n == 1 else 'l%d/tellapart.json' % n)
         if os.path.exists(p):
             pend |= {s['id'] for s in json.load(open(p, encoding='utf-8')) if s.get('pending')}

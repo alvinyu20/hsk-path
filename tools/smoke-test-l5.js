@@ -319,7 +319,7 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
   check(rt5.includes('+5,000 coins for passing HSK 5') && rt5.includes('paid once for each level'), 'the result says the level bonus of 5,000 coins was paid');
   const xpPaid = await xpNow();
   check(xpPaid - xpBefore >= 5000 && xpPaid - xpBefore < 5500, 'the coins went up by 5,000 plus the exam\'s own few coins (' + (xpPaid - xpBefore) + ')');
-  check(!rt5.includes('HSK 6 is now open'), 'there is no HSK 6 to open, so the result does not offer one');
+  check(rt5.includes('HSK 6 is now open'), 'passing HSK 5 opens HSK 6, and the result says so');
   await page.waitForTimeout(300);
   const paidAt = await receipt();
   check(paidAt > 0, 'the payment is remembered as a receipt in the person\'s own saved settings (travels with sync)');
@@ -345,7 +345,7 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
   check(rule.paid === 0, 'the rule: nothing when that level was paid before');
   check(rule.lowScore === 0 && rule.none === 0 && rule.half === 0, 'the rule: nothing below 80% in a section, with no sitting, or with one section only');
   check(rule.apart === 5000, 'the rule: listening and reading passed in two separate sittings count as one pass');
-  check(rule.lv1 === 5000 && rule.lv0 === 0 && rule.beyond === 0 && rule.max === 5, 'the rule: every real level pays, level 0 (All levels) and levels that do not exist pay nothing');
+  check(rule.lv1 === 5000 && rule.lv0 === 0 && rule.beyond === 0 && rule.max === 6, 'the rule: every real level pays, level 0 (All levels) and levels that do not exist pay nothing');
 
   // ---- a reset does not bring the bonus back
   await page.evaluate(() => { window.shanlu.persistNow(); });
@@ -381,7 +381,7 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
   const sys = calls[0].system;
   check(sys.includes('HSK 1, HSK 2, HSK 3, HSK 4 and HSK 5') && sys.includes('HSK 1, HSK 2, HSK 3 and HSK 4 words are known too'), 'the instructions name all five word lists');
   check(sys.includes('机场') && sys.includes('米饭') && sys.includes('聪明') && sys.includes('面试') && sys.includes('成就'), 'the instructions hold the HSK 1 to HSK 5 words');
-  check(!sys.includes('as a gentle preview'), 'there is no next level to preview, so the instructions do not offer one');
+  check(sys.includes('as a gentle preview') && sys.includes('民宿'), 'the instructions allow a few HSK 6 words as a gentle preview');
   const first = await page.locator('.msgs').innerText();
   check(first.includes('你有什么意见吗？') && first.includes('Nǐ yǒu shénme yìjiàn ma?'), 'an HSK 5 word in the reply gets its pinyin from the HSK 5 list');
   check(!first.includes('preview') && !first.includes('no pinyin'), 'HSK 5 words are not flagged as a preview or as unknown at HSK 5');
@@ -422,7 +422,7 @@ const startState = (o) => { try { if (!localStorage.getItem('shanlu-passed')) lo
     check(await pA.evaluate(() => window.SHANLU_LEVEL) === 0 && await pA.evaluate(() => window.SHANLU_LEVELS.join()) === '1,2,3,4,5', 'the address ?level=0 shows All levels with all five levels once HSK 5 is unlocked');
     check(await pA.evaluate(() => Object.keys(window.shanlu.state.ws).length === window.HSK1_WORDS.length + window.HSK2_WORDS.length + window.HSK3_WORDS.length + window.HSK4_WORDS.length + window.HSK5_WORDS.length), 'All levels holds the words of the five levels');
     check((await pA.locator('.lvbtn').innerText()).includes('All levels'), 'the All button is the selected one');
-    check((await openLv(pA), (await pA.locator('.lvpanel .lvitem .lvn').allInnerTexts()).join('|').replace(/\s+/g, '') === 'HSK1|HSK2|HSK3|HSK4|HSK5|Alllevels'), 'the Levels menu offers HSK 1, HSK 2, HSK 3, HSK 4, HSK 5 and All levels');
+    check((await openLv(pA), (await pA.locator('.lvpanel .lvitem .lvn').allInnerTexts()).join('|').replace(/\s+/g, '') === 'HSK1|HSK2|HSK3|HSK4|HSK5|HSK6|Alllevels'), 'the Levels menu offers HSK 1 to HSK 6 and All levels');
     // grammar from five levels in one list
     await require('./test-nav').makeNav(pA)('Grammar');
     await pA.waitForTimeout(150);

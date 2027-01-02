@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write data/confusers.js: the tables the app uses for smarter wrong answers (D4).
 
-  look: groups of look-alike characters (content/look-alikes.tsv), only characters that are in an HSK 1-5 word
+  look: groups of look-alike characters (content/look-alikes.tsv), only characters that are in an HSK 1-6 word
   same: groups of words never offered side by side, because both would be right: words that mean the same (content/same-meaning-groups.tsv)
         and the ≠ lines of content/look-alikes.tsv (国画 is also a 图画)
 
@@ -16,7 +16,7 @@ C = os.path.join(ROOT, 'content')
 
 
 def level_words():
-    """Every word of HSK 1-5 from data/levels-index.js (written by tools/build-site.js)."""
+    """Every word of HSK 1-6 from data/levels-index.js (written by tools/build-site.js)."""
     src = open(os.path.join(ROOT, 'data', 'levels-index.js'), encoding='utf-8').read()
     idx = json.loads(src[src.index('window.SHANLU_INDEX = ') + len('window.SHANLU_INDEX = '):].rstrip().rstrip(';'))
     return {w[0]: w[1] for lv in idx.values() for w in lv['w']}   # word -> pinyin
@@ -60,7 +60,7 @@ def main():
         a, b, note = parts[0].strip(), parts[1].strip(), parts[2].strip()
         for w in (a, b):
             if w not in words:
-                sys.exit('content/also-right.tsv line %d: %s is not on the HSK 1-5 lists' % (n, w))
+                sys.exit('content/also-right.tsv line %d: %s is not on the HSK 1-6 lists' % (n, w))
         also.setdefault(a, []).append([b, note, words[b]] + (['m'] if len(parts) == 4 and parts[3].strip() == 'meaning cards' else []))
         if len(parts) == 3:
             also.setdefault(b, []).append([a, note, words[a]])   # the other word's pinyin too: it may be on another level's page

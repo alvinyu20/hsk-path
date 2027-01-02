@@ -1,0 +1,241 @@
+# point id <TAB> English prompt <TAB> a model answer <TAB> words the answer needs (a+b = all, a|b = any)
+g6-1	This is an extra large box.	这是一个超大的箱子。	超大
+g6-1	This is a multi-purpose bag.	这是一个多功能的包。	多功能
+g6-1	This idea is anti-scientific.	这种想法是反科学的。	反科学
+g6-2	She supports me unconditionally.	她无条件地支持我。	无条件
+g6-2	Many young people are in a state between healthy and ill.	很多年轻人处在亚健康状态。	亚健康
+g6-2	He is about to become a father.	他是一位准爸爸。	准爸爸
+g6-3	This city is modernising.	这座城市正在现代化。	现代化
+g6-3	The procedure has been simplified.	手续已经简化了。	简化
+g6-3	The staff are getting younger and younger.	员工越来越年轻化。	年轻化
+g6-4	They held a Chinese-style wedding.	他们举行了中式婚礼。	中式
+g6-4	This is a large-scale exhibition.	这是一次大型展览。	大型
+g6-4	I like Western-style breakfast.	我喜欢西式早饭。	西式
+g6-5	The possibility of success is high.	成功的可能性很大。	可能性
+g6-5	Everyone knows the importance of health.	大家都知道健康的重要性。	重要性
+g6-5	The safety of this car is very high.	这辆车的安全性很高。	安全性
+g6-6	Don't touch other people's phones.	别动人家的手机。	人家
+g6-6	They don't want to come; don't you force them.	人家不想来，你别逼他们。	人家
+g6-6	Look how well other people speak!	你看人家说得多好！	人家
+g6-7	I was moved by this film.	我被这部电影所感动。	所
+g6-7	This method is accepted by everyone.	这种方法为大家所接受。	所
+g6-7	She was attracted by the scenery here.	她被这里的风景所吸引。	所
+g6-8	I bought a bunch of grapes.	我买了一串葡萄。	串
+g6-8	Don't waste a drop of water.	别浪费一滴水。	滴
+g6-8	He gave his wife a flower.	他送给妻子一枝花。	枝
+g6-9	Please close that door.	请把那扇门关上。	扇
+g6-9	I need a roll of paper.	我需要一卷纸。	卷
+g6-9	This novel has two volumes.	这部小说有两卷。	卷
+g6-10	After a round of effort, she passed the exam.	经过一番努力，她通过了考试。	一番
+g6-10	The income has doubled.	收入翻了一番。	一番
+g6-10	After some discussion, they agreed.	经过一番讨论，他们同意了。	一番
+g6-11	I am really tired today.	我今天特累。	特
+g6-11	It was unusually quiet in the classroom.	教室里异常安静。	异常
+g6-11	This song is really nice.	这首歌特好听。	特
+g6-12	This method is relatively safe.	这种方法较为安全。	较为
+g6-12	The prices here are relatively high.	这里的价格较为昂贵。	较为
+g6-12	This question is relatively complicated.	这个问题较为复杂。	较为
+g6-13	Don't do nothing but play games.	别净玩游戏。	净
+g6-13	He buys nothing but useless things.	他净买没用的东西。	净
+g6-13	It has done nothing but rain these days.	这几天净下雨。	净
+g6-14	We grew up together.	我们一同长大。	一同
+g6-14	I want to celebrate together with my family.	我想和家人一同庆祝。	一同
+g6-14	They left the company together.	他们一同离开了公司。	一同
+g6-15	My friends are mostly teachers.	我的朋友大都是老师。	大都
+g6-15	These books are mostly in Chinese.	这些书大都是中文的。	大都
+g6-15	The people here are mostly very friendly.	这里的人大都很友好。	大都
+g6-16	I can't find that photo for the moment.	我一时找不到那张照片。	一时
+g6-16	He was angry for a moment and left.	他一时生气，就走了。	一时
+g6-16	I can't think of a good way for the moment.	我一时想不出好办法。	一时
+g6-17	He looks at his phone from time to time.	他不时看看手机。	不时
+g6-17	She smiles from time to time.	她不时地笑一笑。	不时
+g6-17	From time to time someone comes to ask questions.	不时有人来问问题。	不时
+g6-18	He still lives in the same place.	他仍旧住在老地方。	仍旧+住|依旧+住
+g6-18	The food here is still delicious.	这里的菜依旧很好吃。	依旧|仍旧
+g6-18	She is still not satisfied.	她依旧不满意。	依旧|仍旧
+g6-19	He has always been punctual.	他一向很准时。	一向
+g6-19	My mother has always cooked well.	我妈妈做菜一向很好吃。	一向
+g6-19	She has always been interested in history.	她一向对历史感兴趣。	一向
+g6-20	The teacher reminded us again and again.	老师一再提醒我们。	一再
+g6-20	He is late again and again.	他一再迟到。	一再
+g6-20	The meeting was postponed again and again.	会议一再延期。	一再
+g6-21	After thinking it over and over, I agreed.	我考虑再三，同意了。	再三
+g6-21	He thanked me over and over again.	他再三感谢我。	再三
+g6-21	My mother told me over and over to be careful.	妈妈再三让我小心。	再三
+g6-22	I couldn't help laughing.	我不禁笑了。	不禁
+g6-22	She couldn't help thinking of her childhood.	她不禁想起了小时候。	不禁
+g6-22	Seeing this, he couldn't help crying.	看到这里，他不禁哭了。	不禁
+g6-23	He stood up at once.	他赶忙站了起来。	赶忙
+g6-23	I hurriedly closed the window.	我赶忙关上了窗户。	赶忙
+g6-23	She hurriedly explained the reason.	她赶忙说明原因。	赶忙
+g6-24	He came specially to help me.	他特地来帮我。	特地|特意
+g6-24	I bought this specially for you.	这是我特意为你买的。	特地|特意
+g6-24	She specially learned to cook Chinese food.	她特地学了做中国菜。	特地|特意
+g6-25	She cried secretly.	她偷偷地哭了。	偷偷
+g6-25	He secretly told me his secret.	他偷偷告诉我他的秘密。	偷偷
+g6-25	My younger sister secretly ate the sweets.	妹妹偷偷吃了糖。	偷偷
+g6-26	He is not necessarily right.	他未必是对的。	未必
+g6-26	Cheap things are not necessarily bad.	便宜的东西未必不好。	未必
+g6-26	She will not necessarily agree.	她未必会同意。	未必
+g6-27	When I called, he happened to be at home.	我打电话的时候，他恰好在家。	恰好
+g6-27	That day happened to be Sunday.	那天恰好是星期天。	恰好
+g6-27	I happen to know him.	我恰好认识他。	恰好
+g6-28	The food is delicious, I admit; it is just a bit expensive.	菜倒是好吃，就是有点儿贵。	倒是
+g6-28	Will you say something!	你倒是说话呀！	倒是
+g6-28	I do want to buy it; I just have no money.	我倒是想买，就是没钱。	倒是
+g6-29	It's too late; let's simply stay here.	太晚了，我们干脆住在这里吧。	干脆
+g6-29	You might as well tell him the truth.	你干脆告诉他真相吧。	干脆
+g6-29	He simply did not go to work.	他干脆没去上班。	干脆
+g6-30	You clearly said you would come.	你明明说过你会来。	明明
+g6-30	He is clearly wrong, but he won't admit it.	他明明错了，却不承认。	明明
+g6-30	I clearly locked the door.	我明明锁了门。	明明
+g6-31	The homework is finished at last.	作业总算写完了。	总算
+g6-31	I have found a job at last.	我总算找到工作了。	总算
+g6-31	He understood at last.	他总算明白了。	总算
+g6-32	This school was founded in 1990.	这所学校成立于一九九零年。	于
+g6-32	The hotel is located by the sea.	酒店位于海边。	于
+g6-32	She graduated from Shanghai University.	她毕业于上海大学。	于
+g6-33	The price is lower than last year's.	价格低于去年。	于
+g6-33	Exercise helps sleep.	运动有助于睡眠。	于
+g6-33	His income is higher than mine.	他的收入高于我。	于
+g6-34	As for the price, we can discuss it.	至于价格，我们可以商量。	至于
+g6-34	I am going; as for her, I don't know.	我去，至于她，我不知道。	至于
+g6-34	As for the reason, no one knows.	至于原因，没有人知道。	至于
+g6-35	The meeting was cancelled because of the weather.	会议因天气取消了。	因
+g6-35	She left her job because of illness.	她因病离开了工作。	因
+g6-35	The road is closed because of an accident.	道路因事故关闭。	因
+g6-36	Except Monday, we are open every day.	除周一外，我们每天开放。	除+外
+g6-36	Besides English, he can also speak Chinese.	除英语外，他还会说汉语。	除+外
+g6-36	Everyone came except her.	除她外，大家都来了。	除+外
+g6-37	I went to his home, but unexpectedly he was not there.	我去了他家，不料他不在。	不料
+g6-37	It was sunny, but unexpectedly it rained.	本来是晴天，不料下雨了。	不料
+g6-37	He thought he would win, but unexpectedly he lost.	他以为会赢，不料输了。	不料
+g6-38	Please speak slowly so that I can understand.	请慢一点儿说，以便我听懂。	以便
+g6-38	Write down the address so that you can find it.	把地址写下来，以便找到。	以便
+g6-38	Leave your phone number so that we can contact you.	请留下电话，以便我们联系你。	以便
+g6-39	Take an umbrella so as not to get wet.	带上伞，以免淋湿。	以免
+g6-39	Set out early so as not to be late.	早一点儿出发，以免迟到。	以免
+g6-39	Write it down so as not to forget.	写下来，以免忘记。	以免
+g6-40	The food is ready!	饭做好啦！	啦
+g6-40	I have passed the exam!	我通过考试啦！	啦
+g6-40	It's all right now.	没事啦。	啦
+g6-41	He is a doctor, after all.	他是医生嘛。	嘛
+g6-41	Don't be angry!	别生气嘛。	嘛
+g6-41	Give it a try!	你试试嘛。	嘛
+g6-42	It's just as well not to buy it; it's too expensive.	不买也好，太贵了。	也好
+g6-42	That's fine too.	这样也好。	也好
+g6-42	It's just as well to walk; it's good for your health.	走路也好，对身体好。	也好
+g6-43	The child asked about this and that.	孩子问这问那。	问这问那
+g6-43	Don't buy this and that.	别买这买那。	买这买那
+g6-43	She always wants to eat this and that.	她总是想吃这吃那。	吃这吃那
+g6-44	I waited and waited, but the bus did not come.	我左等右等，车还是没来。	左等右等
+g6-44	He looked again and again but could not find the keys.	他左看右看，还是找不到钥匙。	左看右看
+g6-44	She thought and thought, and decided not to go.	她左想右想，决定不去了。	左想右想
+g6-45	The clothes are all over the place.	衣服东一件西一件。	东一件西一件
+g6-45	His books are all over the place.	他的书东一本西一本。	东一本西一本
+g6-45	She talks about one thing and then another.	她说话东一句西一句。	东一句西一句
+g6-46	Everyone had something to say.	大家你一句我一句。	你一句我一句
+g6-46	They finished the cake, a bite each in turn.	他们你一口我一口，把蛋糕吃完了。	你一口我一口
+g6-46	The two of them drank, cup after cup.	他们俩你一杯我一杯。	你一杯我一杯
+g6-47	I got a ticket only with great difficulty.	我好不容易才买到票。	好不容易|好容易
+g6-47	He finished the work only with great difficulty.	他好不容易才做完工作。	好不容易|好容易
+g6-47	The child finally fell asleep, with great difficulty.	孩子好不容易才睡着。	好不容易|好容易
+g6-48	That's true; I will ask him.	那倒是，我问问他。	那倒是|那倒也是
+g6-48	Fair enough, but it's too far.	那倒也是，不过太远了。	那倒是|那倒也是
+g6-48	That's true; health is the most important.	那倒是，健康最重要。	那倒是|那倒也是
+g6-49	Forget it, don't ask him.	算了，别问他了。	算了
+g6-49	If you don't like it, never mind.	你不喜欢就算了。	算了
+g6-49	It's too late; might as well take a taxi.	太晚了，打车算了。	算了
+g6-50	That's enough, stop arguing.	得了，别吵了。	得了
+g6-50	Come off it, you are joking again.	得了吧，你又在开玩笑。	得了
+g6-50	You just send him a message, that's all.	你给他发个信息得了。	得了
+g6-51	Up to now, I have read three books.	到现在为止，我读了三本书。	为止
+g6-51	Up to now, no one has answered.	到目前为止，没有人回答。	为止
+g6-51	That's all for today.	今天就到这里为止。	为止
+g6-52	How dare you cheat me!	你怎么骗到我头上来了！	头上来了
+g6-52	Who are you to boss me around?	你怎么管到我头上来了？	头上来了
+g6-52	They dared to cheat my mother!	他们骗到我妈妈头上来了！	头上来了
+g6-53	You, Xiaoming! You forgot my birthday!	好你个小明，忘了我的生日！	好你个
+g6-53	You cheat, don't run!	好你个骗子，别跑！	好你个
+g6-53	You, Xiaoming! So you are here!	好你个小明，原来你在这儿！	好你个
+g6-54	Just look how tired you are!	看把你累得！	把+得
+g6-54	Just look how happy Grandma is!	看把奶奶高兴得！	把+得
+g6-54	Look how frightened he is!	瞧把他吓得！	把+得
+g6-55	Look at you, in such a hurry!	看你急的！	看你|瞧你
+g6-55	Look at you, so thin!	瞧你瘦的！	看你|瞧你
+g6-55	Look at him, so happy!	瞧他高兴的！	瞧他|看他
+g6-56	You don't know until you look, and then you get a shock.	不看不知道，一看吓一跳。	不看不+一看
+g6-56	You don't know until you try it; it's really hard.	不试不知道，一试真难。	不试不+一试
+g6-56	I didn't know until I asked that he is a famous writer.	不问不知道，一问才知道他是有名的作家。	不问不+一问
+g6-57	Of all the times to come, you come now!	你早不来，晚不来，现在才来！	早不+晚不
+g6-57	Of all the times to break, the car broke today.	车早不坏，晚不坏，今天坏了。	早不+晚不
+g6-57	Of all the times to rain, it rains at the weekend.	早不下雨，晚不下雨，周末下雨。	早不+晚不
+g6-58	He won't eat this and won't eat that.	他这也不吃，那也不吃。	这也不+那也不
+g6-58	You don't like this and you don't like that.	你这也不喜欢，那也不喜欢。	这也不+那也不
+g6-58	Mum doesn't allow this and doesn't allow that.	妈妈这也不让，那也不让。	这也不+那也不
+g6-59	Why don't you take the good job you have been offered?	你怎么放着好工作不做？	放着+不
+g6-59	He has a car but doesn't drive it.	他放着车不开。	放着+不
+g6-59	Don't leave the food at home uneaten.	别放着家里的菜不吃。	放着+不
+g6-60	It's lost, so it's lost; buy a new one.	丢了就丢了，买个新的吧。	丢了就丢了
+g6-60	We lost, so we lost; it doesn't matter.	输了就输了，没关系。	输了就输了
+g6-60	It's broken, so it's broken.	坏了就坏了。	坏了就坏了
+g6-61	Work is work, and friends are friends.	工作归工作，朋友归朋友。	工作归工作
+g6-61	I do like it, but it's too expensive.	喜欢归喜欢，可是太贵了。	喜欢归喜欢
+g6-61	Saying is one thing and doing is another.	说归说，做归做。	说归说
+g6-62	My shoes are soaked through.	我的鞋湿透了。	透了
+g6-62	It is completely dark.	天黑透了。	透了
+g6-62	The apples are completely ripe.	苹果熟透了。	透了
+g6-63	The wind blew the window open.	风把窗户吹开了。	把
+g6-63	This news made Mum terribly happy.	这个消息把妈妈高兴坏了。	把
+g6-63	The heavy snow blocked the road.	大雪把路挡住了。	把
+g6-64	Today's work wore me out.	今天的工作把我累坏了。	把
+g6-64	Don't let Grandpa get cold.	别把爷爷冻着了。	把
+g6-64	Don't let the child go hungry.	别把孩子饿着了。	把
+g6-65	The weather is cold one moment and hot the next.	天气一时冷，一时热。	一时
+g6-65	She cries one moment and laughs the next.	她一时哭，一时笑。	一时
+g6-65	The signal is good one moment and bad the next.	信号一时好，一时坏。	一时
+g6-66	Either you cook or we eat out.	要么你做饭，要么我们出去吃。	要么
+g6-66	He is either sleeping or playing games.	他要么睡觉，要么玩游戏。	要么
+g6-66	Either buy it or let's go.	要么买，要么走。	要么
+g6-67	Although the house is small, it is comfortable.	房子虽小，但很舒服。	虽
+g6-67	Although he is old, he is healthy.	他虽老，但很健康。	虽
+g6-67	Although the work is hard, it is interesting.	工作虽辛苦，却很有意思。	虽
+g6-68	Even if it rains, we will go.	就算下雨，我们也去。	就算+也
+g6-68	Even if he apologises, I won't forgive him.	就算他道歉，我也不原谅他。	就算+也
+g6-68	Even if it is expensive, I want to buy it.	就算很贵，我也要买。	就算+也
+g6-69	Everyone who knows him trusts him.	凡是认识他的人都相信他。	凡是+都
+g6-69	I like every film of his.	凡是他的电影，我都喜欢。	凡是+都
+g6-69	All children can get in free.	凡是孩子都可以免费进。	凡是+都
+g6-70	I will go only if you come with me.	除非你陪我，我才去。	除非+才
+g6-70	She will come only if you invite her yourself.	除非你亲自请她，她才会来。	除非+才
+g6-70	He is late only if there is a traffic jam.	除非堵车，他才会迟到。	除非+才
+g6-71	Unless you tell the truth, I won't help you.	除非你说实话，否则我不帮你。	除非
+g6-71	Unless you hurry, you will be late.	除非你快一点儿，否则会迟到。	除非
+g6-71	I won't buy it unless it is cheaper.	我不买，除非便宜一点儿。	除非
+g6-72	Rather than drive, better walk.	与其开车，不如走路。	与其+不如
+g6-72	Rather than guess, better ask her directly.	与其猜，不如直接问她。	与其+不如
+g6-72	Rather than regret it, better start now.	与其后悔，不如现在开始。	与其+不如
+g6-73	The reason why I learn Chinese is that I want to work in China.	我之所以学汉语，是因为想去中国工作。	之所以+是因为
+g6-73	The reason why he left is that the pay was too low.	他之所以离开，是因为工资太低。	之所以+是因为
+g6-73	The reason why I like this city is that the people are friendly.	我之所以喜欢这个城市，是因为这里的人很友好。	之所以+是因为
+g6-74	This phone is ninety per cent new.	这部手机有九成新。	九成
+g6-74	The price has gone down by thirty per cent.	价格降了三成。	三成
+g6-74	Eighty per cent of the students passed.	八成的学生通过了。	八成
+g6-75	I like tea, whereas he likes coffee.	我喜欢茶，他则喜欢咖啡。	则
+g6-75	The south is hot, whereas the north is cold.	南方很热，北方则很冷。	则
+g6-75	The elder sister is tall, whereas the younger sister is short.	姐姐很高，妹妹则很矮。	则
+g6-76	Don't shout at the child.	别冲孩子喊。	冲
+g6-76	She smiled at me.	她冲我笑了笑。	冲
+g6-76	The window faces the sea.	窗户冲着大海。	冲
+g6-77	I will do everything I can.	我会尽全力。	尽
+g6-77	He tried every way to help her.	他想尽办法帮助她。	想尽办法
+g6-77	We did our best, so we have no regrets.	我们尽了最大的努力，没有遗憾。	尽了
+g6-78	This question needs to be studied.	这个问题需要加以研究。	加以
+g6-78	Historic sites should be protected.	古迹应该加以保护。	加以
+g6-78	We must correct this mistake.	我们必须对这个错误加以改正。	加以
+g6-79	This is enough to show the problem.	这足以说明问题。	足以
+g6-79	With everyone's help, the work could be finished.	在大家的帮助下，工作得以完成。	得以
+g6-79	One sentence is enough to change a person.	一句话足以改变一个人。	足以
+g6-80	The book is not finished yet.	这本书还未写完。	未
+g6-80	The result has not been announced.	结果还未公布。	未
+g6-80	The goods have not arrived yet.	货物还未到达。	未

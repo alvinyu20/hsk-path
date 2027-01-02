@@ -83,8 +83,8 @@ def measure_words(extra):
         return {'mws': [], 'cards': []}
     d = json.load(open(p, encoding='utf-8'))
     by = {m['zh']: m for m in d['mws']}
-    os.environ['LEVEL'] = '5'
-    eng5 = Engine(known(5))
+    os.environ['LEVEL'] = '6'
+    eng5 = Engine(known(6))
     mws = []
     for m in d['mws']:
         w = 'measure word %s' % m['zh']
@@ -187,7 +187,7 @@ def main():
     extra = extra_words()
     out = {'tellapart': {}}
     seen = set()
-    for n in range(1, 6):
+    for n in range(1, 7):
         p = os.path.join(level_dir(n), 'tellapart.json')
         if not os.path.exists(p):
             continue

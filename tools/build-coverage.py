@@ -9,7 +9,7 @@ For every corpus word made only of Chinese characters:
     (character + variation selector) gets nothing: the count belongs to the main card.
   - a word that is not a card but splits into cards (一个 = 一 + 个, fewest pieces) is a compound (`c`: [count, part, part, ...]);
     the most frequent COMPOUNDS of them are kept (about 90% of the compound share), the rest count as not covered.
-  - anything else (names, rarer words) is never covered: that is why even HSK 1-5 all known stays below 100% (`ceil`).
+  - anything else (names, rarer words) is never covered: that is why even HSK 1-6 all known stays below 100% (`ceil`).
 The app (canCov in app.js) multiplies each part's recall chance, so a compound counts only as far as all its parts are known.
 
 Run: python3 tools/build-coverage.py [--check]   (--check: build in memory and compare with data/coverage.js; exit 1 if it differs)"""
@@ -29,7 +29,7 @@ if not os.path.exists(SRC):
 
 # every card of every level, in level order (the level a word first appears at is its level)
 cards, level = {}, {}
-for n in range(1, 6):
+for n in range(1, 7):
     txt = open(os.path.join(ROOT, 'data', 'hsk%d-words.js' % n), encoding='utf-8').read()
     for z in re.findall(r'"zh":\s*"([^"]+)"', txt):
         b = VS.sub('', z)
@@ -61,7 +61,7 @@ def split(t, i=0):
     return best
 
 
-w, comp, ceil = {}, [], [0] * 6
+w, comp, ceil = {}, [], [0] * 7
 for word, c in freq.items():
     if word in cards:
         w[cards[word]] = c
@@ -74,7 +74,7 @@ for word, c in freq.items():
 comp.sort(key=lambda x: (-x[0], x[1]))
 kept = comp[:COMPOUNDS]
 cum, ceilings = 0, {}
-for n in range(1, 6):
+for n in range(1, 7):
     cum += ceil[n]
     ceilings[str(n)] = round(cum / total, 4)
 
@@ -97,5 +97,5 @@ if '--check' in sys.argv:
     print('coverage data up to date')
 else:
     open(OUT, 'w', encoding='utf-8').write(body)
-    print('data/coverage.js: %d cards, %d compounds (%.1f%% of the compound share kept); HSK 1-5 known covers %.1f%%' % (
-        len(w), len(kept), 100 * sum(x[0] for x in kept) / max(1, sum(x[0] for x in comp)), 100 * ceilings['5']))
+    print('data/coverage.js: %d cards, %d compounds (%.1f%% of the compound share kept); HSK 1-6 known covers %.1f%%' % (
+        len(w), len(kept), 100 * sum(x[0] for x in kept) / max(1, sum(x[0] for x in comp)), 100 * ceilings['6']))

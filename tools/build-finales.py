@@ -20,7 +20,7 @@ errors = []
 units = re.findall(r'"id":"(h(\d)u\d+)","title"', open(os.path.join(ROOT, 'data', 'path.js'), encoding='utf-8').read())
 unit_lv = {u: int(lv) for u, lv in units}
 chars = {}
-for n in range(1, 6):
+for n in range(1, 7):
     chars[n] = set(''.join(levelcfg.read_list(n)))
     if n > 1:
         chars[n] |= chars[n - 1]

@@ -7,6 +7,7 @@
 #   sh tools/check-quick.sh l3 /path/to/complete.json        # only HSK 3: build, sentence checks and the HSK 3 browser pass (for changes to content/l3)
 #   sh tools/check-quick.sh l4 /path/to/complete.json        # only HSK 4: build, sentence checks and the HSK 4 browser pass (for changes to content/l4)
 #   sh tools/check-quick.sh l5 /path/to/complete.json        # only HSK 5: the same for content/l5
+#   sh tools/check-quick.sh l6 /path/to/complete.json        # only HSK 6: the same for content/l6
 #   sh tools/check-quick.sh full /path/to/complete.json      # everything (use before a bigger release or when unsure)
 set -e
 cd "$(dirname "$0")/.."
@@ -82,6 +83,19 @@ case "$MODE" in
     node tools/dump-sentences.js 5 --plain > /tmp/shanlu-sentences-l5-plain.json
     python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l5-plain.json --level 5 --dataset "$DATASET" --plain
     NODE_PATH="$(npm root -g)" node tools/smoke-test-l5.js ;;
+  l6)
+    last env LEVEL=6 python3 -W ignore tools/build-words.py
+    last env LEVEL=6 python3 -W ignore tools/build-grammar.py
+    last env LEVEL=6 python3 -W ignore tools/check-grammar-vocab.py
+    last env LEVEL=6 python3 -W ignore tools/build-webs.py
+    last env LEVEL=6 python3 -W ignore tools/build-speech.py
+    last env LEVEL=6 python3 -W ignore tools/build-exam.py
+    node tools/dump-sentences.js 6 > /tmp/shanlu-sentences-l6.json
+    python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l6.json --level 6 --dataset "$DATASET"
+    LEVEL=6 python3 -W ignore tools/check-ties.py /tmp/shanlu-sentences-l6.json
+    node tools/dump-sentences.js 6 --plain > /tmp/shanlu-sentences-l6-plain.json
+    python3 -W ignore tools/check-content.py /tmp/shanlu-sentences-l6-plain.json --level 6 --dataset "$DATASET" --plain
+    NODE_PATH="$(npm root -g)" node tools/smoke-test-l6.js ;;
   full) bash tools/check-all.sh "$DATASET" ;;
-  *) echo "usage: check-quick.sh content|ui|l2|l3|l4|l5|full [dataset]"; exit 2 ;;
+  *) echo "usage: check-quick.sh content|ui|l2|l3|l4|l5|l6|full [dataset]"; exit 2 ;;
 esac

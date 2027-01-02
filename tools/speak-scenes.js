@@ -308,6 +308,37 @@ add('contract', '#7A5A44',
   G('translate(150 372)', P('M-60 0l8-70h104l8 70z', '#fff', `stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"`) + L('M-40-52h80M-42-40h84M-44-28h60', '#8FA3B5', 3) + L('M8-14q10-14 18 0t14-4t12 4', '#3D6FA3', 3.5)) +
   G('translate(300 372)', L('M0 0l-6-56', '#14212A', 8) + P('M-6-56l-4-8h6z', '#E9B44C')) + G('translate(380 372)', RR(-24, -14, 48, 14, 3, '#8E1F18', `stroke="${INK}" stroke-width="3"`) + RR(-10, -42, 20, 28, 4, '#C2362B', `stroke="${INK}" stroke-width="3"`) + RR(-14, -48, 28, 8, 3, '#8E1F18', `stroke="${INK}" stroke-width="3"`)));
 
+// ===== HSK 6 =====
+add('horse', '#9DB56F',
+  R(0, 0, 480, 520, '#BFE0F0') + C(404, 66, 28, '#F7D054') + cloud(110, 62, 1.2) + cloud(300, 48, .8) + P('M0 232L70 170 130 210 220 140 310 214 390 166 480 226V300H0z', '#9DB9C4') + P('M220 140l26 22-20 6-18-4z', '#fff', 'opacity=".8"') +
+  P('M0 262Q120 226 240 258T480 246V520H0z', '#A9C778') + P('M0 320Q140 290 280 322T480 312V520H0z', '#9DB56F') +
+  G('translate(66 262)', P('M-44 0Q-44-34 0-42Q44-34 44 0z', '#F8F4EA', `stroke="${INK}" stroke-width="3.5"`) + P('M-50 0Q0-16 50 0L44-14Q0-30-44-14z', '#C2362B', `stroke="${INK}" stroke-width="2.5"`) + R(-9, -26, 18, 26, '#8A5A3B', `stroke="${INK}" stroke-width="2.5"`)) +
+  person(206, 196, '#C2362B', scarf(206, 196, '#F9D78A'), { hat: P('M150 166Q206 96 262 166Q206 150 150 166z', '#8A5A3B', `stroke="${INK}" stroke-width="4"`) + P('M134 168Q206 142 278 168Q206 182 134 168z', '#A87A55', `stroke="${INK}" stroke-width="4"`) }) +
+  G('translate(398 232)', P('M62 168V10Q60-52 22-78L18-98 4-74-46-20Q-58-4-46 6-34 12-20 2L8-14Q12 30 0 70-14 120-40 168z', '#9A6642', `stroke="${INK}" stroke-width="5" stroke-linejoin="round"`) +
+    P('M18-80Q58-66 72-4L74 90Q58 80 60 40 44 40 50 4 34 0 38-30 22-34 18-80z', '#4A3123', `stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"`) + P('M10-78Q-10-70-8-44 2-52 12-66z', '#4A3123') + C(-4, -38, 5, INK) + C(-3, -39.5, 1.6, '#fff') + C(-44, -7, 2.8, INK) + L('M-34-32L-18 0M-26-10L14-26M14-26L16-66', '#C2362B', 4.5) + L('M-22-2Q-10 50 30 60', '#C2362B', 4)) +
+  P('M0 392Q120 372 240 394T480 386V520H0z', '#8FA862') + [[40, 420], [120, 440], [300, 430], [430, 424]].map(([x, y]) => L(`M${x} ${y}q-6-14-10-16M${x} ${y}q2-16 2-20M${x} ${y}q8-12 12-14`, '#6F8A48', 3)).join(''));
+
+add('rescue', '#6B7468',
+  R(0, 0, 480, 520, '#DDE6E4') + RR(28, 40, 190, 130, 10, '#2C4652', `stroke="${INK}" stroke-width="6"`) + P('M40 150L80 92 104 118 138 70 206 150z', '#6AAE9A') + P('M138 70l16 20-16 8-12-8z', '#fff') + C(120, 116, 9, '#C2362B', 'stroke="#fff" stroke-width="3"') + L('M120 116q30 20 60 24', '#F9D78A', 3.5, 'stroke-dasharray="7 7"') +
+  RR(330, 46, 122, 92, 8, '#fff', `stroke="#6F8793" stroke-width="6"`) + P('M382 62h18v20h20v18h-20v20h-18v-20h-20V82h20z', '#C2362B') +
+  person(262, 192, '#E0702C', vest(262, 192, '#F2C14A') + L('M180 342h30M314 342h30', '#fff', 7), {}) +
+  L('M212 190Q206 132 262 130T318 190', INK, 7) + RR(202, 182, 20, 34, 9, '#2B3F5C', `stroke="${INK}" stroke-width="3.5"`) + RR(302, 182, 20, 34, 9, '#2B3F5C', `stroke="${INK}" stroke-width="3.5"`) + L('M212 214Q214 240 244 236', INK, 4) + C(246, 235, 5, INK) +
+  counter(372, '#8FA3B5', '#6B7468') + G('translate(100 372)', P('M-52 0l10-62h84l10 62z', '#2B3F5C', `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`) + R(-32, -52, 64, 36, '#6AAE9A') + C(0, -36, 6, '#C2362B') + L('M-12-36a12 12 0 0 1 24 0M-20-36a20 20 0 0 1 40 0', '#fff', 2.6)) +
+  G('translate(398 372)', P('M-40 0Q-40-40 0-40T40 0z', '#E0702C', `stroke="${INK}" stroke-width="4"`) + R(-46, -6, 92, 8, '#C2362B', `stroke="${INK}" stroke-width="2.5"`) + R(-10, -52, 20, 14, '#F9D78A', `stroke="${INK}" stroke-width="3"`)));
+
+add('antique', '#7A4F34',
+  R(0, 0, 480, 520, '#EAD3AE') + [104, 190].map(y => shelf(14, y, 180) + shelf(330, y, 138)).join('') +
+  [[48, 104, '#6A8FB5'], [104, 104, '#F8FAF7'], [158, 104, '#6AAE9A'], [48, 190, '#C2362B'], [110, 190, '#F8FAF7'], [162, 190, '#6A8FB5'], [362, 104, '#F8FAF7'], [424, 104, '#C2362B'], [364, 190, '#6AAE9A'], [428, 190, '#E9B44C']].map(([x, y, c]) => P(`M${x - 9} ${y}Q${x - 26} ${y - 30} ${x - 7} ${y - 44}V${y - 56}H${x + 7}V${y - 44}Q${x + 26} ${y - 30} ${x + 9} ${y}z`, c, `stroke="${INK}" stroke-width="3"`) + L(`M${x - 13} ${y - 22}q7-8 13 0t13 0`, c === '#F8FAF7' ? '#3D6FA3' : '#fff', 2.6)).join('') +
+  lantern(222, 40) + lantern(304, 40) + person(262, 196, '#3D5A4C', coat(262, 196, '#4E7364'), { glasses: true }) + counter(372, '#B97D54', '#7A4F34') +
+  G('translate(110 372)', P('M-22 0Q-62-52-18-88V-112H18V-88Q62-52 22 0z', '#F8FAF7', `stroke="${INK}" stroke-width="4.5"`) + L('M-40-52q14-16 28 0t28 0 24 0M-16-98h32M-24-12h48', '#3D6FA3', 4) + C(0, -72, 7, '#3D6FA3')) +
+  G('translate(396 372)', R(-44, -14, 88, 14, '#8A5A3B', `stroke="${INK}" stroke-width="3"`) + C(0, -46, 32, '#B98A3E', `stroke="${INK}" stroke-width="4"`) + R(-9, -55, 18, 18, '#EAD3AE', `stroke="${INK}" stroke-width="3"`)));
+
+add('choir', '#6E2A22',
+  R(0, 0, 480, 520, '#F2D9A8') + P('M0 0H480V44Q440 74 400 44Q360 74 320 44Q280 74 240 44Q200 74 160 44Q120 74 80 44Q40 74 0 44z', '#C2362B', `stroke="${INK}" stroke-width="4"`) + P('M0 40Q58 170 20 360H0zM480 40Q422 170 460 360H480z', '#A82C22', `stroke="${INK}" stroke-width="4"`) +
+  lantern(112, 104) + lantern(372, 104) +
+  G('translate(122 232)', P('M-46 90Q-46 30 0 26T46 90V140H-46z', '#1D6B58', `stroke="${INK}" stroke-width="4"`) + C(0, 0, 32, '#C2362B', `stroke="${INK}" stroke-width="4"`) + P('M-18-6q8-10 14 0M4-6q8-10 14 0', '#fff', `stroke="${INK}" stroke-width="2.5"`) + P('M-10 14Q0 22 10 14L0 74z', INK) + P('M-36-14Q0-64 36-14z', '#E9B44C', `stroke="${INK}" stroke-width="3.5"`) + C(-30, -30, 7, '#F8FAF7', `stroke="${INK}" stroke-width="2.5"`) + C(30, -30, 7, '#F8FAF7', `stroke="${INK}" stroke-width="2.5"`) + C(0, -48, 8, '#C2362B', `stroke="${INK}" stroke-width="2.5"`) + L('M52 120V-50', '#8A5A3B', 6) + P('M52-50Q84-60 78-16Q66-30 52-24z', '#DDE6E4', `stroke="${INK}" stroke-width="3"`)) +
+  person(304, 190, '#6A8FB5', scarf(304, 190, '#F8FAF7')) + R(0, 366, 480, 154, '#6E2A22') + [-10, 92, 194, 296, 398].map(x => RR(x, 384, 92, 120, 20, '#A82C22', `stroke="${INK}" stroke-width="4"`)).join(''));
+
 // ===== free chat =====
 add('free', '#8A5A3B',
   R(0, 0, 480, 520, '#F3DDC2') + window_(30, 56, 150, 160, '#9FD0E6') + frame(300, 54, 120, 90, '#B9D9CE') + lamp(446, 200) + plant(60, 300, 1.2) +

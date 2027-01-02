@@ -1,0 +1,2178 @@
+[
+ {
+  "p": "g6-1",
+  "t": "order",
+  "zh": "他们在多方面进行了合作。",
+  "en": "They have cooperated in many ways.",
+  "explain": "多方面 = in many ways."
+ },
+ {
+  "p": "g6-1",
+  "t": "spot",
+  "zh": "我点了一份超大的牛肉面。",
+  "en": "I ordered an extra large bowl of beef noodles.",
+  "wrong": "我点了一份非常超大的牛肉面。",
+  "remove": "非常",
+  "explain": "超大 takes no degree word."
+ },
+ {
+  "p": "g6-2",
+  "t": "mc",
+  "prompt": "Which sentence says: He supports me unconditionally?",
+  "options": [
+   "他无条件地支持我。",
+   "他条件无地支持我。"
+  ],
+  "correct": 0,
+  "zh": "他无条件地支持我。",
+  "en": "He supports me unconditionally.",
+  "explain": "无条件 + 地 + verb."
+ },
+ {
+  "p": "g6-2",
+  "t": "order",
+  "zh": "这是一部无声的电影。",
+  "en": "This is a silent film.",
+  "explain": "无声 = without sound."
+ },
+ {
+  "p": "g6-2",
+  "t": "spot",
+  "zh": "他是一名准大学生。",
+  "en": "He is about to become a university student.",
+  "wrong": "他是一名快准大学生。",
+  "remove": "快",
+  "explain": "准 already means \"about to be\"."
+ },
+ {
+  "p": "g6-3",
+  "t": "mc",
+  "prompt": "Which sentence says: We need to make management digital?",
+  "options": [
+   "我们要实现管理的数字化。",
+   "我们要实现管理的化数字。"
+  ],
+  "correct": 0,
+  "zh": "我们要实现管理的数字化。",
+  "en": "We need to make management digital.",
+  "explain": "数字 + 化."
+ },
+ {
+  "p": "g6-3",
+  "t": "spot",
+  "zh": "手续已经简化了。",
+  "en": "The procedure has already been simplified.",
+  "wrong": "手续已经变简化了。",
+  "remove": "变",
+  "explain": "化 already means \"to become\"."
+ },
+ {
+  "p": "g6-4",
+  "t": "order",
+  "zh": "这是一家中式饭馆。",
+  "en": "This is a Chinese-style restaurant.",
+  "explain": "中式 + noun."
+ },
+ {
+  "p": "g6-4",
+  "t": "cloze",
+  "zh": "公司要举办一次大型会议。",
+  "en": "The company is going to hold a large-scale meeting.",
+  "blank": "大型",
+  "explain": "大型 = large type."
+ },
+ {
+  "p": "g6-4",
+  "t": "mc",
+  "prompt": "Which sentence says: He invented a new type of material?",
+  "options": [
+   "他发明了一种新型材料。",
+   "他发明了一种材料新型。"
+  ],
+  "correct": 0,
+  "zh": "他发明了一种新型材料。",
+  "en": "He invented a new type of material.",
+  "explain": "新型 + noun."
+ },
+ {
+  "p": "g6-5",
+  "t": "mc",
+  "prompt": "Which sentence says: He does not understand the importance of studying?",
+  "options": [
+   "他不明白学习的重要性。",
+   "他不明白学习的性重要。"
+  ],
+  "correct": 0,
+  "zh": "他不明白学习的重要性。",
+  "en": "He does not understand the importance of studying.",
+  "explain": "重要 + 性."
+ },
+ {
+  "p": "g6-5",
+  "t": "order",
+  "zh": "这种药的安全性很高。",
+  "en": "The safety of this medicine is very high.",
+  "explain": "安全性 = how safe something is."
+ },
+ {
+  "p": "g6-5",
+  "t": "mc",
+  "prompt": "Which sentence says: This example is very typical?",
+  "options": [
+   "这个例子很有代表性。",
+   "这个例子很有性代表。"
+  ],
+  "correct": 0,
+  "zh": "这个例子很有代表性。",
+  "en": "This example is very typical.",
+  "explain": "代表 + 性."
+ },
+ {
+  "p": "g6-6",
+  "t": "order",
+  "zh": "这是人家送给我的。",
+  "en": "Someone else gave this to me.",
+  "explain": "人家 is the giver."
+ },
+ {
+  "p": "g6-6",
+  "t": "mc",
+  "prompt": "Which sentence says: They don't want to say, so don't you ask any more?",
+  "options": [
+   "人家不想说，你就别问了。",
+   "人家不想说，你别就问了。"
+  ],
+  "correct": 0,
+  "zh": "人家不想说，你就别问了。",
+  "en": "They don't want to say, so don't you ask any more.",
+  "explain": "就 + 别 + verb."
+ },
+ {
+  "p": "g6-7",
+  "t": "spot",
+  "zh": "他的作品为读者所喜爱。",
+  "en": "His works are loved by readers.",
+  "wrong": "他的作品为读者所喜爱了。",
+  "remove": "了",
+  "explain": "No 了 after the verb here."
+ },
+ {
+  "p": "g6-7",
+  "t": "order",
+  "zh": "我被他的话所感动。",
+  "en": "I was moved by his words.",
+  "explain": "被 + doer + 所 + verb."
+ },
+ {
+  "p": "g6-8",
+  "t": "cloze",
+  "zh": "我买了两串香蕉。",
+  "en": "I bought two bunches of bananas.",
+  "blank": "串",
+  "explain": "串 = a bunch."
+ },
+ {
+  "p": "g6-8",
+  "t": "cloze",
+  "zh": "桌子上放着一枝花。",
+  "en": "There is a flower on the table.",
+  "blank": "枝",
+  "explain": "枝 is for a flower with its stem."
+ },
+ {
+  "p": "g6-8",
+  "t": "mc",
+  "prompt": "Which sentence says: Don't waste a drop of water?",
+  "options": [
+   "别浪费一滴水。",
+   "别浪费一串水。"
+  ],
+  "correct": 0,
+  "zh": "别浪费一滴水。",
+  "en": "Don't waste a drop of water.",
+  "explain": "滴 is for liquids."
+ },
+ {
+  "p": "g6-9",
+  "t": "cloze",
+  "zh": "我读完了第一卷。",
+  "en": "I have finished reading volume one.",
+  "blank": "卷",
+  "explain": "卷 juàn is a volume."
+ },
+ {
+  "p": "g6-9",
+  "t": "order",
+  "zh": "请把那扇门打开。",
+  "en": "Please open that door.",
+  "explain": "扇 counts doors."
+ },
+ {
+  "p": "g6-9",
+  "t": "mc",
+  "prompt": "Which sentence says: This door is new?",
+  "options": [
+   "这扇门是新的。",
+   "这枝门是新的。"
+  ],
+  "correct": 0,
+  "zh": "这扇门是新的。",
+  "en": "This door is new.",
+  "explain": "扇 counts doors and windows."
+ },
+ {
+  "p": "g6-10",
+  "t": "mc",
+  "prompt": "Which sentence says: The company's income has doubled?",
+  "options": [
+   "公司的收入翻了一番。",
+   "公司的收入翻了番一。"
+  ],
+  "correct": 0,
+  "zh": "公司的收入翻了一番。",
+  "en": "The company's income has doubled.",
+  "explain": "翻了一番 = doubled."
+ },
+ {
+  "p": "g6-10",
+  "t": "order",
+  "zh": "他认真地准备了一番。",
+  "en": "He prepared carefully for a while.",
+  "explain": "verb + 了 + 一番."
+ },
+ {
+  "p": "g6-10",
+  "t": "cloze",
+  "zh": "经过一番讨论，我们决定参加。",
+  "en": "After some discussion, we decided to take part.",
+  "blank": "番",
+  "explain": "经过一番 + noun."
+ },
+ {
+  "p": "g6-11",
+  "t": "cloze",
+  "zh": "那年的冬天异常寒冷。",
+  "en": "The winter that year was unusually cold.",
+  "blank": "异常",
+  "explain": "异常 = unusually."
+ },
+ {
+  "p": "g6-11",
+  "t": "order",
+  "zh": "他对人特热情。",
+  "en": "He is really warm to people.",
+  "explain": "特 + adjective."
+ },
+ {
+  "p": "g6-12",
+  "t": "cloze",
+  "zh": "这种方法较为安全。",
+  "en": "This method is relatively safe.",
+  "blank": "较为",
+  "explain": "较为 + two-character adjective."
+ },
+ {
+  "p": "g6-12",
+  "t": "order",
+  "zh": "他的身体较为健康。",
+  "en": "He is in relatively good health.",
+  "explain": "较为 + adjective."
+ },
+ {
+  "p": "g6-13",
+  "t": "cloze",
+  "zh": "孩子净吃糖，不吃饭。",
+  "en": "The child eats nothing but sweets and won't eat meals.",
+  "blank": "净",
+  "explain": "净 + verb."
+ },
+ {
+  "p": "g6-13",
+  "t": "order",
+  "zh": "你别净想着玩。",
+  "en": "Don't think of nothing but having fun.",
+  "explain": "别 + 净 + verb."
+ },
+ {
+  "p": "g6-13",
+  "t": "mc",
+  "prompt": "Which sentence says: It has done nothing but rain these days?",
+  "options": [
+   "这几天净下雨。",
+   "这几天下净雨。"
+  ],
+  "correct": 0,
+  "zh": "这几天净下雨。",
+  "en": "It has done nothing but rain these days.",
+  "explain": "净 goes before the verb."
+ },
+ {
+  "p": "g6-14",
+  "t": "order",
+  "zh": "我们一同度过了假期。",
+  "en": "We spent the holiday together.",
+  "explain": "一同 + verb."
+ },
+ {
+  "p": "g6-14",
+  "t": "cloze",
+  "zh": "客人和主人一同进了门。",
+  "en": "The guests and the host went in together.",
+  "blank": "一同",
+  "explain": "一同 = together."
+ },
+ {
+  "p": "g6-15",
+  "t": "mc",
+  "prompt": "Which sentence says: My colleagues can mostly drive?",
+  "options": [
+   "我的同事大都会开车。",
+   "大都我的同事会开车。"
+  ],
+  "correct": 0,
+  "zh": "我的同事大都会开车。",
+  "en": "My colleagues can mostly drive.",
+  "explain": "大都 comes after the noun."
+ },
+ {
+  "p": "g6-15",
+  "t": "mc",
+  "prompt": "Which sentence says: They mostly live nearby?",
+  "options": [
+   "他们大都住在附近。",
+   "大都他们住在附近。"
+  ],
+  "correct": 0,
+  "zh": "他们大都住在附近。",
+  "en": "They mostly live nearby.",
+  "explain": "大都 comes after the noun."
+ },
+ {
+  "p": "g6-15",
+  "t": "order",
+  "zh": "这里的学生大都很努力。",
+  "en": "The students here are mostly very hard-working.",
+  "explain": "noun + 大都 + …"
+ },
+ {
+  "p": "g6-16",
+  "t": "order",
+  "zh": "我一时找不到钥匙了。",
+  "en": "I can't find my keys for the moment.",
+  "explain": "一时 + can't."
+ },
+ {
+  "p": "g6-16",
+  "t": "mc",
+  "prompt": "Which sentence says: Don't give up because you are angry for a moment?",
+  "options": [
+   "别因为一时生气就放弃。",
+   "别因为生气一时就放弃。"
+  ],
+  "correct": 0,
+  "zh": "别因为一时生气就放弃。",
+  "en": "Don't give up because you are angry for a moment.",
+  "explain": "一时 + 生气."
+ },
+ {
+  "p": "g6-17",
+  "t": "order",
+  "zh": "孩子不时地回头看妈妈。",
+  "en": "The child looks back at his mother from time to time.",
+  "explain": "不时 + 地 + verb."
+ },
+ {
+  "p": "g6-17",
+  "t": "cloze",
+  "zh": "山里不时会下雨。",
+  "en": "It rains in the mountains from time to time.",
+  "blank": "不时",
+  "explain": "不时 = now and then."
+ },
+ {
+  "p": "g6-18",
+  "t": "order",
+  "zh": "他仍旧在那家公司工作。",
+  "en": "He still works at that company.",
+  "explain": "仍旧 + verb phrase."
+ },
+ {
+  "p": "g6-18",
+  "t": "spot",
+  "zh": "她仍旧记得我的名字。",
+  "en": "She still remembers my name.",
+  "wrong": "她仍旧还记得我的名字。",
+  "remove": "还",
+  "explain": "One \"still\" is enough."
+ },
+ {
+  "p": "g6-19",
+  "t": "cloze",
+  "zh": "我们的关系一向很好。",
+  "en": "We have always had a good relationship.",
+  "blank": "一向",
+  "explain": "一向 describes how it has been."
+ },
+ {
+  "p": "g6-19",
+  "t": "order",
+  "zh": "他一向不喜欢开玩笑。",
+  "en": "He has always disliked joking.",
+  "explain": "一向 + 不 + verb."
+ },
+ {
+  "p": "g6-19",
+  "t": "mc",
+  "prompt": "Which sentence says: The service in this shop has always been good?",
+  "options": [
+   "这家店的服务一向不错。",
+   "这家店一向的服务不错。"
+  ],
+  "correct": 0,
+  "zh": "这家店的服务一向不错。",
+  "en": "The service in this shop has always been good.",
+  "explain": "一向 goes before the description."
+ },
+ {
+  "p": "g6-20",
+  "t": "order",
+  "zh": "我一再告诉他别着急。",
+  "en": "I told him again and again not to worry.",
+  "explain": "一再 + verb."
+ },
+ {
+  "p": "g6-20",
+  "t": "mc",
+  "prompt": "Which sentence says: The price rose again and again?",
+  "options": [
+   "价格一再上涨。",
+   "价格上涨一再。"
+  ],
+  "correct": 0,
+  "zh": "价格一再上涨。",
+  "en": "The price rose again and again.",
+  "explain": "一再 goes before the verb."
+ },
+ {
+  "p": "g6-21",
+  "t": "cloze",
+  "zh": "他再三说明自己没有错。",
+  "en": "He explained over and over that he was not wrong.",
+  "blank": "再三",
+  "explain": "再三 + 说明."
+ },
+ {
+  "p": "g6-21",
+  "t": "order",
+  "zh": "我再三请他留下来。",
+  "en": "I asked him over and over to stay.",
+  "explain": "再三 + verb."
+ },
+ {
+  "p": "g6-21",
+  "t": "mc",
+  "prompt": "Which sentence says: The doctor reminded him over and over to drink less?",
+  "options": [
+   "医生再三提醒他少喝酒。",
+   "医生再三提醒他酒少喝了。"
+  ],
+  "correct": 0,
+  "zh": "医生再三提醒他少喝酒。",
+  "en": "The doctor reminded him over and over to drink less.",
+  "explain": "少 + verb + object."
+ },
+ {
+  "p": "g6-22",
+  "t": "spot",
+  "zh": "听到音乐，孩子不禁跳了起来。",
+  "en": "Hearing the music, the child couldn't help jumping up.",
+  "wrong": "听到音乐，孩子不禁能跳了起来。",
+  "remove": "能",
+  "explain": "不禁 takes no 能."
+ },
+ {
+  "p": "g6-22",
+  "t": "order",
+  "zh": "她不禁想起了家乡。",
+  "en": "She couldn't help thinking of her hometown.",
+  "explain": "不禁 + 想起."
+ },
+ {
+  "p": "g6-23",
+  "t": "cloze",
+  "zh": "听说孩子病了，他赶忙回家。",
+  "en": "Hearing that his child was ill, he hurried home.",
+  "blank": "赶忙",
+  "explain": "赶忙 + verb."
+ },
+ {
+  "p": "g6-23",
+  "t": "order",
+  "zh": "他赶忙向客人道歉。",
+  "en": "He hurriedly apologised to the guest.",
+  "explain": "赶忙 + verb phrase."
+ },
+ {
+  "p": "g6-23",
+  "t": "mc",
+  "prompt": "Which sentence says: It started to rain and everyone hurriedly ran back?",
+  "options": [
+   "下雨了，大家赶忙往回跑。",
+   "赶忙下雨了，大家往回跑。"
+  ],
+  "correct": 0,
+  "zh": "下雨了，大家赶忙往回跑。",
+  "en": "It started to rain and everyone hurriedly ran back.",
+  "explain": "The people hurry, not the rain."
+ },
+ {
+  "p": "g6-24",
+  "t": "order",
+  "zh": "我特地来感谢你。",
+  "en": "I came specially to thank you.",
+  "explain": "特地 + 来 + verb."
+ },
+ {
+  "p": "g6-24",
+  "t": "mc",
+  "prompt": "Which sentence says: Mum bought this specially for me?",
+  "options": [
+   "这是妈妈特地买给我的。",
+   "这是妈妈买特地给我的。"
+  ],
+  "correct": 0,
+  "zh": "这是妈妈特地买给我的。",
+  "en": "Mum bought this specially for me.",
+  "explain": "特地 goes before the verb."
+ },
+ {
+  "p": "g6-25",
+  "t": "order",
+  "zh": "孩子偷偷跑出去玩了。",
+  "en": "The child secretly ran out to play.",
+  "explain": "偷偷 + verb."
+ },
+ {
+  "p": "g6-25",
+  "t": "cloze",
+  "zh": "他上课时偷偷玩手机。",
+  "en": "He secretly plays with his phone in class.",
+  "blank": "偷偷",
+  "explain": "偷偷 = so that no one sees."
+ },
+ {
+  "p": "g6-26",
+  "t": "mc",
+  "prompt": "Which sentence says: He does not necessarily know about this?",
+  "options": [
+   "他未必知道这件事。",
+   "他知道未必这件事。"
+  ],
+  "correct": 0,
+  "zh": "他未必知道这件事。",
+  "en": "He does not necessarily know about this.",
+  "explain": "未必 goes before the verb."
+ },
+ {
+  "p": "g6-26",
+  "t": "order",
+  "zh": "最贵的未必是最好的。",
+  "en": "The most expensive is not necessarily the best.",
+  "explain": "未必 + 是."
+ },
+ {
+  "p": "g6-27",
+  "t": "cloze",
+  "zh": "你来得恰好，饭刚做好。",
+  "en": "You have come at just the right time; the food is just ready.",
+  "blank": "恰好",
+  "explain": "来得恰好 = at the right time."
+ },
+ {
+  "p": "g6-27",
+  "t": "order",
+  "zh": "那天恰好是我的生日。",
+  "en": "That day happened to be my birthday.",
+  "explain": "恰好 + 是."
+ },
+ {
+  "p": "g6-27",
+  "t": "mc",
+  "prompt": "Which sentence says: As it happens, I have brought two umbrellas?",
+  "options": [
+   "我恰好带了两把伞。",
+   "我带恰好了两把伞。"
+  ],
+  "correct": 0,
+  "zh": "我恰好带了两把伞。",
+  "en": "As it happens, I have brought two umbrellas.",
+  "explain": "恰好 goes before the verb."
+ },
+ {
+  "p": "g6-28",
+  "t": "order",
+  "zh": "他倒是想去，就是没时间。",
+  "en": "He does want to go; he just has no time.",
+  "explain": "倒是 + verb, then the problem."
+ },
+ {
+  "p": "g6-28",
+  "t": "mc",
+  "prompt": "Which sentence says: The elder brother said nothing; the younger one, on the contrary, said a lot?",
+  "options": [
+   "哥哥没说话，弟弟倒是说了很多。",
+   "哥哥没说话，弟弟说倒是了很多。"
+  ],
+  "correct": 0,
+  "zh": "哥哥没说话，弟弟倒是说了很多。",
+  "en": "The elder brother said nothing; the younger one, on the contrary, said a lot.",
+  "explain": "倒是 comes after the subject."
+ },
+ {
+  "p": "g6-29",
+  "t": "cloze",
+  "zh": "她不喜欢那份工作，干脆不干了。",
+  "en": "She didn't like that job, so she simply quit.",
+  "blank": "干脆",
+  "explain": "干脆 = with no more thinking."
+ },
+ {
+  "p": "g6-29",
+  "t": "order",
+  "zh": "你干脆直接问他吧。",
+  "en": "You might as well ask him directly.",
+  "explain": "干脆 + verb."
+ },
+ {
+  "p": "g6-29",
+  "t": "mc",
+  "prompt": "Which sentence says: There are no more buses; we'll simply walk back?",
+  "options": [
+   "没有车了，我们干脆走回去。",
+   "没有车了，干脆我们了走回去。"
+  ],
+  "correct": 0,
+  "zh": "没有车了，我们干脆走回去。",
+  "en": "There are no more buses; we'll simply walk back.",
+  "explain": "干脆 + verb phrase."
+ },
+ {
+  "p": "g6-30",
+  "t": "order",
+  "zh": "他明明会做，可是不想做。",
+  "en": "He clearly knows how to do it, but he doesn't want to.",
+  "explain": "明明……可是……."
+ },
+ {
+  "p": "g6-30",
+  "t": "mc",
+  "prompt": "Which sentence says: You clearly promised; how come you have changed your mind again?",
+  "options": [
+   "你明明答应了，怎么又变了？",
+   "你答应了明明，怎么又变了？"
+  ],
+  "correct": 0,
+  "zh": "你明明答应了，怎么又变了？",
+  "en": "You clearly promised; how come you have changed your mind again?",
+  "explain": "明明 goes before the verb."
+ },
+ {
+  "p": "g6-31",
+  "t": "cloze",
+  "zh": "你总算来了，我们等了很久。",
+  "en": "You have come at last; we waited for a long time.",
+  "blank": "总算",
+  "explain": "总算 + verb + 了."
+ },
+ {
+  "p": "g6-31",
+  "t": "order",
+  "zh": "问题总算解决了。",
+  "en": "The problem has been solved at last.",
+  "explain": "总算 + verb + 了."
+ },
+ {
+  "p": "g6-31",
+  "t": "mc",
+  "prompt": "Which sentence says: The child has fallen asleep at last?",
+  "options": [
+   "孩子总算睡着了。",
+   "孩子睡着总算了。"
+  ],
+  "correct": 0,
+  "zh": "孩子总算睡着了。",
+  "en": "The child has fallen asleep at last.",
+  "explain": "总算 goes before the verb."
+ },
+ {
+  "p": "g6-32",
+  "t": "order",
+  "zh": "这种茶产于南方。",
+  "en": "This tea is produced in the south.",
+  "explain": "产于 + place."
+ },
+ {
+  "p": "g6-32",
+  "t": "mc",
+  "prompt": "Which sentence says: She graduated from Peking University?",
+  "options": [
+   "她毕业于北京大学。",
+   "她于毕业北京大学。"
+  ],
+  "correct": 0,
+  "zh": "她毕业于北京大学。",
+  "en": "She graduated from Peking University.",
+  "explain": "毕业于 + school."
+ },
+ {
+  "p": "g6-33",
+  "t": "cloze",
+  "zh": "多读书有助于写作。",
+  "en": "Reading more helps with writing.",
+  "blank": "有助于",
+  "explain": "有助于 + noun or verb."
+ },
+ {
+  "p": "g6-33",
+  "t": "spot",
+  "zh": "今天的气温低于昨天。",
+  "en": "Today's temperature is lower than yesterday's.",
+  "wrong": "今天的气温比低于昨天。",
+  "remove": "比",
+  "explain": "No 比 with 低于."
+ },
+ {
+  "p": "g6-33",
+  "t": "order",
+  "zh": "早睡有利于健康。",
+  "en": "Going to bed early is good for your health.",
+  "explain": "有利于 + noun."
+ },
+ {
+  "p": "g6-34",
+  "t": "cloze",
+  "zh": "计划已经决定了，至于谁参加，明天再说。",
+  "en": "The plan is settled; as for who will take part, we will talk about it tomorrow.",
+  "blank": "至于",
+  "explain": "至于 can take a question phrase."
+ },
+ {
+  "p": "g6-34",
+  "t": "order",
+  "zh": "至于结果，还要再等等。",
+  "en": "As for the result, we still have to wait.",
+  "explain": "至于 + topic + comma."
+ },
+ {
+  "p": "g6-34",
+  "t": "mc",
+  "prompt": "Which sentence says: I can cook; as for whether it tastes good, that is hard to say?",
+  "options": [
+   "我会做饭，至于好不好吃，就难说了。",
+   "我会做饭，好不好吃至于，就难说了。"
+  ],
+  "correct": 0,
+  "zh": "我会做饭，至于好不好吃，就难说了。",
+  "en": "I can cook; as for whether it tastes good, that is hard to say.",
+  "explain": "至于 goes in front of the topic."
+ },
+ {
+  "p": "g6-35",
+  "t": "cloze",
+  "zh": "这座城市因茶而出名。",
+  "en": "This city is famous for its tea.",
+  "blank": "因",
+  "explain": "因……而……."
+ },
+ {
+  "p": "g6-35",
+  "t": "order",
+  "zh": "他因工作搬到了上海。",
+  "en": "He moved to Shanghai because of work.",
+  "explain": "因 + noun + verb."
+ },
+ {
+  "p": "g6-35",
+  "t": "mc",
+  "prompt": "Which sentence says: The match was postponed because of the weather?",
+  "options": [
+   "比赛因天气原因推迟了。",
+   "比赛天气因原因推迟了。"
+  ],
+  "correct": 0,
+  "zh": "比赛因天气原因推迟了。",
+  "en": "The match was postponed because of the weather.",
+  "explain": "因 + 天气原因."
+ },
+ {
+  "p": "g6-36",
+  "t": "cloze",
+  "zh": "除汉语外，她还会说英语。",
+  "en": "Besides Chinese, she can also speak English.",
+  "blank": "除",
+  "explain": "除……外，还……."
+ },
+ {
+  "p": "g6-36",
+  "t": "order",
+  "zh": "除此以外，没有别的办法。",
+  "en": "Apart from this, there is no other way.",
+  "explain": "除此以外 = apart from this."
+ },
+ {
+  "p": "g6-36",
+  "t": "mc",
+  "prompt": "Which sentence says: Except for the price, I am satisfied with everything?",
+  "options": [
+   "除价格外，我都很满意。",
+   "除价格，我外都很满意。"
+  ],
+  "correct": 0,
+  "zh": "除价格外，我都很满意。",
+  "en": "Except for the price, I am satisfied with everything.",
+  "explain": "外 closes the exception."
+ },
+ {
+  "p": "g6-37",
+  "t": "cloze",
+  "zh": "我给她打电话，不料没人接。",
+  "en": "I called her, but to my surprise no one answered.",
+  "blank": "不料",
+  "explain": "不料 = 没想到."
+ },
+ {
+  "p": "g6-37",
+  "t": "order",
+  "zh": "我想帮忙，不料帮错了。",
+  "en": "I wanted to help, but it unexpectedly went wrong.",
+  "explain": "plan, 不料 + result."
+ },
+ {
+  "p": "g6-37",
+  "t": "mc",
+  "prompt": "Which sentence says: Everyone was ready, but unexpectedly he fell ill?",
+  "options": [
+   "大家都准备好了，不料他病了。",
+   "大家都准备好了，他病了不料。"
+  ],
+  "correct": 0,
+  "zh": "大家都准备好了，不料他病了。",
+  "en": "Everyone was ready, but unexpectedly he fell ill.",
+  "explain": "不料 comes before the subject."
+ },
+ {
+  "p": "g6-38",
+  "t": "cloze",
+  "zh": "他学习汉语，以便去中国工作。",
+  "en": "He is learning Chinese so that he can go and work in China.",
+  "blank": "以便",
+  "explain": "以便 + verb phrase."
+ },
+ {
+  "p": "g6-38",
+  "t": "order",
+  "zh": "请说清楚，以便大家理解。",
+  "en": "Please speak clearly so that everyone can understand.",
+  "explain": "以便 + who + verb."
+ },
+ {
+  "p": "g6-38",
+  "t": "mc",
+  "prompt": "Which sentence says: Let's sit at the front so that we can see clearly?",
+  "options": [
+   "我们坐前面，以便看得清楚。",
+   "我们坐前面，看得清楚以便。"
+  ],
+  "correct": 0,
+  "zh": "我们坐前面，以便看得清楚。",
+  "en": "Let's sit at the front so that we can see clearly.",
+  "explain": "以便 goes before the aim."
+ },
+ {
+  "p": "g6-39",
+  "t": "cloze",
+  "zh": "出门前检查一下，以免忘带东西。",
+  "en": "Check before you go out so as not to forget anything.",
+  "blank": "以免",
+  "explain": "以免 = so that you don't."
+ },
+ {
+  "p": "g6-39",
+  "t": "mc",
+  "prompt": "Which sentence says: Please buy tickets in advance in case you can't get any?",
+  "options": [
+   "请提前买票，以免买不到。",
+   "以免买不到，请提前买票。"
+  ],
+  "correct": 0,
+  "zh": "请提前买票，以免买不到。",
+  "en": "Please buy tickets in advance in case you can't get any.",
+  "explain": "以免 starts the second half."
+ },
+ {
+  "p": "g6-39",
+  "t": "order",
+  "zh": "慢一点儿开，以免出事故。",
+  "en": "Drive slowly so as not to have an accident.",
+  "explain": "以免 + bad result."
+ },
+ {
+  "p": "g6-40",
+  "t": "cloze",
+  "zh": "时间到啦，快走吧！",
+  "en": "Time is up; let's go quickly!",
+  "blank": "啦",
+  "explain": "啦 = 了 + 啊."
+ },
+ {
+  "p": "g6-40",
+  "t": "order",
+  "zh": "我终于考完啦！",
+  "en": "I have finished the exams at last!",
+  "explain": "啦 at the end."
+ },
+ {
+  "p": "g6-40",
+  "t": "spot",
+  "zh": "饭做好啦，快来吃！",
+  "en": "The food is ready, come and eat!",
+  "wrong": "饭做好了啦，快来吃！",
+  "remove": "了",
+  "explain": "啦 already has 了 in it."
+ },
+ {
+  "p": "g6-41",
+  "t": "cloze",
+  "zh": "别着急嘛，还早呢。",
+  "en": "Don't be in such a hurry; it's still early.",
+  "blank": "嘛",
+  "explain": "嘛 softens 别."
+ },
+ {
+  "p": "g6-41",
+  "t": "order",
+  "zh": "我早就告诉过你嘛。",
+  "en": "I told you long ago, you know.",
+  "explain": "嘛 = you should know."
+ },
+ {
+  "p": "g6-41",
+  "t": "cloze",
+  "zh": "第一次做饭嘛，难免会出错。",
+  "en": "It's the first time cooking, after all; mistakes are hard to avoid.",
+  "blank": "嘛",
+  "explain": "嘛 after the reason."
+ },
+ {
+  "p": "g6-42",
+  "t": "mc",
+  "prompt": "Which sentence says: It's just as well to know early?",
+  "options": [
+   "早一点儿知道也好。",
+   "早一点儿也好知道。"
+  ],
+  "correct": 0,
+  "zh": "早一点儿知道也好。",
+  "en": "It's just as well to know early.",
+  "explain": "也好 comes at the end."
+ },
+ {
+  "p": "g6-42",
+  "t": "order",
+  "zh": "这样也好，大家都方便。",
+  "en": "That's fine too; it is convenient for everyone.",
+  "explain": "这样也好."
+ },
+ {
+  "p": "g6-42",
+  "t": "cloze",
+  "zh": "你先走也好，我还有事。",
+  "en": "It's just as well that you leave first; I still have things to do.",
+  "blank": "也好",
+  "explain": "也好 accepts the situation."
+ },
+ {
+  "p": "g6-43",
+  "t": "mc",
+  "prompt": "Which sentence says: Don't look at this and that; let's go?",
+  "options": [
+   "别看这看那，快走吧。",
+   "别看这那看，快走吧。"
+  ],
+  "correct": 0,
+  "zh": "别看这看那，快走吧。",
+  "en": "Don't look at this and that; let's go.",
+  "explain": "看这看那."
+ },
+ {
+  "p": "g6-43",
+  "t": "mc",
+  "prompt": "Which sentence says: The old man likes to talk to people about this and that?",
+  "options": [
+   "老人喜欢跟人说这说那。",
+   "老人喜欢跟人这说那说。"
+  ],
+  "correct": 0,
+  "zh": "老人喜欢跟人说这说那。",
+  "en": "The old man likes to talk to people about this and that.",
+  "explain": "verb first: 说这说那."
+ },
+ {
+  "p": "g6-43",
+  "t": "order",
+  "zh": "孩子什么都想要，要这要那。",
+  "en": "The child wants everything: this, that and the other.",
+  "explain": "要这要那."
+ },
+ {
+  "p": "g6-44",
+  "t": "mc",
+  "prompt": "Which sentence says: She thought and thought but could not find a way?",
+  "options": [
+   "她左想右想，想不出办法。",
+   "她想左想右，想不出办法。"
+  ],
+  "correct": 0,
+  "zh": "她左想右想，想不出办法。",
+  "en": "She thought and thought but could not find a way.",
+  "explain": "左 + verb + 右 + verb."
+ },
+ {
+  "p": "g6-44",
+  "t": "order",
+  "zh": "他左看右看，不说话。",
+  "en": "He looks left and right and does not speak.",
+  "explain": "左看右看."
+ },
+ {
+  "p": "g6-44",
+  "t": "mc",
+  "prompt": "Which sentence says: Dad made one phone call after another?",
+  "options": [
+   "爸爸左一个电话右一个电话地打。",
+   "爸爸左右一个电话一个电话地打。"
+  ],
+  "correct": 0,
+  "zh": "爸爸左一个电话右一个电话地打。",
+  "en": "Dad made one phone call after another.",
+  "explain": "左一个……右一个……."
+ },
+ {
+  "p": "g6-45",
+  "t": "mc",
+  "prompt": "Which sentence says: He talks about one thing and then another, and it is not clear?",
+  "options": [
+   "他说话东一句西一句，听不明白。",
+   "他说话东一西一句句，听不明白。"
+  ],
+  "correct": 0,
+  "zh": "他说话东一句西一句，听不明白。",
+  "en": "He talks about one thing and then another, and it is not clear.",
+  "explain": "东一句西一句."
+ },
+ {
+  "p": "g6-45",
+  "t": "order",
+  "zh": "孩子的玩具东一个西一个。",
+  "en": "The child's toys are all over the place.",
+  "explain": "东一个西一个."
+ },
+ {
+  "p": "g6-45",
+  "t": "mc",
+  "prompt": "Which sentence says: The houses in the village are scattered here and there?",
+  "options": [
+   "村里的房子东一座西一座。",
+   "村里的房子东座西座一。"
+  ],
+  "correct": 0,
+  "zh": "村里的房子东一座西一座。",
+  "en": "The houses in the village are scattered here and there.",
+  "explain": "东一座西一座."
+ },
+ {
+  "p": "g6-46",
+  "t": "mc",
+  "prompt": "Which sentence says: Taking a bite each in turn, they finished the cake?",
+  "options": [
+   "他们你一口我一口，把蛋糕吃完了。",
+   "他们一口你一口我，把蛋糕吃完了。"
+  ],
+  "correct": 0,
+  "zh": "他们你一口我一口，把蛋糕吃完了。",
+  "en": "Taking a bite each in turn, they finished the cake.",
+  "explain": "你一口我一口."
+ },
+ {
+  "p": "g6-46",
+  "t": "order",
+  "zh": "我们你一杯我一杯地喝。",
+  "en": "We drank, cup after cup.",
+  "explain": "你一杯我一杯."
+ },
+ {
+  "p": "g6-46",
+  "t": "mc",
+  "prompt": "Which sentence says: One for you, one for me: the friends shared out all the sweets?",
+  "options": [
+   "朋友们你一个我一个，把糖分完了。",
+   "朋友们你我一个一个，把糖分完了。"
+  ],
+  "correct": 0,
+  "zh": "朋友们你一个我一个，把糖分完了。",
+  "en": "One for you, one for me: the friends shared out all the sweets.",
+  "explain": "你一个我一个."
+ },
+ {
+  "p": "g6-47",
+  "t": "order",
+  "zh": "他好不容易才找到工作。",
+  "en": "He found a job only with great difficulty.",
+  "explain": "好不容易 + 才 + verb."
+ },
+ {
+  "p": "g6-47",
+  "t": "mc",
+  "prompt": "Which sentence says: The rain has finally stopped?",
+  "options": [
+   "雨好不容易停了。",
+   "雨停了好不容易。"
+  ],
+  "correct": 0,
+  "zh": "雨好不容易停了。",
+  "en": "The rain has finally stopped.",
+  "explain": "好不容易 goes before the verb."
+ },
+ {
+  "p": "g6-48",
+  "t": "mc",
+  "prompt": "Which sentence says: That's true, but I have no time?",
+  "options": [
+   "那倒是，不过我没时间。",
+   "那是倒，不过我没时间。"
+  ],
+  "correct": 0,
+  "zh": "那倒是，不过我没时间。",
+  "en": "That's true, but I have no time.",
+  "explain": "那倒是 + 不过."
+ },
+ {
+  "p": "g6-48",
+  "t": "order",
+  "zh": "那倒也是，明天再说吧。",
+  "en": "Fair enough; let's talk about it tomorrow.",
+  "explain": "那倒也是."
+ },
+ {
+  "p": "g6-48",
+  "t": "mc",
+  "prompt": "Which sentence says: You are right, that's true?",
+  "options": [
+   "你说得对，那倒是。",
+   "你说得对，倒是那。"
+  ],
+  "correct": 0,
+  "zh": "你说得对，那倒是。",
+  "en": "You are right, that's true.",
+  "explain": "那倒是."
+ },
+ {
+  "p": "g6-49",
+  "t": "order",
+  "zh": "算了，这次就原谅你。",
+  "en": "Forget it, I forgive you this time.",
+  "explain": "算了 at the start."
+ },
+ {
+  "p": "g6-49",
+  "t": "mc",
+  "prompt": "Which sentence says: It's raining; might as well eat at home?",
+  "options": [
+   "下雨了，在家吃算了。",
+   "下雨了，在家算了吃。"
+  ],
+  "correct": 0,
+  "zh": "下雨了，在家吃算了。",
+  "en": "It's raining; might as well eat at home.",
+  "explain": "算了 at the end."
+ },
+ {
+  "p": "g6-50",
+  "t": "mc",
+  "prompt": "Which sentence says: You just ask the teacher directly, that's all?",
+  "options": [
+   "你直接问老师得了。",
+   "你得了直接问老师。"
+  ],
+  "correct": 0,
+  "zh": "你直接问老师得了。",
+  "en": "You just ask the teacher directly, that's all.",
+  "explain": "得了 at the end."
+ },
+ {
+  "p": "g6-50",
+  "t": "order",
+  "zh": "得了，你又在骗我。",
+  "en": "That's enough, you are fooling me again.",
+  "explain": "得了 at the start."
+ },
+ {
+  "p": "g6-50",
+  "t": "mc",
+  "prompt": "Which sentence says: Come off it, you have never been there at all?",
+  "options": [
+   "得了吧，你根本没去过。",
+   "你得了吧根本，没去过。"
+  ],
+  "correct": 0,
+  "zh": "得了吧，你根本没去过。",
+  "en": "Come off it, you have never been there at all.",
+  "explain": "得了吧 = I don't believe you."
+ },
+ {
+  "p": "g6-51",
+  "t": "order",
+  "zh": "到今天为止，他从没迟到过。",
+  "en": "Up to today, he has never been late.",
+  "explain": "到今天为止."
+ },
+ {
+  "p": "g6-51",
+  "t": "mc",
+  "prompt": "Which sentence says: Until then, no one knew the truth?",
+  "options": [
+   "到那时为止，没人知道真相。",
+   "为止到那时，没人知道真相。"
+  ],
+  "correct": 0,
+  "zh": "到那时为止，没人知道真相。",
+  "en": "Until then, no one knew the truth.",
+  "explain": "到 … 为止."
+ },
+ {
+  "p": "g6-52",
+  "t": "order",
+  "zh": "他骗到我头上来了。",
+  "en": "He dared to cheat me, of all people.",
+  "explain": "骗到我头上来了."
+ },
+ {
+  "p": "g6-52",
+  "t": "mc",
+  "prompt": "Which sentence says: The thief dared to steal from a policeman?",
+  "options": [
+   "小偷偷到警察头上来了。",
+   "小偷偷警察到头上来了。"
+  ],
+  "correct": 0,
+  "zh": "小偷偷到警察头上来了。",
+  "en": "The thief dared to steal from a policeman!",
+  "explain": "偷到……头上来了."
+ },
+ {
+  "p": "g6-52",
+  "t": "mc",
+  "prompt": "Which sentence says: They even dared to make trouble for the teacher?",
+  "options": [
+   "他们闹到老师头上来了。",
+   "他们闹老师到头上来了。"
+  ],
+  "correct": 0,
+  "zh": "他们闹到老师头上来了。",
+  "en": "They even dared to make trouble for the teacher.",
+  "explain": "闹到……头上来了."
+ },
+ {
+  "p": "g6-53",
+  "t": "mc",
+  "prompt": "Which sentence says: You, Xiaoming! So it was you?",
+  "options": [
+   "好你个小明，原来是你！",
+   "好小明你个，原来是你！"
+  ],
+  "correct": 0,
+  "zh": "好你个小明，原来是你！",
+  "en": "You, Xiaoming! So it was you!",
+  "explain": "好你个 + name."
+ },
+ {
+  "p": "g6-53",
+  "t": "order",
+  "zh": "好你个小明，又迟到了！",
+  "en": "You, Xiaoming! Late again!",
+  "explain": "好你个 + name."
+ },
+ {
+  "p": "g6-53",
+  "t": "mc",
+  "prompt": "Which sentence says: You little brother, eating my sweets in secret?",
+  "options": [
+   "好你个弟弟，偷吃我的糖！",
+   "好弟弟你个，偷吃我的糖！"
+  ],
+  "correct": 0,
+  "zh": "好你个弟弟，偷吃我的糖！",
+  "en": "You little brother, eating my sweets in secret!",
+  "explain": "好你个 + word."
+ },
+ {
+  "p": "g6-54",
+  "t": "mc",
+  "prompt": "Which sentence says: Look how angry he is; he can't even speak?",
+  "options": [
+   "看把他气得，话都说不出来。",
+   "看把气他得，话都说不出来。"
+  ],
+  "correct": 0,
+  "zh": "看把他气得，话都说不出来。",
+  "en": "Look how angry he is; he can't even speak.",
+  "explain": "看把 + person + 气得."
+ },
+ {
+  "p": "g6-54",
+  "t": "order",
+  "zh": "瞧把孩子们高兴得！",
+  "en": "Just look how happy the children are!",
+  "explain": "瞧把 … 得."
+ },
+ {
+  "p": "g6-54",
+  "t": "mc",
+  "prompt": "Which sentence says: Just look how busy Mum is?",
+  "options": [
+   "看把妈妈忙得！",
+   "看把忙妈妈得！"
+  ],
+  "correct": 0,
+  "zh": "看把妈妈忙得！",
+  "en": "Just look how busy Mum is!",
+  "explain": "看把 + person + 忙得."
+ },
+ {
+  "p": "g6-55",
+  "t": "mc",
+  "prompt": "Which sentence says: Look at you, so busy; rest for a while?",
+  "options": [
+   "看你忙的，歇一会儿吧。",
+   "看忙你的，歇一会儿吧。"
+  ],
+  "correct": 0,
+  "zh": "看你忙的，歇一会儿吧。",
+  "en": "Look at you, so busy; rest for a while.",
+  "explain": "看你 + adjective + 的."
+ },
+ {
+  "p": "g6-55",
+  "t": "mc",
+  "prompt": "Which sentence says: Look at him, so happy; there must be good news?",
+  "options": [
+   "瞧他高兴的，一定有好消息。",
+   "瞧高兴他的，一定有好消息。"
+  ],
+  "correct": 0,
+  "zh": "瞧他高兴的，一定有好消息。",
+  "en": "Look at him, so happy; there must be good news.",
+  "explain": "瞧他 + adjective + 的."
+ },
+ {
+  "p": "g6-55",
+  "t": "order",
+  "zh": "看你急的，慢慢说。",
+  "en": "Look at you, in such a hurry; speak slowly.",
+  "explain": "看你急的."
+ },
+ {
+  "p": "g6-55",
+  "t": "mc",
+  "prompt": "Which sentence says: Listen to you; I'm not as good as that?",
+  "options": [
+   "瞧你说的，我哪有那么好。",
+   "你瞧说的，我哪有那么好。"
+  ],
+  "correct": 0,
+  "zh": "瞧你说的，我哪有那么好。",
+  "en": "Listen to you; I'm not as good as that.",
+  "explain": "瞧你说的 answers praise."
+ },
+ {
+  "p": "g6-56",
+  "t": "mc",
+  "prompt": "Which sentence says: You don't know until you add it up, and it was not a little money?",
+  "options": [
+   "不算不知道，一算花了不少钱。",
+   "不算不知道，花了一算不少钱。"
+  ],
+  "correct": 0,
+  "zh": "不算不知道，一算花了不少钱。",
+  "en": "You don't know until you add it up, and it was not a little money.",
+  "explain": "一算 comes first."
+ },
+ {
+  "p": "g6-56",
+  "t": "order",
+  "zh": "不说不知道，一说都笑了。",
+  "en": "No one knew until it was said, and then everyone laughed.",
+  "explain": "不说不…，一说…."
+ },
+ {
+  "p": "g6-56",
+  "t": "mc",
+  "prompt": "Which sentence says: It was fine before I looked, but once I looked, I couldn't stop?",
+  "options": [
+   "不看不要紧，一看就停不下来。",
+   "不看不要紧，就一看停不下来。"
+  ],
+  "correct": 0,
+  "zh": "不看不要紧，一看就停不下来。",
+  "en": "It was fine before I looked, but once I looked, I couldn't stop.",
+  "explain": "一看 + 就."
+ },
+ {
+  "p": "g6-57",
+  "t": "mc",
+  "prompt": "Which sentence says: Of all the times to come, he comes at dinner time?",
+  "options": [
+   "他早不来，晚不来，吃饭的时候才来。",
+   "他早不来，晚不来，才吃饭的时候来。"
+  ],
+  "correct": 0,
+  "zh": "他早不来，晚不来，吃饭的时候才来。",
+  "en": "Of all the times to come, he comes at dinner time.",
+  "explain": "才 goes before the verb."
+ },
+ {
+  "p": "g6-57",
+  "t": "mc",
+  "prompt": "Which sentence says: Of all the times to fall ill, you fell ill before the exam?",
+  "options": [
+   "你早不病，晚不病，考试前病了。",
+   "你不早病，不晚病，考试前病了。"
+  ],
+  "correct": 0,
+  "zh": "你早不病，晚不病，考试前病了。",
+  "en": "Of all the times to fall ill, you fell ill before the exam.",
+  "explain": "早不病，晚不病."
+ },
+ {
+  "p": "g6-57",
+  "t": "mc",
+  "prompt": "Which sentence says: Of all the times for it to come, the bus came after I had left?",
+  "options": [
+   "车早不来，晚不来，我走了它才来。",
+   "车早来，晚不来，我走了它才来。"
+  ],
+  "correct": 0,
+  "zh": "车早不来，晚不来，我走了它才来。",
+  "en": "Of all the times for it to come, the bus came after I had left.",
+  "explain": "Both halves take 不."
+ },
+ {
+  "p": "g6-58",
+  "t": "mc",
+  "prompt": "Which sentence says: Nothing is right for him, neither this nor that?",
+  "options": [
+   "他这也不行，那也不行。",
+   "他这不也行，那不也行。"
+  ],
+  "correct": 0,
+  "zh": "他这也不行，那也不行。",
+  "en": "Nothing is right for him, neither this nor that.",
+  "explain": "这也不行，那也不行."
+ },
+ {
+  "p": "g6-58",
+  "t": "mc",
+  "prompt": "Which sentence says: Dad doesn't allow this and doesn't allow that?",
+  "options": [
+   "爸爸这也不让，那也不让。",
+   "爸爸这也让不，那也让不。"
+  ],
+  "correct": 0,
+  "zh": "爸爸这也不让，那也不让。",
+  "en": "Dad doesn't allow this and doesn't allow that.",
+  "explain": "也不 + verb."
+ },
+ {
+  "p": "g6-58",
+  "t": "order",
+  "zh": "她这也不要，那也不要。",
+  "en": "She doesn't want this and doesn't want that.",
+  "explain": "这也不要，那也不要."
+ },
+ {
+  "p": "g6-58",
+  "t": "mc",
+  "prompt": "Which sentence says: The child won't eat this and won't eat that; what should we do?",
+  "options": [
+   "孩子这也不吃，那也不吃，怎么办？",
+   "孩子这也不吃，那也吃，怎么办？"
+  ],
+  "correct": 0,
+  "zh": "孩子这也不吃，那也不吃，怎么办？",
+  "en": "The child won't eat this and won't eat that; what should we do?",
+  "explain": "Both halves take 不."
+ },
+ {
+  "p": "g6-59",
+  "t": "mc",
+  "prompt": "Which sentence says: Don't go to a restaurant when there is food at home?",
+  "options": [
+   "别放着家里的菜不吃，去饭馆。",
+   "别放着不家里的菜吃，去饭馆。"
+  ],
+  "correct": 0,
+  "zh": "别放着家里的菜不吃，去饭馆。",
+  "en": "Don't go to a restaurant when there is food at home.",
+  "explain": "放着 + thing + 不吃."
+ },
+ {
+  "p": "g6-59",
+  "t": "order",
+  "zh": "她放着休息的时间不休息。",
+  "en": "She has time to rest, but she doesn't use it.",
+  "explain": "放着 + thing + 不 + verb."
+ },
+ {
+  "p": "g6-59",
+  "t": "mc",
+  "prompt": "Which sentence says: He has an air conditioner but doesn't use it, to save energy?",
+  "options": [
+   "他放着空调不用，说要节约。",
+   "他放着空调用不，说要节约。"
+  ],
+  "correct": 0,
+  "zh": "他放着空调不用，说要节约。",
+  "en": "He has an air conditioner but doesn't use it, to save energy.",
+  "explain": "不 goes before the verb."
+ },
+ {
+  "p": "g6-60",
+  "t": "mc",
+  "prompt": "Which sentence says: It's broken, so it's broken; let's buy another one?",
+  "options": [
+   "坏了就坏了，再买一个吧。",
+   "坏了就坏，了再买一个吧。"
+  ],
+  "correct": 0,
+  "zh": "坏了就坏了，再买一个吧。",
+  "en": "It's broken, so it's broken; let's buy another one.",
+  "explain": "X了就X了."
+ },
+ {
+  "p": "g6-60",
+  "t": "order",
+  "zh": "说了就说了，没关系。",
+  "en": "You have said it, so you have said it; it doesn't matter.",
+  "explain": "X了就X了."
+ },
+ {
+  "p": "g6-60",
+  "t": "mc",
+  "prompt": "Which sentence says: He has gone, so he has gone; what does it matter?",
+  "options": [
+   "他走了就走了，有什么关系？",
+   "他走了就有，走了什么关系？"
+  ],
+  "correct": 0,
+  "zh": "他走了就走了，有什么关系？",
+  "en": "He has gone, so he has gone; what does it matter?",
+  "explain": "X了就X了."
+ },
+ {
+  "p": "g6-61",
+  "t": "mc",
+  "prompt": "Which sentence says: They do quarrel, but they still love each other?",
+  "options": [
+   "吵归吵，他们的感情还是很好。",
+   "归吵吵，他们的感情还是很好。"
+  ],
+  "correct": 0,
+  "zh": "吵归吵，他们的感情还是很好。",
+  "en": "They do quarrel, but they still love each other.",
+  "explain": "X归X + the real point."
+ },
+ {
+  "p": "g6-61",
+  "t": "mc",
+  "prompt": "Which sentence says: Saying is one thing and doing is another?",
+  "options": [
+   "说归说，做归做，不一样。",
+   "说归做，做归说，不一样。"
+  ],
+  "correct": 0,
+  "zh": "说归说，做归做，不一样。",
+  "en": "Saying is one thing and doing is another.",
+  "explain": "The same word on both sides of 归."
+ },
+ {
+  "p": "g6-61",
+  "t": "order",
+  "zh": "玩笑归玩笑，别生气。",
+  "en": "A joke is only a joke; don't be angry.",
+  "explain": "X归X."
+ },
+ {
+  "p": "g6-61",
+  "t": "mc",
+  "prompt": "Which sentence says: I do like it, but I won't buy it?",
+  "options": [
+   "喜欢归喜欢，我不会买。",
+   "喜欢归不喜欢，我不会买。"
+  ],
+  "correct": 0,
+  "zh": "喜欢归喜欢，我不会买。",
+  "en": "I do like it, but I won't buy it.",
+  "explain": "X归X + but."
+ },
+ {
+  "p": "g6-62",
+  "t": "mc",
+  "prompt": "Which sentence says: His shoes are soaked through?",
+  "options": [
+   "他的鞋湿透了。",
+   "他的鞋透湿了。"
+  ],
+  "correct": 0,
+  "zh": "他的鞋湿透了。",
+  "en": "His shoes are soaked through.",
+  "explain": "湿 + 透了."
+ },
+ {
+  "p": "g6-62",
+  "t": "spot",
+  "zh": "这个主意坏透了。",
+  "en": "This idea is completely bad.",
+  "wrong": "这个主意非常坏透了。",
+  "remove": "非常",
+  "explain": "透了 takes no 非常."
+ },
+ {
+  "p": "g6-62",
+  "t": "order",
+  "zh": "树上的苹果都熟透了。",
+  "en": "The apples on the tree are all completely ripe.",
+  "explain": "熟透了."
+ },
+ {
+  "p": "g6-63",
+  "t": "mc",
+  "prompt": "Which sentence says: What he said made me so angry that I cried?",
+  "options": [
+   "他的话把我气哭了。",
+   "把他的话我气哭了。"
+  ],
+  "correct": 0,
+  "zh": "他的话把我气哭了。",
+  "en": "What he said made me so angry that I cried.",
+  "explain": "his words + 把 + me + result."
+ },
+ {
+  "p": "g6-63",
+  "t": "order",
+  "zh": "这场病把他累坏了。",
+  "en": "This illness wore him out.",
+  "explain": "illness + 把 + person + result."
+ },
+ {
+  "p": "g6-63",
+  "t": "mc",
+  "prompt": "Which sentence says: The thunder frightened the child awake?",
+  "options": [
+   "雷声把孩子吓醒了。",
+   "雷声孩子把吓醒了。"
+  ],
+  "correct": 0,
+  "zh": "雷声把孩子吓醒了。",
+  "en": "The thunder frightened the child awake.",
+  "explain": "thunder + 把 + child + result."
+ },
+ {
+  "p": "g6-64",
+  "t": "mc",
+  "prompt": "Which sentence says: Give him something to eat quickly; don't let him starve?",
+  "options": [
+   "快给他吃一点儿，别把他饿坏了。",
+   "快给他吃一点儿，别把饿坏了他。"
+  ],
+  "correct": 0,
+  "zh": "快给他吃一点儿，别把他饿坏了。",
+  "en": "Give him something to eat quickly; don't let him starve.",
+  "explain": "别把 + person + result."
+ },
+ {
+  "p": "g6-64",
+  "t": "mc",
+  "prompt": "Which sentence says: A busy month wore everyone out?",
+  "options": [
+   "忙了一个月，把大家忙坏了。",
+   "忙了一个月，把忙坏了大家。"
+  ],
+  "correct": 0,
+  "zh": "忙了一个月，把大家忙坏了。",
+  "en": "A busy month wore everyone out.",
+  "explain": "把 + people + result."
+ },
+ {
+  "p": "g6-64",
+  "t": "order",
+  "zh": "别把孩子吓着了。",
+  "en": "Don't frighten the child.",
+  "explain": "别把 + person + verb + 着了."
+ },
+ {
+  "p": "g6-64",
+  "t": "mc",
+  "prompt": "Which sentence says: Waiting three hours made him terribly anxious?",
+  "options": [
+   "等了三个小时，把他急坏了。",
+   "等了三个小时，把急坏了他。"
+  ],
+  "correct": 0,
+  "zh": "等了三个小时，把他急坏了。",
+  "en": "Waiting three hours made him terribly anxious.",
+  "explain": "把 + person + result."
+ },
+ {
+  "p": "g6-65",
+  "t": "order",
+  "zh": "孩子一时哭，一时笑。",
+  "en": "The child cries one moment and laughs the next.",
+  "explain": "一时 + verb, twice."
+ },
+ {
+  "p": "g6-65",
+  "t": "mc",
+  "prompt": "Which sentence says: The sound is loud one moment and quiet the next?",
+  "options": [
+   "声音一时大，一时小。",
+   "声音大一时，一时小。"
+  ],
+  "correct": 0,
+  "zh": "声音一时大，一时小。",
+  "en": "The sound is loud one moment and quiet the next.",
+  "explain": "一时 + adjective, twice."
+ },
+ {
+  "p": "g6-66",
+  "t": "mc",
+  "prompt": "Which sentence says: He is either at home or at the office?",
+  "options": [
+   "他要么在家，要么在公司。",
+   "他在家要么，在公司要么。"
+  ],
+  "correct": 0,
+  "zh": "他要么在家，要么在公司。",
+  "en": "He is either at home or at the office.",
+  "explain": "要么 begins each half."
+ },
+ {
+  "p": "g6-66",
+  "t": "mc",
+  "prompt": "Which sentence says: Or let's come again tomorrow?",
+  "options": [
+   "要么我们明天再来吧。",
+   "我们明天再来吧要么。"
+  ],
+  "correct": 0,
+  "zh": "要么我们明天再来吧。",
+  "en": "Or let's come again tomorrow.",
+  "explain": "One 要么 = a suggestion."
+ },
+ {
+  "p": "g6-66",
+  "t": "order",
+  "zh": "要么今天去，要么明天去。",
+  "en": "Either go today or go tomorrow.",
+  "explain": "要么…，要么…."
+ },
+ {
+  "p": "g6-66",
+  "t": "mc",
+  "prompt": "Which sentence says: For dinner it is either noodles or dumplings?",
+  "options": [
+   "晚饭要么吃面，要么吃饺子。",
+   "晚饭吃面要么，吃饺子要么。"
+  ],
+  "correct": 0,
+  "zh": "晚饭要么吃面，要么吃饺子。",
+  "en": "For dinner it is either noodles or dumplings.",
+  "explain": "要么 begins each half."
+ },
+ {
+  "p": "g6-67",
+  "t": "mc",
+  "prompt": "Which sentence says: Although the pay is not high, I like this job a lot?",
+  "options": [
+   "工资虽不高，我却很喜欢这份工作。",
+   "工资虽不高，却我很喜欢这份工作。"
+  ],
+  "correct": 0,
+  "zh": "工资虽不高，我却很喜欢这份工作。",
+  "en": "Although the pay is not high, I like this job a lot.",
+  "explain": "却 comes after its subject."
+ },
+ {
+  "p": "g6-67",
+  "t": "order",
+  "zh": "东西虽贵，但质量好。",
+  "en": "Although the things are expensive, the quality is good.",
+  "explain": "虽…，但…."
+ },
+ {
+  "p": "g6-68",
+  "t": "cloze",
+  "zh": "就算你给我钱，我也不去。",
+  "en": "Even if you give me money, I won't go.",
+  "blank": "就算",
+  "explain": "就算…，也…."
+ },
+ {
+  "p": "g6-68",
+  "t": "order",
+  "zh": "就算很难，我也要试试。",
+  "en": "Even if it is hard, I want to try.",
+  "explain": "就算…，也…."
+ },
+ {
+  "p": "g6-68",
+  "t": "mc",
+  "prompt": "Which sentence says: Even if you are an expert, you can make mistakes?",
+  "options": [
+   "就算是专家，也会出错。",
+   "就算是专家，会也出错。"
+  ],
+  "correct": 0,
+  "zh": "就算是专家，也会出错。",
+  "en": "Even if you are an expert, you can make mistakes.",
+  "explain": "也 + 会."
+ },
+ {
+  "p": "g6-69",
+  "t": "cloze",
+  "zh": "凡是认识她的人都很喜欢她。",
+  "en": "Everyone who knows her likes her.",
+  "blank": "凡是",
+  "explain": "凡是 + group + 都."
+ },
+ {
+  "p": "g6-69",
+  "t": "order",
+  "zh": "凡是甜的东西他都爱吃。",
+  "en": "He loves to eat everything sweet.",
+  "explain": "凡是…都…."
+ },
+ {
+  "p": "g6-69",
+  "t": "mc",
+  "prompt": "Which sentence says: We welcome every guest?",
+  "options": [
+   "凡是客人，我们都欢迎。",
+   "凡是客人，都我们欢迎。"
+  ],
+  "correct": 0,
+  "zh": "凡是客人，我们都欢迎。",
+  "en": "We welcome every guest.",
+  "explain": "都 comes after the subject."
+ },
+ {
+  "p": "g6-70",
+  "t": "cloze",
+  "zh": "除非他答应，这件事才能成功。",
+  "en": "This can succeed only if he agrees.",
+  "blank": "除非",
+  "explain": "除非…，才…."
+ },
+ {
+  "p": "g6-70",
+  "t": "order",
+  "zh": "除非生病，他才休息。",
+  "en": "He rests only if he is ill.",
+  "explain": "除非…，才…."
+ },
+ {
+  "p": "g6-70",
+  "t": "mc",
+  "prompt": "Which sentence says: I will buy it only if it is a bit cheaper?",
+  "options": [
+   "除非便宜一点儿，我才买。",
+   "除非便宜一点儿，才我买。"
+  ],
+  "correct": 0,
+  "zh": "除非便宜一点儿，我才买。",
+  "en": "I will buy it only if it is a bit cheaper.",
+  "explain": "才 comes after the subject."
+ },
+ {
+  "p": "g6-71",
+  "t": "cloze",
+  "zh": "除非下雪，不然学校不会放假。",
+  "en": "Unless it snows, the school won't give a holiday.",
+  "blank": "除非",
+  "explain": "不然 = 否则."
+ },
+ {
+  "p": "g6-71",
+  "t": "order",
+  "zh": "我不会去，除非你也去。",
+  "en": "I won't go unless you go too.",
+  "explain": "除非 can come second."
+ },
+ {
+  "p": "g6-71",
+  "t": "mc",
+  "prompt": "Which sentence says: Unless the price goes down, we won't buy it?",
+  "options": [
+   "除非价格降低，否则我们不买。",
+   "除非否则价格降低，我们不买。"
+  ],
+  "correct": 0,
+  "zh": "除非价格降低，否则我们不买。",
+  "en": "Unless the price goes down, we won't buy it.",
+  "explain": "否则 starts the second half."
+ },
+ {
+  "p": "g6-72",
+  "t": "order",
+  "zh": "与其在家玩手机，不如出去走走。",
+  "en": "Rather than play with your phone at home, better go out for a walk.",
+  "explain": "与其…，不如…."
+ },
+ {
+  "p": "g6-72",
+  "t": "mc",
+  "prompt": "Which sentence says: Rather than ask others, better look it up in a dictionary yourself?",
+  "options": [
+   "与其问别人，不如自己查词典。",
+   "与其问别人，自己不如查词典。"
+  ],
+  "correct": 0,
+  "zh": "与其问别人，不如自己查词典。",
+  "en": "Rather than ask others, better look it up in a dictionary yourself.",
+  "explain": "不如 starts the second half."
+ },
+ {
+  "p": "g6-73",
+  "t": "cloze",
+  "zh": "他之所以搬家，是因为换了工作。",
+  "en": "The reason why he moved is that he changed jobs.",
+  "blank": "之所以",
+  "explain": "之所以…，是因为…."
+ },
+ {
+  "p": "g6-73",
+  "t": "mc",
+  "prompt": "Which sentence says: The reason why I am not buying it is that it is too expensive?",
+  "options": [
+   "我之所以不买，是因为太贵。",
+   "我之所以不买，所以太贵。"
+  ],
+  "correct": 0,
+  "zh": "我之所以不买，是因为太贵。",
+  "en": "The reason why I am not buying it is that it is too expensive.",
+  "explain": "The second half takes 是因为, not 所以."
+ },
+ {
+  "p": "g6-73",
+  "t": "order",
+  "zh": "我之所以帮他，是因为喜欢他。",
+  "en": "The reason why I help him is that I like him.",
+  "explain": "之所以…，是因为…."
+ },
+ {
+  "p": "g6-74",
+  "t": "mc",
+  "prompt": "Which sentence says: This computer is still ninety per cent new?",
+  "options": [
+   "这台电脑还有九成新。",
+   "这台电脑还有新九成。"
+  ],
+  "correct": 0,
+  "zh": "这台电脑还有九成新。",
+  "en": "This computer is still ninety per cent new.",
+  "explain": "九成 + 新."
+ },
+ {
+  "p": "g6-74",
+  "t": "order",
+  "zh": "我有八成的把握。",
+  "en": "I am eighty per cent sure.",
+  "explain": "number + 成 + 的."
+ },
+ {
+  "p": "g6-74",
+  "t": "mc",
+  "prompt": "Which sentence says: The income has increased by thirty per cent?",
+  "options": [
+   "收入增加了三成。",
+   "收入三成增加了。"
+  ],
+  "correct": 0,
+  "zh": "收入增加了三成。",
+  "en": "The income has increased by thirty per cent.",
+  "explain": "verb + 了 + number + 成."
+ },
+ {
+  "p": "g6-75",
+  "t": "cloze",
+  "zh": "他想去北京，我则想去上海。",
+  "en": "He wants to go to Beijing, whereas I want to go to Shanghai.",
+  "blank": "则",
+  "explain": "则 shows the contrast."
+ },
+ {
+  "p": "g6-75",
+  "t": "order",
+  "zh": "爸爸很严，妈妈则很温柔。",
+  "en": "Dad is strict, whereas Mum is gentle.",
+  "explain": "second subject + 则."
+ },
+ {
+  "p": "g6-75",
+  "t": "mc",
+  "prompt": "Which sentence says: Young people read the news online, whereas old people read newspapers?",
+  "options": [
+   "年轻人上网看新闻，老人则看报纸。",
+   "年轻人上网看新闻，老人看则报纸。"
+  ],
+  "correct": 0,
+  "zh": "年轻人上网看新闻，老人则看报纸。",
+  "en": "Young people read the news online, whereas old people read newspapers.",
+  "explain": "则 comes before the verb."
+ },
+ {
+  "p": "g6-76",
+  "t": "cloze",
+  "zh": "他冲镜头笑了笑。",
+  "en": "He smiled at the camera.",
+  "blank": "冲",
+  "explain": "冲 = towards."
+ },
+ {
+  "p": "g6-76",
+  "t": "order",
+  "zh": "司机冲我们招了招手。",
+  "en": "The driver waved at us.",
+  "explain": "冲 + person + verb."
+ },
+ {
+  "p": "g6-76",
+  "t": "mc",
+  "prompt": "Which sentence says: The door faces a river?",
+  "options": [
+   "门口冲着一条河。",
+   "冲着门口一条河。"
+  ],
+  "correct": 0,
+  "zh": "门口冲着一条河。",
+  "en": "The door faces a river.",
+  "explain": "place + 冲着 + thing."
+ },
+ {
+  "p": "g6-77",
+  "t": "cloze",
+  "zh": "每个人都要尽自己的责任。",
+  "en": "Everyone must do their duty.",
+  "blank": "尽",
+  "explain": "尽 + 责任."
+ },
+ {
+  "p": "g6-77",
+  "t": "order",
+  "zh": "我们尽全力支持你。",
+  "en": "We support you with all our strength.",
+  "explain": "尽 + 全力."
+ },
+ {
+  "p": "g6-77",
+  "t": "mc",
+  "prompt": "Which sentence says: I will do everything possible to help you?",
+  "options": [
+   "我会尽一切可能帮你。",
+   "我会一切尽可能帮你。"
+  ],
+  "correct": 0,
+  "zh": "我会尽一切可能帮你。",
+  "en": "I will do everything possible to help you.",
+  "explain": "尽 + 一切可能."
+ },
+ {
+  "p": "g6-78",
+  "t": "cloze",
+  "zh": "传统文化需要加以保护。",
+  "en": "Traditional culture needs to be protected.",
+  "blank": "加以",
+  "explain": "加以 + 保护."
+ },
+ {
+  "p": "g6-78",
+  "t": "spot",
+  "zh": "这个计划要加以修改。",
+  "en": "This plan needs to be revised.",
+  "wrong": "这个计划要加以进行修改。",
+  "remove": "进行",
+  "explain": "Use 加以 or 进行, not both."
+ },
+ {
+  "p": "g6-78",
+  "t": "order",
+  "zh": "这些经验应该加以总结。",
+  "en": "This experience should be summed up.",
+  "explain": "加以 + 总结."
+ },
+ {
+  "p": "g6-79",
+  "t": "cloze",
+  "zh": "这些钱足以买一套房子。",
+  "en": "This money is enough to buy a flat.",
+  "blank": "足以",
+  "explain": "足以 + verb phrase."
+ },
+ {
+  "p": "g6-79",
+  "t": "order",
+  "zh": "古城得以完整地保留下来。",
+  "en": "The ancient city could be preserved whole.",
+  "explain": "得以 + verb."
+ },
+ {
+  "p": "g6-79",
+  "t": "mc",
+  "prompt": "Which sentence says: This reason is not enough to make people believe it?",
+  "options": [
+   "这个理由不足以让人相信。",
+   "这个理由足以不让人相信。"
+  ],
+  "correct": 0,
+  "zh": "这个理由不足以让人相信。",
+  "en": "This reason is not enough to make people believe it.",
+  "explain": "The negative is 不足以."
+ },
+ {
+  "p": "g6-80",
+  "t": "cloze",
+  "zh": "手续未办完，不能离开。",
+  "en": "You can't leave; the formalities are not finished.",
+  "blank": "未",
+  "explain": "未 + verb."
+ },
+ {
+  "p": "g6-80",
+  "t": "order",
+  "zh": "比赛结果还未公布。",
+  "en": "The result of the match has not been announced yet.",
+  "explain": "还未 + verb."
+ },
+ {
+  "p": "g6-80",
+  "t": "mc",
+  "prompt": "Which sentence says: This situation has not appeared before?",
+  "options": [
+   "这种情况以前未出现过。",
+   "这种情况未以前出现过。"
+  ],
+  "correct": 0,
+  "zh": "这种情况以前未出现过。",
+  "en": "This situation has not appeared before.",
+  "explain": "未 comes before the verb."
+ }
+]

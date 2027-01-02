@@ -92,6 +92,7 @@
     { "file": "smoke-test-l2", "group": "hsk2", "quick": true, "webkit": false, "why": "long; not tried in WebKit yet" },
     { "file": "smoke-test-l3", "group": "hsk3", "quick": true, "webkit": false, "why": "long; not tried in WebKit yet" },
     { "file": "smoke-test-l4", "group": "hsk4", "quick": true, "webkit": false, "why": "long; not tried in WebKit yet" },
-    { "file": "smoke-test-l5", "group": "hsk5", "quick": true, "webkit": false, "why": "times out waiting for its mocked Claude chat in WebKit (7 Dec)" }
+    { "file": "smoke-test-l5", "group": "hsk5", "quick": true, "webkit": false, "why": "times out waiting for its mocked Claude chat in WebKit (7 Dec)" },
+    { "file": "smoke-test-l6", "group": "hsk6", "quick": true, "webkit": false, "why": "times out waiting for its mocked Claude chat in WebKit as for HSK 5 (1 Jan)" }
   ]
 }

@@ -40,7 +40,7 @@ def titles(n):
 def main():
     os.makedirs(OUT, exist_ok=True)
     wrote = 0
-    for n in range(1, 6):
+    for n in range(1, 7):
         p = os.path.join(ROOT, 'content', 'gwrite-sit.tsv' if n == 1 else 'l%d/gwrite-sit.tsv' % n)
         if not os.path.exists(p):
             continue
@@ -102,7 +102,7 @@ AUDIT_HEAD = ('你好！我在做一个 HSK 学习网站。练习“Write it”�
 
 def audit():
     items = []
-    for n in range(1, 6):
+    for n in range(1, 7):
         p = os.path.join(ROOT, 'content', 'gwrite-sit.tsv' if n == 1 else 'l%d/gwrite-sit.tsv' % n)
         tt = titles(n); k = 0
         for line in open(p, encoding='utf-8'):

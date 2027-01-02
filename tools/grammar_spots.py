@@ -15,7 +15,7 @@ sys.path.insert(0, HERE)
 
 GAP = 14                      # the most characters between two pieces of one pattern
 BREAK = re.compile('[。！？!?；;]')
-LEVEL_DIR = {1: C, 2: os.path.join(C, 'l2'), 3: os.path.join(C, 'l3'), 4: os.path.join(C, 'l4'), 5: os.path.join(C, 'l5')}
+LEVEL_DIR = {1: C, 2: os.path.join(C, 'l2'), 3: os.path.join(C, 'l3'), 4: os.path.join(C, 'l4'), 5: os.path.join(C, 'l5'), 6: os.path.join(C, 'l6')}
 
 
 def points():
@@ -64,7 +64,7 @@ def load_patterns():
 
 class Spotter:
     def __init__(self):
-        os.environ.setdefault('LEVEL', '5')     # cut with every word up to HSK 5, the same for all levels
+        os.environ.setdefault('LEVEL', '6')     # cut with every word up to HSK 6, the same for all levels
         from pinyin_engine import Engine
         import levelcfg
         self.eng = Engine(levelcfg.known())
@@ -128,7 +128,7 @@ class Spotter:
         return None
 
 
-def corpus(levels=(1, 2, 3, 4, 5), pending=False):
+def corpus(levels=(1, 2, 3, 4, 5, 6), pending=False):
     """The speaking scenes and listening passages: [dict(kind 's'|'l', id, level, title, lines=[(zh, where)])]."""
     out = []
     for lv in levels:

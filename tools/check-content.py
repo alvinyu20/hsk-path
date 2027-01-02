@@ -67,6 +67,13 @@ def parse_cn(s):
 
 def en_number_set(en):
     t = en.lower()
+    def big(m):                                # "three hundred" is 300 and "ten thousand" is 10000, not 3 and 100
+        return str(EN_NUM[m.group(1)] * EN_NUM[m.group(2)])
+    t = re.sub(r'\b(%s)[ -](hundred|thousand)\b' % '|'.join(w for w in EN_NUM if w not in ('hundred', 'thousand', 'twice', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth')), big, t)
+    def hundred_and(m):                        # "three hundred and fifty" is 350, "a hundred and fifty" is 150
+        return str((100 if m.group(1) in ('a hundred', 'one hundred') else int(m.group(1))) + EN_NUM[m.group(2)])
+    t = re.sub(r'\b(a hundred|one hundred|[1-9]00) and (ten|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\b', hundred_and, t)
+    t = re.sub(r'\b(\d+) thousand (\d+)\b', lambda m: str(int(m.group(1)) * 1000 + int(m.group(2))), t)
     nums = set()
     for h, m in re.findall(r'(\d{1,2}):(\d{2})', t):
         nums.add(int(h))
@@ -94,7 +101,7 @@ SINGLE_PRON = [
     ('他', r"\b(he|him|his|he's)\b"), ('她', r"\b(she|her|hers|she's)\b"), ('它', r"\b(it|its|it's)\b"),
 ]
 TIME_WORDS = [
-    ('今天', r'today|this (morning|evening)|tonight'), ('明天', r'tomorrow'), ('昨天', r'yesterday|last night'), ('今年', r'this year'),
+    ('今天', r'today|this (morning|evening)|tonight'), ('明天', r'tomorrow'), ('昨天', r'yesterday|last night'), ('今年', r"this year|this (?:winter|summer|spring|autumn)"),
     ('明年', r'next year'), ('去年', r'last year'), ('早上', r'morning'), ('上午', r'morning'), ('中午', r'noon|midday|lunch'),
     ('下午', r'afternoon'), ('晚上', r'evening|night|tonight|dinner'), ('白天', r'day|daytime'),
     ('星期天', r'sunday'), ('星期日', r'sunday'), ('前天', r'dbyx'), ('后天', r'datx|day after'),
@@ -103,9 +110,9 @@ EN_TIME_BACK = [
     (r'\btomorrow\b', '明天'), (r'\byesterday\b', '昨天'), (r'\bnext year\b', '明年'), (r'\blast year\b', '去年'),
     (r'\bthis year\b', '今年'), (r'\bsunday\b', '星期'), (r'\bafternoon\b', '下午'),
 ]
-MEASURE_NEEDS = {'书': '本', '衣服': '件', '猫': '只', '狗': '只'}   # noun -> required measure word (instead of the all-purpose 个)
+MEASURE_NEEDS = {'书(?![画法店架包籍])': '本', '衣服': '件', '猫': '只', '狗': '只'}   # noun -> required measure word (instead of the all-purpose 个)
 QUESTION_WORDS = ['什么', '谁', '哪', '几', '多少', '怎么', '怎么样', '哪儿', '哪里']
-LEXICAL_NEG = ['了不起', '不客气', '对不起', '没关系', '没事', '不好意思', '不见了', '不早了', '不同', '来不及', '不一样', '不错', '不久', '差不多', '不对', '特别', '别人', '别的', '不断', '不便', '不得不', '不如', '不满', '不过', '不管', '不论', '不光', '不仅', '无聊', '无论', '区别', '性别', '分别', '告别', '差别', '个别', '不利', '不幸', '不良', '不得了', '不小心', '不礼貌', '不少', '没电', '无数', '无限', '无奈', '无效', '无关', '无法', '不足', '不然', '不安', '不满意', '舍不得', '说不定', '要不']   # 别人 "other people" and 别的 "other" use 别 without a negative meaning
+LEXICAL_NEG = ['无条件', '无声', '放着大学不上', '识别', '淹没', '类别', '性价比', '不顾', '不禁', '不料', '不时', '不已', '不止', '不耐烦', '不停', '看不起', '好不', '不安', '不适', '不曾', '无疑', '无所谓', '自言自语', '恨不得', '不由得', '未必', '不成', '了不起', '不客气', '对不起', '没关系', '没事', '不好意思', '不见了', '不早了', '不同', '来不及', '不一样', '不错', '不久', '差不多', '不对', '特别', '别人', '别的', '不断', '不便', '不得不', '不如', '不满', '不过', '不管', '不论', '不光', '不仅', '无聊', '无论', '区别', '性别', '分别', '告别', '差别', '个别', '不利', '不幸', '不良', '不得了', '不小心', '不礼貌', '不少', '没电', '无数', '无限', '无奈', '无效', '无关', '无法', '不足', '不然', '不安', '不满意', '舍不得', '说不定', '要不']   # 别人 "other people" and 别的 "other" use 别 without a negative meaning
 PAST_EN = r"\b(ate|bought|saw|heard|went|was|were|did|drank|had|got|said|took|came|made|read|wrote|studied|worked|lived|asked|called|finished|\w+ed)\b"
 IRREGULAR_PAST = 'overcame|overtook|forgave|dreamt|ate|bought|saw|heard|went|drank|had|got|said|took|came|made|wrote|was|were|did|told|sent|gave|found|lost|left|met|paid|brought|taught|began|ran|sat|stood|forgot|knew|thought|felt|kept|won|fell|spoke|woke|rode|drove|broke|bit|read|blew|grew|drew|threw|wore|chose|swam|sang|slept|spent|sold|held|led|lay|fed|hid|shook|stole|flew|dug|rang|built|caught|cut|hurt|let|lit|meant|put|set|shut|sank|sat|sent|shot|slid|spun|stuck|swept|tore|understood|woke|lent|rose|beat|cast'
 PAST_ADJ = {'congested', 'stored', 'developed', 'coloured', 'colored', 'produced', 'repaired', 'allowed', 'compared', 'detailed', 'steamed', 'grilled', 'roasted', 'baked', 'complicated', 'irritated', 'fried', 'succeed', 'exceed', 'proceed', 'varied', 'used', 'aged', 'related', 'pleased', 'satisfied', 'scared', 'worried', 'annoyed', 'relaxed', 'delighted', 'disappointed', 'tired', 'excited', 'interested', 'married', 'bored', 'surprised', 'crowded', 'need', 'seed', 'speed', 'red', 'bed', 'weed', 'indeed', 'hundred', 'thousand', 'based', 'connected', 'assured', 'united', 'limited', 'advanced', 'unlimited', 'crowded', 'needed', 'wicked', 'naked', 'sacred', 'hundred', 'shared', 'fixed', 'expected', 'recycled', 'boxed', 'imported', 'boiled', 'conflicted', 'balanced', 'hearted', 'skilled', 'devoted', 'absorbed', 'slanted', 'printed', 'unexpected', 'experienced'}
@@ -115,13 +122,20 @@ def meaning_checks(zh, en):
     out = []                                   # (severity, rule, message)
     e = en.lower().replace('’', "'")
     e_full = e                                                 # keeps "may" for the month check
+    e = re.sub(r'\b(of|in|late|early|mid|by|since) may\b', r'\1 MONTH', e)
     e = re.sub(r'\bmay (\d)', r'MONTH \1', e)               # May 1st is a month, not "may"
     e = e.replace('excuse me', 'excuse')                       # "me" in "excuse me" is not the pronoun
     z = zh
     zc = strip_punct(zh)
     if re.search(r'\bboth\b|\bon two sides\b', e):
         zc = re.sub('两边|两旁|两侧|两岸|两头', 'XXX', zc)       # 两边 = both sides: the English says "both"
-    zc = re.sub('零花钱|零钱|零食|千万|千克|十字路口|二维码|老百姓|百姓|百货|四处|四周|四面|五颜六色', 'XXX', zc).replace('二手', '旧手')   # 二 in 二手 / 二维码 is not a number       # 零 here is part of the word, not the number 0
+    if re.search(r'hundreds|thousands|several (hundred|thousand|dozen)|dozens|tens of', e):
+        zc = re.sub('[几数好][十百千]|成百上千|成千上万|千家万户', 'XXX', zc)      # 几百年 = hundreds of years, not a number to compare
+    zc = re.sub('二氧化碳|四川|千家万户|十足|再三', 'XXX', zc)
+    if re.search('million', e):
+        zc = re.sub('[零一二两三四五六七八九十百千几]+万', 'XXX', zc)     # 一百万 = a million
+    zc = re.sub('[零一二三四五六七八九]{4}(?=年)', lambda m: 'XXX' if ''.join('零一二三四五六七八九'.index(c) and str('零一二三四五六七八九'.index(c)) or '0' for c in m.group(0)) in e else m.group(0), zc)      # 一九九八年 = 1998
+    zc = re.sub('零花钱|零钱|零食|零件|千万|千克|十字路口|二维码|老百姓|百姓|百货|四处|四周|四面|五颜六色', 'XXX', zc).replace('二手', '旧手')   # 二 in 二手 / 二维码 is not a number       # 零 here is part of the word, not the number 0
 
     # want / would like
     if re.search(r"\b(want|wants|wanted|would (?:you |he |she |they )?like|'d like|wish)\b", e) and not re.search('想|要|希望|愿|祝', z):
@@ -136,6 +150,7 @@ def meaning_checks(zh, en):
 
     # can / may
     z_pot = re.search('[听看吃找买做写说记搬拿读喝走跑学爬睡等想受抬打提挤忘忍放][得不](懂|见|清楚|完|到|住|动|起|出|好|对|会|了|通|着|上|进|下)', z)     # 听得懂 / 听不懂: the 得 / 不 + result form already means can / cannot
+    z_pot = z_pot or re.search('[一-龥]不(了|成|住|动|起|到|完|下|开|好|出|上|进|清|懂|见|及|过|掉|着|去|来|得)|[一-龥]得(了|住|动|起|到|完|下|开|出|上|进|懂|见|及|过|走)|不禁|忍不住|不得|不许|以便|难以|无法|未必|得以', z)      # the same with the verbs of HSK 6
     if re.search(r"\b(can|can't|cannot|could|able to|may|allowed|know how)\b", e) and not re.search('会|能|可以|可见|懂得|无法|允许|没法|没办法', z) and not z_pot and not re.search('知道怎么|不知怎么|懂怎么', z):
         out.append(('ERROR', 'meaning', 'English says can/may/able but the Chinese has no 会 / 能 / 可以'))
     z_modal = re.sub('开会|会议|晚会|运动会|机会|一会儿|一会|社会|会话|开会|学会|懂得|会员|家长会|大会|会面|聚会|宴会|舞会|约会|能力|误会|可能性|会上|会场|会后|会前|国会|协会|商会|博览会|展览会|发布会|座谈会|研讨会|能源|能量|才能|本能|性能|功能|智能|技能|职能|万能|能干|省会|体会', '', z)       # 会 inside these words is not the modal verb
@@ -143,21 +158,21 @@ def meaning_checks(zh, en):
         out.append(('WARN', 'meaning', '会/能/可以 in the Chinese but no can/may/will in the English'))
 
     # negation
-    zneg = z
+    zneg = re.sub(r'早不([^，]{1,2})，?晚不\1', '', z)      # 早不来，晚不来 = of all the times to come (HSK 6)
     for p in LEXICAL_NEG:
         zneg = zneg.replace(p, '')
     zneg = re.sub(r'(.{1,2})[不没]\1', '', zneg)   # A-not-A questions: 是不是, 有没有, 喜欢不喜欢
     zneg = zneg.replace('不要', '不要')
     en_neg = re.search(r"\b(not|no|never|don't|doesn't|isn't|aren't|won't|can't|cannot|didn't|nothing|nobody|without|isn't)\b|n't", re.sub(r"\boh,? no\b", "", e, flags=re.I))
-    en_neg_soft = re.search(r"\b(unhappy|unpleasant|unable|unwell|uncomfortable|unfriendly|stopped|stops?|hardly|any more|anymore|no longer)\b", e)   # 不开心 "unhappy", 不说话了 "stopped talking"
+    en_neg_soft = re.search(r"\b(unhappy|unpleasant|unable|unwell|uncomfortable|unfriendly|stopped|stops?|hardly|any more|anymore|no longer|dislike|dislikes|disliked|instead of|neither)\b", e)   # 不开心 "unhappy", 不说话了 "stopped talking"
     if re.search('不|没|别|无', zneg) and not en_neg and not en_neg_soft and not re.search(r"\b(don't|do not|never|few|little|nothing|nobody)\b", e):
         # 没有 meaning "don't have" always shows up as a negative; 没 in 没事 is stripped above
         out.append(('ERROR', 'meaning', 'Chinese has a negative (不/没) but the English has no negative'))
-    if en_neg and not re.search('不|没|别|无|少|才', z) and not re.search(r'\bno problem\b', e):      # 才 can be "not until" in English
+    if en_neg and not re.search('不|没|别|无|少|才|未|免|难以|除非|净|哪有|早就', z) and not re.search(r'\bno problem\b', e):      # 才 can be "not until" in English
         out.append(('ERROR', 'meaning', 'English has a negative but the Chinese has no 不/没/别'))
 
     # pronouns (Chinese -> English)
-    zp = re.sub('你好|您好|你们好|大家好|其他|他人', '', z)
+    zp = re.sub(r'你好|您好|你们好|大家好|其他|他人|自我|你一.，?我一.', '', z)      # 你一句我一句: everyone in turn
     for pz, pat in PRONOUN_MAP:
         if pz in zp:
             if not re.search(pat, e):
@@ -192,7 +207,14 @@ def meaning_checks(zh, en):
     for pat, tz in EN_TIME_BACK:
         if re.search(pat, e_t) and tz not in z:
             out.append(('ERROR', 'meaning', 'English says "%s" but the Chinese has no %s' % (pat.strip('\\b'), tz)))
+    if 'per cent' in e:
+        zc = re.sub('([一二两三四五六七八九])成(?![功为立长语本年绩熟果])', r'\1十', zc)      # 八成 = 80 per cent
     zvals = set()
+    if re.search(r'thousand', e):                # 五万 = fifty thousand: one number, 50000
+        for m in re.finditer('([一二两三四五六七八九十])万(?![一二三四五六七八九])', zc):
+            if parse_cn(m.group(1)) * 10000 in en_number_set(en):
+                zvals.add(parse_cn(m.group(1)) * 10000)
+                zc = zc.replace(m.group(0), 'XXX', 1)
     if '俩' in z:
         zvals.add(2)         # 俩 = 两个
     for m in re.finditer(r'([零一二两三四五六七八九十百千]+)分之([零一二两三四五六七八九十百千]+)', zc):
@@ -205,7 +227,7 @@ def meaning_checks(zh, en):
         s, st, ed = m.group(0), m.start(), m.end()
         before = zc[st - 1] if st > 0 else ''
         after = zc[ed] if ed < len(zc) else ''
-        if (before in '第期' and before) or (before == '周' and after not in '次个天年'):
+        if (before in '第期' and before) or (before == '周' and (not after or after not in '次个天年')):
             zord.add(parse_cn(s))
             continue   # 第一, 星期五: ordinals and weekdays are not counted (but the English may spell them: page ten)
         if after in '月号日点' and after:

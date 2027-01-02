@@ -1,0 +1,8197 @@
+{
+ "hubs": [
+  {
+   "hub": "定",
+   "py": "dìng",
+   "en": "to decide; fixed",
+   "words": [
+    [
+     "定价",
+     "定",
+     "fix",
+     "价",
+     "price"
+    ],
+    [
+     "定时",
+     "定",
+     "fix",
+     "时",
+     "time"
+    ],
+    [
+     "定位",
+     "定",
+     "fix",
+     "位",
+     "position"
+    ],
+    [
+     "定义",
+     "定",
+     "fix",
+     "义",
+     "meaning"
+    ],
+    [
+     "定制",
+     "定",
+     "fix",
+     "制",
+     "make"
+    ],
+    [
+     "法定",
+     "法",
+     "law",
+     "定",
+     "fix"
+    ],
+    [
+     "坚定",
+     "坚",
+     "firm",
+     "定",
+     "fix"
+    ],
+    [
+     "鉴定",
+     "鉴",
+     "examine",
+     "定",
+     "fix"
+    ],
+    [
+     "认定",
+     "认",
+     "recognise",
+     "定",
+     "fix"
+    ],
+    [
+     "特定",
+     "特",
+     "special",
+     "定",
+     "fix"
+    ],
+    [
+     "预定",
+     "预",
+     "beforehand",
+     "定",
+     "fix"
+    ],
+    [
+     "指定",
+     "指",
+     "point",
+     "定",
+     "fix"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "这件西服是专门___的，只有一套。",
+     "en": "This suit was specially made to order; there is only one.",
+     "ans": "定制",
+     "opts": [
+      "定制",
+      "定时",
+      "定位",
+      "认定"
+     ]
+    },
+    {
+     "zh": "专家___以后说，这幅画是真的。",
+     "en": "After appraising it, the expert said this painting is real.",
+     "ans": "鉴定",
+     "opts": [
+      "鉴定",
+      "预定",
+      "定制",
+      "定时"
+     ]
+    },
+    {
+     "zh": "请在___的地方停车。",
+     "en": "Please park in the designated place.",
+     "ans": "指定",
+     "opts": [
+      "指定",
+      "坚定",
+      "定义",
+      "鉴定"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "水",
+   "py": "shuǐ",
+   "en": "water",
+   "words": [
+    [
+     "洪水",
+     "洪",
+     "flood",
+     "水",
+     "water"
+    ],
+    [
+     "胶水",
+     "胶",
+     "glue",
+     "水",
+     "water"
+    ],
+    [
+     "酒水",
+     "酒",
+     "alcohol",
+     "水",
+     "water"
+    ],
+    [
+     "水稻",
+     "水",
+     "water",
+     "稻",
+     "rice"
+    ],
+    [
+     "水库",
+     "水",
+     "water",
+     "库",
+     "store"
+    ],
+    [
+     "水流",
+     "水",
+     "water",
+     "流",
+     "flow"
+    ],
+    [
+     "水面",
+     "水",
+     "water",
+     "面",
+     "face"
+    ],
+    [
+     "水泥",
+     "水",
+     "water",
+     "泥",
+     "mud"
+    ],
+    [
+     "跳水",
+     "跳",
+     "jump",
+     "水",
+     "water"
+    ],
+    [
+     "污水",
+     "污",
+     "dirty",
+     "水",
+     "water"
+    ],
+    [
+     "香水",
+     "香",
+     "fragrant",
+     "水",
+     "water"
+    ],
+    [
+     "薪水",
+     "薪",
+     "salary",
+     "水",
+     "(pay)"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "几天的大雨以后，___冲走了很多房子。",
+     "en": "After several days of heavy rain, the flood washed away many houses.",
+     "ans": "洪水",
+     "opts": [
+      "洪水",
+      "香水",
+      "胶水",
+      "薪水"
+     ]
+    },
+    {
+     "zh": "照片掉了，用___粘上吧。",
+     "en": "The photo has come off; stick it back with glue.",
+     "ans": "胶水",
+     "opts": [
+      "胶水",
+      "酒水",
+      "污水",
+      "水泥"
+     ]
+    },
+    {
+     "zh": "换了工作以后，他的___高多了。",
+     "en": "After he changed jobs, his salary is much higher.",
+     "ans": "薪水",
+     "opts": [
+      "薪水",
+      "水流",
+      "香水",
+      "水面"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "当",
+   "py": "dāng",
+   "en": "to be; at (that time)",
+   "words": [
+    [
+     "当场",
+     "当",
+     "at",
+     "场",
+     "place"
+    ],
+    [
+     "当初",
+     "当",
+     "at",
+     "初",
+     "first"
+    ],
+    [
+     "当代",
+     "当",
+     "at",
+     "代",
+     "age"
+    ],
+    [
+     "当今",
+     "当",
+     "at",
+     "今",
+     "now"
+    ],
+    [
+     "当面",
+     "当",
+     "at",
+     "面",
+     "face"
+    ],
+    [
+     "当下",
+     "当",
+     "at",
+     "下",
+     "down"
+    ],
+    [
+     "当选",
+     "当",
+     "become",
+     "选",
+     "choose"
+    ],
+    [
+     "当天",
+     "当",
+     "that same",
+     "天",
+     "day"
+    ],
+    [
+     "恰当",
+     "恰",
+     "exactly",
+     "当",
+     "fitting"
+    ],
+    [
+     "上当",
+     "上",
+     "up",
+     "当",
+     "(trick)"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "他太相信别人，所以容易___。",
+     "en": "He trusts others too much, so he is easily fooled.",
+     "ans": "上当",
+     "opts": [
+      "上当",
+      "当场",
+      "当选",
+      "恰当"
+     ]
+    },
+    {
+     "zh": "电话里说不清楚，我们___谈吧。",
+     "en": "It is not easy to explain on the phone; let's talk face to face.",
+     "ans": "当面",
+     "opts": [
+      "当面",
+      "当初",
+      "当代",
+      "上当"
+     ]
+    },
+    {
+     "zh": "大家投票以后，她___了班长。",
+     "en": "After everyone voted, she was elected class monitor.",
+     "ans": "当选",
+     "opts": [
+      "当选",
+      "当今",
+      "恰当",
+      "当场"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "公",
+   "py": "gōng",
+   "en": "public; fair",
+   "words": [
+    [
+     "公安",
+     "公",
+     "public",
+     "安",
+     "peace"
+    ],
+    [
+     "公告",
+     "公",
+     "public",
+     "告",
+     "tell"
+    ],
+    [
+     "公开",
+     "公",
+     "public",
+     "开",
+     "open"
+    ],
+    [
+     "公民",
+     "公",
+     "public",
+     "民",
+     "people"
+    ],
+    [
+     "公认",
+     "公",
+     "public",
+     "认",
+     "recognise"
+    ],
+    [
+     "公益",
+     "公",
+     "public",
+     "益",
+     "benefit"
+    ],
+    [
+     "公元",
+     "公",
+     "public",
+     "元",
+     "first"
+    ],
+    [
+     "公正",
+     "公",
+     "public",
+     "正",
+     "upright"
+    ],
+    [
+     "公众",
+     "公",
+     "public",
+     "众",
+     "crowd"
+    ],
+    [
+     "公主",
+     "公",
+     "public",
+     "主",
+     "lord"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "墙上贴着一张停水的___。",
+     "en": "There is a notice on the wall about the water being cut off.",
+     "ans": "公告",
+     "opts": [
+      "公告",
+      "公民",
+      "公元",
+      "公主"
+     ]
+    },
+    {
+     "zh": "法官的决定必须___。",
+     "en": "A judge's decision must be fair.",
+     "ans": "公正",
+     "opts": [
+      "公正",
+      "公元",
+      "公安",
+      "公众"
+     ]
+    },
+    {
+     "zh": "她每个月都参加___活动，帮助老人。",
+     "en": "Every month she takes part in charity activities to help old people.",
+     "ans": "公益",
+     "opts": [
+      "公益",
+      "公主",
+      "公元",
+      "公告"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "头",
+   "py": "tóu",
+   "en": "head; top; end",
+   "words": [
+    [
+     "骨头",
+     "骨",
+     "bone",
+     "头",
+     "(ending)"
+    ],
+    [
+     "回头",
+     "回",
+     "back",
+     "头",
+     "head"
+    ],
+    [
+     "街头",
+     "街",
+     "street",
+     "头",
+     "head"
+    ],
+    [
+     "镜头",
+     "镜",
+     "lens",
+     "头",
+     "head"
+    ],
+    [
+     "开头",
+     "开",
+     "open",
+     "头",
+     "head"
+    ],
+    [
+     "口头",
+     "口",
+     "mouth",
+     "头",
+     "(ending)"
+    ],
+    [
+     "码头",
+     "码",
+     "dock",
+     "头",
+     "(ending)"
+    ],
+    [
+     "舌头",
+     "舌",
+     "tongue",
+     "头",
+     "(ending)"
+    ],
+    [
+     "头脑",
+     "头",
+     "head",
+     "脑",
+     "brain"
+    ],
+    [
+     "枕头",
+     "枕",
+     "pillow",
+     "头",
+     "(ending)"
+    ],
+    [
+     "钟头",
+     "钟",
+     "bell",
+     "头",
+     "(ending)"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "我们到得太早，在机场等了三个___。",
+     "en": "We got there too early and waited at the airport for three hours.",
+     "ans": "钟头",
+     "opts": [
+      "钟头",
+      "枕头",
+      "码头",
+      "舌头"
+     ]
+    },
+    {
+     "zh": "这个___太低，我的脖子很疼。",
+     "en": "This pillow is too low and my neck hurts.",
+     "ans": "枕头",
+     "opts": [
+      "枕头",
+      "骨头",
+      "镜头",
+      "街头"
+     ]
+    },
+    {
+     "zh": "船快开了，我们快去___吧。",
+     "en": "The boat is about to leave; let's hurry to the dock.",
+     "ans": "码头",
+     "opts": [
+      "码头",
+      "开头",
+      "头脑",
+      "舌头"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "口",
+   "py": "kǒu",
+   "en": "mouth; opening",
+   "words": [
+    [
+     "窗口",
+     "窗",
+     "window",
+     "口",
+     "mouth"
+    ],
+    [
+     "港口",
+     "港",
+     "harbour",
+     "口",
+     "mouth"
+    ],
+    [
+     "可口",
+     "可",
+     "able",
+     "口",
+     "mouth"
+    ],
+    [
+     "口感",
+     "口",
+     "mouth",
+     "感",
+     "feel"
+    ],
+    [
+     "口号",
+     "口",
+     "mouth",
+     "号",
+     "sign"
+    ],
+    [
+     "口腔",
+     "口",
+     "mouth",
+     "腔",
+     "cavity"
+    ],
+    [
+     "口头",
+     "口",
+     "mouth",
+     "头",
+     "(ending)"
+    ],
+    [
+     "伤口",
+     "伤",
+     "wound",
+     "口",
+     "mouth"
+    ],
+    [
+     "胃口",
+     "胃",
+     "stomach",
+     "口",
+     "mouth"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "这几天太热，爷爷没有___吃饭。",
+     "en": "It has been too hot these days, and Grandpa has no appetite.",
+     "ans": "胃口",
+     "opts": [
+      "胃口",
+      "伤口",
+      "港口",
+      "口号"
+     ]
+    },
+    {
+     "zh": "护士每天来给___换药。",
+     "en": "The nurse comes every day to change the dressing on the wound.",
+     "ans": "伤口",
+     "opts": [
+      "伤口",
+      "窗口",
+      "口感",
+      "港口"
+     ]
+    },
+    {
+     "zh": "退票请到五号___。",
+     "en": "For refunds, please go to window number five.",
+     "ans": "窗口",
+     "opts": [
+      "窗口",
+      "口腔",
+      "胃口",
+      "口号"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "科",
+   "py": "kē",
+   "en": "branch of study; department",
+   "words": [
+    [
+     "儿科",
+     "儿",
+     "child",
+     "科",
+     "department"
+    ],
+    [
+     "科幻",
+     "科",
+     "science",
+     "幻",
+     "fantasy"
+    ],
+    [
+     "科目",
+     "科",
+     "subject",
+     "目",
+     "item"
+    ],
+    [
+     "科普",
+     "科",
+     "science",
+     "普",
+     "common"
+    ],
+    [
+     "理科",
+     "理",
+     "science",
+     "科",
+     "subject"
+    ],
+    [
+     "内科",
+     "内",
+     "inside",
+     "科",
+     "department"
+    ],
+    [
+     "外科",
+     "外",
+     "outside",
+     "科",
+     "department"
+    ],
+    [
+     "文科",
+     "文",
+     "arts",
+     "科",
+     "subject"
+    ],
+    [
+     "专科",
+     "专",
+     "special",
+     "科",
+     "department"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "孩子发烧了，应该看___。",
+     "en": "The child has a fever and should go to the children's department.",
+     "ans": "儿科",
+     "opts": [
+      "儿科",
+      "文科",
+      "理科",
+      "科幻"
+     ]
+    },
+    {
+     "zh": "他喜欢历史和文学，所以选了___。",
+     "en": "He likes history and literature, so he chose the liberal arts.",
+     "ans": "文科",
+     "opts": [
+      "文科",
+      "外科",
+      "儿科",
+      "内科"
+     ]
+    },
+    {
+     "zh": "她最爱看关于机器人的___小说。",
+     "en": "She loves reading science fiction novels about robots most.",
+     "ans": "科幻",
+     "opts": [
+      "科幻",
+      "内科",
+      "专科",
+      "理科"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "助",
+   "py": "zhù",
+   "en": "to help",
+   "words": [
+    [
+     "辅助",
+     "辅",
+     "assist",
+     "助",
+     "help"
+    ],
+    [
+     "互助",
+     "互",
+     "each other",
+     "助",
+     "help"
+    ],
+    [
+     "借助",
+     "借",
+     "borrow",
+     "助",
+     "help"
+    ],
+    [
+     "救助",
+     "救",
+     "save",
+     "助",
+     "help"
+    ],
+    [
+     "求助",
+     "求",
+     "seek",
+     "助",
+     "help"
+    ],
+    [
+     "协助",
+     "协",
+     "together",
+     "助",
+     "help"
+    ],
+    [
+     "助理",
+     "助",
+     "help",
+     "理",
+     "manage"
+    ],
+    [
+     "助手",
+     "助",
+     "help",
+     "手",
+     "person"
+    ],
+    [
+     "自助",
+     "自",
+     "self",
+     "助",
+     "help"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "这家饭馆是___的，想吃什么自己拿。",
+     "en": "This restaurant is self-service; you take whatever you want to eat.",
+     "ans": "自助",
+     "opts": [
+      "自助",
+      "救助",
+      "助理",
+      "互助"
+     ]
+    },
+    {
+     "zh": "遇到困难的时候，可以向警察___。",
+     "en": "When you are in difficulty, you can ask the police for help.",
+     "ans": "求助",
+     "opts": [
+      "求助",
+      "自助",
+      "助手",
+      "辅助"
+     ]
+    },
+    {
+     "zh": "总经理请了一位新___安排会议。",
+     "en": "The general manager hired a new assistant to arrange meetings.",
+     "ans": "助理",
+     "opts": [
+      "助理",
+      "救助",
+      "借助",
+      "互助"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "气",
+   "py": "qì",
+   "en": "air; gas; spirit",
+   "words": [
+    [
+     "名气",
+     "名",
+     "fame",
+     "气",
+     "air"
+    ],
+    [
+     "暖气",
+     "暖",
+     "warm",
+     "气",
+     "air"
+    ],
+    [
+     "气氛",
+     "气",
+     "air",
+     "氛",
+     "atmosphere"
+    ],
+    [
+     "气体",
+     "气",
+     "air",
+     "体",
+     "body"
+    ],
+    [
+     "气味",
+     "气",
+     "air",
+     "味",
+     "flavour"
+    ],
+    [
+     "气质",
+     "气",
+     "air",
+     "质",
+     "quality"
+    ],
+    [
+     "淘气",
+     "淘",
+     "naughty",
+     "气",
+     "air"
+    ],
+    [
+     "小气",
+     "小",
+     "small",
+     "气",
+     "air"
+    ],
+    [
+     "氧气",
+     "氧",
+     "oxygen",
+     "气",
+     "air"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "他从来不请客，太___了。",
+     "en": "He never treats anyone; he is too stingy.",
+     "ans": "小气",
+     "opts": [
+      "小气",
+      "淘气",
+      "暖气",
+      "名气"
+     ]
+    },
+    {
+     "zh": "厨房里有一种奇怪的___。",
+     "en": "There is a strange smell in the kitchen.",
+     "ans": "气味",
+     "opts": [
+      "气味",
+      "气质",
+      "氧气",
+      "名气"
+     ]
+    },
+    {
+     "zh": "外面下大雪，还好家里有___。",
+     "en": "It is snowing hard outside; luckily there is heating at home.",
+     "ans": "暖气",
+     "opts": [
+      "暖气",
+      "气氛",
+      "气质",
+      "淘气"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "文",
+   "py": "wén",
+   "en": "writing; culture",
+   "words": [
+    [
+     "散文",
+     "散",
+     "scatter",
+     "文",
+     "writing"
+    ],
+    [
+     "天文",
+     "天",
+     "sky",
+     "文",
+     "writing"
+    ],
+    [
+     "文档",
+     "文",
+     "writing",
+     "档",
+     "file"
+    ],
+    [
+     "文具",
+     "文",
+     "writing",
+     "具",
+     "tool"
+    ],
+    [
+     "文科",
+     "文",
+     "arts",
+     "科",
+     "subject"
+    ],
+    [
+     "文明",
+     "文",
+     "writing",
+     "明",
+     "bright"
+    ],
+    [
+     "文物",
+     "文",
+     "writing",
+     "物",
+     "thing"
+    ],
+    [
+     "文献",
+     "文",
+     "writing",
+     "献",
+     "record"
+    ],
+    [
+     "文艺",
+     "文",
+     "writing",
+     "艺",
+     "art"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "开学了，妈妈给我买了新___。",
+     "en": "School has started, and Mum bought me new stationery.",
+     "ans": "文具",
+     "opts": [
+      "文具",
+      "文物",
+      "文献",
+      "天文"
+     ]
+    },
+    {
+     "zh": "考古人员在地下发现了很多___。",
+     "en": "The archaeologists found many cultural relics underground.",
+     "ans": "文物",
+     "opts": [
+      "文物",
+      "文档",
+      "散文",
+      "文科"
+     ]
+    },
+    {
+     "zh": "电脑坏了，我写的___都打不开了。",
+     "en": "The computer broke, and the documents I wrote can't be opened any more.",
+     "ans": "文档",
+     "opts": [
+      "文档",
+      "天文",
+      "文艺",
+      "文具"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "原",
+   "py": "yuán",
+   "en": "original; plain",
+   "words": [
+    [
+     "草原",
+     "草",
+     "grass",
+     "原",
+     "original"
+    ],
+    [
+     "高原",
+     "高",
+     "high",
+     "原",
+     "original"
+    ],
+    [
+     "还原",
+     "还",
+     "return",
+     "原",
+     "original"
+    ],
+    [
+     "原本",
+     "原",
+     "original",
+     "本",
+     "root"
+    ],
+    [
+     "原理",
+     "原",
+     "original",
+     "理",
+     "reason"
+    ],
+    [
+     "原料",
+     "原",
+     "original",
+     "料",
+     "material"
+    ],
+    [
+     "原始",
+     "原",
+     "original",
+     "始",
+     "begin"
+    ],
+    [
+     "原先",
+     "原",
+     "original",
+     "先",
+     "first"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "我们___打算坐飞机，后来改坐火车了。",
+     "en": "We originally planned to fly, but later changed to the train.",
+     "ans": "原本",
+     "opts": [
+      "原本",
+      "原理",
+      "草原",
+      "原始"
+     ]
+    },
+    {
+     "zh": "牛和羊在___上吃草。",
+     "en": "The cattle and sheep are eating grass on the grassland.",
+     "ans": "草原",
+     "opts": [
+      "草原",
+      "原料",
+      "原先",
+      "还原"
+     ]
+    },
+    {
+     "zh": "工程师给我们讲了这台机器的___。",
+     "en": "The engineer explained the principle of this machine to us.",
+     "ans": "原理",
+     "opts": [
+      "原理",
+      "原先",
+      "高原",
+      "原始"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "高",
+   "py": "gāo",
+   "en": "high; tall",
+   "words": [
+    [
+     "高层",
+     "高",
+     "high",
+     "层",
+     "layer"
+    ],
+    [
+     "高超",
+     "高",
+     "high",
+     "超",
+     "beyond"
+    ],
+    [
+     "高等",
+     "高",
+     "high",
+     "等",
+     "grade"
+    ],
+    [
+     "高端",
+     "高",
+     "high",
+     "端",
+     "end"
+    ],
+    [
+     "高峰",
+     "高",
+     "high",
+     "峰",
+     "peak"
+    ],
+    [
+     "高尚",
+     "高",
+     "high",
+     "尚",
+     "noble"
+    ],
+    [
+     "高手",
+     "高",
+     "high",
+     "手",
+     "person skilled"
+    ],
+    [
+     "高原",
+     "高",
+     "high",
+     "原",
+     "original"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "下班___的时候，地铁里全是人。",
+     "en": "At rush hour, the subway is full of people.",
+     "ans": "高峰",
+     "opts": [
+      "高峰",
+      "高原",
+      "高等",
+      "高尚"
+     ]
+    },
+    {
+     "zh": "和___下象棋，我总是输。",
+     "en": "I always lose when I play chess with an expert.",
+     "ans": "高手",
+     "opts": [
+      "高手",
+      "高层",
+      "高峰",
+      "高端"
+     ]
+    },
+    {
+     "zh": "他刚到___，走几步就觉得累。",
+     "en": "He has just arrived on the plateau and feels tired after a few steps.",
+     "ans": "高原",
+     "opts": [
+      "高原",
+      "高手",
+      "高尚",
+      "高超"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "民",
+   "py": "mín",
+   "en": "people",
+   "words": [
+    [
+     "公民",
+     "公",
+     "public",
+     "民",
+     "people"
+    ],
+    [
+     "民歌",
+     "民",
+     "people",
+     "歌",
+     "song"
+    ],
+    [
+     "民间",
+     "民",
+     "people",
+     "间",
+     "among"
+    ],
+    [
+     "民俗",
+     "民",
+     "people",
+     "俗",
+     "custom"
+    ],
+    [
+     "民宿",
+     "民",
+     "people",
+     "宿",
+     "lodge"
+    ],
+    [
+     "民众",
+     "民",
+     "people",
+     "众",
+     "crowd"
+    ],
+    [
+     "民主",
+     "民",
+     "people",
+     "主",
+     "master"
+    ],
+    [
+     "移民",
+     "移",
+     "shift",
+     "民",
+     "people"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "爷爷会唱很多古老的___。",
+     "en": "Grandpa can sing many old folk songs.",
+     "ans": "民歌",
+     "opts": [
+      "民歌",
+      "民宿",
+      "公民",
+      "移民"
+     ]
+    },
+    {
+     "zh": "旅行的时候，我不住酒店，喜欢住___。",
+     "en": "When I travel, I don't stay in hotels; I like to stay in guesthouses.",
+     "ans": "民宿",
+     "opts": [
+      "民宿",
+      "民歌",
+      "民众",
+      "民间"
+     ]
+    },
+    {
+     "zh": "十年前，他们全家___到了国外。",
+     "en": "Ten years ago, their whole family emigrated abroad.",
+     "ans": "移民",
+     "opts": [
+      "移民",
+      "民主",
+      "民俗",
+      "民众"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "化",
+   "py": "huà",
+   "en": "to change; -ise",
+   "words": [
+    [
+     "化石",
+     "化",
+     "change",
+     "石",
+     "stone"
+    ],
+    [
+     "化妆",
+     "化",
+     "change",
+     "妆",
+     "make-up"
+    ],
+    [
+     "简化",
+     "简",
+     "simple",
+     "化",
+     "change"
+    ],
+    [
+     "进化",
+     "进",
+     "advance",
+     "化",
+     "change"
+    ],
+    [
+     "绿化",
+     "绿",
+     "green",
+     "化",
+     "change"
+    ],
+    [
+     "强化",
+     "强",
+     "strong",
+     "化",
+     "change"
+    ],
+    [
+     "融化",
+     "融",
+     "melt",
+     "化",
+     "change"
+    ],
+    [
+     "优化",
+     "优",
+     "excellent",
+     "化",
+     "change"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "太阳出来以后，地上的雪都___了。",
+     "en": "After the sun came out, the snow on the ground all melted.",
+     "ans": "融化",
+     "opts": [
+      "融化",
+      "化妆",
+      "绿化",
+      "强化"
+     ]
+    },
+    {
+     "zh": "办证的手续太复杂，应该___。",
+     "en": "The procedure for getting a permit is too complicated and should be simplified.",
+     "ans": "简化",
+     "opts": [
+      "简化",
+      "融化",
+      "进化",
+      "绿化"
+     ]
+    },
+    {
+     "zh": "她出门前总要___，所以常常迟到。",
+     "en": "She always has to put on make-up before going out, so she is often late.",
+     "ans": "化妆",
+     "opts": [
+      "化妆",
+      "进化",
+      "优化",
+      "融化"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "清",
+   "py": "qīng",
+   "en": "clear; clean",
+   "words": [
+    [
+     "清晨",
+     "清",
+     "clear",
+     "晨",
+     "morning"
+    ],
+    [
+     "清淡",
+     "清",
+     "clear",
+     "淡",
+     "light"
+    ],
+    [
+     "清洁",
+     "清",
+     "clear",
+     "洁",
+     "clean"
+    ],
+    [
+     "清理",
+     "清",
+     "clear",
+     "理",
+     "tidy"
+    ],
+    [
+     "清扫",
+     "清",
+     "clear",
+     "扫",
+     "sweep"
+    ],
+    [
+     "清晰",
+     "清",
+     "clear",
+     "晰",
+     "clear"
+    ],
+    [
+     "清洗",
+     "清",
+     "clear",
+     "洗",
+     "wash"
+    ],
+    [
+     "清醒",
+     "清",
+     "clear",
+     "醒",
+     "awake"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "医生说我应该吃得___一点儿。",
+     "en": "The doctor said I should eat lighter food.",
+     "ans": "清淡",
+     "opts": [
+      "清淡",
+      "清晨",
+      "清醒",
+      "清晰"
+     ]
+    },
+    {
+     "zh": "他喝了很多咖啡，现在很___，睡不着。",
+     "en": "He drank a lot of coffee; now he is wide awake and can't sleep.",
+     "ans": "清醒",
+     "opts": [
+      "清醒",
+      "清淡",
+      "清洁",
+      "清晨"
+     ]
+    },
+    {
+     "zh": "手机里照片太多，该___了。",
+     "en": "There are too many photos on my phone; it's time to clear them out.",
+     "ans": "清理",
+     "opts": [
+      "清理",
+      "清晰",
+      "清醒",
+      "清晨"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "本",
+   "py": "běn",
+   "en": "root; one's own; book",
+   "words": [
+    [
+     "版本",
+     "版",
+     "edition",
+     "本",
+     "book"
+    ],
+    [
+     "本能",
+     "本",
+     "inborn",
+     "能",
+     "can"
+    ],
+    [
+     "本身",
+     "本",
+     "own",
+     "身",
+     "self"
+    ],
+    [
+     "本土",
+     "本",
+     "own",
+     "土",
+     "land"
+    ],
+    [
+     "剧本",
+     "剧",
+     "drama",
+     "本",
+     "book"
+    ],
+    [
+     "原本",
+     "原",
+     "original",
+     "本",
+     "root"
+    ],
+    [
+     "资本",
+     "资",
+     "money",
+     "本",
+     "root"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "导演觉得这个___写得太长了。",
+     "en": "The director thinks this script is too long.",
+     "ans": "剧本",
+     "opts": [
+      "剧本",
+      "资本",
+      "本能",
+      "本土"
+     ]
+    },
+    {
+     "zh": "想开工厂，但是他没有___。",
+     "en": "He wants to open a factory, but he has no capital.",
+     "ans": "资本",
+     "opts": [
+      "资本",
+      "剧本",
+      "版本",
+      "本土"
+     ]
+    },
+    {
+     "zh": "手机里的软件有新___，更新一下吧。",
+     "en": "There is a new version of the app on your phone; update it.",
+     "ans": "版本",
+     "opts": [
+      "版本",
+      "本能",
+      "资本",
+      "剧本"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "重",
+   "py": "zhòng",
+   "en": "heavy; important",
+   "words": [
+    [
+     "比重",
+     "比",
+     "compare",
+     "重",
+     "heavy"
+    ],
+    [
+     "沉重",
+     "沉",
+     "sink",
+     "重",
+     "heavy"
+    ],
+    [
+     "贵重",
+     "贵",
+     "precious",
+     "重",
+     "heavy"
+    ],
+    [
+     "加重",
+     "加",
+     "add",
+     "重",
+     "heavy"
+    ],
+    [
+     "看重",
+     "看",
+     "look",
+     "重",
+     "heavy"
+    ],
+    [
+     "重心",
+     "重",
+     "heavy",
+     "心",
+     "heart"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "酒店提醒客人，___的东西不要放在房间里。",
+     "en": "The hotel reminds guests not to leave valuable things in the room.",
+     "ans": "贵重",
+     "opts": [
+      "贵重",
+      "沉重",
+      "比重",
+      "重心"
+     ]
+    },
+    {
+     "zh": "他没有休息好，病情又___了。",
+     "en": "He did not rest well, and his illness got worse again.",
+     "ans": "加重",
+     "opts": [
+      "加重",
+      "看重",
+      "贵重",
+      "重心"
+     ]
+    },
+    {
+     "zh": "选工作的时候，你最___什么？",
+     "en": "When you choose a job, what do you value most?",
+     "ans": "看重",
+     "opts": [
+      "看重",
+      "加重",
+      "比重",
+      "沉重"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "质",
+   "py": "zhì",
+   "en": "quality; nature; matter",
+   "words": [
+    [
+     "变质",
+     "变",
+     "change",
+     "质",
+     "quality"
+    ],
+    [
+     "材质",
+     "材",
+     "material",
+     "质",
+     "quality"
+    ],
+    [
+     "地质",
+     "地",
+     "ground",
+     "质",
+     "quality"
+    ],
+    [
+     "气质",
+     "气",
+     "air",
+     "质",
+     "quality"
+    ],
+    [
+     "实质",
+     "实",
+     "real",
+     "质",
+     "quality"
+    ],
+    [
+     "素质",
+     "素",
+     "basic",
+     "质",
+     "quality"
+    ],
+    [
+     "质疑",
+     "质",
+     "quality",
+     "疑",
+     "doubt"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "这些肉已经___了，快扔掉。",
+     "en": "This meat has already gone bad; throw it away quickly.",
+     "ans": "变质",
+     "opts": [
+      "变质",
+      "材质",
+      "素质",
+      "实质"
+     ]
+    },
+    {
+     "zh": "她学了十年音乐，很有艺术家的___。",
+     "en": "She studied music for ten years and has the bearing of an artist.",
+     "ans": "气质",
+     "opts": [
+      "气质",
+      "材质",
+      "地质",
+      "变质"
+     ]
+    },
+    {
+     "zh": "很多人___他的成绩，说他没有参加考试。",
+     "en": "Many people question his result and say he did not take the exam.",
+     "ans": "质疑",
+     "opts": [
+      "质疑",
+      "变质",
+      "素质",
+      "材质"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "名",
+   "py": "míng",
+   "en": "name; fame",
+   "words": [
+    [
+     "出名",
+     "出",
+     "out",
+     "名",
+     "fame"
+    ],
+    [
+     "名额",
+     "名",
+     "name",
+     "额",
+     "number"
+    ],
+    [
+     "名气",
+     "名",
+     "fame",
+     "气",
+     "air"
+    ],
+    [
+     "名胜",
+     "名",
+     "famous",
+     "胜",
+     "scenic spot"
+    ],
+    [
+     "命名",
+     "命",
+     "give",
+     "名",
+     "name"
+    ],
+    [
+     "排名",
+     "排",
+     "arrange",
+     "名",
+     "name"
+    ],
+    [
+     "闻名",
+     "闻",
+     "heard of",
+     "名",
+     "fame"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "这个班只有二十个___，早点报名吧。",
+     "en": "This class has only twenty places; sign up early.",
+     "ans": "名额",
+     "opts": [
+      "名额",
+      "名胜",
+      "排名",
+      "名气"
+     ]
+    },
+    {
+     "zh": "这颗星星是用科学家的名字___的。",
+     "en": "This star is named after a scientist.",
+     "ans": "命名",
+     "opts": [
+      "命名",
+      "出名",
+      "排名",
+      "闻名"
+     ]
+    },
+    {
+     "zh": "在北京，他参观了很多___古迹。",
+     "en": "In Beijing, he visited many famous sights and historic sites.",
+     "ans": "名胜",
+     "opts": [
+      "名胜",
+      "名额",
+      "名气",
+      "命名"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "打",
+   "py": "dǎ",
+   "en": "to hit; to do",
+   "words": [
+    [
+     "打动",
+     "打",
+     "touch",
+     "动",
+     "move"
+    ],
+    [
+     "打击",
+     "打",
+     "hit",
+     "击",
+     "strike"
+    ],
+    [
+     "打架",
+     "打",
+     "hit",
+     "架",
+     "fight"
+    ],
+    [
+     "打卡",
+     "打",
+     "punch",
+     "卡",
+     "card"
+    ],
+    [
+     "打雷",
+     "打",
+     "make (sound)",
+     "雷",
+     "thunder"
+    ],
+    [
+     "打造",
+     "打",
+     "make",
+     "造",
+     "make"
+    ],
+    [
+     "打仗",
+     "打",
+     "hit",
+     "仗",
+     "battle"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "外面又闪电又___，孩子吓哭了。",
+     "en": "There is lightning and thunder outside, and the child cried with fright.",
+     "ans": "打雷",
+     "opts": [
+      "打雷",
+      "打架",
+      "打卡",
+      "打造"
+     ]
+    },
+    {
+     "zh": "他每天九点以前要在公司___。",
+     "en": "He has to clock in at the office before nine every day.",
+     "ans": "打卡",
+     "opts": [
+      "打卡",
+      "打雷",
+      "打仗",
+      "打动"
+     ]
+    },
+    {
+     "zh": "两个孩子为了一个玩具___了。",
+     "en": "The two children fought over a toy.",
+     "ans": "打架",
+     "opts": [
+      "打架",
+      "打造",
+      "打卡",
+      "打动"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "灾",
+   "py": "zāi",
+   "en": "disaster",
+   "words": [
+    [
+     "旱灾",
+     "旱",
+     "drought",
+     "灾",
+     "disaster"
+    ],
+    [
+     "火灾",
+     "火",
+     "fire",
+     "灾",
+     "disaster"
+    ],
+    [
+     "救灾",
+     "救",
+     "save",
+     "灾",
+     "disaster"
+    ],
+    [
+     "受灾",
+     "受",
+     "suffer",
+     "灾",
+     "disaster"
+    ],
+    [
+     "灾害",
+     "灾",
+     "disaster",
+     "害",
+     "harm"
+    ],
+    [
+     "灾难",
+     "灾",
+     "disaster",
+     "难",
+     "hard"
+    ],
+    [
+     "灾区",
+     "灾",
+     "disaster",
+     "区",
+     "area"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "半年没下雨，这里发生了严重的___。",
+     "en": "It has not rained for half a year, and there is a serious drought here.",
+     "ans": "旱灾",
+     "opts": [
+      "旱灾",
+      "火灾",
+      "救灾",
+      "受灾"
+     ]
+    },
+    {
+     "zh": "离开厨房要关火，小心发生___。",
+     "en": "Turn off the stove when you leave the kitchen; beware of fire.",
+     "ans": "火灾",
+     "opts": [
+      "火灾",
+      "旱灾",
+      "灾区",
+      "救灾"
+     ]
+    },
+    {
+     "zh": "飞机把食物送到了___。",
+     "en": "The plane brought food to the disaster area.",
+     "ans": "灾区",
+     "opts": [
+      "灾区",
+      "灾害",
+      "火灾",
+      "受灾"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "金",
+   "py": "jīn",
+   "en": "gold; money",
+   "words": [
+    [
+     "基金",
+     "基",
+     "base",
+     "金",
+     "gold"
+    ],
+    [
+     "金额",
+     "金",
+     "gold",
+     "额",
+     "amount"
+    ],
+    [
+     "金牌",
+     "金",
+     "gold",
+     "牌",
+     "medal"
+    ],
+    [
+     "金钱",
+     "金",
+     "gold",
+     "钱",
+     "money"
+    ],
+    [
+     "金融",
+     "金",
+     "gold",
+     "融",
+     "melt"
+    ],
+    [
+     "金属",
+     "金",
+     "gold",
+     "属",
+     "belong to"
+    ],
+    [
+     "金子",
+     "金",
+     "gold",
+     "子",
+     "(ending)"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "她游得最快，得了一块___。",
+     "en": "She swam the fastest and won a gold medal.",
+     "ans": "金牌",
+     "opts": [
+      "金牌",
+      "金属",
+      "金融",
+      "基金"
+     ]
+    },
+    {
+     "zh": "付款以前，再检查一下___。",
+     "en": "Before you pay, check the amount once more.",
+     "ans": "金额",
+     "opts": [
+      "金额",
+      "金子",
+      "金属",
+      "金牌"
+     ]
+    },
+    {
+     "zh": "他在银行工作，对___很熟悉。",
+     "en": "He works in a bank and knows finance very well.",
+     "ans": "金融",
+     "opts": [
+      "金融",
+      "金牌",
+      "金属",
+      "金子"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "精",
+   "py": "jīng",
+   "en": "fine; refined; skilled",
+   "words": [
+    [
+     "精美",
+     "精",
+     "refined",
+     "美",
+     "beautiful"
+    ],
+    [
+     "精确",
+     "精",
+     "refined",
+     "确",
+     "exact"
+    ],
+    [
+     "精通",
+     "精",
+     "refined",
+     "通",
+     "know well"
+    ],
+    [
+     "精心",
+     "精",
+     "refined",
+     "心",
+     "heart"
+    ],
+    [
+     "精致",
+     "精",
+     "refined",
+     "致",
+     "delicate"
+    ],
+    [
+     "精准",
+     "精",
+     "refined",
+     "准",
+     "accurate"
+    ],
+    [
+     "酒精",
+     "酒",
+     "alcohol",
+     "精",
+     "essence"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "她___三门外语，可以当翻译。",
+     "en": "She is proficient in three foreign languages and can work as a translator.",
+     "ans": "精通",
+     "opts": [
+      "精通",
+      "精确",
+      "酒精",
+      "精美"
+     ]
+    },
+    {
+     "zh": "为了他的生日，妈妈___准备了很多菜。",
+     "en": "For his birthday, Mum prepared many dishes with great care.",
+     "ans": "精心",
+     "opts": [
+      "精心",
+      "精通",
+      "精确",
+      "酒精"
+     ]
+    },
+    {
+     "zh": "护士用___给他的手消毒。",
+     "en": "The nurse disinfected his hand with alcohol.",
+     "ans": "酒精",
+     "opts": [
+      "酒精",
+      "精美",
+      "精心",
+      "精致"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "转",
+   "py": "zhuǎn",
+   "en": "to turn; to change",
+   "words": [
+    [
+     "旋转",
+     "旋",
+     "spin",
+     "转",
+     "turn"
+    ],
+    [
+     "转换",
+     "转",
+     "turn",
+     "换",
+     "change"
+    ],
+    [
+     "转交",
+     "转",
+     "turn",
+     "交",
+     "exchange"
+    ],
+    [
+     "转让",
+     "转",
+     "turn",
+     "让",
+     "let"
+    ],
+    [
+     "转身",
+     "转",
+     "turn",
+     "身",
+     "self"
+    ],
+    [
+     "转移",
+     "转",
+     "turn",
+     "移",
+     "shift"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "我见不到她，请把这封信___给她。",
+     "en": "I can't see her; please pass this letter on to her.",
+     "ans": "转交",
+     "opts": [
+      "转交",
+      "转身",
+      "旋转",
+      "转换"
+     ]
+    },
+    {
+     "zh": "他什么也没说，___就走了。",
+     "en": "He said nothing, turned round and left.",
+     "ans": "转身",
+     "opts": [
+      "转身",
+      "转让",
+      "转交",
+      "转换"
+     ]
+    },
+    {
+     "zh": "店主要回老家，所以想把店___给别人。",
+     "en": "The shop owner is going back to his hometown, so he wants to transfer the shop to someone else.",
+     "ans": "转让",
+     "opts": [
+      "转让",
+      "转身",
+      "旋转",
+      "转动"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "示",
+   "py": "shì",
+   "en": "to show",
+   "words": [
+    [
+     "暗示",
+     "暗",
+     "secretly",
+     "示",
+     "show"
+    ],
+    [
+     "出示",
+     "出",
+     "out",
+     "示",
+     "show"
+    ],
+    [
+     "启示",
+     "启",
+     "open",
+     "示",
+     "show"
+    ],
+    [
+     "示范",
+     "示",
+     "show",
+     "范",
+     "model"
+    ],
+    [
+     "提示",
+     "提",
+     "bring up",
+     "示",
+     "show"
+    ],
+    [
+     "指示",
+     "指",
+     "point",
+     "示",
+     "show"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "进门的时候，请___学生证。",
+     "en": "Please show your student card when you come in.",
+     "ans": "出示",
+     "opts": [
+      "出示",
+      "暗示",
+      "示范",
+      "启示"
+     ]
+    },
+    {
+     "zh": "老师先给大家___怎么做，我们再做。",
+     "en": "The teacher first demonstrates how to do it, and then we do it.",
+     "ans": "示范",
+     "opts": [
+      "示范",
+      "出示",
+      "启示",
+      "暗示"
+     ]
+    },
+    {
+     "zh": "她一直看手表，好像在___我该走了。",
+     "en": "She kept looking at her watch, as if hinting that I should go.",
+     "ans": "暗示",
+     "opts": [
+      "暗示",
+      "出示",
+      "示范",
+      "启示"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "能",
+   "py": "néng",
+   "en": "can; energy",
+   "words": [
+    [
+     "本能",
+     "本",
+     "inborn",
+     "能",
+     "can"
+    ],
+    [
+     "才能",
+     "才",
+     "talent",
+     "能",
+     "can"
+    ],
+    [
+     "节能",
+     "节",
+     "save",
+     "能",
+     "can"
+    ],
+    [
+     "能量",
+     "能",
+     "can",
+     "量",
+     "measure"
+    ],
+    [
+     "能源",
+     "能",
+     "can",
+     "源",
+     "source"
+    ],
+    [
+     "性能",
+     "性",
+     "nature",
+     "能",
+     "can"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "新汽车的___比旧的好得多。",
+     "en": "The new car's performance is much better than the old one's.",
+     "ans": "性能",
+     "opts": [
+      "性能",
+      "才能",
+      "本能",
+      "能源"
+     ]
+    },
+    {
+     "zh": "风和太阳都是干净的___。",
+     "en": "Wind and sun are both clean sources of energy.",
+     "ans": "能源",
+     "opts": [
+      "能源",
+      "才能",
+      "性能",
+      "本能"
+     ]
+    },
+    {
+     "zh": "这种灯很___，用电很少。",
+     "en": "This lamp is very energy-saving and uses very little electricity.",
+     "ans": "节能",
+     "opts": [
+      "节能",
+      "本能",
+      "能量",
+      "才能"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "击",
+   "py": "jī",
+   "en": "to hit; to strike",
+   "words": [
+    [
+     "冲击",
+     "冲",
+     "rush",
+     "击",
+     "strike"
+    ],
+    [
+     "打击",
+     "打",
+     "hit",
+     "击",
+     "strike"
+    ],
+    [
+     "点击",
+     "点",
+     "tap",
+     "击",
+     "strike"
+    ],
+    [
+     "攻击",
+     "攻",
+     "attack",
+     "击",
+     "strike"
+    ],
+    [
+     "击败",
+     "击",
+     "strike",
+     "败",
+     "defeat"
+    ],
+    [
+     "射击",
+     "射",
+     "shoot",
+     "击",
+     "strike"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "我们队以二比零___了去年的冠军。",
+     "en": "Our team beat last year's champions two to zero.",
+     "ans": "击败",
+     "opts": [
+      "击败",
+      "点击",
+      "射击",
+      "冲击"
+     ]
+    },
+    {
+     "zh": "___这个链接，就能看到视频。",
+     "en": "Click this link and you can see the video.",
+     "ans": "点击",
+     "opts": [
+      "点击",
+      "攻击",
+      "击败",
+      "射击"
+     ]
+    },
+    {
+     "zh": "狗如果害怕，可能会___人。",
+     "en": "If a dog is afraid, it may attack people.",
+     "ans": "攻击",
+     "opts": [
+      "攻击",
+      "点击",
+      "冲击",
+      "射击"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "选",
+   "py": "xuǎn",
+   "en": "to choose",
+   "words": [
+    [
+     "当选",
+     "当",
+     "become",
+     "选",
+     "choose"
+    ],
+    [
+     "评选",
+     "评",
+     "judge",
+     "选",
+     "choose"
+    ],
+    [
+     "入选",
+     "入",
+     "enter",
+     "选",
+     "choose"
+    ],
+    [
+     "筛选",
+     "筛",
+     "sieve",
+     "选",
+     "choose"
+    ],
+    [
+     "选拔",
+     "选",
+     "choose",
+     "拔",
+     "pull out"
+    ],
+    [
+     "选修",
+     "选",
+     "choose",
+     "修",
+     "study"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "除了必修课，我还___了两门课。",
+     "en": "Besides the compulsory courses, I also took two optional ones.",
+     "ans": "选修",
+     "opts": [
+      "选修",
+      "当选",
+      "评选",
+      "入选"
+     ]
+    },
+    {
+     "zh": "他踢得很好，终于___了国家队。",
+     "en": "He plays very well and was finally chosen for the national team.",
+     "ans": "入选",
+     "opts": [
+      "入选",
+      "筛选",
+      "选修",
+      "评选"
+     ]
+    },
+    {
+     "zh": "大家每年___一次“最受欢迎的老师”。",
+     "en": "Once a year, everyone votes for the \"most popular teacher\".",
+     "ans": "评选",
+     "opts": [
+      "评选",
+      "当选",
+      "选修",
+      "入选"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "取",
+   "py": "qǔ",
+   "en": "to take; to get",
+   "words": [
+    [
+     "夺取",
+     "夺",
+     "seize",
+     "取",
+     "take"
+    ],
+    [
+     "取代",
+     "取",
+     "take",
+     "代",
+     "replace"
+    ],
+    [
+     "收取",
+     "收",
+     "receive",
+     "取",
+     "take"
+    ],
+    [
+     "提取",
+     "提",
+     "draw out",
+     "取",
+     "take"
+    ],
+    [
+     "听取",
+     "听",
+     "listen",
+     "取",
+     "take"
+    ],
+    [
+     "吸取",
+     "吸",
+     "suck in",
+     "取",
+     "take"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "电子书能完全___纸书吗？",
+     "en": "Can e-books completely replace paper books?",
+     "ans": "取代",
+     "opts": [
+      "取代",
+      "吸取",
+      "提取",
+      "听取"
+     ]
+    },
+    {
+     "zh": "我们应该从失败中___教训。",
+     "en": "We should draw lessons from failure.",
+     "ans": "吸取",
+     "opts": [
+      "吸取",
+      "取代",
+      "收取",
+      "夺取"
+     ]
+    },
+    {
+     "zh": "银行每个月___十元管理费。",
+     "en": "The bank charges a management fee of ten yuan every month.",
+     "ans": "收取",
+     "opts": [
+      "收取",
+      "听取",
+      "取代",
+      "吸取"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "光",
+   "py": "guāng",
+   "en": "light; scenery",
+   "words": [
+    [
+     "发光",
+     "发",
+     "send out",
+     "光",
+     "light"
+    ],
+    [
+     "风光",
+     "风",
+     "scenery",
+     "光",
+     "sight"
+    ],
+    [
+     "观光",
+     "观",
+     "view",
+     "光",
+     "sight"
+    ],
+    [
+     "时光",
+     "时",
+     "time",
+     "光",
+     "light"
+    ],
+    [
+     "眼光",
+     "眼",
+     "eye",
+     "光",
+     "light"
+    ],
+    [
+     "月光",
+     "月",
+     "moon",
+     "光",
+     "light"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "今天晚上___很亮，不用开灯。",
+     "en": "The moonlight is bright this evening; there is no need to turn on the light.",
+     "ans": "月光",
+     "opts": [
+      "月光",
+      "眼光",
+      "时光",
+      "观光"
+     ]
+    },
+    {
+     "zh": "你买的衣服都很好看，真有___。",
+     "en": "The clothes you buy all look great; you really have good taste.",
+     "ans": "眼光",
+     "opts": [
+      "眼光",
+      "风光",
+      "月光",
+      "发光"
+     ]
+    },
+    {
+     "zh": "我们常常想起在大学的美好___。",
+     "en": "We often think of the good times at university.",
+     "ans": "时光",
+     "opts": [
+      "时光",
+      "眼光",
+      "月光",
+      "观光"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "收",
+   "py": "shōu",
+   "en": "to receive; to collect",
+   "words": [
+    [
+     "丰收",
+     "丰",
+     "plentiful",
+     "收",
+     "receive"
+    ],
+    [
+     "收藏",
+     "收",
+     "receive",
+     "藏",
+     "store"
+    ],
+    [
+     "收购",
+     "收",
+     "receive",
+     "购",
+     "buy"
+    ],
+    [
+     "收取",
+     "收",
+     "receive",
+     "取",
+     "take"
+    ],
+    [
+     "收益",
+     "收",
+     "take in",
+     "益",
+     "benefit"
+    ],
+    [
+     "招收",
+     "招",
+     "recruit",
+     "收",
+     "receive"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "今年雨水好，农民又___了。",
+     "en": "The rain was good this year, and the farmers had a good harvest again.",
+     "ans": "丰收",
+     "opts": [
+      "丰收",
+      "收藏",
+      "收购",
+      "收取"
+     ]
+    },
+    {
+     "zh": "爸爸喜欢___老地图，已经有一百多张了。",
+     "en": "Dad likes to collect old maps; he already has more than one hundred.",
+     "ans": "收藏",
+     "opts": [
+      "收藏",
+      "收购",
+      "招收",
+      "丰收"
+     ]
+    },
+    {
+     "zh": "那家小公司被一个大集团___了。",
+     "en": "That small company was acquired by a big group.",
+     "ans": "收购",
+     "opts": [
+      "收购",
+      "招收",
+      "丰收",
+      "收取"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "认",
+   "py": "rèn",
+   "en": "to recognise; to admit",
+   "words": [
+    [
+     "公认",
+     "公",
+     "public",
+     "认",
+     "recognise"
+    ],
+    [
+     "认错",
+     "认",
+     "recognise",
+     "错",
+     "mistake"
+    ],
+    [
+     "认定",
+     "认",
+     "recognise",
+     "定",
+     "fix"
+    ],
+    [
+     "认可",
+     "认",
+     "recognise",
+     "可",
+     "able"
+    ],
+    [
+     "认同",
+     "认",
+     "recognise",
+     "同",
+     "same"
+    ],
+    [
+     "认知",
+     "认",
+     "recognise",
+     "知",
+     "know"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "他知道自己错了，主动向我___。",
+     "en": "He knew he was wrong and admitted it to me on his own.",
+     "ans": "认错",
+     "opts": [
+      "认错",
+      "认可",
+      "认知",
+      "认定"
+     ]
+    },
+    {
+     "zh": "经过努力，他的工作得到了大家的___。",
+     "en": "Through hard work, he won everyone's approval for his work.",
+     "ans": "认可",
+     "opts": [
+      "认可",
+      "认错",
+      "认知",
+      "认定"
+     ]
+    },
+    {
+     "zh": "她是大家___的好医生。",
+     "en": "She is a good doctor; everyone recognises it.",
+     "ans": "公认",
+     "opts": [
+      "公认",
+      "认错",
+      "认知",
+      "认定"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "解",
+   "py": "jiě",
+   "en": "to untie; to explain",
+   "words": [
+    [
+     "讲解",
+     "讲",
+     "talk",
+     "解",
+     "explain"
+    ],
+    [
+     "解答",
+     "解",
+     "explain",
+     "答",
+     "answer"
+    ],
+    [
+     "解读",
+     "解",
+     "explain",
+     "读",
+     "read"
+    ],
+    [
+     "解放",
+     "解",
+     "free",
+     "放",
+     "let go"
+    ],
+    [
+     "解说",
+     "解",
+     "explain",
+     "说",
+     "speak"
+    ],
+    [
+     "误解",
+     "误",
+     "mistake",
+     "解",
+     "understand"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "你___了，我不是这个意思。",
+     "en": "You misunderstood; that is not what I meant.",
+     "ans": "误解",
+     "opts": [
+      "误解",
+      "解答",
+      "解放",
+      "讲解"
+     ]
+    },
+    {
+     "zh": "有问题可以问老师，她会为你___。",
+     "en": "If you have a question, ask the teacher; she will answer it for you.",
+     "ans": "解答",
+     "opts": [
+      "解答",
+      "误解",
+      "解放",
+      "解说"
+     ]
+    },
+    {
+     "zh": "洗衣机把人们从家务中___出来。",
+     "en": "The washing machine has freed people from housework.",
+     "ans": "解放",
+     "opts": [
+      "解放",
+      "解答",
+      "误解",
+      "解读"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "热",
+   "py": "rè",
+   "en": "hot; popular",
+   "words": [
+    [
+     "热点",
+     "热",
+     "hot",
+     "点",
+     "point"
+    ],
+    [
+     "热度",
+     "热",
+     "hot",
+     "度",
+     "degree"
+    ],
+    [
+     "热门",
+     "热",
+     "hot",
+     "门",
+     "door"
+    ],
+    [
+     "热线",
+     "热",
+     "hot",
+     "线",
+     "line"
+    ],
+    [
+     "热议",
+     "热",
+     "hot",
+     "议",
+     "discuss"
+    ],
+    [
+     "炎热",
+     "炎",
+     "burning",
+     "热",
+     "hot"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "有问题请打我们的服务___。",
+     "en": "If you have a question, please call our service hotline.",
+     "ans": "热线",
+     "opts": [
+      "热线",
+      "热度",
+      "炎热",
+      "热议"
+     ]
+    },
+    {
+     "zh": "现在计算机专业很___，很多人想学。",
+     "en": "Computer science is a popular major now, and many people want to study it.",
+     "ans": "热门",
+     "opts": [
+      "热门",
+      "炎热",
+      "热线",
+      "热议"
+     ]
+    },
+    {
+     "zh": "夏天天气___，要多喝水。",
+     "en": "The weather is scorching in summer, so drink more water.",
+     "ans": "炎热",
+     "opts": [
+      "炎热",
+      "热门",
+      "热点",
+      "热线"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "剧",
+   "py": "jù",
+   "en": "play; drama; severe",
+   "words": [
+    [
+     "悲剧",
+     "悲",
+     "sad",
+     "剧",
+     "drama"
+    ],
+    [
+     "加剧",
+     "加",
+     "add",
+     "剧",
+     "drama"
+    ],
+    [
+     "剧本",
+     "剧",
+     "drama",
+     "本",
+     "book"
+    ],
+    [
+     "剧烈",
+     "剧",
+     "drama",
+     "烈",
+     "fierce"
+    ],
+    [
+     "喜剧",
+     "喜",
+     "happy",
+     "剧",
+     "drama"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "这部___太好笑了，我笑得肚子疼。",
+     "en": "This comedy is so funny that my stomach hurts from laughing.",
+     "ans": "喜剧",
+     "opts": [
+      "喜剧",
+      "悲剧",
+      "剧烈",
+      "加剧"
+     ]
+    },
+    {
+     "zh": "医生说，他一个月内不能做___运动。",
+     "en": "The doctor said he can't do strenuous exercise for a month.",
+     "ans": "剧烈",
+     "opts": [
+      "剧烈",
+      "喜剧",
+      "剧本",
+      "悲剧"
+     ]
+    },
+    {
+     "zh": "垃圾太多，环境污染还在___。",
+     "en": "There is too much rubbish, and pollution is still getting worse.",
+     "ans": "加剧",
+     "opts": [
+      "加剧",
+      "剧本",
+      "剧烈",
+      "喜剧"
+     ]
+    }
+   ]
+  },
+  {
+   "hub": "命",
+   "py": "mìng",
+   "en": "life; order",
+   "words": [
+    [
+     "革命",
+     "革",
+     "reform",
+     "命",
+     "life"
+    ],
+    [
+     "救命",
+     "救",
+     "save",
+     "命",
+     "life"
+    ],
+    [
+     "命令",
+     "命",
+     "order",
+     "令",
+     "order"
+    ],
+    [
+     "命名",
+     "命",
+     "give",
+     "名",
+     "name"
+    ],
+    [
+     "寿命",
+     "寿",
+     "lifespan",
+     "命",
+     "life"
+    ]
+   ],
+   "gaps": [
+    {
+     "zh": "听到有人喊“___”，他马上跳进河里。",
+     "en": "Hearing someone shout \"Help!\", he jumped into the river at once.",
+     "ans": "救命",
+     "opts": [
+      "救命",
+      "革命",
+      "命名",
+      "寿命"
+     ]
+    },
+    {
+     "zh": "这种灯的___很长，可以用十年。",
+     "en": "The life of this lamp is long; it can be used for ten years.",
+     "ans": "寿命",
+     "opts": [
+      "寿命",
+      "命令",
+      "革命",
+      "救命"
+     ]
+    },
+    {
+     "zh": "士兵接到___，立刻出发了。",
+     "en": "The soldiers received the order and set out at once.",
+     "ans": "命令",
+     "opts": [
+      "命令",
+      "寿命",
+      "命名",
+      "救命"
+     ]
+    }
+   ]
+  }
+ ],
+ "extends": [
+  {
+   "hub": "放",
+   "words": [
+    [
+     "摆放",
+     "摆",
+     "put",
+     "放",
+     "let go"
+    ],
+    [
+     "发放",
+     "发",
+     "send out",
+     "放",
+     "let go"
+    ],
+    [
+     "放大",
+     "放",
+     "make",
+     "大",
+     "big"
+    ],
+    [
+     "放飞",
+     "放",
+     "let go",
+     "飞",
+     "fly"
+    ],
+    [
+     "解放",
+     "解",
+     "free",
+     "放",
+     "let go"
+    ],
+    [
+     "排放",
+     "排",
+     "drain",
+     "放",
+     "let go"
+    ],
+    [
+     "释放",
+     "释",
+     "explain",
+     "放",
+     "let go"
+    ]
+   ]
+  },
+  {
+   "hub": "年",
+   "words": [
+    [
+     "拜年",
+     "拜",
+     "bow",
+     "年",
+     "year"
+    ],
+    [
+     "常年",
+     "常",
+     "usual",
+     "年",
+     "year"
+    ],
+    [
+     "历年",
+     "历",
+     "past",
+     "年",
+     "year"
+    ],
+    [
+     "年度",
+     "年",
+     "year",
+     "度",
+     "(period)"
+    ],
+    [
+     "年终",
+     "年",
+     "year",
+     "终",
+     "end"
+    ],
+    [
+     "往年",
+     "往",
+     "go",
+     "年",
+     "year"
+    ]
+   ]
+  },
+  {
+   "hub": "保",
+   "words": [
+    [
+     "保管",
+     "保",
+     "protect",
+     "管",
+     "look after"
+    ],
+    [
+     "保健",
+     "保",
+     "protect",
+     "健",
+     "healthy"
+    ],
+    [
+     "保暖",
+     "保",
+     "protect",
+     "暖",
+     "warm"
+    ],
+    [
+     "保修",
+     "保",
+     "protect",
+     "修",
+     "repair"
+    ],
+    [
+     "保障",
+     "保",
+     "protect",
+     "障",
+     "block"
+    ]
+   ]
+  },
+  {
+   "hub": "发",
+   "words": [
+    [
+     "爆发",
+     "爆",
+     "burst",
+     "发",
+     "send out"
+    ],
+    [
+     "发病",
+     "发",
+     "develop",
+     "病",
+     "illness"
+    ],
+    [
+     "发愁",
+     "发",
+     "begin to",
+     "愁",
+     "worry"
+    ],
+    [
+     "发电",
+     "发",
+     "send out",
+     "电",
+     "electricity"
+    ],
+    [
+     "发动",
+     "发",
+     "start",
+     "动",
+     "move"
+    ],
+    [
+     "发放",
+     "发",
+     "send out",
+     "放",
+     "let go"
+    ],
+    [
+     "发光",
+     "发",
+     "send out",
+     "光",
+     "light"
+    ],
+    [
+     "发票",
+     "发",
+     "issue",
+     "票",
+     "ticket"
+    ],
+    [
+     "发行",
+     "发",
+     "send out",
+     "行",
+     "go out"
+    ],
+    [
+     "发炎",
+     "发",
+     "develop",
+     "炎",
+     "burning"
+    ],
+    [
+     "发育",
+     "发",
+     "develop",
+     "育",
+     "raise"
+    ],
+    [
+     "激发",
+     "激",
+     "stir",
+     "发",
+     "send out"
+    ],
+    [
+     "启发",
+     "启",
+     "open",
+     "发",
+     "send out"
+    ],
+    [
+     "散发",
+     "散",
+     "scatter",
+     "发",
+     "send out"
+    ],
+    [
+     "突发",
+     "突",
+     "sudden",
+     "发",
+     "send out"
+    ],
+    [
+     "引发",
+     "引",
+     "draw",
+     "发",
+     "send out"
+    ]
+   ]
+  },
+  {
+   "hub": "力",
+   "words": [
+    [
+     "暴力",
+     "暴",
+     "violent",
+     "力",
+     "power"
+    ],
+    [
+     "出力",
+     "出",
+     "out",
+     "力",
+     "power"
+    ],
+    [
+     "电力",
+     "电",
+     "electricity",
+     "力",
+     "power"
+    ],
+    [
+     "动力",
+     "动",
+     "move",
+     "力",
+     "power"
+    ],
+    [
+     "风力",
+     "风",
+     "wind",
+     "力",
+     "power"
+    ],
+    [
+     "活力",
+     "活",
+     "lively",
+     "力",
+     "power"
+    ],
+    [
+     "力度",
+     "力",
+     "power",
+     "度",
+     "degree"
+    ],
+    [
+     "潜力",
+     "潜",
+     "hidden",
+     "力",
+     "power"
+    ],
+    [
+     "权力",
+     "权",
+     "power",
+     "力",
+     "power"
+    ],
+    [
+     "势力",
+     "势",
+     "force",
+     "力",
+     "power"
+    ],
+    [
+     "视力",
+     "视",
+     "vision",
+     "力",
+     "power"
+    ],
+    [
+     "智力",
+     "智",
+     "wisdom",
+     "力",
+     "power"
+    ]
+   ]
+  },
+  {
+   "hub": "观",
+   "words": [
+    [
+     "悲观",
+     "悲",
+     "sad",
+     "观",
+     "view"
+    ],
+    [
+     "观光",
+     "观",
+     "view",
+     "光",
+     "sight"
+    ],
+    [
+     "观赏",
+     "观",
+     "view",
+     "赏",
+     "enjoy"
+    ],
+    [
+     "景观",
+     "景",
+     "scene",
+     "观",
+     "view"
+    ],
+    [
+     "美观",
+     "美",
+     "beautiful",
+     "观",
+     "view"
+    ]
+   ]
+  },
+  {
+   "hub": "动",
+   "words": [
+    [
+     "被动",
+     "被",
+     "passive",
+     "动",
+     "move"
+    ],
+    [
+     "冲动",
+     "冲",
+     "rush",
+     "动",
+     "move"
+    ],
+    [
+     "打动",
+     "打",
+     "touch",
+     "动",
+     "move"
+    ],
+    [
+     "调动",
+     "调",
+     "adjust",
+     "动",
+     "move"
+    ],
+    [
+     "动机",
+     "动",
+     "move",
+     "机",
+     "cause"
+    ],
+    [
+     "动力",
+     "动",
+     "move",
+     "力",
+     "power"
+    ],
+    [
+     "动漫",
+     "动",
+     "move",
+     "漫",
+     "(comics)"
+    ],
+    [
+     "动态",
+     "动",
+     "move",
+     "态",
+     "state"
+    ],
+    [
+     "动听",
+     "动",
+     "move",
+     "听",
+     "listen"
+    ],
+    [
+     "发动",
+     "发",
+     "start",
+     "动",
+     "move"
+    ],
+    [
+     "举动",
+     "举",
+     "raise",
+     "动",
+     "move"
+    ],
+    [
+     "流动",
+     "流",
+     "flow",
+     "动",
+     "move"
+    ],
+    [
+     "启动",
+     "启",
+     "open",
+     "动",
+     "move"
+    ],
+    [
+     "转动",
+     "转",
+     "turn",
+     "动",
+     "move"
+    ]
+   ]
+  },
+  {
+   "hub": "心",
+   "words": [
+    [
+     "背心",
+     "背",
+     "back",
+     "心",
+     "heart"
+    ],
+    [
+     "恶心",
+     "恶",
+     "bad",
+     "心",
+     "heart"
+    ],
+    [
+     "核心",
+     "核",
+     "core",
+     "心",
+     "heart"
+    ],
+    [
+     "灰心",
+     "灰",
+     "ash",
+     "心",
+     "heart"
+    ],
+    [
+     "精心",
+     "精",
+     "refined",
+     "心",
+     "heart"
+    ],
+    [
+     "身心",
+     "身",
+     "self",
+     "心",
+     "heart"
+    ],
+    [
+     "心爱",
+     "心",
+     "heart",
+     "爱",
+     "love"
+    ],
+    [
+     "心底",
+     "心",
+     "heart",
+     "底",
+     "bottom"
+    ],
+    [
+     "心灵",
+     "心",
+     "heart",
+     "灵",
+     "spirit"
+    ],
+    [
+     "心目",
+     "心",
+     "heart",
+     "目",
+     "item"
+    ],
+    [
+     "心疼",
+     "心",
+     "heart",
+     "疼",
+     "ache"
+    ],
+    [
+     "心愿",
+     "心",
+     "heart",
+     "愿",
+     "wish"
+    ],
+    [
+     "心脏",
+     "心",
+     "heart",
+     "脏",
+     "organ"
+    ],
+    [
+     "用心",
+     "用",
+     "use",
+     "心",
+     "heart"
+    ],
+    [
+     "重心",
+     "重",
+     "heavy",
+     "心",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "hub": "用",
+   "words": [
+    [
+     "备用",
+     "备",
+     "prepare",
+     "用",
+     "use"
+    ],
+    [
+     "服用",
+     "服",
+     "take (medicine)",
+     "用",
+     "use"
+    ],
+    [
+     "录用",
+     "录",
+     "record",
+     "用",
+     "use"
+    ],
+    [
+     "通用",
+     "通",
+     "through",
+     "用",
+     "use"
+    ],
+    [
+     "用餐",
+     "用",
+     "use",
+     "餐",
+     "meal"
+    ],
+    [
+     "用处",
+     "用",
+     "use",
+     "处",
+     "place"
+    ],
+    [
+     "用功",
+     "用",
+     "use",
+     "功",
+     "effort"
+    ],
+    [
+     "用人",
+     "用",
+     "use",
+     "人",
+     "person"
+    ],
+    [
+     "用心",
+     "用",
+     "use",
+     "心",
+     "heart"
+    ],
+    [
+     "专用",
+     "专",
+     "special",
+     "用",
+     "use"
+    ]
+   ]
+  },
+  {
+   "hub": "方",
+   "words": [
+    [
+     "比方",
+     "比",
+     "compare",
+     "方",
+     "example"
+    ],
+    [
+     "大方",
+     "大",
+     "big",
+     "方",
+     "manner"
+    ],
+    [
+     "方位",
+     "方",
+     "direction",
+     "位",
+     "position"
+    ],
+    [
+     "方言",
+     "方",
+     "direction",
+     "言",
+     "speech"
+    ],
+    [
+     "官方",
+     "官",
+     "official",
+     "方",
+     "side"
+    ],
+    [
+     "平方",
+     "平",
+     "level",
+     "方",
+     "square"
+    ],
+    [
+     "远方",
+     "远",
+     "far",
+     "方",
+     "direction"
+    ]
+   ]
+  },
+  {
+   "hub": "地",
+   "words": [
+    [
+     "遍地",
+     "遍",
+     "all over",
+     "地",
+     "ground"
+    ],
+    [
+     "产地",
+     "产",
+     "produce",
+     "地",
+     "ground"
+    ],
+    [
+     "场地",
+     "场",
+     "place",
+     "地",
+     "ground"
+    ],
+    [
+     "大地",
+     "大",
+     "big",
+     "地",
+     "ground"
+    ],
+    [
+     "地道",
+     "地",
+     "ground",
+     "道",
+     "(genuine)"
+    ],
+    [
+     "地形",
+     "地",
+     "ground",
+     "形",
+     "shape"
+    ],
+    [
+     "地域",
+     "地",
+     "ground",
+     "域",
+     "region"
+    ],
+    [
+     "地质",
+     "地",
+     "ground",
+     "质",
+     "quality"
+    ],
+    [
+     "工地",
+     "工",
+     "work",
+     "地",
+     "ground"
+    ],
+    [
+     "基地",
+     "基",
+     "base",
+     "地",
+     "ground"
+    ],
+    [
+     "空地",
+     "空",
+     "empty",
+     "地",
+     "ground"
+    ],
+    [
+     "落地",
+     "落",
+     "fall",
+     "地",
+     "ground"
+    ],
+    [
+     "特地",
+     "特",
+     "special",
+     "地",
+     "(-ly)"
+    ],
+    [
+     "种地",
+     "种",
+     "plant",
+     "地",
+     "ground"
+    ]
+   ]
+  },
+  {
+   "hub": "子",
+   "words": [
+    [
+     "脖子",
+     "脖",
+     "neck",
+     "子",
+     "(ending)"
+    ],
+    [
+     "稿子",
+     "稿",
+     "draft",
+     "子",
+     "(ending)"
+    ],
+    [
+     "胡子",
+     "胡",
+     "beard",
+     "子",
+     "(ending)"
+    ],
+    [
+     "金子",
+     "金",
+     "gold",
+     "子",
+     "(ending)"
+    ],
+    [
+     "轮子",
+     "轮",
+     "wheel",
+     "子",
+     "(ending)"
+    ],
+    [
+     "面子",
+     "面",
+     "face",
+     "子",
+     "(ending)"
+    ],
+    [
+     "脑子",
+     "脑",
+     "brain",
+     "子",
+     "(ending)"
+    ],
+    [
+     "骗子",
+     "骗",
+     "cheat",
+     "子",
+     "(ending)"
+    ],
+    [
+     "棋子",
+     "棋",
+     "chess",
+     "子",
+     "(ending)"
+    ],
+    [
+     "嗓子",
+     "嗓",
+     "voice",
+     "子",
+     "(ending)"
+    ],
+    [
+     "狮子",
+     "狮",
+     "lion",
+     "子",
+     "(ending)"
+    ],
+    [
+     "王子",
+     "王",
+     "king",
+     "子",
+     "(ending)"
+    ],
+    [
+     "袖子",
+     "袖",
+     "sleeve",
+     "子",
+     "(ending)"
+    ],
+    [
+     "影子",
+     "影",
+     "shadow",
+     "子",
+     "(ending)"
+    ],
+    [
+     "侄子",
+     "侄",
+     "brother's son",
+     "子",
+     "(ending)"
+    ],
+    [
+     "粽子",
+     "粽",
+     "sticky rice dumpling",
+     "子",
+     "(ending)"
+    ]
+   ]
+  },
+  {
+   "hub": "不",
+   "words": [
+    [
+     "不安",
+     "不",
+     "not",
+     "安",
+     "peace"
+    ],
+    [
+     "不曾",
+     "不",
+     "not",
+     "曾",
+     "once"
+    ],
+    [
+     "不成",
+     "不",
+     "not",
+     "成",
+     "become"
+    ],
+    [
+     "不得",
+     "不",
+     "not",
+     "得",
+     "get"
+    ],
+    [
+     "不顾",
+     "不",
+     "not",
+     "顾",
+     "care for"
+    ],
+    [
+     "不禁",
+     "不",
+     "not",
+     "禁",
+     "forbid"
+    ],
+    [
+     "不料",
+     "不",
+     "not",
+     "料",
+     "material"
+    ],
+    [
+     "不时",
+     "不",
+     "not",
+     "时",
+     "time"
+    ],
+    [
+     "不适",
+     "不",
+     "not",
+     "适",
+     "suitable"
+    ],
+    [
+     "不许",
+     "不",
+     "not",
+     "许",
+     "allow"
+    ],
+    [
+     "不宜",
+     "不",
+     "not",
+     "宜",
+     "suitable"
+    ],
+    [
+     "不已",
+     "不",
+     "not",
+     "已",
+     "already"
+    ],
+    [
+     "不止",
+     "不",
+     "not",
+     "止",
+     "stop"
+    ],
+    [
+     "毫不",
+     "毫",
+     "tiny bit",
+     "不",
+     "not"
+    ],
+    [
+     "好不",
+     "好",
+     "very",
+     "不",
+     "not"
+    ]
+   ]
+  },
+  {
+   "hub": "成",
+   "words": [
+    [
+     "不成",
+     "不",
+     "not",
+     "成",
+     "become"
+    ],
+    [
+     "成交",
+     "成",
+     "settle",
+     "交",
+     "exchange"
+    ],
+    [
+     "成效",
+     "成",
+     "become",
+     "效",
+     "effect"
+    ],
+    [
+     "成语",
+     "成",
+     "set",
+     "语",
+     "language"
+    ],
+    [
+     "合成",
+     "合",
+     "combine",
+     "成",
+     "become"
+    ],
+    [
+     "生成",
+     "生",
+     "produce",
+     "成",
+     "become"
+    ]
+   ]
+  },
+  {
+   "hub": "时",
+   "words": [
+    [
+     "不时",
+     "不",
+     "not",
+     "时",
+     "time"
+    ],
+    [
+     "定时",
+     "定",
+     "fix",
+     "时",
+     "time"
+    ],
+    [
+     "顿时",
+     "顿",
+     "pause",
+     "时",
+     "time"
+    ],
+    [
+     "过时",
+     "过",
+     "pass",
+     "时",
+     "time"
+    ],
+    [
+     "时光",
+     "时",
+     "time",
+     "光",
+     "light"
+    ],
+    [
+     "时机",
+     "时",
+     "time",
+     "机",
+     "chance"
+    ],
+    [
+     "时尚",
+     "时",
+     "time",
+     "尚",
+     "noble"
+    ],
+    [
+     "实时",
+     "实",
+     "real",
+     "时",
+     "time"
+    ],
+    [
+     "时速",
+     "时",
+     "time",
+     "速",
+     "speed"
+    ],
+    [
+     "一时",
+     "一",
+     "one",
+     "时",
+     "time"
+    ]
+   ]
+  },
+  {
+   "hub": "物",
+   "words": [
+    [
+     "财物",
+     "财",
+     "wealth",
+     "物",
+     "thing"
+    ],
+    [
+     "万物",
+     "万",
+     "ten thousand",
+     "物",
+     "thing"
+    ],
+    [
+     "文物",
+     "文",
+     "writing",
+     "物",
+     "thing"
+    ],
+    [
+     "物体",
+     "物",
+     "thing",
+     "体",
+     "body"
+    ]
+   ]
+  },
+  {
+   "hub": "量",
+   "words": [
+    [
+     "测量",
+     "测",
+     "measure",
+     "量",
+     "measure"
+    ],
+    [
+     "衡量",
+     "衡",
+     "weigh",
+     "量",
+     "measure"
+    ],
+    [
+     "流量",
+     "流",
+     "flow",
+     "量",
+     "measure"
+    ],
+    [
+     "能量",
+     "能",
+     "can",
+     "量",
+     "measure"
+    ],
+    [
+     "容量",
+     "容",
+     "appearance",
+     "量",
+     "measure"
+    ]
+   ]
+  },
+  {
+   "hub": "面",
+   "words": [
+    [
+     "层面",
+     "层",
+     "layer",
+     "面",
+     "face"
+    ],
+    [
+     "场面",
+     "场",
+     "place",
+     "面",
+     "face"
+    ],
+    [
+     "当面",
+     "当",
+     "at",
+     "面",
+     "face"
+    ],
+    [
+     "负面",
+     "负",
+     "negative",
+     "面",
+     "face"
+    ],
+    [
+     "海面",
+     "海",
+     "sea",
+     "面",
+     "face"
+    ],
+    [
+     "局面",
+     "局",
+     "situation",
+     "面",
+     "face"
+    ],
+    [
+     "路面",
+     "路",
+     "road",
+     "面",
+     "face"
+    ],
+    [
+     "面部",
+     "面",
+     "face",
+     "部",
+     "part"
+    ],
+    [
+     "面粉",
+     "面",
+     "face",
+     "粉",
+     "powder"
+    ],
+    [
+     "面子",
+     "面",
+     "face",
+     "子",
+     "(ending)"
+    ],
+    [
+     "片面",
+     "片",
+     "piece",
+     "面",
+     "face"
+    ],
+    [
+     "书面",
+     "书",
+     "book",
+     "面",
+     "face"
+    ],
+    [
+     "水面",
+     "水",
+     "water",
+     "面",
+     "face"
+    ],
+    [
+     "正面",
+     "正",
+     "upright",
+     "面",
+     "face"
+    ]
+   ]
+  },
+  {
+   "hub": "出",
+   "words": [
+    [
+     "产出",
+     "产",
+     "produce",
+     "出",
+     "out"
+    ],
+    [
+     "出场",
+     "出",
+     "out",
+     "场",
+     "place"
+    ],
+    [
+     "出境",
+     "出",
+     "out",
+     "境",
+     "border"
+    ],
+    [
+     "出力",
+     "出",
+     "out",
+     "力",
+     "power"
+    ],
+    [
+     "出名",
+     "出",
+     "out",
+     "名",
+     "fame"
+    ],
+    [
+     "出入",
+     "出",
+     "out",
+     "入",
+     "enter"
+    ],
+    [
+     "出示",
+     "出",
+     "out",
+     "示",
+     "show"
+    ],
+    [
+     "出游",
+     "出",
+     "out",
+     "游",
+     "travel"
+    ],
+    [
+     "出于",
+     "出",
+     "out",
+     "于",
+     "from"
+    ],
+    [
+     "杰出",
+     "杰",
+     "outstanding",
+     "出",
+     "out"
+    ],
+    [
+     "输出",
+     "输",
+     "transport",
+     "出",
+     "out"
+    ],
+    [
+     "支出",
+     "支",
+     "support",
+     "出",
+     "out"
+    ]
+   ]
+  },
+  {
+   "hub": "常",
+   "words": [
+    [
+     "常规",
+     "常",
+     "usual",
+     "规",
+     "rule"
+    ],
+    [
+     "常年",
+     "常",
+     "usual",
+     "年",
+     "year"
+    ],
+    [
+     "常温",
+     "常",
+     "usual",
+     "温",
+     "warm"
+    ],
+    [
+     "家常",
+     "家",
+     "family",
+     "常",
+     "usual"
+    ],
+    [
+     "异常",
+     "异",
+     "different",
+     "常",
+     "usual"
+    ]
+   ]
+  },
+  {
+   "hub": "场",
+   "words": [
+    [
+     "场次",
+     "场",
+     "place",
+     "次",
+     "time"
+    ],
+    [
+     "场地",
+     "场",
+     "place",
+     "地",
+     "ground"
+    ],
+    [
+     "场馆",
+     "场",
+     "place",
+     "馆",
+     "hall"
+    ],
+    [
+     "场合",
+     "场",
+     "place",
+     "合",
+     "combine"
+    ],
+    [
+     "场景",
+     "场",
+     "place",
+     "景",
+     "scene"
+    ],
+    [
+     "场面",
+     "场",
+     "place",
+     "面",
+     "face"
+    ],
+    [
+     "出场",
+     "出",
+     "out",
+     "场",
+     "place"
+    ],
+    [
+     "当场",
+     "当",
+     "at",
+     "场",
+     "place"
+    ],
+    [
+     "立场",
+     "立",
+     "stand",
+     "场",
+     "place"
+    ]
+   ]
+  },
+  {
+   "hub": "合",
+   "words": [
+    [
+     "场合",
+     "场",
+     "place",
+     "合",
+     "combine"
+    ],
+    [
+     "合并",
+     "合",
+     "combine",
+     "并",
+     "side by side"
+    ],
+    [
+     "合成",
+     "合",
+     "combine",
+     "成",
+     "become"
+    ],
+    [
+     "混合",
+     "混",
+     "mix",
+     "合",
+     "combine"
+    ],
+    [
+     "融合",
+     "融",
+     "melt",
+     "合",
+     "combine"
+    ]
+   ]
+  },
+  {
+   "hub": "家",
+   "words": [
+    [
+     "厂家",
+     "厂",
+     "factory",
+     "家",
+     "business"
+    ],
+    [
+     "家常",
+     "家",
+     "family",
+     "常",
+     "usual"
+    ],
+    [
+     "家居",
+     "家",
+     "family",
+     "居",
+     "stay"
+    ],
+    [
+     "家属",
+     "家",
+     "family",
+     "属",
+     "belong to"
+    ],
+    [
+     "家园",
+     "家",
+     "family",
+     "园",
+     "garden"
+    ],
+    [
+     "人家",
+     "人",
+     "person",
+     "家",
+     "household"
+    ]
+   ]
+  },
+  {
+   "hub": "通",
+   "words": [
+    [
+     "畅通",
+     "畅",
+     "smooth",
+     "通",
+     "through"
+    ],
+    [
+     "精通",
+     "精",
+     "refined",
+     "通",
+     "know well"
+    ],
+    [
+     "流通",
+     "流",
+     "flow",
+     "通",
+     "through"
+    ],
+    [
+     "通道",
+     "通",
+     "through",
+     "道",
+     "way"
+    ],
+    [
+     "通风",
+     "通",
+     "through",
+     "风",
+     "wind"
+    ],
+    [
+     "通话",
+     "通",
+     "connect",
+     "话",
+     "words"
+    ],
+    [
+     "通信",
+     "通",
+     "communicate",
+     "信",
+     "trust"
+    ],
+    [
+     "通讯",
+     "通",
+     "communicate",
+     "讯",
+     "message"
+    ],
+    [
+     "通用",
+     "通",
+     "through",
+     "用",
+     "use"
+    ]
+   ]
+  },
+  {
+   "hub": "代",
+   "words": [
+    [
+     "朝代",
+     "朝",
+     "dynasty",
+     "代",
+     "age"
+    ],
+    [
+     "代价",
+     "代",
+     "replace",
+     "价",
+     "price"
+    ],
+    [
+     "代理",
+     "代",
+     "replace",
+     "理",
+     "manage"
+    ],
+    [
+     "当代",
+     "当",
+     "at",
+     "代",
+     "age"
+    ],
+    [
+     "后代",
+     "后",
+     "after",
+     "代",
+     "generation"
+    ],
+    [
+     "取代",
+     "取",
+     "take",
+     "代",
+     "replace"
+    ]
+   ]
+  },
+  {
+   "hub": "流",
+   "words": [
+    [
+     "潮流",
+     "潮",
+     "tide",
+     "流",
+     "flow"
+    ],
+    [
+     "流程",
+     "流",
+     "flow",
+     "程",
+     "extent"
+    ],
+    [
+     "流动",
+     "流",
+     "flow",
+     "动",
+     "move"
+    ],
+    [
+     "流量",
+     "流",
+     "flow",
+     "量",
+     "measure"
+    ],
+    [
+     "流入",
+     "流",
+     "flow",
+     "入",
+     "enter"
+    ],
+    [
+     "流通",
+     "流",
+     "flow",
+     "通",
+     "through"
+    ],
+    [
+     "轮流",
+     "轮",
+     "wheel",
+     "流",
+     "flow"
+    ],
+    [
+     "水流",
+     "水",
+     "water",
+     "流",
+     "flow"
+    ],
+    [
+     "一流",
+     "一",
+     "one",
+     "流",
+     "flow"
+    ],
+    [
+     "主流",
+     "主",
+     "main",
+     "流",
+     "flow"
+    ]
+   ]
+  },
+  {
+   "hub": "现",
+   "words": [
+    [
+     "呈现",
+     "呈",
+     "show",
+     "现",
+     "appear"
+    ],
+    [
+     "现存",
+     "现",
+     "now",
+     "存",
+     "store"
+    ],
+    [
+     "现货",
+     "现",
+     "ready",
+     "货",
+     "goods"
+    ],
+    [
+     "涌现",
+     "涌",
+     "gush",
+     "现",
+     "appear"
+    ]
+   ]
+  },
+  {
+   "hub": "信",
+   "words": [
+    [
+     "诚信",
+     "诚",
+     "sincere",
+     "信",
+     "trust"
+    ],
+    [
+     "通信",
+     "通",
+     "communicate",
+     "信",
+     "trust"
+    ],
+    [
+     "信赖",
+     "信",
+     "trust",
+     "赖",
+     "rely on"
+    ],
+    [
+     "信念",
+     "信",
+     "trust",
+     "念",
+     "think of"
+    ]
+   ]
+  },
+  {
+   "hub": "有",
+   "words": [
+    [
+     "持有",
+     "持",
+     "hold",
+     "有",
+     "have"
+    ],
+    [
+     "有机",
+     "有",
+     "have",
+     "机",
+     "living thing"
+    ],
+    [
+     "有劲",
+     "有",
+     "have",
+     "劲",
+     "strength"
+    ],
+    [
+     "有序",
+     "有",
+     "have",
+     "序",
+     "order"
+    ],
+    [
+     "占有",
+     "占",
+     "occupy",
+     "有",
+     "have"
+    ]
+   ]
+  },
+  {
+   "hub": "实",
+   "words": [
+    [
+     "充实",
+     "充",
+     "fill",
+     "实",
+     "real"
+    ],
+    [
+     "结实",
+     "结",
+     "firm",
+     "实",
+     "real"
+    ],
+    [
+     "老实",
+     "老",
+     "always",
+     "实",
+     "real"
+    ],
+    [
+     "切实",
+     "切",
+     "cut",
+     "实",
+     "real"
+    ],
+    [
+     "实话",
+     "实",
+     "real",
+     "话",
+     "words"
+    ],
+    [
+     "实惠",
+     "实",
+     "real",
+     "惠",
+     "benefit"
+    ],
+    [
+     "实时",
+     "实",
+     "real",
+     "时",
+     "time"
+    ],
+    [
+     "实质",
+     "实",
+     "real",
+     "质",
+     "quality"
+    ],
+    [
+     "踏实",
+     "踏",
+     "step on",
+     "实",
+     "real"
+    ],
+    [
+     "证实",
+     "证",
+     "prove",
+     "实",
+     "real"
+    ]
+   ]
+  },
+  {
+   "hub": "过",
+   "words": [
+    [
+     "穿过",
+     "穿",
+     "go through",
+     "过",
+     "pass"
+    ],
+    [
+     "过渡",
+     "过",
+     "pass",
+     "渡",
+     "cross"
+    ],
+    [
+     "过后",
+     "过",
+     "pass",
+     "后",
+     "after"
+    ],
+    [
+     "过时",
+     "过",
+     "pass",
+     "时",
+     "time"
+    ],
+    [
+     "透过",
+     "透",
+     "pass through",
+     "过",
+     "pass"
+    ]
+   ]
+  },
+  {
+   "hub": "传",
+   "words": [
+    [
+     "传承",
+     "传",
+     "pass on",
+     "承",
+     "bear"
+    ],
+    [
+     "传达",
+     "传",
+     "pass on",
+     "达",
+     "reach"
+    ],
+    [
+     "传染",
+     "传",
+     "pass on",
+     "染",
+     "infect"
+    ],
+    [
+     "传授",
+     "传",
+     "pass on",
+     "授",
+     "give"
+    ],
+    [
+     "传输",
+     "传",
+     "pass on",
+     "输",
+     "transport"
+    ],
+    [
+     "传真",
+     "传",
+     "pass on",
+     "真",
+     "true copy"
+    ],
+    [
+     "相传",
+     "相",
+     "each other",
+     "传",
+     "pass on"
+    ],
+    [
+     "遗传",
+     "遗",
+     "hand down",
+     "传",
+     "pass on"
+    ]
+   ]
+  },
+  {
+   "hub": "大",
+   "words": [
+    [
+     "大臣",
+     "大",
+     "big",
+     "臣",
+     "minister"
+    ],
+    [
+     "大地",
+     "大",
+     "big",
+     "地",
+     "ground"
+    ],
+    [
+     "大都",
+     "大",
+     "big",
+     "都",
+     "all"
+    ],
+    [
+     "大方",
+     "大",
+     "big",
+     "方",
+     "manner"
+    ],
+    [
+     "大幅",
+     "大",
+     "big",
+     "幅",
+     "width"
+    ],
+    [
+     "大师",
+     "大",
+     "big",
+     "师",
+     "master"
+    ],
+    [
+     "大使",
+     "大",
+     "big",
+     "使",
+     "envoy"
+    ],
+    [
+     "大致",
+     "大",
+     "big",
+     "致",
+     "delicate"
+    ],
+    [
+     "放大",
+     "放",
+     "make",
+     "大",
+     "big"
+    ],
+    [
+     "宏大",
+     "宏",
+     "grand",
+     "大",
+     "big"
+    ],
+    [
+     "庞大",
+     "庞",
+     "huge",
+     "大",
+     "big"
+    ]
+   ]
+  },
+  {
+   "hub": "理",
+   "words": [
+    [
+     "代理",
+     "代",
+     "replace",
+     "理",
+     "manage"
+    ],
+    [
+     "理财",
+     "理",
+     "manage",
+     "财",
+     "wealth"
+    ],
+    [
+     "理科",
+     "理",
+     "science",
+     "科",
+     "subject"
+    ],
+    [
+     "理念",
+     "理",
+     "reason",
+     "念",
+     "think of"
+    ],
+    [
+     "理性",
+     "理",
+     "reason",
+     "性",
+     "nature"
+    ],
+    [
+     "清理",
+     "清",
+     "clear",
+     "理",
+     "tidy"
+    ],
+    [
+     "原理",
+     "原",
+     "original",
+     "理",
+     "reason"
+    ],
+    [
+     "治理",
+     "治",
+     "treat",
+     "理",
+     "manage"
+    ],
+    [
+     "助理",
+     "助",
+     "help",
+     "理",
+     "manage"
+    ],
+    [
+     "总理",
+     "总",
+     "always",
+     "理",
+     "manage"
+    ]
+   ]
+  },
+  {
+   "hub": "单",
+   "words": [
+    [
+     "单纯",
+     "单",
+     "single",
+     "纯",
+     "pure"
+    ],
+    [
+     "单调",
+     "单",
+     "single",
+     "调",
+     "adjust"
+    ],
+    [
+     "订单",
+     "订",
+     "set",
+     "单",
+     "single"
+    ],
+    [
+     "下单",
+     "下",
+     "place",
+     "单",
+     "single"
+    ],
+    [
+     "账单",
+     "账",
+     "account",
+     "单",
+     "single"
+    ]
+   ]
+  },
+  {
+   "hub": "生",
+   "words": [
+    [
+     "诞生",
+     "诞",
+     "birth",
+     "生",
+     "life"
+    ],
+    [
+     "花生",
+     "花",
+     "flower",
+     "生",
+     "life"
+    ],
+    [
+     "生成",
+     "生",
+     "produce",
+     "成",
+     "become"
+    ],
+    [
+     "生态",
+     "生",
+     "life",
+     "态",
+     "state"
+    ],
+    [
+     "野生",
+     "野",
+     "wild",
+     "生",
+     "life"
+    ],
+    [
+     "再生",
+     "再",
+     "again",
+     "生",
+     "life"
+    ],
+    [
+     "招生",
+     "招",
+     "recruit",
+     "生",
+     "life"
+    ]
+   ]
+  },
+  {
+   "hub": "下",
+   "words": [
+    [
+     "当下",
+     "当",
+     "at",
+     "下",
+     "down"
+    ],
+    [
+     "天下",
+     "天",
+     "sky",
+     "下",
+     "down"
+    ],
+    [
+     "下单",
+     "下",
+     "place",
+     "单",
+     "single"
+    ],
+    [
+     "下线",
+     "下",
+     "down",
+     "线",
+     "line"
+    ],
+    [
+     "下旬",
+     "下",
+     "last",
+     "旬",
+     "ten days"
+    ]
+   ]
+  },
+  {
+   "hub": "天",
+   "words": [
+    [
+     "当天",
+     "当",
+     "that same",
+     "天",
+     "day"
+    ],
+    [
+     "天才",
+     "天",
+     "natural",
+     "才",
+     "talent"
+    ],
+    [
+     "天然",
+     "天",
+     "natural",
+     "然",
+     "so"
+    ],
+    [
+     "天文",
+     "天",
+     "sky",
+     "文",
+     "writing"
+    ],
+    [
+     "天下",
+     "天",
+     "sky",
+     "下",
+     "down"
+    ],
+    [
+     "天真",
+     "天",
+     "natural",
+     "真",
+     "true"
+    ]
+   ]
+  },
+  {
+   "hub": "车",
+   "words": [
+    [
+     "倒车",
+     "倒",
+     "change",
+     "车",
+     "vehicle"
+    ],
+    [
+     "货车",
+     "货",
+     "goods",
+     "车",
+     "vehicle"
+    ],
+    [
+     "客车",
+     "客",
+     "passenger",
+     "车",
+     "vehicle"
+    ],
+    [
+     "刹车",
+     "刹",
+     "brake",
+     "车",
+     "vehicle"
+    ],
+    [
+     "晕车",
+     "晕",
+     "dizzy",
+     "车",
+     "vehicle"
+    ]
+   ]
+  },
+  {
+   "hub": "道",
+   "words": [
+    [
+     "道德",
+     "道",
+     "moral way",
+     "德",
+     "virtue"
+    ],
+    [
+     "地道",
+     "地",
+     "ground",
+     "道",
+     "(genuine)"
+    ],
+    [
+     "管道",
+     "管",
+     "pipe",
+     "道",
+     "way"
+    ],
+    [
+     "轨道",
+     "轨",
+     "rail",
+     "道",
+     "way"
+    ],
+    [
+     "楼道",
+     "楼",
+     "building",
+     "道",
+     "way"
+    ],
+    [
+     "频道",
+     "频",
+     "frequency",
+     "道",
+     "way"
+    ],
+    [
+     "渠道",
+     "渠",
+     "channel",
+     "道",
+     "way"
+    ],
+    [
+     "通道",
+     "通",
+     "through",
+     "道",
+     "way"
+    ],
+    [
+     "一道",
+     "一",
+     "one",
+     "道",
+     "way"
+    ]
+   ]
+  },
+  {
+   "hub": "以",
+   "words": [
+    [
+     "得以",
+     "得",
+     "get",
+     "以",
+     "so as to"
+    ],
+    [
+     "加以",
+     "加",
+     "add",
+     "以",
+     "with"
+    ],
+    [
+     "以便",
+     "以",
+     "so as to",
+     "便",
+     "convenient"
+    ],
+    [
+     "以免",
+     "以",
+     "so as to",
+     "免",
+     "avoid"
+    ],
+    [
+     "以往",
+     "以",
+     "before",
+     "往",
+     "go"
+    ],
+    [
+     "足以",
+     "足",
+     "enough",
+     "以",
+     "so as to"
+    ]
+   ]
+  },
+  {
+   "hub": "点",
+   "words": [
+    [
+     "点击",
+     "点",
+     "tap",
+     "击",
+     "strike"
+    ],
+    [
+     "点燃",
+     "点",
+     "light",
+     "燃",
+     "burn"
+    ],
+    [
+     "焦点",
+     "焦",
+     "focus",
+     "点",
+     "point"
+    ],
+    [
+     "难点",
+     "难",
+     "hard",
+     "点",
+     "point"
+    ],
+    [
+     "起点",
+     "起",
+     "start",
+     "点",
+     "point"
+    ],
+    [
+     "热点",
+     "热",
+     "hot",
+     "点",
+     "point"
+    ],
+    [
+     "弱点",
+     "弱",
+     "weak",
+     "点",
+     "point"
+    ],
+    [
+     "要点",
+     "要",
+     "important",
+     "点",
+     "point"
+    ],
+    [
+     "终点",
+     "终",
+     "end",
+     "点",
+     "point"
+    ]
+   ]
+  },
+  {
+   "hub": "电",
+   "words": [
+    [
+     "电力",
+     "电",
+     "electricity",
+     "力",
+     "power"
+    ],
+    [
+     "电源",
+     "电",
+     "electricity",
+     "源",
+     "source"
+    ],
+    [
+     "发电",
+     "发",
+     "send out",
+     "电",
+     "electricity"
+    ],
+    [
+     "闪电",
+     "闪",
+     "flash",
+     "电",
+     "electricity"
+    ]
+   ]
+  },
+  {
+   "hub": "制",
+   "words": [
+    [
+     "定制",
+     "定",
+     "fix",
+     "制",
+     "make"
+    ],
+    [
+     "机制",
+     "机",
+     "mechanism",
+     "制",
+     "system"
+    ],
+    [
+     "录制",
+     "录",
+     "record",
+     "制",
+     "make"
+    ],
+    [
+     "抑制",
+     "抑",
+     "press down",
+     "制",
+     "control"
+    ],
+    [
+     "制品",
+     "制",
+     "make",
+     "品",
+     "goods"
+    ]
+   ]
+  },
+  {
+   "hub": "机",
+   "words": [
+    [
+     "动机",
+     "动",
+     "move",
+     "机",
+     "cause"
+    ],
+    [
+     "机械",
+     "机",
+     "machine",
+     "械",
+     "tool"
+    ],
+    [
+     "机遇",
+     "机",
+     "chance",
+     "遇",
+     "meet"
+    ],
+    [
+     "机制",
+     "机",
+     "mechanism",
+     "制",
+     "system"
+    ],
+    [
+     "时机",
+     "时",
+     "time",
+     "机",
+     "chance"
+    ],
+    [
+     "危机",
+     "危",
+     "danger",
+     "机",
+     "turning point"
+    ],
+    [
+     "有机",
+     "有",
+     "have",
+     "机",
+     "living thing"
+    ]
+   ]
+  },
+  {
+   "hub": "法",
+   "words": [
+    [
+     "法定",
+     "法",
+     "law",
+     "定",
+     "fix"
+    ],
+    [
+     "法官",
+     "法",
+     "law",
+     "官",
+     "official"
+    ],
+    [
+     "法规",
+     "法",
+     "law",
+     "规",
+     "rule"
+    ],
+    [
+     "手法",
+     "手",
+     "hand",
+     "法",
+     "law"
+    ]
+   ]
+  },
+  {
+   "hub": "工",
+   "words": [
+    [
+     "分工",
+     "分",
+     "divide",
+     "工",
+     "work"
+    ],
+    [
+     "工地",
+     "工",
+     "work",
+     "地",
+     "ground"
+    ],
+    [
+     "工夫",
+     "工",
+     "work",
+     "夫",
+     "(time)"
+    ],
+    [
+     "工序",
+     "工",
+     "work",
+     "序",
+     "order"
+    ]
+   ]
+  },
+  {
+   "hub": "期",
+   "words": [
+    [
+     "分期",
+     "分",
+     "divide",
+     "期",
+     "period"
+    ],
+    [
+     "后期",
+     "后",
+     "after",
+     "期",
+     "period"
+    ],
+    [
+     "期望",
+     "期",
+     "expect",
+     "望",
+     "hope"
+    ],
+    [
+     "期限",
+     "期",
+     "period",
+     "限",
+     "limit"
+    ],
+    [
+     "前期",
+     "前",
+     "before",
+     "期",
+     "period"
+    ],
+    [
+     "为期",
+     "为",
+     "be",
+     "期",
+     "period"
+    ],
+    [
+     "延期",
+     "延",
+     "extend",
+     "期",
+     "period"
+    ],
+    [
+     "预期",
+     "预",
+     "beforehand",
+     "期",
+     "expect"
+    ],
+    [
+     "周期",
+     "周",
+     "cycle",
+     "期",
+     "period"
+    ]
+   ]
+  },
+  {
+   "hub": "人",
+   "words": [
+    [
+     "夫人",
+     "夫",
+     "husband",
+     "人",
+     "person"
+    ],
+    [
+     "古人",
+     "古",
+     "ancient",
+     "人",
+     "person"
+    ],
+    [
+     "后人",
+     "后",
+     "after",
+     "人",
+     "person"
+    ],
+    [
+     "惊人",
+     "惊",
+     "startle",
+     "人",
+     "person"
+    ],
+    [
+     "军人",
+     "军",
+     "army",
+     "人",
+     "person"
+    ],
+    [
+     "盲人",
+     "盲",
+     "blind",
+     "人",
+     "person"
+    ],
+    [
+     "迷人",
+     "迷",
+     "charm",
+     "人",
+     "person"
+    ],
+    [
+     "人家",
+     "人",
+     "person",
+     "家",
+     "household"
+    ],
+    [
+     "人均",
+     "人",
+     "person",
+     "均",
+     "equal"
+    ],
+    [
+     "人事",
+     "人",
+     "person",
+     "事",
+     "matter"
+    ],
+    [
+     "人士",
+     "人",
+     "person",
+     "士",
+     "person"
+    ],
+    [
+     "人为",
+     "人",
+     "person",
+     "为",
+     "do"
+    ],
+    [
+     "艺人",
+     "艺",
+     "art",
+     "人",
+     "person"
+    ],
+    [
+     "用人",
+     "用",
+     "use",
+     "人",
+     "person"
+    ],
+    [
+     "游人",
+     "游",
+     "travel",
+     "人",
+     "person"
+    ],
+    [
+     "众人",
+     "众",
+     "crowd",
+     "人",
+     "person"
+    ]
+   ]
+  },
+  {
+   "hub": "度",
+   "words": [
+    [
+     "幅度",
+     "幅",
+     "width",
+     "度",
+     "extent"
+    ],
+    [
+     "进度",
+     "进",
+     "advance",
+     "度",
+     "degree"
+    ],
+    [
+     "力度",
+     "力",
+     "power",
+     "度",
+     "degree"
+    ],
+    [
+     "密度",
+     "密",
+     "dense",
+     "度",
+     "degree"
+    ],
+    [
+     "年度",
+     "年",
+     "year",
+     "度",
+     "(period)"
+    ],
+    [
+     "热度",
+     "热",
+     "hot",
+     "度",
+     "degree"
+    ],
+    [
+     "湿度",
+     "湿",
+     "wet",
+     "度",
+     "degree"
+    ],
+    [
+     "适度",
+     "适",
+     "suitable",
+     "度",
+     "degree"
+    ],
+    [
+     "限度",
+     "限",
+     "limit",
+     "度",
+     "degree"
+    ]
+   ]
+  },
+  {
+   "hub": "感",
+   "words": [
+    [
+     "感激",
+     "感",
+     "feel",
+     "激",
+     "stir"
+    ],
+    [
+     "感染",
+     "感",
+     "feel",
+     "染",
+     "infect"
+    ],
+    [
+     "感想",
+     "感",
+     "feel",
+     "想",
+     "think"
+    ],
+    [
+     "好感",
+     "好",
+     "good",
+     "感",
+     "feeling"
+    ],
+    [
+     "口感",
+     "口",
+     "mouth",
+     "感",
+     "feel"
+    ]
+   ]
+  },
+  {
+   "hub": "手",
+   "words": [
+    [
+     "高手",
+     "高",
+     "high",
+     "手",
+     "person skilled"
+    ],
+    [
+     "手臂",
+     "手",
+     "hand",
+     "臂",
+     "arm"
+    ],
+    [
+     "手法",
+     "手",
+     "hand",
+     "法",
+     "law"
+    ],
+    [
+     "手势",
+     "手",
+     "hand",
+     "势",
+     "force"
+    ],
+    [
+     "招手",
+     "招",
+     "wave",
+     "手",
+     "hand"
+    ],
+    [
+     "助手",
+     "助",
+     "help",
+     "手",
+     "person"
+    ]
+   ]
+  },
+  {
+   "hub": "体",
+   "words": [
+    [
+     "个体",
+     "个",
+     "(one)",
+     "体",
+     "body"
+    ],
+    [
+     "固体",
+     "固",
+     "firm",
+     "体",
+     "body"
+    ],
+    [
+     "气体",
+     "气",
+     "air",
+     "体",
+     "body"
+    ],
+    [
+     "体操",
+     "体",
+     "body",
+     "操",
+     "exercise"
+    ],
+    [
+     "体积",
+     "体",
+     "body",
+     "积",
+     "volume"
+    ],
+    [
+     "体系",
+     "体",
+     "body",
+     "系",
+     "system"
+    ],
+    [
+     "团体",
+     "团",
+     "group",
+     "体",
+     "body"
+    ],
+    [
+     "物体",
+     "物",
+     "thing",
+     "体",
+     "body"
+    ],
+    [
+     "液体",
+     "液",
+     "liquid",
+     "体",
+     "body"
+    ]
+   ]
+  },
+  {
+   "hub": "前",
+   "words": [
+    [
+     "跟前",
+     "跟",
+     "with",
+     "前",
+     "before"
+    ],
+    [
+     "前景",
+     "前",
+     "before",
+     "景",
+     "scene"
+    ],
+    [
+     "前期",
+     "前",
+     "before",
+     "期",
+     "period"
+    ],
+    [
+     "前提",
+     "前",
+     "before",
+     "提",
+     "raise"
+    ],
+    [
+     "前者",
+     "前",
+     "before",
+     "者",
+     "the one"
+    ],
+    [
+     "日前",
+     "日",
+     "day",
+     "前",
+     "before"
+    ],
+    [
+     "先前",
+     "先",
+     "first",
+     "前",
+     "before"
+    ]
+   ]
+  },
+  {
+   "hub": "开",
+   "words": [
+    [
+     "公开",
+     "公",
+     "public",
+     "开",
+     "open"
+    ],
+    [
+     "开创",
+     "开",
+     "open",
+     "创",
+     "create"
+    ],
+    [
+     "开关",
+     "开",
+     "open",
+     "关",
+     "shut"
+    ],
+    [
+     "开启",
+     "开",
+     "open",
+     "启",
+     "open"
+    ],
+    [
+     "开设",
+     "开",
+     "open",
+     "设",
+     "set up"
+    ],
+    [
+     "开头",
+     "开",
+     "open",
+     "头",
+     "head"
+    ]
+   ]
+  },
+  {
+   "hub": "主",
+   "words": [
+    [
+     "公主",
+     "公",
+     "public",
+     "主",
+     "lord"
+    ],
+    [
+     "民主",
+     "民",
+     "people",
+     "主",
+     "master"
+    ],
+    [
+     "主办",
+     "主",
+     "main",
+     "办",
+     "handle"
+    ],
+    [
+     "主播",
+     "主",
+     "main",
+     "播",
+     "broadcast"
+    ],
+    [
+     "主导",
+     "主",
+     "main",
+     "导",
+     "guide"
+    ],
+    [
+     "主管",
+     "主",
+     "main",
+     "管",
+     "be in charge"
+    ],
+    [
+     "主角",
+     "主",
+     "main",
+     "角",
+     "corner"
+    ],
+    [
+     "主流",
+     "主",
+     "main",
+     "流",
+     "flow"
+    ],
+    [
+     "主演",
+     "主",
+     "main",
+     "演",
+     "perform"
+    ],
+    [
+     "主张",
+     "主",
+     "main",
+     "张",
+     "open up"
+    ]
+   ]
+  },
+  {
+   "hub": "关",
+   "words": [
+    [
+     "关爱",
+     "关",
+     "care",
+     "爱",
+     "love"
+    ],
+    [
+     "关怀",
+     "关",
+     "care",
+     "怀",
+     "cherish"
+    ],
+    [
+     "关联",
+     "关",
+     "link",
+     "联",
+     "link"
+    ],
+    [
+     "开关",
+     "开",
+     "open",
+     "关",
+     "shut"
+    ]
+   ]
+  },
+  {
+   "hub": "员",
+   "words": [
+    [
+     "官员",
+     "官",
+     "official",
+     "员",
+     "member"
+    ],
+    [
+     "伤员",
+     "伤",
+     "wound",
+     "员",
+     "member"
+    ],
+    [
+     "学员",
+     "学",
+     "study",
+     "员",
+     "member"
+    ],
+    [
+     "职员",
+     "职",
+     "post",
+     "员",
+     "member"
+    ]
+   ]
+  },
+  {
+   "hub": "情",
+   "words": [
+    [
+     "国情",
+     "国",
+     "country",
+     "情",
+     "feeling"
+    ],
+    [
+     "激情",
+     "激",
+     "stir",
+     "情",
+     "feeling"
+    ],
+    [
+     "情节",
+     "情",
+     "feeling",
+     "节",
+     "section"
+    ],
+    [
+     "情形",
+     "情",
+     "feeling",
+     "形",
+     "shape"
+    ]
+   ]
+  },
+  {
+   "hub": "后",
+   "words": [
+    [
+     "过后",
+     "过",
+     "pass",
+     "后",
+     "after"
+    ],
+    [
+     "后代",
+     "后",
+     "after",
+     "代",
+     "generation"
+    ],
+    [
+     "后期",
+     "后",
+     "after",
+     "期",
+     "period"
+    ],
+    [
+     "后人",
+     "后",
+     "after",
+     "人",
+     "person"
+    ],
+    [
+     "后退",
+     "后",
+     "after",
+     "退",
+     "retreat"
+    ],
+    [
+     "后者",
+     "后",
+     "after",
+     "者",
+     "the one"
+    ],
+    [
+     "落后",
+     "落",
+     "fall",
+     "后",
+     "after"
+    ],
+    [
+     "日后",
+     "日",
+     "day",
+     "后",
+     "after"
+    ],
+    [
+     "事后",
+     "事",
+     "event",
+     "后",
+     "after"
+    ],
+    [
+     "往后",
+     "往",
+     "go",
+     "后",
+     "after"
+    ]
+   ]
+  },
+  {
+   "hub": "好",
+   "words": [
+    [
+     "好不",
+     "好",
+     "very",
+     "不",
+     "not"
+    ],
+    [
+     "好感",
+     "好",
+     "good",
+     "感",
+     "feeling"
+    ],
+    [
+     "好客",
+     "好",
+     "be fond of",
+     "客",
+     "guest"
+    ],
+    [
+     "好学",
+     "好",
+     "be fond of",
+     "学",
+     "study"
+    ],
+    [
+     "看好",
+     "看",
+     "look",
+     "好",
+     "well"
+    ],
+    [
+     "恰好",
+     "恰",
+     "exactly",
+     "好",
+     "good"
+    ],
+    [
+     "也好",
+     "也",
+     "also",
+     "好",
+     "good"
+    ]
+   ]
+  },
+  {
+   "hub": "学",
+   "words": [
+    [
+     "好学",
+     "好",
+     "be fond of",
+     "学",
+     "study"
+    ],
+    [
+     "升学",
+     "升",
+     "rise",
+     "学",
+     "study"
+    ],
+    [
+     "学会",
+     "学",
+     "study",
+     "会",
+     "be able"
+    ],
+    [
+     "学位",
+     "学",
+     "study",
+     "位",
+     "position"
+    ],
+    [
+     "学问",
+     "学",
+     "study",
+     "问",
+     "question"
+    ],
+    [
+     "学员",
+     "学",
+     "study",
+     "员",
+     "member"
+    ]
+   ]
+  },
+  {
+   "hub": "话",
+   "words": [
+    [
+     "话筒",
+     "话",
+     "words",
+     "筒",
+     "tube"
+    ],
+    [
+     "实话",
+     "实",
+     "real",
+     "话",
+     "words"
+    ],
+    [
+     "听话",
+     "听",
+     "listen",
+     "话",
+     "words"
+    ],
+    [
+     "通话",
+     "通",
+     "connect",
+     "话",
+     "words"
+    ],
+    [
+     "童话",
+     "童",
+     "child",
+     "话",
+     "words"
+    ]
+   ]
+  },
+  {
+   "hub": "会",
+   "words": [
+    [
+     "会见",
+     "会",
+     "meet",
+     "见",
+     "see"
+    ],
+    [
+     "会计",
+     "会",
+     "(accounts)",
+     "计",
+     "plan"
+    ],
+    [
+     "协会",
+     "协",
+     "together",
+     "会",
+     "meet"
+    ],
+    [
+     "学会",
+     "学",
+     "study",
+     "会",
+     "be able"
+    ],
+    [
+     "宴会",
+     "宴",
+     "feast",
+     "会",
+     "meet"
+    ]
+   ]
+  },
+  {
+   "hub": "加",
+   "words": [
+    [
+     "加倍",
+     "加",
+     "add",
+     "倍",
+     "times"
+    ],
+    [
+     "加剧",
+     "加",
+     "add",
+     "剧",
+     "drama"
+    ],
+    [
+     "加以",
+     "加",
+     "add",
+     "以",
+     "with"
+    ],
+    [
+     "加重",
+     "加",
+     "add",
+     "重",
+     "heavy"
+    ],
+    [
+     "添加",
+     "添",
+     "add",
+     "加",
+     "add"
+    ]
+   ]
+  },
+  {
+   "hub": "难",
+   "words": [
+    [
+     "艰难",
+     "艰",
+     "hard",
+     "难",
+     "hard"
+    ],
+    [
+     "难点",
+     "难",
+     "hard",
+     "点",
+     "point"
+    ],
+    [
+     "难免",
+     "难",
+     "hard",
+     "免",
+     "avoid"
+    ],
+    [
+     "为难",
+     "为",
+     "make",
+     "难",
+     "hard"
+    ],
+    [
+     "灾难",
+     "灾",
+     "disaster",
+     "难",
+     "hard"
+    ]
+   ]
+  },
+  {
+   "hub": "外",
+   "words": [
+    [
+     "郊外",
+     "郊",
+     "outskirts",
+     "外",
+     "outside"
+    ],
+    [
+     "例外",
+     "例",
+     "example",
+     "外",
+     "outside"
+    ],
+    [
+     "内外",
+     "内",
+     "inside",
+     "外",
+     "outside"
+    ],
+    [
+     "外表",
+     "外",
+     "outside",
+     "表",
+     "show"
+    ],
+    [
+     "外交",
+     "外",
+     "outside",
+     "交",
+     "exchange"
+    ],
+    [
+     "外界",
+     "外",
+     "outside",
+     "界",
+     "boundary"
+    ],
+    [
+     "外科",
+     "外",
+     "outside",
+     "科",
+     "department"
+    ],
+    [
+     "外来",
+     "外",
+     "outside",
+     "来",
+     "come"
+    ],
+    [
+     "外甥",
+     "外",
+     "outside",
+     "甥",
+     "sister's child"
+    ],
+    [
+     "野外",
+     "野",
+     "wild",
+     "外",
+     "outside"
+    ]
+   ]
+  },
+  {
+   "hub": "节",
+   "words": [
+    [
+     "节能",
+     "节",
+     "save",
+     "能",
+     "can"
+    ],
+    [
+     "节奏",
+     "节",
+     "beat",
+     "奏",
+     "play"
+    ],
+    [
+     "情节",
+     "情",
+     "feeling",
+     "节",
+     "section"
+    ],
+    [
+     "调节",
+     "调",
+     "adjust",
+     "节",
+     "control"
+    ],
+    [
+     "音节",
+     "音",
+     "sound",
+     "节",
+     "section"
+    ]
+   ]
+  },
+  {
+   "hub": "进",
+   "words": [
+    [
+     "进度",
+     "进",
+     "advance",
+     "度",
+     "degree"
+    ],
+    [
+     "进而",
+     "进",
+     "advance",
+     "而",
+     "and"
+    ],
+    [
+     "进化",
+     "进",
+     "advance",
+     "化",
+     "change"
+    ],
+    [
+     "进展",
+     "进",
+     "advance",
+     "展",
+     "unfold"
+    ],
+    [
+     "上进",
+     "上",
+     "up",
+     "进",
+     "advance"
+    ]
+   ]
+  },
+  {
+   "hub": "来",
+   "words": [
+    [
+     "近来",
+     "近",
+     "near",
+     "来",
+     "(up to now)"
+    ],
+    [
+     "来临",
+     "来",
+     "come",
+     "临",
+     "arrive"
+    ],
+    [
+     "来往",
+     "来",
+     "come",
+     "往",
+     "go"
+    ],
+    [
+     "外来",
+     "外",
+     "outside",
+     "来",
+     "come"
+    ],
+    [
+     "往来",
+     "往",
+     "go",
+     "来",
+     "come"
+    ],
+    [
+     "由来",
+     "由",
+     "from",
+     "来",
+     "come"
+    ]
+   ]
+  },
+  {
+   "hub": "看",
+   "words": [
+    [
+     "看待",
+     "看",
+     "look",
+     "待",
+     "treat"
+    ],
+    [
+     "看好",
+     "看",
+     "look",
+     "好",
+     "well"
+    ],
+    [
+     "看似",
+     "看",
+     "look",
+     "似",
+     "seem"
+    ],
+    [
+     "看中",
+     "看",
+     "look",
+     "中",
+     "hit"
+    ],
+    [
+     "看重",
+     "看",
+     "look",
+     "重",
+     "heavy"
+    ],
+    [
+     "眼看",
+     "眼",
+     "eye",
+     "看",
+     "look"
+    ]
+   ]
+  },
+  {
+   "hub": "中",
+   "words": [
+    [
+     "看中",
+     "看",
+     "look",
+     "中",
+     "hit"
+    ],
+    [
+     "中等",
+     "中",
+     "middle",
+     "等",
+     "grade"
+    ],
+    [
+     "中断",
+     "中",
+     "middle",
+     "断",
+     "break"
+    ],
+    [
+     "中旬",
+     "中",
+     "middle",
+     "旬",
+     "ten days"
+    ],
+    [
+     "中央",
+     "中",
+     "middle",
+     "央",
+     "centre"
+    ],
+    [
+     "中毒",
+     "中",
+     "be hit by",
+     "毒",
+     "poison"
+    ],
+    [
+     "中奖",
+     "中",
+     "hit",
+     "奖",
+     "prize"
+    ],
+    [
+     "中暑",
+     "中",
+     "be hit by",
+     "暑",
+     "heat"
+    ]
+   ]
+  },
+  {
+   "hub": "强",
+   "words": [
+    [
+     "勉强",
+     "勉",
+     "urge",
+     "强",
+     "strong"
+    ],
+    [
+     "强化",
+     "强",
+     "strong",
+     "化",
+     "change"
+    ],
+    [
+     "强壮",
+     "强",
+     "strong",
+     "壮",
+     "strong"
+    ],
+    [
+     "强迫",
+     "强",
+     "strong",
+     "迫",
+     "press"
+    ],
+    [
+     "顽强",
+     "顽",
+     "stubborn",
+     "强",
+     "strong"
+    ]
+   ]
+  },
+  {
+   "hub": "明",
+   "words": [
+    [
+     "明亮",
+     "明",
+     "bright",
+     "亮",
+     "bright"
+    ],
+    [
+     "明明",
+     "明",
+     "clear",
+     "明",
+     "clear"
+    ],
+    [
+     "透明",
+     "透",
+     "pass through",
+     "明",
+     "bright"
+    ],
+    [
+     "文明",
+     "文",
+     "writing",
+     "明",
+     "bright"
+    ],
+    [
+     "鲜明",
+     "鲜",
+     "fresh",
+     "明",
+     "bright"
+    ],
+    [
+     "照明",
+     "照",
+     "shine",
+     "明",
+     "bright"
+    ]
+   ]
+  },
+  {
+   "hub": "同",
+   "words": [
+    [
+     "陪同",
+     "陪",
+     "accompany",
+     "同",
+     "same"
+    ],
+    [
+     "认同",
+     "认",
+     "recognise",
+     "同",
+     "same"
+    ],
+    [
+     "同伴",
+     "同",
+     "same",
+     "伴",
+     "companion"
+    ],
+    [
+     "同行",
+     "同",
+     "same",
+     "行",
+     "walk"
+    ],
+    [
+     "同类",
+     "同",
+     "same",
+     "类",
+     "kind"
+    ],
+    [
+     "一同",
+     "一",
+     "one",
+     "同",
+     "same"
+    ],
+    [
+     "赞同",
+     "赞",
+     "praise",
+     "同",
+     "same"
+    ]
+   ]
+  },
+  {
+   "hub": "上",
+   "words": [
+    [
+     "上当",
+     "上",
+     "up",
+     "当",
+     "(trick)"
+    ],
+    [
+     "上级",
+     "上",
+     "up",
+     "级",
+     "grade"
+    ],
+    [
+     "上进",
+     "上",
+     "up",
+     "进",
+     "advance"
+    ],
+    [
+     "上市",
+     "上",
+     "up",
+     "市",
+     "market"
+    ],
+    [
+     "上述",
+     "上",
+     "up",
+     "述",
+     "tell"
+    ],
+    [
+     "上台",
+     "上",
+     "up",
+     "台",
+     "platform"
+    ],
+    [
+     "上旬",
+     "上",
+     "first",
+     "旬",
+     "ten days"
+    ]
+   ]
+  },
+  {
+   "hub": "要",
+   "words": [
+    [
+     "首要",
+     "首",
+     "first",
+     "要",
+     "important"
+    ],
+    [
+     "要点",
+     "要",
+     "important",
+     "点",
+     "point"
+    ],
+    [
+     "要么",
+     "要",
+     "(either)",
+     "么",
+     "(or)"
+    ],
+    [
+     "要素",
+     "要",
+     "important",
+     "素",
+     "basic"
+    ]
+   ]
+  },
+  {
+   "hub": "运",
+   "words": [
+    [
+     "托运",
+     "托",
+     "hold up",
+     "运",
+     "transport"
+    ],
+    [
+     "运送",
+     "运",
+     "transport",
+     "送",
+     "send"
+    ],
+    [
+     "运行",
+     "运",
+     "transport",
+     "行",
+     "walk"
+    ],
+    [
+     "运营",
+     "运",
+     "transport",
+     "营",
+     "run"
+    ]
+   ]
+  },
+  {
+   "hub": "相",
+   "words": [
+    [
+     "相差",
+     "相",
+     "each other",
+     "差",
+     "differ"
+    ],
+    [
+     "相传",
+     "相",
+     "each other",
+     "传",
+     "pass on"
+    ],
+    [
+     "相等",
+     "相",
+     "each other",
+     "等",
+     "equal"
+    ],
+    [
+     "相连",
+     "相",
+     "each other",
+     "连",
+     "link"
+    ],
+    [
+     "相应",
+     "相",
+     "each other",
+     "应",
+     "apply"
+    ],
+    [
+     "相声",
+     "相",
+     "(face)",
+     "声",
+     "sound"
+    ],
+    [
+     "真相",
+     "真",
+     "true",
+     "相",
+     "each other"
+    ]
+   ]
+  },
+  {
+   "hub": "一",
+   "words": [
+    [
+     "一带",
+     "一",
+     "one",
+     "带",
+     "bring"
+    ],
+    [
+     "一道",
+     "一",
+     "one",
+     "道",
+     "way"
+    ],
+    [
+     "一律",
+     "一",
+     "one",
+     "律",
+     "rule"
+    ],
+    [
+     "一身",
+     "一",
+     "one",
+     "身",
+     "self"
+    ],
+    [
+     "一时",
+     "一",
+     "one",
+     "时",
+     "time"
+    ],
+    [
+     "一同",
+     "一",
+     "one",
+     "同",
+     "same"
+    ],
+    [
+     "一一",
+     "一",
+     "one",
+     "一",
+     "one"
+    ],
+    [
+     "一再",
+     "一",
+     "one",
+     "再",
+     "again"
+    ],
+    [
+     "一阵",
+     "一",
+     "one",
+     "阵",
+     "burst"
+    ],
+    [
+     "一贯",
+     "一",
+     "one",
+     "贯",
+     "pass through"
+    ],
+    [
+     "一向",
+     "一",
+     "one",
+     "向",
+     "toward"
+    ],
+    [
+     "一流",
+     "一",
+     "one",
+     "流",
+     "flow"
+    ]
+   ]
+  }
+ ],
+ "opps": [
+  {
+   "a": "起点",
+   "b": "终点",
+   "note": "起点 is where a race, a road or a bus line starts, and 终点 is where it ends. Both end in 点, a point."
+  },
+  {
+   "a": "前者",
+   "b": "后者",
+   "note": "After you name two things, 前者 is the first one and 后者 the second."
+  },
+  {
+   "a": "出境",
+   "b": "入境",
+   "note": "出境 is to leave a country and 入境 is to enter it. 境 is the border."
+  },
+  {
+   "a": "悲剧",
+   "b": "喜剧",
+   "note": "A 悲剧 is sad and a 喜剧 is funny. 悲剧 is also used for real events."
+  },
+  {
+   "a": "正面",
+   "b": "负面",
+   "note": "正面 is positive (or the front side); 负面 is negative: 正面影响, 负面影响."
+  },
+  {
+   "a": "横",
+   "b": "竖",
+   "note": "横 runs from left to right; 竖 runs from top to bottom."
+  },
+  {
+   "a": "娶",
+   "b": "嫁",
+   "note": "A man 娶 his wife; a woman 嫁给 her husband. Each verb takes the other person."
+  },
+  {
+   "a": "大方",
+   "b": "小气",
+   "note": "大方 is generous and 小气 is stingy."
+  },
+  {
+   "a": "必修",
+   "b": "选修",
+   "note": "必修 courses are compulsory; 选修 courses are your own choice."
+  },
+  {
+   "a": "文科",
+   "b": "理科",
+   "note": "文科 is the arts side (history, literature); 理科 is the science side (maths, physics)."
+  },
+  {
+   "a": "内科",
+   "b": "外科",
+   "note": "内科 treats illness with medicine; 外科 treats it with operations."
+  },
+  {
+   "a": "上旬",
+   "b": "下旬",
+   "note": "上旬 is the first ten days of a month and 下旬 the last ten. 中旬 is in the middle."
+  },
+  {
+   "a": "固体",
+   "b": "液体",
+   "note": "Ice is a 固体 and water is a 液体. A 气体 is a gas."
+  },
+  {
+   "a": "潮湿",
+   "b": "干燥",
+   "note": "潮湿 is damp and 干燥 is dry, for air, rooms and weather."
+  },
+  {
+   "a": "富裕",
+   "b": "贫困",
+   "note": "富裕 is well-off and 贫困 is poor, for families and places."
+  },
+  {
+   "a": "战争",
+   "b": "和平",
+   "note": "战争 is war and 和平 is peace."
+  },
+  {
+   "a": "聚集",
+   "b": "分散",
+   "note": "聚集 is to come together in one place; 分散 is to spread out."
+  },
+  {
+   "a": "开头",
+   "b": "结尾",
+   "note": "开头 is the beginning and 结尾 the ending of a story, a film or a letter."
+  },
+  {
+   "a": "收益",
+   "b": "亏损",
+   "note": "收益 is what you gain from money or business; 亏损 is a loss."
+  },
+  {
+   "a": "睁",
+   "b": "闭",
+   "note": "For the eyes: 睁 is to open and 闭 is to close. 闭 also works for the mouth."
+  },
+  {
+   "a": "坚硬",
+   "b": "柔软",
+   "note": "坚硬 is hard like stone; 柔软 is soft like a pillow."
+  },
+  {
+   "a": "炎热",
+   "b": "严寒",
+   "note": "炎热 is scorching heat and 严寒 is bitter cold."
+  },
+  {
+   "a": "严厉",
+   "b": "温柔",
+   "note": "严厉 is stern and 温柔 is gentle, for people and voices."
+  },
+  {
+   "a": "拆除",
+   "b": "重建",
+   "note": "拆除 is to take a building down and 重建 is to build it again."
+  },
+  {
+   "a": "攻击",
+   "b": "抵抗",
+   "note": "攻击 is to attack and 抵抗 is to fight back."
+  },
+  {
+   "a": "师父",
+   "b": "徒弟",
+   "note": "The 师父 teaches the craft and the 徒弟 learns it."
+  },
+  {
+   "a": "祖先",
+   "b": "后代",
+   "note": "祖先 are the people who came before you, and 后代 those who come after."
+  },
+  {
+   "a": "悲伤",
+   "b": "欢乐",
+   "note": "悲伤 is deep sadness; 欢乐 is joy shared with others."
+  },
+  {
+   "a": "昂贵",
+   "b": "实惠",
+   "note": "昂贵 is very expensive; 实惠 is good value for your money."
+  },
+  {
+   "a": "庞大",
+   "b": "微小",
+   "note": "庞大 is enormous, for companies and numbers; 微小 is tiny."
+  },
+  {
+   "a": "前期",
+   "b": "后期",
+   "note": "前期 is the early stage and 后期 the late stage of a project or an illness."
+  },
+  {
+   "a": "掏",
+   "b": "塞",
+   "note": "掏 is to take something out of a pocket or a bag; 塞 is to push it in."
+  },
+  {
+   "a": "逃",
+   "b": "捉",
+   "note": "The thief 逃 (runs away) and the police 捉 (catch) him."
+  },
+  {
+   "a": "平凡",
+   "b": "杰出",
+   "note": "平凡 is ordinary and 杰出 is outstanding."
+  },
+  {
+   "a": "赞同",
+   "b": "质疑",
+   "note": "赞同 is to agree with an idea; 质疑 is to question it."
+  },
+  {
+   "a": "加剧",
+   "b": "减弱",
+   "note": "加剧 is to get stronger, for bad things; 减弱 is to get weaker."
+  }
+ ]
+}

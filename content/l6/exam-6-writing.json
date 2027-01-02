@@ -1,0 +1,399 @@
+{
+ "W1": [
+  {
+   "words": [
+    "与其",
+    "在家里",
+    "担心，",
+    "不如",
+    "出去",
+    "走走"
+   ],
+   "en": "Rather than worry at home, better go out for a walk."
+  },
+  {
+   "words": [
+    "他",
+    "总算",
+    "明白了",
+    "老师的",
+    "意思"
+   ],
+   "en": "He has understood what the teacher meant at long last."
+  },
+  {
+   "words": [
+    "凡是",
+    "来过这里的人",
+    "都",
+    "忘不了",
+    "这片",
+    "草原"
+   ],
+   "en": "Everyone who has been here can't forget this grassland."
+  },
+  {
+   "words": [
+    "请",
+    "把报告",
+    "提前",
+    "发给我，",
+    "以便",
+    "大家讨论"
+   ],
+   "en": "Please send me the report in advance so that everyone can discuss it."
+  },
+  {
+   "words": [
+    "她",
+    "一向",
+    "对工作",
+    "非常",
+    "认真"
+   ],
+   "en": "She has always been very serious about her work."
+  },
+  {
+   "words": [
+    "就算",
+    "明天",
+    "下雪，",
+    "我",
+    "也",
+    "要去"
+   ],
+   "en": "Even if it snows tomorrow, I will go.",
+   "alts": [
+    [
+     "就算",
+     "明天",
+     "下雪，",
+     "我",
+     "要去",
+     "也"
+    ]
+   ]
+  },
+  {
+   "words": [
+    "这座桥",
+    "建于",
+    "十五世纪，",
+    "至今",
+    "依旧",
+    "很结实"
+   ],
+   "en": "This bridge was built in the 15th century and is still solid today."
+  },
+  {
+   "words": [
+    "除非",
+    "你",
+    "答应我，",
+    "否则",
+    "我",
+    "不走"
+   ],
+   "en": "Unless you promise me, I won't leave."
+  },
+  {
+   "words": [
+    "他",
+    "之所以",
+    "成功，",
+    "是因为",
+    "从来",
+    "没有",
+    "放弃"
+   ],
+   "en": "The reason why he succeeded is that he never gave up."
+  },
+  {
+   "words": [
+    "这件事",
+    "明明",
+    "是你的错，",
+    "怎么",
+    "能",
+    "怪",
+    "别人"
+   ],
+   "en": "This is clearly your fault; you can't blame others."
+  },
+  {
+   "words": [
+    "大家",
+    "把",
+    "教室",
+    "打扫得",
+    "干干净净"
+   ],
+   "en": "Everyone cleaned the classroom until it was spotless."
+  },
+  {
+   "words": [
+    "我",
+    "特地",
+    "从上海",
+    "赶来",
+    "参加",
+    "你的",
+    "婚礼"
+   ],
+   "en": "I came specially from Shanghai to attend your wedding."
+  },
+  {
+   "words": [
+    "救援队",
+    "在",
+    "两个小时",
+    "以内",
+    "赶到了",
+    "现场"
+   ],
+   "en": "The rescue team got to the scene within two hours."
+  },
+  {
+   "words": [
+    "随着",
+    "科技的",
+    "发展，",
+    "人们的",
+    "生活",
+    "越来越",
+    "方便"
+   ],
+   "en": "As technology develops, people's lives are more and more convenient."
+  },
+  {
+   "words": [
+    "这笔钱",
+    "足以",
+    "支付",
+    "他",
+    "四年的",
+    "学费"
+   ],
+   "en": "This sum is enough to pay his tuition for four years."
+  },
+  {
+   "words": [
+    "听到",
+    "这个消息，",
+    "她",
+    "不禁",
+    "流下了",
+    "眼泪"
+   ],
+   "en": "Hearing this news, she couldn't help shedding tears."
+  },
+  {
+   "words": [
+    "公司",
+    "正在",
+    "考虑",
+    "扩大",
+    "在西部的",
+    "投资"
+   ],
+   "en": "The company is considering expanding its investment in the west."
+  },
+  {
+   "words": [
+    "至于",
+    "什么时候",
+    "出发，",
+    "我们",
+    "明天",
+    "再",
+    "商量"
+   ],
+   "en": "As for when to set out, we'll talk it over tomorrow."
+  },
+  {
+   "words": [
+    "他",
+    "好不容易",
+    "才",
+    "买到",
+    "这张",
+    "音乐会的",
+    "票"
+   ],
+   "en": "He got this concert ticket only with great difficulty."
+  },
+  {
+   "words": [
+    "一个人的",
+    "能力",
+    "比",
+    "他的",
+    "学历",
+    "更重要"
+   ],
+   "en": "A person's ability is more important than his academic record."
+  }
+ ],
+ "W2": [
+  {
+   "zh": "我们要保护环___，少开车。",
+   "ans": "境",
+   "en": "We must protect the environment and drive less."
+  },
+  {
+   "zh": "他一直坚___每天早上跑步。",
+   "ans": "持",
+   "en": "He has kept on running every morning."
+  },
+  {
+   "zh": "这个问题很复___，需要时间研究。",
+   "ans": "杂",
+   "en": "This problem is complicated and needs time to study."
+  },
+  {
+   "zh": "请遵___交通规则。",
+   "ans": "守",
+   "en": "Please obey the traffic rules."
+  },
+  {
+   "zh": "我们应该互相尊___。",
+   "ans": "重",
+   "en": "We should respect each other."
+  },
+  {
+   "zh": "他的演讲给我留下了很深的印___。",
+   "ans": "象",
+   "en": "His speech left a deep impression on me."
+  },
+  {
+   "zh": "警察正在调___这件事。",
+   "ans": "查",
+   "en": "The police are investigating this matter."
+  },
+  {
+   "zh": "这种药的效___很好。",
+   "ans": "果",
+   "en": "This medicine works very well."
+  },
+  {
+   "zh": "他的成绩非常优___。",
+   "ans": "秀",
+   "en": "His results are excellent."
+  },
+  {
+   "zh": "大家对这个结果都很满___。",
+   "ans": "意",
+   "en": "Everyone is satisfied with this result."
+  },
+  {
+   "zh": "请把门锁好，注意安___。",
+   "ans": "全",
+   "en": "Please lock the door and mind your safety."
+  },
+  {
+   "zh": "他的中文水平提___得很快。",
+   "ans": "高",
+   "en": "His Chinese is improving fast."
+  }
+ ],
+ "W3": [
+  {
+   "zh": "给邻居的道歉信",
+   "en": "A letter of apology to a neighbour",
+   "task": "你昨天晚上在家开生日会，声音太大，影响了楼下的邻居。请给邻居写一封信，说明原因，表示道歉，并且告诉他们你以后打算怎么做。",
+   "task_en": "Last night you had a birthday party at home. It was too loud and disturbed the neighbours downstairs. Write them a letter: explain why, apologise, and say what you will do in future.",
+   "model": "尊敬的邻居：您好！我是住在您楼上的小张。昨天晚上，我的几位朋友来给我过生日，大家玩得太高兴，唱歌聊天一直到夜里十二点，声音很大，影响了您和家人休息。今天早上听说您的孩子今天有重要的考试，我心里更加难过。这件事完全是我的错，我向您表示真诚的道歉。今后如果再请朋友来家里，我一定提前告诉您，而且保证在晚上十点以前结束，也会把音乐的声音关小一点，以免再影响到您。门口的水果是送给您家人的，请您收下。祝您的孩子考出好成绩！您的邻居 小张",
+   "model_en": "Dear neighbours, hello! I am Xiao Zhang who lives upstairs. Last night some friends came to celebrate my birthday. We had too much fun and sang and chatted until midnight. It was loud and kept you and your family from resting. This morning I heard that your child has an important exam today, and I feel even worse. This was entirely my fault, and I sincerely apologise. If I ask friends over again, I will be sure to tell you in advance and promise to finish before ten, and I will turn the music down so as not to disturb you again. The fruit at your door is for your family; please accept it. I wish your child good results! Your neighbour, Xiao Zhang"
+  },
+  {
+   "zh": "图书馆的通知",
+   "en": "A notice from the library",
+   "task": "你在学校图书馆工作。从下个星期一开始，图书馆要装修一个月。请写一份通知，说明时间、原因，以及学生在这段时间可以去哪里借书和学习。",
+   "task_en": "You work in the school library. From next Monday it will be renovated for a month. Write a notice giving the time, the reason, and where students can borrow books and study meanwhile.",
+   "model": "通知：各位同学，为了给大家提供更加舒适的学习环境，图书馆将从下星期一起进行装修，时间为一个月。装修期间，图书馆一楼到四楼暂时停止开放。需要借书的同学，可以在学校网站上预约，第二天下午到学生活动中心一楼领取。在这段时间到期的图书，可以等装修结束以后再还，不收取任何费用。另外，学校在教学楼三层安排了五个教室，每天早上七点到晚上十点向大家开放，以便同学们自习。给您带来的不便，请多多原谅。如果有问题，请打电话或者发邮件跟我们联系。学校图书馆",
+   "model_en": "Notice: Dear students, to give everyone a more comfortable place to study, the library will be renovated from next Monday for one month. During this time the first to fourth floors will be closed. Students who need to borrow books can book them on the school website and collect them the next afternoon on the first floor of the student activity centre. Books due in this period can be returned after the work is finished, at no charge. In addition, the school has arranged five classrooms on the third floor of the teaching building, open from seven in the morning to ten at night every day, so that students can study. Please forgive us for the inconvenience. If you have questions, phone or email us. The school library"
+  },
+  {
+   "zh": "一封求职信",
+   "en": "A letter applying for a job",
+   "task": "你在网上看到一家旅行社正在招聘导游，要求会说中文，喜欢跟人打交道。请写一封信，介绍自己的学习和工作经历，说明你为什么适合这份工作。",
+   "task_en": "You saw online that a travel agency is hiring a guide who can speak Chinese and likes dealing with people. Write a letter introducing your studies and work experience, and say why you suit the job.",
+   "model": "尊敬的经理：您好！我在网上看到贵公司正在招聘导游，我对这份工作非常感兴趣。我今年二十六岁，大学学的是历史专业，毕业以后在一家博物馆做了两年讲解员，每天要接待来自世界各地的参观者，积累了不少跟人打交道的经验。我学习中文已经有六年了，曾经一个人沿着丝绸之路旅行了一个月，对路上的历史和文化比较了解。朋友们都说我性格活泼，做事认真，遇到突然的情况也能保持冷静。我相信这些经历能帮助我成为一名合格的导游。如果能得到面试的机会，我将非常感谢。期待您的回复。申请人 小美",
+   "model_en": "Dear manager, hello! I saw online that your company is hiring a guide, and I am very interested in this job. I am twenty-six. I studied history at university, and after graduating I worked for two years as a guide in a museum, receiving visitors from all over the world every day, so I have built up a good deal of experience in dealing with people. I have studied Chinese for six years, and once travelled alone along the Silk Road for a month, so I know a fair amount about the history and culture along the way. My friends say I am lively and careful, and that I can stay calm when something sudden happens. I believe these experiences can help me become a qualified guide. I would be very grateful for the chance of an interview. I look forward to your reply. Applicant, Xiaomei"
+  },
+  {
+   "zh": "给酒店的投诉信",
+   "en": "A complaint to a hotel",
+   "task": "上个周末你住了一家酒店，房间跟网上的照片完全不一样，服务也有问题。请给酒店写一封信，说明发生了什么，并且提出你的要求。",
+   "task_en": "Last weekend you stayed at a hotel. The room was nothing like the photos online, and there were problems with the service too. Write to the hotel: say what happened and what you ask for.",
+   "model": "酒店负责人：您好！上个周末，我和家人在贵酒店住了两个晚上，这次经历让我们非常失望。首先，网上的照片显示，房间又大又明亮，从窗户可以看到大海，可是我们到了以后，却发现窗外只有一面墙，房间也很小。其次，浴室没有热水，我打了三次电话，过了两个小时才有人来修理。另外，早饭的时候工作人员的态度也很不耐烦。我认为，酒店应该向客人提供真实的信息。因此，我希望贵酒店能够退还一半的钱，并且换掉网上那些不真实的照片，以免更多的客人受骗。请在一个星期以内给我答复。谢谢！客人 小高",
+   "model_en": "To the person in charge of the hotel: Hello! Last weekend my family and I stayed at your hotel for two nights, and the experience disappointed us very much. First, the photos online showed a big, bright room with a view of the sea from the window, but when we arrived we found only a wall outside the window, and the room was very small. Second, there was no hot water in the bathroom. I phoned three times, and it was two hours before someone came to repair it. Besides, the staff at breakfast were very impatient. I think a hotel should give its guests true information. I therefore hope that your hotel can return half of the money and replace the untrue photos online, so that more guests are not cheated. Please reply within a week. Thank you! A guest, Xiao Gao"
+  },
+  {
+   "zh": "请朋友来参加活动",
+   "en": "Inviting a friend to an event",
+   "task": "你所在的社区下个月要举办一次“旧东西交换”活动。请给你的朋友写一封邮件，介绍活动的时间、地点和内容，并且说明为什么这个活动值得参加。",
+   "task_en": "Next month your community will hold a \"swap old things\" event. Write an email to a friend: give the time, place and content, and say why it is worth joining.",
+   "model": "小美：你好！好久没有联系了，最近工作还那么忙吗？我想告诉你一个好消息：下个月十二号，星期六上午九点，我们社区要在中心公园举办一次“旧东西交换”活动。参加的人可以把家里用不上的东西带来，比如书、衣服、玩具或者小家具，跟别人交换自己需要的东西，完全不用花钱。没有换出去的东西，最后会统一捐给山区的学校。我觉得这个活动特别有意义，既减少了浪费，又能认识新朋友。你不是一直说家里的书太多，没有地方放吗？这次正好带来。中午我请你吃饭，咱们好好聊聊。来不来，请早一点告诉我，以便我报名。祝你一切顺利！小张",
+   "model_en": "Xiaomei, hello! We haven't been in touch for a long time. Are you still so busy at work? I want to tell you some good news: on the twelfth of next month, Saturday, at nine in the morning, our community will hold a \"swap old things\" event in the central park. People can bring things they have no use for, such as books, clothes, toys or small furniture, and exchange them for things they need, without spending any money. Things that are not swapped will all be given to schools in the mountains. I think it is a really meaningful event: it reduces waste, and you can make new friends. Haven't you always said you have too many books and no place to keep them? This is just the time to bring them. I'll treat you to lunch and we can have a good chat. Please tell me early whether you are coming so that I can sign up. I hope all goes well! Xiao Zhang"
+  },
+  {
+   "zh": "给新同事的说明",
+   "en": "Instructions for a new colleague",
+   "task": "你要离开公司去旅行两个星期，新来的同事会替你工作。请给他写一份说明，告诉他每天要做什么，需要注意哪些问题，遇到困难可以找谁。",
+   "task_en": "You are going on a two-week trip, and a new colleague will do your work. Write him some instructions: what to do each day, what to watch out for, and whom to ask for help.",
+   "model": "小高：你好！谢谢你在接下来的两个星期里替我工作，下面是一些需要注意的事情。每天早上到了以后，请先检查邮件，凡是客户的问题，最好在当天回复。如果一时不知道怎么回答，可以先告诉对方我们正在处理，千万不要猜测。每个星期三下午两点要开部门会议，开会以前请把上周的销售数据整理好，打印十份。仓库的钥匙在我桌子上的红色盒子里，用完以后一定要放回去，以免别人找不到。至于月底的报告，等我回来再写。遇到自己解决不了的困难，可以去找高经理，他对这些工作非常熟悉。祝你工作顺利，有急事随时给我发短信！小张",
+   "model_en": "Xiao Gao, hello! Thank you for doing my work for the next two weeks. Here are some things to keep in mind. When you arrive each morning, please check the emails first. It is best to answer all customers' questions the same day. If you don't know the answer for the moment, you can tell them we are dealing with it; never guess. Every Wednesday at two in the afternoon there is a department meeting. Before it, please put last week's sales data in order and print ten copies. The key to the storeroom is in the red box on my desk. Be sure to put it back after using it, so that others can find it. As for the report at the end of the month, leave it until I come back. If you meet a problem you can't solve, go to Manager Gao; he knows this work very well. I hope the work goes smoothly. If anything is urgent, send me a message at any time! Xiao Zhang"
+  }
+ ],
+ "W4": [
+  {
+   "zh": "人工智能会不会取代老师",
+   "en": "Whether AI will replace teachers",
+   "task": "近年来，人工智能开始进入课堂。有人认为它会取代老师，有人不同意。请谈谈你的看法，并且说明理由。",
+   "task_en": "In recent years AI has begun to enter the classroom. Some think it will replace teachers; others disagree. Give your view and your reasons.",
+   "model": "近年来，人工智能发展得非常快，很多学校已经开始在课堂上使用它。有人因此担心，将来老师会不会失业。我认为，人工智能可以成为老师的好帮手，但是不能取代老师。首先，我们应该承认，人工智能有很多优点。它能在很短的时间里批改大量的作业，能根据每个学生的水平安排不同的练习，而且从来不会觉得累。对于住在山区、缺少好老师的孩子来说，这些技术给他们带来了新的机会。然而，教育不只是传授知识。一个孩子考试失败了，他需要的不是一个正确答案，而是一句鼓励的话；一个孩子和同学吵架了，他需要有人耐心地听他说。这些事情，机器很难做到。我上中学的时候成绩不好，是我的班主任每天放学以后陪我谈心，才让我重新有了信心。我到现在还记得她的笑容，却不记得当时用过什么软件。因此，与其担心被取代，不如想一想怎么使用它。如果老师把简单重复的工作交给人工智能，就会有更多的时间去关心学生。在我看来，最好的课堂，是既有先进的技术，又有温暖的老师。",
+   "model_en": "In recent years AI has developed very fast, and many schools have begun to use it in class. Some people therefore worry whether teachers will lose their jobs in future. I think AI can be a good helper for teachers but cannot replace them. First, we should admit that AI has many strong points. It can mark a great deal of homework in a very short time, arrange different exercises according to each student's level, and never gets tired. For children who live in the mountains and lack good teachers, these technologies bring new opportunities. However, education is not only about passing on knowledge. When a child fails an exam, what he needs is not a correct answer but a word of encouragement; when a child quarrels with a classmate, he needs someone to listen patiently. These are things a machine can hardly do. When I was in middle school my results were bad. It was my class teacher who talked with me every day after school and gave me my confidence back. I still remember her smile, but I don't remember what software we used then. So rather than worry about being replaced, better think about how to use it. If teachers hand simple, repeated work over to AI, they will have more time to care for students. In my view, the best classroom has both advanced technology and a warm teacher."
+  },
+  {
+   "zh": "失败是不是坏事",
+   "en": "Whether failure is a bad thing",
+   "task": "有人说“失败是成功之母”，也有人说失败会让人失去信心。你怎么看？请结合自己的经历谈一谈。",
+   "task_en": "Some say \"failure is the mother of success\"; others say failure makes people lose confidence. What do you think? Use your own experience.",
+   "model": "每个人的一生中都会遇到失败。有的人因为一次失败就再也不敢往前走，有的人却从失败中找到了成功的道路。我认为，失败本身不是坏事，关键在于我们怎么对待它。两年前，我参加了一次中文演讲比赛。上台以后，我因为太紧张，说到一半就忘了后面的内容，在台上站了整整一分钟，一句话也说不出来。那天晚上，我难过得吃不下饭，决定以后再也不参加比赛了。可是我的老师对我说：“你知道自己为什么忘了吗？不是因为你没有能力，而是因为你只是在背，没有真正理解。”听了她的话，我开始改变练习的方法。我不再一个字一个字地背，而是把每一段的意思记住，然后用自己的话说出来。第二年，我又站到了同一个台上，虽然只拿到第三名，心里却非常满足。当然，失败不会自动变成成功。如果不去分析原因，只是一次又一次地重复同样的错误，那么失败就没有任何意义。所以，失败以后可以难过，但不要停留太久。冷静下来，找到问题，然后再试一次，这才是对待失败最好的态度。",
+   "model_en": "Everyone meets failure in life. Some people never dare to go forward again after one failure, while others find the road to success in it. I think failure itself is not a bad thing; the key is how we treat it. Two years ago I took part in a Chinese speech competition. Once on stage I was so nervous that half way through I forgot the rest. I stood there for a whole minute and couldn't say a word. That evening I was too sad to eat and decided never to enter a competition again. But my teacher said to me, \"Do you know why you forgot? Not because you lack ability, but because you were only reciting and did not really understand.\" After hearing this I began to change the way I practised. I no longer learned it word by word, but remembered the meaning of each part and then said it in my own words. The next year I stood on the same stage again. Although I only came third, I felt very satisfied. Of course, failure does not turn into success by itself. If you don't analyse the reasons and only repeat the same mistake again and again, failure has no meaning. So you can be sad after a failure, but don't stay there too long. Calm down, find the problem and try again: this is the best attitude to failure."
+  },
+  {
+   "zh": "大城市还是小城市",
+   "en": "Big cities or small towns",
+   "task": "毕业以后，有的年轻人选择留在大城市，有的年轻人选择回到小城市。如果是你，你会怎么选择？为什么？",
+   "task_en": "After graduating, some young people choose to stay in a big city and others return to a small one. Which would you choose, and why?",
+   "model": "毕业以后留在大城市还是回到小城市，是很多年轻人都要面对的选择。如果是我，我会选择先在大城市工作几年，然后再回到家乡。大城市的吸引力是明显的。那里有更多的工作机会、更好的医院和学校，还能遇到来自各地的优秀的人。刚毕业的时候，我们最需要的不是舒服的生活，而是学习和成长。在大城市里，竞争虽然激烈，却能让人进步得很快。不过，大城市的压力也很大。房租贵，上班远，很多人每天花三个小时在路上，回到家已经累得什么都不想做。我哥哥在上海工作了六年，收入很高，身体却越来越差。去年，他回到了我们的小城市，用学到的经验开了一家设计公司。现在，他走路十分钟就能到公司，晚上还能陪父母散步。他说，收入少了三成，快乐却多了一倍。当然，每个人的情况不同，没有哪一种选择是绝对正确的。对我来说，大城市像一所学校，小城市像一个家。年轻的时候，应该去学校里多学一点东西；等到有了能力，再回家建设自己的家乡。不管住在哪里，只要清楚自己想要什么，就不会后悔。",
+   "model_en": "Whether to stay in a big city or return to a small one after graduating is a choice many young people have to face. In my case, I would choose to work in a big city for a few years first and then go back to my hometown. The attraction of big cities is obvious. There are more job opportunities, better hospitals and schools, and you can meet excellent people from everywhere. When we have just graduated, what we need most is not a comfortable life but learning and growing. Competition in a big city is fierce, but it makes people progress quickly. However, the pressure is also great. Rent is high and work is far away; many people spend three hours a day on the road and come home too tired to do anything. My brother worked in Shanghai for six years. His income was high, but his health got worse and worse. Last year he returned to our small city and used the experience he had gained to open a design company. Now he can walk to work in ten minutes and take walks with his parents in the evening. He says his income is thirty per cent lower but his happiness has doubled. Of course everyone's situation is different, and no choice is absolutely right. For me, a big city is like a school and a small city is like a home. When you are young you should go to school and learn more; when you have the ability, go home and build up your hometown. Wherever you live, as long as you know clearly what you want, you won't regret it."
+  },
+  {
+   "zh": "旅行的意义",
+   "en": "The meaning of travel",
+   "task": "有人认为旅行只是花钱休息，有人认为旅行能改变一个人。请谈谈你对旅行的看法，并且举例说明。",
+   "task_en": "Some think travel is only spending money to rest; others think it can change a person. Give your view of travel, with examples.",
+   "model": "有人说，旅行就是从自己熟悉的地方，到别人熟悉的地方去。这句话很幽默，可是我并不完全同意。在我看来，旅行最大的意义，是让我们用新的眼光看世界，也看自己。首先，旅行能让书上的知识变成真实的感受。上学的时候，我在历史课上学过丝绸之路，可是一直觉得那只是一个名词。去年秋天，我站在敦煌的沙漠里，风把沙子吹到脸上，远处传来歌声，我突然明白，古代的商人需要多大的勇气，才敢走上这条路。其次，旅行能让人学会解决问题。在外地，没有人替你安排一切，迷路了要问路，车晚点了要改变计划。记得有一次，我在一个小镇上丢了钱包，是一位饭馆的老板请我吃了一碗面，还开车送我去派出所。那天我不但学会了冷静，也相信了世界上还是好人多。当然，旅行不一定要去很远的地方，也不一定要花很多钱。有时候，坐上一辆从来没坐过的公共汽车，在一个陌生的车站下车，也会有新的发现。重要的不是走了多少路，拍了多少照片，而是回来的时候，心里是不是多了一点东西。",
+   "model_en": "Someone said that travel is going from a place you know well to a place others know well. It is a humorous remark, but I do not fully agree. In my view the greatest meaning of travel is to let us see the world, and ourselves, with new eyes. First, travel turns knowledge from books into real feelings. At school I learned about the Silk Road in history class, but I always felt it was only a name. Last autumn I stood in the desert at Dunhuang. The wind blew sand in my face, singing came from the distance, and I suddenly understood how much courage the ancient merchants needed to set out on this road. Second, travel teaches people to solve problems. Away from home no one arranges everything for you: when you are lost you have to ask the way, and when the bus is late you have to change your plan. I remember once losing my wallet in a small town. The owner of a restaurant treated me to a bowl of noodles and even drove me to the police station. That day I not only learned to stay calm but also came to believe that there are still more good people in the world. Of course, travel does not have to be far away or cost a lot. Sometimes, taking a bus you have never taken and getting off at a strange stop also brings new discoveries. What matters is not how far you have gone or how many photos you have taken, but whether you have a little more in your heart when you come back."
+  },
+  {
+   "zh": "怎样保护传统文化",
+   "en": "How to protect traditional culture",
+   "task": "随着社会的发展，一些传统技艺和习俗正在慢慢消失。你认为应该怎样保护传统文化？请说明你的看法和建议。",
+   "task_en": "As society develops, some traditional crafts and customs are slowly disappearing. How do you think traditional culture should be protected? Explain your view and suggestions.",
+   "model": "随着社会的发展，我们的生活越来越现代化，可是一些传统的东西却在慢慢消失。我的老家有一位做灯笼的老师父，今年已经七十多岁了，到现在还没有找到愿意学习的年轻人。他常常说：“等我走了，这门技术也就没有了。”听到这句话，我心里很难过。为什么年轻人不愿意学呢？我认为主要有两个原因：一是学习的时间长，收入却不高；二是很多人觉得这些东西已经跟现代生活没有关系了。因此，要保护传统文化，首先应该让它走进现代生活。比如，灯笼不仅可以在过年的时候挂，也可以做成漂亮的台灯，放在年轻人的房间里。有了市场，师傅们的收入提高了，自然就会有人愿意学习。其次，学校可以请这些老师父来上课，让孩子们亲自动手做一做。小时候种下的兴趣，长大以后也许就会开花。另外，网络也是一个很好的工具。把制作的过程拍成视频，全世界的人都能看到。总之，保护传统文化，不是把它锁在博物馆里，而是让它继续活在人们的生活中。只有大家都用它、喜欢它，它才不会消失。",
+   "model_en": "As society develops our lives are more and more modern, but some traditional things are slowly disappearing. In my hometown there is an old master who makes lanterns. He is over seventy this year and still has not found a young person willing to learn. He often says, \"When I am gone, this skill will be gone too.\" Hearing this, I feel bad inside. Why are young people unwilling to learn? I think there are two main reasons: first, it takes a long time to learn, but the income is not high; second, many people feel these things no longer have anything to do with modern life. Therefore, to protect traditional culture, we should first let it enter modern life. For example, lanterns can not only be hung at New Year but also be made into beautiful desk lamps for young people's rooms. With a market, the craftsmen's income rises, and naturally people will be willing to learn. Second, schools can invite these old masters to give classes and let children make things with their own hands. An interest planted in childhood may bloom when they grow up. Besides, the Internet is also a good tool. If the making is filmed, people all over the world can see it. In short, protecting traditional culture does not mean locking it in a museum but letting it go on living in people's lives. Only if everyone uses it and likes it will it not disappear."
+  },
+  {
+   "zh": "钱和幸福",
+   "en": "Money and happiness",
+   "task": "有人认为钱越多越幸福，有人认为幸福跟钱没有关系。你同意哪种看法？请说明理由。",
+   "task_en": "Some think the more money, the happier; others think happiness has nothing to do with money. Which do you agree with? Give reasons.",
+   "model": "钱和幸福到底有没有关系？这个问题，人们讨论了几千年。我的看法是：钱很重要，但它不是幸福的全部。没有钱的生活是很难幸福的。如果一个人连饭都吃不饱，生了病也没有钱去医院，那么跟他谈“幸福跟钱没有关系”，未免太轻松了。钱能给我们带来安全感，也能给我们更多选择的自由。可是，当基本的生活有了保证以后，钱的作用就没有那么大了。我认识一位做生意的叔叔，住着很大的房子，开着很贵的车，却常常一个人吃晚饭，因为家里人都说他从来没有时间。相反，我们楼下修自行车的大爷，收入不高，但是每天都唱着歌工作，下班以后跟老朋友下象棋，周末带着孙女去公园。每次看到他的笑脸，我都觉得他比谁都富有。这说明，幸福更多地来自我们跟别人的关系，来自做自己喜欢的事，也来自对生活的满足。所以，我们应该努力工作，让自己和家人过上稳定的生活，同时也要记住，钱是工具，不是目的。如果为了赚钱，失去了健康、朋友和家人的陪伴，那就太不值得了。",
+   "model_en": "Is there any connection between money and happiness? People have discussed this question for thousands of years. My view is that money is important, but it is not all there is to happiness. It is hard to be happy without money. If a person can't even eat his fill, and has no money for the hospital when he is ill, then talking to him about \"happiness has nothing to do with money\" is a little too easy. Money can give us a sense of safety and more freedom to choose. But once the basics of life are guaranteed, money does not matter so much. I know an uncle in business who lives in a very big house and drives a very expensive car, but often eats dinner alone, because his family say he never has time. On the other hand, the old man who repairs bicycles downstairs does not earn much, but he sings as he works every day, plays chess with old friends after work, and takes his granddaughter to the park at weekends. Every time I see his smiling face, I feel he is richer than anyone. This shows that happiness comes more from our relations with others, from doing what we like, and from being content with life. So we should work hard to give ourselves and our families a steady life, and at the same time remember that money is a tool, not the goal. If, to earn money, we lose our health, our friends and our family's company, it is really not worth it."
+  }
+ ]
+}

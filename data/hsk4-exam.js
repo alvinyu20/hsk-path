@@ -11810,7 +11810,7 @@ window.HSK4_EXAM = {
    "py": "Wǒ de zhōumò",
    "en": "My weekend",
    "task": "写一写你的周末一般做什么，你觉得周末怎么过最好。",
-   "tpy": "Xiě yi xiě nǐ de zhōumò yìbān zuò shénme, nǐ juéde zhōumò zěnme guo zuìhǎo.",
+   "tpy": "Xiě yi xiě nǐ de zhōumò yìbān zuò shénme, nǐ juéde zhōumò zěnme guò zuìhǎo.",
    "task_en": "Write about what you usually do at the weekend and how you think a weekend is best spent.",
    "model": "我的周末一般过得很轻松。星期六早上，我常常去公园跑步，然后和朋友一起吃午饭。下午我会在家里看书或者看电影。星期天我打扫房间，还给父母打电话。我觉得周末最好不要安排太多事情，应该好好休息，这样下个星期工作才不会太累。",
    "mpy": "Wǒ de zhōumò yìbān guò de hěn qīngsōng. Xīngqīliù zǎoshang, wǒ chángcháng qù gōngyuán pǎobù, ránhòu hé péngyou yìqǐ chī wǔfàn. Xiàwǔ wǒ huì zài jiā lǐ kàn shū huòzhě kàn diànyǐng. Xīngqītiān wǒ dǎsǎo fángjiān, huángěi fùmǔ dǎ diànhuà. Wǒ juéde zhōumò zuìhǎo búyào ānpái tài duō shìqing, yīnggāi hǎohǎo xiūxi, zhèyàng xià ge xīngqī gōngzuò cái bú huì tài lèi.",

@@ -20,7 +20,7 @@ for it in corpus(pending=pending):
         for pid, spans in sp.find(zh):
             found[(pid, it['level'])].append((it['kind'], it['id'], zh))
 missing = []
-for lv in range(1, 6):
+for lv in range(1, 7):
     pts = [p for p in P if p['level'] == lv]
     cov = [p for p in pts if found.get((p['id'], lv))]
     print('HSK %d: %d of %d points used in this level\'s scenes and passages' % (lv, len(cov), len(pts)))

@@ -4,7 +4,7 @@
 Such a question marks a correct answer wrong. The fix is either a clearer question, or listing the other word as `also` in the item
 (content/.../gmore.json, or the lesson file), which marks it right as well.
 
-Usage:  python3 tools/check-spot-alternatives.py [LEVEL ...]        (default: every level 1 to 5; reads the built data/hskN-grammar.js)
+Usage:  python3 tools/check-spot-alternatives.py [LEVEL ...]        (default: every level 1 to 6; reads the built data/hskN-grammar.js)
 Two kinds of finding:
   CERTAIN   removing the other word gives a sentence that the site itself uses as a correct sentence somewhere: it is surely fine.
             check-all fails on these unless the word is listed as `also`.
@@ -16,7 +16,7 @@ Two kinds of finding:
 import json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEVELS = [a for a in sys.argv[1:] if a.isdigit()] or ['1', '2', '3', '4', '5']
+LEVELS = [a for a in sys.argv[1:] if a.isdigit()] or ['1', '2', '3', '4', '5', '6']
 GROUPS = [set('很 非常 太 特别 挺 十分 比较 更 最 有点儿 有点 相当'.split()), set('来 去'.split()), set('多 几 左右 大概 大约 差不多 可能 也许'.split()),
           set('也 还 又 再 都 仍然 还是 依然 一直 老是 总是 经常 常常'.split()), set('是 就是 正是'.split()), set('因为 由于 所以 因此 于是 然后 再 接着'.split()),
           set('要 得 必须 应该 需要 想 会 能 可以'.split()), set('了 过 着'.split()), set('快 赶紧 马上 立刻 赶快'.split())]
@@ -29,7 +29,7 @@ def load(lv):
 
 def known_sentences():
     seen = set()
-    for lv in ['1', '2', '3', '4', '5']:
+    for lv in ['1', '2', '3', '4', '5', '6']:
         out = subprocess.run(['node', os.path.join(ROOT, 'tools', 'dump-sentences.js'), lv], capture_output=True, text=True, cwd=ROOT).stdout
         for s in json.loads(out):
             if not s.get('levelOnly') and s.get('en'):

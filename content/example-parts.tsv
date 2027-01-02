@@ -673,3 +673,118 @@ kouyu5b	对这个孩子他真没办法，打 | k=也 | 打 | k=不得 | ，说 |
 kouyu5b	好 | k=是它 | ，坏 | k=也是它 | 。
 kouyu5b	k=想来想去 | ，还是这个办法最好。
 kouyu5b	父母说 | k=什么就是什么 | 。
+prefix6	这是一个 | k=超大 | 的 | thing=蛋糕 | 。
+prefix6	who=我 | does=买了 | 一张 | k=多功能 | 的 | thing=桌子 | 。
+prefix6	who=父母的爱 | 是 | k=无条件 | 的。
+prefix6	who=他 | 是一名 | k=准 | thing=大学生 | 。
+suffix6	who=他们 | 想把 | thing=农业 | k=现代化 | 。
+suffix6	who=我 | does=喜欢吃 | k=中式 | thing=早饭 | 。
+suffix6	这是一次 | k=大型 | thing=活动 | 。
+suffix6	who=大家 | 都 | does=明白 | 安全的 | k=重要性 | 。
+renjia6	别 | does=动 | k=人家 | 的 | thing=东西 | 。
+renjia6	k=人家 | 都 | does=做完了 | ，你怎么还没开始？
+renjia6	who=他的意见 | k=为 | 大家 | k=所 | does=接受 | 。
+renjia6	who=我 | k=被 | 这个故事 | k=所 | does=感动 | 。
+mw6a	when=桌子上 | 有 | k=一串 | thing=葡萄 | 。
+mw6a	who=他 | does=送给她 | k=一枝 | thing=花 | 。
+mw6a	请把 | k=这扇 | thing=窗户 | does=关上 | 。
+mw6a	who=这部小说 | 一共有 | k=三卷 | 。
+mw6a	when=经过 | k=一番 | thing=努力 | ，他成功了。
+te6	who=这家店的面 | k=特 | does=好吃 | 。
+te6	when=考场里 | k=异常 | does=安静 | 。
+te6	who=这道题 | k=较为 | does=简单 | 。
+jing6	who=你 | 怎么 | k=净 | does=说 | thing=没用的 | ？
+jing6	who=我和父母 | k=一同 | does=去了 | thing=北京 | 。
+jing6	who=来这里的人 | k=大都 | does=是 | thing=游客 | 。
+yishi6	who=我 | k=一时 | does=想不起 | thing=他的名字 | 。
+yishi6	who=他 | k=一时 | does=冲动 | ，买了很多东西。
+yishi6	who=她 | k=不时 | 地 | does=看看 | thing=窗外 | 。
+rengjiu6	when=十年过去了 | ，他 | k=仍旧 | does=很年轻 | 。
+rengjiu6	when=雨停了 | ，天气 | k=依旧 | does=很冷 | 。
+rengjiu6	who=她 | k=一向 | does=不喜欢 | 迟到。
+yizai6	who=妈妈 | k=一再 | does=提醒 | thing=我 | 带伞。
+yizai6	who=他 | k=一再 | does=犯 | thing=同样的错误 | 。
+yizai6	who=她 | k=再三 | 向我们 | does=表示感谢 | 。
+yizai6	who=他 | does=考虑 | k=再三 | ，决定换工作。
+bujin6	when=听了他的话 | ，大家 | k=不禁 | does=笑了起来 | 。
+bujin6	when=看到这张照片 | ，我 | k=不禁 | does=想起了 | thing=爷爷 | 。
+bujin6	when=看见老师来了 | ，他 | k=赶忙 | does=收起 | thing=手机 | 。
+tedi6	who=他 | k=特地 | when=从北京 | does=来看 | thing=我 | 。
+tedi6	这是我 | k=特意 | 为你 | does=做 | 的 | thing=菜 | 。
+tedi6	who=弟弟 | k=偷偷 | does=吃了 | thing=我的蛋糕 | 。
+weibi6	who=贵的东西 | k=未必 | does=好 | 。
+weibi6	who=他说的 | k=未必 | does=是真的 | 。
+weibi6	when=我到的时候 | ，他 | k=恰好 | does=要出门 | 。
+weibi6	who=这些钱 | k=恰好 | does=够买 | thing=一张票 | 。
+daoshi6	who=这家饭馆 | k=倒是 | does=便宜 | ，就是太远了。
+daoshi6	who=你 | k=倒是 | does=快一点儿 | 呀！
+daoshi6	雨这么大， | who=我们 | k=干脆 | does=别去了 | 。
+daoshi6	who=他 | k=干脆 | 把 | thing=手机 | does=关了 | 。
+mingming6	who=你 | k=明明 | does=知道 | ，为什么不告诉我？
+mingming6	who=他 | k=明明 | does=很累 | ，却说不累。
+mingming6	who=雨 | k=总算 | does=停了 | 。
+mingming6	when=忙了一年 | ，我 | k=总算 | does=可以休息了 | 。
+yu6	who=这家公司 | does=成立 | k=于 | when=一九九八年 | 。
+yu6	who=学校 | does=位 | k=于 | when=市中心 | 。
+yu6	who=今年的收入 | does=高 | k=于 | thing=去年 | 。
+yu6	who=运动 | does=有利 | k=于 | thing=健康 | 。
+zhiyu6	我肯定去， | k=至于 | thing=他 | ，我就不知道了。
+zhiyu6	who=他 | k=因 | thing=病 | does=请了三天假 | 。
+zhiyu6	k=除 | when=周一 | k=外 | ，博物馆每天开放。
+buliao6	我去找他， | k=不料 | who=他 | does=已经走了 | 。
+buliao6	请写下您的电话， | k=以便 | who=我们 | does=联系 | 。
+buliao6	你早一点儿出门， | k=以免 | does=迟到 | 。
+la6	does=下雪 | k=啦 | ，快来看！
+la6	who=他 | does=还是个孩子 | k=嘛 | ，别怪他。
+la6	who=你 | does=不去 | k=也好 | ，在家休息吧。
+sizi6	who=孩子 | when=在商店里 | k=买这买那 | 。
+sizi6	who=她 | k=左看右看 | ，还是不满意。
+sizi6	thing=他的衣服 | k=东一件西一件 | 。
+sizi6	who=大家 | k=你一句我一句 | ，聊得很开心。
+haorongyi6	who=我 | k=好不容易 | 才 | does=找到 | thing=这家店 | 。
+haorongyi6	who=他 | k=好容易 | does=睡着了 | ，别叫他。
+haorongyi6	k=那倒是 | ，我怎么没想到呢？
+haorongyi6	k=那倒也是 | ，不过太贵了。
+suanle6	k=算了 | ，别 | 跟他 | does=生气了 | 。
+suanle6	太晚了，明天 | does=再去 | k=算了 | 。
+suanle6	k=得了 | ，别再 | does=开玩笑了 | 。
+suanle6	who=你 | does=给他打个电话 | k=得了 | 。
+dao6	k=到 | when=现在 | k=为止 | ，一切都很顺利。
+dao6	who=今天的课 | 就 | k=到 | when=这里 | k=为止 | 。
+dao6	who=你 | 怎么 | does=骗 | k=到 | thing=我 | k=头上来了 | ？
+haoni6	k=好你个 | who=小明 | ，又 | does=骗我 | ！
+haoni6	k=看把 | who=孩子 | does=高兴 | k=得 | ！
+haoni6	k=看 | who=你 | does=急 | k=的 | ，还早呢。
+haoni6	k=瞧 | who=他 | does=得意 | k=的 | ！
+buyi6	k=不看不 | 知道， | k=一看 | does=吓一跳 | 。
+buyi6	who=你 | k=早不说，晚不说 | ，现在才 | does=说 | ！
+buyi6	who=他 | k=这也不吃，那也不吃 | 。
+fangzhe6	who=他 | k=放着 | thing=好日子 | k=不 | does=过 | ，去山里住。
+fangzhe6	k=丢了就丢了 | ，别难过。
+fangzhe6	k=朋友归朋友 | ， | k=生意归生意 | 。
+toule6	thing=我的衣服 | 都 | does=湿 | k=透了 | 。
+toule6	thing=这个苹果 | does=熟 | k=透了 | 。
+toule6	who=这件事 | k=把 | thing=他 | does=急坏了 | 。
+toule6	who=一场大雨 | k=把 | thing=路 | does=淹了 | 。
+toule6	多穿一点儿，别 | k=把 | who=孩子 | does=冻着了 | 。
+yaome6	who=他的心情 | k=一时 | does=好 | ， | k=一时 | does=坏 | 。
+yaome6	k=要么 | who=你 | does=去 | ， | k=要么 | who=我 | does=去 | 。
+yaome6	when=周末 | who=他 | k=要么 | does=看书 | ， | k=要么 | does=运动 | 。
+sui6	who=他 | k=虽 | does=年轻 | ， | k=但 | does=很有经验 | 。
+sui6	thing=房间 | k=虽 | does=小 | ， | k=却 | does=很干净 | 。
+sui6	k=就算 | does=下雨 | ， | who=我 | k=也 | does=要去 | 。
+sui6	k=就算 | who=你 | does=不说 | ， | who=我 | k=也 | does=知道 | 。
+fanshi6	k=凡是 | who=去过那里的人 | k=都 | does=说好 | 。
+fanshi6	k=除非 | who=你 | does=去 | ， | who=我 | k=才 | does=去 | 。
+fanshi6	k=除非 | does=下大雨 | ， | k=否则 | thing=比赛 | does=不会取消 | 。
+yuqi6	k=与其 | does=等他 | ， | k=不如 | who=我们 | does=先走 | 。
+yuqi6	k=与其 | does=后悔 | ， | k=不如 | does=现在开始努力 | 。
+yuqi6	who=他 | k=之所以 | does=成功 | ， | k=是因为 | does=很努力 | 。
+newmean6	thing=这辆自行车 | 有 | k=八成 | does=新 | 。
+newmean6	哥哥喜欢运动， | who=弟弟 | k=则 | does=喜欢看书 | 。
+newmean6	who=她 | k=冲 | thing=我 | does=点了点头 | 。
+newmean6	who=我们 | 会 | k=尽全力 | does=帮助你 | 。
+xie6	thing=这个问题 | 应该 | k=加以 | does=解决 | 。
+xie6	when=在朋友的帮助下 | ， | thing=计划 | k=得以 | does=实现 | 。
+xie6	thing=这些数据 | k=足以 | does=说明 | 问题。
+xie6	thing=这项工作 | 还 | k=未 | does=完成 | 。

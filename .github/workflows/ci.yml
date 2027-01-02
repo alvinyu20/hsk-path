@@ -112,6 +112,8 @@ jobs:
             group: hsk4
           - name: HSK 5
             group: hsk5
+          - name: HSK 6
+            group: hsk6
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

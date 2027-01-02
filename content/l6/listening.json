@@ -1,0 +1,602 @@
+{
+ "clips": [
+  {
+   "zh": "专家说，未来十年人工智能会改变很多职业。",
+   "en": "Experts say that AI will change many professions in the next ten years.",
+   "notes": [
+    "专家 zhuānjiā: both syllables are high and flat.",
+    "职业 zhíyè: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "这条新闻一公布，马上引起了大家的关注。",
+   "en": "As soon as this news was announced, it drew everyone's attention.",
+   "notes": [
+    "公布 gōngbù: a high flat tone, then a fall.",
+    "引起 yǐnqǐ: two third tones in a row, so 引 rises (say yínqǐ)."
+   ]
+  },
+  {
+   "zh": "请大家保持安静，演出马上就要开始了。",
+   "en": "Please keep quiet, everyone; the performance is about to begin.",
+   "notes": [
+    "保持 bǎochí: 保 only dips before the rising 持.",
+    "演出 yǎnchū: 演 only dips before the high flat 出."
+   ]
+  },
+  {
+   "zh": "他放弃了城里的工作，回老家种苹果。",
+   "en": "He gave up his job in the city and went back to his hometown to grow apples.",
+   "notes": [
+    "放弃 fàngqì: both syllables fall.",
+    "苹果 píngguǒ: a rise, then a dip."
+   ]
+  },
+  {
+   "zh": "经过三年的努力，这座大桥终于建成了。",
+   "en": "After three years of hard work, this great bridge has finally been built.",
+   "notes": [
+    "努力 nǔlì: 努 only dips before the falling 力.",
+    "终于 zhōngyú: a high flat tone, then a rise."
+   ]
+  },
+  {
+   "zh": "这家博物馆收藏了很多珍贵的文物。",
+   "en": "This museum has collected many precious relics.",
+   "notes": [
+    "收藏 shōucáng: a high flat tone, then a rise.",
+    "珍贵 zhēnguì: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "沙漠里白天很热，晚上却冷得让人受不了。",
+   "en": "In the desert it is very hot by day, but at night it is so cold that you can't bear it.",
+   "notes": [
+    "沙漠 shāmò: a high flat tone, then a fall.",
+    "晚上 wǎnshang: 晚 stays low, and 上 is light and short."
+   ]
+  },
+  {
+   "zh": "由于大雾，机场的航班全部取消了。",
+   "en": "Because of heavy fog, all the flights at the airport have been cancelled.",
+   "notes": [
+    "机场 jīchǎng: a high flat tone, then a dip.",
+    "全部 quánbù: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "她的演讲非常精彩，观众不停地鼓掌。",
+   "en": "Her speech was wonderful, and the audience kept on clapping.",
+   "notes": [
+    "演讲 yǎnjiǎng: two third tones in a row, so 演 rises (say yánjiǎng).",
+    "精彩 jīngcǎi: a high flat tone, then a dip."
+   ]
+  },
+  {
+   "zh": "医生提醒我，不能长时间保持一个姿势。",
+   "en": "The doctor reminded me that I must not keep one posture for a long time.",
+   "notes": [
+    "提醒 tíxǐng: a rise, then a dip.",
+    "姿势 zīshì: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "我们应该尊重当地的风俗和文化。",
+   "en": "We should respect local customs and culture.",
+   "notes": [
+    "尊重 zūnzhòng: a high flat tone, then a fall.",
+    "风俗 fēngsú: a high flat tone, then a rise."
+   ]
+  },
+  {
+   "zh": "警察很快就抓住了那个小偷。",
+   "en": "The police soon caught that thief.",
+   "notes": [
+    "警察 jǐngchá: 警 only dips before the rising 察.",
+    "抓住 zhuā zhù: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "这个故事告诉我们，骄傲使人落后。",
+   "en": "This story tells us that pride makes people fall behind.",
+   "notes": [
+    "骄傲 jiāo'ào: a high flat tone, then a fall.",
+    "落后 luòhòu: both syllables fall."
+   ]
+  },
+  {
+   "zh": "今年的粮食产量比去年增加了一成。",
+   "en": "This year's grain output has gone up ten per cent on last year.",
+   "notes": [
+    "粮食 liángshi: 粮 rises, and 食 is light and short.",
+    "增加 zēngjiā: both syllables are high and flat."
+   ]
+  },
+  {
+   "zh": "他从小就对历史产生了浓厚的兴趣。",
+   "en": "He has had a deep interest in history since he was little.",
+   "notes": [
+    "历史 lìshǐ: a fall, then a dip.",
+    "产生 chǎnshēng: 产 only dips before the high flat 生."
+   ]
+  },
+  {
+   "zh": "地震发生以后，救援队连夜赶到了现场。",
+   "en": "After the earthquake, the rescue team rushed to the scene that same night.",
+   "notes": [
+    "地震 dìzhèn: both syllables fall.",
+    "救援 jiùyuán: a fall, then a rise."
+   ]
+  },
+  {
+   "zh": "这种药有一定的副作用，不能随便吃。",
+   "en": "This medicine has some side effects; you can't take it casually.",
+   "notes": [
+    "作用 zuòyòng: both syllables fall.",
+    "随便 suíbiàn: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "比赛进行到最后一分钟，两队还是平局。",
+   "en": "In the last minute of the match, the two teams were still level.",
+   "notes": [
+    "比赛 bǐsài: 比 only dips before the falling 赛.",
+    "进行 jìnxíng: a fall, then a rise."
+   ]
+  },
+  {
+   "zh": "老板答应给我们发奖金，大家高兴极了。",
+   "en": "The boss promised to give us a bonus, and everyone was extremely happy.",
+   "notes": [
+    "答应 dāying: 答 is high and flat, and 应 is light and short.",
+    "奖金 jiǎngjīn: 奖 only dips before the high flat 金."
+   ]
+  },
+  {
+   "zh": "这条河全长一千公里，经过三个省。",
+   "en": "This river is a thousand kilometres long in all and passes through three provinces.",
+   "notes": [
+    "全长 quáncháng: both syllables rise.",
+    "经过 jīngguò: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "请先阅读说明，再按下红色的开关。",
+   "en": "Please read the instructions first, then press the red switch.",
+   "notes": [
+    "阅读 yuèdú: a fall, then a rise.",
+    "说明 shuōmíng: a high flat tone, then a rise."
+   ]
+  },
+  {
+   "zh": "孩子们围着老人，听他讲过去的故事。",
+   "en": "The children sat round the old man and listened to his stories of the past.",
+   "notes": [
+    "老人 lǎorén: 老 only dips before the rising 人.",
+    "故事 gùshi: 故 falls, and 事 is light and short."
+   ]
+  },
+  {
+   "zh": "我对这次谈判的结果表示满意。",
+   "en": "I am satisfied with the result of these negotiations.",
+   "notes": [
+    "谈判 tánpàn: a rise, then a fall.",
+    "满意 mǎnyì: 满 only dips before the falling 意."
+   ]
+  },
+  {
+   "zh": "他一向准时，今天恐怕是遇到了堵车。",
+   "en": "He is always on time. I'm afraid he has run into a traffic jam today.",
+   "notes": [
+    "准时 zhǔnshí: 准 only dips before the rising 时.",
+    "恐怕 kǒngpà: 恐 only dips before the falling 怕."
+   ]
+  },
+  {
+   "zh": "这位作家的作品被翻译成了二十多种语言。",
+   "en": "This writer's works have been translated into more than twenty languages.",
+   "notes": [
+    "作品 zuòpǐn: a fall, then a dip.",
+    "语言 yǔyán: 语 only dips before the rising 言."
+   ]
+  },
+  {
+   "zh": "由此可见，教育对一个国家有多么重要。",
+   "en": "From this we can see how important education is to a country.",
+   "notes": [
+    "教育 jiàoyù: both syllables fall.",
+    "重要 zhòngyào: both syllables fall."
+   ]
+  },
+  {
+   "zh": "别着急，我们一步一步地解决问题。",
+   "en": "Don't worry; we'll solve the problem step by step.",
+   "notes": [
+    "着急 zháojí: both syllables rise.",
+    "解决 jiějué: 解 only dips before the rising 决."
+   ]
+  },
+  {
+   "zh": "风突然停了，海面变得像镜子一样平静。",
+   "en": "The wind suddenly stopped, and the sea became as calm as a mirror.",
+   "notes": [
+    "突然 tūrán: a high flat tone, then a rise.",
+    "平静 píngjìng: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "这场音乐会的门票早就卖完了。",
+   "en": "The tickets for this concert sold out long ago.",
+   "notes": [
+    "门票 ménpiào: a rise, then a fall.",
+    "早就 zǎo jiù: 早 only dips before the falling 就."
+   ]
+  },
+  {
+   "zh": "我劝了他半天，他总算同意去看医生了。",
+   "en": "I talked to him for ages, and at last he agreed to see a doctor.",
+   "notes": [
+    "总算 zǒngsuàn: 总 only dips before the falling 算.",
+    "同意 tóngyì: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "政府正在采取措施，减少城市的污染。",
+   "en": "The government is taking measures to reduce pollution in the city.",
+   "notes": [
+    "政府 zhèngfǔ: a fall, then a dip.",
+    "措施 cuòshī: a fall, then a high flat tone."
+   ]
+  },
+  {
+   "zh": "他明明知道答案，却假装不知道。",
+   "en": "He clearly knows the answer, but he pretends not to know.",
+   "notes": [
+    "答案 dá'àn: a rise, then a fall.",
+    "假装 jiǎ zhuāng: 假 only dips before the high flat 装."
+   ]
+  },
+  {
+   "zh": "如果你遇到困难，可以随时跟我联系。",
+   "en": "If you run into difficulties, you can contact me at any time.",
+   "notes": [
+    "困难 kùnnan: 困 falls, and 难 is light and short.",
+    "随时 suíshí: both syllables rise."
+   ]
+  },
+  {
+   "zh": "古代的商人带着瓷器穿过沙漠。",
+   "en": "Merchants of ancient times crossed the desert with porcelain.",
+   "notes": [
+    "古代 gǔdài: 古 only dips before the falling 代.",
+    "商人 shāngrén: a high flat tone, then a rise."
+   ]
+  },
+  {
+   "zh": "这台机器的操作非常简单，一学就会。",
+   "en": "This machine is very simple to operate; you'll learn it at once.",
+   "notes": [
+    "机器 jīqì: a high flat tone, then a fall.",
+    "简单 jiǎndān: 简 only dips before the high flat 单."
+   ]
+  },
+  {
+   "zh": "桥上的灯一亮，整座城市都变美了。",
+   "en": "As soon as the lights on the bridge come on, the whole city turns beautiful.",
+   "notes": [
+    "城市 chéngshì: a rise, then a fall.",
+    "整座 zhěng zuò: 整 only dips before the falling 座."
+   ]
+  },
+  {
+   "zh": "这件事的真相到现在还没有人知道。",
+   "en": "To this day no one knows the truth of this matter.",
+   "notes": [
+    "真相 zhēnxiàng: a high flat tone, then a fall.",
+    "知道 zhīdào: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "他的脾气很急，但是心地非常善良。",
+   "en": "He has a quick temper, but he is very kind at heart.",
+   "notes": [
+    "脾气 píqi: 脾 rises, and 气 is light and short.",
+    "善良 shànliáng: a fall, then a rise."
+   ]
+  },
+  {
+   "zh": "我们要学会控制自己的情绪。",
+   "en": "We must learn to control our own emotions.",
+   "notes": [
+    "控制 kòngzhì: both syllables fall.",
+    "情绪 qíngxù: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "春天一到，草原上就开满了各种各样的花。",
+   "en": "As soon as spring comes, all kinds of flowers bloom over the grassland.",
+   "notes": [
+    "春天 chūntiān: both syllables are high and flat.",
+    "草原 cǎoyuán: 草 only dips before the rising 原."
+   ]
+  },
+  {
+   "zh": "这份合同有几个地方需要修改。",
+   "en": "There are a few places in this contract that need to be changed.",
+   "notes": [
+    "合同 hétóng: both syllables rise.",
+    "修改 xiūgǎi: a high flat tone, then a dip."
+   ]
+  },
+  {
+   "zh": "现在的年轻人更加重视生活的质量。",
+   "en": "Young people now pay more attention to the quality of life.",
+   "notes": [
+    "重视 zhòngshì: both syllables fall.",
+    "质量 zhìliàng: both syllables fall."
+   ]
+  },
+  {
+   "zh": "请把行李放在上面的架子上。",
+   "en": "Please put your luggage on the rack above.",
+   "notes": [
+    "行李 xíngli: 行 rises, and 李 is light and short.",
+    "架子 jiàzi: 架 falls, and 子 is light and short."
+   ]
+  },
+  {
+   "zh": "那位老人一个人住，邻居们经常去照顾他。",
+   "en": "That old man lives alone, and the neighbours often go to look after him.",
+   "notes": [
+    "邻居 línjū: a rise, then a high flat tone.",
+    "照顾 zhàogù: both syllables fall."
+   ]
+  },
+  {
+   "zh": "科学家在海底发现了一种新的动物。",
+   "en": "Scientists have discovered a new kind of animal on the sea floor.",
+   "notes": [
+    "科学家 kēxuéjiā: high and flat, a rise, then high and flat again.",
+    "海底 hǎidǐ: two third tones in a row, so 海 rises (say háidǐ)."
+   ]
+  },
+  {
+   "zh": "这道题我考虑了很久，还是没有把握。",
+   "en": "I have thought about this question for a long time, but I'm still not sure.",
+   "notes": [
+    "考虑 kǎolǜ: 考 only dips before the falling 虑.",
+    "把握 bǎwò: 把 only dips before the falling 握."
+   ]
+  },
+  {
+   "zh": "旅行让我看到了世界的另一面。",
+   "en": "Travelling has let me see another side of the world.",
+   "notes": [
+    "旅行 lǚxíng: 旅 only dips before the rising 行.",
+    "世界 shìjiè: both syllables fall."
+   ]
+  },
+  {
+   "zh": "导游一边走，一边介绍这座古城的历史。",
+   "en": "As the guide walked, he introduced the history of this ancient city.",
+   "notes": [
+    "导游 dǎoyóu: 导 only dips before the rising 游.",
+    "介绍 jièshào: both syllables fall."
+   ]
+  },
+  {
+   "zh": "他不顾危险，跳进河里救了那个孩子。",
+   "en": "He ignored the danger, jumped into the river and saved the child.",
+   "notes": [
+    "危险 wēixiǎn: a high flat tone, then a dip.",
+    "孩子 háizi: 孩 rises, and 子 is light and short."
+   ]
+  },
+  {
+   "zh": "这两种颜色搭配在一起，看着很舒服。",
+   "en": "These two colours go together and are very comfortable to look at.",
+   "notes": [
+    "颜色 yánsè: a rise, then a fall.",
+    "舒服 shūfu: 舒 is high and flat, and 服 is light and short."
+   ]
+  },
+  {
+   "zh": "公司决定扩大生产，再招两百名工人。",
+   "en": "The company has decided to expand production and hire two hundred more workers.",
+   "notes": [
+    "扩大 kuòdà: both syllables fall.",
+    "生产 shēngchǎn: a high flat tone, then a dip."
+   ]
+  },
+  {
+   "zh": "我把钥匙忘在办公室了，只好请人开锁。",
+   "en": "I left my key at the office, so I had to ask someone to open the lock.",
+   "notes": [
+    "钥匙 yàoshi: 钥 falls, and 匙 is light and short.",
+    "办公室 bàngōngshì: a fall, a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "传说这座山上住着一位公主。",
+   "en": "Legend says a princess lives on this mountain.",
+   "notes": [
+    "传说 chuánshuō: a rise, then a high flat tone.",
+    "公主 gōngzhǔ: a high flat tone, then a dip."
+   ]
+  },
+  {
+   "zh": "市场竞争越来越激烈，小公司很难生存。",
+   "en": "Market competition is getting fiercer and fiercer, and it is hard for small companies to survive.",
+   "notes": [
+    "竞争 jìngzhēng: a fall, then a high flat tone.",
+    "激烈 jīliè: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "她一看到那封信，眼泪就流了下来。",
+   "en": "As soon as she saw that letter, her tears ran down.",
+   "notes": [
+    "看到 kàn dào: both syllables fall.",
+    "眼泪 yǎnlèi: 眼 only dips before the falling 泪."
+   ]
+  },
+  {
+   "zh": "只要坚持锻炼，身体就会慢慢恢复。",
+   "en": "As long as you keep on exercising, your body will slowly recover.",
+   "notes": [
+    "锻炼 duànliàn: both syllables fall.",
+    "恢复 huīfù: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "这个地区的气候非常干燥，很少下雨。",
+   "en": "The climate of this region is very dry, and it seldom rains.",
+   "notes": [
+    "地区 dìqū: a fall, then a high flat tone.",
+    "气候 qìhòu: both syllables fall."
+   ]
+  },
+  {
+   "zh": "不要轻易相信网上的广告。",
+   "en": "Don't believe online advertisements too easily.",
+   "notes": [
+    "相信 xiāngxìn: a high flat tone, then a fall.",
+    "广告 guǎnggào: 广 only dips before the falling 告."
+   ]
+  },
+  {
+   "zh": "两国的领导人就合作问题交换了意见。",
+   "en": "The leaders of the two countries exchanged views on cooperation.",
+   "notes": [
+    "合作 hézuò: a rise, then a fall.",
+    "交换 jiāohuàn: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "他的成功不是靠运气，而是靠坚持。",
+   "en": "His success came not from luck but from not giving up.",
+   "notes": [
+    "成功 chénggōng: a rise, then a high flat tone.",
+    "运气 yùnqi: 运 falls, and 气 is light and short."
+   ]
+  },
+  {
+   "zh": "这张桌子太占地方了，把它搬走吧。",
+   "en": "This table takes up too much space; let's move it away.",
+   "notes": [
+    "桌子 zhuōzi: 桌 is high and flat, and 子 is light and short.",
+    "地方 dìfang: 地 falls, and 方 is light and short."
+   ]
+  },
+  {
+   "zh": "请在规定的时间内完成任务。",
+   "en": "Please complete the task within the set time.",
+   "notes": [
+    "规定 guīdìng: a high flat tone, then a fall.",
+    "任务 rènwu: 任 falls, and 务 is light and short."
+   ]
+  },
+  {
+   "zh": "他说话总是很幽默，大家都喜欢他。",
+   "en": "He is always humorous when he talks, and everyone likes him.",
+   "notes": [
+    "幽默 yōumò: a high flat tone, then a fall.",
+    "喜欢 xǐhuan: 喜 stays low, and 欢 is light and short."
+   ]
+  },
+  {
+   "zh": "老师鼓励我们大胆提出自己的看法。",
+   "en": "The teacher encouraged us to be bold and put forward our own views.",
+   "notes": [
+    "鼓励 gǔlì: 鼓 only dips before the falling 励.",
+    "提出 tíchū: a rise, then a high flat tone."
+   ]
+  },
+  {
+   "zh": "火车穿过一座又一座大山，一直向西开。",
+   "en": "The train went through one big mountain after another, heading west all the way.",
+   "notes": [
+    "火车 huǒchē: 火 only dips before the high flat 车.",
+    "一直 yìzhí: 一 is said yì (a fall) before the rising 直."
+   ]
+  },
+  {
+   "zh": "晚饭以后，我们沿着河边散了一会儿步。",
+   "en": "After dinner we took a walk along the river for a while.",
+   "notes": [
+    "晚饭 wǎnfàn: 晚 only dips before the falling 饭.",
+    "沿着 yán zhe: 沿 rises, and 着 is light and short."
+   ]
+  },
+  {
+   "zh": "这件衣服的款式很流行，就是颜色太深。",
+   "en": "The style of these clothes is very popular; it's just that the colour is too dark.",
+   "notes": [
+    "款式 kuǎnshì: 款 only dips before the falling 式.",
+    "颜色 yánsè: a rise, then a fall."
+   ]
+  },
+  {
+   "zh": "父母的支持给了我很大的力量。",
+   "en": "My parents' support gave me great strength.",
+   "notes": [
+    "支持 zhīchí: a high flat tone, then a rise.",
+    "力量 lìliàng: both syllables fall."
+   ]
+  },
+  {
+   "zh": "他用了一个月的时间，走完了全程。",
+   "en": "He took a month to walk the whole way.",
+   "notes": [
+    "时间 shíjiān: a rise, then a high flat tone.",
+    "全程 quánchéng: both syllables rise."
+   ]
+  },
+  {
+   "zh": "只有互相信任，合作才能长久。",
+   "en": "Only with mutual trust can cooperation last long.",
+   "notes": [
+    "互相 hùxiāng: a fall, then a high flat tone.",
+    "长久 chángjiǔ: a rise, then a dip."
+   ]
+  },
+  {
+   "zh": "对不起，您拨打的电话正在通话中。",
+   "en": "Sorry, the number you have called is busy at the moment.",
+   "notes": [
+    "电话 diànhuà: both syllables fall.",
+    "通话 tōnghuà: a high flat tone, then a fall."
+   ]
+  },
+  {
+   "zh": "别把这件事告诉外人，这是我们的秘密。",
+   "en": "Don't tell outsiders about this. It's our secret.",
+   "notes": [
+    "告诉 gàosu: 告 falls, and 诉 is light and short.",
+    "秘密 mìmì: both syllables fall."
+   ]
+  }
+ ],
+ "tones": [
+  {
+   "zh": "妈",
+   "py": "mā",
+   "label": "High and flat"
+  },
+  {
+   "zh": "麻",
+   "py": "má",
+   "label": "Rising"
+  },
+  {
+   "zh": "马",
+   "py": "mǎ",
+   "label": "Dips, then rises"
+  },
+  {
+   "zh": "骂",
+   "py": "mà",
+   "label": "Falling"
+  }
+ ]
+}

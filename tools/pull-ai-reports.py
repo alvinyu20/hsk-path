@@ -20,7 +20,7 @@ import datetime, json, os, re, sys, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WHY = {'ai': 'The AI thinks the card is wrong', 'card': 'A learner says the card is wrong', 'answer': 'A learner thinks the AI\'s explanation is wrong',
        'right': 'A learner thinks their answer should count as right'}
-HEAD = '''Hello! These are problem reports from an HSK study site (HSK 1 to 5, the HSK 3.0 syllabus, simplified characters). Learners asked an AI
+HEAD = '''Hello! These are problem reports from an HSK study site (HSK 1 to 6, the HSK 3.0 syllabus, simplified characters). Learners asked an AI
 about a card or a question on the site, and either the AI or the learner thought something was wrong. Please act as a native speaker and Chinese
 teacher and judge each one.
 
