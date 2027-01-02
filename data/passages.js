@@ -72492,8 +72492,8 @@ window.SHANLU_PASSAGES = {
     },
     {
      "s": "男",
-     "zh": "好，为了身体，我尽最大的努力。",
-     "py": "Hǎo, wèile shēntǐ, wǒ jìn zuì dà de nǔlì.",
+     "zh": "好，为了身体，我会尽最大的努力。",
+     "py": "Hǎo, wèile shēntǐ, wǒ huì jìn zuì dà de nǔlì.",
      "en": "All right. For my health, I'll do my utmost."
     }
    ],
@@ -80238,8 +80238,8 @@ window.SHANLU_PASSAGES = {
     },
     {
      "s": "男",
-     "zh": "学校上周讲了海洋污染。每年有很多塑料流入大海，鱼会当成食物吃下去。",
-     "py": "Xuéxiào shàngzhōu jiǎng le hǎiyáng wūrǎn. Měinián yǒu hěn duō sùliào liúrù dàhǎi, yú huì dàngchéng shíwù chī xiàqù.",
+     "zh": "学校上周讲了海洋污染。每年有很多塑料流入大海，鱼会把它当成食物吃下去。",
+     "py": "Xuéxiào shàngzhōu jiǎng le hǎiyáng wūrǎn. Měinián yǒu hěn duō sùliào liúrù dàhǎi, yú huì bǎ tā dàngchéng shíwù chī xiàqù.",
      "en": "At school last week they talked about pollution in the sea. A lot of plastic flows into the sea every year, and fish eat it as food."
     },
     {

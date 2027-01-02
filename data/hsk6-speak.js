@@ -1145,9 +1145,9 @@ window.HSK6_SPEAK = {
      "en": "We're lost on the mountain. There are trees all around, and it's getting dark."
     },
     {
-     "zh": "三个人。我朋友不料摔了一下，脚疼得走不了路。",
-     "py": "Sān ge rén. Wǒ péngyou búliào shuāi le yíxià, jiǎo téng de zǒu bù liǎo lù.",
-     "en": "Three. My friend fell unexpectedly, and his foot hurts so much that he can't walk."
+     "zh": "三个人。本来很顺利，不料我朋友摔了一下，脚疼得走不了路。",
+     "py": "Sān ge rén. Běnlái hěn shùnlì, búliào wǒ péngyou shuāi le yíxià, jiǎo téng de zǒu bù liǎo lù.",
+     "en": "Three. It was all going well, but then my friend fell, and his foot hurts so much that he can't walk."
     },
     {
      "zh": "只剩一成了。位置刚发过去，请快一点！",
@@ -2671,9 +2671,9 @@ window.HSK6_SPEAK = {
      "en": "I want to be a translator and introduce Chinese novels to more people."
     },
     {
-     "zh": "太珍贵了！我会把它挂在家里最明显的地方。",
-     "py": "Tài zhēnguì le! Wǒ huì bǎ tā guà zài jiā lǐ zuì míngxiǎn de dìfang.",
-     "en": "It's so precious! I'll hang it in the most visible place in my home."
+     "zh": "太珍贵了！我会把它挂在客厅里，每天都能看到。",
+     "py": "Tài zhēnguì le! Wǒ huì bǎ tā guà zài kètīng lǐ, měitiān dōu néng kàn dào.",
+     "en": "It's so precious! I'll hang it in my living room, where I can see it every day."
     },
     {
      "zh": "一定。就算再忙，我也会每年给您打电话。",

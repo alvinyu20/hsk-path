@@ -8131,12 +8131,14 @@
   {
    "a": "拆除",
    "b": "重建",
-   "note": "拆除 is to take a building down and 重建 is to build it again."
+   "note": "Two steps of one job, not opposites: 拆除 is to take a building down and 重建 is to build it again. The opposite of 拆除 is 建造.",
+   "pair": true
   },
   {
    "a": "攻击",
    "b": "抵抗",
-   "note": "攻击 is to attack and 抵抗 is to fight back."
+   "note": "The two sides of a fight: 攻击 is to attack and 抵抗 is to fight back.",
+   "pair": true
   },
   {
    "a": "师父",
@@ -8186,7 +8188,8 @@
   {
    "a": "赞同",
    "b": "质疑",
-   "note": "赞同 is to agree with an idea; 质疑 is to question it."
+   "note": "Two ways to react to an idea: 赞同 is to agree with it and 质疑 is to question it. The opposite of 赞同 is 反对.",
+   "pair": true
   },
   {
    "a": "加剧",
