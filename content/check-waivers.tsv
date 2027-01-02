@@ -240,3 +240,4 @@ passage:p5-promotion:next2	meaning	百分之三十 is 30%; the checker reads 百
 passage:p5-rentrise:line1	meaning	五百？ alone is "500?"; the checker joins it with 一下子 into 501
 passage:p5-hospitalqueue:line4	meaning	去不了 is a "cannot" complement (verb + 不了), so "not able to" is right without 能
 passage:p5-hospitalqueue:q2	meaning	去不了 is a "cannot" complement (verb + 不了), so "not able to" is right without 能
+exam:R3:8:passage	level	余 is only named as the second character of 剩余 (a HSK 6 word), to explain why people eat fish at New Year	“剩余”的“余”

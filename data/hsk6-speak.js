@@ -2131,7 +2131,7 @@ window.HSK6_SPEAK = {
    "ai": [
     {
      "zh": "你也去新疆吗？我在终点站下车。",
-     "py": "Nǐ yě qù xīn jiāng ma? Wǒ zài zhōngdiǎn zhàn xià chē.",
+     "py": "Nǐ yě qù Xīnjiāng ma? Wǒ zài zhōngdiǎn zhàn xià chē.",
      "en": "Are you going to Xinjiang too? I'm getting off at the last stop."
     },
     {
@@ -2146,7 +2146,7 @@ window.HSK6_SPEAK = {
     },
     {
      "zh": "当然是羊肉串！还有葡萄，新疆的葡萄特别甜。",
-     "py": "Dāngrán shì yángròu chuàn! Hái yǒu pútao, xīn jiāng de pútao tèbié tián.",
+     "py": "Dāngrán shì yángròu chuàn! Hái yǒu pútao, Xīnjiāng de pútao tèbié tián.",
      "en": "Lamb skewers, of course! And grapes: Xinjiang's grapes are really sweet."
     },
     {
@@ -2158,7 +2158,7 @@ window.HSK6_SPEAK = {
    "you": [
     {
      "zh": "对，我沿着丝绸之路走，先去看沙漠，再去看草原。",
-     "py": "Duì, wǒ yán zhe sīchóu zhī lù zǒu, xiān qù kàn shāmò, zài qù kàn cǎoyuán.",
+     "py": "Duì, wǒ yán zhe Sīchóu zhī Lù zǒu, xiān qù kàn shāmò, zài qù kàn cǎoyuán.",
      "en": "Yes, I'm going along the Silk Road: first the desert, then the grasslands."
     },
     {
@@ -2977,7 +2977,7 @@ window.HSK6_SPEAK = {
     },
     {
      "zh": "我要在兰州换车，来不及了怎么办？",
-     "py": "Wǒ yào zài lán zhōu huàn chē, láibují le zěnmebàn?",
+     "py": "Wǒ yào zài Lánzhōu huàn chē, láibují le zěnmebàn?",
      "en": "I have to change trains at Lanzhou. What if I'm too late?"
     },
     {

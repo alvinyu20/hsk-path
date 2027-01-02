@@ -328,5 +328,9 @@ window.SHANLU_LEXICON = {
 "用水量": "yòngshuǐliàng",
 "随地": "suídì",
 "干干净净": "gāngānjìngjìng",
-"干草": "gāncǎo"
+"干草": "gāncǎo",
+"兰州": "Lánzhōu",
+"敦煌": "Dūnhuáng",
+"新疆": "Xīnjiāng",
+"丝绸之路": "Sīchóu zhī Lù"
 };

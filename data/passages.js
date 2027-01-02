@@ -70938,7 +70938,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "听说你假期要沿着丝绸之路旅行，是真的吗？",
-     "py": "Tīngshuō nǐ jiàqī yào yán zhe sīchóu zhī lù lǚxíng, shì zhēn de ma?",
+     "py": "Tīngshuō nǐ jiàqī yào yán zhe Sīchóu zhī Lù lǚxíng, shì zhēn de ma?",
      "en": "I hear you're going to travel along the Silk Road in the holidays. Is it true?"
     },
     {
@@ -70956,7 +70956,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "从西安出发，先坐火车到兰州，再往西走。我的老同学恰好也放假，我们一起去。",
-     "py": "Cóng Xī'ān chūfā, xiān zuò huǒchē dào lán zhōu, zài wǎng xī zǒu. Wǒ de lǎo tóngxué qiàhǎo yě fàngjià, wǒmen yìqǐ qù.",
+     "py": "Cóng Xī'ān chūfā, xiān zuò huǒchē dào Lánzhōu, zài wǎng xī zǒu. Wǒ de lǎo tóngxué qiàhǎo yě fàngjià, wǒmen yìqǐ qù.",
      "en": "I'll set out from Xi'an, take the train to Lanzhou first, and then go west. My old classmate happens to be on holiday too, so we're going together."
     },
     {
@@ -71062,7 +71062,7 @@ window.SHANLU_PASSAGES = {
       },
       {
        "zh": "兰州",
-       "py": "Lán zhōu"
+       "py": "Lánzhōu"
       },
       {
        "zh": "北京",
@@ -71078,7 +71078,6 @@ window.SHANLU_PASSAGES = {
    ],
    "words": [
     "于",
-    "州",
     "恰好",
     "至于"
    ],
@@ -71094,7 +71093,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "他们先坐飞机到兰州。",
-     "py": "Tāmen xiān zuò fēijī dào lán zhōu.",
+     "py": "Tāmen xiān zuò fēijī dào Lánzhōu.",
      "en": "They will fly to Lanzhou first.",
      "a": "错",
      "line": [
@@ -71117,7 +71116,7 @@ window.SHANLU_PASSAGES = {
     },
     {
      "zh": "他们坐火车到兰州。",
-     "py": "Tāmen zuò huǒchē dào lán zhōu.",
+     "py": "Tāmen zuò huǒchē dào Lánzhōu.",
      "en": "They take the train to Lanzhou."
     },
     {
@@ -71141,7 +71140,7 @@ window.SHANLU_PASSAGES = {
      },
      {
       "zh": "从西安出发，先坐火车到兰州，再往西走。我的老同学恰好也放假，我们一起去。",
-      "py": "Cóng Xī'ān chūfā, xiān zuò huǒchē dào lán zhōu, zài wǎng xī zǒu. Wǒ de lǎo tóngxué qiàhǎo yě fàngjià, wǒmen yìqǐ qù.",
+      "py": "Cóng Xī'ān chūfā, xiān zuò huǒchē dào Lánzhōu, zài wǎng xī zǒu. Wǒ de lǎo tóngxué qiàhǎo yě fàngjià, wǒmen yìqǐ qù.",
       "en": "I'll set out from Xi'an, take the train to Lanzhou first, and then go west. My old classmate happens to be on holiday too, so we're going together."
      }
     ]

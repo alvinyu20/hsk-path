@@ -64,12 +64,12 @@
    "say": [
     {
      "s": "女",
-     "zh": "为了保护古城的环境，从下个月起，私人汽车不能进入城内。游客可以坐免费的电动车，也可以步行参观。",
-     "en": "To protect the environment of the old town, from next month private cars may not enter. Visitors can take free electric buses or walk round."
+     "zh": "为了保护古城的环境，从下个月起，私人汽车不能进入城内。游客可以坐免费的电动观光车，也可以步行参观。",
+     "en": "To protect the environment of the old town, from next month private cars may not enter. Visitors can take free electric sightseeing cars or walk round."
     }
    ],
    "opts": [
-    "游客可以免费坐电动车",
+    "游客可以免费坐观光车",
     "古城下个月不开放",
     "私人汽车可以进城",
     "参观古城必须买车票"
@@ -601,8 +601,8 @@
    "say": [
     {
      "s": "男",
-     "zh": "有些鸟每年要飞几千公里，它们是怎么找到路的？科学家发现，它们的办法不止一种。白天，它们看太阳的位置；晚上，它们看星星。如果天气不好，它们还能感觉到地球的南北，就像身体里有一张地图。年轻的鸟第一次出发时，往往跟着有经验的老鸟。可是近年来，城市的灯光越来越亮，影响了鸟看星星，不少鸟因此迷路，甚至撞到高楼上。现在，有些城市在鸟经过的季节，会在夜里关掉高楼的灯。",
-     "en": "Some birds fly thousands of kilometres every year. How do they find their way? Scientists have found that they have more than one method. By day they look at the position of the sun; at night they look at the stars. If the weather is not good, they can also sense the earth's north and south, as if they had a map in their bodies. When young birds set out for the first time, they usually follow experienced older birds. But in recent years city lights have become brighter and brighter, which makes it harder for birds to see the stars. Many birds lose their way because of this, or even fly into tall buildings. Now some cities turn off the lights of tall buildings at night in the season when the birds pass through."
+     "zh": "有些鸟每年要飞几千公里，它们是怎么找到路的？科学家发现，它们的办法不止一种。白天，它们看太阳的位置；晚上，它们看星星。如果天气不好，它们还能感觉到哪边是南，哪边是北，就像身体里有一张地图。年轻的鸟第一次出发时，往往跟着有经验的老鸟。可是近年来，城市的灯光越来越亮，影响了鸟看星星，不少鸟因此迷路，甚至撞到高楼上。现在，有些城市在鸟经过的季节，会在夜里关掉高楼的灯。",
+     "en": "Some birds fly thousands of kilometres every year. How do they find their way? Scientists have found that they have more than one method. By day they look at the position of the sun; at night they look at the stars. If the weather is not good, they can also sense which way is south and which is north, as if they had a map in their bodies. When young birds set out for the first time, they usually follow experienced older birds. But in recent years city lights have become brighter and brighter, which makes it harder for birds to see the stars. Many birds lose their way because of this, or even fly into tall buildings. Now some cities turn off the lights of tall buildings at night in the season when the birds pass through."
     }
    ],
    "qs": [
@@ -1187,8 +1187,8 @@
    "qs": [
     {
      "q": {
-      "zh": "男的的公司用什么做产品？",
-      "en": "What does the man's company make its products from?"
+      "zh": "这家公司用什么做产品？",
+      "en": "What does this company make its products from?"
      },
      "opts": [
       "旧衣服",
