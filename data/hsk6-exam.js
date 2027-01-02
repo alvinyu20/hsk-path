@@ -700,7 +700,7 @@ window.HSK6_EXAM = {
     {
      "s": "男",
      "zh": "人为什么会忘记刚刚想做的事？科学家做过一个有趣的实验：让一些人从一个房间走到另一个房间去拿东西，结果很多人一进门就忘了要拿什么。如果在同一个房间里走同样远的路，忘记的人就少得多。科学家解释说，穿过一扇门的时候，大脑会认为旧的任务已经结束，准备开始新的任务，于是把刚才的信息放到一边。所以，下次你站在厨房里想不起来要做什么，别担心，这不是因为你老了，走回原来的房间，往往就能想起来。",
-     "py": "Rén wèishénme huì wàngjì gānggāng xiǎng zuò de shì? Kēxuéjiā zuò guo yí ge yǒuqù de shíyàn: ràng yìxiē rén cóng yí ge fángjiān zǒu dào lìng yí ge fángjiān qù ná dōngxi, jiéguǒ hěn duō rén yí jìn mén jiù wàng le yào ná shénme. Rúguǒ zài tóngyī ge fángjiān lǐ zǒu tóngyàng yuǎn de lù, wàngjì de rén jiù shǎo de duō. Kēxuéjiā jiěshì shuō, chuānguò yì shān mén de shíhou, dànǎo huì rènwéi jiù de rènwu yǐjīng jiéshù, zhǔnbèi kāishǐ xīn de rènwu, yúshì bǎ gāngcái de xìnxī fàng dào yìbiān. Suǒyǐ, xiàcì nǐ zhàn zài chúfáng lǐ xiǎng bù qǐlái yào zuò shénme, bié dānxīn, zhè bú shì yīnwèi nǐ lǎo le, zǒu huí yuánlái de fángjiān, wǎngwǎng jiù néng xiǎng qǐlái.",
+     "py": "Rén wèishénme huì wàngjì gānggāng xiǎng zuò de shì? Kēxuéjiā zuò guo yí ge yǒuqù de shíyàn: ràng yìxiē rén cóng yí ge fángjiān zǒu dào lìng yí ge fángjiān qù ná dōngxi, jiéguǒ hěn duō rén yí jìn mén jiù wàng le yào ná shénme. Rúguǒ zài tóngyī ge fángjiān lǐ zǒu tóngyàng yuǎn de lù, wàngjì de rén jiù shǎo de duō. Kēxuéjiā jiěshì shuō, chuānguò yí shàn mén de shíhou, dànǎo huì rènwéi jiù de rènwu yǐjīng jiéshù, zhǔnbèi kāishǐ xīn de rènwu, yúshì bǎ gāngcái de xìnxī fàng dào yìbiān. Suǒyǐ, xiàcì nǐ zhàn zài chúfáng lǐ xiǎng bù qǐlái yào zuò shénme, bié dānxīn, zhè bú shì yīnwèi nǐ lǎo le, zǒu huí yuánlái de fángjiān, wǎngwǎng jiù néng xiǎng qǐlái.",
      "en": "Why do people forget what they were just about to do? Scientists did an interesting experiment: they had some people walk from one room to another to fetch something, and many of them forgot what to fetch as soon as they went through the door. When they walked just as far inside the same room, far fewer forgot. The scientists explained that when we go through a door, the brain thinks the old task has ended and gets ready to start a new one, so it puts the information aside. So next time you stand in the kitchen and can't think what you came for, don't worry. It isn't because you are old. Go back to the first room, and you will often remember."
     }
    ],
@@ -739,7 +739,7 @@ window.HSK6_EXAM = {
      "opts": [
       {
        "zh": "穿过一扇门以后",
-       "py": "Chuānguò yì shān mén yǐhòu"
+       "py": "Chuānguò yí shàn mén yǐhòu"
       },
       {
        "zh": "走了很远以后",

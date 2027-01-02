@@ -332,5 +332,6 @@ window.SHANLU_LEXICON = {
 "兰州": "Lánzhōu",
 "敦煌": "Dūnhuáng",
 "新疆": "Xīnjiāng",
-"丝绸之路": "Sīchóu zhī Lù"
+"丝绸之路": "Sīchóu zhī Lù",
+"血糖": "xuètáng"
 };

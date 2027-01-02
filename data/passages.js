@@ -72451,7 +72451,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "你的检查结果出来了，血压和血糖都有点儿高。",
-     "py": "Nǐ de jiǎnchá jiéguǒ chūlái le, xuèyā hé xiě táng dōu yǒudiǎnr gāo.",
+     "py": "Nǐ de jiǎnchá jiéguǒ chūlái le, xuèyā hé xuètáng dōu yǒudiǎnr gāo.",
      "en": "Your results are in: both your blood pressure and your blood sugar are a little high."
     },
     {
@@ -72505,7 +72505,7 @@ window.SHANLU_PASSAGES = {
      "opts": [
       {
        "zh": "血压和血糖高",
-       "py": "Xuèyā hé xiě táng gāo"
+       "py": "Xuèyā hé xuètáng gāo"
       },
       {
        "zh": "心脏不好",
@@ -73681,7 +73681,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "女",
      "zh": "是农民挖井的时候偶然发现的。穿过前面那扇门，还可以看到当年的照片。",
-     "py": "Shì nóngmín wā jǐng de shíhou ǒurán fāxiàn de. Chuānguò qiánmiàn nà shān mén, hái kěyǐ kàn dào dāngnián de zhàopiàn.",
+     "py": "Shì nóngmín wā jǐng de shíhou ǒurán fāxiàn de. Chuānguò qiánmiàn nà shàn mén, hái kěyǐ kàn dào dāngnián de zhàopiàn.",
      "en": "Farmers found it by chance when they were digging a well. Go through that door ahead and you can also see photos from that time."
     },
     {
@@ -79094,7 +79094,7 @@ window.SHANLU_PASSAGES = {
     {
      "s": "男",
      "zh": "有一次下大雪，一位老太太冲我招手。她要去医院，可是没带钱包。",
-     "py": "Yǒu yí cì xià dà xuě, yí wèi lǎotàitai chōng wǒ zhāoshǒu. Tā yào qù yīyuàn, kěshì méi dài qiánbāo.",
+     "py": "Yǒu yí cì xià dà xuě, yí wèi lǎotàitai chòng wǒ zhāoshǒu. Tā yào qù yīyuàn, kěshì méi dài qiánbāo.",
      "en": "Once, in heavy snow, an old lady waved at me. She had to get to the hospital, but she had no wallet with her."
     },
     {

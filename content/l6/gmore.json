@@ -403,7 +403,10 @@
   "en": "She still remembers my name.",
   "wrong": "她仍旧还记得我的名字。",
   "remove": "还",
-  "explain": "One \"still\" is enough."
+  "explain": "One \"still\" is enough.",
+  "also": [
+   "仍旧"
+  ]
  },
  {
   "p": "g6-19",
@@ -583,10 +586,14 @@
  {
   "p": "g6-27",
   "t": "cloze",
-  "zh": "你来得恰好，饭刚做好。",
-  "en": "You have come at just the right time; the food is just ready.",
+  "zh": "我到家的时候，饭恰好做好了。",
+  "en": "When I got home, the food happened to be just ready.",
   "blank": "恰好",
-  "explain": "来得恰好 = at the right time."
+  "explain": "恰好 + verb: at just the right time.",
+  "also": [
+   "正好",
+   "刚好"
+  ]
  },
  {
   "p": "g6-27",
@@ -938,7 +945,10 @@
   "en": "The food is ready, come and eat!",
   "wrong": "饭做好了啦，快来吃！",
   "remove": "了",
-  "explain": "啦 already has 了 in it."
+  "explain": "啦 already has 了 in it.",
+  "also": [
+   "啦"
+  ]
  },
  {
   "p": "g6-41",
@@ -1166,14 +1176,14 @@
  {
   "p": "g6-48",
   "t": "mc",
-  "prompt": "Which sentence says: You are right, that's true?",
+  "prompt": "Which sentence says: That's true, you are right?",
   "options": [
-   "你说得对，那倒是。",
-   "你说得对，倒是那。"
+   "那倒是，你说得对。",
+   "倒是那，你说得对。"
   ],
   "correct": 0,
-  "zh": "你说得对，那倒是。",
-  "en": "You are right, that's true.",
+  "zh": "那倒是，你说得对。",
+  "en": "That's true, you are right.",
   "explain": "那倒是."
  },
  {
@@ -1515,14 +1525,14 @@
  {
   "p": "g6-59",
   "t": "mc",
-  "prompt": "Which sentence says: Don't go to a restaurant when there is food at home?",
+  "prompt": "Which sentence says: Don't go out to eat at a restaurant when there is food at home?",
   "options": [
-   "别放着家里的菜不吃，去饭馆。",
-   "别放着不家里的菜吃，去饭馆。"
+   "别放着家里的菜不吃，去饭馆吃饭。",
+   "别放着不家里的菜吃，去饭馆吃饭。"
   ],
   "correct": 0,
-  "zh": "别放着家里的菜不吃，去饭馆。",
-  "en": "Don't go to a restaurant when there is food at home.",
+  "zh": "别放着家里的菜不吃，去饭馆吃饭。",
+  "en": "Don't go out to eat at a restaurant when there is food at home.",
   "explain": "放着 + thing + 不吃."
  },
  {
@@ -2110,7 +2120,10 @@
   "en": "This plan needs to be revised.",
   "wrong": "这个计划要加以进行修改。",
   "remove": "进行",
-  "explain": "Use 加以 or 进行, not both."
+  "explain": "Use 加以 or 进行, not both.",
+  "also": [
+   "加以"
+  ]
  },
  {
   "p": "g6-78",

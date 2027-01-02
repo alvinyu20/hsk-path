@@ -112,7 +112,7 @@
   ],
   "examples": [
    {
-    "zh": "他们想把农业现代化。",
+    "zh": "他们想实现农业现代化。",
     "en": "They want to modernise farming."
    },
    {
@@ -442,7 +442,10 @@
     "en": "My younger brother runs really fast.",
     "wrong": "我弟弟跑得特很快。",
     "remove": "很",
-    "explain": "Use only one degree word."
+    "explain": "Use only one degree word.",
+    "also": [
+     "特"
+    ]
    }
   ]
  },
@@ -462,7 +465,7 @@
   "explain": [
    "净 + verb means \"only, nothing but\", often with a complaint: 别净玩手机 \"Don't do nothing but play with your phone\".",
    "一同 is the written \"together\": 我们一同出发 \"We set off together\". It often follows 和 or 跟 + person.",
-   "大都 (dàdū) means \"mostly, for the most part\": 他们大都是学生 \"They are mostly students\". The noun comes before it and must be plural in meaning."
+   "大都 (dàdū; in Taiwan dàdōu) means \"mostly, for the most part\": 他们大都是学生 \"They are mostly students\". The noun comes before it and must be plural in meaning."
   ],
   "examples": [
    {
@@ -1017,7 +1020,11 @@
     "zh": "我们恰好坐同一趟火车。",
     "en": "As it happens, we are on the same train.",
     "blank": "恰好",
-    "explain": "恰好 = a lucky match."
+    "explain": "恰好 = a lucky match.",
+    "also": [
+     "正好",
+     "刚好"
+    ]
    },
    {
     "t": "mc",
@@ -1144,7 +1151,7 @@
    "明明 says that something is clearly true, and that what someone says or does goes against it: 你明明知道，为什么不说？ \"You clearly know; why don't you say so?\"",
    "The other half of the sentence shows the contradiction, often with 却, 可是, 还 or a question: 他明明很累，却说不累.",
    "总算 means \"at long last, finally\". It is relief after waiting, trying or worrying: 雨总算停了 \"The rain has finally stopped\".",
-   "总算 is only for results you wanted. For a bad result use 终于 or 还是."
+   "总算 is only for results you wanted. For a bad result use 最后 or 最终: 他最后还是失败了."
   ],
   "examples": [
    {
@@ -1473,11 +1480,11 @@
     "t": "mc",
     "prompt": "Which sentence says: Please tell me early so that I can prepare?",
     "options": [
-     "请早一点儿通知我，以便我准备。",
-     "以便我准备，请早一点儿通知我。"
+     "请早一点儿通知我，以便我做好准备。",
+     "以便我做好准备，请早一点儿通知我。"
     ],
     "correct": 0,
-    "zh": "请早一点儿通知我，以便我准备。",
+    "zh": "请早一点儿通知我，以便我做好准备。",
     "en": "Please tell me early so that I can prepare.",
     "explain": "以便 starts the second half."
    },
@@ -2204,7 +2211,7 @@
   ],
   "mistakes": [
    "In X了就X了 the verb must be the same both times: 买了就买了.",
-   "X归X，Y归Y always has both halves, or the second half says 可是…: 吵归吵，感情还是很好."
+   "X归X never ends the sentence. Either Y归Y follows, or a second half with the real point, often with 可是 or 还是: 吵归吵，感情还是很好."
   ],
   "q": [
    {
@@ -2287,7 +2294,7 @@
    "透了 after an adjective or verb means \"completely, thoroughly\": 湿透了 \"soaked through\", 坏透了 \"rotten through and through\", 糟透了 \"awful\".",
    "透了 usually goes with bad things, or with being wet, ripe or cooked. Don't use it for praise: 好透了 is rare.",
    "In 把 sentences the subject can be a thing or an event that causes the change: 这件事把他急坏了 \"This made him terribly worried\"; 大雨把路淹了 \"The heavy rain flooded the road\".",
-   "The noun after 把 can also be the one that does the action, when something happens to them: 别把孩子冻着了 \"Don't let the child get cold\". It shows regret or care."
+   "The noun after 把 can also be a person that something happens to: in 别把孩子冻着了 \"Don't let the child get cold\", it is the child who gets cold. It shows regret or care."
   ],
   "examples": [
    {

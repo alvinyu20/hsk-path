@@ -74,7 +74,7 @@ For each claim: verify it before applying (level list, pinyin engine, web for pl
 - The speaking checks (Say it for real, Take a role, Say the sentence), the sprint and free-writing marking have had little real-phone use; ask Alvin how they feel before building on them.
 
 ## Next steps (prioritized)
-0. HSK 6: exam packs (01 to 05) reviewed and applied on 2 Jan; run the other 41 DeepSeek packs (grammar next), check claim by claim, apply; then record the audio (dry run: 8,372 files, about 72,000 characters); try the writing marker on the real AI (`tools/grade-check.js` has HSK 6 cases).
+0. HSK 6: exam and grammar packs (01 to 14) reviewed and applied on 2 Jan; run the other 32 DeepSeek packs (dialogues next, from 15), check claim by claim, apply; then record the audio (dry run: 8,372 files, about 72,000 characters); try the writing marker on the real AI (`tools/grade-check.js` has HSK 6 cases).
 1. Ask Alvin whether the 2026-12-10 Worker is pasted and reminders are set up (suggested).
 2. Put `newterm` Q2 into the next DeepSeek pack (from HANDOFF.md).
 3. Real-iPhone checks of the 12-07 to 12-10 features (HANDOFF.md section 7 plus the new ones) (suggested).

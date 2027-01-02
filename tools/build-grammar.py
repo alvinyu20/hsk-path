@@ -11,6 +11,7 @@ Run:  python3 tools/build-grammar.py
 """
 import glob, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pypinyin import pinyin, Style
 from pinyin_engine import Engine, P_MAP
 import levelcfg
 
@@ -110,7 +111,14 @@ def main():
                 if not w or w == b:
                     die('%s: bad "also" word %r' % (where, w))
                 acc |= {w} | {toneless(a) for a in eng.word_py(w).split(' / ')}
-            reveal = '%s · %s' % (b, eng.word_py(b)) + ('  (also right: %s)' % ', '.join(also) if also else '')
+            # the reading shown is the one in this sentence, not the word's usual one: 第一卷 juàn, 别冲我喊 chòng, 种了很多花 zhòng (DeepSeek, 2 Jan 2027)
+            rd = eng.word_py(b)
+            if len(b) == 1 and b not in '不一个过':
+                said = re.findall(r'[^\W\d_]+', s['py'].lower())
+                if rd not in said:
+                    rd = next((r for r in pinyin(b, style=Style.TONE, heteronym=True)[0] if r in said), rd)
+                    acc.add(toneless(rd))
+            reveal = '%s · %s' % (b, rd) + ('  (also right: %s)' % ', '.join(also) if also else '')
             out.update(type='cloze', kicker='Fill it', prompt='Type the missing word', big=q['zh'].replace(b, '___', 1), sub=q['en'],
                        placeholder='Pinyin or character', accepts=sorted(acc), reveal=reveal)
         elif t == 'spot':

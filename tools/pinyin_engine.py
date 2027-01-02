@@ -331,7 +331,7 @@ class Engine:
         # 量 after 的 is the noun "amount" (适合自己的量): liàng. 吐 tù "to vomit" after 想 / 恶心. 卷 juàn: a test paper (交卷) or a volume (第一卷, 一共三卷 ending a clause);
         # juǎn otherwise (一卷胶带, 卷起来). 干 gān after 变 / 晒 / 擦 / 吹 / 晾 (水泥变干以后). All from the hand read of the HSK 6 polyphones, 1 Jan 2027.
         for i, p in enumerate(parts):
-            if p[0] != 'w' or p[1] not in ('量', '吐', '卷', '干'):
+            if p[0] != 'w' or p[1] not in ('量', '吐', '卷', '干', '冲', '扇'):
                 continue
             pw = parts[i - 1][1] if i > 0 and parts[i - 1][0] == 'w' else ''
             p2 = parts[i - 2][1] if i > 1 and parts[i - 2][0] == 'w' else ''
@@ -344,6 +344,10 @@ class Engine:
                 parts[i] = ('w', '卷', 'juàn')
             elif p[1] == '干' and pw in ('变', '晒', '擦', '吹', '晾'):
                 parts[i] = ('w', '干', 'gān')
+            elif p[1] == '冲' and not end and pw not in ('一', '请', '用') and (parts[i + 1][1] == '着' or parts[i + 1][1][0] not in '出一走断进上下过了向到来去破洗开个杯点好坏咖茶水澡厕'):
+                parts[i] = ('w', '冲', 'chòng')      # "towards": 冲我笑, 冲镜头笑了笑, 门口冲着一条河; chōng before a result, a direction or a drink (DeepSeek, 2 Jan 2027)
+            elif p[1] == '扇' and not (not end and parts[i + 1][1] in ('扇子', '风', '了')):
+                parts[i] = ('w', '扇', 'shàn')       # the measure word: 一扇门
         # More from that read: 中 zhòng "to win, to hit" before 了 / 过 / 奖 (中了大奖, 没中过彩票); 为 wéi in the passive 为 … 所 (为大家所接受); 还 huán after 分期 or before a number after 要
         # (贷款要还二十年); 数 shǔ in 数不过来 / 数不清; 调 tiáo before 声音 / 音量 / 温度 / 时间; 当 dàng in 把 … 当 … (把我当朋友看); 空 kòng before 地 (空地上)
         for i, p in enumerate(parts):
